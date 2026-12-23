@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="930" height="166" viewBox="50 842 930 166" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Dragon 32 - Targhetta</title>
+<desc id="descrizione">Targhetta del Dragon 32 con il drago rosso, il marchio multicolore e la dicitura DATA LTD.</desc>
+<defs>
+<linearGradient id="perla" x2="0%" y2="100%"><stop offset="0%" stop-color="#d2c9b4"/><stop offset="3%" stop-color="#efe8d8"/><stop offset="24%" stop-color="#ece5d2"/><stop offset="66%" stop-color="#e8e0cd"/><stop offset="97%" stop-color="#e4dbc7"/><stop offset="100%" stop-color="#d6cbb6"/></linearGradient>
+<linearGradient id="coperchio" x2="0%" y2="100%"><stop offset="0%" stop-color="#faf4e5"/><stop offset="1.1%" stop-color="#f1ead7"/><stop offset="4%" stop-color="#eee7d5"/><stop offset="34%" stop-color="#e9e2d0"/><stop offset="88%" stop-color="#e9e1ce"/><stop offset="98.5%" stop-color="#e7dfcb"/><stop offset="99.55%" stop-color="#f6efdd"/><stop offset="100%" stop-color="#e3d9c5"/></linearGradient>
+<linearGradient id="scalino" x2="0%" y2="100%"><stop offset="0%" stop-color="#e0d7c3"/><stop offset="8%" stop-color="#d5cbb5"/><stop offset="31%" stop-color="#ccc0ab"/><stop offset="68%" stop-color="#cbbfa9"/><stop offset="91%" stop-color="#c2b69f"/><stop offset="98%" stop-color="#bcb099"/><stop offset="100%" stop-color="#b7ac95"/></linearGradient>
+<linearGradient id="piano" x2="0%" y2="100%"><stop offset="0%" stop-color="#d3c7b1"/><stop offset="1%" stop-color="#e3d9c5"/><stop offset="4.5%" stop-color="#e9e1ce"/><stop offset="36%" stop-color="#ebe3d1"/><stop offset="77%" stop-color="#e9e1ce"/><stop offset="96%" stop-color="#e8e0cd"/><stop offset="98.6%" stop-color="#eae2d0"/><stop offset="99.15%" stop-color="#f6eedc"/><stop offset="99.55%" stop-color="#e2dac6"/><stop offset="99.95%" stop-color="#b8ad98"/></linearGradient>
+<linearGradient id="fianchi" x2="100%" y2="0%"><stop offset="0%" stop-color="#837966" stop-opacity=".76"/><stop offset="0.1%" stop-color="#c6bda8" stop-opacity=".51"/><stop offset=".24%" stop-color="#fff8ed" stop-opacity=".66"/><stop offset=".4%" stop-color="#fff9ee" stop-opacity=".35"/><stop offset=".74%" stop-color="#fffcf1" stop-opacity=".08"/><stop offset="24%" stop-color="#fffcf3" stop-opacity=".04"/><stop offset="65%" stop-color="#fff9ed" stop-opacity="0"/><stop offset="99.3%" stop-color="#94836d" stop-opacity=".05"/><stop offset="99.69%" stop-color="#7f715a" stop-opacity=".12"/><stop offset="99.89%" stop-color="#807057" stop-opacity=".29"/><stop offset="100%" stop-color="#6b5b4b" stop-opacity=".56"/></linearGradient>
+<clipPath id="sagoma"><path d="M7 0H1603Q1610 0 1610 7V1871Q1610 1880 1601 1880H9Q0 1880 0 1871V7Q0 0 7 0Z"/></clipPath>
+<linearGradient id="incasso-targhetta" x2="0%" y2="100%"><stop offset="0%" stop-color="#b8ac92"/><stop offset="6%" stop-color="#b2a58a"/><stop offset="26%" stop-color="#c2b498"/><stop offset="83%" stop-color="#d2c5ad"/><stop offset="98%" stop-color="#f9f2df"/><stop offset="100%" stop-color="#fff7e7"/></linearGradient>
+<linearGradient id="targhetta" x1="24%" y1="0%" x2="48%" y2="100%"><stop offset="0%" stop-color="#1c191c"/><stop offset="13%" stop-color="#212025"/><stop offset="51%" stop-color="#1f1d21"/><stop offset="96%" stop-color="#19191d"/><stop offset="100%" stop-color="#151518"/></linearGradient>
+<linearGradient id="riflesso-targa" x2="100%" y2="0%"><stop offset="0%" stop-color="#fffaff" stop-opacity=".024"/><stop offset="23%" stop-color="#fffaff" stop-opacity=".012"/><stop offset="45%" stop-color="#fffaff" stop-opacity="0"/><stop offset="87%" stop-color="#fffaff" stop-opacity=".01"/><stop offset="100%" stop-color="#fffaff" stop-opacity=".027"/></linearGradient>
+<linearGradient id="spettro" gradientUnits="userSpaceOnUse" x1="574" x2="1140" y1="154" y2="19"><stop offset="0%" stop-color="#ed1b35"/><stop offset="12%" stop-color="#f52b20"/><stop offset="25%" stop-color="#fb5116"/><stop offset="33.5%" stop-color="#ff8313"/><stop offset="41%" stop-color="#f7d21b"/><stop offset="50%" stop-color="#f7e41b"/><stop offset="56%" stop-color="#d1d91e"/><stop offset="62%" stop-color="#83ac23"/><stop offset="68.5%" stop-color="#078142"/><stop offset="77%" stop-color="#006845"/><stop offset="85%" stop-color="#007c62"/><stop offset="91%" stop-color="#0074aa"/><stop offset="98.5%" stop-color="#0066d4"/></linearGradient>
+<clipPath id="area-dettaglio"><rect x="50" y="842" width="930" height="166"/></clipPath>
+</defs>
+<g clip-path="url(#area-dettaglio)">
+<g id="scocca" clip-path="url(#sagoma)">
+<rect x="0" y="0" width="1610" height="1880" rx="0" fill="url(#perla)" />
+<rect x="0" y="235" width="1610" height="790" rx="0" fill="url(#coperchio)" />
+<rect x="0" y="1025" width="1610" height="45.1" rx="0" fill="url(#scalino)" />
+<rect x="0" y="1070" width="1610" height="810" rx="0" fill="url(#piano)" />
+<rect x="0" y="0" width="1610" height="1880" rx="0" fill="url(#fianchi)" />
+<path d="M7 0H1603Q1610 0 1610 7V1871Q1610 1880 1601 1880H9Q0 1880 0 1871V7Q0 0 7 0Z" fill="none" stroke="#837764" stroke-width="1.72" opacity="0.53"/>
+</g>
+<g id="targhetta-frontale" transform="translate(82 872)">
+<rect x="-5.1" y="-5.7" width="876.8" height="117.8" rx="10.8" fill="url(#incasso-targhetta)" />
+<rect x="-1.9" y="-1.8" width="870.6" height="110.3" rx="7.77" fill="#574d40" />
+<g transform="scale(.619)">
+<rect x="0" y="0" width="1400" height="172" rx="10.5" fill="url(#targhetta)" />
+<rect x="1.34" y="1.34" width="1397.32" height="169.32" rx="9.1" fill="url(#riflesso-targa)" stroke="#393639" stroke-width="1.22" />
+<g id="drago" transform="translate(119.1 -10.2) scale(.516 .528)">
+<path d="M1 63 L27.4 37.5 54 63 48.8 68 39.9 68 27.4 55.8 14.6 68 6 68Z" fill="#f01c31"/>
+<path d="M-60 68H14L27.4 81 41.5 68C99.5 68 139 126 113 176L102 196.5 H373.4 C432.7 196.5 468.8 258 441.7 310.5 L435.6 321.1 H405.1 L415.8 301.4 C432 270.2 412.8 223.1 374.2 223.1 H95.4 C79.5 223.1 68.5 205.5 77.3 188.8 L90.7 164.5 C109.1 131.8 84.9 95.1 48 95.1 H-46.1Z" fill="#f01c31"/>
+<path d="M-33.8 117 H49.1 C67 117 78.9 134.2 69.2 153 L57.7 174.5 C40.2 205.6 62.3 247 98.7 247 H374.5 C393.1 247 405.9 267.4 396.4 285.8 L376.9 321.1 H346 L370.5 274.8 H97.8 C40.3 274.8 5.2 212.7 31.7 162.8 L41.9 144.1 H-19Z" fill="#f01c31"/>
+<path d="M-91 106.3L-58 94.2V100.6H48.4C80.4 100.6 101.8 133.6 85.9 162L73.1 185.5C61.9 206.8 75.8 228.8 96.6 228.8H373.6C408 228.8 425.5 269.1 410.6 299.8L399.3 321.1H383L401.8 288.2C412.9 265.3 397.4 241.4 374.5 241.4H98.7C66.7 241.4 47.4 205.5 62.8 176.7L74.4 155.2C86 133.4 72 112 49.1 112H-58V118Z" fill="#f01c31"/>
+<path d="M147 191.5L210.5 76.8Q233.1 36.5 276.2 36.5H416.4L401.1 64.9H276.4Q250.3 64.9 236.2 88.5L178.8 191.5Z" fill="#f01c31"/>
+<path d="M184.8 191.5L240.1 91.6Q252.8 69.6 276.5 69.6H398.7L392.1 81.1H277.1Q259.6 81.1 250.5 97.8L198.9 191.5Z" fill="#f01c31"/>
+<path d="M203.9 191.5L254.9 100.1Q262.9 85.9 277.2 85.9H389.5L357.9 142.5H261.4L234.4 191.5Z" fill="#f01c31"/>
+<path d="M95.6 279.3H125.5L102.4 321.1H72.6Z M131.2 279.3H145.3L122.1 321.1H108Z M151.3 279.3H181.1L158.1 321.1H128.4Z" fill="#f01c31"/>
+</g>
+<g id="dragon">
+<path d="M565.5 40H609.1C640.5 40 656.3 58.2 656.3 87.6C656.3 117.1 639.4 136.5 609.5 136.5H565.5Z M595 64.2V112.3H604.5C618.8 112.3 626.4 106.4 626.4 87.6C626.4 70.7 618.8 64.2 604.5 64.2Z" fill="url(#spettro)" fill-rule="evenodd"/>
+<path d="M663.9 40H713C735.9 40 747.6 50.7 747.6 68.2C747.6 79.4 742.9 86.9 733.2 91.3C743.1 94.6 746.6 101.3 747.6 116.9L748.3 127Q748.7 133.8 750.6 136.5H720.1C718 133.1 718.1 124.3 717.7 117.7C717.3 107.5 713.1 102.8 703.4 102.8H693V136.5H663.9Z M693 62.7V81.8H705.5C714 81.8 718 79.2 718 72.1C718 65.2 713 62.7 705.5 62.7Z" fill="url(#spettro)" fill-rule="evenodd"/>
+<path d="M756.1 136.5L790 40H820.6L855 136.5H824.4L820.1 122.8H789.7L785.5 136.5Z M796 102.1H814.2L805.3 70.4Z" fill="url(#spettro)" fill-rule="evenodd"/>
+<path d="M943.5 136.5H924.9L923.4 127.6Q913.5 139 895.9 139C868.6 139 850.4 118.2 850.4 89.2C850.4 57.4 869.2 37.9 899.6 37.9C922.6 37.9 939.7 51 942.3 73.1H913.9Q911.7 61.6 899 61.6C885.8 61.6 880.1 72.9 880.1 88.9C880.1 105.3 886.6 115.1 900.3 115.1Q913.7 115.1 916.9 103.5H905.7V84H943.5Z" fill="url(#spettro)"/>
+<path d="M1000 37.8C1030 37.8 1049.5 57.2 1049.5 88.3C1049.5 118.7 1030 138.9 999.4 138.9C969.9 138.9 950.4 119.5 950.4 88.3C950.4 57.8 970.2 37.8 1000 37.8Z M1000 62C987.1 62 980.6 71.8 980.6 88.4C980.6 105.4 987.4 114.9 1000 114.9C1012.4 114.9 1019.6 105.7 1019.6 88.4C1019.6 72.3 1012.6 62 1000 62Z" fill="url(#spettro)" fill-rule="evenodd"/>
+<path d="M1056.7 136.5V40H1085.8L1114.8 90.9L1113.5 40H1142.1V136.5H1113.4L1083.9 86.4L1085.1 136.5Z" fill="url(#spettro)"/>
+</g>
+<g id="numero-32">
+<path d="M1163.4 102.1H1190.4C1190.8 111.1 1194.3 116.1 1202.9 116.1Q1214.8 116.1 1214.8 105.2C1214.8 97.5 1209.7 95.2 1197.1 95.2H1194.8V77.7H1199.8C1210.7 77.7 1213.1 73.9 1213.1 68.8Q1213.1 61.1 1202.5 61.1Q1191.9 61.1 1191.2 73.1H1165.2C1166.3 51.9 1180.9 41.5 1203.5 41.5C1225.7 41.5 1240.3 51.7 1240.3 67.5Q1240.3 79.4 1230.1 85.1C1238.5 88.3 1242 95.2 1242 105.1C1242 125.8 1225.1 138.5 1202.2 138.5C1176.4 138.5 1163.8 124.6 1163.4 102.1Z" fill="#fbfaf8"/>
+<path d="M1244.1 136.5C1244.1 116.8 1253.8 105.2 1271.6 92.4L1285.6 82.4C1290.6 78.8 1293.5 75.8 1293.5 71Q1293.5 61.8 1282.7 61.8C1274.2 61.8 1270.3 68.1 1270.2 80.1H1244.4C1244.6 55 1258.1 41.5 1283.5 41.5C1306.1 41.5 1320 52.3 1320 70.7C1320 82.4 1314.8 90.4 1302.5 98.4L1279.9 112.6H1319.1V136.5Z" fill="#fbfaf8"/>
+</g>
+<g id="data-ltd">
+<path d="M77 0H362C473 0 543 26 593 85C650 153 681 251 681 365C681 478 650 576 593 645C543 704 474 729 362 729H77ZM227 125V604H362C475 604 531 525 531 364C531 204 475 125 362 125Z" fill="#fbfaf8" transform="matrix(0.022984 0 0 -0.020713 1009.565 162.39)"/>
+<path d="M501 147 549 0H703L451 729H285L26 0H179L228 147ZM460 272H270L365 557Z" fill="#fbfaf8" transform="matrix(0.022984 0 0 -0.020713 1026.596 162.39)"/>
+<path d="M385 604H598V729H14V604H235V0H385Z" fill="#fbfaf8" transform="matrix(0.022984 0 0 -0.020713 1043.627 162.39)"/>
+<path d="M501 147 549 0H703L451 729H285L26 0H179L228 147ZM460 272H270L365 557Z" fill="#fbfaf8" transform="matrix(0.022984 0 0 -0.020713 1058.107 162.39)"/>
+<path d="M230 729H80V0H579V125H230Z" fill="#fbfaf8" transform="matrix(0.022235 0 0 -0.020713 1090.901 162.39)"/>
+<path d="M385 604H598V729H14V604H235V0H385Z" fill="#fbfaf8" transform="matrix(0.022235 0 0 -0.020713 1105.532 162.39)"/>
+<path d="M77 0H362C473 0 543 26 593 85C650 153 681 251 681 365C681 478 650 576 593 645C543 704 474 729 362 729H77ZM227 125V604H362C475 604 531 525 531 364C531 204 475 125 362 125Z" fill="#fbfaf8" transform="matrix(0.022235 0 0 -0.020713 1120.163 162.39)"/>
+<path d="M214 146H64V0H214Z" fill="#fbfaf8" transform="matrix(0.022235 0 0 -0.020713 1137.262 162.39)"/>
+</g>
+</g>
+</g>
+</g>
+</svg>
