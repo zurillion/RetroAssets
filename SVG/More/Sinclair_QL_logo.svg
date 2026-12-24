@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1384" height="230" viewBox="-5 -9 692 115" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Sinclair QL | Marchio</title>
+<desc id="descrizione">Scritta Sinclair in tinta unita.</desc>
+<defs>
+
+</defs>
+<path d="M5 26H117V44H27V52H117V96H5V78H95V70H5Z M122 26H143V96H122Z M122 3H143V21H122Z M148 26H264V96H242V44H170V96H148Z M269 26H385V44H291V78H385V96H269Z M390 1H412V96H390Z M417 26H534V96H417V52H512V44H417Z M439 70V78H512V70Z M539 26H560V96H539Z M539 3H560V21H539Z M565 26H677V44H587V96H565Z" fill="#1e1f22" fill-rule="evenodd"/>
+</svg>
