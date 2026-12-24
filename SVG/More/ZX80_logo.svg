@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1442" height="580" viewBox="198 942 721 290" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Sinclair ZX80 | Marchio</title>
+<desc id="descrizione">Marchio nero e arancione del Sinclair ZX80.</desc>
+<defs>
+
+</defs>
+<g id="marchio" transform="translate(209 952) scale(1.025 1.016)">
+<g id="sinclair">
+<path d="M5 26H117V44H27V52H117V96H5V78H95V70H5Z" fill="#141318" id="sinclair-1" fill-rule="evenodd" stroke="#141318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 26H143V96H122Z M122 3H143V21H122Z" fill="#141318" id="sinclair-2" fill-rule="evenodd" stroke="#141318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148 26H264V96H242V44H170V96H148Z" fill="#141318" id="sinclair-3" fill-rule="evenodd" stroke="#141318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M269 26H385V44H291V78H385V96H269Z" fill="#141318" id="sinclair-4" fill-rule="evenodd" stroke="#141318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M390 1H412V96H390Z" fill="#141318" id="sinclair-5" fill-rule="evenodd" stroke="#141318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M417 26H534V96H417V52H512V44H417Z M439 70V78H512V70Z" fill="#141318" id="sinclair-6" fill-rule="evenodd" stroke="#141318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M539 26H560V96H539Z M539 3H560V21H539Z" fill="#141318" id="sinclair-7" fill-rule="evenodd" stroke="#141318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 26H677V44H587V96H565Z" fill="#141318" id="sinclair-8" fill-rule="evenodd" stroke="#141318" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="zx80-arancio">
+<path d="M2 122H191L236 172.7L281.2 122H336L271.5 193L339 264H285L236 213L187.4 264H1V232.5L102 153H2ZM56.8 233H164.2L201.7 193L164.9 153Z" fill="#ffa718" fill-rule="evenodd" stroke="#20191a" stroke-width="3.88" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M368.4 192.1C349.5 187.4 342.8 179.1 342.8 157.2C342.8 128.3 356 120.5 395.2 120.5H456C486.2 120.5 502.4 126.3 506 148.7C514.2 126.5 531.7 120.2 566.9 120.2H620.6C667.9 120.2 678.4 133.6 678.4 179.8V204C678.4 250.8 667.6 265.4 619.9 265.4H566.9C530.8 265.4 515.3 260.5 507.6 237.8C503.3 258.9 490 265.3 455.1 265.3H392.7C350.7 265.3 340.4 255.2 340.4 225.4C340.4 204.9 347.7 196.2 368.4 192.1Z M381.3 161.3C381.3 173.6 388.5 176.6 403.8 176.6H445.3C460.6 176.6 467.1 173.8 467.1 161.3C467.1 149.7 461.5 146 445.3 146H404C387.9 146 381.3 149.7 381.3 161.3Z M379.6 221.1C379.6 233.4 386.7 237.2 402.1 237.2H446.5C462.8 237.2 469.9 233.5 469.9 221.1C469.9 209.6 463.7 205.5 446.5 205.5H402.1C386.1 205.5 379.6 209.4 379.6 221.1Z M483.1 191.2Q498.3 187.8 503.2 178.1Q502 191.8 503.8 205.6Q497.6 196.1 483.1 191.2Z M546.6 193.1C546.6 226.8 550.1 232.4 579.8 232.4H602.8C633.1 232.4 637.7 228.1 637.7 193.1C637.7 160.7 634.7 154.1 602.8 154.1H579.8C550.1 154.1 546.6 159.8 546.6 193.1Z" fill="#ffa718" fill-rule="evenodd" stroke="#20191a" stroke-width="3.88" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+</svg>
