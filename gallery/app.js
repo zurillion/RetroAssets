@@ -55,7 +55,7 @@ function render() {
   const fragment = document.createDocumentFragment();
   for (const item of items) {
     const tile = $('tile').content.firstElementChild.cloneNode(true);
-    item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,...item.views.map(v=>v.label)].join(' '));
+    item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,...item.views.slice(1).map(v=>v.label)].join(' '));
     item.tile = tile;
     tile.setAttribute('href',hashFor(item,item.views[0]));
     tile.setAttribute('aria-label','Ingrandisci ' + titleOf(item));
@@ -66,9 +66,13 @@ function render() {
       const aspect = img.naturalWidth/img.naturalHeight;
       tile.dataset.shape = aspect > 2.45 ? 'panorama' : aspect < 1.33 ? 'alto' : 'normale';
     });
-    img.addEventListener('error',()=>{ if (item.png) img.src = assetURL(item.png); },{once:true});
+    const sources = [assetURL(item.views[0].path)];
+    if (item.png) sources.push(assetURL(item.png));
+    if (typeof previewIds !== 'undefined' && previewIds.includes(item.id))
+      sources.unshift('./gallery/thumbs/'+encodeURIComponent(item.id)+'.webp');
+    img.addEventListener('error',()=>{ if (sources.length) img.src = sources.shift(); });
     if (item.number<=3) img.loading = 'eager';
-    img.src = assetURL(item.views[0].path);
+    img.src = sources.shift();
     tile.querySelector('.serial').textContent = serial(item.number);
     tile.querySelector('.producer').textContent = item.brand;
     tile.querySelector('h2').textContent = item.name;

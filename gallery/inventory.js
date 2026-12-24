@@ -71,3 +71,22 @@ const inventory = [
   "PNG/ZX80.png",
   "PNG/ZX_Spectrum_48K.png"
 ];
+const previewIds = [
+  "Amstrad_CPC_464",
+  "Apple_IIe",
+  "Atari_800",
+  "Commodore_64",
+  "DK_Tronics",
+  "Dragon_32",
+  "Oric-1",
+  "Sinclair_QL",
+  "TI-99_4A",
+  "TRS-80_Color_Computer_1",
+  "TRS-80_Color_Computer_1_Logo_SX",
+  "TRS-80_Color_Computer_2",
+  "TRS-80_Color_Computer_2_64K",
+  "TRS-80_Model_I",
+  "TRS-80_Model_I_Keypad",
+  "ZX80",
+  "ZX_Spectrum_48K"
+];
