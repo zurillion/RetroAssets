@@ -5,7 +5,12 @@ const grid = $('grid'), query = $('query'), brand = $('brand');
 const viewer = $('viewer'), info = $('info'), stage = $('stage'), image = $('image');
 const repo = 'zurillion/RetroAssets';
 const rawBase = 'https://raw.githubusercontent.com/' + repo + '/main/';
-const assetURL = path => (inventory.includes(path) ? './' : rawBase) + path.split('/').map(encodeURIComponent).join('/');
+function assetURL(path) {
+  const encoded = path.split('/').map(encodeURIComponent).join('/');
+  const version = assetVersions[path];
+  if (version) return './' + encoded + '?v=' + version;
+  return (inventory.includes(path) ? './' : rawBase) + encoded;
+}
 const serial = n => String(n).padStart(2, '0');
 const normalize = str => str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g, '');
 const titleOf = item => [item.name, item.variation].filter(Boolean).join(' · ');
@@ -69,7 +74,7 @@ function render() {
     const sources = [assetURL(item.views[0].path)];
     if (item.png) sources.push(assetURL(item.png));
     if (typeof previewIds !== 'undefined' && previewIds.includes(item.id))
-      sources.unshift('./gallery/thumbs/'+encodeURIComponent(item.id)+'.webp');
+      sources.unshift(assetURL('gallery/thumbs/'+item.id+'.webp'));
     img.addEventListener('error',()=>{ if (sources.length) img.src = sources.shift(); });
     if (item.number<=3) img.loading = 'eager';
     img.src = sources.shift();

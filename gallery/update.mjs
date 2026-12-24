@@ -1,5 +1,6 @@
 // Eseguire dalla radice con Node. L'opzione --thumbs richiede ImageMagick.
-import { readdir, writeFile, mkdir } from 'node:fs/promises';
+import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 const root = new URL('../', import.meta.url);
 const assets = [];
@@ -20,6 +21,26 @@ if (process.argv.includes('--thumbs')) {
 }
 const thumbs = (await readdir(thumbDir)).filter(f=>f.endsWith('.webp'))
   .map(f=>f.slice(0,-5)).filter(id=>assets.includes('SVG/'+id+'.svg')).sort();
+// Aggiorna l'URL solo quando cambia il contenuto, anche a parità di nome.
+async function version(path) {
+  const bytes = await readFile(new URL(path, root));
+  return createHash('sha256').update(bytes).digest('hex').slice(0, 12);
+}
+const versions = {};
+for (const path of [...assets, ...thumbs.map(id => 'gallery/thumbs/' + id + '.webp')]) {
+  versions[path] = await version(path);
+}
 await writeFile(new URL('gallery/inventory.js', root),
   '// File generato con node gallery/update.mjs\nconst inventory = ' + JSON.stringify(assets,null,2) +
-  ';\nconst previewIds = ' + JSON.stringify(thumbs,null,2) + ';\n');
+  ';\nconst previewIds = ' + JSON.stringify(thumbs,null,2) +
+  ';\nconst assetVersions = ' + JSON.stringify(versions,null,2) + ';\n');
+
+const index = new URL('index.html', root);
+const original = await readFile(index, 'utf8');
+let html = original;
+for (const path of ['gallery/inventory.js', 'gallery/models.js', 'gallery/app.js']) {
+  const pattern = new RegExp('src="' + path.replace('.', '\\.') + '(?:\\?v=[^"]*)?"');
+  if (!pattern.test(html)) throw new Error('Script mancante in index.html: ' + path);
+  html = html.replace(pattern, 'src="' + path + '?v=' + await version(path) + '"');
+}
+if (html !== original) await writeFile(index, html);
