@@ -12,6 +12,37 @@ Ricostruzioni vettoriali degli home computer visti dall’alto. Scegli un modell
 
 ## Consultazione
 
-Cerca un modello o scegli un marchio. Nella scheda puoi usare la rotellina, il gesto con due dita o i tasti `+` e `−` per ingrandire e ridurre. Trascina l’immagine per spostarti. Premi `0` per tornare alla vista iniziale, `←` e `→` per cambiare modello, `Esc` per chiudere. Ogni vista ha un link diretto, come quello del [registratore del CPC 464](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464/registratore).
+Cerca un modello e filtra per marchio o anno di uscita. Puoi combinare i filtri e ordinare i risultati per nome o data in entrambe le direzioni. Il browser ricorda l’ordinamento scelto. Seleziona **Ordine originale** per tornare alla sequenza della raccolta.
+
+Nella scheda puoi usare la rotellina, il gesto con due dita o i tasti `+` e `−` per ingrandire e ridurre. Trascina l’immagine per spostarti. Premi `0` per tornare alla vista iniziale, `←` e `→` per scorrere i risultati nell’ordine scelto, `Esc` per chiudere. Ogni vista ha un link diretto, come quello del [registratore del CPC 464](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464/registratore).
 
 Per consultare la raccolta offline, scarica il repository, estrai i file e apri `index.html`.
+
+<details>
+<summary>Date di uscita e fonti</summary>
+
+Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le varianti con tastierino, logo o memoria diversi vale la data del modello base. Il lancio commerciale può precedere le prime consegne, come per il Sinclair QL.
+
+| Uscita | Modelli e fonti |
+|---|---|
+| Agosto 1977 | [TRS-80 Model I](https://time.com/3968790/tandy-trs-80-history/) |
+| Novembre 1979 | [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
+| Gennaio 1980 | [Sinclair ZX80](https://www.computinghistory.org.uk/det/5445/Sinclair-ZX80-Launched/) |
+| Luglio 1980 | [TRS-80 Color Computer 1](https://www.trs-80.org/color-computer-1.html) |
+| Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
+| Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
+| Aprile 1982 | [ZX Spectrum 48K](https://www.computinghistory.org.uk/det/43781/Sinclair-ZX) |
+| Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
+| Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
+| Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
+| Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
+| Settembre 1983 | [TRS-80 Color Computer 2](https://www.trs-80.org/color-computer-1.html) |
+| Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
+| Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/) |
+| Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
+
+Per la tastiera DK’Tronics il mese esatto è incerto. L’ordinamento e il filtro usano febbraio 1983, quando la tastiera compariva già nella pubblicità su [Sinclair User n. 11, pagina 6](https://worldofspectrum.org/archive/magazines/sinclair-user/11/0/1983/2/0).
+
+Per il Philips VG-8020 la galleria segue la data indicata da HomeComputerMuseum. [MSX Wiki](https://www.msx.org/wiki/Philips_VG-8020) riporta invece il 1985.
+
+</details>

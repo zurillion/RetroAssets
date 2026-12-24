@@ -7,10 +7,10 @@
   <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css">
+  <link rel="stylesheet" href="gallery/style.css?v=026de4a9438b">
   <script defer src="gallery/inventory.js?v=ddf3a40989e7"></script>
-  <script defer src="gallery/models.js?v=7e14901ebe17"></script>
-  <script defer src="gallery/app.js?v=cb8bf6112629"></script>
+  <script defer src="gallery/models.js?v=43ee29d6a549"></script>
+  <script defer src="gallery/app.js?v=2d72d1ba4174"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -18,6 +18,7 @@
     <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5H19V18"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="M16.2 16.2 21 21"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9 12 15 18 9"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 20V4m-4 4 4-4 4 4M17 4v16m-4-4 4 4 4-4"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3H10V10H3ZM14 3H21V10H14ZM3 14H10V21H3ZM14 14H21V21H14Z"/></symbol>
     <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5H21M8 12H21M8 19H21M3 5H3.5M3 12H3.5M3 19H3.5"/></symbol>
     <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4H20V10M20 4 14 10M10 20H4V14M4 20 10 14"/></symbol>
@@ -58,6 +59,22 @@
           <button type="button" class="icon" id="clear" hidden aria-label="Cancella la ricerca"><svg><use href="#i-close"/></svg></button>
         </div>
         <div class="select"><select id="brand" aria-label="Filtra per marchio"><option value="">Tutti i marchi</option></select><svg aria-hidden="true"><use href="#i-down"/></svg></div>
+        <div class="select years"><select id="year" aria-label="Filtra per anno di uscita"><option value="">Tutti gli anni</option></select><svg aria-hidden="true"><use href="#i-down"/></svg></div>
+        <div class="select sorting">
+          <svg aria-hidden="true" class="sort-icon"><use href="#i-sort"/></svg>
+          <select id="sort" aria-label="Ordina per">
+            <option value="original">Ordine originale</option>
+            <optgroup label="Nome">
+              <option value="name-asc">Nome A–Z</option>
+              <option value="name-desc">Nome Z–A</option>
+            </optgroup>
+            <optgroup label="Data di uscita">
+              <option value="date-asc">Prima i più vecchi</option>
+              <option value="date-desc">Prima i più recenti</option>
+            </optgroup>
+          </select>
+          <svg aria-hidden="true"><use href="#i-down"/></svg>
+        </div>
         <div class="layout" role="group" aria-label="Visualizzazione">
           <button id="as-grid" aria-label="Griglia" title="Griglia" aria-pressed="true" class="icon"><svg><use href="#i-grid"/></svg></button>
           <button id="as-list" aria-label="Elenco" title="Elenco" aria-pressed="false" class="icon"><svg><use href="#i-list"/></svg></button>
@@ -74,7 +91,8 @@
     <a class="tile">
       <div class="display"><img loading="lazy" decoding="async" alt="" draggable="false"></div>
       <div class="caption">
-        <div><p class="mono"><span class="serial"></span><span class="producer"></span></p><h2></h2></div>
+        <p class="mono"><span class="serial"></span><span class="producer"></span><time></time></p>
+        <h2></h2>
         <span class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></span>
       </div>
     </a>
@@ -83,7 +101,7 @@
   <dialog id="viewer" aria-labelledby="model">
     <div class="viewer-shell">
       <div class="viewer-head">
-        <div class="title-group"><p id="maker" class="mono"></p><h2 id="model"></h2></div>
+        <div class="title-group"><p class="mono"><span id="maker"></span><time id="released"></time></p><h2 id="model"></h2></div>
         <div class="select parts"><svg class="layers"><use href="#i-layers"/></svg><select id="parts" aria-label="Dettaglio da visualizzare"></select><svg><use href="#i-down"/></svg></div>
         <button class="icon close" id="close" autofocus title="Chiudi (Esc)" aria-label="Chiudi"><svg><use href="#i-close"/></svg></button>
       </div>
@@ -117,6 +135,7 @@
     <p>RetroAssets raccoglie ricostruzioni vettoriali degli home computer che hanno portato l’informatica nelle case. Ogni macchina è vista dall’alto, con i suoi tasti, le sue scritte e i suoi colori.</p>
     <p>Apri un modello e fai clic sull’immagine per ingrandirla. Puoi usare la rotellina, i pulsanti <b>−</b> e <b>+</b> o due dita. Trascina per spostarti. Usa le frecce per cambiare modello e <kbd>Esc</kbd> per tornare alla galleria.</p>
     <p>Per le macchine con componenti separati, il menu <b>Vista completa</b> permette di guardare da vicino anche tastiere, targhette e altri particolari.</p>
+    <p>Le date indicano il debutto commerciale del modello nel mercato di origine. Le varianti riportano la data del modello base. La tastiera DK’Tronics era già pubblicizzata nel febbraio 1983 su <i>Sinclair User</i>. Il mese esatto di uscita è incerto.</p>
     <a class="pill" href="https://github.com/zurillion/RetroAssets" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>RetroAssets su GitHub<svg class="out"><use href="#i-external"/></svg></a>
   </dialog>
 </body>

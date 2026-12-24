@@ -2,6 +2,7 @@
 
 const $ = id => document.getElementById(id);
 const grid = $('grid'), query = $('query'), brand = $('brand');
+const year = $('year'), sort = $('sort');
 const viewer = $('viewer'), info = $('info'), stage = $('stage'), image = $('image');
 const repo = 'zurillion/RetroAssets';
 const rawBase = 'https://raw.githubusercontent.com/' + repo + '/main/';
@@ -41,7 +42,8 @@ function theme(dark) {
 function filter() {
   const words = query.value.trim().split(/\s+/).map(normalize);
   selection = items.filter(item => {
-    const matches = (!brand.value || item.brand === brand.value) && words.every(s => item.index.includes(s));
+    const matches = (!brand.value || item.brand === brand.value) &&
+      (!year.value || item.year === year.value) && words.every(s => item.index.includes(s));
     item.tile.hidden = !matches;
     return matches;
   });
@@ -51,19 +53,33 @@ function filter() {
   $('clear').hidden = !query.value;
 }
 
+function fillOptions(select, field) {
+  const chosen = select.value;
+  select.options.length = 1;
+  const values = [...new Set(items.map(item=>item[field]).filter(Boolean))].sort(nameOrder.compare);
+  for (const value of values) select.add(new Option(value,value));
+  if (values.includes(chosen)) select.value = chosen;
+}
+
+function showDate(time,item) {
+  time.hidden = !item.release;
+  time.textContent = item.dateLabel;
+  if (item.release) time.dateTime = item.release;
+  else time.removeAttribute('datetime');
+}
+
 function render() {
-  const chosen = brand.value;
-  brand.options.length = 1;
-  const makes = [...new Set(items.map(item=>item.brand))].sort((a,b)=>a.localeCompare(b,'it'));
-  for (const name of makes) brand.add(new Option(name,name));
-  if (makes.includes(chosen)) brand.value = chosen;
+  fillOptions(brand,'brand');
+  fillOptions(year,'year');
+  items.sort((a,b)=>compareModels(a,b,sort.value));
   const fragment = document.createDocumentFragment();
   for (const item of items) {
     const tile = $('tile').content.firstElementChild.cloneNode(true);
-    item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,...item.views.slice(1).map(v=>v.label)].join(' '));
+    item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,item.dateLabel,...item.views.slice(1).map(v=>v.label)].join(' '));
     item.tile = tile;
     tile.setAttribute('href',hashFor(item,item.views[0]));
     tile.setAttribute('aria-label','Ingrandisci ' + titleOf(item));
+    if (item.release) tile.setAttribute('aria-description',item.dateLabel);
     tile.setAttribute('aria-haspopup','dialog');
     tile.style.setProperty('--hue',item.hue);
     const img = tile.querySelector('img');
@@ -80,6 +96,7 @@ function render() {
     img.src = sources.shift();
     tile.querySelector('.serial').textContent = serial(item.number);
     tile.querySelector('.producer').textContent = item.brand;
+    showDate(tile.querySelector('time'),item);
     tile.querySelector('h2').textContent = item.name;
     if (item.variation) {
       const sub = document.createElement('span');
@@ -111,9 +128,15 @@ info.addEventListener('click',e=>{
   const r = info.getBoundingClientRect();
   if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) info.close();
 });
-query.oninput = brand.onchange = filter;
+query.oninput = brand.onchange = year.onchange = filter;
+sort.onchange = () => {
+  prefs.write('sort',sort.value);
+  items.sort((a,b)=>compareModels(a,b,sort.value));
+  grid.replaceChildren(...items.map(item=>item.tile));
+  filter();
+};
 $('clear').onclick = () => { query.value = ''; filter(); query.focus(); };
-$('reset').onclick = () => { query.value = brand.value = ''; filter(); query.focus(); };
+$('reset').onclick = () => { query.value = brand.value = year.value = ''; filter(); query.focus(); };
 
 // Ogni vista ha un indirizzo stabile. Avanti e indietro chiudono o riaprono la scheda.
 function hashFor(item, part) {
@@ -125,6 +148,7 @@ function show(item, part = item.views[0]) {
   detail = part;
   const pos = session.indexOf(item);
   $('maker').textContent = item.brand;
+  showDate($('released'),item);
   $('model').textContent = titleOf(item);
   $('pos').textContent = serial(pos+1) + ' / ' + serial(session.length);
   $('prev').disabled = $('next').disabled = session.length < 2;
@@ -308,6 +332,8 @@ document.addEventListener('keydown',e=>{
 
 theme(prefs.read('theme')==='night');
 layout(prefs.read('view')==='list');
+const savedSort = prefs.read('sort');
+if ([...sort.options].some(option=>option.value===savedSort)) sort.value = savedSort;
 render();
 openHash();
 

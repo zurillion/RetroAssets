@@ -22,6 +22,42 @@ const models = [
   ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81']
 ];
 
+// Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
+// ereditano la data di base, salvo una data propria documentata.
+const releases = {
+  ZX_Spectrum_48K: '1982-04',
+  Commodore_64: '1982-08',
+  Atari_800: '1979-11',
+  Apple_IIe: '1983-01',
+  Amstrad_CPC_464: '1984-06',
+  'Oric-1': '1983-01',
+  'TI-99_4A': '1981-06',
+  ZX80: '1980-01',
+  DK_Tronics: '1983-02', // Già pubblicizzata in Sinclair User n. 11.
+  'TRS-80_Model_I': '1977-08',
+  Dragon_32: '1982-08',
+  Sinclair_QL: '1984-01',
+  'TRS-80_Color_Computer_1': '1980-07',
+  'TRS-80_Color_Computer_2': '1983-09',
+  'Philips_VG-8020': '1984-10',
+  Acorn_Electron: '1983-08',
+  ZX81: '1981-03'
+};
+
+const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
+const nameOrder = new Intl.Collator('it', {sensitivity:'base', numeric:true});
+
+function compareModels(a,b,mode) {
+  if (mode === 'original') return a.number - b.number;
+  const byName = nameOrder.compare(a.name,b.name) || nameOrder.compare(a.variation,b.variation);
+  if (mode === 'name-asc') return byName;
+  if (mode === 'name-desc') return -byName;
+  // Mantieni in fondo i modelli scoperti prima dell'aggiornamento del catalogo.
+  if (!a.release || !b.release) return Number(!!b.release) - Number(!!a.release) || byName;
+  const byDate = a.release.localeCompare(b.release);
+  return (mode === 'date-desc' ? -byDate : byDate) || byName;
+}
+
 const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
@@ -40,6 +76,9 @@ function catalogue(paths) {
     const [_, brand, name, hue, variation = '', base = '', aliases = ''] = known.get(id) ||
       [id, id.split('_')[0], id.replaceAll('_',' '), models[i % 6][3]];
     const root = base || id;
+    const release = releases[id] || releases[root] || '';
+    const month = release ? releaseFormat.format(new Date(release+'-01T00:00:00Z')) : '';
+    const dateLabel = root === 'DK_Tronics' ? 'entro '+month : month;
     const prefix = root + '_';
     const details = parts.filter(f => f.startsWith(prefix)).map(f => f.slice(prefix.length))
       .filter(s => {
@@ -54,6 +93,7 @@ function catalogue(paths) {
     const png = 'PNG/' + id + '.png';
     return {
       id, brand, name, hue, variation, aliases, number:i+1,
+      release, dateLabel, year:release.slice(0,4),
       png:paths.includes(png) ? png : null,
       views:[{label:'Vista completa', path:'SVG/'+id+'.svg', key:''}, ...details]
     };

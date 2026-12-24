@@ -38,9 +38,10 @@ await writeFile(new URL('gallery/inventory.js', root),
 const index = new URL('index.html', root);
 const original = await readFile(index, 'utf8');
 let html = original;
-for (const path of ['gallery/inventory.js', 'gallery/models.js', 'gallery/app.js']) {
-  const pattern = new RegExp('src="' + path.replace('.', '\\.') + '(?:\\?v=[^"]*)?"');
-  if (!pattern.test(html)) throw new Error('Script mancante in index.html: ' + path);
-  html = html.replace(pattern, 'src="' + path + '?v=' + await version(path) + '"');
+for (const path of ['gallery/inventory.js', 'gallery/models.js', 'gallery/app.js', 'gallery/style.css']) {
+  const attr = path.endsWith('.css') ? 'href' : 'src';
+  const pattern = new RegExp(attr + '="' + path.replace('.', '\\.') + '(?:\\?v=[^"]*)?"');
+  if (!pattern.test(html)) throw new Error('Risorsa mancante in index.html: ' + path);
+  html = html.replace(pattern, attr + '="' + path + '?v=' + await version(path) + '"');
 }
 if (html !== original) await writeFile(index, html);
