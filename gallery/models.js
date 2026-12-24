@@ -19,7 +19,8 @@ const models = [
   ['TRS-80_Color_Computer_2_64K', 'Radio Shack', 'TRS-80 Color Computer 2', '#cfc8e6', '64K', 'TRS-80_Color_Computer_2', 'Tandy CoCo 2 Colour'],
   ['Philips_VG-8020', 'Philips', 'VG-8020', '#acd7d2', '', '', 'MSX MSX1 VG8020 Philips MSX VG 8020'],
   ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC'],
-  ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81']
+  ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81'],
+  ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY']
 ];
 
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
@@ -41,7 +42,8 @@ const releases = {
   'TRS-80_Color_Computer_2': '1983-09',
   'Philips_VG-8020': '1984-10',
   Acorn_Electron: '1983-08',
-  ZX81: '1981-03'
+  ZX81: '1981-03',
+  Commodore_MAX_Machine: '1982-11'
 };
 
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});

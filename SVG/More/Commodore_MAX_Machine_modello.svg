@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1332" height="420" viewBox="1626 756 111 35" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Commodore MAX Machine – modello</title>
+<desc id="descrizione">Sigla MAX sulla membrana, in basso a destra.</desc>
+<defs>
+
+</defs>
+<g id="marchio-max" transform="translate(1628 758)">
+<path d="M0 0H13L19 9L25 0H38V17L49 0H65L79 20L83 15L71 0H85L89 5L93 0H107L96 15L107 31H93L89 26L85 31H68L64 25H46L42 31H27V20L20 31H17L11 20V31H0Z M52 17H60L56 10Z" fill="#b43c28" fill-rule="evenodd"/>
+<path d="M12 30V19L18.6 29L25.4 19V30" fill="none" stroke="#962d23" stroke-width="0.84" opacity="0.55"/>
+</g>
+</svg>
