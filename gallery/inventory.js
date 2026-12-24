@@ -1,5 +1,6 @@
 // File generato con node gallery/update.mjs
 const inventory = [
+  "SVG/Acorn_Electron.svg",
   "SVG/Amstrad_CPC_464.svg",
   "SVG/Apple_IIe.svg",
   "SVG/Atari_800.svg",
@@ -18,6 +19,9 @@ const inventory = [
   "SVG/TRS-80_Model_I_Keypad.svg",
   "SVG/ZX80.svg",
   "SVG/ZX_Spectrum_48K.svg",
+  "SVG/More/Acorn_Electron_logo.svg",
+  "SVG/More/Acorn_Electron_pannello.svg",
+  "SVG/More/Acorn_Electron_tastiera.svg",
   "SVG/More/Amstrad_CPC_464_registratore.svg",
   "SVG/More/Amstrad_CPC_464_targhetta.svg",
   "SVG/More/Amstrad_CPC_464_tastiera.svg",
@@ -57,6 +61,7 @@ const inventory = [
   "SVG/More/ZX80_logo.svg",
   "SVG/More/ZX80_targhetta.svg",
   "SVG/More/ZX80_tastiera.svg",
+  "PNG/Acorn_Electron.png",
   "PNG/Amstrad_CPC_464.png",
   "PNG/Apple_IIe.png",
   "PNG/Atari_800.png",
@@ -77,6 +82,7 @@ const inventory = [
   "PNG/ZX_Spectrum_48K.png"
 ];
 const previewIds = [
+  "Acorn_Electron",
   "Amstrad_CPC_464",
   "Apple_IIe",
   "Atari_800",
