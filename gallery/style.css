@@ -307,5 +307,10 @@ dialog::backdrop { background:#151519b8 }
 #variants .badge-preview { display:block; width:76%; align-self:center; margin:0 auto 6%; filter:drop-shadow(0 2px 2px #19140d22) }
 #variants h2 { font-size:clamp(20px,6cqw,28px) }
 #variants .mono { font-size:clamp(10px,3cqw,12px) }
-@media (max-width:980px) { #variants { --columns:2 } }
-@media (max-width:670px) { #variants { --columns:1 } }
+@media (min-width:721px) {
+  #family .intro { flex-direction:row; align-items:flex-end; justify-content:space-between }
+  #family #preview-tools { flex:none; width:clamp(190px,20vw,260px) }
+}
+@container (max-width:290px) {
+  #variants h2 { font-size:clamp(16px,8cqw,20px) }
+}

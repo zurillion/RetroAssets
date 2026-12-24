@@ -14,7 +14,7 @@ Ricostruzioni vettoriali degli home computer visti dall’alto. Scegli un modell
 
 Alla prima visita la galleria mostra **Prima i più vecchi**. Puoi cercare un modello, combinare i filtri per marchio e anno di uscita e ordinare i risultati per nome o data in entrambe le direzioni. Scegli **Ordine di aggiunta** per seguire la sequenza con cui i modelli sono entrati nella raccolta. Il browser ricorda l’ordinamento scelto.
 
-Nella vista **Griglia** sposta il cursore verso **−** per vedere più anteprime per riga o verso **+** per ingrandirle. Puoi anche premere i due pulsanti. Il browser ricorda la scelta e adatta il numero di colonne allo spazio disponibile.
+Nella vista **Griglia** e nelle pagine delle varianti sposta il cursore verso **−** per vedere più anteprime per riga o verso **+** per ingrandirle. Puoi anche premere i due pulsanti. Il browser ricorda la scelta per entrambe le viste e adatta il numero di colonne allo spazio disponibile.
 
 [Commodore VIC-20](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20) riunisce cinque varianti in una scheda. Aprila per confrontare le targhette e scegli una variante per ingrandire il computer, la tastiera o il logo. Con **Galleria** torni ai risultati filtrati.
 

@@ -28,12 +28,16 @@ const previewSize = $('preview-size');
 let preferredColumns = Number(prefs.read('columns'));
 
 function resizePreviews() {
-  const max = Math.max(2, Math.min(6, Math.floor((grid.clientWidth + 12) / 190)));
-  const initial = matchMedia('(max-width:580px)').matches ? 1 : matchMedia('(max-width:980px)').matches ? 2 : 3;
+  const target = family ? $('variants') : grid;
+  const width = target.clientWidth;
+  const limit = family ? Math.min(6, family.variants.length) : 6;
+  const max = Math.min(limit, Math.max(2, Math.floor((width + 12) / 190)));
+  const small = matchMedia(family ? '(max-width:670px)' : '(max-width:580px)').matches;
+  const initial = small ? 1 : matchMedia('(max-width:980px)').matches ? 2 : 3;
   const columns = Math.min(max, preferredColumns > 0 && Number.isInteger(preferredColumns) ? preferredColumns : initial);
-  grid.style.setProperty('--columns', columns);
-  grid.classList.toggle('dense', columns >= 4 || (columns === 2 && grid.clientWidth < 560));
-  grid.classList.toggle('single', columns === 1);
+  target.style.setProperty('--columns', columns);
+  target.classList.toggle('dense', columns >= 4 || (columns === 2 && width < 560));
+  target.classList.toggle('single', columns === 1);
   // Verso destra le schede diventano più grandi, quindi le colonne diminuiscono.
   previewSize.max = max;
   previewSize.value = max + 1 - columns;
@@ -212,6 +216,13 @@ function setFamily(group) {
   $('collection').hidden = !!group;
   $('family').hidden = !group;
   document.title = familyTitle();
+  // Lo stesso controllo segue la griglia attiva, anche arrivando dalla vista elenco.
+  const tools = $('preview-tools');
+  if (group) $('family').querySelector('.intro').append(tools);
+  else $('collection').querySelector('.layout').before(tools);
+  tools.hidden = group ? group.variants.length < 2 : grid.classList.contains('list');
+  previewSize.setAttribute('aria-controls', group ? 'variants' : 'grid');
+  resizePreviews();
   if (group) {
     $('family-name').textContent = group.name;
     $('family-count').textContent = group.variants.length+' varianti';
@@ -219,7 +230,6 @@ function setFamily(group) {
     window.scrollTo(0,0);
     $('family-name').focus({preventScroll:true});
   } else {
-    resizePreviews();
     window.scrollTo(0,galleryY);
     old?.tile.focus({preventScroll:true});
   }
