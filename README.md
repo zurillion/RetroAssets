@@ -16,6 +16,8 @@ Alla prima visita la galleria mostra **Prima i più vecchi**. Puoi cercare un mo
 
 Nella vista **Griglia** sposta il cursore verso **−** per vedere più anteprime per riga o verso **+** per ingrandirle. Puoi anche premere i due pulsanti. Il browser ricorda la scelta e adatta il numero di colonne allo spazio disponibile.
 
+[Commodore VIC-20](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20) riunisce cinque varianti in una scheda. Aprila per confrontare le targhette e scegli una variante per ingrandire il computer, la tastiera o il logo. Con **Galleria** torni ai risultati filtrati.
+
 Nella scheda puoi usare la rotellina, il gesto con due dita o i tasti `+` e `−` per ingrandire e ridurre. Trascina l’immagine per spostarti. Premi `0` per tornare alla vista iniziale, `←` e `→` per scorrere i risultati nell’ordine scelto, `Esc` per chiudere. Ogni vista ha un link diretto, come quello del [registratore del CPC 464](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464/registratore).
 
 Per consultare la raccolta offline, scarica il repository, estrai i file e apri `index.html`.
@@ -32,6 +34,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Gennaio 1980 | [Sinclair ZX80](https://www.computinghistory.org.uk/det/5445/Sinclair-ZX80-Launched/) |
 | Luglio 1980 | [TRS-80 Color Computer 1](https://www.trs-80.org/color-computer-1.html) |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
+| Maggio 1981 | [Commodore VIC-20](https://www.computinghistory.org.uk/det/10388/VIC-20%20Released%20in%20Europe%20%26%20US) · uscita con il nome VIC-20 |
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
 | Aprile 1982 | [ZX Spectrum 48K](https://www.computinghistory.org.uk/det/43781/Sinclair-ZX) |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |

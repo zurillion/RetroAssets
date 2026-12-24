@@ -20,8 +20,23 @@ const models = [
   ['Philips_VG-8020', 'Philips', 'VG-8020', '#acd7d2', '', '', 'MSX MSX1 VG8020 Philips MSX VG 8020'],
   ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC'],
   ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81'],
-  ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY']
+  ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY'],
+  ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno']
 ];
+
+// Ordine delle anteprime e variante da mostrare nella galleria principale.
+const groups = {
+  'Commodore_VIC-20': {
+    cover: 'Strisce',
+    variants: [
+      ['VC_Strisce', 'VC 20 a strisce', '#b9cfe6'],
+      ['Strisce', 'VIC20 a strisce', '#acd7d2'],
+      ['VC_Color', 'VC 20 multicolore', '#edb9ad'],
+      ['VIC_Color', 'VIC 20 multicolore', '#cfc6e5'],
+      ['Computer', 'VIC 20 COMPUTER', '#f2d297']
+    ]
+  }
+};
 
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
@@ -43,7 +58,8 @@ const releases = {
   'Philips_VG-8020': '1984-10',
   Acorn_Electron: '1983-08',
   ZX81: '1981-03',
-  Commodore_MAX_Machine: '1982-11'
+  Commodore_MAX_Machine: '1982-11',
+  'Commodore_VIC-20': '1981-05'
 };
 
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
@@ -73,7 +89,15 @@ function catalogue(paths) {
   const parts = paths.filter(path => /^SVG\/More\/[^/]+\.svg$/i.test(path)).map(path => path.slice(9, -4));
   const order = Object.keys(partLabels);
   const known = new Map(models.map(row => [row[0], row]));
-  const keys = [...known.keys()].filter(id => bases.includes(id)).concat(bases.filter(id => !known.has(id)).sort());
+  const members = new Set();
+  const available = new Map();
+  for (const [id, group] of Object.entries(groups)) {
+    const present = group.variants.filter(([suffix]) => bases.includes(id+'_'+suffix));
+    if (present.length) available.set(id, present);
+    for (const [suffix] of present) members.add(id+'_'+suffix);
+  }
+  const keys = [...known.keys()].filter(id => bases.includes(id) || available.has(id))
+    .concat(bases.filter(id => !known.has(id) && !members.has(id)).sort());
   return keys.map((id, i) => {
     const [_, brand, name, hue, variation = '', base = '', aliases = ''] = known.get(id) ||
       [id, id.split('_')[0], id.replaceAll('_',' '), models[i % 6][3]];
@@ -82,6 +106,23 @@ function catalogue(paths) {
     const month = release ? releaseFormat.format(new Date(release+'-01T00:00:00Z')) : '';
     const dateLabel = root === 'DK_Tronics' ? 'entro '+month : month;
     const prefix = root + '_';
+    if (available.has(id)) {
+      const variants = available.get(id).map(([suffix, variation, hue], j) => {
+        const key = prefix + suffix;
+        const views = [{label:'Vista completa', path:'SVG/'+key+'.svg', key:''}];
+        for (const part of order) {
+          const file = [key+'_'+part, prefix+part].find(f=>parts.includes(f));
+          if (file) views.push({label:partLabels[part], path:'SVG/More/'+file+'.svg', key:part});
+        }
+        const png = 'PNG/'+key+'.png';
+        return {id:key, group:id, brand, name, hue, variation, number:j+1,
+          release, dateLabel, year:release.slice(0,4), views, png:paths.includes(png) ? png : null};
+      });
+      const cover = variants.find(v=>v.id === prefix+groups[id].cover) || variants[0];
+      return {id, brand, name, hue, variation, number:i+1, release, dateLabel,
+        year:release.slice(0,4), variants, cover, views:cover.views,
+        aliases:[aliases, ...variants.map(v=>v.variation)].join(' ')};
+    }
     const details = parts.filter(f => f.startsWith(prefix)).map(f => f.slice(prefix.length))
       .filter(s => {
         if (root === 'TRS-80_Model_I' && ['tastierino','targhetta','targhetta_orizzontale'].includes(s))

@@ -7,10 +7,10 @@
   <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css?v=b9f680dd0dba">
-  <script defer src="gallery/inventory.js?v=c7cc36e56dc4"></script>
-  <script defer src="gallery/models.js?v=c6be9f13f0eb"></script>
-  <script defer src="gallery/app.js?v=c2be3257505a"></script>
+  <link rel="stylesheet" href="gallery/style.css?v=5cdc3b39c867">
+  <script defer src="gallery/inventory.js?v=250610a8ce2f"></script>
+  <script defer src="gallery/models.js?v=299027db7939"></script>
+  <script defer src="gallery/app.js?v=f19708e6375e"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -46,6 +46,7 @@
   </header>
 
   <main class="wrap">
+    <section id="collection">
     <div class="intro">
       <div>
         <p class="eyebrow"><span class="led"></span>Galleria<span aria-hidden="true">/</span><span id="count" aria-live="polite"></span></p>
@@ -88,6 +89,19 @@
     </div>
     <div id="grid" class="grid" aria-label="Modelli"></div>
     <div id="empty" hidden><h2>Nessun modello trovato</h2><button class="pill" id="reset">Mostra tutti</button></div>
+    </section>
+    <section id="family" hidden aria-labelledby="family-name">
+      <div class="intro">
+        <div>
+          <p class="eyebrow">
+            <a href="./" id="back-gallery"><svg aria-hidden="true"><use href="#i-prev"/></svg>Galleria</a>
+            <span aria-hidden="true">/</span><span id="family-count"></span>
+          </p>
+          <h1 id="family-name" tabindex="-1"></h1>
+        </div>
+      </div>
+      <div class="grid" id="variants" aria-label="Varianti"></div>
+    </section>
     <noscript>Per esplorare la galleria attiva JavaScript, oppure <a href="https://github.com/zurillion/RetroAssets/tree/main/SVG">sfoglia gli SVG su GitHub</a>.</noscript>
   </main>
 
@@ -139,6 +153,7 @@
     <h2 id="info-title">Il progetto</h2>
     <p>RetroAssets raccoglie ricostruzioni vettoriali degli home computer che hanno portato l’informatica nelle case. Ogni macchina è vista dall’alto, con i suoi tasti, le sue scritte e i suoi colori.</p>
     <p>Apri un modello e fai clic sull’immagine per ingrandirla. Puoi usare la rotellina, i pulsanti <b>−</b> e <b>+</b> o due dita. Trascina per spostarti. Usa le frecce per cambiare modello e <kbd>Esc</kbd> per tornare alla galleria.</p>
+    <p>Le schede con più varianti aprono una pagina di confronto. Scegli una versione per ingrandirla e usa le frecce per passare alle altre.</p>
     <p>Per le macchine con componenti separati, il menu <b>Vista completa</b> permette di guardare da vicino anche tastiere, targhette e altri particolari.</p>
     <p>Le date indicano il debutto commerciale del modello nel mercato di origine. Le varianti riportano la data del modello base. La tastiera DK’Tronics era già pubblicizzata nel febbraio 1983 su <i>Sinclair User</i>. Il mese esatto di uscita è incerto.</p>
     <a class="pill" href="https://github.com/zurillion/RetroAssets" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>RetroAssets su GitHub<svg class="out"><use href="#i-external"/></svg></a>
