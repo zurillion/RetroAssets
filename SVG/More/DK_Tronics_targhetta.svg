@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="948" height="228" viewBox="98 73 474 114" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">DK'Tronics per Sinclair ZX Spectrum | Targhetta</title>
+<desc id="descrizione">Targhetta con marchio DK'Tronics.</desc>
+<defs>
+<linearGradient id="piastrina" x1="6%" y1="2%" x2="94%" y2="98%"><stop offset="0%" stop-color="#161619"/><stop offset="38%" stop-color="#17171b"/><stop offset="100%" stop-color="#131318"/></linearGradient>
+<linearGradient id="filetto-logo" x2="0%" y2="100%"><stop offset="0%" stop-color="#101115"/><stop offset="66%" stop-color="#1b1b20"/><stop offset="100%" stop-color="#49494c"/></linearGradient>
+</defs>
+<g id="targhetta" transform="translate(102 77)">
+<rect x="-1" y="-1" width="468" height="108" rx="5" fill="url(#filetto-logo)" stroke="#17171a" stroke-width="1" />
+<rect x="1" y="1" width="464" height="103" rx="4.6" fill="url(#piastrina)" stroke="#08090d" stroke-width="1.45" />
+<rect x="3.2" y="3.2" width="459.5" height="98.8" rx="3.3" fill="none" stroke="#353539" stroke-width="0.92" />
+<g id="marchio-dk-tronics" transform="translate(5.5 2.4) scale(.408 .415)">
+<path d="M57 202H991V214H57Z M57 56H131V69H57Z M229 56H271V69H229Z M389 56H724L733 69H389Z M825 56H991V69H817Z" fill="#eeeeea"/>
+<path d="M139 56H219V106L249 84H289L261 115C278 132 289 158 298 193H252Q241 151 219 137V193H126C83 193 57 173 57 139C57 105 85 84 127 84H139ZM139 112H131C114 112 100 122 100 139S114 165 131 165H139Z" fill="#eeeeea" fill-rule="evenodd"/>
+<path d="M277 84C285 78 290 72 292 65C282 61 277 53 277 45C277 32 287 22 300 22S323 31 323 45C323 61 305 78 293 84Z" fill="#eeeeea"/>
+<path d="M326 56H370V84H383V112H370V193H326V112H314V84H326Z" fill="#eeeeea"/>
+<path d="M388 84H432V193H388Z M437 84H443C475 84 487 104 489 138H449C449 123 446 116 437 115Z" fill="#eeeeea"/>
+<path d="M488 139C488 105 516 82 555 82C595 82 622 106 622 139C622 172 595 195 555 195C516 195 488 172 488 139ZM532 139C532 154 540 166 555 166S578 154 578 139S570 111 555 111S532 124 532 139Z" fill="#eeeeea" fill-rule="evenodd"/>
+<path d="M625 84H669V193H625Z M675 84C733 84 744 112 744 150Q744 172 737 193H693C697 181 700 164 700 148C700 126 693 114 675 114Z" fill="#eeeeea"/>
+<path d="M751 84H795V193H751Z M750 56H796C795 69 786 78 773 78C761 78 751 69 750 56Z" fill="#eeeeea"/>
+<path d="M889 84V114H872C853 114 841 125 841 139S853 163 872 163H889V193H864C823 193 798 170 798 139S823 84 864 84Z" fill="#eeeeea"/>
+<path d="M990 84V114H945C938 114 938 119 944 122L970 136C984 144 991 152 991 164C991 182 976 193 951 193H895V163H939C946 163 947 158 940 155L917 143C902 135 895 128 895 114C895 94 912 84 936 84Z" fill="#eeeeea"/>
+<ellipse cx="1044" cy="79" rx="16.3" ry="16.3" fill="none" stroke="#eeeeea" stroke-width="3.7" />
+<path d="M230 289H402C467 289 495 263 495 203V173C494 154 494 136 494 125C494 56 498 35 516 0H677V27C654 40 645 55 645 87C641 302 637 312 544 352C626 384 667 443 667 532C667 590 647 643 612 679C579 713 533 729 471 729H80V0H230ZM230 414V604H411C454 604 471 600 490 585C508 570 517 545 517 511C517 476 508 448 490 433C473 419 454 414 411 414Z" fill="#eeeeea" transform="matrix(0.0241206 0 0 -0.0251029 1035.87 88.15)"/>
+</g>
+</g>
+</svg>
