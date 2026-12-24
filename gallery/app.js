@@ -23,8 +23,39 @@ let items = catalogue(inventory), selection = [], current, detail, session = [];
 let previousTile = null;
 const pageTitle = document.title;
 
+const previewSize = $('preview-size');
+let preferredColumns = Number(prefs.read('columns'));
+
+function resizePreviews() {
+  const max = Math.max(2, Math.min(6, Math.floor((grid.clientWidth + 12) / 190)));
+  const initial = matchMedia('(max-width:580px)').matches ? 1 : matchMedia('(max-width:980px)').matches ? 2 : 3;
+  const columns = Math.min(max, preferredColumns > 0 && Number.isInteger(preferredColumns) ? preferredColumns : initial);
+  grid.style.setProperty('--columns', columns);
+  grid.classList.toggle('dense', columns >= 4 || (columns === 2 && grid.clientWidth < 560));
+  grid.classList.toggle('single', columns === 1);
+  // Verso destra le schede diventano più grandi, quindi le colonne diminuiscono.
+  previewSize.max = max;
+  previewSize.value = max + 1 - columns;
+  const label = columns === 1 ? '1 anteprima per riga' : columns + ' anteprime per riga';
+  previewSize.setAttribute('aria-valuetext', label);
+  previewSize.title = 'Dimensione delle anteprime · ' + label;
+  $('smaller').disabled = columns === max;
+  $('larger').disabled = columns === 1;
+}
+
+previewSize.oninput = () => {
+  preferredColumns = Number(previewSize.max) + 1 - previewSize.valueAsNumber;
+  resizePreviews();
+  prefs.write('columns', preferredColumns);
+};
+$('smaller').onclick = () => { previewSize.stepDown(); previewSize.oninput(); };
+$('larger').onclick = () => { previewSize.stepUp(); previewSize.oninput(); };
+window.addEventListener('resize',resizePreviews);
+
 function layout(list) {
   grid.classList.toggle('list',list);
+  $('preview-tools').hidden = list;
+  if (!list) resizePreviews();
   $('as-grid').setAttribute('aria-pressed',String(!list));
   $('as-list').setAttribute('aria-pressed',String(list));
   prefs.write('view',list ? 'list' : 'grid');

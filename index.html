@@ -7,10 +7,10 @@
   <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css?v=026de4a9438b">
+  <link rel="stylesheet" href="gallery/style.css?v=b9f680dd0dba">
   <script defer src="gallery/inventory.js?v=ddf3a40989e7"></script>
   <script defer src="gallery/models.js?v=43ee29d6a549"></script>
-  <script defer src="gallery/app.js?v=2d72d1ba4174"></script>
+  <script defer src="gallery/app.js?v=325b5493126b"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -74,6 +74,11 @@
             </optgroup>
           </select>
           <svg aria-hidden="true"><use href="#i-down"/></svg>
+        </div>
+        <div id="preview-tools" role="group" aria-label="Anteprime">
+          <button type="button" class="icon" id="smaller" aria-label="Riduci le anteprime" title="Riduci le anteprime"><svg aria-hidden="true"><use href="#i-minus"/></svg></button>
+          <input type="range" id="preview-size" min="1" max="6" step="1" value="4" aria-label="Dimensione delle anteprime" aria-controls="grid">
+          <button type="button" class="icon" id="larger" aria-label="Ingrandisci le anteprime" title="Ingrandisci le anteprime"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
         </div>
         <div class="layout" role="group" aria-label="Visualizzazione">
           <button id="as-grid" aria-label="Griglia" title="Griglia" aria-pressed="true" class="icon"><svg><use href="#i-grid"/></svg></button>
