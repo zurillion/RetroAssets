@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Atari | Fuji</title>
+<desc id="descrizione">Simbolo Atari visto frontalmente a proporzioni piene.</desc>
+<defs>
+
+</defs>
+<g id="marchio-atari">
+<g transform="translate(10 10) scale(9.8 9.8)">
+<path d="M34 0H44C44 34 43.1 53.2 33.65 71.9C26.45 85.97 14.56 96 0 100V82.5C9.15 79 15.92 73.47 21.48 65.34C30.99 51.47 33.85 32.93 34 0ZM45.5 0H54.5L56.4 100H43.6ZM66 0H56C56 34 56.9 53.2 66.35 71.9C73.55 85.97 85.44 96 100 100V82.5C90.85 79 84.08 73.47 78.52 65.34C69.01 51.47 66.15 32.93 66 0Z" fill="#302c25"/>
+</g>
+</g>
+</svg>

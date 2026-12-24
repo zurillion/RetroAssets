@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1800" height="256" viewBox="397 959 900 128" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Atari 800 | Targhetta</title>
+<desc id="descrizione">Targhetta dello sportello con il simbolo Atari e la sigla del computer.</desc>
+<defs>
+<linearGradient id="telaioMarchio" x2="0%" y2="100%"><stop offset="0%" stop-color="#8e8063"/><stop offset="10%" stop-color="#9c8b6c"/><stop offset="61%" stop-color="#c6b99f"/><stop offset="95%" stop-color="#f0e2c6"/><stop offset="100%" stop-color="#e3d7bd"/></linearGradient>
+<linearGradient id="alluminio" x1="0%" y1="0%" x2="88%" y2="100%"><stop offset="0%" stop-color="#bfb9a6"/><stop offset="23%" stop-color="#cfc9b5"/><stop offset="47%" stop-color="#c8c2ae"/><stop offset="82%" stop-color="#c1bba8"/><stop offset="100%" stop-color="#bdb7a5"/></linearGradient>
+<linearGradient id="fondoFuji" x1="5%" y1="0%" x2="100%" y2="90%"><stop offset="0%" stop-color="#49443d"/><stop offset="58%" stop-color="#3f3a34"/><stop offset="100%" stop-color="#49433a"/></linearGradient>
+<linearGradient id="stampa" x2="100%" y2="0%"><stop offset="0%" stop-color="#322e27"/><stop offset="56%" stop-color="#39352d"/><stop offset="100%" stop-color="#312e28"/></linearGradient>
+</defs>
+<g id="targhetta">
+<rect x="405.6" y="973.3" width="129.8" height="96.6" rx="9.8" fill="url(#telaioMarchio)" stroke="#87785e" stroke-width="1.3" opacity="0.87"/>
+<rect x="408.25" y="976.4" width="124.5" height="91" rx="7.8" fill="#87785b" />
+<rect x="409" y="978" width="123" height="89" rx="6.8" fill="url(#fondoFuji)" />
+<path d="M415.8 978.5L525.2 978.5" fill="none" stroke="#e1dcc8" stroke-width="1.25" opacity="0.36"/>
+<path d="M415.8 1066.25L525.2 1066.25" fill="none" stroke="#29271f" stroke-width="1" opacity="0.34"/>
+<g transform="translate(419.4 992.05) scale(1.022 0.609)">
+<path d="M34 0H44C44 34 43.1 53.2 33.65 71.9C26.45 85.97 14.56 96 0 100V82.5C9.15 79 15.92 73.47 21.48 65.34C30.99 51.47 33.85 32.93 34 0ZM45.5 0H54.5L56.4 100H43.6ZM66 0H56C56 34 56.9 53.2 66.35 71.9C73.55 85.97 85.44 96 100 100V82.5C90.85 79 84.08 73.47 78.52 65.34C69.01 51.47 66.15 32.93 66 0Z" fill="#f7f5e9"/>
+</g>
+<rect x="552.6" y="967.3" width="734.8" height="109.6" rx="10" fill="url(#telaioMarchio)" stroke="#87785e" stroke-width="1.3" opacity="0.87"/>
+<rect x="555.25" y="970.4" width="729.5" height="104" rx="8" fill="#87785b" />
+<rect x="556" y="972" width="728" height="102" rx="7" fill="url(#alluminio)" />
+<path d="M563 972.5L1277 972.5" fill="none" stroke="#e1dcc8" stroke-width="1.25" opacity="0.36"/>
+<path d="M563 1073.25L1277 1073.25" fill="none" stroke="#29271f" stroke-width="1" opacity="0.34"/>
+<g id="logotipo" transform="translate(594 991.7) scale(1.069 .771)" fill-rule="evenodd">
+<title>ATARI 800</title>
+<path d="M0 80L18 8C20.8 -3 34.1 -3 36.9 8L55.1 80H42.3L38.05 61.3H16.8L12.5 80ZM19.7 49.2H35.1L27.4 17.1Z" fill="url(#stampa)"/>
+<path d="M42 .45H86V12.85H70.15V80H57.85V12.85H42Z" fill="url(#stampa)"/>
+<path d="M0 80L18 8C20.8 -3 34.1 -3 36.9 8L55.1 80H42.3L38.05 61.3H16.8L12.5 80ZM19.7 49.2H35.1L27.4 17.1Z" fill="url(#stampa)" transform="translate(76.5 0)"/>
+<path d="M131.3 80V11.65C131.3 4.12 135.55 .46 142.45 .46H148.8C165.55 .46 173.24 11.6 173.24 25.65C173.24 36.41 168.92 43.12 161.3 48.14Q159.23 49.5 160.65 52.51L176.11 80H162.15L147.96 54.83C144.45 48.47 147.23 42.24 151.79 39.64C158.03 36.07 160.95 32.97 160.95 25.75C160.95 16.77 155.72 12.6 148.81 12.6H143.57V80ZM177.25 .45H189.58V80H177.25Z" fill="url(#stampa)"/>
+<g id="numero-800" transform="translate(5 0)" stroke-linejoin="round">
+<path d="M224 .4A18.15 18.15 0 0 1 239.42 28.12A29.05 29.05 0 1 1 208.58 28.12A18.15 18.15 0 0 1 224 .4Z" fill="none" stroke="#73523e" stroke-width="3.15" transform="translate(21 0) scale(.905 1)"/>
+<ellipse cx="223.72" cy="18.55" rx="5.08" ry="5.7" fill="none" stroke="#73523e" stroke-width="3.05" />
+<ellipse cx="223.72" cy="52.7" rx="11.8" ry="12.85" fill="none" stroke="#73523e" stroke-width="3.1" />
+<ellipse cx="293.4" cy="40" rx="39.99" ry="40" fill="none" stroke="#73523e" stroke-width="3.22" />
+<ellipse cx="293.4" cy="40" rx="26" ry="26.12" fill="none" stroke="#73523e" stroke-width="3.22" />
+<ellipse cx="376.5" cy="40" rx="39.99" ry="40" fill="none" stroke="#73523e" stroke-width="3.22" />
+<ellipse cx="376.5" cy="40" rx="26" ry="26.12" fill="none" stroke="#73523e" stroke-width="3.22" />
+</g>
+</g>
+</g>
+</svg>
