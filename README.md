@@ -12,7 +12,7 @@ Ricostruzioni vettoriali degli home computer visti dall’alto. Scegli un modell
 
 ## Consultazione
 
-Cerca un modello e filtra per marchio o anno di uscita. Puoi combinare i filtri e ordinare i risultati per nome o data in entrambe le direzioni. Il browser ricorda l’ordinamento scelto. Seleziona **Ordine originale** per tornare alla sequenza della raccolta.
+Alla prima visita la galleria mostra **Prima i più vecchi**. Puoi cercare un modello, combinare i filtri per marchio e anno di uscita e ordinare i risultati per nome o data in entrambe le direzioni. Scegli **Ordine di aggiunta** per seguire la sequenza con cui i modelli sono entrati nella raccolta. Il browser ricorda l’ordinamento scelto.
 
 Nella scheda puoi usare la rotellina, il gesto con due dita o i tasti `+` e `−` per ingrandire e ridurre. Trascina l’immagine per spostarti. Premi `0` per tornare alla vista iniziale, `←` e `→` per scorrere i risultati nell’ordine scelto, `Esc` per chiudere. Ogni vista ha un link diretto, come quello del [registratore del CPC 464](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464/registratore).
 
