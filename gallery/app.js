@@ -1,0 +1,329 @@
+'use strict';
+
+const $ = id => document.getElementById(id);
+const grid = $('grid'), query = $('query'), brand = $('brand');
+const viewer = $('viewer'), info = $('info'), stage = $('stage'), image = $('image');
+const repo = 'zurillion/RetroAssets';
+const rawBase = 'https://raw.githubusercontent.com/' + repo + '/main/';
+const assetURL = path => (inventory.includes(path) ? './' : rawBase) + path.split('/').map(encodeURIComponent).join('/');
+const serial = n => String(n).padStart(2, '0');
+const normalize = str => str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g, '');
+const titleOf = item => [item.name, item.variation].filter(Boolean).join(' · ');
+const prefs = {
+  read(key) { try { return localStorage.getItem('retro.'+key); } catch { return ''; } },
+  write(key, value) { try { localStorage.setItem('retro.'+key, value); } catch {} }
+};
+let items = catalogue(inventory), selection = [], current, detail, session = [];
+let previousTile = null;
+const pageTitle = document.title;
+
+function layout(list) {
+  grid.classList.toggle('list',list);
+  $('as-grid').setAttribute('aria-pressed',String(!list));
+  $('as-list').setAttribute('aria-pressed',String(list));
+  prefs.write('view',list ? 'list' : 'grid');
+}
+
+function theme(dark) {
+  document.documentElement.classList.toggle('night',dark);
+  $('theme').querySelector('use').setAttribute('href',dark ? '#i-sun' : '#i-moon');
+  $('theme').title = dark ? 'Tema chiaro' : 'Tema scuro';
+  $('theme').setAttribute('aria-label',$('theme').title);
+  document.querySelector('[name="theme-color"]').content = dark ? '#18191c' : '#f9f8f4';
+  prefs.write('theme',dark ? 'night' : 'day');
+}
+
+function filter() {
+  const words = query.value.trim().split(/\s+/).map(normalize);
+  selection = items.filter(item => {
+    const matches = (!brand.value || item.brand === brand.value) && words.every(s => item.index.includes(s));
+    item.tile.hidden = !matches;
+    return matches;
+  });
+  const n = selection.length;
+  $('count').textContent = n + (n === 1 ? ' modello' : ' modelli');
+  $('empty').hidden = n !== 0;
+  $('clear').hidden = !query.value;
+}
+
+function render() {
+  const chosen = brand.value;
+  brand.options.length = 1;
+  const makes = [...new Set(items.map(item=>item.brand))].sort((a,b)=>a.localeCompare(b,'it'));
+  for (const name of makes) brand.add(new Option(name,name));
+  if (makes.includes(chosen)) brand.value = chosen;
+  const fragment = document.createDocumentFragment();
+  for (const item of items) {
+    const tile = $('tile').content.firstElementChild.cloneNode(true);
+    item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,...item.views.map(v=>v.label)].join(' '));
+    item.tile = tile;
+    tile.setAttribute('href',hashFor(item,item.views[0]));
+    tile.setAttribute('aria-label','Ingrandisci ' + titleOf(item));
+    tile.setAttribute('aria-haspopup','dialog');
+    tile.style.setProperty('--hue',item.hue);
+    const img = tile.querySelector('img');
+    img.addEventListener('load',()=>{
+      const aspect = img.naturalWidth/img.naturalHeight;
+      tile.dataset.shape = aspect > 2.45 ? 'panorama' : aspect < 1.33 ? 'alto' : 'normale';
+    });
+    img.addEventListener('error',()=>{ if (item.png) img.src = assetURL(item.png); },{once:true});
+    if (item.number<=3) img.loading = 'eager';
+    img.src = assetURL(item.views[0].path);
+    tile.querySelector('.serial').textContent = serial(item.number);
+    tile.querySelector('.producer').textContent = item.brand;
+    tile.querySelector('h2').textContent = item.name;
+    if (item.variation) {
+      const sub = document.createElement('span');
+      sub.className = 'variant';
+      sub.textContent = item.variation;
+      tile.querySelector('h2').append(sub);
+    }
+    tile.addEventListener('click',e=>{
+      if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+      e.preventDefault();
+      previousTile = tile;
+      session = selection;
+      history.pushState({gallery:true},'',tile.hash);
+      show(item);
+    });
+    fragment.append(tile);
+  }
+  grid.replaceChildren(fragment);
+  filter();
+}
+
+$('as-grid').onclick = () => layout(false);
+$('as-list').onclick = () => layout(true);
+$('theme').onclick = () => theme(!document.documentElement.classList.contains('night'));
+$('about').onclick = () => info.showModal();
+$('info-close').onclick = () => info.close();
+info.addEventListener('click',e=>{
+  if (e.target!==info) return;
+  const r = info.getBoundingClientRect();
+  if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) info.close();
+});
+query.oninput = brand.onchange = filter;
+$('clear').onclick = () => { query.value = ''; filter(); query.focus(); };
+$('reset').onclick = () => { query.value = brand.value = ''; filter(); query.focus(); };
+
+// Ogni vista ha un indirizzo stabile. Avanti e indietro chiudono o riaprono la scheda.
+function hashFor(item, part) {
+  return '#' + encodeURIComponent(item.id) + (part.key ? '/' + encodeURIComponent(part.key) : '');
+}
+
+function show(item, part = item.views[0]) {
+  current = item;
+  detail = part;
+  const pos = session.indexOf(item);
+  $('maker').textContent = item.brand;
+  $('model').textContent = titleOf(item);
+  $('pos').textContent = serial(pos+1) + ' / ' + serial(session.length);
+  $('prev').disabled = $('next').disabled = session.length < 2;
+  const select = $('parts');
+  select.replaceChildren(...item.views.map(v=>new Option(v.label,v.key)));
+  select.value = part.key;
+  select.parentElement.hidden = item.views.length === 1;
+  viewer.style.setProperty('--hue',item.hue);
+  document.title = [titleOf(item),part.key && part.label,'RetroAssets'].filter(Boolean).join(' · ');
+  for (const [id,path] of [['svg-file',part.path],['png-file',!part.key && item.png]]) {
+    const link = $(id);
+    link.hidden = !path;
+    if (path) {
+      link.href = assetURL(path);
+      link.download = path.split('/').pop();
+      link.title = 'Scarica ' + link.download;
+    } else link.removeAttribute('href');
+  }
+  pointers.clear();
+  stage.classList.remove('moving','ready','zoomed');
+  $('error').hidden = true;
+  $('raw-link').href = 'https://github.com/'+repo+'/blob/main/'+part.path.split('/').map(encodeURIComponent).join('/');
+  if (!viewer.open) viewer.showModal();
+  fit();
+  image.alt = titleOf(item) + (part.key ? ', ' + part.label : '');
+  const source = assetURL(part.path);
+  image.onload = () => { if (viewer.open) { stage.classList.add('ready'); fit(); } };
+  image.onerror = () => { $('error').hidden = false; };
+  image.src = source;
+  if (image.complete && image.naturalWidth) image.onload();
+}
+
+function replace(item,part=item.views[0]) {
+  history.replaceState(history.state,'',hashFor(item,part));
+  show(item,part);
+}
+
+function cycle(delta) {
+  if (session.length > 1) replace(session[(session.indexOf(current)+delta+session.length)%session.length]);
+}
+
+function closeViewer() {
+  if (!viewer.open) return;
+  viewer.close();
+  document.title = pageTitle;
+  pointers.clear();
+  previousTile?.focus({preventScroll:true});
+  previousTile = null;
+}
+
+function exit() {
+  if (history.state?.gallery) history.back();
+  else {
+    history.replaceState(null,'',location.pathname+location.search);
+    closeViewer();
+  }
+}
+
+function openHash() {
+  let id, key;
+  try { [id,key] = location.hash.slice(1).split('/').map(decodeURIComponent); }
+  catch { return closeViewer(); }
+  const item = items.find(it=>it.id === id);
+  if (!item) return closeViewer();
+  if (info.open) info.close();
+  session = selection.includes(item) ? selection : items;
+  show(item,item.views.find(p=>p.key===key));
+}
+
+$('prev').onclick = () => cycle(-1);
+$('next').onclick = () => cycle(1);
+$('close').onclick = exit;
+viewer.addEventListener('cancel',e=>{ e.preventDefault(); exit(); });
+$('parts').onchange = e=>replace(current,current.views.find(p=>p.key===e.target.value));
+window.addEventListener('hashchange',openHash);
+
+// Lo zoom cambia le dimensioni effettive dell'SVG, mantenendo i tracciati nitidi.
+let zoom = 1, cx = 0, cy = 0, w = 0, h = 0, baseW = 0, baseH = 0;
+const clamp = (n,low,high) => Math.max(low,Math.min(n,high));
+function draw() {
+  const rw = baseW*zoom, rh = baseH*zoom;
+  const limitX = Math.max(0,(rw-w)/2), limitY = Math.max(0,(rh-h)/2);
+  cx = clamp(cx,-limitX,limitX);
+  cy = clamp(cy,-limitY,limitY);
+  image.style.width = rw+'px';
+  image.style.height = rh+'px';
+  image.style.left = (w-rw)/2 + cx + 'px';
+  image.style.top = (h-rh)/2 + cy + 'px';
+  stage.classList.toggle('zoomed',zoom>1);
+  $('scale').textContent = Math.round(100*zoom)+'%';
+  $('smaller').disabled = $('fit').disabled = zoom<=1;
+  $('bigger').disabled = zoom>=8;
+}
+function fit() {
+  if (!viewer.open) return;
+  w = stage.clientWidth;
+  h = stage.clientHeight;
+  const ratio = image.naturalWidth / image.naturalHeight || 1;
+  baseW = Math.min(w * (w<700 ? .95 : .87), h*.9*ratio);
+  baseH = baseW/ratio;
+  zoom = 1;
+  cx = cy = 0;
+  draw();
+}
+function magnify(z, x=0, y=0, dx=0, dy=0) {
+  const nextZoom = clamp(z,1,8);
+  cx = x - (x-cx)*nextZoom/zoom + dx;
+  cy = y - (y-cy)*nextZoom/zoom + dy;
+  zoom = nextZoom;
+  draw();
+}
+$('bigger').onclick = () => magnify(zoom*1.5);
+$('smaller').onclick = () => magnify(zoom/1.5);
+$('fit').onclick = fit;
+new ResizeObserver(fit).observe(stage);
+
+const pointers = new Map();
+let origin, moved;
+function point(e) {
+  const r = stage.getBoundingClientRect();
+  return {x:e.clientX-r.left-w/2,y:e.clientY-r.top-h/2};
+}
+function pair() {
+  const [a,b] = pointers.values();
+  return {x:(a.x+b.x)/2,y:(a.y+b.y)/2,d:Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))};
+}
+stage.addEventListener('wheel',e=>{
+  if (!stage.classList.contains('ready')) return;
+  e.preventDefault();
+  const p = point(e);
+  const delta = e.deltaY * (e.deltaMode===1 ? 18 : e.deltaMode===2 ? h : 1);
+  magnify(zoom*Math.exp(-clamp(delta,-200,200)*(e.ctrlKey ? .012 : .0028)),p.x,p.y);
+},{passive:false});
+stage.onpointerdown = e=>{
+  if (e.button!==0 || !stage.classList.contains('ready') || pointers.size>1) return;
+  if (!pointers.size) { origin = point(e); moved = false; }
+  else moved = true;
+  pointers.set(e.pointerId,point(e));
+  stage.setPointerCapture(e.pointerId);
+};
+stage.onpointermove = e=>{
+  if (!pointers.has(e.pointerId)) return;
+  const p = point(e), old = pointers.get(e.pointerId);
+  if (pointers.size===2) {
+    const before = pair();
+    pointers.set(e.pointerId,p);
+    const after = pair();
+    magnify(zoom * after.d/before.d,before.x,before.y,after.x-before.x,after.y-before.y);
+  } else {
+    if (!moved && Math.hypot(p.x-origin.x,p.y-origin.y)<5) return;
+    moved = true;
+    pointers.set(e.pointerId,p);
+    if (zoom>1) {
+      stage.classList.add('moving');
+      cx += p.x-old.x; cy += p.y-old.y;
+      draw();
+    }
+  }
+};
+stage.onpointerup = e=>{
+  if (!pointers.delete(e.pointerId)) return;
+  if (!moved) zoom===1 ? magnify(2.5,origin.x,origin.y) : fit();
+  stage.classList.remove('moving');
+};
+stage.onpointercancel = stage.onlostpointercapture = e=>{
+  pointers.delete(e.pointerId);
+  stage.classList.remove('moving');
+};
+
+document.addEventListener('keydown',e=>{
+  if (e.altKey || e.ctrlKey || e.metaKey || info.open) return;
+  if (viewer.open) {
+    if (e.target.tagName==='SELECT') return;
+    const run = {ArrowLeft:()=>cycle(-1),ArrowRight:()=>cycle(1),'+':()=>magnify(zoom*1.5),'=':()=>magnify(zoom*1.5),'-':()=>magnify(zoom/1.5),'0':fit}[e.key];
+    if (run) { e.preventDefault(); run(); }
+  } else if (e.key==='/' && !['INPUT','SELECT'].includes(e.target.tagName)) {
+    e.preventDefault();
+    query.focus();
+  }
+});
+
+theme(prefs.read('theme')==='night');
+layout(prefs.read('view')==='list');
+render();
+openHash();
+
+// Il primo disegno è sempre locale. Su Pages rileva anche i nuovi file su
+// main, senza dipendere dalla disponibilità dell'API per aprire il catalogo.
+async function discover() {
+  if (location.hostname !== 'zurillion.github.io') return;
+  try {
+    const response = await fetch('https://api.github.com/repos/'+repo+'/git/trees/main?recursive=1', {
+      signal:AbortSignal.timeout(7500), credentials:'omit'
+    });
+    if (!response.ok) return;
+    const tree = await response.json();
+    if (tree.truncated || !Array.isArray(tree.tree)) return;
+    const files = tree.tree.filter(e=>e.type==='blob' && /^(SVG\/(More\/)?[^/]+\.svg|PNG\/[^/]+\.png)$/.test(e.path)).map(e=>e.path);
+    if (!files.length || (files.length === inventory.length && files.every(path=>inventory.includes(path)))) return;
+    const update = () => {
+      const activeId = items.find(it=>it.tile===document.activeElement)?.id;
+      items = catalogue(files);
+      render();
+      if (activeId) items.find(it=>it.id===activeId)?.tile.focus({preventScroll:true});
+      if (location.hash) openHash();
+    };
+    if (viewer.open) viewer.addEventListener('close',update,{once:true});
+    else update();
+  } catch { /* Il catalogo distribuito con il sito rimane disponibile. */ }
+}
+discover();

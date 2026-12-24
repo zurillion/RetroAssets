@@ -1,0 +1,8 @@
+# RetroAssets
+
+Quando aggiungi o modifichi un modello, aggiorna anche la galleria nello stesso intervento.
+
+- Metti il computer completo in `SVG/<nome>.svg` e `PNG/<nome>.png`. Salva i dettagli in `SVG/More/<nome>_<dettaglio>.svg`.
+- In `gallery/models.js` aggiungi il nome leggibile, il marchio, un colore e le eventuali varianti. Controlla che ogni variante mostri i dettagli corretti. Conserva gli identificatori esistenti per mantenere validi i link.
+- Dalla radice del repository esegui `node gallery/update.mjs` e includi `gallery/inventory.js` nel commit. Se lavori tramite API, rigenera lo stesso elenco dai percorsi aggiornati. La galleria funziona anche quando l’API pubblica di GitHub è temporaneamente indisponibile.
+- Verifica la nuova scheda, l’ingrandimento, i dettagli e i download. Se GitHub Pages pubblica dal ramo `gh-pages`, allinealo a `main` in fast-forward dopo il salvataggio, preservando eventuali modifiche concorrenti. Verifica la pubblicazione.

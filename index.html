@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f9f8f4">
+  <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
+  <title>Home computer · RetroAssets</title>
+  <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gallery/style.css">
+  <script defer src="gallery/inventory.js"></script>
+  <script defer src="gallery/models.js"></script>
+  <script defer src="gallery/app.js"></script>
+</head>
+<body id="top">
+  <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6A11.55 11.55 0 0 0 8.36 23.1c.57.1.78-.25.78-.55v-2.16c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.3 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.21-1.5 3.18-1.18 3.18-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.84 1.19 3.1 0 4.44-2.7 5.41-5.28 5.7.42.36.79 1.06.79 2.14v3.18c0 .31.2.66.79.55A11.55 11.55 0 0 0 12 .6Z"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5H19V18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="M16.2 16.2 21 21"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9 12 15 18 9"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3H10V10H3ZM14 3H21V10H14ZM3 14H10V21H3ZM14 14H21V21H14Z"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5H21M8 12H21M8 19H21M3 5H3.5M3 12H3.5M3 19H3.5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4H20V10M20 4 14 10M10 20H4V14M4 20 10 14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12H19M12 5 19 12 12 19"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 12H5M12 5 5 12 12 19"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12H19"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3V15M7 10 12 15 17 10M4 15V20H20V15"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.7 14.2A9.1 9.1 0 0 1 9.8 3.3 9.15 9.15 0 1 0 20.7 14.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1V3M12 21V23M1 12H3M21 12H23M4.2 4.2 5.7 5.7M18.3 18.3 19.8 19.8M4.2 19.8 5.7 18.3M18.3 5.7 19.8 4.2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M2 7 12 2 22 7 12 12ZM2 12 12 17 22 12M2 17 12 22 22 17"/></symbol>
+  </svg>
+
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="RetroAssets, pagina iniziale"><img width="40" height="37" src="gallery/mark.svg" alt="">RetroAssets</a>
+      <nav aria-label="Menu">
+        <button id="about">Il progetto</button>
+        <a class="gh" href="https://github.com/zurillion/RetroAssets" target="_blank" rel="noopener" aria-label="RetroAssets su GitHub"><svg><use href="#i-github"/></svg><span>GitHub</span><svg class="out"><use href="#i-external"/></svg></a>
+        <button id="theme" class="icon" aria-label="Tema scuro" title="Tema scuro"><svg><use href="#i-moon"/></svg></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <p class="eyebrow"><span class="led"></span>Galleria<span aria-hidden="true">/</span><span id="count" aria-live="polite"></span></p>
+        <h1>Home computer<span class="cursor" aria-hidden="true"></span></h1>
+      </div>
+      <div class="tools" role="search" aria-label="Filtra la collezione">
+        <div class="search">
+          <svg aria-hidden="true"><use href="#i-search"/></svg>
+          <input type="search" id="query" placeholder="Cerca un modello" aria-label="Cerca un modello" autocomplete="off" spellcheck="false">
+          <kbd aria-hidden="true">/</kbd>
+          <button type="button" class="icon" id="clear" hidden aria-label="Cancella la ricerca"><svg><use href="#i-close"/></svg></button>
+        </div>
+        <div class="select"><select id="brand" aria-label="Filtra per marchio"><option value="">Tutti i marchi</option></select><svg aria-hidden="true"><use href="#i-down"/></svg></div>
+        <div class="layout" role="group" aria-label="Visualizzazione">
+          <button id="as-grid" aria-label="Griglia" title="Griglia" aria-pressed="true" class="icon"><svg><use href="#i-grid"/></svg></button>
+          <button id="as-list" aria-label="Elenco" title="Elenco" aria-pressed="false" class="icon"><svg><use href="#i-list"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div id="grid" class="grid" aria-label="Modelli"></div>
+    <div id="empty" hidden><h2>Nessun modello trovato</h2><button class="pill" id="reset">Mostra tutti</button></div>
+    <noscript>Per esplorare la galleria attiva JavaScript, oppure <a href="https://github.com/zurillion/RetroAssets/tree/main/SVG">sfoglia gli SVG su GitHub</a>.</noscript>
+  </main>
+
+  <footer class="wrap"><span><i class="stripes"></i>RetroAssets</span><a href="#top" id="top-link">Torna in alto <svg><use href="#i-next"/></svg></a></footer>
+  <template id="tile">
+    <a class="tile">
+      <div class="display"><img loading="lazy" decoding="async" alt="" draggable="false"></div>
+      <div class="caption">
+        <div><p class="mono"><span class="serial"></span><span class="producer"></span></p><h2></h2></div>
+        <span class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></span>
+      </div>
+    </a>
+  </template>
+
+  <dialog id="viewer" aria-labelledby="model">
+    <div class="viewer-shell">
+      <div class="viewer-head">
+        <div class="title-group"><p id="maker" class="mono"></p><h2 id="model"></h2></div>
+        <div class="select parts"><svg class="layers"><use href="#i-layers"/></svg><select id="parts" aria-label="Dettaglio da visualizzare"></select><svg><use href="#i-down"/></svg></div>
+        <button class="icon close" id="close" autofocus title="Chiudi (Esc)" aria-label="Chiudi"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div id="stage">
+        <img id="image" alt="" draggable="false">
+        <span id="error" hidden>Immagine non disponibile. <a id="raw-link" target="_blank" rel="noopener">Apri su GitHub</a></span>
+      </div>
+      <div class="viewer-foot">
+        <div class="cycle">
+          <button id="prev" class="icon" aria-label="Modello precedente" title="Precedente (←)"><svg><use href="#i-prev"/></svg></button>
+          <span id="pos" aria-live="polite"></span>
+          <button id="next" class="icon" aria-label="Modello successivo" title="Successivo (→)"><svg><use href="#i-next"/></svg></button>
+        </div>
+        <div class="zoom">
+          <button id="smaller" class="icon" aria-label="Riduci" title="Riduci (−)"><svg><use href="#i-minus"/></svg></button>
+          <output id="scale" aria-label="Ingrandimento">100%</output>
+          <button id="bigger" class="icon" aria-label="Ingrandisci" title="Ingrandisci (+)"><svg><use href="#i-plus"/></svg></button>
+          <button id="fit" class="icon" aria-label="Adatta allo schermo" title="Adatta allo schermo (0)"><svg><use href="#i-fit"/></svg></button>
+        </div>
+        <div class="downloads">
+          <a id="svg-file" class="pill" download><svg><use href="#i-download"/></svg>SVG</a>
+          <a id="png-file" class="pill" download><svg><use href="#i-download"/></svg>PNG</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="info" aria-labelledby="info-title">
+    <button class="icon close" id="info-close" aria-label="Chiudi" autofocus><svg><use href="#i-close"/></svg></button>
+    <img width="50" height="46" src="gallery/mark.svg" alt="">
+    <h2 id="info-title">Il progetto</h2>
+    <p>RetroAssets raccoglie ricostruzioni vettoriali degli home computer che hanno portato l’informatica nelle case. Ogni macchina è vista dall’alto, con i suoi tasti, le sue scritte e i suoi colori.</p>
+    <p>Apri un modello e fai clic sull’immagine per ingrandirla. Puoi usare la rotellina, i pulsanti <b>−</b> e <b>+</b> o due dita. Trascina per spostarti. Usa le frecce per cambiare modello e <kbd>Esc</kbd> per tornare alla galleria.</p>
+    <p>Per le macchine con componenti separati, il menu <b>Vista completa</b> permette di guardare da vicino anche tastiere, targhette e altri particolari.</p>
+    <a class="pill" href="https://github.com/zurillion/RetroAssets" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>RetroAssets su GitHub<svg class="out"><use href="#i-external"/></svg></a>
+  </dialog>
+</body>
+</html>
