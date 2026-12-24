@@ -16,14 +16,16 @@ const models = [
   ['TRS-80_Color_Computer_2', 'Radio Shack', 'TRS-80 Color Computer 2', '#bfdac4', '', '', 'Tandy CoCo 2 Colour'],
   ['TRS-80_Model_I_Keypad', 'Radio Shack', 'TRS-80 Model I', '#f4d396', 'Con tastierino numerico', 'TRS-80_Model_I', 'Tandy'],
   ['TRS-80_Color_Computer_1_Logo_SX', 'Radio Shack', 'TRS-80 Color Computer 1', '#efc3b0', 'Logo a sinistra', 'TRS-80_Color_Computer_1', 'Tandy CoCo 1'],
-  ['TRS-80_Color_Computer_2_64K', 'Radio Shack', 'TRS-80 Color Computer 2', '#cfc8e6', '64K', 'TRS-80_Color_Computer_2', 'Tandy CoCo 2 Colour']
+  ['TRS-80_Color_Computer_2_64K', 'Radio Shack', 'TRS-80 Color Computer 2', '#cfc8e6', '64K', 'TRS-80_Color_Computer_2', 'Tandy CoCo 2 Colour'],
+  ['Philips_VG-8020', 'Philips', 'VG-8020', '#acd7d2', '', '', 'MSX MSX1 VG8020 Philips MSX VG 8020']
 ];
 
 const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive'
+  comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  pannello: 'Pannello superiore', cursori: 'Tasti direzionali'
 };
 
 function catalogue(paths) {

@@ -1,6 +1,6 @@
 # RetroAssets
 
-Quando aggiungi o modifichi un modello, aggiorna anche la galleria nello stesso intervento.
+Quando aggiungi o modifichi un modello, aggiorna anche la galleria nello stesso intervento. Per ogni nuovo modello richiesto, pubblica direttamente il disegno e la scheda su GitHub e GitHub Pages dopo le verifiche, salvo indicazioni diverse.
 
 - Metti il computer completo in `SVG/<nome>.svg` e `PNG/<nome>.png`. Salva i dettagli in `SVG/More/<nome>_<dettaglio>.svg`.
 - In `gallery/models.js` aggiungi il nome leggibile, il marchio, un colore e le eventuali varianti. Controlla che ogni variante mostri i dettagli corretti. Conserva gli identificatori esistenti per mantenere validi i link.
