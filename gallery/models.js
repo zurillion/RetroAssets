@@ -18,7 +18,8 @@ const models = [
   ['TRS-80_Color_Computer_1_Logo_SX', 'Radio Shack', 'TRS-80 Color Computer 1', '#efc3b0', 'Logo a sinistra', 'TRS-80_Color_Computer_1', 'Tandy CoCo 1'],
   ['TRS-80_Color_Computer_2_64K', 'Radio Shack', 'TRS-80 Color Computer 2', '#cfc8e6', '64K', 'TRS-80_Color_Computer_2', 'Tandy CoCo 2 Colour'],
   ['Philips_VG-8020', 'Philips', 'VG-8020', '#acd7d2', '', '', 'MSX MSX1 VG8020 Philips MSX VG 8020'],
-  ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC']
+  ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC'],
+  ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81']
 ];
 
 const partLabels = {

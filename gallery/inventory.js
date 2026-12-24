@@ -18,6 +18,7 @@ const inventory = [
   "SVG/TRS-80_Model_I.svg",
   "SVG/TRS-80_Model_I_Keypad.svg",
   "SVG/ZX80.svg",
+  "SVG/ZX81.svg",
   "SVG/ZX_Spectrum_48K.svg",
   "SVG/More/Acorn_Electron_logo.svg",
   "SVG/More/Acorn_Electron_pannello.svg",
@@ -61,6 +62,9 @@ const inventory = [
   "SVG/More/ZX80_logo.svg",
   "SVG/More/ZX80_targhetta.svg",
   "SVG/More/ZX80_tastiera.svg",
+  "SVG/More/ZX81_logo.svg",
+  "SVG/More/ZX81_modello.svg",
+  "SVG/More/ZX81_tastiera.svg",
   "PNG/Acorn_Electron.png",
   "PNG/Amstrad_CPC_464.png",
   "PNG/Apple_IIe.png",
@@ -79,6 +83,7 @@ const inventory = [
   "PNG/TRS-80_Model_I.png",
   "PNG/TRS-80_Model_I_Keypad.png",
   "PNG/ZX80.png",
+  "PNG/ZX81.png",
   "PNG/ZX_Spectrum_48K.png"
 ];
 const previewIds = [
@@ -100,5 +105,6 @@ const previewIds = [
   "TRS-80_Model_I",
   "TRS-80_Model_I_Keypad",
   "ZX80",
+  "ZX81",
   "ZX_Spectrum_48K"
 ];
