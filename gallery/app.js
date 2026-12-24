@@ -39,8 +39,8 @@ function resizePreviews() {
   const label = columns === 1 ? '1 anteprima per riga' : columns + ' anteprime per riga';
   previewSize.setAttribute('aria-valuetext', label);
   previewSize.title = 'Dimensione delle anteprime · ' + label;
-  $('smaller').disabled = columns === max;
-  $('larger').disabled = columns === 1;
+  $('preview-smaller').disabled = columns === max;
+  $('preview-larger').disabled = columns === 1;
 }
 
 previewSize.oninput = () => {
@@ -48,8 +48,8 @@ previewSize.oninput = () => {
   resizePreviews();
   prefs.write('columns', preferredColumns);
 };
-$('smaller').onclick = () => { previewSize.stepDown(); previewSize.oninput(); };
-$('larger').onclick = () => { previewSize.stepUp(); previewSize.oninput(); };
+$('preview-smaller').onclick = () => { previewSize.stepDown(); previewSize.oninput(); };
+$('preview-larger').onclick = () => { previewSize.stepUp(); previewSize.oninput(); };
 window.addEventListener('resize',resizePreviews);
 
 function layout(list) {
