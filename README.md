@@ -16,7 +16,11 @@ Alla prima visita la galleria mostra **Prima i più vecchi**. Puoi cercare un mo
 
 Nella vista **Griglia** e nelle pagine delle varianti sposta il cursore verso **−** per vedere più anteprime per riga o verso **+** per ingrandirle. Puoi anche premere i due pulsanti. Il browser ricorda la scelta per entrambe le viste e adatta il numero di colonne allo spazio disponibile.
 
-[Commodore VIC-20](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20) riunisce cinque varianti in una scheda. Aprila per confrontare le targhette e scegli una variante per ingrandire il computer, la tastiera o il logo. Con **Galleria** torni ai risultati filtrati.
+[Commodore VIC-20](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20) riunisce nove varianti in una scheda. Aprila per confrontare le targhette e scegli una variante per ingrandire il computer, la tastiera o il logo. Con **Galleria** torni ai risultati filtrati.
+
+Le [tastiere del VIC-20](https://sleepingelephant.com/denial/wiki/index.php/Keyboard) comprendono la versione PET con tasti quasi piatti e lettere larghe, la Eurostile con tratti più sottili e le tastiere successive. PET ed Eurostile riportano la data del VIC-20, senza attribuire un mese al cambio di caratteri. I glifi, i segni grafici secondari e gli abbinamenti fra tastiere e targhette sono ricostruzioni visive. Per il [VIC-1001](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_1001) si è mantenuta la tastiera giapponese.
+
+La [famiglia Commodore 128](https://zurillion.github.io/RetroAssets/#Commodore_128_varianti) comprende il modello integrato e i due desktop. La [scocca in plastica](https://www.computinghistory.org.uk/userdata/images/large/49/15/product-104915.jpg) ha la maniglia a scomparsa e le feritoie sul retro. Il [128DCR](https://www.the-liberator.net/site-files/retro-games/hardware/Commodore-128D/commodore-128d-rev-5.htm) ha il coperchio liscio e conserva la sigla 128D. Le tastiere USA sono collegate, il frontale è separato. Le proporzioni e il percorso dei cavi sono stimati. La leva del 1571 è raffigurata in due posizioni possibili.
 
 Nella scheda dello [ZX Spectrum 128K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_128K_varianti) puoi confrontare le serigrafie bianche originali con [Colori del 48K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_128K_Colori_48K), una reinterpretazione grafica che riprende i colori della tastiera del primo Spectrum.
 
@@ -101,6 +105,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
 | Gennaio 1980 | [Sinclair ZX80](https://www.computinghistory.org.uk/det/5445/Sinclair-ZX80-Launched/) |
 | Luglio 1980 | [TRS-80 Color Computer 1](https://www.trs-80.org/color-computer-1.html) |
+| Ottobre 1980 | [VIC-1001 giapponese](https://www.masswerk.at/misc/vic-1001-kana.html) · prima versione della famiglia, con [katakana e yen](https://www.vic-20.it/wp-content/uploads/2020/12/vic_1001_japan_1.jpg) |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
 | Maggio 1981 | [Commodore VIC-20](https://www.computinghistory.org.uk/det/10388/VIC-20%20Released%20in%20Europe%20%26%20US) · uscita con il nome VIC-20 |
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
@@ -110,6 +115,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
 | Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
+| Febbraio 1983 | [VIC-21 Lechmere](https://commodore.international/2021/08/10/the-infamous-commodore-vic-21-computer/) · confezione del rivenditore con VIC-20 e cartuccia da 16 KB. Il disegno riprende la [targhetta tagliata](https://www.zimmers.net/cbmpics/cbm/VICnTED/vic21.gif) di un esemplare e mostra il solo computer. |
 | Marzo 1983 | [Atari 1200XL](https://www.atarimuseum.de/xl.htm) · primo modello della serie XL. Le proporzioni della scocca seguono le [specifiche Atari del dicembre 1982](https://atarimuseum.ctrl-alt-rees.com/computers/8bits/1200xl/1200XL_Test_Spec-23DEC82.pdf#page=2), la disposizione dei comandi è ricavata dalle fotografie |
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
 | Settembre 1983 | [TRS-80 Color Computer 2](https://www.trs-80.org/color-computer-1.html) |
@@ -127,9 +133,11 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1985 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000) · Prime consegne secondo il museo, due mesi dopo la presentazione di luglio. [Tastiera USA](https://bboah.claunia.com/a1000keyus_big.jpg) con tastierino a tre colonne. Proporzioni e percorso del cavo sono stimati. Il frontale è separato dalla vista dall’alto. [Fonte](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/amiga-1000) |
 | Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
+| Dicembre 1985 | [Commodore 128D](https://www.computinghistory.org.uk/det/7652/Commodore-128D/) · versione europea con scocca in plastica e maniglia |
 | Marzo 1986 | [Atari 65XE](https://www.atarimuseum.de/65xe.htm) · uscita statunitense. Le prime consegne in Canada risalgono a marzo 1985 |
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
 | 1986 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · prima tastiera, mese di vendita incerto |
+| Seconda metà 1986 | [Commodore 128DCR](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/commodore-128d) · versione in acciaio, mese incerto |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
 | Metà 1987 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · periodo indicativo per la nuova tastiera |
 | Marzo 1987 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000_varianti) · La famiglia comprende [A2500](https://www.esocop.org/model.php?id=156) (1989 secondo ESOCOP, dopo la presentazione del 1988) e [A1500](https://www.esocop.org/model.php?id=305) (1990). Mese incerto per entrambi. Per confrontare i tre frontali si usa la stessa tastiera USA, anche sul modello britannico, come ricostruzione. [Fonte](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-2000/) |

@@ -21,10 +21,10 @@ const models = [
   ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC'],
   ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81'],
   ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY'],
-  ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno'],
+  ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno VIC1001 VIC-1001 Giappone katakana PET Microgramma Eurostile Euro Lechmere VIC21 VIC-21'],
   ['Commodore_Plus_4', 'Commodore', 'Commodore Plus/4', '#ecb798', '', '', 'CBM Plus4 Plus 4 264 TED'],
   ['ZX_Spectrum_128K', 'Sinclair', 'ZX Spectrum 128K', '#ebaca3', '', '', 'Speccy Toastrack Toast Rack ZX128 Spectrum 128 Investrónica'],
-  ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer'],
+  ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer C128D C128DCR 128D 128DCR 1571'],
   ['Atari_ST', 'Atari', 'Atari ST', '#b6cfea', '', '', '260 ST 260ST 520ST Plus Enhanced'],
   ['BBC_Micro', 'Acorn', 'BBC Micro', '#e4b7a9', '', '', 'BBC Microcomputer System Beeb BBC Model B'],
   ['Oric_Atmos', 'Oric', 'Oric Atmos', '#efad97', '', '', '48K 48 KB Oric International'],
@@ -186,6 +186,16 @@ const groups = {
       ['Colori_48K', 'Colori del 48K', '#acd7d2']
     ]
   },
+  Commodore_128: {
+    pageId: 'Commodore_128_varianti',
+    cover: '',
+    comparison: 'targhetta',
+    variants: [
+      ['', 'C128', '#aac9d8', 'Tastiera integrata', 'Tastiera USA'],
+      ['D', 'C128D', '#d2dabc', 'Plastica con maniglia', 'Tastiera USA'],
+      ['DCR', 'C128DCR', '#c4cce1', 'Coperchio in acciaio', 'Tastiera USA']
+    ]
+  },
   'Commodore_VIC-20': {
     cover: 'Strisce',
     variants: [
@@ -193,7 +203,11 @@ const groups = {
       ['Strisce', 'VIC20 a strisce', '#acd7d2'],
       ['VC_Color', 'VC 20 multicolore', '#edb9ad'],
       ['VIC_Color', 'VIC 20 multicolore', '#cfc6e5'],
-      ['Computer', 'VIC 20 COMPUTER', '#f2d297']
+      ['Computer', 'VIC 20 COMPUTER', '#f2d297'],
+      ['1001', 'VIC-1001', '#e8bcb2', 'Katakana e yen', 'Tastiera giapponese'],
+      ['PET', 'VIC-20 PET', '#c2d5e6', 'Tasti piatti · Microgramma', 'Tastiera USA'],
+      ['Eurostile', 'VIC-20 Eurostile', '#d9cae6', 'Tasti concavi · Eurostile', 'Tastiera USA'],
+      ['Lechmere', 'VIC-21', '#eed29f', 'Confezione Lechmere · 16 KB extra', 'Tastiera USA']
     ]
   }
 };
@@ -265,6 +279,10 @@ const releases = {
   Commodore_Plus_4: '1984-06',
   ZX_Spectrum_128K: '1985-09',
   Commodore_128: '1985-07',
+  Commodore_128_D: '1985-12',
+  Commodore_128_DCR: '1986',
+  'Commodore_VIC-20_Lechmere': '1983-02',
+  'Commodore_VIC-20_1001': '1980-10',
   Atari_ST: '1985-07',
   Atari_ST_260ST: '1985-12',
   Atari_ST_520STplus: '1985-12',
@@ -283,6 +301,7 @@ const releases = {
 };
 
 const releasePeriods = {
+  Commodore_128_DCR: 'seconda metà 1986',
   Amiga_3000_UX: 'entro gennaio 1991',
   Commodore_64_C_seconda_serie: 'metà 1987',
   Commodore_64_Aldi: 'fine estate 1987'
@@ -353,8 +372,10 @@ function catalogue(paths) {
             debut.length === 4 ? debut : releaseFormat.format(new Date(debut+'-01T00:00:00Z')))};
       });
       const cover = variants.find(v=>v.id === (suffix ? prefix+suffix : id)) || variants[0];
-      return {id:pageId, brand, name, hue, variation, number:i+1, release, dateLabel,
-        year:release.slice(0,4), variants, cover, views:cover.views,
+      // Il VIC-1001 precede il VIC-20, che resta la copertina della famiglia.
+      const first = variants.reduce((a,b) => b.release < a.release ? b : a);
+      return {id:pageId, brand, name, hue, variation, number:i+1, release:first.release,
+        dateLabel:first.dateLabel, year:first.year, variants, cover, views:cover.views,
         aliases:[aliases, ...variants.map(v=>v.variation)].join(' ')};
     }
     const details = parts.filter(f => f.startsWith(prefix)).map(f => f.slice(prefix.length))
