@@ -29,11 +29,21 @@ const models = [
   ['BBC_Micro', 'Acorn', 'BBC Micro', '#e4b7a9', '', '', 'BBC Microcomputer System Beeb BBC Model B'],
   ['Oric_Atmos', 'Oric', 'Oric Atmos', '#efad97', '', '', '48K 48 KB Oric International'],
   ['Commodore_16', 'Commodore', 'Commodore 16', '#9ccee1', '', '', 'C16 C 16 CBM 16 TED 264'],
-  ['Commodore_116', 'Commodore', 'Commodore 116', '#a7c7d4', '', '', 'C116 C 116 C-116 CBM 116 TED 264 gomma']
+  ['Commodore_116', 'Commodore', 'Commodore 116', '#a7c7d4', '', '', 'C116 C 116 C-116 CBM 116 TED 264 gomma'],
+  ['Apple_IIc', 'Apple', 'Apple IIc', '#c4d6bb', '', '', 'Apple 2c 2c+ IIc+ IIc Plus 65C02 USA QWERTY']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Apple_IIc: {
+    pageId: 'Apple_IIc_varianti',
+    cover: '',
+    comparison: null,
+    variants: [
+      ['', 'IIc', '#c4d6bb', '1 MHz · Floppy da 5,25″ · 140 KB'],
+      ['Plus', 'IIc Plus', '#b9cddd', '4 MHz · Floppy da 3,5″ · 800 KB']
+    ]
+  },
   Atari_ST: {
     cover: '1040STF',
     variants: [
@@ -77,6 +87,8 @@ const releases = {
   Commodore_64: '1982-08',
   Atari_800: '1979-11',
   Apple_IIe: '1983-01',
+  Apple_IIc: '1984-04',
+  Apple_IIc_Plus: '1988-09',
   Amstrad_CPC_464: '1984-06',
   'Oric-1': '1983-01',
   'TI-99_4A': '1981-06',

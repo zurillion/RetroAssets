@@ -62,6 +62,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1983 | [TRS-80 Color Computer 2](https://www.trs-80.org/color-computer-1.html) |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
 | Febbraio 1984 | [Oric Atmos](https://www.computinghistory.org.uk/det/527/oric-atmos/) · versione da 48 KB, presentata a gennaio al [Which Computer? Show](https://www.defence-force.org/computing/oric/library/lib_magazine/oricowner/files/OricOwner_06.pdf#page=5) |
+| Aprile 1984 | [Apple IIc](https://www.apple2history.org/history/ah08/) · presentato negli Stati Uniti il 24 aprile |
 | Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore 16](https://www.commodore.ca/gallery/magazines/ahoy/Ahoy-issue-09.pdf#page=7), [Commodore 116](https://retronomicon.wordpress.com/2011/06/24/commodore-c-116/) e [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · per i tre Commodore si usa la data di presentazione al CES di giugno. Il Plus/4 era stato annunciato a gennaio come Commodore 264 |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
@@ -70,7 +71,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
-| Settembre 1988 | [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
+| Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
 
@@ -79,3 +80,12 @@ Per la tastiera DK’Tronics il mese esatto è incerto. L’ordinamento e il fil
 Per il Philips VG-8020 la galleria segue la data indicata da HomeComputerMuseum. [MSX Wiki](https://www.msx.org/wiki/Philips_VG-8020) riporta invece il 1985.
 
 </details>
+
+
+## Apple IIc e IIc Plus
+
+Le [due varianti](https://zurillion.github.io/RetroAssets/#Apple_IIc_varianti) riproducono tastiere QWERTY statunitensi. Sul [IIc](https://zurillion.github.io/RetroAssets/#Apple_IIc) la leva del lettore da 5,25″ interrompe le ultime due feritoie a destra. Sopra la tastiera si trovano i selettori **80/40** e **keyboard**. Il tasto Return è rettangolare e la barra spaziatrice è affiancata dalle due mele.
+
+Sul [IIc Plus](https://zurillion.github.io/RetroAssets/#Apple_IIc_Plus) la griglia è continua. Accanto a **keyboard** compare il cursore **volume**. Return occupa due file, Option prende il posto della mela piena e la barra spaziatrice si accorcia. Le tonalità della plastica sono stimate dalle foto, escludendo l’ingiallimento.
+
+Il [IIc originale](https://apple2online.com/wp-content/uploads/Apple-IIc-Annonymous.pdf#page=4) usa un 65C02 a circa 1 MHz e dischetti da 140 KB. Il [Plus](https://apple2online.com/wp-content/uploads/Apple-IIc-Plus-Changes.pdf) arriva a 4 MHz con 8 KB di cache, integra l’alimentatore e adotta un lettore da 3,5″ da 800 KB.
