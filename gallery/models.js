@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_ClassicII', 'Apple', 'Macintosh Classic II', '#c4d5e6', '', '', 'Mac Classic 2 ClassicII 68030 M0487', 'Tastiera USA · Apple Keyboard II M0487'],
+  ['Macintosh_Classic', 'Apple', 'Macintosh Classic', '#dfcba9', '', '', 'Mac Classic 68000 M0487', 'Tastiera USA · Apple Keyboard II M0487'],
   ['Macintosh_SE30', 'Apple', 'Macintosh SE/30', '#c4d5e6', '', '', 'SE30 SE 30 Mac 68030 M0116', 'Tastiera USA · Apple M0116'],
   ['Macintosh_SE', 'Apple', 'Macintosh SE', '#d2c4ac', '', '', 'Mac SE Dual floppy HD FDHD SuperDrive M0116'],
   ['Macintosh_Plus', 'Apple', 'Macintosh Plus', '#d2c4ac', '', '', 'Mac Plus M0001A M0110A'],
@@ -290,6 +292,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_Classic: '1990-10',
+  Macintosh_ClassicII: '1991-10',
   Macintosh_SE: '1987-03',
   Macintosh_SE30: '1989-01',
   Macintosh_SE_FDHD: '1989-08',
