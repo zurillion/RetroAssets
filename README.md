@@ -32,6 +32,10 @@ Nelle versioni con tastiera inglese qui riprodotte, la sigla sulla targhetta dis
 
 Il [130XE](https://www.atarimuseum.de/130xe.htm) ha 128 KB di RAM e la porta di espansione ECI sul retro. Il [65XE e l’800XE](https://www.atarimuseum.de/65xe.htm) hanno 64 KB. La porta ECI compare sulle revisioni successive del 65XE ed è presente sull’800XE.
 
+### [Atari Mega STE](https://zurillion.github.io/RetroAssets/#Atari_Mega_STE) e [Atari TT030](https://zurillion.github.io/RetroAssets/#Atari_TT030)
+
+Il Mega STE con Motorola 68000 riprende la scocca del TT030 con Motorola 68030. I disegni seguono le viste superiori del [Mega STE](https://www.atarimuseum.de/bilder/st/mste_top.JPG) e del [TT030](https://www.atarimuseum.de/bilder/st/tt_top.JPG). Cambiano la tonalità della plastica e la targhetta. Le due schede mostrano il frontale separato sotto la tastiera USA, con dieci tasti funzione rettangolari. Le proporzioni, i colori e la curva del cavo a spirale sul fianco sinistro sono stimati dalle fotografie.
+
 ### [Atari Mega ST · Tre capacità e due serie di frontali](https://zurillion.github.io/RetroAssets/#Atari_Mega_ST)
 
 Il numero indica i MB di RAM. Ai MEGA ST2 e ST4 del 1987 si affiancano in galleria i MEGA 1, 2 e 4 del 1989, con la sigla più corta. Il [confronto dei frontali](https://www.atarimuseum.info/bilder/st/megast_oldnew.JPG) mostra il passaggio dal pulsante lungo sotto la fessura al pulsante piccolo sulla destra. Sono configurazioni rappresentative. Esistono anche [ST4 con il lettore più recente](https://www.atarimuseum.de/bilder/st/megast_frontb.JPG).
@@ -113,6 +117,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
+| Novembre 1990 | [Atari TT030](https://www.atarimuseum.de/tt030.htm) · prima vendita professionale USA indicata nella scheda tecnica, prima dell’autorizzazione per uso domestico del 1993 |
+| Luglio 1991 | [Atari Mega STE](https://www.atarimuseum.de/megaste.htm) · disponibilità USA secondo la tabella per mercato. Il testo generale indica settembre 1991 |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
 | Giugno 1993 | [Atari Falcon030](https://www.atarimuseum.de/falcon030.htm) · uscita statunitense, dopo il debutto tedesco di novembre 1992. Il disegno riprende la scocca profonda del 1040STE con tastiera USA e tasti grigi. I colori della [targhetta](https://oldmachinery.blogspot.com/2019/08/atari-falcon-030.html) sono stimati dalle fotografie. |
 

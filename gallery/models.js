@@ -41,7 +41,9 @@ const models = [
   ['Atari_130XE', 'Atari', 'Atari 130XE', '#d2cadc', '', '', 'Atari130XE 130 XE 8 bit 128 KB ATASCII'],
   ['Atari_Falcon030', 'Atari', 'Atari Falcon030', '#b5c7e1', '', '', 'Atari Falcon 030 Falcon 30 F030 68030 QWERTY USA'],
   ['Atari_XEGS', 'Atari', 'Atari XEGS', '#b7decf', '', '', 'Atari XE Game System XE System XES4001 XE GS 64 KB QWERTY USA ATASCII'],
-  ['Atari_Mega_ST', 'Atari', 'Atari Mega ST', '#b6cfea', '', '', 'MegaST Mega ST1 Mega ST 1 Mega ST 2 Mega ST 4 QWERTY USA']
+  ['Atari_Mega_ST', 'Atari', 'Atari Mega ST', '#b6cfea', '', '', 'MegaST Mega ST1 Mega ST 1 Mega ST 2 Mega ST 4 QWERTY USA'],
+  ['Atari_Mega_STE', 'Atari', 'Atari Mega STE', '#b6d6df', '', '', 'MegaSTE Mega ST E 68000 QWERTY USA', 'Tastiera USA'],
+  ['Atari_TT030', 'Atari', 'Atari TT030', '#b7decf', '', '', 'TT 030 68030 QWERTY USA', 'Tastiera USA']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -132,6 +134,8 @@ const releases = {
   Atari_800XE: '1987-07',
   Atari_XEGS: '1987-09',
   Atari_Mega_ST: '1987-09',
+  Atari_Mega_STE: '1991-07',
+  Atari_TT030: '1990-11',
   Atari_Mega_ST_1: '1989-04',
   Atari_Mega_ST_2: '1989-04',
   Atari_Mega_ST_4: '1989-04',
@@ -213,7 +217,7 @@ function catalogue(paths) {
   const keys = [...known.keys()].filter(id => bases.includes(id) || available.has(id))
     .concat(bases.filter(id => !known.has(id) && !members.has(id)).sort());
   return keys.map((id, i) => {
-    const [_, brand, name, hue, variation = '', base = '', aliases = ''] = known.get(id) ||
+    const [_, brand, name, hue, variation = '', base = '', aliases = '', keyboardLabel] = known.get(id) ||
       [id, id.split('_')[0], id.replaceAll('_',' '), models[i % 6][3]];
     const root = base || id;
     const release = releases[id] || releases[root] || '';
@@ -252,7 +256,7 @@ function catalogue(paths) {
       .map(s => ({label:partLabels[s] || s.replaceAll('_',' '), path:'SVG/More/' + prefix + s + '.svg', key:s}));
     const png = 'PNG/' + id + '.png';
     return {
-      id, brand, name, hue, variation, aliases, number:i+1,
+      id, brand, name, hue, variation, aliases, keyboardLabel, number:i+1,
       release, dateLabel, year:release.slice(0,4),
       png:paths.includes(png) ? png : null,
       views:[{label:'Vista completa', path:'SVG/'+id+'.svg', key:''}, ...details]
