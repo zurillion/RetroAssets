@@ -1,5 +1,7 @@
 # RetroAssets
 
+Per riprendere il lavoro in una nuova chat, leggi [HANDOFF.md](HANDOFF.md) per i criteri grafici, le scelte sulle varianti, i controlli e la pubblicazione.
+
 Quando aggiungi o modifichi un modello, aggiorna anche la galleria nello stesso intervento. Per ogni nuovo modello richiesto, pubblica direttamente il disegno e la scheda su GitHub e GitHub Pages dopo le verifiche, salvo indicazioni diverse.
 
 - Metti il computer completo in `SVG/<nome>.svg` e `PNG/<nome>.png`. Salva i dettagli in `SVG/More/<nome>_<dettaglio>.svg`.
