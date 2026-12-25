@@ -771,7 +771,7 @@ const assetVersions = {
   "SVG/ZX_Spectrum_Plus.svg": "6b599874f1ff",
   "SVG/ZX_Spectrum_Plus2.svg": "3b19dd743d57",
   "SVG/ZX_Spectrum_Plus2_AB.svg": "42e29d580a9c",
-  "SVG/ZX_Spectrum_Plus3.svg": "d181d49f4859",
+  "SVG/ZX_Spectrum_Plus3.svg": "e26e671546f1",
   "SVG/More/Acorn_Electron_logo.svg": "4d919a67c906",
   "SVG/More/Acorn_Electron_pannello.svg": "a8a2e71783c3",
   "SVG/More/Acorn_Electron_tastiera.svg": "b679f4c54e3a",
@@ -1100,8 +1100,8 @@ const assetVersions = {
   "SVG/More/ZX_Spectrum_Plus2_modello.svg": "5609ae72ac69",
   "SVG/More/ZX_Spectrum_Plus2_registratore.svg": "e450d53822dd",
   "SVG/More/ZX_Spectrum_Plus2_tastiera.svg": "ee8110f3a887",
-  "SVG/More/ZX_Spectrum_Plus3_frontale.svg": "e646a4c94c0c",
-  "SVG/More/ZX_Spectrum_Plus3_lettore.svg": "87a19868fc59",
+  "SVG/More/ZX_Spectrum_Plus3_frontale.svg": "d3df4c260744",
+  "SVG/More/ZX_Spectrum_Plus3_lettore.svg": "b02bdab3b74d",
   "SVG/More/ZX_Spectrum_Plus3_logo.svg": "971e1d80935b",
   "SVG/More/ZX_Spectrum_Plus3_modello.svg": "df1e488a5cef",
   "SVG/More/ZX_Spectrum_Plus3_tastiera.svg": "2421d2a4b7e2",
@@ -1215,7 +1215,7 @@ const assetVersions = {
   "PNG/ZX_Spectrum_Plus.png": "a891fe905ba5",
   "PNG/ZX_Spectrum_Plus2.png": "073129024067",
   "PNG/ZX_Spectrum_Plus2_AB.png": "1be065b477b0",
-  "PNG/ZX_Spectrum_Plus3.png": "50c5f4ba82f5",
+  "PNG/ZX_Spectrum_Plus3.png": "b960fd659671",
   "gallery/thumbs/Acorn_Electron.webp": "078c72ced7dd",
   "gallery/thumbs/Amiga_1000.webp": "a28227d33900",
   "gallery/thumbs/Amiga_1200.webp": "e8d1009ac22d",
@@ -1323,5 +1323,5 @@ const assetVersions = {
   "gallery/thumbs/ZX_Spectrum_Plus.webp": "602bd757b8c0",
   "gallery/thumbs/ZX_Spectrum_Plus2.webp": "8014c524a40e",
   "gallery/thumbs/ZX_Spectrum_Plus2_AB.webp": "3e90bf0611c7",
-  "gallery/thumbs/ZX_Spectrum_Plus3.webp": "af8969209c11"
+  "gallery/thumbs/ZX_Spectrum_Plus3.webp": "8f840400e9d3"
 };
