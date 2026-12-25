@@ -44,7 +44,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
 | Settembre 1983 | [TRS-80 Color Computer 2](https://www.trs-80.org/color-computer-1.html) |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
-| Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/) |
+| Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · presentazione con il nome Plus/4, dopo l’annuncio di gennaio come Commodore 264 |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 
 Per la tastiera DK’Tronics il mese esatto è incerto. L’ordinamento e il filtro usano febbraio 1983, quando la tastiera compariva già nella pubblicità su [Sinclair User n. 11, pagina 6](https://worldofspectrum.org/archive/magazines/sinclair-user/11/0/1983/2/0).

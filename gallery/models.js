@@ -21,7 +21,8 @@ const models = [
   ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC'],
   ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81'],
   ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY'],
-  ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno']
+  ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno'],
+  ['Commodore_Plus_4', 'Commodore', 'Commodore Plus/4', '#ecb798', '', '', 'CBM Plus4 Plus 4 264 TED']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -59,7 +60,8 @@ const releases = {
   Acorn_Electron: '1983-08',
   ZX81: '1981-03',
   Commodore_MAX_Machine: '1982-11',
-  'Commodore_VIC-20': '1981-05'
+  'Commodore_VIC-20': '1981-05',
+  Commodore_Plus_4: '1984-06'
 };
 
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
