@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2730" height="335" viewBox="-3 -3 546 67" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Atari 1040STF · Logo</title>
+<desc id="descrizione">Targhetta del modello 1040STF.</desc>
+<defs>
+<linearGradient id="foil" x2="1" y2="0"><stop offset="0%" stop-color="#eceeea"/><stop offset="16%" stop-color="#c1c6c5"/><stop offset="40%" stop-color="#d2d6d5"/><stop offset="52%" stop-color="#e5e8e8"/><stop offset="80%" stop-color="#c0c6c7"/><stop offset="100%" stop-color="#e3e6e5"/></linearGradient>
+<linearGradient id="silver" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="22%" stop-color="#f7f9fa"/><stop offset="48%" stop-color="#e4e7e8"/><stop offset="64%" stop-color="#ffffff"/><stop offset="100%" stop-color="#d7dada"/></linearGradient>
+<linearGradient id="cobalt" x2="0" y2="1"><stop offset="0%" stop-color="#234d95"/><stop offset="50%" stop-color="#103b85"/><stop offset="100%" stop-color="#142f66"/></linearGradient>
+<pattern id="turned" width="2.1" height="2.1" patternTransform="rotate(10)" patternUnits="userSpaceOnUse"><rect width="2.1" height=".68" fill="#6c7377" opacity=".38"/></pattern>
+<path d="M0 50L14 5Q15 0 20 0H25L40 50H31L27 37H13L9 50ZM15 29H25L20 11Z" fill="inherit" fill-rule="evenodd" id="a"/>
+</defs>
+<g id="targhetta" >
+<path d="M2 60L60 1H539L481 60Z" fill="url(#foil)" stroke="#aaa9a1" stroke-width="1.5"/><path d="M2 60L60 1H539" fill="none" stroke="#575953" stroke-width="3" opacity="1" stroke-linejoin="round"/><path d="M3 60H481L538 2" fill="none" stroke="#f4f4ef" stroke-width="1.8" opacity="1" stroke-linejoin="round"/><g transform="translate(101 6)" fill="#ffffff" fill-rule="evenodd" >
+<use xlink:href="#a" x="0" y="0"/><path d="M35 0H68V8H56V50H47V8H35Z M109 50V14Q109 0 124 0Q143 0 143 15Q143 26 132 30L145 50H134L120 25Q134 24 134 16Q134 8 125 8Q118 8 118 16V50Z M149 0H158V50H149Z" fill="inherit" /><use xlink:href="#a" x="64" y="0"/>
+</g>
+<g transform="translate(100 5)" fill="url(#cobalt)" fill-rule="evenodd" >
+<use xlink:href="#a" x="0" y="0"/><path d="M35 0H68V8H56V50H47V8H35Z M109 50V14Q109 0 124 0Q143 0 143 15Q143 26 132 30L145 50H134L120 25Q134 24 134 16Q134 8 125 8Q118 8 118 16V50Z M149 0H158V50H149Z" fill="inherit" /><use xlink:href="#a" x="64" y="0"/>
+</g>
+<g transform="translate(1.8 1.8)" fill="#676e73" fill-rule="evenodd" >
+<g transform="translate(67 5)" >
+<path d="M-3 0H3V49H-3Z M-13 0H-6Q-6 39 -28 50V41Q-13 31 -13 0 M13 0H6Q6 39 28 50V41Q13 31 13 0" fill="inherit" />
+</g>
+<g transform="translate(282 5) scale(.854 1)" >
+<path d="M0 0H5Q12 0 12 7V50H5V9Q5 6 0 6Z M89 0H96V50H89V36H56V29L73 0H81L64 30H89Z" fill="inherit" /><g transform="translate(18 0)" >
+<path d="M17 0Q34 0 34 16V34Q34 50 17 50Q0 50 0 34V16Q0 0 17 0ZM17 6Q7 6 7 16V34Q7 44 17 44Q27 44 27 34V16Q27 6 17 6Z" fill="inherit" />
+</g>
+<g transform="translate(101 0)" >
+<path d="M17 0Q34 0 34 16V34Q34 50 17 50Q0 50 0 34V16Q0 0 17 0ZM17 6Q7 6 7 16V34Q7 44 17 44Q27 44 27 34V16Q27 6 17 6Z" fill="inherit" />
+</g>
+<g transform="translate(139 0)" >
+<path d="M38 2V14Q17 8 17 15Q17 18 27 20Q42 24 41 35Q40 55 2 49V36Q25 43 25 36Q25 34 15 31Q1 27 1 16Q1 -4 38 2Z M43 1H89V14H74V50H58V14H43Z" fill="inherit" />
+</g>
+<g transform="translate(232 1)" >
+<path d="M0 0H13V5H5V8H11V12H5V17H0Z" fill="inherit" />
+</g>
+
+</g>
+
+</g>
+<g transform="translate(-1 -1)" fill="#ffffff" fill-rule="evenodd" >
+<g transform="translate(67 5)" >
+<path d="M-3 0H3V49H-3Z M-13 0H-6Q-6 39 -28 50V41Q-13 31 -13 0 M13 0H6Q6 39 28 50V41Q13 31 13 0" fill="inherit" />
+</g>
+<g transform="translate(282 5) scale(.854 1)" >
+<path d="M0 0H5Q12 0 12 7V50H5V9Q5 6 0 6Z M89 0H96V50H89V36H56V29L73 0H81L64 30H89Z" fill="inherit" /><g transform="translate(18 0)" >
+<path d="M17 0Q34 0 34 16V34Q34 50 17 50Q0 50 0 34V16Q0 0 17 0ZM17 6Q7 6 7 16V34Q7 44 17 44Q27 44 27 34V16Q27 6 17 6Z" fill="inherit" />
+</g>
+<g transform="translate(101 0)" >
+<path d="M17 0Q34 0 34 16V34Q34 50 17 50Q0 50 0 34V16Q0 0 17 0ZM17 6Q7 6 7 16V34Q7 44 17 44Q27 44 27 34V16Q27 6 17 6Z" fill="inherit" />
+</g>
+<g transform="translate(139 0)" >
+<path d="M38 2V14Q17 8 17 15Q17 18 27 20Q42 24 41 35Q40 55 2 49V36Q25 43 25 36Q25 34 15 31Q1 27 1 16Q1 -4 38 2Z M43 1H89V14H74V50H58V14H43Z" fill="inherit" />
+</g>
+<g transform="translate(232 1)" >
+<path d="M0 0H13V5H5V8H11V12H5V17H0Z" fill="inherit" />
+</g>
+
+</g>
+
+</g>
+<g transform="translate(0 0)" fill="url(#silver)" fill-rule="evenodd" >
+<g transform="translate(67 5)" >
+<path d="M-3 0H3V49H-3Z M-13 0H-6Q-6 39 -28 50V41Q-13 31 -13 0 M13 0H6Q6 39 28 50V41Q13 31 13 0" fill="inherit" />
+</g>
+<g transform="translate(282 5) scale(.854 1)" >
+<path d="M0 0H5Q12 0 12 7V50H5V9Q5 6 0 6Z M89 0H96V50H89V36H56V29L73 0H81L64 30H89Z" fill="inherit" /><g transform="translate(18 0)" >
+<path d="M17 0Q34 0 34 16V34Q34 50 17 50Q0 50 0 34V16Q0 0 17 0ZM17 6Q7 6 7 16V34Q7 44 17 44Q27 44 27 34V16Q27 6 17 6Z" fill="inherit" />
+</g>
+<g transform="translate(101 0)" >
+<path d="M17 0Q34 0 34 16V34Q34 50 17 50Q0 50 0 34V16Q0 0 17 0ZM17 6Q7 6 7 16V34Q7 44 17 44Q27 44 27 34V16Q27 6 17 6Z" fill="inherit" />
+</g>
+<g transform="translate(139 0)" >
+<path d="M38 2V14Q17 8 17 15Q17 18 27 20Q42 24 41 35Q40 55 2 49V36Q25 43 25 36Q25 34 15 31Q1 27 1 16Q1 -4 38 2Z M43 1H89V14H74V50H58V14H43Z" fill="inherit" />
+</g>
+<g transform="translate(232 1)" >
+<path d="M0 0H13V5H5V8H11V12H5V17H0Z" fill="inherit" />
+</g>
+
+</g>
+
+</g>
+<g transform="translate(0 0)" fill="url(#turned)" fill-rule="evenodd" >
+<g transform="translate(67 5)" >
+<path d="M-3 0H3V49H-3Z M-13 0H-6Q-6 39 -28 50V41Q-13 31 -13 0 M13 0H6Q6 39 28 50V41Q13 31 13 0" fill="inherit" />
+</g>
+<g transform="translate(282 5) scale(.854 1)" >
+<path d="M0 0H5Q12 0 12 7V50H5V9Q5 6 0 6Z M89 0H96V50H89V36H56V29L73 0H81L64 30H89Z" fill="inherit" /><g transform="translate(18 0)" >
+<path d="M17 0Q34 0 34 16V34Q34 50 17 50Q0 50 0 34V16Q0 0 17 0ZM17 6Q7 6 7 16V34Q7 44 17 44Q27 44 27 34V16Q27 6 17 6Z" fill="inherit" />
+</g>
+<g transform="translate(101 0)" >
+<path d="M17 0Q34 0 34 16V34Q34 50 17 50Q0 50 0 34V16Q0 0 17 0ZM17 6Q7 6 7 16V34Q7 44 17 44Q27 44 27 34V16Q27 6 17 6Z" fill="inherit" />
+</g>
+<g transform="translate(139 0)" >
+<path d="M38 2V14Q17 8 17 15Q17 18 27 20Q42 24 41 35Q40 55 2 49V36Q25 43 25 36Q25 34 15 31Q1 27 1 16Q1 -4 38 2Z M43 1H89V14H74V50H58V14H43Z" fill="inherit" />
+</g>
+<g transform="translate(232 1)" >
+<path d="M0 0H13V5H5V8H11V12H5V17H0Z" fill="inherit" />
+</g>
+
+</g>
+
+</g>
+
+</g>
+</svg>

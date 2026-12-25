@@ -75,11 +75,28 @@ function theme(dark) {
   prefs.write('theme',dark ? 'night' : 'day');
 }
 
+// La copertina resta la stessa anche quando il filtro seleziona un'altra annata.
+function datedItem(item) {
+  if (!year.value || !item.variants || item.year === year.value) return item;
+  return item.variants.find(v => v.year === year.value) || item;
+}
+
+function orderItems() {
+  items.sort((a,b) => sort.value.startsWith('date-')
+    ? compareModels(datedItem(a), datedItem(b), sort.value)
+    : compareModels(a,b,sort.value));
+}
+
 function filter() {
   const words = query.value.trim().split(/\s+/).map(normalize);
   selection = items.filter(item => {
+    const dated = datedItem(item);
+    if (item.variants) {
+      showDate(item.tile.querySelector('time'),dated);
+      item.tile.setAttribute('aria-description',dated.dateLabel);
+    }
     const matches = (!brand.value || item.brand === brand.value) &&
-      (!year.value || item.year === year.value) && words.every(s => item.index.includes(s));
+      (!year.value || dated.year === year.value) && words.every(s => item.index.includes(s));
     item.tile.hidden = !matches;
     return matches;
   });
@@ -92,7 +109,8 @@ function filter() {
 function fillOptions(select, field) {
   const chosen = select.value;
   select.options.length = 1;
-  const values = [...new Set(items.map(item=>item[field]).filter(Boolean))].sort(nameOrder.compare);
+  const values = [...new Set(items.flatMap(item =>
+    [item[field], ...(item.variants || []).map(v=>v[field])]).filter(Boolean))].sort(nameOrder.compare);
   for (const value of values) select.add(new Option(value,value));
   if (values.includes(chosen)) select.value = chosen;
 }
@@ -150,10 +168,11 @@ function makeTile(item) {
       badge.alt = '';
       tile.querySelector('.caption').before(badge);
     }
-  } else if (item.variation) {
+  }
+  if (item.group ? item.description : item.variation) {
     const sub = document.createElement('span');
     sub.className = 'variant';
-    sub.textContent = item.variation;
+    sub.textContent = item.group ? item.description : item.variation;
     tile.querySelector('h2').append(sub);
   }
   tile.addEventListener('click',e=>{
@@ -169,7 +188,7 @@ function makeTile(item) {
 function render() {
   fillOptions(brand,'brand');
   fillOptions(year,'year');
-  items.sort((a,b)=>compareModels(a,b,sort.value));
+  orderItems();
   const fragment = document.createDocumentFragment();
   for (const item of items) {
     fragment.append(makeTile(item));
@@ -193,15 +212,18 @@ info.addEventListener('click',e=>{
   const r = info.getBoundingClientRect();
   if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) info.close();
 });
-query.oninput = brand.onchange = year.onchange = filter;
-sort.onchange = () => {
-  prefs.write('sort',sort.value);
-  items.sort((a,b)=>compareModels(a,b,sort.value));
+query.oninput = brand.onchange = filter;
+year.onchange = () => {
+  orderItems();
   grid.replaceChildren(...items.map(item=>item.tile));
   filter();
 };
+sort.onchange = () => {
+  prefs.write('sort',sort.value);
+  year.onchange();
+};
 $('clear').onclick = () => { query.value = ''; filter(); query.focus(); };
-$('reset').onclick = () => { query.value = brand.value = year.value = ''; filter(); query.focus(); };
+$('reset').onclick = () => { query.value = brand.value = year.value = ''; year.onchange(); query.focus(); };
 
 // Ogni vista ha un indirizzo stabile. Avanti e indietro chiudono o riaprono la scheda.
 function hashFor(item, part) {

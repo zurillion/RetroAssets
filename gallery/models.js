@@ -24,11 +24,26 @@ const models = [
   ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno'],
   ['Commodore_Plus_4', 'Commodore', 'Commodore Plus/4', '#ecb798', '', '', 'CBM Plus4 Plus 4 264 TED'],
   ['ZX_Spectrum_128K', 'Sinclair', 'ZX Spectrum 128K', '#ebaca3', '', '', 'Speccy Toastrack Toast Rack ZX128 Spectrum 128 Investrónica'],
-  ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer']
+  ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer'],
+  ['Atari_ST', 'Atari', 'Atari ST', '#b6cfea', '', '', '520ST Plus Enhanced']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Atari_ST: {
+    cover: '1040STF',
+    variants: [
+      ['520ST', '520ST', '#bcd7df', '512 KB · Floppy esterno'],
+      ['520STplus', '520ST+', '#c4d7ed', '1 MB · Floppy esterno'],
+      ['520STM', '520STM', '#bedbd1', '512 KB · Floppy esterno e uscita TV'],
+      ['520STF', '520STF', '#bedbd1', '512 KB · Floppy interno'],
+      ['1040STF', '1040STF', '#b6cfea', '1 MB · Floppy interno'],
+      ['520STFM', '520STFM', '#c4d7ed', '512 KB · Floppy interno e uscita TV'],
+      ['1040STFM', '1040STFM', '#bcd7df', '1 MB · Floppy interno e uscita TV'],
+      ['1040STE', '1040STE', '#b9c9ee', '1 MB · Grafica avanzata e audio stereo'],
+      ['520STE', '520STE', '#c3cbea', '512 KB · Grafica avanzata e audio stereo']
+    ]
+  },
   'ZX_Spectrum_128K': {
     // Il suffisso vuoto conserva i file e i link della versione originale.
     pageId: 'ZX_Spectrum_128K_varianti',
@@ -75,7 +90,16 @@ const releases = {
   'Commodore_VIC-20': '1981-05',
   Commodore_Plus_4: '1984-06',
   ZX_Spectrum_128K: '1985-09',
-  Commodore_128: '1985-07'
+  Commodore_128: '1985-07',
+  Atari_ST: '1985-07',
+  Atari_ST_520STplus: '1985-12',
+  Atari_ST_520STM: '1986-03',
+  Atari_ST_520STF: '1986-03',
+  Atari_ST_1040STF: '1986-03',
+  Atari_ST_520STFM: '1986-12',
+  Atari_ST_1040STFM: '1988-09',
+  Atari_ST_1040STE: '1989-09',
+  Atari_ST_520STE: '1989-10'
 };
 
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
@@ -125,15 +149,17 @@ function catalogue(paths) {
     const prefix = root + '_';
     if (available.has(id)) {
       const {pageId = id, comparison = 'logo', cover: suffix} = groups[id];
-      const variants = available.get(id).map(([key, variation, hue], j) => {
+      const variants = available.get(id).map(([key, variation, hue, description], j) => {
+        const debut = releases[key] || release;
         const views = [{label:'Vista completa', path:'SVG/'+key+'.svg', key:''}];
         for (const part of order) {
           const file = [key+'_'+part, prefix+part].find(f=>parts.includes(f));
           if (file) views.push({label:partLabels[part], path:'SVG/More/'+file+'.svg', key:part});
         }
         const png = 'PNG/'+key+'.png';
-        return {id:key, group:pageId, comparison, brand, name, hue, variation, number:j+1,
-          release, dateLabel, year:release.slice(0,4), views, png:paths.includes(png) ? png : null};
+        return {id:key, group:pageId, comparison, brand, name, hue, variation, description, number:j+1,
+          release:debut, year:debut.slice(0,4), views, png:paths.includes(png) ? png : null,
+          dateLabel:debut === release ? dateLabel : releaseFormat.format(new Date(debut+'-01T00:00:00Z'))};
       });
       const cover = variants.find(v=>v.id === (suffix ? prefix+suffix : id)) || variants[0];
       return {id:pageId, brand, name, hue, variation, number:i+1, release, dateLabel,

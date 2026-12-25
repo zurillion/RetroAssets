@@ -24,6 +24,18 @@ Nella scheda puoi usare la rotellina, il gesto con due dita o i tasti `+` e `−
 
 Per consultare la raccolta offline, scarica il repository, estrai i file e apri `index.html`.
 
+### [Atari ST · 520 e 1040](https://zurillion.github.io/RetroAssets/#Atari_ST)
+
+Il gruppo raccoglie nove configurazioni commerciali con tastiera integrata. In copertina compare il [1040STF](https://zurillion.github.io/RetroAssets/#Atari_ST_1040STF), spesso chiamato semplicemente 1040ST. La data del gruppo è quella del primo 520ST. Ogni scheda riporta la data della propria versione.
+
+| Scocca | Modelli | Caratteristiche |
+|---|---|---|
+| Corta | 520ST, 520ST+, 520STM | Alimentatore e floppy esterni. Il + ha 1 MB di RAM e la M indica il modulatore TV. |
+| Profonda | 520STF, 1040STF, 520STFM, 1040STFM | Floppy interno (F) e alimentatore integrato. Le versioni FM aggiungono il modulatore TV. |
+| Profonda | 520STE, 1040STE | La E sta per Enhanced. La tavolozza sale a 4096 colori e si aggiunge l’audio stereo digitale. |
+
+Le targhette sono ricostruzioni grafiche. Per rendere confrontabili le sigle sono indicati anche gli apici + e M. Il colore e la presenza di un apice possono variare tra esemplari. Per i due STFM è rappresentata la tastiera britannica, per gli altri quella statunitense. Le diverse tastiere nazionali e le revisioni dei lettori non sono conteggiate a parte.
+
 <details>
 <summary>Date di uscita e fonti</summary>
 
@@ -49,7 +61,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · presentazione con il nome Plus/4, dopo l’annuncio di gennaio come Commodore 264 |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
+| Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |
 | Settembre 1985 | [Sinclair ZX Spectrum 128K](https://www.computinghistory.org.uk/det/2584/sinclair-zx-spectrum-128/) · debutto in Spagna, seguito dal lancio britannico nel gennaio 1986 |
+| Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
+| Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
+| Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| Settembre 1988 | [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
+| Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
+| Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
 
 Per la tastiera DK’Tronics il mese esatto è incerto. L’ordinamento e il filtro usano febbraio 1983, quando la tastiera compariva già nella pubblicità su [Sinclair User n. 11, pagina 6](https://worldofspectrum.org/archive/magazines/sinclair-user/11/0/1983/2/0).
 
