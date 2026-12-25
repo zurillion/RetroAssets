@@ -81,6 +81,18 @@ Il comando con `--thumbs` rigenera tutte le anteprime. Verifica eventuali differ
 4. Per `assetVersions` usa le prime 12 cifre esadecimali dello SHA-256 dei byte di ogni asset e WebP. Riusa la versione precedente solo per file invariati. Ricalcola anche i file modificati che conservano lo stesso nome. Versiona in `index.html` i quattro riferimenti a `inventory.js`, `models.js`, `app.js` e `style.css` con lo stesso criterio. Gli SHA dei blob Git sono identificatori distinti.
 5. Confronta vecchio e nuovo inventario. Verifica che le sole aggiunte, rimozioni e variazioni di versione siano quelle previste.
 
+### Controllo automatico sul checkout completo
+
+Prima di ogni commit e di ogni push esegui dalla radice:
+
+```sh
+node gallery/check.mjs
+```
+
+Il comando funziona offline con Node.js, senza dipendenze aggiuntive. Legge i file senza modificarli. Verifica inventario, versioni, riferimenti in `index.html`, identificatori, copertine, abbinamenti tra varianti e dettagli e percorsi SVG e PNG del catalogo. Cerca anche ID duplicati e riferimenti interni mancanti negli SVG.
+
+Se termina con codice diverso da zero, correggi gli errori e ripeti il controllo prima di procedere. Per versioni o inventario obsoleti esegui `node gallery/update.mjs` dopo aver verificato i file. Un WebP assente con ripiego su SVG genera un avviso. Verifica che il ripiego sia voluto. Mantieni le prove visive e dei download nel browser quando modifichi disegni o interfaccia.
+
 ### Prova rapida del catalogo
 
 Il controllo seguente usa solo Node.js e i due file della galleria. Funziona anche con una copia parziale. Cambia l’argomento per controllare una scheda o una singola variante.

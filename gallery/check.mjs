@@ -1,0 +1,137 @@
+// Verifica offline, in sola lettura. Eseguire su un checkout completo.
+import { readFileSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { runInNewContext } from 'node:vm';
+
+const root = new URL('../', import.meta.url);
+const read = path => readFileSync(new URL(path, root));
+const errors = new Set();
+const warnings = [];
+function check(ok, message) {
+  if (!ok) errors.add(message);
+}
+
+function files(dir, ext) {
+  return readdirSync(new URL(dir + '/', root), {withFileTypes:true})
+    .filter(f => f.isFile() && !f.name.startsWith('.') && f.name.endsWith(ext))
+    .map(f => dir + '/' + f.name).sort();
+}
+
+function compare(actual, expected, label) {
+  const found = new Set(actual);
+  const wanted = new Set(expected);
+  for (const key of actual) check(wanted.has(key), label + ' inatteso · ' + key);
+  for (const key of expected) check(found.has(key), label + ' mancante · ' + key);
+  check(found.size === actual.length, label + ' con duplicati');
+  if (actual.length === expected.length && actual.every(key => wanted.has(key))) {
+    check(actual.every((key,i) => key === expected[i]), label + ' fuori ordine');
+  }
+}
+
+function version(path) {
+  const bytes = read(path);
+  check(bytes.length, 'File vuoto · ' + path);
+  if (path.endsWith('.svg')) {
+    const svg = bytes.toString();
+    const ids = new Set();
+    for (const [,id] of svg.matchAll(/\sid\s*=\s*["']([^"']+)["']/g)) {
+      check(!ids.has(id), path + ' · ID duplicato #' + id);
+      ids.add(id);
+    }
+    for (const [,id] of svg.matchAll(/(?:\bhref\s*=\s*["']|url\(\s*["']?)#([^"'\s)]+)/g)) {
+      check(ids.has(id), path + ' · riferimento assente #' + id);
+    }
+  }
+  return createHash('sha256').update(bytes).digest('hex').slice(0,12);
+}
+
+const svg = files('SVG', '.svg');
+const parts = files('SVG/More', '.svg');
+const png = files('PNG', '.png');
+const thumbs = files('gallery/thumbs', '.webp');
+const assets = [...svg, ...parts, ...png];
+const paths = new Set(assets);
+const { inventory, previewIds, assetVersions, models, groups, partLabels, list } =
+  runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
+    '({inventory, previewIds, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
+  ].join('\n'));
+
+compare(inventory, assets, 'Percorso in inventory');
+compare(previewIds, thumbs.map(p => p.slice('gallery/thumbs/'.length,-5)), 'ID in previewIds');
+compare(Object.keys(assetVersions).sort(), [...assets,...thumbs].sort(), 'Percorso in assetVersions');
+for (const path of [...assets,...thumbs]) {
+  check(assetVersions[path] === version(path), 'Versione da aggiornare · ' + path);
+}
+const html = read('index.html').toString();
+for (const file of ['inventory.js','models.js','app.js','style.css']) {
+  const path = 'gallery/' + file;
+  const attr = file.endsWith('.css') ? 'href' : 'src';
+  check(html.includes(attr + '="' + path + '?v=' + version(path) + '"'), 'index.html · ' + path);
+}
+
+// Il catalogo può ripiegare sulla prima variante o scoprire SVG senza anagrafica.
+// Prima di pubblicare, controlliamo invece tutte le voci dichiarate.
+const routes = new Set();
+const drawings = new Set();
+const usedParts = new Set();
+function route(id) {
+  check(!routes.has(id), 'ID duplicato · ' + id);
+  routes.add(id);
+}
+for (const [id,,,,,base] of models) {
+  const group = groups[id];
+  const page = group?.pageId ?? id;
+  const card = list.find(m => m.id === page);
+  check(card, 'Scheda assente · ' + page);
+  const key = suffix => suffix ? id + '_' + suffix : id;
+  if (group) {
+    route(page);
+    check(card?.cover?.id === key(group.cover), 'Copertina errata · ' + page);
+  }
+  for (const [suffix] of group?.variants ?? [['']]) {
+    const name = key(suffix);
+    route(name);
+    drawings.add(name);
+    const item = group ? card?.variants?.find(v => v.id === name) : card;
+    check(paths.has('SVG/' + name + '.svg'), 'SVG mancante · ' + name);
+    check(paths.has('PNG/' + name + '.png'), 'PNG mancante · ' + name);
+    if (!previewIds.includes(name)) warnings.push('Anteprima SVG al posto del WebP · ' + name);
+    if (!item) {
+      errors.add('Modello assente · ' + name);
+      continue;
+    }
+    check(item.png === 'PNG/' + name + '.png', 'Download PNG errato · ' + name);
+    check(item.views[0]?.path === 'SVG/' + name + '.svg' && item.views[0].key === '',
+      'Vista completa errata · ' + name);
+    const details = new Map();
+    for (const view of item.views.slice(1)) {
+      check(view.key && !details.has(view.key), 'Dettaglio duplicato · ' + name + '/' + view.key);
+      check(view.label === partLabels[view.key], 'Etichetta errata · ' + view.path);
+      details.set(view.key, view.path);
+      usedParts.add(view.path);
+    }
+    for (const part of Object.keys(partLabels)) {
+      const common = 'SVG/More/' + (base || id) + '_' + part + '.svg';
+      const specific = 'SVG/More/' + name + '_' + part + '.svg';
+      let expected = paths.has(specific) ? specific : paths.has(common) ? common : undefined;
+      if ((base || id) === 'TRS-80_Model_I' &&
+          (base ? part === 'targhetta' : ['tastierino','targhetta_orizzontale'].includes(part))) expected = undefined;
+      if ((base || id) === 'TRS-80_Color_Computer_2' &&
+          part === (base ? 'targhetta' : 'targhetta_64K')) expected = undefined;
+      check(details.get(part) === expected, 'Dettaglio errato · ' + name + '/' + part);
+    }
+    if (item.comparison) check(details.has(item.comparison), 'Confronto assente · ' + name);
+  }
+}
+for (const id of Object.keys(groups)) check(models.some(row => row[0] === id), 'Gruppo senza scheda · ' + id);
+for (const path of [...svg,...png,...thumbs]) {
+  const id = path.slice(path.lastIndexOf('/') + 1, path.lastIndexOf('.'));
+  check(drawings.has(id), 'File senza modello · ' + path);
+}
+for (const path of parts) check(usedParts.has(path), 'Dettaglio irraggiungibile · ' + path);
+
+for (const warning of warnings) console.warn('Avviso · ' + warning);
+for (const error of errors) console.error('Errore · ' + error);
+if (errors.size) process.exitCode = 1;
+else console.log('OK ·', list.length, 'schede,', svg.length, 'disegni,', parts.length,
+  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP');
