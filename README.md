@@ -36,7 +36,7 @@ Il [130XE](https://www.atarimuseum.de/130xe.htm) ha 128 KB di RAM e la porta di 
 
 Il numero indica i MB di RAM. Ai MEGA ST2 e ST4 del 1987 si affiancano in galleria i MEGA 1, 2 e 4 del 1989, con la sigla più corta. Il [confronto dei frontali](https://www.atarimuseum.info/bilder/st/megast_oldnew.JPG) mostra il passaggio dal pulsante lungo sotto la fessura al pulsante piccolo sulla destra. Sono configurazioni rappresentative. Esistono anche [ST4 con il lettore più recente](https://www.atarimuseum.de/bilder/st/megast_frontb.JPG).
 
-La tastiera USA è collegata al fianco sinistro con il cavo a spirale descritto da [ST-Log](https://www.atarimagazines.com/st-log/issue18/65_1_MEGA_MACROCOSM.php). Le proporzioni fra le scocche e la curva del cavo sono stimate. La vista dall’alto include una fascia frontale per mostrare il lettore e la targhetta.
+La tastiera USA è collegata al fianco sinistro con il cavo a spirale descritto da [ST-Log](https://www.atarimagazines.com/st-log/issue18/65_1_MEGA_MACROCOSM.php). Le proporzioni fra le scocche e la curva del cavo sono stimate. Nella scheda di ogni variante, sotto la vista dall’alto, compare un disegno separato del frontale con lettore e targhetta. Per scaricarlo in SVG scegli «Pannello frontale» nel menu dei dettagli.
 
 ### [Atari XEGS · Console e tastiera USA](https://zurillion.github.io/RetroAssets/#Atari_XEGS)
 

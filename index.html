@@ -7,10 +7,10 @@
   <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css?v=28692e3d40a7">
-  <script defer src="gallery/inventory.js?v=a3a4222747e2"></script>
+  <link rel="stylesheet" href="gallery/style.css?v=ec4aa5e173d7">
+  <script defer src="gallery/inventory.js?v=849da70d9566"></script>
   <script defer src="gallery/models.js?v=776235a812f3"></script>
-  <script defer src="gallery/app.js?v=fd64e25431ec"></script>
+  <script defer src="gallery/app.js?v=427c238a5cbc"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -132,7 +132,10 @@
         <button class="icon close" id="close" autofocus title="Chiudi (Esc)" aria-label="Chiudi"><svg><use href="#i-close"/></svg></button>
       </div>
       <div id="stage">
-        <img id="image" alt="" draggable="false">
+        <div id="artwork">
+          <img id="image" alt="" draggable="false">
+          <img id="front" alt="" draggable="false" hidden>
+        </div>
         <span id="error" hidden>Immagine non disponibile. <a id="raw-link" target="_blank" rel="noopener">Apri su GitHub</a></span>
       </div>
       <div class="viewer-foot">

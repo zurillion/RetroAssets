@@ -4,6 +4,8 @@ const $ = id => document.getElementById(id);
 const grid = $('grid'), query = $('query'), brand = $('brand');
 const year = $('year'), sort = $('sort');
 const viewer = $('viewer'), info = $('info'), stage = $('stage'), image = $('image');
+const artwork = $('artwork'), front = $('front');
+const frontGap = .07;
 const repo = 'zurillion/RetroAssets';
 function assetURL(path) {
   const encoded = path.split('/').map(encodeURIComponent).join('/');
@@ -295,11 +297,28 @@ function show(item, part = item.views[0]) {
   if (!viewer.open) viewer.showModal();
   fit();
   image.alt = titleOf(item) + (part.key ? ', ' + part.label : '');
-  const source = assetURL(part.path);
-  image.onload = () => { if (viewer.open) { stage.classList.add('ready'); fit(); } };
-  image.onerror = () => { $('error').hidden = false; };
-  image.src = source;
-  if (image.complete && image.naturalWidth) image.onload();
+  const panel = !part.key && item.views.find(v => v.key === 'frontale');
+  front.hidden = !panel;
+  front.style.marginTop = (frontGap * 100) + '%';
+  front.alt = panel ? titleOf(item) + ', ' + panel.label : '';
+  const images = panel ? [image, front] : [image];
+  function ready() {
+    if (!viewer.open || detail !== part || stage.classList.contains('ready')) return;
+    if (!images.every(img => img.complete && img.naturalWidth)) return;
+    stage.classList.add('ready');
+    fit();
+  }
+  for (const img of images) {
+    img.onload = ready;
+    img.onerror = () => { $('error').hidden = false; };
+  }
+  if (panel) front.src = assetURL(panel.path);
+  else {
+    front.onload = front.onerror = null;
+    front.removeAttribute('src');
+  }
+  image.src = assetURL(part.path);
+  ready();
 }
 
 function replace(item,part=item.views[0]) {
@@ -373,10 +392,10 @@ function draw() {
   const limitX = Math.max(0,(rw-w)/2), limitY = Math.max(0,(rh-h)/2);
   cx = clamp(cx,-limitX,limitX);
   cy = clamp(cy,-limitY,limitY);
-  image.style.width = rw+'px';
-  image.style.height = rh+'px';
-  image.style.left = (w-rw)/2 + cx + 'px';
-  image.style.top = (h-rh)/2 + cy + 'px';
+  artwork.style.width = rw+'px';
+  artwork.style.height = rh+'px';
+  artwork.style.left = (w-rw)/2 + cx + 'px';
+  artwork.style.top = (h-rh)/2 + cy + 'px';
   stage.classList.toggle('zoomed',zoom>1);
   $('scale').textContent = Math.round(100*zoom)+'%';
   $('smaller').disabled = $('fit').disabled = zoom<=1;
@@ -386,7 +405,9 @@ function fit() {
   if (!viewer.open) return;
   w = stage.clientWidth;
   h = stage.clientHeight;
-  const ratio = image.naturalWidth / image.naturalHeight || 1;
+  // Entrambe le viste occupano la stessa larghezza e si ingrandiscono insieme.
+  const extra = front.hidden ? 0 : frontGap + front.naturalHeight / front.naturalWidth;
+  const ratio = 1 / (image.naturalHeight / image.naturalWidth + extra) || 1;
   baseW = Math.min(w * (w<700 ? .95 : .87), h*.9*ratio);
   baseH = baseW/ratio;
   zoom = 1;
