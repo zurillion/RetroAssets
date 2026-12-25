@@ -27,6 +27,7 @@ const inventory = [
   "SVG/ZX80.svg",
   "SVG/ZX81.svg",
   "SVG/ZX_Spectrum_128K.svg",
+  "SVG/ZX_Spectrum_128K_Colori_48K.svg",
   "SVG/ZX_Spectrum_48K.svg",
   "SVG/More/Acorn_Electron_logo.svg",
   "SVG/More/Acorn_Electron_pannello.svg",
@@ -85,6 +86,7 @@ const inventory = [
   "SVG/More/ZX81_logo.svg",
   "SVG/More/ZX81_modello.svg",
   "SVG/More/ZX81_tastiera.svg",
+  "SVG/More/ZX_Spectrum_128K_Colori_48K_tastiera.svg",
   "SVG/More/ZX_Spectrum_128K_logo.svg",
   "SVG/More/ZX_Spectrum_128K_modello.svg",
   "SVG/More/ZX_Spectrum_128K_tastiera.svg",
@@ -118,6 +120,7 @@ const inventory = [
   "PNG/ZX80.png",
   "PNG/ZX81.png",
   "PNG/ZX_Spectrum_128K.png",
+  "PNG/ZX_Spectrum_128K_Colori_48K.png",
   "PNG/ZX_Spectrum_48K.png"
 ];
 const previewIds = [
@@ -148,6 +151,7 @@ const previewIds = [
   "ZX80",
   "ZX81",
   "ZX_Spectrum_128K",
+  "ZX_Spectrum_128K_Colori_48K",
   "ZX_Spectrum_48K"
 ];
 const assetVersions = {
@@ -178,6 +182,7 @@ const assetVersions = {
   "SVG/ZX80.svg": "10e505375f4c",
   "SVG/ZX81.svg": "502dba50627a",
   "SVG/ZX_Spectrum_128K.svg": "7328b23d1a72",
+  "SVG/ZX_Spectrum_128K_Colori_48K.svg": "780133ac0d3c",
   "SVG/ZX_Spectrum_48K.svg": "f878d94bb213",
   "SVG/More/Acorn_Electron_logo.svg": "4d919a67c906",
   "SVG/More/Acorn_Electron_pannello.svg": "a8a2e71783c3",
@@ -236,6 +241,7 @@ const assetVersions = {
   "SVG/More/ZX81_logo.svg": "7fb9f280bb64",
   "SVG/More/ZX81_modello.svg": "9d33b5f705e2",
   "SVG/More/ZX81_tastiera.svg": "50e56d14c4b4",
+  "SVG/More/ZX_Spectrum_128K_Colori_48K_tastiera.svg": "736fc690505f",
   "SVG/More/ZX_Spectrum_128K_logo.svg": "c1fbc559df4b",
   "SVG/More/ZX_Spectrum_128K_modello.svg": "fca44cbc2205",
   "SVG/More/ZX_Spectrum_128K_tastiera.svg": "2188f31521f0",
@@ -269,6 +275,7 @@ const assetVersions = {
   "PNG/ZX80.png": "ced8eb7af206",
   "PNG/ZX81.png": "8e9fbb827ebc",
   "PNG/ZX_Spectrum_128K.png": "f4cdb3f5943e",
+  "PNG/ZX_Spectrum_128K_Colori_48K.png": "4c5bfe0441dc",
   "PNG/ZX_Spectrum_48K.png": "8203b98b58be",
   "gallery/thumbs/Acorn_Electron.webp": "078c72ced7dd",
   "gallery/thumbs/Amstrad_CPC_464.webp": "abfea6b21d6a",
@@ -297,5 +304,6 @@ const assetVersions = {
   "gallery/thumbs/ZX80.webp": "be23c76bb88a",
   "gallery/thumbs/ZX81.webp": "54116790c0c8",
   "gallery/thumbs/ZX_Spectrum_128K.webp": "f99ce55fc3f4",
+  "gallery/thumbs/ZX_Spectrum_128K_Colori_48K.webp": "80a5ecd3eba9",
   "gallery/thumbs/ZX_Spectrum_48K.webp": "c886415afa5c"
 };

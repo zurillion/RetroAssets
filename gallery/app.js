@@ -142,11 +142,11 @@ function makeTile(item) {
   if (item.group) {
     tile.querySelector('h2').textContent = item.variation;
     tile.querySelector('.producer').textContent = 'Variante';
-    const logo = item.views.find(v=>v.key==='logo');
-    if (logo) {
+    const comparison = item.views.find(v=>v.key===item.comparison);
+    if (comparison) {
       const badge = document.createElement('img');
       badge.className = 'badge-preview';
-      badge.src = assetURL(logo.path);
+      badge.src = assetURL(comparison.path);
       badge.alt = '';
       tile.querySelector('.caption').before(badge);
     }

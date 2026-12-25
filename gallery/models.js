@@ -28,6 +28,16 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  'ZX_Spectrum_128K': {
+    // Il suffisso vuoto conserva i file e i link della versione originale.
+    pageId: 'ZX_Spectrum_128K_varianti',
+    cover: '',
+    comparison: 'tastiera',
+    variants: [
+      ['', 'Serigrafie originali', '#ebaca3'],
+      ['Colori_48K', 'Colori del 48K', '#acd7d2']
+    ]
+  },
   'Commodore_VIC-20': {
     cover: 'Strisce',
     variants: [
@@ -96,9 +106,10 @@ function catalogue(paths) {
   const members = new Set();
   const available = new Map();
   for (const [id, group] of Object.entries(groups)) {
-    const present = group.variants.filter(([suffix]) => bases.includes(id+'_'+suffix));
+    const present = group.variants.map(([suffix, ...rest]) => [suffix ? id+'_'+suffix : id, ...rest])
+      .filter(([key]) => bases.includes(key));
     if (present.length) available.set(id, present);
-    for (const [suffix] of present) members.add(id+'_'+suffix);
+    for (const [key] of present) members.add(key);
   }
   const keys = [...known.keys()].filter(id => bases.includes(id) || available.has(id))
     .concat(bases.filter(id => !known.has(id) && !members.has(id)).sort());
@@ -111,19 +122,19 @@ function catalogue(paths) {
     const dateLabel = root === 'DK_Tronics' ? 'entro '+month : month;
     const prefix = root + '_';
     if (available.has(id)) {
-      const variants = available.get(id).map(([suffix, variation, hue], j) => {
-        const key = prefix + suffix;
+      const {pageId = id, comparison = 'logo', cover: suffix} = groups[id];
+      const variants = available.get(id).map(([key, variation, hue], j) => {
         const views = [{label:'Vista completa', path:'SVG/'+key+'.svg', key:''}];
         for (const part of order) {
           const file = [key+'_'+part, prefix+part].find(f=>parts.includes(f));
           if (file) views.push({label:partLabels[part], path:'SVG/More/'+file+'.svg', key:part});
         }
         const png = 'PNG/'+key+'.png';
-        return {id:key, group:id, brand, name, hue, variation, number:j+1,
+        return {id:key, group:pageId, comparison, brand, name, hue, variation, number:j+1,
           release, dateLabel, year:release.slice(0,4), views, png:paths.includes(png) ? png : null};
       });
-      const cover = variants.find(v=>v.id === prefix+groups[id].cover) || variants[0];
-      return {id, brand, name, hue, variation, number:i+1, release, dateLabel,
+      const cover = variants.find(v=>v.id === (suffix ? prefix+suffix : id)) || variants[0];
+      return {id:pageId, brand, name, hue, variation, number:i+1, release, dateLabel,
         year:release.slice(0,4), variants, cover, views:cover.views,
         aliases:[aliases, ...variants.map(v=>v.variation)].join(' ')};
     }
