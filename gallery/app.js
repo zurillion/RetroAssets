@@ -6,6 +6,8 @@ const year = $('year'), sort = $('sort');
 const viewer = $('viewer'), info = $('info'), stage = $('stage'), image = $('image');
 const artwork = $('artwork'), front = $('front');
 const frontGap = .07;
+// Solo queste viste dall’alto richiedono un secondo SVG nella vista completa.
+const separateFronts = new Set(['Atari_Mega_ST', 'Atari_Mega_STE', 'Atari_TT030']);
 const repo = 'zurillion/RetroAssets';
 function assetURL(path) {
   const encoded = path.split('/').map(encodeURIComponent).join('/');
@@ -297,7 +299,7 @@ function show(item, part = item.views[0]) {
   if (!viewer.open) viewer.showModal();
   fit();
   image.alt = titleOf(item) + (part.key ? ', ' + part.label : '');
-  const panel = !part.key && item.views.find(v => v.key === 'frontale');
+  const panel = !part.key && separateFronts.has(item.group || item.id) && item.views.find(v => v.key === 'frontale');
   front.hidden = !panel;
   front.style.marginTop = (frontGap * 100) + '%';
   front.alt = panel ? titleOf(item) + ', ' + panel.label : '';
