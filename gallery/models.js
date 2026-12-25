@@ -35,7 +35,8 @@ const models = [
   ['Atari_400', 'Atari', 'Atari 400', '#e7bf8f', '', '', 'Atari400 A400 Candy membrana 8 bit'],
   ['Atari_800XL', 'Atari', 'Atari 800XL', '#d2c5ad', '', '', 'Atari800XL 800 XL 8 bit 64 KB'],
   ['Atari_600XL', 'Atari', 'Atari 600XL', '#bdd4ce', '', '', 'Atari600XL 600 XL 8 bit 16 KB'],
-  ['Atari_800XE', 'Atari', 'Atari 800XE', '#d2cadc', '', '', 'Atari800XE 800 XE 8 bit 64 KB ATASCII']
+  ['Atari_800XE', 'Atari', 'Atari 800XE', '#d2cadc', '', '', 'Atari800XE 800 XE 8 bit 64 KB ATASCII'],
+  ['Atari_1200XL', 'Atari', 'Atari 1200XL', '#d2c3ad', '', '', 'Atari1200XL 1200 XL 8 bit 64 KB']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -103,6 +104,7 @@ const releases = {
   Commodore_64: '1982-08',
   Atari_400: '1979-11',
   Atari_800: '1979-11',
+  Atari_1200XL: '1983-03',
   Atari_600XL: '1983-11',
   Atari_800XL: '1983-12',
   Apple_IIe: '1983-01',
