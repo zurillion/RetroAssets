@@ -23,7 +23,11 @@ const prefs = {
 };
 // Usa l'inventario versionato insieme a models.js. Il ramo main può già
 // contenere varianti che questa versione della pagina non conosce.
-const items = catalogue(inventory);
+const grouped = catalogue(inventory);
+const singles = grouped.flatMap(item => item.variants || [item])
+  .map((item,i) => ({...item, number:i+1}));
+const split = $('split');
+let items;
 let selection = [], current, detail, session = [];
 let previousTile = null, family = null, galleryY = 0;
 const familyTitle = () => family ? family.name+' · RetroAssets' : pageTitle;
@@ -127,7 +131,7 @@ function showDate(time,item) {
   else time.removeAttribute('datetime');
 }
 
-function makeTile(item) {
+function makeTile(item, inFamily = false) {
   const tile = $('tile').content.firstElementChild.cloneNode(true);
   const preview = item.cover || item;
   item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,item.dateLabel,...item.views.slice(1).map(v=>v.label)].join(' '));
@@ -162,7 +166,7 @@ function makeTile(item) {
   tile.querySelector('.producer').textContent = item.brand;
   showDate(tile.querySelector('time'),item);
   tile.querySelector('h2').textContent = item.name;
-  if (item.group) {
+  if (inFamily) {
     tile.querySelector('h2').textContent = item.variation;
     tile.querySelector('.producer').textContent = 'Variante';
     const comparison = item.views.find(v=>v.key===item.comparison);
@@ -174,10 +178,10 @@ function makeTile(item) {
       tile.querySelector('.caption').before(badge);
     }
   }
-  if (item.group ? item.description : item.variation) {
+  if (inFamily ? item.description : item.variation) {
     const sub = document.createElement('span');
     sub.className = 'variant';
-    sub.textContent = item.group ? item.description : item.variation;
+    sub.textContent = inFamily ? item.description : item.variation;
     tile.querySelector('h2').append(sub);
   }
   tile.addEventListener('click',e=>{
@@ -191,6 +195,7 @@ function makeTile(item) {
 }
 
 function render() {
+  items = split.checked ? singles : grouped;
   fillOptions(brand,'brand');
   fillOptions(year,'year');
   orderItems();
@@ -217,6 +222,10 @@ info.addEventListener('click',e=>{
   const r = info.getBoundingClientRect();
   if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) info.close();
 });
+split.onchange = () => {
+  prefs.write('split', String(split.checked));
+  render();
+};
 query.oninput = brand.onchange = filter;
 year.onchange = () => {
   orderItems();
@@ -253,7 +262,7 @@ function setFamily(group) {
   if (group) {
     $('family-name').textContent = group.name;
     $('family-count').textContent = group.variants.length+' varianti';
-    $('variants').replaceChildren(...group.variants.map(makeTile));
+    $('variants').replaceChildren(...group.variants.map(v => makeTile(v,true)));
     window.scrollTo(0,0);
     $('family-name').focus({preventScroll:true});
   } else {
@@ -364,6 +373,15 @@ function openHash() {
   let id, key;
   try { [id,key] = location.hash.slice(1).split('/').map(decodeURIComponent); }
   catch { id = ''; }
+  // Un link diretto a una famiglia resta valido anche in modalità separata.
+  if (split.checked && grouped.some(it => it.variants && it.id === id)) {
+    split.checked = false;
+    render();
+  }
+  if (!id && family && !split.checked && prefs.read('split') === 'true') {
+    split.checked = true;
+    render();
+  }
   const group = items.find(it=>it.variants && (it.id===id || it.variants.some(v=>v.id===id))) || null;
   const item = (group ? group.variants : items).find(it=>it.id===id);
   if (!item || family !== group) closeViewer();
@@ -509,5 +527,6 @@ theme(prefs.read('theme')==='night');
 layout(prefs.read('view')==='list');
 const savedSort = prefs.read('sort');
 if ([...sort.options].some(option=>option.value===savedSort)) sort.value = savedSort;
+split.checked = prefs.read('split') === 'true';
 render();
 openHash();

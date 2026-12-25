@@ -7,10 +7,10 @@
   <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css?v=ec4aa5e173d7">
+  <link rel="stylesheet" href="gallery/style.css?v=84c7b1ed5b9b">
   <script defer src="gallery/inventory.js?v=04b9af89abb9"></script>
   <script defer src="gallery/models.js?v=43fb17a48775"></script>
-  <script defer src="gallery/app.js?v=68e6abe16e81"></script>
+  <script defer src="gallery/app.js?v=2a0f5a4c0f87"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -48,9 +48,12 @@
   <main class="wrap">
     <section id="collection">
     <div class="intro">
-      <div>
+      <div class="collection-heading">
+        <div>
         <p class="eyebrow"><span class="led"></span>Galleria<span aria-hidden="true">/</span><span id="count" aria-live="polite"></span></p>
         <h1>Home computer<span class="cursor" aria-hidden="true"></span></h1>
+        </div>
+        <label class="split-control"><input type="checkbox" role="switch" id="split" aria-controls="grid">Separa varianti</label>
       </div>
       <div class="tools" role="search" aria-label="Filtra la collezione">
         <div class="search">
