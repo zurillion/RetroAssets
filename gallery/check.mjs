@@ -75,6 +75,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      'ZX_Spectrum_Plus2_AB',
       'Commodore_Educator_64_varianti', 'Commodore_Educator_64',
       'Commodore_Educator_64_PET', 'Commodore_Educator_64_4064',
       'Commodore_64_C','Commodore_64_C_seconda_serie','Commodore_64_Aldi','Commodore_64_G','Amiga_2000_2500','Amiga_2000_1500','Amiga_4000_T','Commodore_128_DCR'].includes(entry.id);

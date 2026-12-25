@@ -26,6 +26,8 @@ const models = [
   ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY'],
   ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno VIC1001 VIC-1001 Giappone katakana PET Microgramma Eurostile Euro Lechmere VIC21 VIC-21'],
   ['Commodore_Plus_4', 'Commodore', 'Commodore Plus/4', '#ecb798', '', '', 'CBM Plus4 Plus 4 264 TED'],
+  ['ZX_Spectrum_Plus2', 'Sinclair', 'ZX Spectrum +2', '#b6dce5', '', '', 'Amstrad Plus 2 Plus2A Plus2B +2A +2B 128K Datacorder'],
+  ['ZX_Spectrum_Plus3', 'Sinclair', 'ZX Spectrum +3', '#f4c274', '', '', 'Amstrad Plus 3 Plus3B +3B 128K FDD floppy', 'Tastiera britannica'],
   ['ZX_Spectrum_128K', 'Sinclair', 'ZX Spectrum 128K', '#ebaca3', '', '', 'Speccy Toastrack Toast Rack ZX128 Spectrum 128 Investrónica'],
   ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer C128D C128DCR 128D 128DCR 1571'],
   ['Atari_ST', 'Atari', 'Atari ST', '#b6cfea', '', '', '260 ST 260ST 520ST Plus Enhanced'],
@@ -63,6 +65,15 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  ZX_Spectrum_Plus2: {
+    pageId: 'ZX_Spectrum_Plus2_varianti',
+    cover: '',
+    comparison: null,
+    variants: [
+      ['', '+2 grigio', '#b6dce5', 'Simboli sui pulsanti', 'Tastiera britannica'],
+      ['AB', '+2A / +2B', '#eac4b2', 'Scocca nera · simboli sopra i pulsanti', 'Tastiera britannica']
+    ]
+  },
   ZX_Spectrum: {
     cover: '48K', // Mantiene il collegamento storico alla tastiera scura.
     comparison: null,
@@ -236,6 +247,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  ZX_Spectrum_Plus2: '1986-09',
+  ZX_Spectrum_Plus2_AB: '1987',
+  ZX_Spectrum_Plus3: '1987-05',
   Commodore_Educator_64: '1983',
   'Commodore_SX-64': '1984-01',
   Amiga_CD32: '1993-09',

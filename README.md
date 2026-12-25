@@ -141,14 +141,17 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
 | 1986 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · prima tastiera, mese di vendita incerto |
 | Seconda metà 1986 | [Commodore 128DCR](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/commodore-128d) · versione in acciaio, mese incerto |
+| Settembre 1986 | [ZX Spectrum +2](https://z00m.speccy.cz/files/ZXF11.pdf#page=18) · [Grigio, con comandi sul registratore](https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus2_(retouched).jpg). |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
 | Metà 1987 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · periodo indicativo per la nuova tastiera |
 | Marzo 1987 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000_varianti) · La famiglia comprende [A2500](https://www.esocop.org/model.php?id=156) (1989 secondo ESOCOP, dopo la presentazione del 1988) e [A1500](https://www.esocop.org/model.php?id=305) (1990). Mese incerto per entrambi. Per confrontare i tre frontali si usa la stessa tastiera USA, anche sul modello britannico, come ricostruzione. [Fonte](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-2000/) |
+| Maggio 1987 | [ZX Spectrum +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B) · Lancio del 16 maggio. [Lettore da 3″ e frontale](https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus3.jpeg). La revisione +3B del 1988 mantiene il medesimo involucro. |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
 | Fine estate 1987 | [Commodore 64 Aldi](https://retroport.de/aldi-verkaufsversion/) · distribuzione tedesca |
 | Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
 | Settembre 1987 | [Atari MEGA ST2 e ST4](https://www.atarimuseum.de/megast.htm) · uscita USA secondo la cronologia narrativa del museo, dopo il lancio europeo. La scheda tecnica riporta ottobre |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
+| 1987 | [ZX Spectrum +2A](https://www.computinghistory.org.uk/det/32520/Sinclair-ZX-Spectrum-2A/) · Mese incerto. [Simboli sopra i pulsanti](https://oldcomputer.info/8bit/zxplus2/index.htm). Vista superiore britannica condivisa con il [+2B](https://www.computinghistory.org.uk/det/48441/Sinclair-ZX-Spectrum-2B/). La sigla sul coperchio resta +2. |
 | 1988 | [Commodore 64G](https://www.sidspieler.de/c64g.html) · mercato di lingua tedesca, mese incerto |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
