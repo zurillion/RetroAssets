@@ -52,11 +52,22 @@ const models = [
   ['Amiga_1200', 'Commodore', 'Amiga 1200', '#ccdfc6', '', '', 'A1200 A1200HD Amiga 1200HD'],
   ['Amiga_1000', 'Commodore', 'Amiga 1000', '#eed2b6', '', '', 'A1000 Lorraine', 'Tastiera USA'],
   ['Amiga_2000', 'Commodore', 'Amiga 2000', '#bed5e7', '', '', 'A2000 A1500 A2500 Amiga 1500 Amiga 2500'],
-  ['Amiga_3000', 'Commodore', 'Amiga 3000', '#d6c9e6', '', '', 'Amiga A3000 A3000UX A3000T Unix AMIX']
+  ['Amiga_3000', 'Commodore', 'Amiga 3000', '#d6c9e6', '', '', 'Amiga A3000 A3000UX A3000T Unix AMIX'],
+  ['Amiga_4000', 'Commodore', 'Amiga 4000', '#ccdfc6', '', '', 'Amiga A4000 A4000T 68040 68EC030 4000/030 4000/040']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Amiga_4000: {
+    pageId: 'Amiga_4000_varianti',
+    cover: '',
+    comparison: 'targhetta',
+    variants: [
+      ['', 'A4000/040', '#bed5e7', 'Desktop · 68040', 'Tastiera USA'],
+      ['030', 'A4000/030', '#d6c9e6', 'Desktop · 68EC030', 'Tastiera USA'],
+      ['T', 'A4000T', '#ccdfc6', 'Tower Commodore', 'Tastiera USA']
+    ]
+  },
   Amiga_3000: {
     pageId: 'Amiga_3000_varianti',
     cover: '',
@@ -188,6 +199,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Amiga_4000_T: '1994',
+  Amiga_4000_030: '1993-04',
+  Amiga_4000: '1992-09',
   Amiga_3000_T: '1991-10',
   Amiga_3000_UX: '1991-01',
   Amiga_3000: '1990-04',
