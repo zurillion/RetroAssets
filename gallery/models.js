@@ -30,11 +30,23 @@ const models = [
   ['Oric_Atmos', 'Oric', 'Oric Atmos', '#efad97', '', '', '48K 48 KB Oric International'],
   ['Commodore_16', 'Commodore', 'Commodore 16', '#9ccee1', '', '', 'C16 C 16 CBM 16 TED 264'],
   ['Commodore_116', 'Commodore', 'Commodore 116', '#a7c7d4', '', '', 'C116 C 116 C-116 CBM 116 TED 264 gomma'],
-  ['Apple_IIc', 'Apple', 'Apple IIc', '#c4d6bb', '', '', 'Apple 2c 2c+ IIc+ IIc Plus 65C02 USA QWERTY']
+  ['Apple_IIc', 'Apple', 'Apple IIc', '#c4d6bb', '', '', 'Apple 2c 2c+ IIc+ IIc Plus 65C02 USA QWERTY'],
+  ['Amiga_500', 'Commodore', 'Amiga 500', '#bdd4e5', '', '', 'A500 A-500 A500+ A500 Plus CBM Chicken Lips Hi-Tek']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Amiga_500: {
+    pageId: 'Amiga_500_varianti',
+    cover: '',
+    comparison: 'targhetta',
+    variants: [
+      ['Prima_serie', 'Prima serie', '#e4c9ac', 'Marchio in rilievo · Tastiera USA'],
+      ['', 'Marchio quadrato', '#bdd4e5', 'C= argentata · Tastiera italiana'],
+      ['A500', 'Targhetta A-500', '#c4d6be', 'Targhetta lunga · Tastiera italiana'],
+      ['Plus', 'Plus', '#d2c7e4', 'A-500 Plus · Tastiera italiana']
+    ]
+  },
   Apple_IIc: {
     pageId: 'Apple_IIc_varianti',
     cover: '',
@@ -89,6 +101,8 @@ const releases = {
   Apple_IIe: '1983-01',
   Apple_IIc: '1984-04',
   Apple_IIc_Plus: '1988-09',
+  Amiga_500: '1987-10',
+  Amiga_500_Plus: '1991-11',
   Amstrad_CPC_464: '1984-06',
   'Oric-1': '1983-01',
   'TI-99_4A': '1981-06',

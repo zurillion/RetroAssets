@@ -71,9 +71,11 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
+| Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
 
 Per la tastiera DK’Tronics il mese esatto è incerto. L’ordinamento e il filtro usano febbraio 1983, quando la tastiera compariva già nella pubblicità su [Sinclair User n. 11, pagina 6](https://worldofspectrum.org/archive/magazines/sinclair-user/11/0/1983/2/0).
 
@@ -89,3 +91,18 @@ Le [due varianti](https://zurillion.github.io/RetroAssets/#Apple_IIc_varianti) r
 Sul [IIc Plus](https://zurillion.github.io/RetroAssets/#Apple_IIc_Plus) la griglia è continua. Accanto a **keyboard** compare il cursore **volume**. Return occupa due file, Option prende il posto della mela piena e la barra spaziatrice si accorcia. Le tonalità della plastica sono stimate dalle foto, escludendo l’ingiallimento.
 
 Il [IIc originale](https://apple2online.com/wp-content/uploads/Apple-IIc-Annonymous.pdf#page=4) usa un 65C02 a circa 1 MHz e dischetti da 140 KB. Il [Plus](https://apple2online.com/wp-content/uploads/Apple-IIc-Plus-Changes.pdf) arriva a 4 MHz con 8 KB di cache, integra l’alimentatore e adotta un lettore da 3,5″ da 800 KB.
+
+## Commodore Amiga 500 e 500 Plus
+
+La [scheda della famiglia](https://zurillion.github.io/RetroAssets/#Amiga_500_varianti) confronta quattro configurazioni di serie. La scritta AMIGA rimane sulla scocca. Cambiano il marchio sulla fascia, le spie e, sui primi esemplari, un tasto. Le tre versioni del 500 condividono la data di uscita del modello negli Stati Uniti. Il mese di passaggio da una targhetta all’altra è incerto.
+
+| Versione | Come riconoscerla |
+|---|---|
+| [Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie) | Simbolo Commodore nella plastica e sul tasto a sinistra dello spazio, come sulle prime [tastiere Hi-Tek](https://www.amigaclub.be/knowledgebase/hardware/34/amiga-keyboard-types). La ricostruzione usa la disposizione USA da 94 tasti. |
+| [Marchio quadrato](https://zurillion.github.io/RetroAssets/#Amiga_500) | Simbolo Commodore chiaro su fondo metallico. È la versione di copertina. |
+| [Targhetta A-500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500) | Targhetta rettangolare con il nome Commodore sopra la sigla A-500. |
+| [Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus) | La targhetta reca la dicitura A-500 Plus. La configurazione più diffusa comprende chipset ECS, 1 MB di Chip RAM e orologio con batteria. |
+
+Le ultime tre ricostruzioni condividono la tastiera italiana da 96 tasti delle foto. La disposizione nazionale è indipendente dalla targhetta. Le tonalità sono stimate. Le spie Power e Drive passano da rosso e verde a verde e ambra già sugli ultimi 500. Il Power è raffigurato acceso e il Drive a riposo.
+
+Il *Big Book of Amiga Hardware* documenta sia le sovrapposizioni fra [A500](https://bigbookofamigahardware.com/bboah/product.aspx?id=8) e [A500+](https://bigbookofamigahardware.com/bboah/product.aspx?id=9) sia le edizioni decorate, fra cui Tiger e Boing Ball. Queste ultime sono escluse dal confronto delle scocche standard. La targhetta da sola non identifica la revisione della scheda madre.
