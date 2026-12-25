@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_SE30', 'Apple', 'Macintosh SE/30', '#c4d5e6', '', '', 'SE30 SE 30 Mac 68030 M0116', 'Tastiera USA · Apple M0116'],
+  ['Macintosh_SE', 'Apple', 'Macintosh SE', '#d2c4ac', '', '', 'Mac SE Dual floppy HD FDHD SuperDrive M0116'],
   ['Macintosh_Plus', 'Apple', 'Macintosh Plus', '#d2c4ac', '', '', 'Mac Plus M0001A M0110A'],
   ['Macintosh', 'Apple', 'Macintosh', '#dfcba9', '', '', 'Mac 128K 512K 512Ke Fat Mac M0001 M0001W M0001E M0110 M0110A'],
   ['Timex_Sinclair_1000', 'Timex Sinclair', 'Timex Sinclair 1000', '#b6dce5', '', '', 'TS1000 ZX81 membrana', 'Tastiera USA'],
@@ -72,6 +74,15 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Macintosh_SE: {
+    cover: 'Dual',
+    comparison: 'lettore',
+    variants: [
+      ['Dual', 'Doppio floppy', '#dfcba9', 'Due lettori da 800 KB', 'Tastiera USA · Apple M0116'],
+      ['HD', 'Disco rigido', '#b9daca', 'Lettore da 800 KB e disco interno', 'Tastiera USA · Apple M0116'],
+      ['FDHD', 'FDHD', '#c4d5e6', 'SuperDrive da 1,44 MB e disco interno', 'Tastiera USA · Apple M0116']
+    ]
+  },
   Macintosh: {
     cover: '128K',
     comparison: null,
@@ -279,6 +290,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_SE: '1987-03',
+  Macintosh_SE30: '1989-01',
+  Macintosh_SE_FDHD: '1989-08',
   Macintosh: '1984-01',
   Macintosh_512Ke: '1987',
   Macintosh_Plus: '1986-01',
