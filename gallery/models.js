@@ -48,11 +48,21 @@ const models = [
   ['Atari_ST_Book', 'Atari', 'Atari ST Book', '#b7d7cc', '', '', 'STBook notebook NST-141 Vector Pad QWERTY USA', 'Tastiera USA ricostruita'],
   ['Atari_Portfolio', 'Atari', 'Atari Portfolio', '#d2c3dd', '', '', 'HPC-004 PC Folio DIP palmare QWERTY USA', 'Tastiera USA'],
   ['Atari_ATW800', 'Atari', 'Atari ATW800', '#c4d6db', '', '', 'Atari Transputer Workstation 800 ATW 800 ABAQ QWERTY USA', 'Tastiera USA'],
-  ['Amiga_600', 'Commodore', 'Amiga 600', '#d6c9e6', '', '', 'A600 A600HD Amiga 600HD']
+  ['Amiga_600', 'Commodore', 'Amiga 600', '#d6c9e6', '', '', 'A600 A600HD Amiga 600HD'],
+  ['Amiga_1200', 'Commodore', 'Amiga 1200', '#ccdfc6', '', '', 'A1200 A1200HD Amiga 1200HD']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Amiga_1200: {
+    pageId: 'Amiga_1200_varianti',
+    cover: '',
+    comparison: 'targhetta',
+    variants: [
+      ['', 'A1200', '#bed5e7', 'Configurazione base', 'Tastiera USA'],
+      ['HD', 'A1200HD', '#d6c9e6', 'Disco IDE in attività', 'Tastiera USA']
+    ]
+  },
   Amiga_600: {
     pageId: 'Amiga_600_varianti',
     cover: '',
@@ -155,6 +165,7 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Amiga_1200: '1992-10',
   Amiga_600: '1992-03',
   ZX_Spectrum_48K: '1982-04',
   Commodore_64: '1982-08',
