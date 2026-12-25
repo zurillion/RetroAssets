@@ -53,7 +53,9 @@ const models = [
   ['Amiga_1000', 'Commodore', 'Amiga 1000', '#eed2b6', '', '', 'A1000 Lorraine', 'Tastiera USA'],
   ['Amiga_2000', 'Commodore', 'Amiga 2000', '#bed5e7', '', '', 'A2000 A1500 A2500 Amiga 1500 Amiga 2500'],
   ['Amiga_3000', 'Commodore', 'Amiga 3000', '#d6c9e6', '', '', 'Amiga A3000 A3000UX A3000T Unix AMIX'],
-  ['Amiga_4000', 'Commodore', 'Amiga 4000', '#ccdfc6', '', '', 'Amiga A4000 A4000T 68040 68EC030 4000/030 4000/040']
+  ['Amiga_4000', 'Commodore', 'Amiga 4000', '#ccdfc6', '', '', 'Amiga A4000 A4000T 68040 68EC030 4000/030 4000/040'],
+  ['Commodore_CDTV', 'Commodore', 'Commodore CDTV', '#eed2b6', '', '', 'Amiga CD TV CD1000', 'Tastiera USA'],
+  ['Amiga_CD32', 'Commodore', 'Amiga CD32', '#eed2b6', '', '', 'Commodore CD 32 32bit console']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -199,6 +201,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Amiga_CD32: '1993-09',
+  Commodore_CDTV: '1991-05',
   Amiga_4000_T: '1994',
   Amiga_4000_030: '1993-04',
   Amiga_4000: '1992-09',
