@@ -1,7 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
   ['ZX_Spectrum_48K', 'Sinclair', 'ZX Spectrum 48K', '#f4c274', '', '', 'speccy'],
-  ['Commodore_64', 'Commodore', 'Commodore 64', '#b9d4e9', '', '', 'C64 CBM'],
+  ['Commodore_64', 'Commodore', 'Commodore 64', '#b9d4e9', '', '', 'C64 CBM C64C C64G Silver Label Aldi PETSCII'],
   ['Atari_800', 'Atari', 'Atari 800', '#bdd9bf'],
   ['Apple_IIe', 'Apple', 'Apple IIe', '#eac4b2', '', '', 'enhanced'],
   ['Amstrad_CPC_464', 'Amstrad', 'CPC 464', '#cfc6e5', '', '', 'datacorder'],
@@ -52,6 +52,19 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Commodore_64: {
+    pageId: 'Commodore_64_varianti',
+    cover: '',
+    comparison: 'targhetta',
+    variants: [
+      ['Silver_Label', 'C64 Silver Label', '#e3ceb5', '64 accanto alla spia', 'Tastiera USA'],
+      ['', 'C64 classico', '#b9d4e9', 'Targhetta arcobaleno', 'Tastiera USA'],
+      ['C', 'C64C prima serie', '#bfd9cd', 'PETSCII sul bordo frontale', 'Tastiera USA'],
+      ['C_seconda_serie', 'C64C seconda serie', '#d2cae4', 'PETSCII sulla faccia superiore', 'Tastiera USA'],
+      ['Aldi', 'C64 Aldi', '#ebcfbc', 'Scocca grigio beige e tasti chiari', 'Tastiera USA'],
+      ['G', 'C64G', '#c8dae2', 'Scocca avorio e spia verde', 'Tastiera USA']
+    ]
+  },
   Amiga_500: {
     pageId: 'Amiga_500_varianti',
     cover: '',
@@ -134,6 +147,10 @@ const groups = {
 const releases = {
   ZX_Spectrum_48K: '1982-04',
   Commodore_64: '1982-08',
+  Commodore_64_C: '1986',
+  Commodore_64_C_seconda_serie: '1987',
+  Commodore_64_Aldi: '1987',
+  Commodore_64_G: '1988',
   Atari_400: '1979-11',
   Atari_800: '1979-11',
   Atari_1200XL: '1983-03',
@@ -195,6 +212,10 @@ const releases = {
   Commodore_116: '1984-06'
 };
 
+const releasePeriods = {
+  Commodore_64_C_seconda_serie: 'metà 1987',
+  Commodore_64_Aldi: 'fine estate 1987'
+};
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
 const nameOrder = new Intl.Collator('it', {sensitivity:'base', numeric:true});
 
@@ -257,7 +278,8 @@ function catalogue(paths) {
         return {id:key, group:pageId, comparison, brand, name, hue, variation, keyboardLabel, number:j+1,
           description:[description, keyboardLabel].filter(Boolean).join(' · '),
           release:debut, year:debut.slice(0,4), views, png:paths.includes(png) ? png : null,
-          dateLabel:debut === release ? dateLabel : releaseFormat.format(new Date(debut+'-01T00:00:00Z'))};
+          dateLabel:releasePeriods[key] || (debut === release ? dateLabel :
+            debut.length === 4 ? debut : releaseFormat.format(new Date(debut+'-01T00:00:00Z')))};
       });
       const cover = variants.find(v=>v.id === (suffix ? prefix+suffix : id)) || variants[0];
       return {id:pageId, brand, name, hue, variation, number:i+1, release, dateLabel,

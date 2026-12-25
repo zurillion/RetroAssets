@@ -73,7 +73,11 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 // Prima di pubblicare, controlliamo invece tutte le voci dichiarate.
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
-    check(/^\d{4}-(0[1-9]|1[0-2])$/.test(entry.release) && entry.dateLabel &&
+    // Queste revisioni sono documentate solo per anno o periodo.
+    const yearOnly = ['Commodore_64_C','Commodore_64_C_seconda_serie','Commodore_64_Aldi','Commodore_64_G'].includes(entry.id);
+    const validDate = /^\d{4}-(0[1-9]|1[0-2])$/.test(entry.release) ||
+      (yearOnly && /^\d{4}$/.test(entry.release) && entry.dateLabel?.endsWith(entry.release));
+    check(validDate && entry.dateLabel &&
       entry.year === entry.release.slice(0,4), 'Data di uscita mancante o errata · ' + entry.id);
   }
   if (card.variants) {

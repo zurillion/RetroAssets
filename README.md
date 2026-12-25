@@ -32,6 +32,12 @@ Nelle versioni con tastiera inglese qui riprodotte, la sigla sulla targhetta dis
 
 Il [130XE](https://www.atarimuseum.de/130xe.htm) ha 128 KB di RAM e la porta di espansione ECI sul retro. Il [65XE e l’800XE](https://www.atarimuseum.de/65xe.htm) hanno 64 KB. La porta ECI compare sulle revisioni successive del 65XE ed è presente sull’800XE.
 
+### [Commodore 64](https://zurillion.github.io/RetroAssets/#Commodore_64_varianti)
+
+Le sei varianti usano il layout USA. La [scheda originale](https://zurillion.github.io/RetroAssets/#Commodore_64) conserva la targhetta arcobaleno. Sul [Silver Label](https://dfarq.homeip.net/silver-label-commodore-64/) il numero 64 è accanto alla spia. Per entrambi si indica il debutto del modello base, perché la data del cambio di targhetta variava fra gli stabilimenti.
+
+Sul 64C la targhetta si sposta in basso a destra. Il dettaglio della tastiera mostra il passaggio dei simboli PETSCII dal bordo frontale alla faccia superiore dei tasti. L’Aldi conserva la scocca tradizionale con tastiera chiara. Per il 64G si è scelto un esemplare con spia verde. Le tinte delle plastiche sono stime visive che tengono conto dell’ingiallimento.
+
 ### [Atari Portfolio](https://zurillion.github.io/RetroAssets/#Atari_Portfolio) e [Atari ATW800](https://zurillion.github.io/RetroAssets/#Atari_ATW800)
 
 Il Portfolio aperto mostra il pannello LCD di fronte e la tastiera USA dall’alto. Le legende secondarie e i colori sono ricavati dalle [fotografie del palmare](https://dmitryelj.medium.com/atari-portfolio-from-1989-how-does-it-work-79f19c108cd7). Il disegno lascia lo schermo vuoto.
@@ -122,11 +128,15 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Marzo 1986 | [Atari 65XE](https://www.atarimuseum.de/65xe.htm) · uscita statunitense. Le prime consegne in Canada risalgono a marzo 1985 |
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
+| 1986 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · prima tastiera, mese di vendita incerto |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| Metà 1987 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · periodo indicativo per la nuova tastiera |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
+| Fine estate 1987 | [Commodore 64 Aldi](https://retroport.de/aldi-verkaufsversion/) · distribuzione tedesca |
 | Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
 | Settembre 1987 | [Atari MEGA ST2 e ST4](https://www.atarimuseum.de/megast.htm) · uscita USA secondo la cronologia narrativa del museo, dopo il lancio europeo. La scheda tecnica riporta ottobre |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
+| 1988 | [Commodore 64G](https://www.sidspieler.de/c64g.html) · mercato di lingua tedesca, mese incerto |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
 | Maggio 1989 | [Atari ATW800](https://www.atarimuseum.de/stmodel.htm) · avvio commerciale riportato nel catalogo, successivo alle [prime unità ABAQ per sviluppatori](https://www.atarimuseum.de/atw800.htm) |
