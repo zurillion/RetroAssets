@@ -20,7 +20,7 @@ Nella vista **Griglia** e nelle pagine delle varianti sposta il cursore verso **
 
 Nella scheda dello [ZX Spectrum 128K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_128K_varianti) puoi confrontare le serigrafie bianche originali con [Colori del 48K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_128K_Colori_48K), una reinterpretazione grafica che riprende i colori della tastiera del primo Spectrum.
 
-Nella scheda puoi usare la rotellina, il gesto con due dita o i tasti `+` e `−` per ingrandire e ridurre. Trascina l’immagine per spostarti. Premi `0` per tornare alla vista iniziale, `←` e `→` per scorrere i risultati nell’ordine scelto, `Esc` per chiudere. Ogni vista ha un link diretto, come quello del [registratore del CPC 464](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464/registratore).
+Nella scheda puoi usare la rotellina, il gesto con due dita o i tasti `+` e `−` per ingrandire e ridurre. Trascina l’immagine per spostarti. Premi `0` per tornare alla vista iniziale, `←` e `→` per scorrere i risultati nell’ordine scelto, `Esc` per chiudere. Le frecce rispettano i filtri e l’ordine della galleria. Quando raggiungi una famiglia, si apre la pagina di confronto. Da qui puoi continuare a scorrere i modelli oppure ingrandire una variante. In quest’ultimo caso le frecce scorrono solo le varianti e `Esc` riapre il confronto. Ogni vista ha un link diretto, come quello del [registratore del CPC 464](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464/registratore).
 
 Per consultare la raccolta offline, scarica il repository, estrai i file e apri `index.html`.
 

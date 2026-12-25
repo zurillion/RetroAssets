@@ -300,6 +300,11 @@ dialog::backdrop { background:#151519b8 }
 /* Una scheda in galleria e una pagina di confronto per ogni gruppo. */
 .group-tile { cursor:pointer }
 .variant-count { padding:4px 8px; border-radius:20px; background:#191a1c; color:white; letter-spacing:.03em; font-size:10px }
+.family-nav { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; padding-top:clamp(20px,3vw,40px) }
+.family-nav .eyebrow { margin:0; gap:8px }
+.family-nav .cycle .icon { border-color:var(--edge) }
+.family-nav .icon:hover:enabled { color:var(--accent); border-color:currentColor }
+#family .intro { padding-top:12px }
 #back-gallery { display:inline-flex; align-items:center; gap:7px; color:var(--ink) }
 #back-gallery svg { width:17px; height:17px }
 #back-gallery:hover { color:var(--accent) }

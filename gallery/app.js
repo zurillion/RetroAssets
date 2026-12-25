@@ -257,18 +257,21 @@ function setFamily(group) {
   }
 }
 
+function updateCycle(prefix, item) {
+  $(prefix+'pos').textContent = serial(session.indexOf(item)+1) + ' / ' + serial(session.length);
+  $(prefix+'prev').disabled = $(prefix+'next').disabled = session.length < 2;
+}
+
 function show(item, part = item.views[0]) {
   current = item;
   detail = part;
-  const pos = session.indexOf(item);
+  updateCycle('',item);
   $('maker').textContent = item.brand;
   showDate($('released'),item);
   $('model').textContent = titleOf(item);
   const keyboardLabel = $('keyboard-label');
   keyboardLabel.textContent = item.keyboardLabel || '';
   keyboardLabel.hidden = !item.keyboardLabel;
-  $('pos').textContent = serial(pos+1) + ' / ' + serial(session.length);
-  $('prev').disabled = $('next').disabled = session.length < 2;
   const select = $('parts');
   select.replaceChildren(...item.views.map(v=>new Option(v.label,v.key)));
   select.value = part.key;
@@ -304,7 +307,11 @@ function replace(item,part=item.views[0]) {
 }
 
 function cycle(delta) {
-  if (session.length > 1) replace(session[(session.indexOf(current)+delta+session.length)%session.length]);
+  if (session.length < 2) return;
+  const active = viewer.open ? current : family;
+  const target = session[(session.indexOf(active)+delta+session.length)%session.length];
+  history.replaceState(history.state,'',hashFor(target,target.views[0]));
+  openHash();
 }
 
 function closeViewer() {
@@ -340,13 +347,18 @@ function openHash() {
   if (!item || family !== group) closeViewer();
   if (info.open) info.close();
   setFamily(group);
-  if (!item) return;
-  session = group ? group.variants : (selection.includes(item) ? selection : items).map(it=>it.cover || it);
+  // Solo una variante ingrandita scorre fra le versioni della stessa famiglia.
+  const card = group || item;
+  session = group && item ? group.variants : selection.includes(card) ? selection : items;
+  if (!item) {
+    if (group) updateCycle('family-',group);
+    return;
+  }
   show(item,item.views.find(p=>p.key===key));
 }
 
-$('prev').onclick = () => cycle(-1);
-$('next').onclick = () => cycle(1);
+$('family-prev').onclick = $('prev').onclick = () => cycle(-1);
+$('family-next').onclick = $('next').onclick = () => cycle(1);
 $('close').onclick = exit;
 viewer.addEventListener('cancel',e=>{ e.preventDefault(); exit(); });
 $('parts').onchange = e=>replace(current,current.views.find(p=>p.key===e.target.value));
@@ -447,12 +459,17 @@ stage.onpointercancel = stage.onlostpointercapture = e=>{
 
 document.addEventListener('keydown',e=>{
   if (e.altKey || e.ctrlKey || e.metaKey || info.open) return;
+  if (e.target.matches('input, select, textarea') && e.key!=='Escape') return;
+  if ((viewer.open || family) && (e.key==='ArrowLeft' || e.key==='ArrowRight')) {
+    e.preventDefault();
+    cycle(e.key==='ArrowLeft' ? -1 : 1);
+    return;
+  }
   if (viewer.open) {
-    if (e.target.tagName==='SELECT') return;
-    const run = {ArrowLeft:()=>cycle(-1),ArrowRight:()=>cycle(1),'+':()=>magnify(zoom*1.5),'=':()=>magnify(zoom*1.5),'-':()=>magnify(zoom/1.5),'0':fit}[e.key];
+    const run = {'+':()=>magnify(zoom*1.5),'=':()=>magnify(zoom*1.5),'-':()=>magnify(zoom/1.5),'0':fit}[e.key];
     if (run) { e.preventDefault(); run(); }
   } else if (family && e.key==='Escape') exit();
-  else if (!family && e.key==='/' && !['INPUT','SELECT'].includes(e.target.tagName)) {
+  else if (!family && e.key==='/') {
     e.preventDefault();
     query.focus();
   }
