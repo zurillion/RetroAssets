@@ -23,7 +23,8 @@ const models = [
   ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY'],
   ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno'],
   ['Commodore_Plus_4', 'Commodore', 'Commodore Plus/4', '#ecb798', '', '', 'CBM Plus4 Plus 4 264 TED'],
-  ['ZX_Spectrum_128K', 'Sinclair', 'ZX Spectrum 128K', '#ebaca3', '', '', 'Speccy Toastrack Toast Rack ZX128 Spectrum 128 Investrónica']
+  ['ZX_Spectrum_128K', 'Sinclair', 'ZX Spectrum 128K', '#ebaca3', '', '', 'Speccy Toastrack Toast Rack ZX128 Spectrum 128 Investrónica'],
+  ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -73,7 +74,8 @@ const releases = {
   Commodore_MAX_Machine: '1982-11',
   'Commodore_VIC-20': '1981-05',
   Commodore_Plus_4: '1984-06',
-  ZX_Spectrum_128K: '1985-09'
+  ZX_Spectrum_128K: '1985-09',
+  Commodore_128: '1985-07'
 };
 
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
