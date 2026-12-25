@@ -32,6 +32,12 @@ Nelle versioni con tastiera inglese qui riprodotte, la sigla sulla targhetta dis
 
 Il [130XE](https://www.atarimuseum.de/130xe.htm) ha 128 KB di RAM e la porta di espansione ECI sul retro. Il [65XE e l’800XE](https://www.atarimuseum.de/65xe.htm) hanno 64 KB. La porta ECI compare sulle revisioni successive del 65XE ed è presente sull’800XE.
 
+### [Atari Mega ST · Tre capacità e due serie di frontali](https://zurillion.github.io/RetroAssets/#Atari_Mega_ST)
+
+Il numero indica i MB di RAM. Ai MEGA ST2 e ST4 del 1987 si affiancano in galleria i MEGA 1, 2 e 4 del 1989, con la sigla più corta. Il [confronto dei frontali](https://www.atarimuseum.info/bilder/st/megast_oldnew.JPG) mostra il passaggio dal pulsante lungo sotto la fessura al pulsante piccolo sulla destra. Sono configurazioni rappresentative. Esistono anche [ST4 con il lettore più recente](https://www.atarimuseum.de/bilder/st/megast_frontb.JPG).
+
+La tastiera USA è collegata al fianco sinistro con il cavo a spirale descritto da [ST-Log](https://www.atarimagazines.com/st-log/issue18/65_1_MEGA_MACROCOSM.php). Le proporzioni fra le scocche e la curva del cavo sono stimate. La vista dall’alto include una fascia frontale per mostrare il lettore e la targhetta.
+
 ### [Atari XEGS · Console e tastiera USA](https://zurillion.github.io/RetroAssets/#Atari_XEGS)
 
 La tastiera separata si collega alla presa sul fianco sinistro della console, come illustrato nel [manuale Atari](https://media.gamemedium.com/Atari-XEGS-Manual-Consall.pdf#page=10). Il tasto Help è sulla tastiera. Start, Select, Option e Reset si trovano sotto il vano cartucce. La curva del cavo e lo spazio fra le due scocche sono indicativi. La galleria permette di scaricare anche la [console](https://zurillion.github.io/RetroAssets/#Atari_XEGS/console) e la [tastiera](https://zurillion.github.io/RetroAssets/#Atari_XEGS/tastiera) separatamente.
@@ -101,8 +107,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
 | Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
+| Settembre 1987 | [Atari MEGA ST2 e ST4](https://www.atarimuseum.de/megast.htm) · uscita USA secondo la cronologia narrativa del museo, dopo il lancio europeo. La scheda tecnica riporta ottobre |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
+| Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |

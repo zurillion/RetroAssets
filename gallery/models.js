@@ -40,7 +40,8 @@ const models = [
   ['Atari_65XE', 'Atari', 'Atari 65XE', '#d2cadc', '', '', 'Atari65XE 65 XE 8 bit 64 KB ATASCII'],
   ['Atari_130XE', 'Atari', 'Atari 130XE', '#d2cadc', '', '', 'Atari130XE 130 XE 8 bit 128 KB ATASCII'],
   ['Atari_Falcon030', 'Atari', 'Atari Falcon030', '#b5c7e1', '', '', 'Atari Falcon 030 Falcon 30 F030 68030 QWERTY USA'],
-  ['Atari_XEGS', 'Atari', 'Atari XEGS', '#b7decf', '', '', 'Atari XE Game System XE System XES4001 XE GS 64 KB QWERTY USA ATASCII']
+  ['Atari_XEGS', 'Atari', 'Atari XEGS', '#b7decf', '', '', 'Atari XE Game System XE System XES4001 XE GS 64 KB QWERTY USA ATASCII'],
+  ['Atari_Mega_ST', 'Atari', 'Atari Mega ST', '#b6cfea', '', '', 'MegaST Mega ST1 Mega ST 1 Mega ST 2 Mega ST 4 QWERTY USA']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -63,6 +64,17 @@ const groups = {
     variants: [
       ['', 'IIc', '#c4d6bb', '1 MHz · Floppy da 5,25″ · 140 KB'],
       ['Plus', 'IIc Plus', '#b9cddd', '4 MHz · Floppy da 3,5″ · 800 KB']
+    ]
+  },
+  Atari_Mega_ST: {
+    cover: 'ST2',
+    comparison: 'frontale',
+    variants: [
+      ['ST2', 'MEGA ST2', '#b6cfea', '2 MB · Prima serie', 'Tastiera USA'],
+      ['ST4', 'MEGA ST4', '#bcd7df', '4 MB · Prima serie', 'Tastiera USA'],
+      ['1', 'MEGA 1', '#bedbd1', '1 MB · Serie 1989', 'Tastiera USA'],
+      ['2', 'MEGA 2', '#b6cfea', '2 MB · Serie 1989', 'Tastiera USA'],
+      ['4', 'MEGA 4', '#bcd7df', '4 MB · Serie 1989', 'Tastiera USA']
     ]
   },
   Atari_ST: {
@@ -119,6 +131,10 @@ const releases = {
   Atari_65XE: '1986-03',
   Atari_800XE: '1987-07',
   Atari_XEGS: '1987-09',
+  Atari_Mega_ST: '1987-09',
+  Atari_Mega_ST_1: '1989-04',
+  Atari_Mega_ST_2: '1989-04',
+  Atari_Mega_ST_4: '1989-04',
   Amiga_500: '1987-10',
   Amiga_500_Plus: '1991-11',
   Amstrad_CPC_464: '1984-06',
@@ -171,6 +187,7 @@ function compareModels(a,b,mode) {
 }
 
 const partLabels = {
+  unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
