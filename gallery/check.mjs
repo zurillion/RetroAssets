@@ -75,6 +75,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      'Timex_Computer_2048', 'Timex_Computer_2068', 'Timex_Computer_2068_Silver', 'Timex_Computer_2068_Black',
       'ZX_Spectrum_Plus2_AB',
       'Commodore_Educator_64_varianti', 'Commodore_Educator_64',
       'Commodore_Educator_64_PET', 'Commodore_Educator_64_4064',

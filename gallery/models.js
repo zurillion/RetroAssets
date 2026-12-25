@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Timex_Sinclair_1000', 'Timex Sinclair', 'Timex Sinclair 1000', '#b6dce5', '', '', 'TS1000 ZX81 membrana', 'Tastiera USA'],
+  ['Timex_Sinclair_1500', 'Timex Sinclair', 'Timex Sinclair 1500', '#efbeaa', '', '', 'TS1500 ZX81 gomma', 'Tastiera USA'],
+  ['Timex_Sinclair_2068', 'Timex Sinclair', 'Timex Sinclair 2068', '#b9daca', '', '', 'TS2068 NTSC cartucce', 'Tastiera USA'],
+  ['Timex_Computer_2048', 'Timex Computer', 'Timex Computer 2048', '#f4c274', '', '', 'TC2048 PAL Portogallo', 'Tastiera inglese'],
+  ['Timex_Computer_2068', 'Timex Computer', 'Timex Computer 2068', '#c4d6ef', '', '', 'TC2068 PAL Portogallo cartucce'],
   ['ZX_Spectrum', 'Sinclair', 'ZX Spectrum', '#f4c274', '', '', 'Speccy 16K 48K Issue 1 Issue 2 gomma'],
   ['ZX_Spectrum_Plus', 'Sinclair', 'ZX Spectrum+', '#c4d6ef', '', '', 'ZX Spectrum Plus 48K', 'Tastiera britannica'],
   ['Commodore_Educator_64', 'Commodore', 'Commodore Educator 64', '#b9daca', '', '', 'PET64 PET 64 CBM 4064 scuola scolastico BASIC'],
@@ -65,6 +70,14 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Timex_Computer_2068: {
+    comparison: null,
+    cover: 'Silver',
+    variants: [
+      ['Silver', 'Argento', '#c4d6ef', 'PAL', 'Tastiera inglese'],
+      ['Black', 'Nero', '#ebaca3', 'PAL', 'Tastiera inglese']
+    ]
+  },
   ZX_Spectrum_Plus2: {
     pageId: 'ZX_Spectrum_Plus2_varianti',
     cover: '',
@@ -247,6 +260,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Timex_Sinclair_1000: '1982-07',
+  Timex_Sinclair_1500: '1983-09',
+  Timex_Sinclair_2068: '1983-11',
+  Timex_Computer_2048: '1984',
+  Timex_Computer_2068: '1985',
   ZX_Spectrum_Plus2: '1986-09',
   ZX_Spectrum_Plus2_AB: '1987',
   ZX_Spectrum_Plus3: '1987-05',
