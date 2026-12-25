@@ -5,7 +5,7 @@ const models = [
   ['Timex_Sinclair_2068', 'Timex Sinclair', 'Timex Sinclair 2068', '#b9daca', '', '', 'TS2068 NTSC cartucce', 'Tastiera USA'],
   ['Timex_Computer_2048', 'Timex Computer', 'Timex Computer 2048', '#f4c274', '', '', 'TC2048 PAL Portogallo', 'Tastiera inglese'],
   ['Timex_Computer_2068', 'Timex Computer', 'Timex Computer 2068', '#c4d6ef', '', '', 'TC2068 PAL Portogallo cartucce'],
-  ['ZX_Spectrum', 'Sinclair', 'ZX Spectrum', '#f4c274', '', '', 'Speccy 16K 48K Issue 1 Issue 2 gomma'],
+  ['ZX_Spectrum', 'Sinclair', 'ZX Spectrum', '#f4c274', '', '', 'Speccy 16K 48K Issue 1 Issue 2 gomma Portogallo portoghese Portugal Timex TS1500'],
   ['ZX_Spectrum_Plus', 'Sinclair', 'ZX Spectrum+', '#c4d6ef', '', '', 'ZX Spectrum Plus 48K', 'Tastiera britannica'],
   ['Commodore_Educator_64', 'Commodore', 'Commodore Educator 64', '#b9daca', '', '', 'PET64 PET 64 CBM 4064 scuola scolastico BASIC'],
   ['Commodore_SX-64', 'Commodore', 'Commodore SX-64', '#b6dce5', '', '', 'SX64 Executive 64 trasportabile floppy', 'Tastiera USA'],
@@ -92,7 +92,8 @@ const groups = {
     comparison: null,
     variants: [
       ['Issue_1', 'Issue 1', '#e3ceb5', 'Tasti in gomma chiara', 'Tastiera britannica'],
-      ['48K', 'Issue 2 e successive', '#f4c274', 'Tasti in gomma scura', 'Tastiera britannica']
+      ['48K', 'Issue 2 e successive', '#f4c274', 'Tasti in gomma scura', 'Tastiera britannica'],
+      ['Portogallo', 'Versione portoghese', '#b9daca', 'Timex Portugal · Scocca del TS 1500', 'Tastiera britannica']
     ]
   },
   Commodore_Educator_64: {
@@ -284,6 +285,7 @@ const releases = {
   Amiga_1000: '1985-09',
   Amiga_1200: '1992-10',
   Amiga_600: '1992-03',
+  ZX_Spectrum_Portogallo: '1984',
   ZX_Spectrum: '1982-04', // Debutto della famiglia 16K e 48K.
   ZX_Spectrum_Plus: '1984-10',
   Commodore_64: '1982-08',
