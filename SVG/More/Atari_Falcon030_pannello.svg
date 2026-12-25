@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2500" height="665" viewBox="0 0 2500 665" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Atari Falcon030 · Pannello superiore</title>
+<desc id="descrizione">Griglia diagonale del pannello superiore.</desc>
+<defs>
+<linearGradient id="grey" x2="0" y2="1"><stop offset="0%" stop-color="#d8d9d4"/><stop offset="2%" stop-color="#d2d3ce"/><stop offset="70%" stop-color="#c7c8c3"/><stop offset="85%" stop-color="#c9cac4"/><stop offset="91%" stop-color="#d3d4cf"/><stop offset="96%" stop-color="#babbb5"/><stop offset="100%" stop-color="#797a75"/></linearGradient>
+<linearGradient id="rail" x2="0" y2="1"><stop offset="0%" stop-color="#8f9089"/><stop offset="4%" stop-color="#edede7"/><stop offset="9%" stop-color="#d6d7d1"/><stop offset="15%" stop-color="#cacbc6"/><stop offset="75%" stop-color="#c1c2bc"/><stop offset="85%" stop-color="#cccdc8"/><stop offset="91%" stop-color="#b6b7b2"/><stop offset="98%" stop-color="#777872"/><stop offset="100%" stop-color="#393934"/></linearGradient>
+<linearGradient id="deck" x2="0" y2="1"><stop offset="0%" stop-color="#8b8b85"/><stop offset="1%" stop-color="#e3e4de"/><stop offset="3%" stop-color="#d1d2cd"/><stop offset="37%" stop-color="#c9cac5"/><stop offset="93%" stop-color="#c2c3bd"/><stop offset="95%" stop-color="#cdcec8"/><stop offset="98%" stop-color="#b0b1ab"/><stop offset="100%" stop-color="#74746e"/></linearGradient>
+<linearGradient id="edges" x2="1" y2="0"><stop offset="0%" stop-color="#5d5e59" stop-opacity="0.6"/><stop offset="0.4%" stop-color="#ffffff" stop-opacity="0.5"/><stop offset="1.2%" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="53%" stop-color="#ffffff" stop-opacity="0"/><stop offset="98.8%" stop-color="#30312a" stop-opacity="0"/><stop offset="99.6%" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="100%" stop-color="#353530" stop-opacity="0.72"/></linearGradient>
+<linearGradient id="rib" x2="1" y2="0"><stop offset="0%" stop-color="#73756e"/><stop offset="6%" stop-color="#8c8d86"/><stop offset="21%" stop-color="#a6a79f"/><stop offset="88%" stop-color="#b2b3ad"/><stop offset="95%" stop-color="#edeee9"/><stop offset="100%" stop-color="#d6d7d1"/></linearGradient>
+<linearGradient id="slit" x2="1" y2="0"><stop offset="0%" stop-color="#494945"/><stop offset="7%" stop-color="#747570"/><stop offset="23%" stop-color="#b8b9b3"/><stop offset="80%" stop-color="#c6c7c1"/><stop offset="94%" stop-color="#e5e6df"/><stop offset="100%" stop-color="#a7a8a2"/></linearGradient>
+<linearGradient id="lamp" x2="1" y2="0"><stop offset="0%" stop-color="#14151a"/><stop offset="33.333%" stop-color="#353842"/><stop offset="66.667%" stop-color="#131319"/><stop offset="100%" stop-color="#29292c"/></linearGradient>
+<pattern id="ribs" width="37" height="540" patternUnits="userSpaceOnUse" patternTransform="translate(78 0) skewX(-45)"><rect x="0" y="0" width="37" height="540" rx="0" fill="url(#rib)" /></pattern><pattern id="grooves" width="36" height="315" patternUnits="userSpaceOnUse" patternTransform="translate(384 0) skewX(-45)"><rect x="0" y="0" width="36" height="315" rx="0" fill="url(#slit)" /></pattern><linearGradient id="foil" x2="1" y2="0"><stop offset="0" stop-color="#3d475c"/><stop offset="0.25" stop-color="#505e78"/><stop offset="0.5" stop-color="#586984"/><stop offset="0.75" stop-color="#485977"/><stop offset="1" stop-color="#3a4964"/></linearGradient>
+</defs><g id="griglia" >
+<path d="M2 23Q2 6 19 6H78l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5 H2480Q2498 6 2498 23V638q0 22 -21 22H23q-21 0 -21 -22Z" fill="url(#grey)" /><path d="M5 22V637" fill="none" stroke="#fff" stroke-width="3" opacity="0.67" stroke-linejoin="round"/><path d="M2495 22V637" fill="none" stroke="#777973" stroke-width="4" opacity="0.65" stroke-linejoin="round"/><path d="M78 6l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5
+ l7 -5 h12 l18 5 L2422 6 L2422 533H78Z" fill="url(#ribs)" /><path d="M78 6L78 533H2422" fill="none" stroke="#73756f" stroke-width="2" opacity="0.56" stroke-linejoin="round"/><path d="M78 535H2423L2423 6" fill="none" stroke="#fff" stroke-width="2" opacity="0.65" stroke-linejoin="round"/><path d="M78 7v17l7 -24Z" fill="#666762" />
+<path d="M78 44v17l7 -24Z" fill="#666762" />
+<path d="M78 81v17l7 -24Z" fill="#666762" />
+<path d="M78 118v17l7 -24Z" fill="#666762" />
+<path d="M78 155v17l7 -24Z" fill="#666762" />
+<path d="M78 192v17l7 -24Z" fill="#666762" />
+<path d="M78 229v17l7 -24Z" fill="#666762" />
+<path d="M78 266v17l7 -24Z" fill="#666762" />
+<path d="M78 303v17l7 -24Z" fill="#666762" />
+<path d="M78 340v17l7 -24Z" fill="#666762" />
+<path d="M78 377v17l7 -24Z" fill="#666762" />
+<path d="M78 414v17l7 -24Z" fill="#666762" />
+<path d="M78 451v17l7 -24Z" fill="#666762" />
+<path d="M78 488v17l7 -24Z" fill="#666762" />
+</g>
+</svg>

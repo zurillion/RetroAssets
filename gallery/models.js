@@ -38,7 +38,8 @@ const models = [
   ['Atari_800XE', 'Atari', 'Atari 800XE', '#d2cadc', '', '', 'Atari800XE 800 XE 8 bit 64 KB ATASCII'],
   ['Atari_1200XL', 'Atari', 'Atari 1200XL', '#d2c3ad', '', '', 'Atari1200XL 1200 XL 8 bit 64 KB'],
   ['Atari_65XE', 'Atari', 'Atari 65XE', '#d2cadc', '', '', 'Atari65XE 65 XE 8 bit 64 KB ATASCII'],
-  ['Atari_130XE', 'Atari', 'Atari 130XE', '#d2cadc', '', '', 'Atari130XE 130 XE 8 bit 128 KB ATASCII']
+  ['Atari_130XE', 'Atari', 'Atari 130XE', '#d2cadc', '', '', 'Atari130XE 130 XE 8 bit 128 KB ATASCII'],
+  ['Atari_Falcon030', 'Atari', 'Atari Falcon030', '#b5c7e1', '', '', 'Atari Falcon 030 Falcon 30 F030 68030 QWERTY USA']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -146,6 +147,7 @@ const releases = {
   Atari_ST_1040STFM: '1988-09',
   Atari_ST_1040STE: '1989-09',
   Atari_ST_520STE: '1989-10',
+  Atari_Falcon030: '1993-06',
   BBC_Micro: '1981-12',
   Oric_Atmos: '1984-02',
   Commodore_16: '1984-06',
