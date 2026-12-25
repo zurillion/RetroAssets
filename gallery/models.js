@@ -1,6 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
   ['ZX_Spectrum_48K', 'Sinclair', 'ZX Spectrum 48K', '#f4c274', '', '', 'speccy'],
+  ['Commodore_Educator_64', 'Commodore', 'Commodore Educator 64', '#b9daca', '', '', 'PET64 PET 64 CBM 4064 scuola scolastico BASIC'],
   ['Commodore_SX-64', 'Commodore', 'Commodore SX-64', '#b6dce5', '', '', 'SX64 Executive 64 trasportabile floppy', 'Tastiera USA'],
   ['Commodore_64', 'Commodore', 'Commodore 64', '#b9d4e9', '', '', 'C64 CBM C64C C64G Silver Label Aldi PETSCII'],
   ['Atari_800', 'Atari', 'Atari 800', '#bdd9bf'],
@@ -61,6 +62,16 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Commodore_Educator_64: {
+    pageId: 'Commodore_Educator_64_varianti',
+    comparison: 'targhetta',
+    cover: '',
+    variants: [
+      ['', 'Educator 64', '#b9daca', 'Guida ai comandi BASIC e disco', 'Tastiera USA'],
+      ['PET', 'PET 64', '#c4d5e6', 'Sigla su due righe e spia rossa', 'Tastiera USA'],
+      ['4064', 'CBM 4064', '#e3d2b7', 'Fascia CBM · Model 4064', 'Tastiera USA']
+    ]
+  },
   Amiga_4000: {
     pageId: 'Amiga_4000_varianti',
     cover: '',
@@ -216,6 +227,7 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Commodore_Educator_64: '1983',
   'Commodore_SX-64': '1984-01',
   Amiga_CD32: '1993-09',
   Commodore_CDTV: '1991-05',
@@ -323,7 +335,7 @@ function compareModels(a,b,mode) {
 }
 
 const partLabels = {
-  monitor: 'Monitor CRT', schermo: 'Schermo LCD', trackball: 'Trackball', vector_pad: 'Vector Pad',
+  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo LCD', trackball: 'Trackball', vector_pad: 'Vector Pad',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
@@ -354,7 +366,7 @@ function catalogue(paths) {
       [id, id.split('_')[0], id.replaceAll('_',' '), models[i % 6][3]];
     const root = base || id;
     const release = releases[id] || releases[root] || '';
-    const month = release ? releaseFormat.format(new Date(release+'-01T00:00:00Z')) : '';
+    const month = release.length === 7 ? releaseFormat.format(new Date(release+'-01T00:00:00Z')) : release;
     const dateLabel = root === 'DK_Tronics' ? 'entro '+month : month;
     const prefix = root + '_';
     if (available.has(id)) {
