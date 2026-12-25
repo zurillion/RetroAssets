@@ -71,6 +71,16 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 
 // Il catalogo può ripiegare sulla prima variante o scoprire SVG senza anagrafica.
 // Prima di pubblicare, controlliamo invece tutte le voci dichiarate.
+for (const card of list) {
+  for (const entry of [card, ...(card.variants || [])]) {
+    check(/^\d{4}-(0[1-9]|1[0-2])$/.test(entry.release) && entry.dateLabel &&
+      entry.year === entry.release.slice(0,4), 'Data di uscita mancante o errata · ' + entry.id);
+  }
+  if (card.variants) {
+    check(card.release === card.variants.map(v => v.release).sort()[0],
+      'La data della famiglia non coincide con il primo modello · ' + card.id);
+  }
+}
 const routes = new Set();
 const drawings = new Set();
 const usedParts = new Set();

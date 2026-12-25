@@ -5,12 +5,10 @@ const grid = $('grid'), query = $('query'), brand = $('brand');
 const year = $('year'), sort = $('sort');
 const viewer = $('viewer'), info = $('info'), stage = $('stage'), image = $('image');
 const repo = 'zurillion/RetroAssets';
-const rawBase = 'https://raw.githubusercontent.com/' + repo + '/main/';
 function assetURL(path) {
   const encoded = path.split('/').map(encodeURIComponent).join('/');
   const version = assetVersions[path];
-  if (version) return './' + encoded + '?v=' + version;
-  return (inventory.includes(path) ? './' : rawBase) + encoded;
+  return './' + encoded + (version ? '?v=' + version : '');
 }
 const serial = n => String(n).padStart(2, '0');
 const normalize = str => str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g, '');
@@ -19,7 +17,10 @@ const prefs = {
   read(key) { try { return localStorage.getItem('retro.'+key); } catch { return ''; } },
   write(key, value) { try { localStorage.setItem('retro.'+key, value); } catch {} }
 };
-let items = catalogue(inventory), selection = [], current, detail, session = [];
+// Usa l'inventario versionato insieme a models.js. Il ramo main può già
+// contenere varianti che questa versione della pagina non conosce.
+const items = catalogue(inventory);
+let selection = [], current, detail, session = [];
 let previousTile = null, family = null, galleryY = 0;
 const familyTitle = () => family ? family.name+' · RetroAssets' : pageTitle;
 const pageTitle = document.title;
@@ -487,29 +488,3 @@ const savedSort = prefs.read('sort');
 if ([...sort.options].some(option=>option.value===savedSort)) sort.value = savedSort;
 render();
 openHash();
-
-// Il primo disegno è sempre locale. Su Pages rileva anche i nuovi file su
-// main, senza dipendere dalla disponibilità dell'API per aprire il catalogo.
-async function discover() {
-  if (location.hostname !== 'zurillion.github.io') return;
-  try {
-    const response = await fetch('https://api.github.com/repos/'+repo+'/git/trees/main?recursive=1', {
-      signal:AbortSignal.timeout(7500), credentials:'omit'
-    });
-    if (!response.ok) return;
-    const tree = await response.json();
-    if (tree.truncated || !Array.isArray(tree.tree)) return;
-    const files = tree.tree.filter(e=>e.type==='blob' && /^(SVG\/(More\/)?[^/]+\.svg|PNG\/[^/]+\.png)$/.test(e.path)).map(e=>e.path);
-    if (!files.length || (files.length === inventory.length && files.every(path=>inventory.includes(path)))) return;
-    const update = () => {
-      const activeId = items.find(it=>it.tile===document.activeElement)?.id;
-      items = catalogue(files);
-      render();
-      if (activeId) items.find(it=>it.id===activeId)?.tile.focus({preventScroll:true});
-      if (location.hash) openHash();
-    };
-    if (viewer.open) viewer.addEventListener('close',update,{once:true});
-    else update();
-  } catch { /* Il catalogo distribuito con il sito rimane disponibile. */ }
-}
-discover();
