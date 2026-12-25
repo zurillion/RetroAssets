@@ -39,7 +39,8 @@ const models = [
   ['Atari_1200XL', 'Atari', 'Atari 1200XL', '#d2c3ad', '', '', 'Atari1200XL 1200 XL 8 bit 64 KB'],
   ['Atari_65XE', 'Atari', 'Atari 65XE', '#d2cadc', '', '', 'Atari65XE 65 XE 8 bit 64 KB ATASCII'],
   ['Atari_130XE', 'Atari', 'Atari 130XE', '#d2cadc', '', '', 'Atari130XE 130 XE 8 bit 128 KB ATASCII'],
-  ['Atari_Falcon030', 'Atari', 'Atari Falcon030', '#b5c7e1', '', '', 'Atari Falcon 030 Falcon 30 F030 68030 QWERTY USA']
+  ['Atari_Falcon030', 'Atari', 'Atari Falcon030', '#b5c7e1', '', '', 'Atari Falcon 030 Falcon 30 F030 68030 QWERTY USA'],
+  ['Atari_XEGS', 'Atari', 'Atari XEGS', '#b7decf', '', '', 'Atari XE Game System XE System XES4001 XE GS 64 KB QWERTY USA ATASCII']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -117,6 +118,7 @@ const releases = {
   Atari_130XE: '1985-03',
   Atari_65XE: '1986-03',
   Atari_800XE: '1987-07',
+  Atari_XEGS: '1987-09',
   Amiga_500: '1987-10',
   Amiga_500_Plus: '1991-11',
   Amstrad_CPC_464: '1984-06',
@@ -169,7 +171,7 @@ function compareModels(a,b,mode) {
 }
 
 const partLabels = {
-  atascii: 'Simboli ATASCII',
+  console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',

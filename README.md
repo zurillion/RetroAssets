@@ -32,6 +32,10 @@ Nelle versioni con tastiera inglese qui riprodotte, la sigla sulla targhetta dis
 
 Il [130XE](https://www.atarimuseum.de/130xe.htm) ha 128 KB di RAM e la porta di espansione ECI sul retro. Il [65XE e l’800XE](https://www.atarimuseum.de/65xe.htm) hanno 64 KB. La porta ECI compare sulle revisioni successive del 65XE ed è presente sull’800XE.
 
+### [Atari XEGS · Console e tastiera USA](https://zurillion.github.io/RetroAssets/#Atari_XEGS)
+
+La tastiera separata si collega alla presa sul fianco sinistro della console, come illustrato nel [manuale Atari](https://media.gamemedium.com/Atari-XEGS-Manual-Consall.pdf#page=10). Il tasto Help è sulla tastiera. Start, Select, Option e Reset si trovano sotto il vano cartucce. La curva del cavo e lo spazio fra le due scocche sono indicativi. La galleria permette di scaricare anche la [console](https://zurillion.github.io/RetroAssets/#Atari_XEGS/console) e la [tastiera](https://zurillion.github.io/RetroAssets/#Atari_XEGS/tastiera) separatamente.
+
 ### [Simboli ATASCII della serie XE](https://zurillion.github.io/RetroAssets/#Atari_800XE/atascii)
 
 La tavola ingrandisce i 29 simboli stampati sul bordo anteriore dei tasti. Segue le tre file della [tastiera](https://zurillion.github.io/RetroAssets/#Atari_800XE/tastiera) e la [mappa di Shiar](https://sheet.shiar.nl/keyboard/altgr/atari). Le cornici, i tratti e i semi delle carte sono disegnati in vettoriale. Spessori e proporzioni sono stimati dalle fotografie.
@@ -96,6 +100,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
+| Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
