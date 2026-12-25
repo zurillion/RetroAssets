@@ -60,7 +60,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1983 | [TRS-80 Color Computer 2](https://www.trs-80.org/color-computer-1.html) |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
 | Febbraio 1984 | [Oric Atmos](https://www.computinghistory.org.uk/det/527/oric-atmos/) · versione da 48 KB, presentata a gennaio al [Which Computer? Show](https://www.defence-force.org/computing/oric/library/lib_magazine/oricowner/files/OricOwner_06.pdf#page=5) |
-| Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · presentazione con il nome Plus/4, dopo l’annuncio di gennaio come Commodore 264 |
+| Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore 16](https://www.commodore.ca/gallery/magazines/ahoy/Ahoy-issue-09.pdf#page=7) e [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · i due Commodore furono presentati al CES di giugno. Il Plus/4 era stato annunciato a gennaio come Commodore 264 |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
 | Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1680" height="212" viewBox="102 94 420 53" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Commodore 16 · Logo</title>
+<desc id="descrizione">Targhetta del Commodore 16 con le barre colorate verticali.</desc>
+<defs>
+<linearGradient id="badgeSkin" x2="0" y2="1"><stop offset="0%" stop-color="#424246"/><stop offset="22%" stop-color="#333337"/><stop offset="75%" stop-color="#2c2c30"/><stop offset="100%" stop-color="#38383c"/></linearGradient>
+
+<linearGradient id="badgerim" x2="0" y2="1"><stop offset="0%" stop-color="#222225"/><stop offset="28%" stop-color="#373739"/><stop offset="68%" stop-color="#47484a"/><stop offset="100%" stop-color="#272829"/></linearGradient>
+
+</defs>
+<g id="commodore-16-plaque" transform="translate(110.5 101.4)">
+<rect x="-6.1" y="-4.5" width="414.2" height="47" rx="23.5" fill="url(#badgerim)" />
+<rect x="-3" y="-2.1" width="408" height="42.2" rx="21.1" fill="#27282a" />
+<rect x="-0.9" y="-0.6" width="403.8" height="39.2" rx="20" fill="#545558" />
+<rect x="0.2" y="0.3" width="401.6" height="37.4" rx="19" fill="url(#badgeSkin)" stroke="#1f2021" stroke-width=".92"/>
+<path d="M3 25 Q8 37 19 37.25 H383 Q394 37 399 25" fill="none" stroke="#828386" stroke-width="0.55" opacity="0.65"/>
+<g transform="translate(11.25 7.4) scale(1.015 1.041)">
+<path d="M16.4 .95A11 11 0 1 0 16.4 21.05V15.05A5.55 5.55 0 1 1 16.4 6.95Z M16.4 6.3H26L22.5 10.1H16.4Z M16.4 11.9H22.5L26 15.7H16.4Z" fill="#faf9fa"/>
+</g>
+<g id="commodore-lettering" transform="translate(42 12.25) scale(0.945 1)">
+<path d="M15.9 4.65H10.55C10.52 3.38 9.94 3.18 8.05 3.18C5.59 3.18 5.32 3.63 5.32 5.74S5.7 8.25 8.07 8.25C9.98 8.25 10.53 8.05 10.58 6.64H16C16 10.86 14.13 11.58 8.08 11.58C1.29 11.58 0 10.35 0 5.82S1.41 0 8.17 0C14.3 0 15.9 .82 15.9 4.65Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(0 0)"/>
+<path d="M0 5.78C0 1.27 1.25 0 8.25 0S16.5 1.27 16.5 5.78 15.25 11.56 8.25 11.56 0 10.29 0 5.78Z M5.22 5.78C5.22 8.14 5.7 8.38 8.25 8.38S11.28 8.14 11.28 5.78 10.8 3.18 8.25 3.18 5.22 3.42 5.22 5.78Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(17.85 0)"/>
+<path d="M0 .24H4.84V1.6Q5.9 0 9.34 0Q13.17 0 14.18 1.82Q15.42 0 19.3 0Q24.6 0 24.6 4.05V11.32H19.48V5.26Q19.48 3.3 17.22 3.3Q14.83 3.3 14.83 5.55V11.32H9.76V5.26Q9.76 3.3 7.53 3.3Q5.09 3.3 5.09 5.55V11.32H0Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(36.2 0)"/>
+<path d="M0 .24H4.84V1.6Q5.9 0 9.34 0Q13.17 0 14.18 1.82Q15.42 0 19.3 0Q24.6 0 24.6 4.05V11.32H19.48V5.26Q19.48 3.3 17.22 3.3Q14.83 3.3 14.83 5.55V11.32H9.76V5.26Q9.76 3.3 7.53 3.3Q5.09 3.3 5.09 5.55V11.32H0Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(62.65 0)"/>
+<path d="M0 5.78C0 1.27 1.25 0 8.25 0S16.5 1.27 16.5 5.78 15.25 11.56 8.25 11.56 0 10.29 0 5.78Z M5.22 5.78C5.22 8.14 5.7 8.38 8.25 8.38S11.28 8.14 11.28 5.78 10.8 3.18 8.25 3.18 5.22 3.42 5.22 5.78Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(89.1 0)"/>
+<path d="M11.5 -4.4H16.7V11.29H11.64V10.1Q10.51 11.56 6.66 11.56C1.5 11.56 0 10.6 0 5.78S1.5 0 6.66 0Q10.51 0 11.5 1.5Z M5.21 5.78C5.21 8.13 5.7 8.38 8.36 8.38S11.52 8.15 11.52 5.78 11.04 3.18 8.36 3.18 5.21 3.41 5.21 5.78Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(107.45 0)"/>
+<path d="M0 5.78C0 1.27 1.25 0 8.25 0S16.5 1.27 16.5 5.78 15.25 11.56 8.25 11.56 0 10.29 0 5.78Z M5.22 5.78C5.22 8.14 5.7 8.38 8.25 8.38S11.28 8.14 11.28 5.78 10.8 3.18 8.25 3.18 5.22 3.42 5.22 5.78Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(126 0)"/>
+<path d="M0 .24H4.9V1.84Q5.82 0 9.12 0Q13.35 0 13.35 3.96V5.55H8.98V4.87Q8.98 3.2 7.23 3.2Q5.12 3.2 5.12 5.5V11.32H0Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(144.35 0)"/>
+<path d="M15.9 6.76H5.16C5.16 8.56 5.47 8.87 8.26 8.87Q10.75 8.87 10.92 7.67H15.88C15.78 10.66 14.25 11.56 8 11.56C1.63 11.56 0 10.56 0 5.78S1.63 0 8 0C14.98 0 15.9 1.11 15.9 5.76Z M5.14 4.45H10.9C10.9 2.89 10.61 2.64 8.05 2.64S5.14 2.89 5.14 4.45Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(159.55 0)"/>
+</g><g id="rainbow" >
+<rect x="217" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#0398ea" />
+<rect x="222.45" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#02a2ed" />
+<rect x="227.9" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#03aee2" />
+<rect x="233.35" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#00b8cb" />
+<rect x="238.8" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#05c1b4" />
+<rect x="244.25" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#00b685" />
+<rect x="249.7" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#0ab36d" />
+<rect x="255.15" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#45b95b" />
+<rect x="260.6" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#7cc739" />
+<rect x="266.05" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#adcf35" />
+<rect x="271.5" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#cdda36" />
+<rect x="276.95" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#e9e335" />
+<rect x="282.4" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ffed4b" />
+<rect x="287.85" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#fff054" />
+<rect x="293.3" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ffea57" />
+<rect x="298.75" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ffe24d" />
+<rect x="304.2" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ffda42" />
+<rect x="309.65" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ffca36" />
+<rect x="315.1" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ffad25" />
+<rect x="320.55" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ff912a" />
+<rect x="326" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ff7628" />
+<rect x="331.45" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#f8592e" />
+<rect x="336.9" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#f04634" />
+<rect x="342.35" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ed3433" />
+<rect x="347.8" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#ea2734" />
+<rect x="353.25" y="9.7" width="3.16" height="18.6" rx="0.33" fill="#dd182a" />
+</g>
+<g id="badge-number" transform="translate(361 9)" >
+<rect x="0" y="0" width="6.65" height="20" rx="1.3" fill="#faf9fa" /><g transform="translate(9 0)" >
+<path d="M23.35 5.85H17.04Q16.94 4.13 12.22 4.13C6.26 4.13 6.17 4.75 6.17 8.44Q7.84 7.01 13.12 7.01C21.75 7.01 23.88 8.47 23.88 13.48C23.88 18.99 21.22 20.02 12.22 20.02C2.53 20.02 0 18.8 0 10.27C0 1.5 1.91 0 12.04 0C20.8 0 23.15 .91 23.35 5.85Z M6.23 13.4C6.23 15.22 6.86 15.63 12.13 15.63C17.01 15.63 17.83 15.21 17.83 13.4S17.01 11.26 12.13 11.26C6.86 11.26 6.23 11.61 6.23 13.4Z" fill="#faf9fa" fill-rule="evenodd"/>
+</g>
+
+</g>
+</g></svg>

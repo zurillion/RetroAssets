@@ -27,7 +27,8 @@ const models = [
   ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer'],
   ['Atari_ST', 'Atari', 'Atari ST', '#b6cfea', '', '', '520ST Plus Enhanced'],
   ['BBC_Micro', 'Acorn', 'BBC Micro', '#e4b7a9', '', '', 'BBC Microcomputer System Beeb BBC Model B'],
-  ['Oric_Atmos', 'Oric', 'Oric Atmos', '#efad97', '', '', '48K 48 KB Oric International']
+  ['Oric_Atmos', 'Oric', 'Oric Atmos', '#efad97', '', '', '48K 48 KB Oric International'],
+  ['Commodore_16', 'Commodore', 'Commodore 16', '#9ccee1', '', '', 'C16 C 16 CBM 16 TED 264']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -103,7 +104,8 @@ const releases = {
   Atari_ST_1040STE: '1989-09',
   Atari_ST_520STE: '1989-10',
   BBC_Micro: '1981-12',
-  Oric_Atmos: '1984-02'
+  Oric_Atmos: '1984-02',
+  Commodore_16: '1984-06'
 };
 
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
