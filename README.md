@@ -26,7 +26,13 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
-### [Atari 800XE · Simboli ATASCII](https://zurillion.github.io/RetroAssets/#Atari_800XE/atascii)
+### Atari 65XE, 130XE e 800XE
+
+Nelle versioni con tastiera inglese qui riprodotte, la sigla sulla targhetta distingue il [65XE](https://zurillion.github.io/RetroAssets/#Atari_65XE/targhetta), il [130XE](https://zurillion.github.io/RetroAssets/#Atari_130XE/targhetta) e l’[800XE](https://zurillion.github.io/RetroAssets/#Atari_800XE/targhetta). I tre modelli condividono la scocca da 35 × 23,3 cm, la tastiera da 57 tasti e i cinque comandi obliqui. La [versione araba del 65XE](https://www.savetz.com/vintagecomputers/arabic65xe/) ha anche legende in arabo.
+
+Il [130XE](https://www.atarimuseum.de/130xe.htm) ha 128 KB di RAM e la porta di espansione ECI sul retro. Il [65XE e l’800XE](https://www.atarimuseum.de/65xe.htm) hanno 64 KB. La porta ECI compare sulle revisioni successive del 65XE ed è presente sull’800XE.
+
+### [Simboli ATASCII della serie XE](https://zurillion.github.io/RetroAssets/#Atari_800XE/atascii)
 
 La tavola ingrandisce i 29 simboli stampati sul bordo anteriore dei tasti. Segue le tre file della [tastiera](https://zurillion.github.io/RetroAssets/#Atari_800XE/tastiera) e la [mappa di Shiar](https://sheet.shiar.nl/keyboard/altgr/atari). Le cornici, i tratti e i semi delle carte sono disegnati in vettoriale. Spessori e proporzioni sono stimati dalle fotografie.
 
@@ -78,10 +84,12 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1984 | [Apple IIc](https://www.apple2history.org/history/ah08/) · presentato negli Stati Uniti il 24 aprile |
 | Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore 16](https://www.commodore.ca/gallery/magazines/ahoy/Ahoy-issue-09.pdf#page=7), [Commodore 116](https://retronomicon.wordpress.com/2011/06/24/commodore-c-116/) e [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · per i tre Commodore si usa la data di presentazione al CES di giugno. Il Plus/4 era stato annunciato a gennaio come Commodore 264 |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
+| Marzo 1985 | [Atari 130XE](https://www.atarimuseum.de/130xe.htm) · Stati Uniti, dopo la presentazione al Winter CES di gennaio |
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
 | Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |
 | Settembre 1985 | [Sinclair ZX Spectrum 128K](https://www.computinghistory.org.uk/det/2584/sinclair-zx-spectrum-128/) · debutto in Spagna, seguito dal lancio britannico nel gennaio 1986 |
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
+| Marzo 1986 | [Atari 65XE](https://www.atarimuseum.de/65xe.htm) · uscita statunitense. Le prime consegne in Canada risalgono a marzo 1985 |
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |

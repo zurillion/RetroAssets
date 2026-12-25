@@ -36,7 +36,9 @@ const models = [
   ['Atari_800XL', 'Atari', 'Atari 800XL', '#d2c5ad', '', '', 'Atari800XL 800 XL 8 bit 64 KB'],
   ['Atari_600XL', 'Atari', 'Atari 600XL', '#bdd4ce', '', '', 'Atari600XL 600 XL 8 bit 16 KB'],
   ['Atari_800XE', 'Atari', 'Atari 800XE', '#d2cadc', '', '', 'Atari800XE 800 XE 8 bit 64 KB ATASCII'],
-  ['Atari_1200XL', 'Atari', 'Atari 1200XL', '#d2c3ad', '', '', 'Atari1200XL 1200 XL 8 bit 64 KB']
+  ['Atari_1200XL', 'Atari', 'Atari 1200XL', '#d2c3ad', '', '', 'Atari1200XL 1200 XL 8 bit 64 KB'],
+  ['Atari_65XE', 'Atari', 'Atari 65XE', '#d2cadc', '', '', 'Atari65XE 65 XE 8 bit 64 KB ATASCII'],
+  ['Atari_130XE', 'Atari', 'Atari 130XE', '#d2cadc', '', '', 'Atari130XE 130 XE 8 bit 128 KB ATASCII']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -110,6 +112,8 @@ const releases = {
   Apple_IIe: '1983-01',
   Apple_IIc: '1984-04',
   Apple_IIc_Plus: '1988-09',
+  Atari_130XE: '1985-03',
+  Atari_65XE: '1986-03',
   Atari_800XE: '1987-07',
   Amiga_500: '1987-10',
   Amiga_500_Plus: '1991-11',
