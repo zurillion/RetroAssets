@@ -33,7 +33,8 @@ const models = [
   ['Apple_IIc', 'Apple', 'Apple IIc', '#c4d6bb', '', '', 'Apple 2c 2c+ IIc+ IIc Plus 65C02 USA QWERTY'],
   ['Amiga_500', 'Commodore', 'Amiga 500', '#bdd4e5', '', '', 'A500 A-500 A500+ A500 Plus CBM Chicken Lips Hi-Tek'],
   ['Atari_400', 'Atari', 'Atari 400', '#e7bf8f', '', '', 'Atari400 A400 Candy membrana 8 bit'],
-  ['Atari_800XL', 'Atari', 'Atari 800XL', '#d2c5ad', '', '', 'Atari800XL 800 XL 8 bit 64 KB']
+  ['Atari_800XL', 'Atari', 'Atari 800XL', '#d2c5ad', '', '', 'Atari800XL 800 XL 8 bit 64 KB'],
+  ['Atari_600XL', 'Atari', 'Atari 600XL', '#bdd4ce', '', '', 'Atari600XL 600 XL 8 bit 16 KB']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -101,6 +102,7 @@ const releases = {
   Commodore_64: '1982-08',
   Atari_400: '1979-11',
   Atari_800: '1979-11',
+  Atari_600XL: '1983-11',
   Atari_800XL: '1983-12',
   Apple_IIe: '1983-01',
   Apple_IIc: '1984-04',
@@ -160,7 +162,7 @@ const partLabels = {
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
   comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
-  confronto: 'Confronto con il Plus/4'
+  confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };
 
 function catalogue(paths) {
