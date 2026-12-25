@@ -32,6 +32,14 @@ Nelle versioni con tastiera inglese qui riprodotte, la sigla sulla targhetta dis
 
 Il [130XE](https://www.atarimuseum.de/130xe.htm) ha 128 KB di RAM e la porta di espansione ECI sul retro. Il [65XE e l’800XE](https://www.atarimuseum.de/65xe.htm) hanno 64 KB. La porta ECI compare sulle revisioni successive del 65XE ed è presente sull’800XE.
 
+### [Atari STacy](https://zurillion.github.io/RetroAssets/#Atari_STacy) e [Atari ST Book](https://zurillion.github.io/RetroAssets/#Atari_ST_Book)
+
+Per i portatili aperti il disegno accosta lo schermo visto di fronte alla base vista dall’alto. Angolo di apertura, proporzioni e colori degli LCD sono indicativi. Gli schermi sono vuoti.
+
+Le tre STacy condividono la tastiera USA, il tastierino e la trackball. La targhetta da 1 MB riporta solo «Stacy». Per il modello da 2 MB si vedano [le fotografie dei comandi e della scocca](https://oldcrap.org/2024/04/08/atari-stacy-2/). La data del modello base si riferisce al mercato britannico, la tastiera illustrata alla disposizione americana.
+
+Lo ST Book ha il Vector Pad sopra la tastiera e i simboli del tastierino in azzurro. Il [museo Atari](https://www.atarimuseum.de/nst.htm) documenta la commercializzazione europea. Il layout USA è una ricostruzione grafica basata sulla geometria dello ST Book e sulle legende americane della serie ST. Le posizioni delle funzioni secondarie sono indicative.
+
 ### [Atari Mega STE](https://zurillion.github.io/RetroAssets/#Atari_Mega_STE) e [Atari TT030](https://zurillion.github.io/RetroAssets/#Atari_TT030)
 
 Il Mega STE con Motorola 68000 riprende la scocca del TT030 con Motorola 68030. I disegni seguono le viste superiori del [Mega STE](https://www.atarimuseum.de/bilder/st/mste_top.JPG) e del [TT030](https://www.atarimuseum.de/bilder/st/tt_top.JPG). Cambiano la tonalità della plastica e la targhetta. Le due schede mostrano il frontale separato sotto la tastiera USA, con dieci tasti funzione rettangolari. Le proporzioni, i colori e la curva del cavo a spirale sul fianco sinistro sono stimati dalle fotografie.
@@ -116,10 +124,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
+| Settembre 1989 | [Atari STacy](https://www.atarimuseum.de/stacy.htm) · LST-1124 da 1 MB nel Regno Unito |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
+| Gennaio 1990 | [Atari STacy 2 e 4](https://www.atarimuseum.de/stacy.htm) · disponibilità professionale USA dopo il debutto britannico di dicembre 1989 |
 | Novembre 1990 | [Atari TT030](https://www.atarimuseum.de/tt030.htm) · prima vendita professionale USA indicata nella scheda tecnica, prima dell’autorizzazione per uso domestico del 1993 |
 | Luglio 1991 | [Atari Mega STE](https://www.atarimuseum.de/megaste.htm) · disponibilità USA secondo la tabella per mercato. Il testo generale indica settembre 1991 |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
+| Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |
 | Giugno 1993 | [Atari Falcon030](https://www.atarimuseum.de/falcon030.htm) · uscita statunitense, dopo il debutto tedesco di novembre 1992. Il disegno riprende la scocca profonda del 1040STE con tastiera USA e tasti grigi. I colori della [targhetta](https://oldmachinery.blogspot.com/2019/08/atari-falcon-030.html) sono stimati dalle fotografie. |
 
 Per l’[Atari 400](https://zurillion.github.io/RetroAssets/#Atari_400) si usa novembre 1979, quando Sears iniziò le vendite di prova in California. [Atari History](https://www.atari-history.com/computers/atari-400-800/) distingue queste vendite dalle prime spedizioni di ottobre. Le proporzioni seguono le misure del [manuale di assistenza Atari](https://jsobola.atari8.info/DEREATARI/literatdere/400_800sm.pdf#page=17) di 13,5 × 11,5 pollici. Le foto di riferimento mostrano la [tastiera a membrana](https://zurillion.github.io/RetroAssets/#Atari_400/tastiera) da 57 tasti e quattro comandi laterali. Il disegno presenta lo sportello chiuso e la spia accesa.

@@ -43,7 +43,9 @@ const models = [
   ['Atari_XEGS', 'Atari', 'Atari XEGS', '#b7decf', '', '', 'Atari XE Game System XE System XES4001 XE GS 64 KB QWERTY USA ATASCII'],
   ['Atari_Mega_ST', 'Atari', 'Atari Mega ST', '#b6cfea', '', '', 'MegaST Mega ST1 Mega ST 1 Mega ST 2 Mega ST 4 QWERTY USA'],
   ['Atari_Mega_STE', 'Atari', 'Atari Mega STE', '#b6d6df', '', '', 'MegaSTE Mega ST E 68000 QWERTY USA', 'Tastiera USA'],
-  ['Atari_TT030', 'Atari', 'Atari TT030', '#b7decf', '', '', 'TT 030 68030 QWERTY USA', 'Tastiera USA']
+  ['Atari_TT030', 'Atari', 'Atari TT030', '#b7decf', '', '', 'TT 030 68030 QWERTY USA', 'Tastiera USA'],
+  ['Atari_STacy', 'Atari', 'Atari STacy', '#b3c9df', '', '', 'Stacy 1 STacy 2 STacy 4 LST trackball portatile USA'],
+  ['Atari_ST_Book', 'Atari', 'Atari ST Book', '#b7d7cc', '', '', 'STBook notebook NST-141 Vector Pad QWERTY USA', 'Tastiera USA ricostruita']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -66,6 +68,15 @@ const groups = {
     variants: [
       ['', 'IIc', '#c4d6bb', '1 MHz · Floppy da 5,25″ · 140 KB'],
       ['Plus', 'IIc Plus', '#b9cddd', '4 MHz · Floppy da 3,5″ · 800 KB']
+    ]
+  },
+  Atari_STacy: {
+    cover: '2',
+    comparison: 'targhetta',
+    variants: [
+      ['1', 'STacy', '#b3c9df', '1 MB', 'Tastiera USA'],
+      ['2', 'STacy 2', '#b9c9ee', '2 MB', 'Tastiera USA'],
+      ['4', 'STacy 4', '#bdd9bf', '4 MB', 'Tastiera USA']
     ]
   },
   Atari_Mega_ST: {
@@ -136,6 +147,10 @@ const releases = {
   Atari_Mega_ST: '1987-09',
   Atari_Mega_STE: '1991-07',
   Atari_TT030: '1990-11',
+  Atari_STacy: '1989-09',
+  Atari_STacy_2: '1990-01',
+  Atari_STacy_4: '1990-01',
+  Atari_ST_Book: '1992-02',
   Atari_Mega_ST_1: '1989-04',
   Atari_Mega_ST_2: '1989-04',
   Atari_Mega_ST_4: '1989-04',
@@ -191,6 +206,7 @@ function compareModels(a,b,mode) {
 }
 
 const partLabels = {
+  schermo: 'Schermo LCD', trackball: 'Trackball', vector_pad: 'Vector Pad',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
