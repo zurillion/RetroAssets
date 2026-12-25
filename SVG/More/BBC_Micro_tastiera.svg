@@ -1,0 +1,584 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3390" height="1240" viewBox="310 1076 1695 620" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">BBC Micro · Tastiera</title>
+<desc id="descrizione">74 tasti, dieci tasti funzione rossi e frecce direzionali.</desc>
+<defs>
+<linearGradient id="kFace" x2="0" y2="1"><stop offset="0%" stop-color="#414145"/><stop offset="12%" stop-color="#303033"/><stop offset="58%" stop-color="#242427"/><stop offset="91%" stop-color="#1e1e21"/><stop offset="100%" stop-color="#303034"/></linearGradient>
+<linearGradient id="kFront" x2="0" y2="1"><stop offset="0%" stop-color="#151518"/><stop offset="68%" stop-color="#17171a"/><stop offset="86%" stop-color="#0c0c0f"/><stop offset="100%" stop-color="#060609"/></linearGradient>
+<linearGradient id="kLeft" x2="1" y2="0"><stop offset="0%" stop-color="#121216"/><stop offset="33.333%" stop-color="#2d2d30"/><stop offset="66.667%" stop-color="#202025"/><stop offset="100%" stop-color="#141416"/></linearGradient>
+<linearGradient id="kRight" x2="1" y2="0"><stop offset="0%" stop-color="#141417"/><stop offset="33.333%" stop-color="#19191b"/><stop offset="66.667%" stop-color="#09090c"/><stop offset="100%" stop-color="#08080a"/></linearGradient>
+<linearGradient id="kRim" x2="0" y2="1"><stop offset="0%" stop-color="#626266"/><stop offset="15%" stop-color="#353539"/><stop offset="88%" stop-color="#151518"/><stop offset="100%" stop-color="#57575a"/></linearGradient>
+<linearGradient id="rFace" x2="0" y2="1"><stop offset="0%" stop-color="#fa6d55"/><stop offset="12%" stop-color="#eb5342"/><stop offset="80%" stop-color="#d6382b"/><stop offset="95%" stop-color="#ce3528"/><stop offset="100%" stop-color="#fa6650"/></linearGradient>
+<linearGradient id="rFront" x2="0" y2="1"><stop offset="0%" stop-color="#c53a2a"/><stop offset="68%" stop-color="#bf2b1d"/><stop offset="84%" stop-color="#a51d12"/><stop offset="100%" stop-color="#70110e"/></linearGradient>
+<linearGradient id="rLeft" x2="1" y2="0"><stop offset="0%" stop-color="#8b231d"/><stop offset="33.333%" stop-color="#ee5240"/><stop offset="66.667%" stop-color="#d74131"/><stop offset="100%" stop-color="#bf3024"/></linearGradient>
+<linearGradient id="rRight" x2="1" y2="0"><stop offset="0%" stop-color="#bd3022"/><stop offset="33.333%" stop-color="#b72316"/><stop offset="66.667%" stop-color="#922015"/><stop offset="100%" stop-color="#72170f"/></linearGradient>
+<linearGradient id="rRim" x2="0" y2="1"><stop offset="0%" stop-color="#ffa390"/><stop offset="14%" stop-color="#f86e55"/><stop offset="82%" stop-color="#c12e1f"/><stop offset="100%" stop-color="#ff8e74"/></linearGradient>
+<linearGradient id="cFace" x2="0" y2="1"><stop offset="0%" stop-color="#666360"/><stop offset="16%" stop-color="#54514d"/><stop offset="82%" stop-color="#45413c"/><stop offset="100%" stop-color="#5a5650"/></linearGradient>
+<linearGradient id="cFront" x2="0" y2="1"><stop offset="0%" stop-color="#433f39"/><stop offset="65%" stop-color="#3c3832"/><stop offset="82%" stop-color="#2c2823"/><stop offset="100%" stop-color="#1c1a17"/></linearGradient>
+<linearGradient id="cLeft" x2="1" y2="0"><stop offset="0%" stop-color="#2a2825"/><stop offset="33.333%" stop-color="#4c4843"/><stop offset="66.667%" stop-color="#3f3c35"/><stop offset="100%" stop-color="#332f28"/></linearGradient>
+<linearGradient id="cRight" x2="1" y2="0"><stop offset="0%" stop-color="#322f29"/><stop offset="33.333%" stop-color="#302c27"/><stop offset="66.667%" stop-color="#211e19"/><stop offset="100%" stop-color="#171512"/></linearGradient>
+<linearGradient id="cRim" x2="0" y2="1"><stop offset="0%" stop-color="#858179"/><stop offset="10%" stop-color="#56524c"/><stop offset="85%" stop-color="#312e28"/><stop offset="100%" stop-color="#8a877d"/></linearGradient>
+<linearGradient id="concave" x2="1" y2="0"><stop offset="0%" stop-color="#ffffff" stop-opacity=".06"/><stop offset="13%" stop-color="#ffffff" stop-opacity="0"/><stop offset="46%" stop-color="#000000" stop-opacity=".12"/><stop offset="82%" stop-color="#000000" stop-opacity=".07"/><stop offset="100%" stop-color="#ffffff" stop-opacity=".05"/></linearGradient>
+<linearGradient id="spaceFace" x2="0" y2="1"><stop offset="0%" stop-color="#18181b"/><stop offset="25%" stop-color="#27272a"/><stop offset="50%" stop-color="#303034"/><stop offset="75%" stop-color="#36363a"/><stop offset="100%" stop-color="#3e3e41"/></linearGradient>
+<linearGradient id="spark" x2="1" y2="0"><stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="28%" stop-color="#ffffff" stop-opacity=".38"/><stop offset="51%" stop-color="#ffffff" stop-opacity=".79"/><stop offset="81%" stop-color="#ffffff" stop-opacity=".22"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<g id="cap-r100" >
+<rect x="2" y="2" width="96" height="97" rx="6" fill="url(#rFront)" stroke="#08080a" stroke-width="1.5"/><path d="M2 91L3 15Q4 5 26 3L19 61L6 98Q2 97 2 91Z" fill="url(#rLeft)" /><path d="M98 91L96 15Q94 4 72 3L79 60L95 98Q98 97 98 91Z" fill="url(#rRight)" /><path d="M26 5Q50 2 72 5 Q82 5 82 16V53Q82 65 72 65 Q50 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#rFace)" stroke="url(#rRim)" stroke-width="1.8"/><path d="M26 5Q50 2 72 5 Q82 5 82 16V53Q82 65 72 65 Q50 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#concave)" /><path d="M18 61Q22 67 50 66.6T80 61" fill="none" stroke="url(#spark)" stroke-width="1.55" opacity="0.65" stroke-linejoin="round"/><path d="M7 95L17 65" fill="none" stroke="#fff" stroke-width="1" opacity="0.065" stroke-linejoin="round"/>
+</g>
+<g id="cap-k100" >
+<rect x="2" y="2" width="96" height="97" rx="6" fill="url(#kFront)" stroke="#08080a" stroke-width="1.5"/><path d="M2 91L3 15Q4 5 26 3L19 61L6 98Q2 97 2 91Z" fill="url(#kLeft)" /><path d="M98 91L96 15Q94 4 72 3L79 60L95 98Q98 97 98 91Z" fill="url(#kRight)" /><path d="M26 5Q50 2 72 5 Q82 5 82 16V53Q82 65 72 65 Q50 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#kFace)" stroke="url(#kRim)" stroke-width="1.8"/><path d="M26 5Q50 2 72 5 Q82 5 82 16V53Q82 65 72 65 Q50 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#concave)" /><path d="M18 61Q22 67 50 66.6T80 61" fill="none" stroke="url(#spark)" stroke-width="1.55" opacity="0.65" stroke-linejoin="round"/><path d="M7 95L17 65" fill="none" stroke="#fff" stroke-width="1" opacity="0.065" stroke-linejoin="round"/>
+</g>
+<g id="cap-c100" >
+<rect x="2" y="2" width="96" height="97" rx="6" fill="url(#cFront)" stroke="#08080a" stroke-width="1.5"/><path d="M2 91L3 15Q4 5 26 3L19 61L6 98Q2 97 2 91Z" fill="url(#cLeft)" /><path d="M98 91L96 15Q94 4 72 3L79 60L95 98Q98 97 98 91Z" fill="url(#cRight)" /><path d="M26 5Q50 2 72 5 Q82 5 82 16V53Q82 65 72 65 Q50 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#cFace)" stroke="url(#cRim)" stroke-width="1.8"/><path d="M26 5Q50 2 72 5 Q82 5 82 16V53Q82 65 72 65 Q50 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#concave)" /><path d="M18 61Q22 67 50 66.6T80 61" fill="none" stroke="url(#spark)" stroke-width="1.55" opacity="0.65" stroke-linejoin="round"/><path d="M7 95L17 65" fill="none" stroke="#fff" stroke-width="1" opacity="0.065" stroke-linejoin="round"/>
+</g>
+<g id="cap-k150" >
+<rect x="2" y="2" width="146" height="97" rx="6" fill="url(#kFront)" stroke="#08080a" stroke-width="1.5"/><path d="M2 91L3 15Q4 5 26 3L19 61L6 98Q2 97 2 91Z" fill="url(#kLeft)" /><path d="M148 91L146 15Q144 4 122 3L129 60L145 98Q148 97 148 91Z" fill="url(#kRight)" /><path d="M26 5Q75 2 122 5 Q132 5 132 16V53Q132 65 122 65 Q75 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#kFace)" stroke="url(#kRim)" stroke-width="1.8"/><path d="M26 5Q75 2 122 5 Q132 5 132 16V53Q132 65 122 65 Q75 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#concave)" /><path d="M18 61Q22 67 75 66.6T130 61" fill="none" stroke="url(#spark)" stroke-width="1.55" opacity="0.65" stroke-linejoin="round"/><path d="M7 95L17 65" fill="none" stroke="#fff" stroke-width="1" opacity="0.065" stroke-linejoin="round"/>
+</g>
+<g id="cap-k200" >
+<rect x="2" y="2" width="196" height="97" rx="6" fill="url(#kFront)" stroke="#08080a" stroke-width="1.5"/><path d="M2 91L3 15Q4 5 26 3L19 61L6 98Q2 97 2 91Z" fill="url(#kLeft)" /><path d="M198 91L196 15Q194 4 172 3L179 60L195 98Q198 97 198 91Z" fill="url(#kRight)" /><path d="M26 5Q100 2 172 5 Q182 5 182 16V53Q182 65 172 65 Q100 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#kFace)" stroke="url(#kRim)" stroke-width="1.8"/><path d="M26 5Q100 2 172 5 Q182 5 182 16V53Q182 65 172 65 Q100 68 26 65 Q16 65 16 53V16Q16 5 26 5Z" fill="url(#concave)" /><path d="M18 61Q22 67 100 66.6T180 61" fill="none" stroke="url(#spark)" stroke-width="1.55" opacity="0.65" stroke-linejoin="round"/><path d="M7 95L17 65" fill="none" stroke="#fff" stroke-width="1" opacity="0.065" stroke-linejoin="round"/>
+</g>
+<g id="cap-k800" >
+<rect x="2" y="2" width="796" height="97" rx="6" fill="url(#kFront)" stroke="#08080a" stroke-width="1.5"/><path d="M2 91L3 15Q4 5 21 3L14 69L6 98Q2 97 2 91Z" fill="url(#kLeft)" /><path d="M798 91L796 15Q794 4 777 3L784 68L795 98Q798 97 798 91Z" fill="url(#kRight)" /><path d="M21 5Q400 2 777 5 Q787 5 787 16V61Q787 73 777 73 Q400 76 21 73 Q11 73 11 61V16Q11 5 21 5Z" fill="url(#spaceFace)" stroke="url(#kRim)" stroke-width="1.8"/><path d="M21 5Q400 2 777 5 Q787 5 787 16V61Q787 73 777 73 Q400 76 21 73 Q11 73 11 61V16Q11 5 21 5Z" fill="url(#concave)" /><path d="M13 69Q17 75 400 74.6T785 69" fill="none" stroke="url(#spark)" stroke-width="1.55" opacity="0.65" stroke-linejoin="round"/><path d="M7 95L12 73" fill="none" stroke="#fff" stroke-width="1" opacity="0.065" stroke-linejoin="round"/>
+</g>
+<path d="M156 0V153H515V1237L197 1010V1180L530 1409H696V153H1039V0Z" fill="inherit" id="gR49"/><path d="M103 0V127Q154 244 227.5 333.5Q301 423 382.0 495.5Q463 568 542.5 630.0Q622 692 686.0 754.0Q750 816 789.5 884.0Q829 952 829 1038Q829 1154 761.0 1218.0Q693 1282 572 1282Q457 1282 382.5 1219.5Q308 1157 295 1044L111 1061Q131 1230 254.5 1330.0Q378 1430 572 1430Q785 1430 899.5 1329.5Q1014 1229 1014 1044Q1014 962 976.5 881.0Q939 800 865.0 719.0Q791 638 582 468Q467 374 399.0 298.5Q331 223 301 153H1036V0Z" fill="inherit" id="gR50"/><path d="M1049 389Q1049 194 925.0 87.0Q801 -20 571 -20Q357 -20 229.5 76.5Q102 173 78 362L264 379Q300 129 571 129Q707 129 784.5 196.0Q862 263 862 395Q862 510 773.5 574.5Q685 639 518 639H416V795H514Q662 795 743.5 859.5Q825 924 825 1038Q825 1151 758.5 1216.5Q692 1282 561 1282Q442 1282 368.5 1221.0Q295 1160 283 1049L102 1063Q122 1236 245.5 1333.0Q369 1430 563 1430Q775 1430 892.5 1331.5Q1010 1233 1010 1057Q1010 922 934.5 837.5Q859 753 715 723V719Q873 702 961.0 613.0Q1049 524 1049 389Z" fill="inherit" id="gR51"/><path d="M881 319V0H711V319H47V459L692 1409H881V461H1079V319ZM711 1206Q709 1200 683.0 1153.0Q657 1106 644 1087L283 555L229 481L213 461H711Z" fill="inherit" id="gR52"/><path d="M1053 459Q1053 236 920.5 108.0Q788 -20 553 -20Q356 -20 235.0 66.0Q114 152 82 315L264 336Q321 127 557 127Q702 127 784.0 214.5Q866 302 866 455Q866 588 783.5 670.0Q701 752 561 752Q488 752 425.0 729.0Q362 706 299 651H123L170 1409H971V1256H334L307 809Q424 899 598 899Q806 899 929.5 777.0Q1053 655 1053 459Z" fill="inherit" id="gR53"/><path d="M1049 461Q1049 238 928.0 109.0Q807 -20 594 -20Q356 -20 230.0 157.0Q104 334 104 672Q104 1038 235.0 1234.0Q366 1430 608 1430Q927 1430 1010 1143L838 1112Q785 1284 606 1284Q452 1284 367.5 1140.5Q283 997 283 725Q332 816 421.0 863.5Q510 911 625 911Q820 911 934.5 789.0Q1049 667 1049 461ZM866 453Q866 606 791.0 689.0Q716 772 582 772Q456 772 378.5 698.5Q301 625 301 496Q301 333 381.5 229.0Q462 125 588 125Q718 125 792.0 212.5Q866 300 866 453Z" fill="inherit" id="gR54"/><path d="M1036 1263Q820 933 731.0 746.0Q642 559 597.5 377.0Q553 195 553 0H365Q365 270 479.5 568.5Q594 867 862 1256H105V1409H1036Z" fill="inherit" id="gR55"/><path d="M1050 393Q1050 198 926.0 89.0Q802 -20 570 -20Q344 -20 216.5 87.0Q89 194 89 391Q89 529 168.0 623.0Q247 717 370 737V741Q255 768 188.5 858.0Q122 948 122 1069Q122 1230 242.5 1330.0Q363 1430 566 1430Q774 1430 894.5 1332.0Q1015 1234 1015 1067Q1015 946 948.0 856.0Q881 766 765 743V739Q900 717 975.0 624.5Q1050 532 1050 393ZM828 1057Q828 1296 566 1296Q439 1296 372.5 1236.0Q306 1176 306 1057Q306 936 374.5 872.5Q443 809 568 809Q695 809 761.5 867.5Q828 926 828 1057ZM863 410Q863 541 785.0 607.5Q707 674 566 674Q429 674 352.0 602.5Q275 531 275 406Q275 115 572 115Q719 115 791.0 185.5Q863 256 863 410Z" fill="inherit" id="gR56"/><path d="M1042 733Q1042 370 909.5 175.0Q777 -20 532 -20Q367 -20 267.5 49.5Q168 119 125 274L297 301Q351 125 535 125Q690 125 775.0 269.0Q860 413 864 680Q824 590 727.0 535.5Q630 481 514 481Q324 481 210.0 611.0Q96 741 96 956Q96 1177 220.0 1303.5Q344 1430 565 1430Q800 1430 921.0 1256.0Q1042 1082 1042 733ZM846 907Q846 1077 768.0 1180.5Q690 1284 559 1284Q429 1284 354.0 1195.5Q279 1107 279 956Q279 802 354.0 712.5Q429 623 557 623Q635 623 702.0 658.5Q769 694 807.5 759.0Q846 824 846 907Z" fill="inherit" id="gR57"/><path d="M1258 397Q1258 209 1121.0 104.5Q984 0 740 0H168V1409H680Q1176 1409 1176 1067Q1176 942 1106.0 857.0Q1036 772 908 743Q1076 723 1167.0 630.5Q1258 538 1258 397ZM984 1044Q984 1158 906.0 1207.0Q828 1256 680 1256H359V810H680Q833 810 908.5 867.5Q984 925 984 1044ZM1065 412Q1065 661 715 661H359V153H730Q905 153 985.0 218.0Q1065 283 1065 412Z" fill="inherit" id="gR66"/><path d="M1164 0 798 585H359V0H168V1409H831Q1069 1409 1198.5 1302.5Q1328 1196 1328 1006Q1328 849 1236.5 742.0Q1145 635 984 607L1384 0ZM1136 1004Q1136 1127 1052.5 1191.5Q969 1256 812 1256H359V736H820Q971 736 1053.5 806.5Q1136 877 1136 1004Z" fill="inherit" id="gR82"/><path d="M168 0V1409H1237V1253H359V801H1177V647H359V156H1278V0Z" fill="inherit" id="gR69"/><path d="M1167 0 1006 412H364L202 0H4L579 1409H796L1362 0ZM685 1265 676 1237Q651 1154 602 1024L422 561H949L768 1026Q740 1095 712 1182Z" fill="inherit" id="gR65"/><path d="M1106 0 543 680 359 540V0H168V1409H359V703L1038 1409H1263L663 797L1343 0Z" fill="inherit" id="gR75"/><path d="M1272 389Q1272 194 1119.5 87.0Q967 -20 690 -20Q175 -20 93 338L278 375Q310 248 414.0 188.5Q518 129 697 129Q882 129 982.5 192.5Q1083 256 1083 379Q1083 448 1051.5 491.0Q1020 534 963.0 562.0Q906 590 827.0 609.0Q748 628 652 650Q485 687 398.5 724.0Q312 761 262.0 806.5Q212 852 185.5 913.0Q159 974 159 1053Q159 1234 297.5 1332.0Q436 1430 694 1430Q934 1430 1061.0 1356.5Q1188 1283 1239 1106L1051 1073Q1020 1185 933.0 1235.5Q846 1286 692 1286Q523 1286 434.0 1230.0Q345 1174 345 1063Q345 998 379.5 955.5Q414 913 479.0 883.5Q544 854 738 811Q803 796 867.5 780.5Q932 765 991.0 743.5Q1050 722 1101.5 693.0Q1153 664 1191.0 622.0Q1229 580 1250.5 523.0Q1272 466 1272 389Z" fill="inherit" id="gR83"/><path d="M792 1274Q558 1274 428.0 1123.5Q298 973 298 711Q298 452 433.5 294.5Q569 137 800 137Q1096 137 1245 430L1401 352Q1314 170 1156.5 75.0Q999 -20 791 -20Q578 -20 422.5 68.5Q267 157 185.5 321.5Q104 486 104 711Q104 1048 286.0 1239.0Q468 1430 790 1430Q1015 1430 1166.0 1342.0Q1317 1254 1388 1081L1207 1021Q1158 1144 1049.5 1209.0Q941 1274 792 1274Z" fill="inherit" id="gR67"/><path d="M1258 985Q1258 785 1127.5 667.0Q997 549 773 549H359V0H168V1409H761Q998 1409 1128.0 1298.0Q1258 1187 1258 985ZM1066 983Q1066 1256 738 1256H359V700H746Q1066 700 1066 983Z" fill="inherit" id="gR80"/><path d="M359 397H211L187 1409H383ZM185 0V201H379V0Z" fill="inherit" id="gR33"/><path d="M896 885 818 516H1078V408H795L707 0H597L683 408H320L236 0H126L210 408H9V516H234L312 885H60V993H334L423 1401H533L445 993H808L896 1401H1006L918 993H1129V885ZM425 885 345 516H707L785 885Z" fill="inherit" id="gR35"/><path d="M518 20Q92 38 22 379L192 416Q217 297 296.5 237.0Q376 177 518 168V664Q341 708 273.5 743.0Q206 778 164.5 823.5Q123 869 104.5 921.0Q86 973 86 1046Q86 1201 198.5 1288.5Q311 1376 518 1385V1516H642V1385Q829 1376 931.0 1300.5Q1033 1225 1075 1065L901 1032Q881 1126 820.0 1178.5Q759 1231 642 1242V797Q821 755 896.5 720.0Q972 685 1016.0 641.0Q1060 597 1083.0 537.0Q1106 477 1106 396Q1106 231 985.0 131.0Q864 31 642 20V-142H518ZM934 394Q934 459 908.0 501.0Q882 543 833.0 570.5Q784 598 642 635V167Q783 176 858.5 234.0Q934 292 934 394ZM258 1048Q258 989 283.0 948.0Q308 907 357.5 879.0Q407 851 518 823V1244Q258 1230 258 1048Z" fill="inherit" id="gR36"/><path d="M1748 434Q1748 219 1667.0 103.5Q1586 -12 1428 -12Q1272 -12 1192.5 100.5Q1113 213 1113 434Q1113 662 1189.5 773.5Q1266 885 1432 885Q1596 885 1672.0 770.5Q1748 656 1748 434ZM527 0H372L1294 1409H1451ZM394 1421Q553 1421 630.0 1309.0Q707 1197 707 975Q707 758 627.5 641.0Q548 524 390 524Q232 524 152.5 640.0Q73 756 73 975Q73 1198 150.0 1309.5Q227 1421 394 1421ZM1600 434Q1600 613 1561.5 693.5Q1523 774 1432 774Q1341 774 1300.5 695.0Q1260 616 1260 434Q1260 263 1299.5 180.5Q1339 98 1430 98Q1518 98 1559.0 181.5Q1600 265 1600 434ZM560 975Q560 1151 522.0 1232.0Q484 1313 394 1313Q300 1313 260.0 1233.5Q220 1154 220 975Q220 802 260.0 719.5Q300 637 392 637Q479 637 519.5 721.0Q560 805 560 975Z" fill="inherit" id="gR37"/><path d="M1193 -12Q1016 -12 895 115Q820 50 724.0 15.0Q628 -20 523 -20Q308 -20 190.0 83.5Q72 187 72 371Q72 649 415 800Q382 862 358.0 947.0Q334 1032 334 1102Q334 1252 425.5 1334.5Q517 1417 685 1417Q836 1417 928.5 1341.0Q1021 1265 1021 1133Q1021 1015 929.5 923.0Q838 831 612 741Q723 536 905 329Q1018 495 1076 739L1221 696Q1158 447 1009 227Q1105 129 1217 129Q1288 129 1334 145V10Q1278 -12 1193 -12ZM869 1133Q869 1205 819.0 1250.5Q769 1296 683 1296Q587 1296 537.0 1244.5Q487 1193 487 1102Q487 988 552 858Q683 911 744.5 950.0Q806 989 837.5 1034.0Q869 1079 869 1133ZM795 217Q597 451 476 674Q240 574 240 373Q240 252 317.5 181.5Q395 111 529 111Q600 111 671.0 138.5Q742 166 795 217Z" fill="inherit" id="gR38"/><path d="M127 532Q127 821 217.5 1051.0Q308 1281 496 1484H670Q483 1276 395.5 1042.0Q308 808 308 530Q308 253 394.5 20.0Q481 -213 670 -424H496Q307 -220 217.0 10.5Q127 241 127 528Z" fill="inherit" id="gR40"/><path d="M555 528Q555 239 464.5 9.0Q374 -221 186 -424H12Q200 -214 287.0 18.5Q374 251 374 530Q374 809 286.5 1042.0Q199 1275 12 1484H186Q375 1280 465.0 1049.5Q555 819 555 532Z" fill="inherit" id="gR41"/><path d="M720 1253V0H530V1253H46V1409H1204V1253Z" fill="inherit" id="gR84"/><path d="M1495 711Q1495 413 1345.0 221.0Q1195 29 928 -6Q969 -132 1035.5 -188.0Q1102 -244 1204 -244Q1259 -244 1319 -231V-365Q1226 -387 1141 -387Q990 -387 892.5 -301.5Q795 -216 733 -16Q535 -6 391.5 84.5Q248 175 172.5 336.5Q97 498 97 711Q97 1049 282.0 1239.5Q467 1430 797 1430Q1012 1430 1170.0 1344.5Q1328 1259 1411.5 1096.0Q1495 933 1495 711ZM1300 711Q1300 974 1168.5 1124.0Q1037 1274 797 1274Q555 1274 423.0 1126.0Q291 978 291 711Q291 446 424.5 290.5Q558 135 795 135Q1039 135 1169.5 285.5Q1300 436 1300 711Z" fill="inherit" id="gR81"/><path d="M1511 0H1283L1039 895Q1015 979 969 1196Q943 1080 925.0 1002.0Q907 924 652 0H424L9 1409H208L461 514Q506 346 544 168Q568 278 599.5 408.0Q631 538 877 1409H1060L1305 532Q1361 317 1393 168L1402 203Q1429 318 1446.0 390.5Q1463 463 1727 1409H1926Z" fill="inherit" id="gR87"/><path d="M777 584V0H587V584L45 1409H255L684 738L1111 1409H1321Z" fill="inherit" id="gR89"/><path d="M731 -20Q558 -20 429.0 43.0Q300 106 229.0 226.0Q158 346 158 512V1409H349V528Q349 335 447.0 235.0Q545 135 730 135Q920 135 1025.5 238.5Q1131 342 1131 541V1409H1321V530Q1321 359 1248.5 235.0Q1176 111 1043.5 45.5Q911 -20 731 -20Z" fill="inherit" id="gR85"/><path d="M189 0V1409H380V0Z" fill="inherit" id="gR73"/><path d="M1495 711Q1495 490 1410.5 324.0Q1326 158 1168.0 69.0Q1010 -20 795 -20Q578 -20 420.5 68.0Q263 156 180.0 322.5Q97 489 97 711Q97 1049 282.0 1239.5Q467 1430 797 1430Q1012 1430 1170.0 1344.5Q1328 1259 1411.5 1096.0Q1495 933 1495 711ZM1300 711Q1300 974 1168.5 1124.0Q1037 1274 797 1274Q555 1274 423.0 1126.0Q291 978 291 711Q291 446 424.5 290.5Q558 135 795 135Q1039 135 1169.5 285.5Q1300 436 1300 711Z" fill="inherit" id="gR79"/><path d="M1902 755Q1902 569 1844.5 418.5Q1787 268 1684.5 186.0Q1582 104 1455 104Q1356 104 1302.0 148.0Q1248 192 1248 280L1251 350H1245Q1179 227 1081.5 165.5Q984 104 871 104Q714 104 627.5 206.0Q541 308 541 489Q541 653 605.5 794.0Q670 935 786.0 1018.0Q902 1101 1043 1101Q1262 1101 1344 919H1350L1389 1079H1545L1429 573Q1392 409 1392 320Q1392 226 1473 226Q1553 226 1620.5 295.0Q1688 364 1727.0 485.0Q1766 606 1766 753Q1766 932 1689.0 1070.5Q1612 1209 1467.0 1283.5Q1322 1358 1128 1358Q886 1358 700.0 1251.0Q514 1144 408.0 942.5Q302 741 302 491Q302 298 380.5 150.5Q459 3 607.5 -76.0Q756 -155 954 -155Q1099 -155 1248.0 -117.5Q1397 -80 1557 7L1612 -105Q1467 -192 1297.5 -237.5Q1128 -283 954 -283Q713 -283 532.5 -187.5Q352 -92 256.5 84.5Q161 261 161 491Q161 771 285.5 1000.0Q410 1229 631.0 1356.5Q852 1484 1126 1484Q1367 1484 1542.0 1393.5Q1717 1303 1809.5 1138.0Q1902 973 1902 755ZM1296 747Q1296 849 1230.0 911.5Q1164 974 1054 974Q953 974 874.5 910.5Q796 847 751.0 734.5Q706 622 706 491Q706 371 753.5 303.0Q801 235 900 235Q1025 235 1129.0 340.0Q1233 445 1273 602Q1296 694 1296 747Z" fill="inherit" id="gR64"/><path d="M513 -425Q386 -425 317.5 -348.0Q249 -271 249 -132V229Q249 346 196.5 403.5Q144 461 34 466V593Q143 597 196.0 654.5Q249 712 249 829V1191Q249 1332 315.5 1408.0Q382 1484 513 1484H648V1355H585Q494 1355 455.5 1301.5Q417 1248 417 1140V784Q417 690 364.0 621.5Q311 553 223 532V530Q312 509 364.5 441.0Q417 373 417 276V-81Q417 -187 455.5 -241.5Q494 -296 585 -296H648V-425Z" fill="inherit" id="gR123"/><path d="M1104 311Q1087 161 999.0 80.5Q911 0 767 0H69V154Q158 200 201.0 280.0Q244 360 244 481V625H58V754H244V1034Q244 1229 347.0 1329.5Q450 1430 646 1430Q793 1430 893.0 1369.5Q993 1309 1027 1200L853 1143Q832 1207 776.5 1244.5Q721 1282 650 1282Q536 1282 480.0 1224.5Q424 1167 424 1042V754H832V625H424V499Q424 380 378.0 287.0Q332 194 255 153H738Q912 153 941 329Z" fill="inherit" id="gR163"/><path d="M168 0V1409H359V156H1071V0Z" fill="inherit" id="gR76"/><path d="M1381 719Q1381 501 1296.0 337.5Q1211 174 1055.0 87.0Q899 0 695 0H168V1409H634Q992 1409 1186.5 1229.5Q1381 1050 1381 719ZM1189 719Q1189 981 1045.5 1118.5Q902 1256 630 1256H359V153H673Q828 153 945.5 221.0Q1063 289 1126.0 417.0Q1189 545 1189 719Z" fill="inherit" id="gR68"/><path d="M359 1253V729H1145V571H359V0H168V1409H1169V1253Z" fill="inherit" id="gR70"/><path d="M103 711Q103 1054 287.0 1242.0Q471 1430 804 1430Q1038 1430 1184.0 1351.0Q1330 1272 1409 1098L1227 1044Q1167 1164 1061.5 1219.0Q956 1274 799 1274Q555 1274 426.0 1126.5Q297 979 297 711Q297 444 434.0 289.5Q571 135 813 135Q951 135 1070.5 177.0Q1190 219 1264 291V545H843V705H1440V219Q1328 105 1165.5 42.5Q1003 -20 813 -20Q592 -20 432.0 68.0Q272 156 187.5 321.5Q103 487 103 711Z" fill="inherit" id="gR71"/><path d="M1121 0V653H359V0H168V1409H359V813H1121V1409H1312V0Z" fill="inherit" id="gR72"/><path d="M457 -20Q99 -20 32 350L219 381Q237 265 300.0 200.0Q363 135 458 135Q562 135 622.0 206.5Q682 278 682 416V1253H411V1409H872V420Q872 215 761.0 97.5Q650 -20 457 -20Z" fill="inherit" id="gR74"/><path d="M385 207V51Q385 -55 366.0 -126.0Q347 -197 307 -262H184Q278 -126 278 0H190V207ZM190 875V1082H385V875Z" fill="inherit" id="gR59"/><path d="M187 875V1082H382V875ZM187 0V207H382V0Z" fill="inherit" id="gR58"/><path d="M94 -296Q185 -296 224.5 -241.5Q264 -187 264 -81V276Q264 374 316.0 442.0Q368 510 457 530V532Q371 552 317.5 619.5Q264 687 264 784V1140Q264 1248 224.5 1301.5Q185 1355 94 1355H34V1484H166Q297 1484 363.5 1408.0Q430 1332 430 1191V829Q430 713 483.0 655.0Q536 597 647 593V466Q535 462 482.5 404.0Q430 346 430 229V-132Q430 -270 361.5 -347.5Q293 -425 166 -425H34V-296Z" fill="inherit" id="gR125"/><path d="M1082 0 328 1200 333 1103 338 936V0H168V1409H390L1152 201Q1140 397 1140 485V1409H1312V0Z" fill="inherit" id="gR78"/><path d="M1187 0H65V143L923 1253H138V1409H1140V1270L282 156H1187Z" fill="inherit" id="gR90"/><path d="M1112 0 689 616 257 0H46L582 732L87 1409H298L690 856L1071 1409H1282L800 739L1323 0Z" fill="inherit" id="gR88"/><path d="M782 0H584L9 1409H210L600 417L684 168L768 417L1156 1409H1357Z" fill="inherit" id="gR86"/><path d="M1366 0V940Q1366 1096 1375 1240Q1326 1061 1287 960L923 0H789L420 960L364 1130L331 1240L334 1129L338 940V0H168V1409H419L794 432Q814 373 832.5 305.5Q851 238 857 208Q865 248 890.5 329.5Q916 411 925 432L1293 1409H1538V0Z" fill="inherit" id="gR77"/><path d="M385 219V51Q385 -55 366.0 -126.0Q347 -197 307 -262H184Q278 -126 278 0H190V219Z" fill="inherit" id="gR44"/><path d="M187 0V219H382V0Z" fill="inherit" id="gR46"/><path d="M1063 1032Q1063 957 1041.0 898.0Q1019 839 978.0 789.0Q937 739 844 671L764 612Q692 560 657.0 502.5Q622 445 621 377H446Q448 446 467.5 498.0Q487 550 518.0 590.0Q549 630 588.0 661.5Q627 693 667.0 721.5Q707 750 745.5 778.5Q784 807 814.0 842.0Q844 877 862.5 921.0Q881 965 881 1024Q881 1138 803.5 1204.0Q726 1270 586 1270Q446 1270 364.0 1200.0Q282 1130 268 1008L84 1020Q110 1218 240.0 1324.0Q370 1430 584 1430Q807 1430 935.0 1324.5Q1063 1219 1063 1032ZM438 0V201H633V0Z" fill="inherit" id="gR63"/>
+</defs>
+<g id="tastiera" >
+<path d="M575 1086H1675V1186H1945V1286H1995V1386H1920V1586H1475V1686H675V1586H320V1386H345V1186H575Z" fill="none" stroke="#706e6b" stroke-width="12" opacity="0.6" stroke-linejoin="round"/><path d="M575 1086H1675V1186H1945V1286H1995V1386H1920V1586H1475V1686H675V1586H320V1386H345V1186H575Z" fill="none" stroke="#17171a" stroke-width="9" opacity="1" stroke-linejoin="round"/><path d="M575 1086H1675V1186H1945V1286H1995V1386H1920V1586H1475V1686H675V1586H320V1386H345V1186H575Z" fill="#050507" stroke="#070709" stroke-width="5"/><g id="tasto-1" transform="translate(575 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.483)" >
+<path d="M13 0A13 13 0 1 1 -13 0A13 13 0 1 1 13 0M-13 14L13 -14" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-2" transform="translate(675 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0124575 -0.0106458) translate(-597.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR49" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-3" transform="translate(775 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0117899 -0.0104895) translate(-569.5 -715)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR50" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-4" transform="translate(875 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0113285 -0.0103448) translate(-563.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR51" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-5" transform="translate(975 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0106589 -0.0106458) translate(-563 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR52" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-6" transform="translate(1075 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0113285 -0.0104969) translate(-567.5 -694.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR53" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-7" transform="translate(1175 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0116402 -0.0103448) translate(-576.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR54" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-8" transform="translate(1275 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0118153 -0.0106458) translate(-570.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR55" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-9" transform="translate(1375 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0114464 -0.0103448) translate(-569.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR56" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-10" transform="translate(1475 1086)" >
+<use xlink:href="#cap-r100" x="0" y="0"/><g transform="translate(34 34)" >
+<path d="M0 12L4 -2H1L2 -6H5Q8 -17 14 -14L13 -10Q10 -12 9 -6H12L11 -2H8L4 12Z" fill="#f5f2e7" /><g transform="translate(21 4) scale(0.0116279 -0.0103448) translate(-569 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="42" stroke-linejoin="round">
+<use xlink:href="#gR57" x="0" y="0"/>
+</g>
+
+</g>
+
+</g>
+<g id="tasto-11" transform="translate(1575 1086)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0079167 -0.0094393) translate(-3768 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR66" x="0" y="0"/><use xlink:href="#gR82" x="1478" y="0"/><use xlink:href="#gR69" x="3069" y="0"/><use xlink:href="#gR65" x="4547" y="0"/><use xlink:href="#gR75" x="6025" y="0"/>
+</g>
+
+</g>
+<g id="tasto-12" transform="translate(345 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0067340 -0.0082069) translate(-4474.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR69" x="0" y="0"/><use xlink:href="#gR83" x="1478" y="0"/><use xlink:href="#gR67" x="2956" y="0"/><use xlink:href="#gR65" x="4547" y="0"/><use xlink:href="#gR80" x="6025" y="0"/><use xlink:href="#gR69" x="7503" y="0"/>
+</g>
+
+</g>
+<g id="tasto-13" transform="translate(445 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0202020 -0.0149042) translate(-284 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR33" x="0" y="0"/>
+</g>
+<g transform="translate(49 50)" >
+<path d="M-6 -6L1 -11V11" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-14" transform="translate(545 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M-4 -6V6M4 -6V6" fill="none" stroke="#f5f2e7" stroke-width="3.9" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50) scale(0.0214362 -0.0153846) translate(-569.5 -715)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR50" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-15" transform="translate(645 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0214286 -0.0164168) translate(-569 -700.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR35" x="0" y="0"/>
+</g>
+<g transform="translate(49 50) scale(0.0205973 -0.0151724) translate(-563.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR51" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-16" transform="translate(745 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0156827 -0.0144753) translate(-564 -687)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR36" x="0" y="0"/>
+</g>
+<g transform="translate(49 50) scale(0.0193798 -0.0156139) translate(-563 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR52" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-17" transform="translate(845 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0149254 -0.0160502) translate(-910.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR37" x="0" y="0"/>
+</g>
+<g transform="translate(49 50) scale(0.0205973 -0.0153954) translate(-567.5 -694.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR53" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-18" transform="translate(945 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0174326 -0.0160056) translate(-703 -698.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR38" x="0" y="0"/>
+</g>
+<g transform="translate(49 50) scale(0.0211640 -0.0151724) translate(-576.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR54" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-19" transform="translate(1045 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M4 -7L-4 7" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50) scale(0.0214823 -0.0156139) translate(-570.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR55" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-20" transform="translate(1145 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0147330 -0.0115304) translate(-398.5 -530)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR40" x="0" y="0"/>
+</g>
+<g transform="translate(49 50) scale(0.0208117 -0.0151724) translate(-569.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR56" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-21" transform="translate(1245 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0147330 -0.0115304) translate(-283.5 -530)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR41" x="0" y="0"/>
+</g>
+<g transform="translate(49 50) scale(0.0211416 -0.0151724) translate(-569 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR57" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-22" transform="translate(1345 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(1)" >
+<path d="M13 0A13 13 0 1 1 -13 0A13 13 0 1 1 13 0M-13 14L13 -14" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-23" transform="translate(1445 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M-12 -4H12M-12 4H12" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50)" >
+<path d="M-11 0H11" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-24" transform="translate(1545 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M-14 3C-8 -14 5 13 14 -3" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50)" >
+<path d="M-13 10L0 -10L13 10" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-25" transform="translate(1645 1186)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M0 -11V-3 M0 0V11" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50)" >
+<path d="M-9 -11L9 11" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-26" transform="translate(1745 1186)" >
+<use xlink:href="#cap-c100" x="0" y="0"/><g transform="translate(49 34) rotate(-90)" >
+<path d="M0 -17L8 1H2.4V16H-2.4V1H-8Z" fill="#f5f2e7" />
+</g>
+
+</g>
+<g id="tasto-27" transform="translate(1845 1186)" >
+<use xlink:href="#cap-c100" x="0" y="0"/><g transform="translate(49 34) rotate(90)" >
+<path d="M0 -17L8 1H2.4V16H-2.4V1H-8Z" fill="#f5f2e7" />
+</g>
+
+</g>
+<g id="tasto-28" transform="translate(345 1286)" >
+<use xlink:href="#cap-k150" x="0" y="0"/><g transform="translate(74 35) scale(0.0084382 -0.0096522) translate(-2072.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR84" x="0" y="0"/><use xlink:href="#gR65" x="1363" y="0"/><use xlink:href="#gR66" x="2841" y="0"/>
+</g>
+
+</g>
+<g id="tasto-29" transform="translate(495 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0214592 -0.0165107) translate(-796 -521.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR81" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-30" transform="translate(595 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0193010 -0.0212917) translate(-967.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR87" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-31" transform="translate(695 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0243243 -0.0212917) translate(-723 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR69" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-32" transform="translate(795 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0222039 -0.0212917) translate(-776 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR82" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-33" transform="translate(895 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0207254 -0.0212917) translate(-625 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR84" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-34" transform="translate(995 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0211599 -0.0212917) translate(-683 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR89" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-35" transform="translate(1095 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0232158 -0.0209937) translate(-739.5 -694.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR85" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-36" transform="translate(1195 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0204188 -0.0212917) translate(-284.5 -704.5)" fill="#f5f2e7">
+<use xlink:href="#gR73" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-37" transform="translate(1295 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0193133 -0.0206897) translate(-796 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR79" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-38" transform="translate(1395 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0247706 -0.0212917) translate(-713 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR80" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-39" transform="translate(1495 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0137852 -0.0135823) translate(-1031.5 -600.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="34" stroke-linejoin="round">
+<use xlink:href="#gR64" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-40" transform="translate(1595 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0162866 -0.0120482) translate(-341 -529.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR123" x="0" y="0"/>
+</g>
+<g transform="translate(49 50)" >
+<path d="M7 -10H-7V10H7" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-41" transform="translate(1695 1286)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0191205 -0.0153846) translate(-581 -715)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR163" x="0" y="0"/>
+</g>
+<g transform="translate(49 50)" >
+<path d="M-15 5H15" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-42" transform="translate(1795 1286)" >
+<use xlink:href="#cap-c100" x="0" y="0"/><g transform="translate(49 34) rotate(0)" >
+<path d="M0 -17L8 1H2.4V16H-2.4V1H-8Z" fill="#f5f2e7" />
+</g>
+
+</g>
+<g id="tasto-43" transform="translate(1895 1286)" >
+<use xlink:href="#cap-c100" x="0" y="0"/><g transform="translate(49 34) rotate(180)" >
+<path d="M0 -17L8 1H2.4V16H-2.4V1H-8Z" fill="#f5f2e7" />
+</g>
+
+</g>
+<g id="tasto-44" transform="translate(320 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 25) scale(0.0079790 -0.0091724) translate(-2961.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR67" x="0" y="0"/><use xlink:href="#gR65" x="1591" y="0"/><use xlink:href="#gR80" x="3069" y="0"/><use xlink:href="#gR83" x="4547" y="0"/>
+</g>
+<g transform="translate(49 44) scale(0.0079692 -0.0091724) translate(-3029 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR76" x="0" y="0"/><use xlink:href="#gR79" x="1251" y="0"/><use xlink:href="#gR67" x="2956" y="0"/><use xlink:href="#gR75" x="4547" y="0"/>
+</g>
+
+</g>
+<g id="tasto-45" transform="translate(420 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0082729 -0.0091724) translate(-2860 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR67" x="0" y="0"/><use xlink:href="#gR84" x="1591" y="0"/><use xlink:href="#gR82" x="2954" y="0"/><use xlink:href="#gR76" x="4545" y="0"/>
+</g>
+
+</g>
+<g id="tasto-46" transform="translate(520 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0198822 -0.0212917) translate(-683 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR65" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-47" transform="translate(620 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0229008 -0.0206897) translate(-682.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR83" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-48" transform="translate(720 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0222589 -0.0212917) translate(-774.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR68" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-49" transform="translate(820 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0269730 -0.0212917) translate(-668.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR70" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-50" transform="translate(920 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0201945 -0.0206897) translate(-771.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR71" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-51" transform="translate(1020 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0236014 -0.0212917) translate(-740 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR72" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-52" transform="translate(1120 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0226190 -0.0209937) translate(-452 -694.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR74" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-53" transform="translate(1220 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0229787 -0.0212917) translate(-755.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR75" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-54" transform="translate(1320 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0232558 -0.0212917) translate(-619.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR76" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-55" transform="translate(1420 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M-12 0H12M0 -12V12" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50) scale(0.0248756 -0.0156250) translate(-284.5 -410)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR59" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-56" transform="translate(1520 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M0 -12V12M-11 -6L11 6M-11 6L11 -6" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50) scale(0.0256410 -0.0157116) translate(-284.5 -541)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR58" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-57" transform="translate(1620 1386)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0163132 -0.0120482) translate(-340.5 -529.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR125" x="0" y="0"/>
+</g>
+<g transform="translate(49 50)" >
+<path d="M-7 -10H7V10H-7" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-58" transform="translate(1720 1386)" >
+<use xlink:href="#cap-k200" x="0" y="0"/><g transform="translate(99 35) scale(0.0078100 -0.0097971) translate(-4547 -694.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR82" x="0" y="0"/><use xlink:href="#gR69" x="1591" y="0"/><use xlink:href="#gR84" x="3069" y="0"/><use xlink:href="#gR85" x="4432" y="0"/><use xlink:href="#gR82" x="6023" y="0"/><use xlink:href="#gR78" x="7614" y="0"/>
+</g>
+
+</g>
+<g id="tasto-59" transform="translate(320 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 25) scale(0.0091581 -0.0098621) translate(-3205 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR83" x="0" y="0"/><use xlink:href="#gR72" x="1478" y="0"/><use xlink:href="#gR73" x="3069" y="0"/><use xlink:href="#gR70" x="3750" y="0"/><use xlink:href="#gR84" x="5113" y="0"/>
+</g>
+<g transform="translate(49 44) scale(0.0079692 -0.0098621) translate(-3029 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR76" x="0" y="0"/><use xlink:href="#gR79" x="1251" y="0"/><use xlink:href="#gR67" x="2956" y="0"/><use xlink:href="#gR75" x="4547" y="0"/>
+</g>
+
+</g>
+<g id="tasto-60" transform="translate(420 1486)" >
+<use xlink:href="#cap-k150" x="0" y="0"/><g transform="translate(74 35) scale(0.0091581 -0.0098621) translate(-3205 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR83" x="0" y="0"/><use xlink:href="#gR72" x="1478" y="0"/><use xlink:href="#gR73" x="3069" y="0"/><use xlink:href="#gR70" x="3750" y="0"/><use xlink:href="#gR84" x="5113" y="0"/>
+</g>
+
+</g>
+<g id="tasto-61" transform="translate(570 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0240642 -0.0212917) translate(-626 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR90" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-62" transform="translate(670 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0211433 -0.0212917) translate(-684.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR88" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-63" transform="translate(770 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0208173 -0.0206897) translate(-752.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR67" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-64" transform="translate(870 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0200297 -0.0212917) translate(-683 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR86" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-65" transform="translate(970 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0247706 -0.0212917) translate(-713 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR66" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-66" transform="translate(1070 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0236014 -0.0212917) translate(-740 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR78" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-67" transform="translate(1170 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0218978 -0.0212917) translate(-853 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="13" stroke-linejoin="round">
+<use xlink:href="#gR77" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-68" transform="translate(1270 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M9 -11L-9 0L9 11" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50) scale(0.0248756 -0.0228690) translate(-284.5 21.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR44" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-69" transform="translate(1370 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19)" >
+<path d="M-9 -11L9 0L-9 11" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+<g transform="translate(49 50) scale(0.0256410 -0.0228311) translate(-284.5 -109.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR46" x="0" y="0"/>
+</g>
+
+</g>
+<g id="tasto-70" transform="translate(1470 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 19) scale(0.0163432 -0.0153846) translate(-573.5 -715)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="16" stroke-linejoin="round">
+<use xlink:href="#gR63" x="0" y="0"/>
+</g>
+<g transform="translate(49 50)" >
+<path d="M-8 11L8 -11" fill="none" stroke="#f5f2e7" stroke-width="3.2" opacity="1" stroke-linejoin="round"/>
+</g>
+
+</g>
+<g id="tasto-71" transform="translate(1570 1486)" >
+<use xlink:href="#cap-k150" x="0" y="0"/><g transform="translate(74 35) scale(0.0091581 -0.0098621) translate(-3205 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR83" x="0" y="0"/><use xlink:href="#gR72" x="1478" y="0"/><use xlink:href="#gR73" x="3069" y="0"/><use xlink:href="#gR70" x="3750" y="0"/><use xlink:href="#gR84" x="5113" y="0"/>
+</g>
+
+</g>
+<g id="tasto-72" transform="translate(1720 1486)" >
+<use xlink:href="#cap-k100" x="0" y="0"/><g transform="translate(49 35) scale(0.0070125 -0.0087296) translate(-4303.5 -704.5)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR68" x="0" y="0"/><use xlink:href="#gR69" x="1591" y="0"/><use xlink:href="#gR76" x="3069" y="0"/><use xlink:href="#gR69" x="4320" y="0"/><use xlink:href="#gR84" x="5798" y="0"/><use xlink:href="#gR69" x="7161" y="0"/>
+</g>
+
+</g>
+<g id="tasto-73" transform="translate(1820 1486)" >
+<use xlink:href="#cap-c100" x="0" y="0"/><g transform="translate(49 35) scale(0.0076114 -0.0093793) translate(-3099.5 -705)" fill="#f5f2e7" stroke="#f5f2e7" stroke-width="46" stroke-linejoin="round">
+<use xlink:href="#gR67" x="0" y="0"/><use xlink:href="#gR79" x="1591" y="0"/><use xlink:href="#gR80" x="3296" y="0"/><use xlink:href="#gR89" x="4774" y="0"/>
+</g>
+
+</g>
+<g id="tasto-74" transform="translate(675 1586)" >
+<use xlink:href="#cap-k800" x="0" y="0"/>
+</g>
+
+</g>
+</svg>

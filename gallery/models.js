@@ -25,7 +25,8 @@ const models = [
   ['Commodore_Plus_4', 'Commodore', 'Commodore Plus/4', '#ecb798', '', '', 'CBM Plus4 Plus 4 264 TED'],
   ['ZX_Spectrum_128K', 'Sinclair', 'ZX Spectrum 128K', '#ebaca3', '', '', 'Speccy Toastrack Toast Rack ZX128 Spectrum 128 Investrónica'],
   ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer'],
-  ['Atari_ST', 'Atari', 'Atari ST', '#b6cfea', '', '', '520ST Plus Enhanced']
+  ['Atari_ST', 'Atari', 'Atari ST', '#b6cfea', '', '', '520ST Plus Enhanced'],
+  ['BBC_Micro', 'Acorn', 'BBC Micro', '#e4b7a9', '', '', 'BBC Microcomputer System Beeb BBC Model B']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -48,7 +49,7 @@ const groups = {
     // Il suffisso vuoto conserva i file e i link della versione originale.
     pageId: 'ZX_Spectrum_128K_varianti',
     cover: '',
-    comparison: 'tastiera',
+    comparison: null,
     variants: [
       ['', 'Serigrafie originali', '#ebaca3'],
       ['Colori_48K', 'Colori del 48K', '#acd7d2']
@@ -99,7 +100,8 @@ const releases = {
   Atari_ST_520STFM: '1986-12',
   Atari_ST_1040STFM: '1988-09',
   Atari_ST_1040STE: '1989-09',
-  Atari_ST_520STE: '1989-10'
+  Atari_ST_520STE: '1989-10',
+  BBC_Micro: '1981-12'
 };
 
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
@@ -121,7 +123,7 @@ const partLabels = {
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
   comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
-  pannello: 'Pannello superiore', cursori: 'Tasti direzionali'
+  pannello: 'Pannello superiore', cursori: 'Tasti direzionali', spie: 'Spie'
 };
 
 function catalogue(paths) {
