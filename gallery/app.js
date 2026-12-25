@@ -460,6 +460,12 @@ stage.onpointercancel = stage.onlostpointercapture = e=>{
 document.addEventListener('keydown',e=>{
   if (e.altKey || e.ctrlKey || e.metaKey || info.open) return;
   if (e.target.matches('input, select, textarea') && e.key!=='Escape') return;
+  if (family && (viewer.open ? e.key==='ArrowDown' : e.key==='ArrowUp')) {
+    e.preventDefault();
+    if (viewer.open) exit();
+    else $('variants').querySelector('.tile').click();
+    return;
+  }
   if ((viewer.open || family) && (e.key==='ArrowLeft' || e.key==='ArrowRight')) {
     e.preventDefault();
     cycle(e.key==='ArrowLeft' ? -1 : 1);
