@@ -46,7 +46,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Uscita | Modelli e fonti |
 |---|---|
 | Agosto 1977 | [TRS-80 Model I](https://time.com/3968790/tandy-trs-80-history/) |
-| Novembre 1979 | [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
+| Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
 | Gennaio 1980 | [Sinclair ZX80](https://www.computinghistory.org.uk/det/5445/Sinclair-ZX80-Launched/) |
 | Luglio 1980 | [TRS-80 Color Computer 1](https://www.trs-80.org/color-computer-1.html) |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
@@ -76,6 +76,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
+
+Per l’[Atari 400](https://zurillion.github.io/RetroAssets/#Atari_400) si usa novembre 1979, quando Sears iniziò le vendite di prova in California. [Atari History](https://www.atari-history.com/computers/atari-400-800/) distingue queste vendite dalle prime spedizioni di ottobre. Le proporzioni seguono le misure del [manuale di assistenza Atari](https://jsobola.atari8.info/DEREATARI/literatdere/400_800sm.pdf#page=17) di 13,5 × 11,5 pollici. Le foto di riferimento mostrano la [tastiera a membrana](https://zurillion.github.io/RetroAssets/#Atari_400/tastiera) da 57 tasti e quattro comandi laterali. Il disegno presenta lo sportello chiuso e la spia accesa.
 
 Per la tastiera DK’Tronics il mese esatto è incerto. L’ordinamento e il filtro usano febbraio 1983, quando la tastiera compariva già nella pubblicità su [Sinclair User n. 11, pagina 6](https://worldofspectrum.org/archive/magazines/sinclair-user/11/0/1983/2/0).
 
