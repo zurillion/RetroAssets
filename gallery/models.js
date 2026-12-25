@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_LC_575', 'Apple', 'Macintosh LC 575', '#c4d5e6', '', '', 'Mac LC575 68LC040 M0487 CD-ROM', 'Apple Keyboard II M0487 · Layout USA'],
+  ['Macintosh_LC_550', 'Apple', 'Macintosh LC 550', '#b9daca', '', '', 'Mac LC550 68030 M0487', 'Apple Keyboard II M0487 · Layout USA'],
+  ['Macintosh_LC_520', 'Apple', 'Macintosh LC 520', '#dfcba9', '', '', 'Mac LC520 68030 M0487 CD-ROM', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_Color_ClassicII', 'Apple', 'Macintosh Color Classic II', '#c4d5e6', '', '', 'Mac Colour Classic II Color Classic 2 ClassicII 68030 M0487', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_Color_Classic', 'Apple', 'Macintosh Color Classic', '#dfcba9', '', '', 'Mac Colour Classic 68030 M0487', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_ClassicII', 'Apple', 'Macintosh Classic II', '#c4d5e6', '', '', 'Mac Classic 2 ClassicII 68030 M0487', 'Tastiera USA · Apple Keyboard II M0487'],
@@ -294,6 +297,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_LC_520: '1993-06',
+  Macintosh_LC_550: '1994-02',
+  Macintosh_LC_575: '1994-02',
   Macintosh_Color_Classic: '1993-02',
   Macintosh_Color_ClassicII: '1993-10',
   Macintosh_Classic: '1990-10',
@@ -429,7 +435,7 @@ const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  lettore: 'Lettore floppy', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  lettore: 'Lettore floppy', cdrom: 'Lettore CD-ROM', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };
