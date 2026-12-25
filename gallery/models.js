@@ -47,11 +47,21 @@ const models = [
   ['Atari_STacy', 'Atari', 'Atari STacy', '#b3c9df', '', '', 'Stacy 1 STacy 2 STacy 4 LST trackball portatile USA'],
   ['Atari_ST_Book', 'Atari', 'Atari ST Book', '#b7d7cc', '', '', 'STBook notebook NST-141 Vector Pad QWERTY USA', 'Tastiera USA ricostruita'],
   ['Atari_Portfolio', 'Atari', 'Atari Portfolio', '#d2c3dd', '', '', 'HPC-004 PC Folio DIP palmare QWERTY USA', 'Tastiera USA'],
-  ['Atari_ATW800', 'Atari', 'Atari ATW800', '#c4d6db', '', '', 'Atari Transputer Workstation 800 ATW 800 ABAQ QWERTY USA', 'Tastiera USA']
+  ['Atari_ATW800', 'Atari', 'Atari ATW800', '#c4d6db', '', '', 'Atari Transputer Workstation 800 ATW 800 ABAQ QWERTY USA', 'Tastiera USA'],
+  ['Amiga_600', 'Commodore', 'Amiga 600', '#d6c9e6', '', '', 'A600 A600HD Amiga 600HD']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Amiga_600: {
+    pageId: 'Amiga_600_varianti',
+    cover: '',
+    comparison: 'targhetta',
+    variants: [
+      ['', 'A600', '#bed5e7', 'Configurazione base', 'Tastiera USA'],
+      ['HD', 'A600HD', '#d6c9e6', 'Disco rigido interno', 'Tastiera USA']
+    ]
+  },
   Commodore_64: {
     pageId: 'Commodore_64_varianti',
     cover: '',
@@ -145,6 +155,7 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Amiga_600: '1992-03',
   ZX_Spectrum_48K: '1982-04',
   Commodore_64: '1982-08',
   Commodore_64_C: '1986',
