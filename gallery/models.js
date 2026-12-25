@@ -45,7 +45,9 @@ const models = [
   ['Atari_Mega_STE', 'Atari', 'Atari Mega STE', '#b6d6df', '', '', 'MegaSTE Mega ST E 68000 QWERTY USA', 'Tastiera USA'],
   ['Atari_TT030', 'Atari', 'Atari TT030', '#b7decf', '', '', 'TT 030 68030 QWERTY USA', 'Tastiera USA'],
   ['Atari_STacy', 'Atari', 'Atari STacy', '#b3c9df', '', '', 'Stacy 1 STacy 2 STacy 4 LST trackball portatile USA'],
-  ['Atari_ST_Book', 'Atari', 'Atari ST Book', '#b7d7cc', '', '', 'STBook notebook NST-141 Vector Pad QWERTY USA', 'Tastiera USA ricostruita']
+  ['Atari_ST_Book', 'Atari', 'Atari ST Book', '#b7d7cc', '', '', 'STBook notebook NST-141 Vector Pad QWERTY USA', 'Tastiera USA ricostruita'],
+  ['Atari_Portfolio', 'Atari', 'Atari Portfolio', '#d2c3dd', '', '', 'HPC-004 PC Folio DIP palmare QWERTY USA', 'Tastiera USA'],
+  ['Atari_ATW800', 'Atari', 'Atari ATW800', '#c4d6db', '', '', 'Atari Transputer Workstation 800 ATW 800 ABAQ QWERTY USA', 'Tastiera USA']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -151,6 +153,8 @@ const releases = {
   Atari_STacy_2: '1990-01',
   Atari_STacy_4: '1990-01',
   Atari_ST_Book: '1992-02',
+  Atari_Portfolio: '1989-09',
+  Atari_ATW800: '1989-05',
   Atari_Mega_ST_1: '1989-04',
   Atari_Mega_ST_2: '1989-04',
   Atari_Mega_ST_4: '1989-04',
@@ -212,7 +216,7 @@ const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  lettore: 'Lettore floppy', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };

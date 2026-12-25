@@ -32,6 +32,12 @@ Nelle versioni con tastiera inglese qui riprodotte, la sigla sulla targhetta dis
 
 Il [130XE](https://www.atarimuseum.de/130xe.htm) ha 128 KB di RAM e la porta di espansione ECI sul retro. Il [65XE e l’800XE](https://www.atarimuseum.de/65xe.htm) hanno 64 KB. La porta ECI compare sulle revisioni successive del 65XE ed è presente sull’800XE.
 
+### [Atari Portfolio](https://zurillion.github.io/RetroAssets/#Atari_Portfolio) e [Atari ATW800](https://zurillion.github.io/RetroAssets/#Atari_ATW800)
+
+Il Portfolio aperto mostra il pannello LCD di fronte e la tastiera USA dall’alto. Le legende secondarie e i colori sono ricavati dalle [fotografie del palmare](https://dmitryelj.medium.com/atari-portfolio-from-1989-how-does-it-work-79f19c108cd7). Il disegno lascia lo schermo vuoto.
+
+Per la Transputer Workstation 800 la vista principale accosta il frontale della [torre del museo Atari](https://www.atarimuseum.de/bilder/atw/atw_tower.jpg) alla [tastiera del Mega ST](https://dunfield.classiccmp.org/atw800/index.htm) vista dall’alto. Il cavo passa dietro la torre fino alla [presa posteriore](https://www.atarimuseum.de/bilder/atw/atw_conn.jpg). Le proporzioni, i piccoli indicatori del pannello e il percorso del cavo sono stimati dalle fotografie.
+
 ### [Atari STacy](https://zurillion.github.io/RetroAssets/#Atari_STacy) e [Atari ST Book](https://zurillion.github.io/RetroAssets/#Atari_ST_Book)
 
 Per i portatili aperti il disegno accosta lo schermo visto di fronte alla base vista dall’alto. Angolo di apertura, proporzioni e colori degli LCD sono indicativi. Gli schermi sono vuoti.
@@ -123,6 +129,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
+| Maggio 1989 | [Atari ATW800](https://www.atarimuseum.de/stmodel.htm) · avvio commerciale riportato nel catalogo, successivo alle [prime unità ABAQ per sviluppatori](https://www.atarimuseum.de/atw800.htm) |
+| Settembre 1989 | [Atari Portfolio](https://atarimuseum.de/hpc004.htm) · vendita negli USA dal 12 settembre, dopo la presentazione di aprile |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
 | Settembre 1989 | [Atari STacy](https://www.atarimuseum.de/stacy.htm) · LST-1124 da 1 MB nel Regno Unito |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
