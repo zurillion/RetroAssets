@@ -50,11 +50,22 @@ const models = [
   ['Atari_ATW800', 'Atari', 'Atari ATW800', '#c4d6db', '', '', 'Atari Transputer Workstation 800 ATW 800 ABAQ QWERTY USA', 'Tastiera USA'],
   ['Amiga_600', 'Commodore', 'Amiga 600', '#d6c9e6', '', '', 'A600 A600HD Amiga 600HD'],
   ['Amiga_1200', 'Commodore', 'Amiga 1200', '#ccdfc6', '', '', 'A1200 A1200HD Amiga 1200HD'],
-  ['Amiga_1000', 'Commodore', 'Amiga 1000', '#eed2b6', '', '', 'A1000 Lorraine', 'Tastiera USA']
+  ['Amiga_1000', 'Commodore', 'Amiga 1000', '#eed2b6', '', '', 'A1000 Lorraine', 'Tastiera USA'],
+  ['Amiga_2000', 'Commodore', 'Amiga 2000', '#bed5e7', '', '', 'A2000 A1500 A2500 Amiga 1500 Amiga 2500']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Amiga_2000: {
+    pageId: 'Amiga_2000_varianti',
+    cover: '',
+    comparison: 'targhetta',
+    variants: [
+      ['', 'A2000', '#bed5e7', 'Un lettore floppy', 'Tastiera USA'],
+      ['2500', 'A2500', '#d6c9e6', 'Acceleratore e disco interno', 'Tastiera USA'],
+      ['1500', 'A1500', '#ccdfc6', 'Due lettori floppy · modello UK', 'Tastiera USA']
+    ]
+  },
   Amiga_1200: {
     pageId: 'Amiga_1200_varianti',
     cover: '',
@@ -166,6 +177,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Amiga_2000_1500: '1990',
+  Amiga_2000_2500: '1989',
+  Amiga_2000: '1987-03',
   Amiga_1000: '1985-09',
   Amiga_1200: '1992-10',
   Amiga_600: '1992-03',
