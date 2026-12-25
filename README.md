@@ -26,6 +26,10 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### [Atari 800XE · Simboli ATASCII](https://zurillion.github.io/RetroAssets/#Atari_800XE/atascii)
+
+La tavola ingrandisce i 29 simboli stampati sul bordo anteriore dei tasti. Segue le tre file della [tastiera](https://zurillion.github.io/RetroAssets/#Atari_800XE/tastiera) e la [mappa di Shiar](https://sheet.shiar.nl/keyboard/altgr/atari). Le cornici, i tratti e i semi delle carte sono disegnati in vettoriale. Spessori e proporzioni sono stimati dalle fotografie.
+
 ### [Atari 600XL e 800XL a confronto](https://zurillion.github.io/RetroAssets/#Atari_600XL/confronto_800XL)
 
 La tavola mostra i due computer alla stessa scala. Le misure dell’Atarimuseum sono 38 × 16,5 cm per il [600XL](https://www.atarimuseum.de/600xl.htm) in alto e 37,6 × 22 cm per l’[800XL](https://www.atarimuseum.de/800xl.htm) in basso. Il 600XL è meno profondo del 25%. Dalle foto si distinguono la fascia avorio più corta, cinque feritoie per lato anziché nove e un bordo più stretto davanti alla barra spaziatrice. Il passo dei tasti resta invariato. Le posizioni delle singole parti sono stimate dalle fotografie.
@@ -79,6 +83,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |

@@ -34,7 +34,8 @@ const models = [
   ['Amiga_500', 'Commodore', 'Amiga 500', '#bdd4e5', '', '', 'A500 A-500 A500+ A500 Plus CBM Chicken Lips Hi-Tek'],
   ['Atari_400', 'Atari', 'Atari 400', '#e7bf8f', '', '', 'Atari400 A400 Candy membrana 8 bit'],
   ['Atari_800XL', 'Atari', 'Atari 800XL', '#d2c5ad', '', '', 'Atari800XL 800 XL 8 bit 64 KB'],
-  ['Atari_600XL', 'Atari', 'Atari 600XL', '#bdd4ce', '', '', 'Atari600XL 600 XL 8 bit 16 KB']
+  ['Atari_600XL', 'Atari', 'Atari 600XL', '#bdd4ce', '', '', 'Atari600XL 600 XL 8 bit 16 KB'],
+  ['Atari_800XE', 'Atari', 'Atari 800XE', '#d2cadc', '', '', 'Atari800XE 800 XE 8 bit 64 KB ATASCII']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -107,6 +108,7 @@ const releases = {
   Apple_IIe: '1983-01',
   Apple_IIc: '1984-04',
   Apple_IIc_Plus: '1988-09',
+  Atari_800XE: '1987-07',
   Amiga_500: '1987-10',
   Amiga_500_Plus: '1991-11',
   Amstrad_CPC_464: '1984-06',
@@ -157,6 +159,7 @@ function compareModels(a,b,mode) {
 }
 
 const partLabels = {
+  atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
