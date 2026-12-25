@@ -1,6 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
   ['ZX_Spectrum_48K', 'Sinclair', 'ZX Spectrum 48K', '#f4c274', '', '', 'speccy'],
+  ['Commodore_SX-64', 'Commodore', 'Commodore SX-64', '#b6dce5', '', '', 'SX64 Executive 64 trasportabile floppy', 'Tastiera USA'],
   ['Commodore_64', 'Commodore', 'Commodore 64', '#b9d4e9', '', '', 'C64 CBM C64C C64G Silver Label Aldi PETSCII'],
   ['Atari_800', 'Atari', 'Atari 800', '#bdd9bf'],
   ['Apple_IIe', 'Apple', 'Apple IIe', '#eac4b2', '', '', 'enhanced'],
@@ -215,6 +216,7 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_SX-64': '1984-01',
   Amiga_CD32: '1993-09',
   Commodore_CDTV: '1991-05',
   Amiga_4000_T: '1994',
@@ -321,7 +323,7 @@ function compareModels(a,b,mode) {
 }
 
 const partLabels = {
-  schermo: 'Schermo LCD', trackball: 'Trackball', vector_pad: 'Vector Pad',
+  monitor: 'Monitor CRT', schermo: 'Schermo LCD', trackball: 'Trackball', vector_pad: 'Vector Pad',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
