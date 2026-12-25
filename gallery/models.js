@@ -28,7 +28,8 @@ const models = [
   ['Atari_ST', 'Atari', 'Atari ST', '#b6cfea', '', '', '520ST Plus Enhanced'],
   ['BBC_Micro', 'Acorn', 'BBC Micro', '#e4b7a9', '', '', 'BBC Microcomputer System Beeb BBC Model B'],
   ['Oric_Atmos', 'Oric', 'Oric Atmos', '#efad97', '', '', '48K 48 KB Oric International'],
-  ['Commodore_16', 'Commodore', 'Commodore 16', '#9ccee1', '', '', 'C16 C 16 CBM 16 TED 264']
+  ['Commodore_16', 'Commodore', 'Commodore 16', '#9ccee1', '', '', 'C16 C 16 CBM 16 TED 264'],
+  ['Commodore_116', 'Commodore', 'Commodore 116', '#a7c7d4', '', '', 'C116 C 116 C-116 CBM 116 TED 264 gomma']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -105,7 +106,8 @@ const releases = {
   Atari_ST_520STE: '1989-10',
   BBC_Micro: '1981-12',
   Oric_Atmos: '1984-02',
-  Commodore_16: '1984-06'
+  Commodore_16: '1984-06',
+  Commodore_116: '1984-06'
 };
 
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
@@ -127,7 +129,8 @@ const partLabels = {
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
   comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
-  pannello: 'Pannello superiore', cursori: 'Tasti direzionali', spie: 'Spie'
+  pannello: 'Pannello superiore', cursori: 'Tasti direzionali', spie: 'Spie',
+  confronto: 'Confronto con il Plus/4'
 };
 
 function catalogue(paths) {
