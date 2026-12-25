@@ -4,7 +4,16 @@
 
 ## Ripartire in una nuova chat
 
-> Continua RetroAssets in italiano. Leggi `AGENTS.md` e `HANDOFF.md` sul ramo `main` di `zurillion/RetroAssets`. Riparti dai file attuali. Per il prossimo computer segui le foto che ti invio, aggiorna la galleria, verifica il risultato e pubblicalo su GitHub e GitHub Pages come indicato nel progetto.
+> Continuiamo RetroAssets in italiano. Apri il checkout in `/Users/giovanni/Documents/GitHub/RetroAssets` oppure il repository `zurillion/RetroAssets` su GitHub. Leggi `AGENTS.md` e `HANDOFF.md`, poi verifica lo stato corrente. L’ultimo modello aggiunto in questa chat è lo ZX Spectrum portoghese. Aspetta la mia indicazione sul prossimo modello.
+
+### Stato alla chiusura della chat
+
+- **Ultimo aggiornamento del catalogo** · [fb8284e](https://github.com/zurillion/RetroAssets/commit/fb8284e8888b068ab84b66479f968a6c196c18f1) ha aggiunto lo [ZX Spectrum portoghese](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Portogallo). Pubblicato su entrambi i rami. Verificate sul sito le tre varianti, i dettagli e i download. Il commit di questo documento è successivo. Riparti dalla punta corrente, senza tornare al commit indicato.
+- **Controllo eseguito** · 66 schede raggruppate, 115 disegni completi, 359 dettagli, 115 PNG e 115 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
+- **Prossima attività** · Nessun modello già assegnato. Prima della parentesi Sinclair e Timex si lavorava sui Commodore. Gli ultimi di quel filone sono SX-64 e la famiglia Educator 64 / PET 64 / 4064. L’utente ha escluso i cloni dalla ricerca su Sinclair.
+- **Ambiente** · Il checkout completo su questo Mac è nella cartella GitHub indicata sopra. La cartella della conversazione contiene prove e generatori temporanei. Non dipendere dalla loro presenza. Lascia fuori dal commit i file `.DS_Store` e le modifiche estranee.
+
+### Come riprendere
 
 Quando arriva «Adesso il …» con le foto, l’obiettivo è la **scheda pubblicata**, completa di disegno vettoriale, PNG, dettagli e anteprima. Salvo diverse indicazioni dell’utente, esegui l’intero ciclo dopo le verifiche. Per una domanda o un’analisi senza richiesta di modifica, rispondi alla domanda. Chiedi chiarimenti solo se rimane una scelta sostanziale che le fonti e il progetto non risolvono.
 
@@ -12,14 +21,14 @@ Quando arriva «Adesso il …» con le foto, l’obiettivo è la **scheda pubbli
 2. Leggi [models.js](gallery/models.js), [update.mjs](gallery/update.mjs) e il modello più affine. Consulta [app.js](gallery/app.js), [style.css](gallery/style.css) e [index.html](index.html) per il comportamento dell’interfaccia. Verifica quali file sono davvero disponibili.
 3. Scegli il percorso [checkout completo](#checkout-completo) oppure [connettore GitHub e copia parziale](#connettore-github-e-copia-parziale). La cartella di lavoro di una chat può contenere solo alcuni SVG. I generatori temporanei, le foto, i test locali e le funzioni della chat precedente possono mancare. Gli SVG nel repository sono la base riutilizzabile.
 
-**Punto di riferimento al 25 dicembre 2026** · [Commit del Commodore 116](https://github.com/zurillion/RetroAssets/commit/12bcaa5ece49da66b67c86eb8adb113a1ff0f6d8), pubblicato su entrambi i rami. Allora la raccolta contava 30 schede principali, 43 disegni completi contando le varianti, 43 PNG, 43 anteprime e 93 dettagli. Ricalcola i totali a ogni ripresa. Usa sempre il commit corrente come base.
-
 ## Come ricostruire il computer
 
 - **Vista dall’alto.** Disegna il computer intero, centrato, con margini stretti, fondo trasparente e nessun elemento della scena fotografica. Usa la foto più frontale per geometria e passo dei tasti. Dalle viste oblique ricava rilievi, smussi e scritte sui frontali. Correggi la prospettiva. Confronta più esemplari per escludere ingiallimento, riflessi, difetti, tasti mancanti e modifiche del proprietario.
 - **Fedeltà.** Conta file, tasti, spazi, alette e spie. Trascrivi posizione, maiuscole, doppie funzioni, simboli, colori, loghi e suffissi. Identifica la tastiera nazionale di riferimento. Se scocche simili suggeriscono di riusare un disegno, controlla prima incavi, cursori e serigrafie. Per esempio, confronta [C64](SVG/Commodore_64.svg) e [C16](SVG/Commodore_16.svg).
 - **Vettori autonomi.** Usa forme, tracciati, gradienti, ombre discrete e grana leggera. Raggruppa i componenti con ID univoci. Converti le scritte in tracciati o usa glifi vettoriali interni con `defs` e `use`. Includi `viewBox`, dimensioni coerenti, `title` e `desc` in italiano. Evita font esterni, riferimenti locali e foto incorporate. Un dettaglio deve aprirsi da solo, con tutte le definizioni necessarie e senza tagli.
 - **Scala.** Se c’è una foto comparativa, usa misure documentate o stima i rapporti correggendo la prospettiva. Esplicita le stime. Nella [vista del 116 con il Plus/4](SVG/More/Commodore_116_confronto.svg) il 116 ha circa l’80% della larghezza e il 90% della profondità. Il confronto incorpora entrambi gli SVG, con prefissi distinti per ID e riferimenti. Aggiornalo se cambia uno dei due disegni. Le anteprime della griglia si adattano allo spazio disponibile.
+- **Computer con tastiera separata.** Mostra chassis e tastiera collegati, nella stessa scala. Mantieni la vista ortogonale dall’alto. Se il frontale è utile, disegnalo a parte alla larghezza dello chassis. Controlla se l’SVG completo lo include già. In [app.js](gallery/app.js) `separateFronts` aggiunge il frontale solo a Mega ST, Mega STE e TT030. Evita il doppione su Amiga e CDTV. Sullo Spectrum +3 conserva lo scalino fra drive e piano inclinato dei tasti.
+- **Dettagli già corretti.** Sull’Amiga 1000 la tastiera entra fra i due supporti laterali. Sul 2000 e affini mantieni la tastiera nella tinta del metallo e il frontale in plastica di una tonalità diversa. Per gli Atari con layout nazionale la preferenza è USA. Sulle tastiere XE mantieni i simboli ATASCII sui bordi dei tasti, scorciati secondo il punto di vista.
 - **Fonti.** Per varianti o date dubbie consulta manuali, pubblicità e riviste dell’epoca, archivi o musei. In [README.md](README.md) aggiorna la tabella cronologica con link e motivazione delle eccezioni. Il riferimento è il debutto commerciale nel mercato d’origine. Distingui presentazione, prime consegne e data stimata. Per C16, C116 e Plus/4 è documentata la scelta del CES di giugno 1984. Evita di inventare il mese.
 
 ## File e metadati
@@ -36,24 +45,31 @@ Usa un identificatore stabile e sicuro per gli URL, rispettando esattamente maiu
 | `gallery/inventory.js` | Elenco generato, anteprime disponibili e versioni dei file |
 | `index.html` | Riferimenti versionati agli script e al CSS |
 
-In `models` aggiungi in fondo la riga `[id, marchio, nome, colore, variante, modelloBase, alias]`. Usa stringhe vuote nei campi facoltativi intermedi. Il colore è l’accento della scheda. In `releases` inserisci la data documentata `AAAA-MM`. Una variante può ereditare la data di base. Mantieni i filtri per anno e marchio, gli alias di ricerca, l’ordine di aggiunta e l’ordinamento iniziale per data crescente.
+In `models` segui lo schema `[id, marchio, nome, colore, variante, modelloBase, alias, tastiera]`. Usa stringhe vuote nei campi facoltativi intermedi. Il colore è l’accento della scheda. In `releases` inserisci la data documentata `AAAA-MM`. Una variante eredita la data di base se manca una voce specifica. Per un debutto diverso usa l’ID completo in `releases`. Se è noto solo l’anno, documenta la scelta nel README e includi gli ID interessati in `yearOnly` di [check.mjs](gallery/check.mjs). Usa `releasePeriods` per eventuali diciture di periodo. Mantieni i filtri per anno e marchio, gli alias di ricerca, l’ordine di aggiunta e l’ordinamento iniziale per data crescente.
 
-Per una famiglia usa `groups` con `variants` nell’ordine desiderato, `cover` uguale al suffisso scelto e, se serve, `pageId` distinto dall’ID del modello. Ogni variante ha un disegno completo `<id>_<suffisso>`, PNG e anteprima. Il suffisso vuoto conserva il nome originario. Il catalogo cerca prima il dettaglio della variante, poi quello comune alla famiglia. Registra le parti in `partLabels`. Controlla le eccezioni TRS-80 in `catalogue()`. La chiave `confronto` oggi indica espressamente il Plus/4, quindi per altri abbinamenti usa una voce distinta o una dicitura specifica per modello.
+Per una famiglia usa `groups` con `variants` nell’ordine desiderato, `cover` uguale al suffisso scelto e, se serve, `pageId` distinto dall’ID del modello. Ogni riga di `variants` segue lo schema `[suffisso, nomeVariante, colore, descrizione, tastiera]`. Ogni variante ha un disegno completo `<id>_<suffisso>`, PNG e anteprima. Il suffisso vuoto conserva il nome originario. Il catalogo cerca prima il dettaglio della variante, poi quello comune alla famiglia. Registra le parti in `partLabels`. Controlla le eccezioni TRS-80 in `catalogue()`. La chiave `confronto` oggi indica espressamente il Plus/4, quindi per altri abbinamenti usa una voce distinta o una dicitura specifica per modello.
 
 | Scelta da preservare | Comportamento |
 |---|---|
+| [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) | Tre varianti visive. `Issue_1` ha tasti chiari, `48K` resta l’ID della copertina Issue 2 e successive con tasti scuri, `Portogallo` ha scocca nera da TS 1500 e targhetta argentata. Il 1984 è indicativo. Nessuna distinzione estetica per 16K e 48K. |
+| [Spectrum +2](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus2_varianti) | +2 grigio e +2A/+2B neri. Spectrum+ e +3 hanno schede autonome. |
+| [Timex Computer 2068](https://zurillion.github.io/RetroAssets/#Timex_Computer_2068) | Finiture argento e nera nello stesso gruppo. Il TC 2048 raffigura il PAL. Mantieni distinti Timex Computer e Timex Sinclair (TS 1000, 1500 e 2068). |
 | [VIC-20](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20) | Nove versioni, inclusi il VIC-1001 giapponese e il VIC-21 Lechmere. Copertina `Commodore_VIC-20_Strisce`, seconda della tavola. Mostra le targhette sotto le anteprime. |
 | [Atari ST](https://zurillion.github.io/RetroAssets/#Atari_ST) | Dieci configurazioni. Per il 260ST mantieni la tastiera USA del 520ST. Copertina `Atari_ST_1040STF`. Distingui le due profondità della scocca e le sigle. |
 | [ZX Spectrum 128K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_128K_varianti) | Originale con scritte bianche in copertina e reinterpretazione `Colori_48K`. Mantieni `comparison: null`. Nessuna tastiera aggiuntiva sotto le due anteprime. La tastiera giusta resta accessibile nei dettagli di ciascuna versione. |
 | [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116) | Scheda autonoma con tastiera, targhetta, cursori e [confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto). |
 
-Lo slider e i pulsanti per ridimensionare le anteprime funzionano sia nella griglia sia nelle pagine delle varianti. La preferenza è condivisa e persistente. Mantieni la consultazione offline da `index.html`. La ricerca di nuovi file su GitHub eseguita da `discover()` è facoltativa e non sostituisce l’inventario distribuito.
+## Galleria e navigazione
+
+- Con **Separa varianti** disattivato, ← e → scorrono le schede principali e si fermano sulla famiglia. ↑ entra nelle varianti, ← e → scorrono il gruppo e ↓ torna alla famiglia.
+- Con il toggle attivo, ogni disegno occupa la propria posizione nella cronologia globale. Verifica che anno, marchio, ricerca e frecce seguano l’elenco filtrato anche in ordine inverso. La preferenza è salvata in `retro.split`. Un link diretto a una famiglia deve funzionare anche con la preferenza attiva.
+- Prova griglia ed elenco su desktop e mobile. Lo slider delle anteprime condivide la preferenza tra galleria e famiglie. Mantieni la consultazione offline da `index.html`. La galleria usa l’inventario versionato locale.
 
 ## Generazione e controlli
 
 ### Checkout completo
 
-Dalla radice, con Node.js, ImageMagick e, per l’esempio PNG, il modulo `sharp` disponibile. Imposta `ID` sul file da elaborare. Ripeti l’esportazione per ogni variante modificata. La densità 180 produce un PNG a 2,5 volte le dimensioni nominali degli ultimi modelli. Preserva le dimensioni concordate per i modelli precedenti.
+Dalla radice, con Node.js, ImageMagick e, per l’esempio PNG, il modulo `sharp` disponibile. Imposta `ID` sul file da elaborare. Ripeti l’esportazione per ogni variante modificata. Nell’esempio la densità 180 produce un PNG a 2,5 volte le dimensioni nominali dell’SVG. Preserva le dimensioni concordate per i modelli precedenti.
 
 ```sh
 ID=Commodore_116
@@ -69,7 +85,7 @@ git status --short
 git diff --stat
 ```
 
-Il comando con `--thumbs` rigenera tutte le anteprime. Verifica eventuali differenze estranee dovute alla versione di ImageMagick. Se necessario ripristina solo gli output estranei prodotti da questa esecuzione e rigenera l’inventario. Se `magick` manca, esegui `node gallery/update.mjs`. Per i modelli senza WebP la griglia usa l’SVG. Evita che una vecchia anteprima resti associata a un disegno modificato.
+Il comando con `--thumbs` rigenera tutte le anteprime. Verifica eventuali differenze estranee dovute alla versione di ImageMagick. Se necessario ripristina solo gli output estranei prodotti da questa esecuzione e rigenera l’inventario. Se `magick` manca, puoi generare le sole anteprime interessate dal PNG con `sharp` (entro 960 × 780, proporzioni conservate, WebP qualità 91). Poi esegui `node gallery/update.mjs`. Includi nel commit anche `gallery/inventory.js` e `index.html` quando cambiano. Per i modelli senza WebP la griglia usa l’SVG. Evita che una vecchia anteprima resti associata a un disegno modificato.
 
 ### Connettore GitHub e copia parziale
 
@@ -139,6 +155,7 @@ Al momento del passaggio, GitHub Pages pubblica dalla radice di `gh-pages`. La p
 git fetch origin main gh-pages &&
 git merge-base --is-ancestor origin/main HEAD &&
 git merge-base --is-ancestor origin/gh-pages HEAD &&
+node gallery/check.mjs &&
 git push --atomic origin HEAD:refs/heads/main HEAD:refs/heads/gh-pages
 ```
 
