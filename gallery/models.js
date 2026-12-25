@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_Plus', 'Apple', 'Macintosh Plus', '#d2c4ac', '', '', 'Mac Plus M0001A M0110A'],
+  ['Macintosh', 'Apple', 'Macintosh', '#dfcba9', '', '', 'Mac 128K 512K 512Ke Fat Mac M0001 M0001W M0001E M0110 M0110A'],
   ['Timex_Sinclair_1000', 'Timex Sinclair', 'Timex Sinclair 1000', '#b6dce5', '', '', 'TS1000 ZX81 membrana', 'Tastiera USA'],
   ['Timex_Sinclair_1500', 'Timex Sinclair', 'Timex Sinclair 1500', '#efbeaa', '', '', 'TS1500 ZX81 gomma', 'Tastiera USA'],
   ['Timex_Sinclair_2068', 'Timex Sinclair', 'Timex Sinclair 2068', '#b9daca', '', '', 'TS2068 NTSC cartucce', 'Tastiera USA'],
@@ -70,6 +72,22 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Macintosh: {
+    cover: '128K',
+    comparison: null,
+    variants: [
+      ['128K', '128K / 512K / 512Ke beige', '#dfcba9', 'Mela incassata · M0110', 'Tastiera USA'],
+      ['512Ke', '512Ke platino', '#c4d5e6', 'Mela a filo · M0110A', 'Tastiera USA']
+    ]
+  },
+  Macintosh_Plus: {
+    cover: 'Beige',
+    comparison: 'logo',
+    variants: [
+      ['Beige', 'Beige', '#d2c4ac', 'M0110A con tastierino', 'Tastiera USA'],
+      ['Platino', 'Platino', '#c4d5e6', 'M0110A con tastierino', 'Tastiera USA']
+    ]
+  },
   Timex_Computer_2068: {
     comparison: null,
     cover: 'Silver',
@@ -261,6 +279,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh: '1984-01',
+  Macintosh_512Ke: '1987',
+  Macintosh_Plus: '1986-01',
+  Macintosh_Plus_Platino: '1987',
   Timex_Sinclair_1000: '1982-07',
   Timex_Sinclair_1500: '1983-09',
   Timex_Sinclair_2068: '1983-11',
