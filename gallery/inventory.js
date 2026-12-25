@@ -1,6 +1,7 @@
 // File generato con node gallery/update.mjs
 const inventory = [
   "SVG/Acorn_Electron.svg",
+  "SVG/Amiga_1000.svg",
   "SVG/Amiga_1200.svg",
   "SVG/Amiga_1200_HD.svg",
   "SVG/Amiga_500.svg",
@@ -84,6 +85,10 @@ const inventory = [
   "SVG/More/Acorn_Electron_logo.svg",
   "SVG/More/Acorn_Electron_pannello.svg",
   "SVG/More/Acorn_Electron_tastiera.svg",
+  "SVG/More/Amiga_1000_frontale.svg",
+  "SVG/More/Amiga_1000_targhetta.svg",
+  "SVG/More/Amiga_1000_tastiera.svg",
+  "SVG/More/Amiga_1000_unita.svg",
   "SVG/More/Amiga_1200_HD_spie.svg",
   "SVG/More/Amiga_1200_HD_targhetta.svg",
   "SVG/More/Amiga_1200_HD_tastiera.svg",
@@ -319,6 +324,7 @@ const inventory = [
   "SVG/More/ZX_Spectrum_48K_modello.svg",
   "SVG/More/ZX_Spectrum_48K_tastiera.svg",
   "PNG/Acorn_Electron.png",
+  "PNG/Amiga_1000.png",
   "PNG/Amiga_1200.png",
   "PNG/Amiga_1200_HD.png",
   "PNG/Amiga_500.png",
@@ -402,6 +408,7 @@ const inventory = [
 ];
 const previewIds = [
   "Acorn_Electron",
+  "Amiga_1000",
   "Amiga_1200",
   "Amiga_1200_HD",
   "Amiga_500",
@@ -485,6 +492,7 @@ const previewIds = [
 ];
 const assetVersions = {
   "SVG/Acorn_Electron.svg": "cc7ad0a1238d",
+  "SVG/Amiga_1000.svg": "7f8d8b873ecc",
   "SVG/Amiga_1200.svg": "8c7eed301d56",
   "SVG/Amiga_1200_HD.svg": "5a3b062d8538",
   "SVG/Amiga_500.svg": "39f32ac61bd5",
@@ -568,6 +576,10 @@ const assetVersions = {
   "SVG/More/Acorn_Electron_logo.svg": "4d919a67c906",
   "SVG/More/Acorn_Electron_pannello.svg": "a8a2e71783c3",
   "SVG/More/Acorn_Electron_tastiera.svg": "b679f4c54e3a",
+  "SVG/More/Amiga_1000_frontale.svg": "edcedce92c6b",
+  "SVG/More/Amiga_1000_targhetta.svg": "706ca7d9103c",
+  "SVG/More/Amiga_1000_tastiera.svg": "7b1e81984a85",
+  "SVG/More/Amiga_1000_unita.svg": "1e8cd19887ed",
   "SVG/More/Amiga_1200_HD_spie.svg": "f1282ac56313",
   "SVG/More/Amiga_1200_HD_targhetta.svg": "f705ac16ebe1",
   "SVG/More/Amiga_1200_HD_tastiera.svg": "b9a5445adf9f",
@@ -803,6 +815,7 @@ const assetVersions = {
   "SVG/More/ZX_Spectrum_48K_modello.svg": "337b7bc1233e",
   "SVG/More/ZX_Spectrum_48K_tastiera.svg": "3af0c142be48",
   "PNG/Acorn_Electron.png": "547171d3b3bb",
+  "PNG/Amiga_1000.png": "1042e47974c9",
   "PNG/Amiga_1200.png": "8d932ed0d55c",
   "PNG/Amiga_1200_HD.png": "14e65e2f4913",
   "PNG/Amiga_500.png": "204b5c9f9674",
@@ -884,6 +897,7 @@ const assetVersions = {
   "PNG/ZX_Spectrum_128K_Colori_48K.png": "4c5bfe0441dc",
   "PNG/ZX_Spectrum_48K.png": "8203b98b58be",
   "gallery/thumbs/Acorn_Electron.webp": "078c72ced7dd",
+  "gallery/thumbs/Amiga_1000.webp": "4f6fa564d0a1",
   "gallery/thumbs/Amiga_1200.webp": "e8d1009ac22d",
   "gallery/thumbs/Amiga_1200_HD.webp": "e1aa6f100bf1",
   "gallery/thumbs/Amiga_500.webp": "c35970a09c3e",

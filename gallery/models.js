@@ -49,7 +49,8 @@ const models = [
   ['Atari_Portfolio', 'Atari', 'Atari Portfolio', '#d2c3dd', '', '', 'HPC-004 PC Folio DIP palmare QWERTY USA', 'Tastiera USA'],
   ['Atari_ATW800', 'Atari', 'Atari ATW800', '#c4d6db', '', '', 'Atari Transputer Workstation 800 ATW 800 ABAQ QWERTY USA', 'Tastiera USA'],
   ['Amiga_600', 'Commodore', 'Amiga 600', '#d6c9e6', '', '', 'A600 A600HD Amiga 600HD'],
-  ['Amiga_1200', 'Commodore', 'Amiga 1200', '#ccdfc6', '', '', 'A1200 A1200HD Amiga 1200HD']
+  ['Amiga_1200', 'Commodore', 'Amiga 1200', '#ccdfc6', '', '', 'A1200 A1200HD Amiga 1200HD'],
+  ['Amiga_1000', 'Commodore', 'Amiga 1000', '#eed2b6', '', '', 'A1000 Lorraine', 'Tastiera USA']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
@@ -165,6 +166,7 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Amiga_1000: '1985-09',
   Amiga_1200: '1992-10',
   Amiga_600: '1992-03',
   ZX_Spectrum_48K: '1982-04',
