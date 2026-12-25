@@ -42,15 +42,17 @@ La tavola mostra i due computer alla stessa scala. Le misure dell’Atarimuseum 
 
 La RAM di serie è di 16 KB sul 600XL e 64 KB sull’800XL. Sul retro del 600XL NTSC un selettore di canale occupa il posto della presa monitor presente sulla versione PAL.
 
-### [Atari ST · 520 e 1040](https://zurillion.github.io/RetroAssets/#Atari_ST)
+### [Atari ST · 260, 520 e 1040](https://zurillion.github.io/RetroAssets/#Atari_ST)
 
-Il gruppo raccoglie nove configurazioni commerciali con tastiera integrata. In copertina compare il [1040STF](https://zurillion.github.io/RetroAssets/#Atari_ST_1040STF), spesso chiamato semplicemente 1040ST. La data del gruppo è quella del primo 520ST. Ogni scheda riporta la data della propria versione.
+Il gruppo raccoglie dieci configurazioni commerciali con tastiera integrata. In copertina compare il [1040STF](https://zurillion.github.io/RetroAssets/#Atari_ST_1040STF), spesso chiamato semplicemente 1040ST. La data del gruppo è quella del primo 520ST. Ogni scheda riporta la data della propria versione.
 
 | Scocca | Modelli | Caratteristiche |
 |---|---|---|
-| Corta | 520ST, 520ST+, 520STM | Alimentatore e floppy esterni. Il + ha 1 MB di RAM e la M indica il modulatore TV. |
+| Corta | 260ST, 520ST, 520ST+, 520STM | Alimentatore e floppy esterni. Il + ha 1 MB di RAM e la M indica il modulatore TV. |
 | Profonda | 520STF, 1040STF, 520STFM, 1040STFM | Floppy interno (F) e alimentatore integrato. Le versioni FM aggiungono il modulatore TV. |
 | Profonda | 520STE, 1040STE | La E sta per Enhanced. La tavolozza sale a 4096 colori e si aggiunge l’audio stereo digitale. |
+
+Per il [260ST](https://zurillion.github.io/RetroAssets/#Atari_ST_260ST) la galleria usa la tastiera USA del 520ST per facilitare il confronto. L’[esemplare tedesco di riferimento](https://datenbrei.de/atari/2022-05-25-atari-260st-retrobrighting/index.html) ha invece la tastiera QWERTZ.
 
 Le targhette sono ricostruzioni grafiche. Per rendere confrontabili le sigle sono indicati anche gli apici + e M. Il colore e la presenza di un apice possono variare tra esemplari. Per i due STFM è rappresentata la tastiera britannica, per gli altri quella statunitense. Le diverse tastiere nazionali e le revisioni dei lettori non sono conteggiate a parte.
 
@@ -88,6 +90,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
 | Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |
 | Settembre 1985 | [Sinclair ZX Spectrum 128K](https://www.computinghistory.org.uk/det/2584/sinclair-zx-spectrum-128/) · debutto in Spagna, seguito dal lancio britannico nel gennaio 1986 |
+| Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Marzo 1986 | [Atari 65XE](https://www.atarimuseum.de/65xe.htm) · uscita statunitense. Le prime consegne in Canada risalgono a marzo 1985 |
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |

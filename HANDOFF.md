@@ -43,7 +43,7 @@ Per una famiglia usa `groups` con `variants` nell’ordine desiderato, `cover` u
 | Scelta da preservare | Comportamento |
 |---|---|
 | [VIC-20](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20) | Cinque versioni. Copertina `Commodore_VIC-20_Strisce`, seconda della tavola. Mostra le targhette sotto le anteprime. |
-| [Atari ST](https://zurillion.github.io/RetroAssets/#Atari_ST) | Nove configurazioni. Copertina `Atari_ST_1040STF`. Distingui le due profondità della scocca e le sigle. |
+| [Atari ST](https://zurillion.github.io/RetroAssets/#Atari_ST) | Dieci configurazioni. Per il 260ST mantieni la tastiera USA del 520ST. Copertina `Atari_ST_1040STF`. Distingui le due profondità della scocca e le sigle. |
 | [ZX Spectrum 128K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_128K_varianti) | Originale con scritte bianche in copertina e reinterpretazione `Colori_48K`. Mantieni `comparison: null`. Nessuna tastiera aggiuntiva sotto le due anteprime. La tastiera giusta resta accessibile nei dettagli di ciascuna versione. |
 | [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116) | Scheda autonoma con tastiera, targhetta, cursori e [confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto). |
 
