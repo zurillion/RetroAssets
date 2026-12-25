@@ -264,6 +264,9 @@ function show(item, part = item.views[0]) {
   $('maker').textContent = item.brand;
   showDate($('released'),item);
   $('model').textContent = titleOf(item);
+  const keyboardLabel = $('keyboard-label');
+  keyboardLabel.textContent = item.keyboardLabel || '';
+  keyboardLabel.hidden = !item.keyboardLabel;
   $('pos').textContent = serial(pos+1) + ' / ' + serial(session.length);
   $('prev').disabled = $('next').disabled = session.length < 2;
   const select = $('parts');

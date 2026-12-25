@@ -41,10 +41,10 @@ const groups = {
     cover: '',
     comparison: 'targhetta',
     variants: [
-      ['Prima_serie', 'Prima serie', '#e4c9ac', 'Marchio in rilievo · Tastiera USA'],
-      ['', 'Marchio quadrato', '#bdd4e5', 'C= argentata · Tastiera italiana'],
-      ['A500', 'Targhetta A-500', '#c4d6be', 'Targhetta lunga · Tastiera italiana'],
-      ['Plus', 'Plus', '#d2c7e4', 'A-500 Plus · Tastiera italiana']
+      ['Prima_serie', 'Prima serie', '#e4c9ac', 'Marchio in rilievo', 'Tastiera USA'],
+      ['', 'Marchio quadrato', '#bdd4e5', 'C= argentata', 'Tastiera italiana'],
+      ['A500', 'Targhetta A-500', '#c4d6be', 'Targhetta lunga', 'Tastiera italiana'],
+      ['Plus', 'Plus', '#d2c7e4', 'A-500 Plus', 'Tastiera italiana']
     ]
   },
   Apple_IIc: {
@@ -184,7 +184,7 @@ function catalogue(paths) {
     const prefix = root + '_';
     if (available.has(id)) {
       const {pageId = id, comparison = 'logo', cover: suffix} = groups[id];
-      const variants = available.get(id).map(([key, variation, hue, description], j) => {
+      const variants = available.get(id).map(([key, variation, hue, description, keyboardLabel], j) => {
         const debut = releases[key] || release;
         const views = [{label:'Vista completa', path:'SVG/'+key+'.svg', key:''}];
         for (const part of order) {
@@ -192,7 +192,8 @@ function catalogue(paths) {
           if (file) views.push({label:partLabels[part], path:'SVG/More/'+file+'.svg', key:part});
         }
         const png = 'PNG/'+key+'.png';
-        return {id:key, group:pageId, comparison, brand, name, hue, variation, description, number:j+1,
+        return {id:key, group:pageId, comparison, brand, name, hue, variation, keyboardLabel, number:j+1,
+          description:[description, keyboardLabel].filter(Boolean).join(' · '),
           release:debut, year:debut.slice(0,4), views, png:paths.includes(png) ? png : null,
           dateLabel:debut === release ? dateLabel : releaseFormat.format(new Date(debut+'-01T00:00:00Z'))};
       });
