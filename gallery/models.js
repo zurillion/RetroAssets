@@ -1,6 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
-  ['ZX_Spectrum_48K', 'Sinclair', 'ZX Spectrum 48K', '#f4c274', '', '', 'speccy'],
+  ['ZX_Spectrum', 'Sinclair', 'ZX Spectrum', '#f4c274', '', '', 'Speccy 16K 48K Issue 1 Issue 2 gomma'],
+  ['ZX_Spectrum_Plus', 'Sinclair', 'ZX Spectrum+', '#c4d6ef', '', '', 'ZX Spectrum Plus 48K', 'Tastiera britannica'],
   ['Commodore_Educator_64', 'Commodore', 'Commodore Educator 64', '#b9daca', '', '', 'PET64 PET 64 CBM 4064 scuola scolastico BASIC'],
   ['Commodore_SX-64', 'Commodore', 'Commodore SX-64', '#b6dce5', '', '', 'SX64 Executive 64 trasportabile floppy', 'Tastiera USA'],
   ['Commodore_64', 'Commodore', 'Commodore 64', '#b9d4e9', '', '', 'C64 CBM C64C C64G Silver Label Aldi PETSCII'],
@@ -62,6 +63,14 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  ZX_Spectrum: {
+    cover: '48K', // Mantiene il collegamento storico alla tastiera scura.
+    comparison: null,
+    variants: [
+      ['Issue_1', 'Issue 1', '#e3ceb5', 'Tasti in gomma chiara', 'Tastiera britannica'],
+      ['48K', 'Issue 2 e successive', '#f4c274', 'Tasti in gomma scura', 'Tastiera britannica']
+    ]
+  },
   Commodore_Educator_64: {
     pageId: 'Commodore_Educator_64_varianti',
     comparison: 'targhetta',
@@ -243,7 +252,8 @@ const releases = {
   Amiga_1000: '1985-09',
   Amiga_1200: '1992-10',
   Amiga_600: '1992-03',
-  ZX_Spectrum_48K: '1982-04',
+  ZX_Spectrum: '1982-04', // Debutto della famiglia 16K e 48K.
+  ZX_Spectrum_Plus: '1984-10',
   Commodore_64: '1982-08',
   Commodore_64_C: '1986',
   Commodore_64_C_seconda_serie: '1987',

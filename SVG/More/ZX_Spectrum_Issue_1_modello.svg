@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1424" height="344" viewBox="29 66 178 43" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Sinclair ZX Spectrum Issue 1 &#8211; Sigla del modello</title>
+<desc id="descrizione">Scritta ZX Spectrum sul fondo antracite della scocca.</desc>
+<defs>
+
+</defs>
+<rect x="29" y="66" width="178" height="43" fill="#303136"/>
+<g id="sigla-zx-spectrum">
+<path d="M581 729H56V647H466L28 82V0H583V82H145L581 645Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 44.671 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M391 374 637 729H526L338 443L151 729H38L280 374L22 0H135L335 304L534 0H649Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 61.002 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596 515C596 565 593 579 577 613C537 697 452 741 329 741C169 741 70 659 70 527C70 438 117 382 213 357L394 309C487 285 528 248 528 191C528 152 507 112 476 90C447 69 401 59 342 59C262 59 209 78 174 120C147 152 135 187 136 232H48C49 165 62 121 91 81C141 12 225 -23 336 -23C423 -23 494 -3 541 33C590 72 621 137 621 200C621 290 565 356 466 383L283 432C195 456 163 484 163 540C163 614 228 663 326 663C442 663 507 611 508 515Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 85.377 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 -218H138V55C182 1 231 -23 299 -23C435 -23 523 86 523 253C523 429 437 539 298 539C227 539 170 507 131 445V524H54ZM284 461C376 461 436 380 436 255C436 136 375 55 284 55C195 55 138 135 138 258C138 381 195 461 284 461Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 101.85 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M513 234C513 314 507 362 492 401C458 487 378 539 280 539C134 539 40 428 40 255C40 82 130 -23 278 -23C398 -23 481 45 502 159H418C395 90 348 54 281 54C228 54 183 78 155 122C135 152 128 182 127 234ZM129 302C136 399 195 462 279 462C364 462 423 396 423 302Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 116.34 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M471 348C467 399 456 432 436 461C400 510 337 539 264 539C122 539 31 427 31 253C31 84 121 -23 263 -23C388 -23 467 52 477 180H393C379 96 336 54 265 54C173 54 118 129 118 253C118 384 172 462 263 462C333 462 377 421 387 348Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 130.807 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254 524H168V668H85V524H14V456H85V60C85 6 121 -23 186 -23C208 -23 226 -21 254 -16V54C242 51 231 50 214 50C178 50 168 60 168 97V456H254Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 144.826 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M69 524V0H153V272C154 398 206 454 321 451V536C307 538 299 539 289 539C235 539 194 507 146 429V524Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 152.283 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M482 0V524H399V227C399 120 343 50 256 50C190 50 148 90 148 153V524H65V120C65 33 130 -23 232 -23C309 -23 358 4 407 73V0Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 161.416 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 524V0H154V329C154 405 209 466 277 466C339 466 374 428 374 361V0H458V329C458 405 513 466 581 466C642 466 678 427 678 361V0H762V393C762 487 708 539 610 539C540 539 498 518 449 459C418 515 376 539 308 539C238 539 191 513 147 450V524Z" fill="#f1f3f5" transform="matrix(0.0236 0 0 -0.0202 174.231 95.4)" stroke="#f1f3f5" stroke-width="62" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
