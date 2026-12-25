@@ -51,11 +51,22 @@ const models = [
   ['Amiga_600', 'Commodore', 'Amiga 600', '#d6c9e6', '', '', 'A600 A600HD Amiga 600HD'],
   ['Amiga_1200', 'Commodore', 'Amiga 1200', '#ccdfc6', '', '', 'A1200 A1200HD Amiga 1200HD'],
   ['Amiga_1000', 'Commodore', 'Amiga 1000', '#eed2b6', '', '', 'A1000 Lorraine', 'Tastiera USA'],
-  ['Amiga_2000', 'Commodore', 'Amiga 2000', '#bed5e7', '', '', 'A2000 A1500 A2500 Amiga 1500 Amiga 2500']
+  ['Amiga_2000', 'Commodore', 'Amiga 2000', '#bed5e7', '', '', 'A2000 A1500 A2500 Amiga 1500 Amiga 2500'],
+  ['Amiga_3000', 'Commodore', 'Amiga 3000', '#d6c9e6', '', '', 'Amiga A3000 A3000UX A3000T Unix AMIX']
 ];
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Amiga_3000: {
+    pageId: 'Amiga_3000_varianti',
+    cover: '',
+    comparison: 'targhetta',
+    variants: [
+      ['', 'A3000', '#bed5e7', 'Desktop · doppio floppy', 'Tastiera USA'],
+      ['UX', 'A3000UX', '#d6c9e6', 'Workstation UNIX', 'Tastiera USA'],
+      ['T', 'A3000T', '#ccdfc6', 'Tower', 'Tastiera USA']
+    ]
+  },
   Amiga_2000: {
     pageId: 'Amiga_2000_varianti',
     cover: '',
@@ -177,6 +188,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Amiga_3000_T: '1991-10',
+  Amiga_3000_UX: '1991-01',
+  Amiga_3000: '1990-04',
   Amiga_2000_1500: '1990',
   Amiga_2000_2500: '1989',
   Amiga_2000: '1987-03',
@@ -251,6 +265,7 @@ const releases = {
 };
 
 const releasePeriods = {
+  Amiga_3000_UX: 'entro gennaio 1991',
   Commodore_64_C_seconda_serie: 'metà 1987',
   Commodore_64_Aldi: 'fine estate 1987'
 };
