@@ -4,6 +4,7 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  mo5nr:['MO5NR · Nanoréseau',40,25,'#14223a','#accaef','#accaef'],
   mo5:['MO5 · BASIC 1.0',40,25,'#18258d','#37d6e7','#37d6e7'],
   to7:['TO7 · BASIC 1.0',40,25,'#192697','#48d4ec','#48d4ec'],
   to70:['TO7/70 · MEMO7 BASIC 1.0',40,25,'#16202a','#72cacc','#72cacc'],
@@ -69,7 +70,7 @@ export function raster(id,internal) {
   const is=(...keys)=>keys.includes(key);
   const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
-    is('to7','to70','mo5','pc128')?'terminal':is('cpc','vic')?key:is('electron','prodest')?'acorn':'narrow';
+    id.startsWith('Thomson_')?'thomson':is('pc128')?'terminal':is('cpc','vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
   function rect(x,y,a,b,color) {
@@ -125,6 +126,16 @@ export function raster(id,internal) {
     }
     case 'usbasic':
       lines(0,0,'>COLOR 2');line(0,1,'>PRINT "ACORN"','#ffff00');line(0,2,'ACORN','#ffff00');line(0,3,'>','#ffff00');rect(8,31,8,1,'#ffff00');break;
+    case 'mo5nr': {
+      const blue='#154679';
+      rect(0,4,320,58,blue);
+      art+='<path stroke="#bce9ff" stroke-width="2" fill="none" d="M8 53V12H22L45 40L68 12H82V53H68V29L49 53H41L22 29V53ZM90 22Q90 12 100 12H138Q148 12 148 22V43Q148 53 138 53H100Q90 53 90 43ZM103 23H135V42H103ZM154 12H190V21H166V28H180Q202 28 192 48L182 53H155V44H181V37H154ZM200 53V12H212L246 40V12H257V53H245L211 26V53ZM265 53V12H299Q318 12 310 33L306 35L313 53H301L295 39H277V53ZM277 21H300V29H277Z"/>';
+      line(1,9,'LEANORD');line(31,9,'THOMSON');line(30,15,'RAM: 128K',blue);
+      rect(0,132,320,1,blue);rect(0,167,320,1,blue);
+      for(let j=0;j<3;j++){rect(2,138+j*8,32,8,blue);rect(3,139+j*8,30,7,'#ffdb64')}
+      lines(6,17,'1 BASIC 128 MICROSOFT 1.0','2 Réseau','3 Réglage et préférences');
+      break;
+    }
     case 'mo5':
       lines(0,0,'MO5 BASIC 1.0','(C) Microsoft 1984','OK');block(0,3);break;
     case 'to7':

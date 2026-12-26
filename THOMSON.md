@@ -13,3 +13,7 @@ Sono ricostruzioni vettoriali. Misure relative, tinte, caratteri, profili dei ta
 
 - [Gomma](https://www.system-cfg.com/photos/thomson_mo5_a1.jpg), [meccanica](https://www.system-cfg.com/photos/thomson_mo5_b2.jpg) e [Michel Platini](https://retroordenadoresorty.blogspot.com/2021/07/thomson-mo5-serie-limitada-michel.html). Cambiano la posizione di MERGE e PLAY, la lunghezza della barra, i colori e le serigrafie. Firma ripassata a vista. [Dettaglio della firma](https://20thcenturyvideogames.com/sistemas/Thomson/modelos/ThomsonMO5MichelPlatini.jpg).
 - [Foto delle accensioni e delle periferiche](https://retroordenadoresorty.blogspot.com/p/thomson.html). BASIC 1.0 integrato. Nessuna spia di alimentazione visibile dall’alto. Penna esterna a spirale in Controller, accessorio separato dalla tavola.
+
+## MO5E e MO5NR
+
+[Confronto fotografico dei tre esemplari e dei relativi schermi](https://retroordenadoresorty.blogspot.com/p/thomson.html). Nel catalogo Export indica la disposizione QWERTY ed Étendu quella francese, entrambe con targa MO5 E. Le denominazioni e le date non identificano univocamente il mercato. [Esemplare QWERTY](https://www.system-cfg.com/photos/thomson_mo5e_3.jpg). [MO5NR Léanord](https://retroordenadoresorty.blogspot.com/2021/08/ordenador-thomson-mo5-nr-1986-red.html) con menu di rete e RAM da 128 K, [manuale di servizio](https://www.nanoreseau.net/lib/exe/fetch.php?media=mo5nr.pdf). Connettori frontali accennati in proiezione. Alcune legende secondarie sono stimate.

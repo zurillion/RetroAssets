@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Thomson_MO5NR", "Thomson", "MO5NR", "#d7d4c9", "", "", "Léanord Nanoréseau MO5 NR", "AZERTY · Nanoréseau"],
+  ["Thomson_MO5E", "Thomson", "MO5E", "#d7d4c9", "", "", "MO5 E Étendu Export", "QWERTY"],
   ["Thomson_MO5", "Thomson", "MO5", "#948c82", "", "", "MO 5 Michel Platini crayon optique", "AZERTY in gomma"],
   ["Thomson_TO770", "Thomson", "TO7/70", "#d7d4c9", "", "", "TO770 TO7-70 MEMO7 crayon optique", "AZERTY francese"],
   ["Thomson_TO7", "Thomson", "TO7", "#d7d4c9", "", "", "Téléordinateur MEMO7 crayon optique", "AZERTY a membrana"],
@@ -241,6 +243,7 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Thomson_MO5E: {"cover": "Export", "comparison": "tastiera", "variants": [["Export", "Export", "#d7d4c9", "Export", "QWERTY"], ["Etendu", "Étendu", "#dedbd1", "Étendu", "AZERTY"]]},
   Thomson_MO5: {"cover": "Gomma", "comparison": "tastiera", "variants": [["Gomma", "Gomma", "#948c82", "Gomma", "AZERTY in gomma"], ["Meccanico", "Meccanica", "#66616a", "Meccanica", "AZERTY meccanica"], ["Platini", "Michel Platini", "#eae6d9", "Michel Platini", "AZERTY meccanica · serie limitata"]]},
   Thomson_TO770: {"cover": "Gomma", "comparison": "tastiera", "variants": [["Gomma", "Gomma", "#d7d4c9", "Gomma", "AZERTY francese"], ["Meccanico", "Meccanica", "#bfb6ad", "Meccanica", "QWERTY internazionale"]]},
   Lisa: {"cover": "1", "comparison": null, "variants": [["1", "Lisa originale", "#ebd9b8", "Due lettori Twiggy", "Lisa Keyboard · USA"], ["2", "Lisa 2", "#e1d3b8", "Solo Micro Floppy", "Lisa Keyboard · USA"], ["2_5", "Lisa 2/5", "#e7dabf", "ProFile da 5 MB", "Lisa Keyboard · USA"], ["2_10", "Lisa 2/10", "#decaad", "Widget da 10 MB", "Lisa Keyboard · USA"]]},
@@ -482,6 +485,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Thomson_MO5NR: '1986',
+  Thomson_MO5E: '1985',
+  Thomson_MO5E_Export: '1985',
+  Thomson_MO5E_Etendu: '1986',
   Thomson_MO5: '1984-06',
   Thomson_MO5_Gomma: '1984-06',
   Thomson_MO5_Meccanico: '1984',
