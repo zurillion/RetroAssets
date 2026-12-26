@@ -35,3 +35,5 @@ pair('RadioShack','Radio Shack TRS-80 Video Display',{level1:'TRS-80_Model_I',le
 pair('TIColor','Texas Instruments PHA4100A',{ti:'TI-99_4A'});
 pair('Trinitron','Sony Trinitron',{vic:'Commodore_VIC-20_1001 Commodore_VIC-20_PET',max:'Commodore_MAX_Machine',memo:'Atari_400',atari:'Atari_600XL Atari_XEGS',coco:'TRS-80_Color_Computer_1 TRS-80_Color_Computer_1_Logo_SX',extended:'TRS-80_Color_Computer_2 TRS-80_Color_Computer_2_64K',timex:'Timex_Sinclair_2068'});
 pair('Portable','TV portatile B/N da 12 pollici',{atom:'Acorn_Atom',zx80:'ZX80',zx81:'ZX81 Timex_Sinclair_1000 Timex_Sinclair_1500'});
+
+pair('AKF12','Acorn AKF12',{"arthur": "Acorn_Archimedes_A305 Acorn_Archimedes_A310 Acorn_Archimedes_A410 Acorn_Archimedes_A440", "riscos2": "Acorn_Archimedes_A410rev1 Acorn_Archimedes_A420rev1 Acorn_Archimedes_A440rev1 Acorn_A3000 Acorn_Archimedes_A540"});

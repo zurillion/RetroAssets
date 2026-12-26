@@ -2,7 +2,11 @@
 import { systems } from './systems.mjs';
 import { stations } from './retro-systems.mjs';
 
+import {home} from './home-systems.mjs';
+
 const models = {
+  arc: ['Acorn Archimedes · tre pulsanti',64,101,'sand'],
+  rpc: ['Acorn Risc PC · tre pulsanti',65,108,'grey'],
   ball: ['Acorn Trackerball · Domesday',104,178,'sand'],
   lisa: ['Apple Lisa Mouse A9M0050',68,88,'sand'],
   mighty: ['Apple Mighty Mouse A1152',59,114,'grey'],
@@ -86,6 +90,7 @@ function mouseName(id) {
   return fruit[id] ? "Apple USB Mouse M4848 · "+fruit[id][1] : models[type(id)][0];
 }
 function type(id) {
+  if (/^Acorn_(Archimedes|A[3457]|Risc)/.test(id)) return /^Acorn_(Risc|A7)/.test(id)?'rpc':'arc';
   if (id==='BBC_Master_AIV') return 'ball';
   if (systems[id]) {
     if (/^(Lisa_|Macintosh_XL)/.test(id)) return 'lisa';
@@ -116,7 +121,7 @@ function type(id) {
   return 'tank';
 }
 
-export const mice = Object.keys({...systems,...stations,BBC_Master_AIV:1}).filter(type);
+export const mice = Object.keys({...systems,...stations,...home}).filter(type);
 export function mouseFile(id) {
   const root = ['Amiga_3000_UX','Power_Macintosh_5500_275'].includes(id) ? id : id.replace(/^(Atari_Mega_ST|Atari_ST|Macintosh_SE|Power_Macintosh_5[45]00|Amiga_\d+)_.+$/, '$1');
   return 'SVG/More/'+root+'_mouse.svg';
@@ -143,7 +148,13 @@ function design(id) {
   }
   const apple='M13 8C12 4 16 1 19 1Q19 7 13 8ZM13 10C8 8 4 8 2 13C-1 19 5 30 9 29Q13 27 17 29C20 30 23 25 24 22C19 20 18 15 23 12Q20 6 13 10Z';
   let shape='';
-  if (kind==='ball') {
+  if (kind==='arc'||kind==='rpc') {
+    const late=kind==='rpc';
+    shape=rect(1,1,w-2,h-2,late?16:5,side,edge)+rect(3,3,w-6,h-9,late?14:3,dome,light)+
+      rect(5,5,w-10,late?40:31,3,edge,dark);
+    for(let i=0;i<3;i++) shape+=rect(6+i*(w-12)/3,6,(w-12)/3-1,late?38:29,late?4:2,late?key:cap,dark);
+    if(late) shape+=path('M6 48Q32 53 59 48','none',edge);
+  } else if (kind==='ball') {
     shape=rect(1,1,102,176,8,side,edge)+rect(4,2,96,164,6,top,light)+
       rect(14,12,16,14,7,button,dark)+rect(36,12,32,14,7,button,dark)+rect(74,12,16,14,7,button,dark)+
       rect(24,36,56,56,28,edge,dark)+rect(27,39,50,50,25,'#463e36',dark)+
@@ -261,7 +272,9 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
   const integrated=/^Atari_(ST_|Falcon)|^Amiga_(500|600|1200)/.test(id);
   // Il cavo passa dietro l’unità. Le Keyboard II hanno un alloggiamento ADB arretrato.
   let target=right-35*s, ty=my-39*s;
-  if (kind==='ball') {
+  if (kind==='arc'||kind==='rpc') {
+    target=right-31*s; ty=bottom-(id==='Acorn_A4'?182:146)*s;
+  } else if (kind==='ball') {
     target=right-44*s; ty=bottom-221*s;
   } else if (mac) {
     if (/^(puck|graphite|pro|snow|mighty)$/.test(kind)) {

@@ -1,3 +1,4 @@
+import {armScreen, armMode} from './acorn-desktop.mjs';
 import {fixed} from './screen-type.mjs';
 import {home} from './home-systems.mjs';
 
@@ -49,6 +50,7 @@ profiles.compact=profiles.apple;
 
 export function sceneInfo(id) {
   const key=home[id];
+  if (armMode(id,key)) return armMode(id,key);
   const [name,cols,rows,fg,bg,border,cw=8,ch=8]=profiles[key];
   const w=cw*cols,h=ch*rows;
   const mode=key==='bbc'?'40 × 25 caratteri':key==='electron'?'320 × 200 · 25 righe':w+' × '+h;
@@ -58,6 +60,7 @@ export function sceneInfo(id) {
 // Il passo dei caratteri e il rapporto dei pixel sono indipendenti.
 export function raster(id,internal) {
   const {key,cols,rows,fg,bg,border,cw,ch,w,h,label}=sceneInfo(id);
+  if (armMode(id,key)) return armScreen(id,key);
   const is=(...keys)=>keys.includes(key);
   const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':

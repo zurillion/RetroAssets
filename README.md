@@ -48,11 +48,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 156 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 165 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 301 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 310 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 302 disegni, varianti comprese. Su 180 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 122 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 311 disegni, varianti comprese. Su 189 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 122 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -324,10 +324,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1987 | [Macintosh 512Ke platino](https://zurillion.github.io/RetroAssets/#Macintosh_512Ke) e [Macintosh Plus platino](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_Platino) · [Seconda finitura](https://earlymacintosh.org/), mese incerto. Il 512Ke adotta la posizione del logo del Plus e la M0110A, senza la scritta sul frontale. |
 | Metà 1987 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · periodo indicativo per la nuova tastiera |
 | 1987 | [Olivetti Prodest PC 128 S](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC_128S) · Variante italiana del Master Compact. [Fonte](https://www.esocop.org/model.php?id=312). |
+| 1987 | [Acorn Archimedes A440](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A440) · Serie professionale con disco da 20 MB. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A400.html). |
 | Marzo 1987 | [Apple Macintosh SE](https://zurillion.github.io/RetroAssets/#Macintosh_SE) · [Due lettori da 800 KB o un lettore e disco rigido](https://macdat.net/macintosh/compactmac/se.php). Per SE e SE/30 è stata scelta la tastiera ADB statunitense [Apple M0116](https://commons.wikimedia.org/wiki/File:Apple_(Standard)_Keyboard_M0116.jpg). Tinte, proporzioni, caratteri e percorso del cavo sono stimati dalle foto. |
 | Marzo 1987 | [Apple Macintosh II](https://zurillion.github.io/RetroAssets/#Macintosh_II) · [Presentato il 2 marzo](https://support.apple.com/en-euro/112188). Cabinet largo con due lettori da 800 KB. Per la serie II le viste mostrano scocca e tastiera USA collegate, con il frontale riportato in basso alla stessa scala. Dimensioni del cabinet dalle schede Apple, tinte, scanalature, scritte e percorso del cavo ADB stimati dalle fotografie. Tastiera Apple M0116 fino al IIfx incluso. |
 | Marzo 1987 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000_varianti) · La famiglia comprende [A2500](https://www.esocop.org/model.php?id=156) (1989 secondo ESOCOP, dopo la presentazione del 1988) e [A1500](https://www.esocop.org/model.php?id=305) (1990). Mese incerto per entrambi. Per confrontare i tre frontali si usa la stessa tastiera USA, anche sul modello britannico, come ricostruzione. [Fonte](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-2000/) |
 | Maggio 1987 | [ZX Spectrum +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B) · Lancio del 16 maggio. [Lettore da 3″ e frontale](https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus3.jpeg). La revisione +3B del 1988 mantiene il medesimo involucro. |
+| Giugno 1987 | [Acorn Archimedes A305](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A305) · 512 KB, dischetto e tastiera BBC. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A300.html). |
+| Giugno 1987 | [Acorn Archimedes A310](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A310) · 1 MB, dischetto e tastiera BBC. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A300.html). |
+| Giugno 1987 | [Acorn Archimedes A410 · annunciato](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A410) · Ricostruzione ipotetica del modello annunciato, vendita non confermata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A400.html). |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
 | Fine estate 1987 | [Commodore 64 Aldi](https://retroport.de/aldi-verkaufsversion/) · distribuzione tedesca |
 | Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
@@ -341,6 +345,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1989 | [Apple Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx) · [Presentato il 7 marzo](https://support.apple.com/en-us/112192). Cabinet a tre slot in posizione orizzontale, cinque scanalature sul frontale. |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
 | Maggio 1989 | [Atari ATW800](https://www.atarimuseum.de/stmodel.htm) · avvio commerciale riportato nel catalogo, successivo alle [prime unità ABAQ per sviluppatori](https://www.atarimuseum.de/atw800.htm) |
+| Maggio 1989 | [Acorn Archimedes A410/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A410rev1) · Serie 400/1 con solo floppy. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4001.html). |
+| Maggio 1989 | [Acorn Archimedes A420/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A420rev1) · Disco da 20 MB. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4001.html). |
+| Maggio 1989 | [Acorn Archimedes A440/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A440rev1) · Disco da 50 MB. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4001.html). |
+| Luglio 1989 | [Acorn BBC A3000](https://zurillion.github.io/RetroAssets/#Acorn_A3000) · Lancio alla fiera di luglio, tastiera integrata. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/DN/Acorn_DevNL15.pdf). |
 | Agosto 1989 | [Apple Macintosh SE FDHD](https://zurillion.github.io/RetroAssets/#Macintosh_SE_FDHD) · [Lettore da 1,44 MB](https://everymac.com/systems/apple/mac_classic/specs/mac_se_fdhd.html). Il disegno riproduce la dicitura FDHD. Alcuni [esemplari](https://macdat.net/macintosh/compactmac/se.php) riportano invece SuperDrive. |
 | Settembre 1989 | [Atari Portfolio](https://atarimuseum.de/hpc004.htm) · vendita negli USA dal 12 settembre, dopo la presentazione di aprile |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
@@ -351,6 +359,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Gennaio 1990 | [Atari STacy 2 e 4](https://www.atarimuseum.de/stacy.htm) · disponibilità professionale USA dopo il debutto britannico di dicembre 1989 |
 | Marzo 1990 | [Apple Macintosh IIfx](https://zurillion.github.io/RetroAssets/#Macintosh_IIfx) · [Presentato il 19 marzo](https://support.apple.com/en-ca/112196). Versione con due lettori da 1,44 MB nel cabinet largo a sei slot. |
 | Aprile 1990 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000_varianti) · Presentazione del desktop. Per il [3000UX](https://www.tuhs.org/Usenet/comp.unix.amiga/1991-January/000084.html) si indica una consegna documentata entro gennaio 1991, con UNIX in beta, distinta dal [modello del 1990](https://www.esocop.org/model.php?id=291). [3000T](https://ftp.fau.de/aminet/mags/misc/amigaguidemagazine59.pdf#page=13) da ottobre 1991. Torre di fronte, tastiera dall’alto. Vani e cavi sono ricostruzioni indicative. [Fonte](https://amigaland.com/dataz/press_magazine/Amiga_World/Originals_PDF/Amiga_World_Vol_06_06_1990_Jun.pdf#page=21) |
+| Settembre 1990 | [Acorn Archimedes A540](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A540) · ARM3 e SCSI, debutto in fiera secondo Acorn. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/DN/Acorn_DevNL20.pdf). |
 | Ottobre 1990 | [Apple Macintosh Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Classic) · [Presentato il 15 ottobre](https://support.apple.com/en-mo/112195). Tastiera USA [Apple Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf) a 81 tasti, con [Return rettangolare ed Esc nella fila inferiore](https://savagetaylor.com/TIL/TIL09447.pdf). Per entrambi i Classic le dimensioni generali seguono le schede tecniche. Smussi, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Ottobre 1990 | [Apple Macintosh IIsi](https://zurillion.github.io/RetroAssets/#Macintosh_IIsi) · [Presentato il 15 ottobre](https://support.apple.com/en-ca/112193). Profilo ribassato, bordo anteriore curvo e tastiera Apple Keyboard II M0487 USA. |
 | Ottobre 1990 | [Apple Macintosh LC](https://zurillion.github.io/RetroAssets/#Macintosh_LC_originale) · In galleria vale il [lancio del 15 ottobre](https://support.apple.com/en-us/112199). [Electronics Australia](https://www.worldradiohistory.com/AUSTRALIA/Electronics-Australia/EA-1991-04.pdf#page=50) colloca l’inizio delle consegne a gennaio 1991. Configurazione con [due lettori da 1,44 MB](https://everymac.com/systems/apple/mac_lc/specs/mac_lc.html). |

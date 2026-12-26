@@ -1,6 +1,6 @@
 # Mouse e proporzioni
 
-Il mouse è presente su 156 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
+Il mouse è presente su 165 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
 
 Le misure sono larghezza × lunghezza del corpo in millimetri, escluso il cavo. Per i modelli Commodore e per i mouse ottici Apple le misure sono stime. Gli abbinamenti descrivono una configurazione tipica, con possibili variazioni per lotto, paese e periodo di vendita.
 
@@ -8,6 +8,7 @@ Le postazioni Duo Dock e Duo Dock II usano rispettivamente Apple Desktop Bus Mou
 
 | Esempio | Periferica e abbinamenti | Corpo | Riferimento |
 |---|---|---:|---|
+| [Archimedes A310](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A310/mouse) | Acorn a tre pulsanti, anche sui primi modelli della serie A | ≈ 64 × 101 | [Archivio Acorn](https://chrisacorns.computinghistory.org.uk/Computers/A300.html) |
 | [BBC Master AIV](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV/mouse) | Acorn Trackerball a tre pulsanti | ≈ 104 × 178 | [Domesday](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html) |
 | [Lisa](https://zurillion.github.io/RetroAssets/#Lisa_1/mouse) e Macintosh XL | Lisa Mouse A9M0050 a un pulsante | ≈ 68 × 88 | [ESOCOP](https://www.esocop.org/model.php?id=378), dimensioni stimate |
 | [Macintosh 128K](https://zurillion.github.io/RetroAssets/#Macintosh_128K/mouse) | M0100 beige sui primi Macintosh e sul Plus beige. Platino sul [Plus platino](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_Platino/mouse) | 62 × 97 | [Museums Victoria, esemplare del 1984](https://collections.museumsvictoria.com.au/items/1223787) |

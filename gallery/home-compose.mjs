@@ -16,6 +16,7 @@ function device(file,prefix,w,unitScale) {
 }
 
 export function homeStation(id,view) {
+  if (/^Acorn_(Archimedes|A[3457]|Risc)/.test(id)) return armStation(id,view);
   if (/^(BBC_Master_|Olivetti_)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const width=id==="Acorn_Elk_Plus3"?1067:id==="Acorn_Atom"?788:/ZX8|Timex_Sinclair_1/.test(id)?420:/ZX_Spectrum_(48|Issue|Port)|Oric|Timex_Computer_2048/.test(id)?500:
@@ -59,4 +60,21 @@ function acornStation(id,view) {
     (drive?drive.at(tv.h-5):'')+tv.at(0)+pc.at(y+26);
   const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(left+half)*2+'" height="'+(bottom+24)*2+'" viewBox="'+[-left,-12,left+half,bottom+24].join(' ')+'" role="img" aria-labelledby="titolo"><title id="titolo">'+pc.title+' con '+view.name+'</title>'+body+'</svg>\n';
   return aiv?withMouse(svg,id,half-8,bottom,true):svg;
+}
+
+// Tavole ARM a due unità per millimetro. La tastiera separata conserva l’intero involucro.
+function armStation(id,view) {
+  const integrated=/^Acorn_A30/.test(id);
+  const base='SVG/More/'+id+'_';
+  const display=device('gallery/monitors/'+view.display,'crt',view.display==='AKF60'?770:706);
+  const unit=device(base+(integrated?'unita':'frontale'),'pc',null,1);
+  const kb=integrated?null:device(base+'tastiera','kb',null,1);
+  const width=Math.max(unit.width,kb?.width||0)+20;
+  const y=display.h+(integrated?23:-5);
+  const bottom=y+unit.h;
+  const height=bottom+(kb?kb.h+48:0);
+  const wire=kb?'<path d="M-360 '+(bottom-11)+'q0 26 70 26h140q25 0 25 43" fill="none" stroke="#958e81" stroke-width="7"/>':'';
+  const body=wire+unit.at(y)+display.at(0)+(kb?kb.at(bottom+48):'');
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(width*2)+'" height="'+2*(height+20)+'" viewBox="'+[-width/2,-10,width,height+20].join(' ')+'" role="img" aria-labelledby="titolo"><title id="titolo">'+unit.title+' con '+view.name+'</title>'+body+'</svg>\n';
+  return withMouse(svg,id,(kb||unit).width/2,height,true);
 }

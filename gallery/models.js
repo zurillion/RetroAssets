@@ -1,5 +1,14 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Acorn_Archimedes_A540", "Acorn", "Archimedes A540", "#cedecc", "", "", "Archimedes A540 ARM3 e SCSI, debutto in fiera secondo Acorn. riscos2 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_A3000", "Acorn", "BBC A3000", "#cedecc", "", "", "BBC A3000 Lancio alla fiera di luglio, tastiera integrata. riscos2 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_Archimedes_A440rev1", "Acorn", "Archimedes A440/1", "#cedecc", "", "", "Archimedes A440/1 Disco da 50 MB. riscos2 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_Archimedes_A420rev1", "Acorn", "Archimedes A420/1", "#cedecc", "", "", "Archimedes A420/1 Disco da 20 MB. riscos2 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_Archimedes_A410rev1", "Acorn", "Archimedes A410/1", "#cedecc", "", "", "Archimedes A410/1 Serie 400/1 con solo floppy. riscos2 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_Archimedes_A440", "Acorn", "Archimedes A440", "#cedecc", "", "", "Archimedes A440 Serie professionale con disco da 20 MB. arthur Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_Archimedes_A410", "Acorn", "Archimedes A410 · annunciato", "#cedecc", "", "", "Archimedes A410 · annunciato Ricostruzione ipotetica del modello annunciato, vendita non confermata. arthur Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_Archimedes_A310", "Acorn", "Archimedes A310", "#cedecc", "", "", "Archimedes A310 1 MB, dischetto e tastiera BBC. arthur Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_Archimedes_A305", "Acorn", "Archimedes A305", "#cedecc", "", "", "Archimedes A305 512 KB, dischetto e tastiera BBC. arthur Archimedes ARM RISC OS", "Regno Unito"],
   ["BBC_Export_US", "Acorn", "BBC Micro Model B · USA", "#e4b7a9", "", "", "BBC Micro Model B · USA UNB09 con sintesi vocale e BASIC III. usbasic BBC BASIC", "USA"],
   ["BBC_Export_DE", "Acorn", "BBC Micro Model B · Germania", "#e4b7a9", "", "", "BBC Micro Model B · Germania Anno indicativo. Econet e avvio Acorn OS. bbc BBC BASIC", "Germania"],
   ["Acorn_Elk_Plus3", "Acorn", "Electron + Plus 3", "#e4b7a9", "", "", "Electron + Plus 3 Lettore da 3½″ sul fianco e ADFS. electron BBC BASIC", "Regno Unito"],
@@ -457,6 +466,15 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Acorn_Archimedes_A540: '1990-09',
+  Acorn_A3000: '1989-07',
+  Acorn_Archimedes_A440rev1: '1989-05',
+  Acorn_Archimedes_A420rev1: '1989-05',
+  Acorn_Archimedes_A410rev1: '1989-05',
+  Acorn_Archimedes_A440: '1987',
+  Acorn_Archimedes_A410: '1987-06',
+  Acorn_Archimedes_A310: '1987-06',
+  Acorn_Archimedes_A305: '1987-06',
   BBC_Export_US: '1984',
   BBC_Export_DE: '1984',
   Acorn_Elk_Plus3: '1984',
