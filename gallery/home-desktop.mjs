@@ -3,6 +3,8 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  dosplus:['DOS Plus · testo',80,25,white,black,black,8,10],
+  domesday:['BBC Domesday · grafica su videodisco',320,256,white,black,black,1,1],
   atom:['Acorn Atom · testo 32 × 16',32,16,white,black,black,8,12],
   cbm:['Commodore 64 BASIC V2',40,25,'#887ecb','#50459b','#887ecb'],
   green:['Commodore BASIC V2 · fosfori verdi',40,25,phosphor,'#0e271a','#40804a'],
@@ -59,7 +61,7 @@ export function raster(id,internal) {
   const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
     is('cpc','vic')?key:is('electron')?'acorn':'narrow';
-  const teletext=key==='bbc',type=fixed(style,teletext?6:cw);
+  const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
   function rect(x,y,a,b,color) {
     art+=`<rect x="${x}" y="${y}" width="${a}" height="${b}" fill="${color}"/>`;
@@ -96,10 +98,29 @@ export function raster(id,internal) {
       art+=type.text('SELF TEST',88,24,2,fg);rect(32,54,256,1,white);rect(32,142,256,1,white);
       ['MEMORY','AUDIO-VISUAL','KEYBOARD','ALL TESTS'].forEach((s,i)=>line(10,9+i*2,s,i?'#c978ef':fg));
       center(20,'SELECT START OR RESET','#bffa45');break;
+    case 'dosplus':
+      lines(0,0,'DOS Plus','','A>DIR','','A: COMMAND  COM : DISKCOPY COM : FORMAT   COM : HELP     CMD','','A>');block(2,6);break;
+    case 'domesday': {
+      // Ricostruzione della sala, sovrapposizione video e barra dei comandi.
+      rect(0,0,320,256,'#b19e88');rect(56,24,208,186,'#c7b9aa');
+      for (let i=0;i<55;i++) rect(i,24+i*3.4,1,185-i*3.4,'#948679');
+      rect(94,57,132,90,'#836454');
+      for (const x of [6,257]) {
+        rect(x,100,55,52,'#dcd3b9');rect(x+3,103,49,46,'#41607c');
+        for(let i=0;i<49;i++) rect(x+3+i,128-Math.round(10*Math.sin(i/9)),1,12,'#668865');
+      }
+      const label=(s,x,y,color=white)=>art+=type.text(s,x,y,1,color);
+      label('The',148,70);label('Domesday',128,90);label('Gallery',132,110);
+      rect(0,4,320,15,'#99deea');label('Turn left   Forward   Turn right',25,8,'#243455');
+      rect(0,236,320,15,'#86d2ec');label('Help  Play  View  Move  Contents',25,240,'#143848');break;
+    }
     case 'atom':
       lines(0,0,'ACORN ATOM','','>');block(1,2);break;
     case 'bbc':case 'electron':{
-      const boot=id==='BBC_Model_A'?['BBC Computer 16K','','BASIC','','>']:
+      const boot=id==='BBC_Master_Turbo'?['Acorn TUBE 65C102 Co-Processor','','Acorn ADFS','','BASIC','','>']:
+        id==='BBC_Master_ET'?['Acorn MOS','','Econet Station 001','','BASIC','','>']:
+        /^(BBC_Master_|Olivetti_)/.test(id)?['Acorn MOS','','Acorn ADFS','','BASIC','','>']:
+        id==='BBC_Model_A'?['BBC Computer 16K','','BASIC','','>']:
         id.startsWith('BBC_Bplus_')?['Acorn OS '+id.split('_').at(-1)+'K','','Acorn 1770 DFS','','BASIC','','>']:
         key==='bbc'?['BBC Computer 32K','','Acorn DFS','','BASIC','','>']:['Acorn Electron','','BASIC','','>'];
       lines(0,0,...boot);rect(cw,boot.length*ch-2,cw,teletext?2:1,fg);break;

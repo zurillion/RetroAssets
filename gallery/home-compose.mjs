@@ -1,5 +1,7 @@
 import {readFileSync} from 'node:fs';
 
+import { withMouse } from './mouse.mjs';
+
 function device(file,prefix,w,unitScale) {
   const svg=readFileSync(new URL('../'+file+'.svg',import.meta.url),'utf8');
   const box=svg.match(/viewBox="([^"]+)"/)[1];
@@ -14,6 +16,7 @@ function device(file,prefix,w,unitScale) {
 }
 
 export function homeStation(id,view) {
+  if (/^(BBC_Master_|Olivetti_)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const width=id==="Acorn_Atom"?788:/ZX8|Timex_Sinclair_1/.test(id)?420:/ZX_Spectrum_(48|Issue|Port)|Oric|Timex_Computer_2048/.test(id)?500:
     /CPC|XEGS|128|Apple_IIe|BBC|Atari_1200|QL/.test(id)?944:784;
@@ -37,4 +40,23 @@ export function homeStation(id,view) {
 ${body.trimEnd()}
 </svg>
 `.replace(/[ \t]+$/gm,'');
+}
+
+// Tavole Acorn in unità comuni. L’unità disco del Compact è sotto il monitor.
+function acornStation(id,view) {
+  const aiv=id==='BBC_Master_AIV';
+  const compact=/Compact|Olivetti/.test(id);
+  const base='SVG/More/'+id+'_';
+  const pc=device(aiv?base+'unita':'SVG/'+id,'pc',null,1);
+  const tv=device('gallery/monitors/'+view.display,'crt',706);
+  const drive=(compact||aiv)&&device(base+'frontale','drive',null,1);
+  const laser=aiv&&device(base+'laserdisc','laser',null,1);
+  const y=tv.h+(drive?drive.h-9:0);
+  const half=pc.width/2+8;
+  const left=aiv?half+laser.width+22:half;
+  const bottom=y+26+pc.h;
+  const body=(laser?'<g transform="translate('+(-half-laser.width/2-14)+' 0)">'+laser.at(y-laser.h)+'</g>':'')+
+    (drive?drive.at(tv.h-5):'')+tv.at(0)+pc.at(y+26);
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(left+half)*2+'" height="'+(bottom+24)*2+'" viewBox="'+[-left,-12,left+half,bottom+24].join(' ')+'" role="img" aria-labelledby="titolo"><title id="titolo">'+pc.title+' con '+view.name+'</title>'+body+'</svg>\n';
+  return aiv?withMouse(svg,id,half-8,bottom,true):svg;
 }

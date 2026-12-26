@@ -29,6 +29,7 @@ function lamps(svg,id) {
   if(/^Atari_(65|130|800)XE$/.test(id)) light('#56545a');
   if(id==='Sinclair_QL') svg=svg.replace(/(id="(?:pc-)?alimentazione"[\s\S]*?)fill="url\(#(?:pc-)?guide\)"/,'$1fill="#ffdc39"');
   if(id==='Atari_XEGS') light('#33252a');
+  if (/^(BBC_Master_|Olivetti_)/.test(id)) { light('#772223',red,true); light('#772224',red,true); }
   if(id.startsWith('BBC_')) svg=svg.replace(/(id="(?:pc-)?spia-caps"[\s\S]*?)fill="url\(#(?:pc-)?redGlass\)"/,'$1fill="'+red+'"');
   if(id==='Philips_VG-8020') light('led-rosso');
   if(id==='TI-99_4A') light('#c7392b');

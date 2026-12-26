@@ -1,5 +1,12 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["BBC_Master_AIV", "Acorn", "BBC Master AIV · Domesday", "#e4b7a9", "", "", "BBC Master AIV · Domesday Postazione Domesday, Philips VP415 e trackerball. domesday BBC BASIC", "Regno Unito"],
+  ["Olivetti_Prodest_PC_128S", "Olivetti", "Prodest PC 128 S", "#e4b7a9", "", "", "Prodest PC 128 S Variante italiana del Master Compact. bbc BBC BASIC", "Italia"],
+  ["BBC_Master_Compact", "Acorn", "BBC Master Compact", "#e4b7a9", "", "", "BBC Master Compact Unità disco da 3½″ separata. bbc BBC BASIC", "Regno Unito"],
+  ["BBC_Master_512", "Acorn", "BBC Master 512", "#e4b7a9", "", "", "BBC Master 512 Intel 80186, sessione DOS Plus. dosplus BBC BASIC", "Regno Unito"],
+  ["BBC_Master_ET", "Acorn", "BBC Master ET", "#e4b7a9", "", "", "BBC Master ET Terminale di rete Econet. bbc BBC BASIC", "Regno Unito"],
+  ["BBC_Master_Turbo", "Acorn", "BBC Master Turbo", "#e4b7a9", "", "", "BBC Master Turbo Coprocessore 65C102 attivo. bbc BBC BASIC", "Regno Unito"],
+  ["BBC_Master_128", "Acorn", "BBC Master 128", "#e4b7a9", "", "", "BBC Master 128 MOS e ADFS, tastierino e due vani cartuccia. bbc BBC BASIC", "Regno Unito"],
   ["BBC_Bplus_128", "Acorn", "BBC Micro Model B+ 128K", "#e4b7a9", "", "", "BBC Micro Model B+ 128K Esemplare con tre etichette 128K. bbc BBC BASIC", "Regno Unito"],
   ["BBC_Bplus_64", "Acorn", "BBC Micro Model B+ 64K", "#e4b7a9", "", "", "BBC Micro Model B+ 64K Targhetta 64K e MOS 2.00. bbc BBC BASIC", "Regno Unito"],
   ["BBC_Model_A", "Acorn", "BBC Micro Model A", "#e4b7a9", "", "", "BBC Micro Model A 16 KB, avvio senza DFS. La scocca è comune al B. bbc BBC BASIC", "Regno Unito"],
@@ -446,6 +453,13 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  BBC_Master_AIV: '1986-11',
+  Olivetti_Prodest_PC_128S: '1987',
+  BBC_Master_Compact: '1986-09',
+  BBC_Master_512: '1986',
+  BBC_Master_ET: '1986',
+  BBC_Master_Turbo: '1986',
+  BBC_Master_128: '1986-01',
   BBC_Bplus_128: '1985',
   BBC_Bplus_64: '1985',
   BBC_Model_A: '1981-12',
@@ -758,7 +772,7 @@ const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  laserdisc: 'Lettore LaserDisc', lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };

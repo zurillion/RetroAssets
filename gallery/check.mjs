@@ -155,6 +155,10 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      'Olivetti_Prodest_PC_128S',
+      'BBC_Master_512',
+      'BBC_Master_ET',
+      'BBC_Master_Turbo',
       'BBC_Bplus_128',
       'BBC_Bplus_64',
       'PowerBook_JLPGA_170',

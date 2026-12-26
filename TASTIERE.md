@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 141 computer con tastiera separata e 149 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 141 computer con tastiera separata e 156 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -210,6 +210,13 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A/tastiera) | 1671 | 2148 | 77,8% |
 | [Acorn BBC Micro Model B+ 64K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_64/tastiera) | 1671 | 2148 | 77,8% |
 | [Acorn BBC Micro Model B+ 128K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_128/tastiera) | 1671 | 2148 | 77,8% |
+| [Acorn BBC Master 128](https://zurillion.github.io/RetroAssets/#BBC_Master_128/tastiera) | 1020 | 1160 | 87,9% |
+| [Acorn BBC Master Turbo](https://zurillion.github.io/RetroAssets/#BBC_Master_Turbo/tastiera) | 1020 | 1160 | 87,9% |
+| [Acorn BBC Master ET](https://zurillion.github.io/RetroAssets/#BBC_Master_ET/tastiera) | 1020 | 1160 | 87,9% |
+| [Acorn BBC Master 512](https://zurillion.github.io/RetroAssets/#BBC_Master_512/tastiera) | 1020 | 1160 | 87,9% |
+| [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact/tastiera) | 1020 | 1100 | 92,7% |
+| [Olivetti Prodest PC 128 S](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC_128S/tastiera) | 1020 | 1100 | 92,7% |
+| [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV/tastiera) | 1020 | 1160 | 87,9% |
 | [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |
