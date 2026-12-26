@@ -1,3 +1,4 @@
+import { jaguar } from './aqua.mjs';
 import { macType } from './mac-type.mjs';
 
 const ink = '#000', paper = '#fff';
@@ -8,6 +9,7 @@ const group = (x,y,body) => `<g transform="translate(${x} ${y})">${body}</g>`;
 const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('');
 
 export function desktop({w,h,mono,scene,version,system,document: title}) {
+  if (version.startsWith('10.')) return jaguar[w];
   const {text,measure,defs} = macType();
   const modern = parseFloat(version)>=7, platinum = parseFloat(version)>=8;
   const early = parseFloat(version)<4;

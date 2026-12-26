@@ -32,6 +32,11 @@ function component(path, prefix) {
 }
 
 function cable(tower, unitX, unitWidth, base, left, keyboard) {
+  if (/M2452|M7803|A1048/.test(keyboard.title)) {
+    const x = left + keyboard.w / 2;
+    const d = 'M'+(unitX+unitWidth/2)+' '+(base-40)+' v42 q0 20 -20 20 H'+(x+20)+' q-20 0 -20 22 v12';
+    return '<g id="usb" fill="none"><path d="'+d+'" stroke="#919ca1" stroke-width="8"/><path d="'+d+'" stroke="#e0e6ea" stroke-width="5"/></g>';
+  }
   const right = keyboard.title.includes('M0116');
   const inset = keyboard.title.includes('M0487');
   const end = right ? left + keyboard.w : left + (inset ? 95 : 0);
@@ -55,7 +60,7 @@ export function compose(id) {
   const view = monitorViews[id];
   if (home[id]) return homeStation(id,view);
   if (stations[id]) return workstation(id,view);
-  const tower = /^Macintosh_Performa_6400$|^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
+  const tower = /^Power_Macintosh_(6500|8100|8500|9500|8600|9600|G3_(Minitower|Blue)|G4|G5)|^Macintosh_Performa_6400$|^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
   const monitor = component('gallery/monitors/' + view.display + '.svg','monitor');
   const unit = component('SVG/More/' + id + (tower ? '_unita.svg' : '_frontale.svg'),'computer');
   const keyboard = component('SVG/More/' + id + '_tastiera.svg','tastiera');
@@ -66,7 +71,7 @@ export function compose(id) {
   const w = width+116, h = base+48+keyboard.h+32;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${2*w}" height="${2*h}" viewBox="-58 -16 ${w} ${h}" role="img" aria-labelledby="titolo descrizione">
 <title id="titolo">${unit.title.split(' · ')[0]} con ${view.name}</title>
-<desc id="descrizione">Vista frontale con monitor ${tower ? 'a sinistra della torre' : 'sopra il computer'} e tastiera ADB in primo piano.</desc>
+<desc id="descrizione">Vista frontale con monitor ${tower ? 'a sinistra della torre' : 'sopra il computer'} e tastiera ${/M2452|M7803|A1048/.test(keyboard.title) ? "USB" : "ADB"} in primo piano.</desc>
 ${cable(tower,ux,unit.w,base,kx,keyboard)}
 ${unit.at(ux,base-unit.h)}
 ${monitor.at(tower ? 0 : (width-monitor.w)/2,tower ? base-monitor.h : 0)}

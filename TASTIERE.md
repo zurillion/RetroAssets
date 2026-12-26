@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 85 computer con tastiera separata e 90 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 106 computer con tastiera separata e 90 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -18,6 +18,8 @@ Le dimensioni sono in millimetri, nell’ordine larghezza × profondità. La per
 | Atari Mega STE | 500 × 175 | 495 | 101,0% | [Scheda Atari](https://atarimuseum.nl/wp-content/uploads/2017/10/mega_st_de.pdf#page=2) |
 
 La stessa periferica può accompagnare chassis diversi. Le misure usate per le tastiere ADB sono 418 × 142 per la [Standard M0116](https://www.dimensioncupertino.com/producto/index.php?id=apple-standard-keyboard-1987&lang=en), 405 × 151 per la [Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf), 475 × 195 per la [Extended Keyboard II M3501](https://savagetaylor.com/til/TIL05214.pdf#page=2) e 475 × 175 per la [AppleDesign M2980](https://savagetaylor.com/TIL/TIL15984.pdf#page=1). Per il TT030 il riferimento è la tastiera da 498 × 170 rilevata dall’[Atari Museum](https://atarimuseum.de/st_peri.htm). Le dimensioni rilevate su un esemplare possono differire dalle quote arrotondate dei produttori.
+
+Per le tastiere USB le larghezze sono stime arrotondate. La M2452 compatta misura circa 390 mm, la Pro Keyboard M7803 circa 460 mm e la [A1048](https://www.karedalga.com/apple-usb-keyboard-a1048) circa 435 mm. Le tavole usano la disposizione statunitense.
 
 ## Varianti e legende
 
@@ -50,6 +52,27 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Macintosh Performa 6300](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6300/tastiera) | 950 | 640 | 148,4% |
 | [Macintosh Performa 6360](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6360/tastiera) | 950 | 640 | 148,4% |
 | [Macintosh Performa 6400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400/tastiera) | 950 | 400 | 237,5% |
+| [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100/tastiera) | 950 | 828 | 114,7% |
+| [Power Macintosh 7100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100/tastiera) | 950 | 660 | 143,9% |
+| [Power Macintosh 8100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 7200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7500/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7300](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7300/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 8500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8500/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 9500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8600/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 9600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 4400](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400/tastiera) | 950 | 880 | 108,0% |
+| [Power Macintosh 6500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500/tastiera) | 950 | 400 | 237,5% |
+| [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White/tastiera) | 780 | 452 | 172,6% |
+| [Power Mac G4 Graphite](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Graphite/tastiera) | 780 | 452 | 172,6% |
+| [Power Mac G4 Cube](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Cube/tastiera) | 920 | 390 | 235,9% |
+| [Power Mac G4 Quicksilver](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Quicksilver/tastiera) | 920 | 452 | 203,5% |
+| [Power Mac G4 Mirrored Drive Doors](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Mirrored_Drive_Doors/tastiera) | 920 | 452 | 203,5% |
+| [Power Mac G5](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G5/tastiera) | 870 | 412 | 211,2% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |

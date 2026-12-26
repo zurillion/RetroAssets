@@ -17,7 +17,7 @@
   },
   "Color_14": {
     "name": "Apple Macintosh Color Display 14″",
-    "models": ["Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630", "Macintosh_Performa_400", "Macintosh_Performa_450", "Macintosh_Performa_460", "Macintosh_Performa_475", "Macintosh_Performa_600"]
+    "models": ["Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630", "Macintosh_Performa_400", "Macintosh_Performa_450", "Macintosh_Performa_460", "Macintosh_Performa_475", "Macintosh_Performa_600", "Power_Macintosh_6100"]
   },
   "Color_16": {
     "name": "Apple Macintosh 16″ Color Display",
@@ -25,10 +25,34 @@
   },
   "AudioVision_14": {
     "name": "Apple AudioVision 14 Display",
-    "models": ["Macintosh_Quadra_660AV", "Macintosh_Quadra_840AV", "Macintosh_Centris_660AV"]
+    "models": ["Macintosh_Quadra_660AV", "Macintosh_Quadra_840AV", "Macintosh_Centris_660AV", "Power_Macintosh_7100", "Power_Macintosh_8100"]
   },
   "Scan15": {
     "name": "Apple Multiple Scan 15 Display",
-    "models": ["Macintosh_Performa_630", "Macintosh_Performa_6200", "Macintosh_Performa_6300", "Macintosh_Performa_6360", "Macintosh_Performa_6400"]
+    "models": ["Macintosh_Performa_630", "Macintosh_Performa_6200", "Macintosh_Performa_6300", "Macintosh_Performa_6360", "Macintosh_Performa_6400", "Power_Macintosh_7200", "Power_Macintosh_4400", "Power_Macintosh_6500"]
+  },
+  "Scan17": {
+    "name": "Apple Multiple Scan 17 Display",
+    "models": ["Power_Macintosh_7500", "Power_Macintosh_7600", "Power_Macintosh_7300", "Power_Macintosh_8500", "Power_Macintosh_9500", "Power_Macintosh_8600", "Power_Macintosh_9600", "Power_Macintosh_G3_Desktop", "Power_Macintosh_G3_Minitower"]
+  },
+  "StudioBlue": {
+    "name": "Apple Studio Display 17″ CRT · Blueberry",
+    "models": ["Power_Macintosh_G3_Blue_and_White"]
+  },
+  "StudioGrey": {
+    "name": "Apple Studio Display 17″ CRT · Graphite",
+    "models": ["Power_Macintosh_G4_Graphite"]
+  },
+  "StudioLCD": {
+    "name": "Apple Studio Display 15″ ADC",
+    "models": ["Power_Macintosh_G4_Cube"]
+  },
+  "Cinema22": {
+    "name": "Apple Cinema Display 22″ ADC",
+    "models": ["Power_Macintosh_G4_Quicksilver", "Power_Macintosh_G4_Mirrored_Drive_Doors"]
+  },
+  "Cinema20": {
+    "name": "Apple Cinema Display 20″ ADC",
+    "models": ["Power_Macintosh_G5"]
   }
 }

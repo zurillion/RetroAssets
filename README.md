@@ -40,11 +40,11 @@ Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commod
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Il browser genera il PNG senza mouse a 4096 pixel sul lato lungo. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 99 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 120 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 175 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 196 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -56,7 +56,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 176 disegni, varianti comprese. Su 141 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 197 disegni, varianti comprese. Su 162 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -69,7 +69,7 @@ Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Ca
 | Radio Shack, Dragon, TI | Video Display monocromatico per il Model I, TV per CoCo e Dragon. [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-I 36 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+I 42 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -99,7 +99,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
-**Accendi** si applica ai 62 disegni Macintosh, incluse le varianti. Sugli all-in-one la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+**Accendi** si applica agli 83 disegni Macintosh, incluse le varianti. Sugli all-in-one la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
 
 Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
 
@@ -109,6 +109,9 @@ Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e appli
 | Portrait, Two-Page | 640 × 870, 1152 × 870 | Monocromatica con retini |
 | Color Classic e Color Classic II, RGB da 12″ | 512 × 384 | Colore |
 | LC serie 500, Macintosh TV, AppleColor 13″, Color Display e AudioVision 14″ | 640 × 480 | Colore |
+| Multiple Scan 15″ e 17″ | 640 × 480, 800 × 600 o 832 × 624 | Colore |
+| Studio Display CRT e LCD | 1024 × 768 | Colore |
+| Cinema Display 22″ e 20″ | 1600 × 1024 e 1680 × 1050 | Colore |
 | Monitor da 16″ | 832 × 624 | Colore |
 | Serie 5000, Twentieth Anniversary e G3 All-in-One | 640 × 480, 800 × 600 o 832 × 624 a seconda del modello | Colore |
 
@@ -126,9 +129,15 @@ Gli abbinamenti sono scelte illustrative fra monitor Apple dell’epoca. Le conf
 | [Macintosh Portrait Display](https://support.apple.com/en-us/112401) | IIci, Quadra 700 |
 | [Macintosh Two-Page Monochrome Display](https://support.apple.com/en-am/112405) | IIfx |
 | [Macintosh 12″ RGB Display](https://support.apple.com/en-us/112397) | LC, LC II |
-| [Macintosh Color Display 14″](https://support.apple.com/en-us/112398) | IIvi, IIvx, LC III, LC III+, LC 475, Quadra 605 e 610 |
-| [Macintosh 16″ Color Display](https://support.apple.com/en-us/112042) | Quadra 650, 800, 900 e 950 |
-| [AudioVision 14 Display](https://support.apple.com/en-qa/112392) | Quadra 660AV e 840AV |
+| [Macintosh Color Display 14″](https://support.apple.com/en-us/112398) | IIvi, IIvx, LC III, LC III+, LC 475, Quadra 605 e 610, Centris 610, Quadra 630, Performa 400, 450, 460, 475 e 600, Power Macintosh 6100 |
+| [Macintosh 16″ Color Display](https://support.apple.com/en-us/112042) | Quadra 650, 800, 900 e 950, Centris 650 |
+| [AudioVision 14 Display](https://support.apple.com/en-qa/112392) | Quadra 660AV e 840AV, Centris 660AV, Power Macintosh 7100 e 8100 |
+| Multiple Scan 15 Display | Performa 630, 6200, 6300, 6360 e 6400, Power Macintosh 4400, 6500 e 7200 |
+| Multiple Scan 17 Display | Power Macintosh 7300, 7500, 7600, 8500, 8600, 9500, 9600 e G3 beige |
+| [Studio Display 17″ CRT](https://support.apple.com/en-ca/112292) | Power Macintosh G3 Blue & White e Power Mac G4 Graphite |
+| [Studio Display 15″ ADC](https://everymac.com/monitors/apple/studio_cinema/specs/apple_studio_display_15.html) | [Power Mac G4 Cube](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Power_Macintosh_G4_Cube) |
+| Cinema Display 22″ ADC | Power Mac G4 Quicksilver e Mirrored Drive Doors |
+| [Cinema Display 20″ ADC](https://www.applematters.com/collections/apple-cinema-20-display/index.html) | [Power Mac G5](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Power_Macintosh_G5) |
 
 ### Atari 65XE, 130XE e 800XE
 
@@ -321,22 +330,43 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1993 | [Macintosh Performa 475](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_475) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_475.html) · Apple Macintosh Color Display 14″, 7.1P a 640 × 480, Apple Keyboard II M0487 USA. |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |
 | Febbraio 1994 | [Apple Macintosh LC 575](https://zurillion.github.io/RetroAssets/#Macintosh_LC_575) · Lettore CD-ROM a cassetto. La [scheda Apple](https://support.apple.com/en-ca/112222) riporta novembre, ma il [Los Angeles Times del 3 febbraio](https://www.latimes.com/archives/la-xpm-1994-02-03-fi-18731-story.html) indicava già i prezzi dei due LC e la [descrizione tecnica Apple](https://savagetaylor.com/TIL/TIL14671.pdf) risale al 17 febbraio. |
+| Marzo 1994 | [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6100_60.html) · Apple Macintosh Color Display 14″, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
+| Marzo 1994 | [Power Macintosh 7100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7100_66.html) · Apple AudioVision 14 Display, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
+| Marzo 1994 | [Power Macintosh 8100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_8100_80.html) · Apple AudioVision 14 Display, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Luglio 1994 | [Macintosh Quadra 630](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_quadra/specs/mac_quadra_630.html) · Apple Macintosh Color Display 14″, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Luglio 1994 | [Macintosh Performa 630](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_630.html) · Apple Multiple Scan 15 Display, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Aprile 1995 | [Apple Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580) · [Presentato il 3 aprile](https://support.apple.com/en-us/112226). Configurazione con lettore CD-ROM a cassetto e Apple Keyboard II M0487 USA, scelta per il confronto con gli altri LC. Il [monitor differisce da quello del 575](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_580.html). Per LC 580 e Macintosh TV la scala segue le dimensioni Apple. Curvature, tinte, scritte e percorso del cavo sono stimati dalle foto. |
 | Aprile 1995 | [Power Macintosh 5200/75 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5200) · [Scheda Apple](https://support.apple.com/en-us/112109). Per gli all-in-one della serie 5000 la scala del computer segue le misure Apple. Ho usato la [AppleDesign Keyboard](https://i0.wp.com/applerescueofdenver.com/wp-content/uploads/apple-design-kybd-A-1.jpg) USA come riferimento comune, anche per le finiture nere. Curvature, fori delle griglie, caratteri, tinte e percorso del cavo sono stimati dalle fotografie. |
+| Giugno 1995 | [Power Macintosh 9500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_9500_120.html) · Apple Multiple Scan 17 Display, 7.5.2 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Luglio 1995 | [Macintosh Performa 6200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6200) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6200cd.html) · Apple Multiple Scan 15 Display, 7.5.1 a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Agosto 1995 | [Power Macintosh 5300/100 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5300) · [Scheda Apple](https://support.apple.com/en-us/112106). |
+| Agosto 1995 | [Power Macintosh 7200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7200_75.html) · Apple Multiple Scan 15 Display, 7.5.2 a 800 × 600, AppleDesign Keyboard M2980 USA. |
+| Agosto 1995 | [Power Macintosh 7500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7500_100.html) · Apple Multiple Scan 17 Display, 7.5.2 a 832 × 624, AppleDesign Keyboard M2980 USA. |
+| Agosto 1995 | [Power Macintosh 8500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_8500_120.html) · Apple Multiple Scan 17 Display, 7.5.2 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Gennaio 1996 | [Macintosh Performa 6300](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6300) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6300cd.html) · Apple Multiple Scan 15 Display, 7.5.1 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Aprile 1996 | [Power Macintosh 5400/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_120) · [Scheda Apple](https://support.apple.com/en-us/112104). |
+| Aprile 1996 | [Power Macintosh 7600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7600_120.html) · Apple Multiple Scan 17 Display, 7.5.3 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Agosto 1996 | [Macintosh Performa 5400/180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_180) · [Data Apple](https://support.apple.com/en-la/112357) e [finitura nera documentata dal Centre for Computing History](https://www.computinghistory.org.uk/det/3416/Apple-Macintosh-Performa-5400-180/). La targhetta Performa lo distingue dal Power Macintosh. |
 | Agosto 1996 | [Macintosh Performa 6400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6400_180.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Ottobre 1996 | [Power Macintosh 5400/180](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_180) · [Scheda Apple](https://support.apple.com/en-us/112103), versione platino. |
 | Ottobre 1996 | [Macintosh Performa 6360](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6360) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6360_160.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
+| Novembre 1996 | [Power Macintosh 4400](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_4400_160.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Febbraio 1997 | [Power Macintosh 5500/225](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_225) · [Scheda Apple](https://support.apple.com/en-us/112099), versione platino. |
+| Febbraio 1997 | [Power Macintosh 7300](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7300) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7300_200.html) · Apple Multiple Scan 17 Display, 7.5.5 a 832 × 624, AppleDesign Keyboard M2980 USA. |
+| Febbraio 1997 | [Power Macintosh 8600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8600) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_8600_200.html) · Apple Multiple Scan 17 Display, 7.5.5 a 832 × 624, AppleDesign Keyboard M2980 USA. |
+| Febbraio 1997 | [Power Macintosh 9600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_9600_200.html) · Apple Multiple Scan 17 Display, 7.5.5 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Marzo 1997 | [Power Macintosh 5500/275](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_275) · [Versione europea nera](https://everymac.com/systems/apple/powermac/specs/powermac_5500_275.html). |
+| Aprile 1997 | [Power Macintosh 6500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6500_275.html) · Apple Multiple Scan 15 Display, 7.5.5 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Giugno 1997 | [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh) · [Data e dimensioni Apple](https://support.apple.com/en-ca/112062). LCD spento, sportello verticale del CD-ROM, unità bassi Bose e tastiera USA con poggiapolsi e trackpad estraibile. |
+| Novembre 1997 | [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_dt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
+| Novembre 1997 | [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_mt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Aprile 1998 | [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO) · [Scheda Apple](https://support.apple.com/en-tm/112283). Il Molar Mac con [Zip opzionale a sinistra, floppy a destra e doppia presa per cuffie](https://www.wap.org/journal/molarmac/), CRT spento e AppleDesign Keyboard USA. Per entrambi i disegni la scala delle unità segue le misure Apple. Tinte, curvature, dimensioni delle tastiere, scritte e percorsi dei cavi sono stimati dalle foto. |
+| Gennaio 1999 | [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_350_bl.html) · Apple Studio Display 17″ CRT · Blueberry, 8.5.1 a 1024 × 768, Apple USB Keyboard M2452 USA. |
+| Agosto 1999 | [Power Mac G4 Graphite](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Graphite) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_350.html) · Apple Studio Display 17″ CRT · Graphite, 8.6 a 1024 × 768, Apple USB Keyboard M2452 USA. |
+| Luglio 2000 | [Power Mac G4 Cube](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Cube) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_450_cube.html) · Apple Studio Display 15″ ADC, 9.0.4 a 1024 × 768, Apple Pro Keyboard M7803 USA. |
+| Luglio 2001 | [Power Mac G4 Quicksilver](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Quicksilver) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_733_qs.html) · Apple Cinema Display 22″ ADC, 9.2 a 1600 × 1024, Apple Pro Keyboard M7803 USA. |
+| Agosto 2002 | [Power Mac G4 Mirrored Drive Doors](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Mirrored_Drive_Doors) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_1.0_dp_mdd.html) · Apple Cinema Display 22″ ADC, 10.2 a 1600 × 1024, Apple Pro Keyboard M7803 USA. |
+| Giugno 2003 | [Power Mac G5](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G5) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g5/faq/differences-between-original-powermac-g5-models.html) · Apple Cinema Display 20″ ADC, 10.2.7 a 1680 × 1050, Apple Keyboard A1048 USA. |
 
 Per l’[Atari 400](https://zurillion.github.io/RetroAssets/#Atari_400) si usa novembre 1979, quando Sears iniziò le vendite di prova in California. [Atari History](https://www.atari-history.com/computers/atari-400-800/) distingue queste vendite dalle prime spedizioni di ottobre. Le proporzioni seguono le misure del [manuale di assistenza Atari](https://jsobola.atari8.info/DEREATARI/literatdere/400_800sm.pdf#page=17) di 13,5 × 11,5 pollici. Le foto di riferimento mostrano la [tastiera a membrana](https://zurillion.github.io/RetroAssets/#Atari_400/tastiera) da 57 tasti e quattro comandi laterali. Il disegno presenta lo sportello chiuso e la spia accesa.
 

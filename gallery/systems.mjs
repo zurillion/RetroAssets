@@ -1,6 +1,27 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  Power_Macintosh_G5: ["10.2.7", 1680, 1050, "finder", "Applications"],
+  Power_Macintosh_G4_Mirrored_Drive_Doors: ["10.2", 1600, 1024, "finder", "Pictures"],
+  Power_Macintosh_G4_Quicksilver: ["9.2", 1600, 1024, "paint", "Horizon"],
+  Power_Macintosh_G4_Cube: ["9.0.4", 1024, 768, "finder", "Home"],
+  Power_Macintosh_G4_Graphite: ["8.6", 1024, 768, "wave", "Studio"],
+  Power_Macintosh_G3_Blue_and_White: ["8.5.1", 1024, 768, "movie", "QuickTime"],
+  Power_Macintosh_G3_Minitower: ["8.0", 832, 624, "paint", "Mountains"],
+  Power_Macintosh_G3_Desktop: ["8.0", 832, 624, "finder", "Applications"],
+  Power_Macintosh_6500: ["7.5.5", 800, 600, "movie", "Cinema"],
+  Power_Macintosh_4400: ["7.5.3", 800, 600, "calc", "Accounts"],
+  Power_Macintosh_9600: ["7.5.5", 832, 624, "chart", "Publishing"],
+  Power_Macintosh_8600: ["7.5.5", 832, 624, "wave", "Mixdown"],
+  Power_Macintosh_9500: ["7.5.2", 832, 624, "paint", "Postcard"],
+  Power_Macintosh_8500: ["7.5.2", 832, 624, "movie", "Edit Suite"],
+  Power_Macintosh_7300: ["7.5.5", 832, 624, "spread", "Budget"],
+  Power_Macintosh_7600: ["7.5.3", 832, 624, "wave", "Concert"],
+  Power_Macintosh_7500: ["7.5.2", 832, 624, "movie", "Preview"],
+  Power_Macintosh_7200: ["7.5.2", 800, 600, "chart", "Market"],
+  Power_Macintosh_8100: ["7.1.2", 640, 480, "movie", "Studio"],
+  Power_Macintosh_7100: ["7.1.2", 640, 480, "wave", "Voice Memo"],
+  Power_Macintosh_6100: ["7.1.2", 640, 480, "finder", "PowerPC"],
   Macintosh_Performa_6400: ["7.5.3", 800, 600, "wave", "Garage Band"],
   Macintosh_Performa_6360: ["7.5.3", 800, 600, "notes", "Homework"],
   Macintosh_Performa_6300: ["7.5.1", 800, 600, "movie", "Family"],
@@ -68,7 +89,7 @@ export const systems = {
 export function profile(id) {
   const [version,w,h,scene,document] = systems[id];
   const mono = h === 342 || h === 870;
-  const system = (parseFloat(version) >= 7.6 ? 'Mac OS ' : 'System ') + version;
+  const system = (version.startsWith('10.') ? 'Mac OS X ' : parseFloat(version) >= 7.6 ? 'Mac OS ' : 'System ') + version;
   const label = system + ' · ' + w + ' × ' + h + (mono ? ' · B/N' : ' · Colore');
   return {id,version,system,w,h,scene,document,mono,label};
 }
