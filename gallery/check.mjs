@@ -159,7 +159,7 @@ for (const card of list) {
       'BBC_Export_US',
       'BBC_Export_DE',
       'Acorn_Elk_Plus3',
-      'Olivetti_Prodest_PC_128S',
+      'Olivetti_Prodest_PC_128', 'Olivetti_Prodest_PC_128S',
       'BBC_Master_512',
       'BBC_Master_ET',
       'BBC_Master_Turbo',

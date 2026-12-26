@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 156 computer con tastiera separata e 164 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 156 computer con tastiera separata e 165 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -230,6 +230,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Acorn BBC Master ET](https://zurillion.github.io/RetroAssets/#BBC_Master_ET/tastiera) | 1020 | 1160 | 87,9% |
 | [Acorn BBC Master 512](https://zurillion.github.io/RetroAssets/#BBC_Master_512/tastiera) | 1020 | 1160 | 87,9% |
 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact/tastiera) | 1020 | 1100 | 92,7% |
+| [Olivetti Prodest PC 128](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC_128/tastiera) | 1020 | 1140 | 89,5% |
 | [Olivetti Prodest PC 128 S](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC_128S/tastiera) | 1020 | 1100 | 92,7% |
 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV/tastiera) | 1020 | 1160 | 87,9% |
 | [Acorn Electron + Plus 1](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus1/tastiera) | 831 | 990 | 83,9% |

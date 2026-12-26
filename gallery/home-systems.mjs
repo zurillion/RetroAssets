@@ -26,6 +26,7 @@ pair('AppleIIc','Apple Monitor IIc',{compact:'Apple_IIc'});
 pair('AppleColorIIc','AppleColor Composite Monitor IIc',{color:'Apple_IIc_Plus'});
 pair('CTM640','Amstrad CTM 640',{cpc:'Amstrad_CPC_464'});
 pair('Domesday','BBC Colour Monitor',{domesday:'BBC_Master_AIV'});
+pair('Soundcolor','TV a colori Soundcolor',{pc128:'Olivetti_Prodest_PC_128'});
 pair('Prodest12','Olivetti Prodest 12″ monocromatico',{prodest:'Olivetti_Prodest_PC_128S'});
 pair('Cub','Microvitec Cub',{dosplus:'BBC_Master_512',usbasic:'BBC_Export_US',bbc:'BBC_Export_DE BBC_Master_Compact BBC_Master_ET BBC_Master_Turbo BBC_Master_128 BBC_Bplus_128 BBC_Bplus_64 BBC_Model_A BBC_Micro',electron:'Acorn_Elk_Plus3 Acorn_Elk_Plus1 Acorn_Electron'});
 pair('CM8500','Philips CM 8500',{msx:'Philips_VG-8020'});
