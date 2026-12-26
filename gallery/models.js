@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_LC_III', 'Apple', 'Macintosh LC III', '#b9daca', '', '', 'Mac LCIII LC3 LC 3 68030 25 MHz M0487 ADB pizza box', 'Apple Keyboard II M0487 · Layout USA'],
+  ['Macintosh_LC_II', 'Apple', 'Macintosh LC II', '#c4d5e6', '', '', 'Mac LCII LC2 LC 2 68030 16 MHz M0487 ADB pizza box', 'Apple Keyboard II M0487 · Layout USA'],
+  ['Macintosh_LC_originale', 'Apple', 'Macintosh LC', '#dfcba9', '', '', 'Mac LC originale LC1 68020 16 MHz M0487 ADB pizza box doppio floppy', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_IIvx', 'Apple', 'Macintosh IIvx', '#b9daca', '', '', 'Mac IIvx Mac 2vx 68030 32 MHz M0487 ADB CD-ROM', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_IIvi', 'Apple', 'Macintosh IIvi', '#c4d5e6', '', '', 'Mac IIvi Mac 2vi 68030 16 MHz M0487 ADB', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_IIsi', 'Apple', 'Macintosh IIsi', '#bfcfda', '', '', 'Mac IIsi Mac 2si 68030 M0487 ADB', 'Apple Keyboard II M0487 · Layout USA'],
@@ -330,6 +333,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_LC_originale: '1990-10',
+  Macintosh_LC_II: '1992-03',
+  Macintosh_LC_III: '1993-02',
   Macintosh_IIvi: '1992-10',
   Macintosh_IIvx: '1992-10',
   Macintosh_II: '1987-03',

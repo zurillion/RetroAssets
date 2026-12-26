@@ -4,13 +4,13 @@
 
 ## Ripartire in una nuova chat
 
-> Continuiamo RetroAssets in italiano. Apri il checkout in `/Users/giovanni/Documents/GitHub/RetroAssets` oppure il repository `zurillion/RetroAssets` su GitHub. Leggi `AGENTS.md` e `HANDOFF.md`, poi verifica lo stato corrente. La serie Macintosh II è completa fino a IIvi e IIvx. Prosegui con la serie Macintosh LC. La serie all-in-one è in pausa prima degli iMac G3.
+> Continuiamo RetroAssets in italiano. Apri il checkout in `/Users/giovanni/Documents/GitHub/RetroAssets` oppure il repository `zurillion/RetroAssets` su GitHub. Leggi `AGENTS.md` e `HANDOFF.md`, poi verifica lo stato corrente. La serie Macintosh II è completa fino a IIvi e IIvx. I Macintosh LC modulari sono in catalogo fino al modello LC III. La serie all-in-one è in pausa prima degli iMac G3.
 
 ### Stato alla chiusura della chat
 
-- **Ultimo aggiornamento del catalogo** · [Macintosh IIvi](https://zurillion.github.io/RetroAssets/#Macintosh_IIvi) con vano chiuso e [Macintosh IIvx](https://zurillion.github.io/RetroAssets/#Macintosh_IIvx) con CD-ROM interno. La serie II comprende otto schede autonome. Il frontale è già in scala sotto la tastiera, quindi non aggiungerlo in `separateFronts`. Tastiera USA M0116 per II, IIx, IIcx, IIci e IIfx, M0487 per IIsi, IIvi e IIvx.
-- **Controllo eseguito** · 94 schede raggruppate, 149 disegni completi, 586 dettagli, 149 PNG e 149 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
-- **Prossima attività** · Ripartire dai Macintosh LC modulari, cominciando dal primo LC. Gli LC all-in-one della serie 500 sono già presenti.
+- **Ultimo aggiornamento del catalogo** · Macintosh LC con doppio floppy, LC II e LC III con un solo lettore. Tre schede autonome con tastiera USA M0487. Conserva l’ID `Macintosh_LC_originale` per evitare che la scheda raccolga anche i dettagli degli LC serie 500. Come per i Macintosh II, il frontale è già in scala sotto la tastiera, quindi non aggiungerlo in `separateFronts`.
+- **Controllo eseguito** · 97 schede raggruppate, 152 disegni completi, 604 dettagli, 152 PNG e 152 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
+- **Prossima attività** · Continuare con i Macintosh LC modulari, a partire da LC III+ e LC 475. Gli LC all-in-one della serie 500 sono già presenti.
 - **Segnalibro all-in-one** · Quando si tornerà agli all-in-one, iniziare dagli **iMac G3**, ancora da disegnare. Il Power Macintosh G3 All-in-One è già in catalogo.
 - **Altri filoni** · Ultimi Commodore trattati SX-64 e famiglia Educator 64 / PET 64 / 4064. L’utente ha escluso i cloni dalla ricerca su Sinclair.
 - **Ambiente** · Il checkout completo su questo Mac è nella cartella GitHub indicata sopra. La cartella della conversazione contiene prove e generatori temporanei. Non dipendere dalla loro presenza. Lascia fuori dal commit i file `.DS_Store` e le modifiche estranee.
