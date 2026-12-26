@@ -17,7 +17,7 @@
   },
   "Color_14": {
     "name": "Apple Macintosh Color Display 14″",
-    "models": ["Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630"]
+    "models": ["Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630", "Macintosh_Performa_400", "Macintosh_Performa_450", "Macintosh_Performa_460", "Macintosh_Performa_475", "Macintosh_Performa_600"]
   },
   "Color_16": {
     "name": "Apple Macintosh 16″ Color Display",
@@ -26,5 +26,9 @@
   "AudioVision_14": {
     "name": "Apple AudioVision 14 Display",
     "models": ["Macintosh_Quadra_660AV", "Macintosh_Quadra_840AV", "Macintosh_Centris_660AV"]
+  },
+  "Scan15": {
+    "name": "Apple Multiple Scan 15 Display",
+    "models": ["Macintosh_Performa_630", "Macintosh_Performa_6200", "Macintosh_Performa_6300", "Macintosh_Performa_6360", "Macintosh_Performa_6400"]
   }
 }

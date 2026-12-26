@@ -1,6 +1,16 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  Macintosh_Performa_6400: ["7.5.3", 800, 600, "wave", "Garage Band"],
+  Macintosh_Performa_6360: ["7.5.3", 800, 600, "notes", "Homework"],
+  Macintosh_Performa_6300: ["7.5.1", 800, 600, "movie", "Family"],
+  Macintosh_Performa_6200: ["7.5.1", 640, 480, "paint", "Sunrise"],
+  Macintosh_Performa_630: ["7.1.2P", 640, 480, "movie", "Vacation"],
+  Macintosh_Performa_600: ["7.0.1P", 640, 480, "finder", "CD-ROM"],
+  Macintosh_Performa_475: ["7.1P", 640, 480, "chart", "Savings"],
+  Macintosh_Performa_460: ["7.1P", 640, 480, "paint", "Garden"],
+  Macintosh_Performa_450: ["7.1P", 640, 480, "calc", "Budget"],
+  Macintosh_Performa_400: ["7.0.1P", 640, 480, "write", "Letter"],
   Macintosh_Quadra_630: ["7.1.2P", 640, 480, "paint", "Orchard"],
   Macintosh_Centris_660AV: ["7.1", 640, 480, "movie", "Movie Capture"],
   Macintosh_Centris_650: ["7.1", 832, 624, "chart", "Sales"],

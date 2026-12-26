@@ -55,7 +55,7 @@ export function compose(id) {
   const view = monitorViews[id];
   if (home[id]) return homeStation(id,view);
   if (stations[id]) return workstation(id,view);
-  const tower = /^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
+  const tower = /^Macintosh_Performa_6400$|^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
   const monitor = component('gallery/monitors/' + view.display + '.svg','monitor');
   const unit = component('SVG/More/' + id + (tower ? '_unita.svg' : '_frontale.svg'),'computer');
   const keyboard = component('SVG/More/' + id + '_tastiera.svg','tastiera');

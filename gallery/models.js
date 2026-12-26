@@ -1,5 +1,15 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Macintosh_Performa_6400", "Apple", "Macintosh Performa 6400", "#c8cede", "", "", "Performa 6400 Mac Apple M2980 Garage Band", "AppleDesign Keyboard M2980 USA"],
+  ["Macintosh_Performa_6360", "Apple", "Macintosh Performa 6360", "#e6cebc", "", "", "Performa 6360 Mac Apple M2980 Homework", "AppleDesign Keyboard M2980 USA"],
+  ["Macintosh_Performa_6300", "Apple", "Macintosh Performa 6300", "#b3d4cf", "", "", "Performa 6300 Mac Apple M2980 Family", "AppleDesign Keyboard M2980 USA"],
+  ["Macintosh_Performa_6200", "Apple", "Macintosh Performa 6200", "#c5d4de", "", "", "Performa 6200 Mac Apple M2980 Sunrise", "AppleDesign Keyboard M2980 USA"],
+  ["Macintosh_Performa_630", "Apple", "Macintosh Performa 630", "#d9d4c7", "", "", "Performa 630 Mac Apple M2980 Vacation", "AppleDesign Keyboard M2980 USA"],
+  ["Macintosh_Performa_600", "Apple", "Macintosh Performa 600", "#c8cede", "", "", "Performa 600 Mac Apple M0487 CD-ROM", "Apple Keyboard II M0487 USA"],
+  ["Macintosh_Performa_475", "Apple", "Macintosh Performa 475", "#e6cebc", "", "", "Performa 475 Mac Apple M0487 Savings", "Apple Keyboard II M0487 USA"],
+  ["Macintosh_Performa_460", "Apple", "Macintosh Performa 460", "#b3d4cf", "", "", "Performa 460 Mac Apple M0487 Garden", "Apple Keyboard II M0487 USA"],
+  ["Macintosh_Performa_450", "Apple", "Macintosh Performa 450", "#c5d4de", "", "", "Performa 450 Mac Apple M0487 Budget", "Apple Keyboard II M0487 USA"],
+  ["Macintosh_Performa_400", "Apple", "Macintosh Performa 400", "#d9d4c7", "", "", "Performa 400 Mac Apple M0487 Letter", "Apple Keyboard II M0487 USA"],
   ["Macintosh_Quadra_630", "Apple", "Macintosh Quadra 630", "#d9d4c7", "", "", "Quadra 630 Mac Apple M2980 Orchard", "AppleDesign Keyboard M2980 USA"],
   ["Macintosh_Centris_660AV", "Apple", "Macintosh Centris 660AV", "#b3d4cf", "", "", "Centris 660AV Mac Apple M3501 Movie Capture", "Apple Extended Keyboard II M3501 USA"],
   ["Macintosh_Centris_650", "Apple", "Macintosh Centris 650", "#c5d4de", "", "", "Centris 650 Mac Apple M3501 Sales", "Apple Extended Keyboard II M3501 USA"],
@@ -347,6 +357,16 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_Performa_6400: '1996-08',
+  Macintosh_Performa_6360: '1996-10',
+  Macintosh_Performa_6300: '1996-01',
+  Macintosh_Performa_6200: '1995-07',
+  Macintosh_Performa_630: '1994-07',
+  Macintosh_Performa_600: '1992-09',
+  Macintosh_Performa_475: '1993-10',
+  Macintosh_Performa_460: '1993-10',
+  Macintosh_Performa_450: '1993-04',
+  Macintosh_Performa_400: '1992-09',
   Macintosh_Quadra_630: '1994-07',
   Macintosh_Centris_660AV: '1993-07',
   Macintosh_Centris_650: '1993-02',

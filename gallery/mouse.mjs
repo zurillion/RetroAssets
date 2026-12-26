@@ -26,6 +26,7 @@ const colors = {
 
 function type(id) {
   if (systems[id]) {
+    if (/^Macintosh_Performa_(400|600)$/.test(id)) return 'adb';
     if (id.startsWith('Twentieth')) return;
     if (/_(128K|512Ke|Plus_Beige)$/.test(id)) return 'beige';
     if (id.endsWith('Plus_Platino')) return 'platinum';
@@ -157,7 +158,7 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
   // Il cavo passa dietro l’unità. Le Keyboard II hanno un alloggiamento ADB arretrato.
   let target=right-35*s, ty=my-39*s;
   if (mac) {
-    if (/_LC_|_Classic|_II(vx|vi|si)|_TV/.test(id)) {
+    if (/_Performa_(4[0-9][0-9]|600)$|_LC_|_Classic|_II(vx|vi|si)|_TV/.test(id)) {
       target=right-56*s;
       ty=bottom-137*s;
     } else if (/Quadra|Centris/.test(id)) {

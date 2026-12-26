@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 75 computer con tastiera separata e 90 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 85 computer con tastiera separata e 90 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -40,6 +40,16 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Macintosh Centris 650](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_650/tastiera) | 950 | 660 | 143,9% |
 | [Macintosh Centris 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_660AV/tastiera) | 950 | 828 | 114,7% |
 | [Macintosh Quadra 630](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_630/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_400/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 450](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_450/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 460](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_460/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 475](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_475/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 600](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_600/tastiera) | 810 | 660 | 122,7% |
+| [Macintosh Performa 630](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6200/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6300](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6300/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6360](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6360/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400/tastiera) | 950 | 400 | 237,5% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |

@@ -12,7 +12,7 @@ const details = readdirSync(new URL('SVG/More/',root)).sort();
 const tubes = {
   AppleColor_13:[253,192,476], RGB_12:[243,181.5,448], Color_14:[258,195.5,484],
   Color_16:[323,247,610], Two_Page:[418,312.5,780], Portrait:[220,281,390],
-  AudioVision_14:[257,194.5,482]
+  Scan15:[360,266.5,524], AudioVision_14:[257,194.5,482]
 };
 function aperture(id) {
   if (monitorViews[id]) return tubes[monitorViews[id].display];
@@ -42,9 +42,9 @@ const lenses = ['#41493a','#50573b','#60694c','#41483a','#282d23','#35392c','#33
   '#b5cb51','#515743','#272b23','#5d6052','#424d3c'];
 function illuminate(rect,id) {
   const fill = rect.match(/ fill="([^"]+)"/)?.[1];
-  const slot = /^(Macintosh_(IIvi|IIvx|Centris_650|Quadra_650))$/.test(id)
+  const slot = /^(Macintosh_(IIvi|IIvx|Performa_600|Centris_650|Quadra_650))$/.test(id)
     ? 'x="569" y="271" width="6" height="12"' : 'x="31" y="119" width="5" height="5"';
-  const powerSlot = /IIvi|IIvx|Centris_|Quadra_(650|610|660AV)/.test(id) && rect.includes(slot);
+  const powerSlot = /IIvi|IIvx|Performa_600|Centris_|Quadra_(650|610|660AV)/.test(id) && rect.includes(slot);
   if (!powerSlot && !lenses.includes(fill) && !(fill==='#272b24' && id!=='Macintosh_TV')) return rect;
   const amber = fill==='#272b23';
   const glow = amber ? '#ffa822' : '#89ff35';
