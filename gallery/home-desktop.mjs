@@ -4,6 +4,7 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  prodest:['Prodest · scena pubblicitaria ricostruita',40,32,'#214570','#93bbd7','#93bbd7',8,8],
   usbasic:['BBC BASIC III · MODE 1 USA',40,25,white,black,black,8,8],
   dosplus:['DOS Plus · testo',80,25,white,black,black,8,10],
   domesday:['BBC Domesday · grafica su videodisco',320,256,white,black,black,1,1],
@@ -64,7 +65,7 @@ export function raster(id,internal) {
   const is=(...keys)=>keys.includes(key);
   const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
-    is('cpc','vic')?key:is('electron')?'acorn':'narrow';
+    is('cpc','vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
   function rect(x,y,a,b,color) {
@@ -120,6 +121,46 @@ export function raster(id,internal) {
     }
     case 'usbasic':
       lines(0,0,'>COLOR 2');line(0,1,'>PRINT "ACORN"','#ffff00');line(0,2,'ACORN','#ffff00');line(0,3,'>','#ffff00');rect(8,31,8,1,'#ffff00');break;
+    case 'prodest': {
+      // Ricostruzione della pubblicità italiana. Il testo minuto è indicativo.
+      const ink=fg,mid='#608ab2',light='#b1d6e5';
+      const text=(s,x,y,color=ink)=>{art+=type.text(s,x,y,1,color)};
+      const box=(x,y,w,h,fill=bg)=>{
+        rect(x,y,w,h,ink);rect(x+1,y+1,w-2,h-2,fill);
+      };
+      const window=(x,y,w,h,title)=>{
+        rect(x+3,y+3,w,h,mid);box(x,y,w,h);
+        box(x,y,w,13,light);rect(x+3,y+3,7,7,ink);
+        text(title,x+14,y+3);
+      };
+      rect(0,0,w,14,ink);
+      ['Disco','Archivio','Testo','Extra','Fine'].forEach((s,i)=>text(s,[5,58,136,195,280][i],3,light));
+      box(191,0,49,14,light);text('Extra',195,3);
+      box(191,13,106,44,light);
+      text('Calendario',196,17);text('Calcolatrice',196,31);
+      rect(192,42,104,13,ink);text('Orologio',196,45,light);
+      window(51,99,102,124,'Calc');
+      box(59,118,86,17,light);text('0',132,123);
+      ['789/','456*','123-','0.=+'].forEach((s,j)=>[...s].forEach((v,i)=>{
+        box(59+i*22,140+j*19,20,17,light);text(v,65+i*22,145+j*19);
+      }));
+      window(103,79,143,136,'Agenda');
+      for(let j=0;j<7;j++)rect(110,102+15*j,126,1,mid);
+      window(131,91,126,116,'Orologio');
+      rect(138,109,112,72,ink);
+      // Reticolo 320 × 256 compensato per il tubo 4:3.
+      for(let i=0;i<360;i++){
+        const a=i*Math.PI/180;
+        for(let r=31;r<33;r++)rect(194+Math.round(.96*r*Math.sin(a)),145-Math.round(r*Math.cos(a)),1,1,light);
+        if(i%30===0)rect(193+Math.round(26*Math.sin(a)),144-Math.round(27*Math.cos(a)),2,2,light);
+      }
+      for(let i=0;i<=22;i++){
+        rect(194+i,145-i,2,1,light);
+        if(i<15)rect(194-i,145+Math.round(i*.75),2,2,light);
+      }
+      text('08:07',173,189);
+      break;
+    }
     case 'atom':
       lines(0,0,'ACORN ATOM','','>');block(1,2);break;
     case 'bbc':case 'electron':{

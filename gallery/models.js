@@ -24,7 +24,7 @@ const models = [
   ["Acorn_Elk_Plus3", "Acorn", "Electron + Plus 3", "#e4b7a9", "", "", "Electron + Plus 3 Lettore da 3½″ sul fianco e ADFS. electron BBC BASIC", "Regno Unito"],
   ["Acorn_Elk_Plus1", "Acorn", "Electron + Plus 1", "#e4b7a9", "", "", "Electron + Plus 1 Espansione posteriore con due vani cartuccia. electron BBC BASIC", "Regno Unito"],
   ["BBC_Master_AIV", "Acorn", "BBC Master AIV · Domesday", "#e4b7a9", "", "", "BBC Master AIV · Domesday Postazione Domesday, Philips VP415 e trackerball. domesday BBC BASIC", "Regno Unito"],
-  ["Olivetti_Prodest_PC_128S", "Olivetti", "Prodest PC 128 S", "#e4b7a9", "", "", "Prodest PC 128 S Variante italiana del Master Compact. bbc BBC BASIC", "Italia"],
+  ["Olivetti_Prodest_PC_128S", "Olivetti", "Prodest PC 128 S", "#e4b7a9", "", "", "Prodest PC 128 S Variante italiana del Master Compact. Monitor Olivetti Prodest monocromatico 12″. Piramide. bbc BBC BASIC", "Italia"],
   ["BBC_Master_Compact", "Acorn", "BBC Master Compact", "#e4b7a9", "", "", "BBC Master Compact Unità disco da 3½″ separata. bbc BBC BASIC", "Regno Unito"],
   ["BBC_Master_512", "Acorn", "BBC Master 512", "#e4b7a9", "", "", "BBC Master 512 Intel 80186, sessione DOS Plus. dosplus BBC BASIC", "Regno Unito"],
   ["BBC_Master_ET", "Acorn", "BBC Master ET", "#e4b7a9", "", "", "BBC Master ET Terminale di rete Econet. bbc BBC BASIC", "Regno Unito"],

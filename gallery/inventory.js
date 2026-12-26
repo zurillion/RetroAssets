@@ -3536,6 +3536,12 @@ const monitorViews = {
     "path": "SVG/Monitor/BBC_Master_AIV_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/BBC_Master_AIV_monitor.webp"
   },
+  "Olivetti_Prodest_PC_128S": {
+    "display": "Prodest12",
+    "name": "Olivetti Prodest 12″ monocromatico",
+    "path": "SVG/Monitor/Olivetti_Prodest_PC_128S_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Olivetti_Prodest_PC_128S_monitor.webp"
+  },
   "BBC_Master_512": {
     "display": "Cub",
     "name": "Microvitec Cub",
@@ -3553,12 +3559,6 @@ const monitorViews = {
     "name": "Microvitec Cub",
     "path": "SVG/Monitor/BBC_Export_DE_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/BBC_Export_DE_monitor.webp"
-  },
-  "Olivetti_Prodest_PC_128S": {
-    "display": "Cub",
-    "name": "Microvitec Cub",
-    "path": "SVG/Monitor/Olivetti_Prodest_PC_128S_monitor.svg",
-    "thumb": "gallery/thumbs/Monitor/Olivetti_Prodest_PC_128S_monitor.webp"
   },
   "BBC_Master_Compact": {
     "display": "Cub",
@@ -6867,6 +6867,18 @@ const powerViews = {
   "SVG/More/BBC_Master_AIV_unita.svg": {
     "path": "SVG/Accesi/BBC_Master_AIV_unita_acceso.svg"
   },
+  "SVG/Olivetti_Prodest_PC_128S.svg": {
+    "path": "SVG/Accesi/Olivetti_Prodest_PC_128S_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Olivetti_Prodest_PC_128S_acceso.webp"
+  },
+  "SVG/Monitor/Olivetti_Prodest_PC_128S_monitor.svg": {
+    "path": "SVG/Accesi/Olivetti_Prodest_PC_128S_monitor_acceso.svg",
+    "label": "Prodest · scena pubblicitaria ricostruita · 320 × 256",
+    "thumb": "gallery/thumbs/Accesi/Olivetti_Prodest_PC_128S_monitor_acceso.webp"
+  },
+  "SVG/More/Olivetti_Prodest_PC_128S_spie.svg": {
+    "path": "SVG/Accesi/Olivetti_Prodest_PC_128S_spie_acceso.svg"
+  },
   "SVG/BBC_Master_512.svg": {
     "path": "SVG/Accesi/BBC_Master_512_acceso.svg",
     "thumb": "gallery/thumbs/Accesi/BBC_Master_512_acceso.webp"
@@ -6902,18 +6914,6 @@ const powerViews = {
   },
   "SVG/More/BBC_Export_DE_spie.svg": {
     "path": "SVG/Accesi/BBC_Export_DE_spie_acceso.svg"
-  },
-  "SVG/Olivetti_Prodest_PC_128S.svg": {
-    "path": "SVG/Accesi/Olivetti_Prodest_PC_128S_acceso.svg",
-    "thumb": "gallery/thumbs/Accesi/Olivetti_Prodest_PC_128S_acceso.webp"
-  },
-  "SVG/Monitor/Olivetti_Prodest_PC_128S_monitor.svg": {
-    "path": "SVG/Accesi/Olivetti_Prodest_PC_128S_monitor_acceso.svg",
-    "label": "BBC BASIC · MODE 7 · 40 × 25 caratteri",
-    "thumb": "gallery/thumbs/Accesi/Olivetti_Prodest_PC_128S_monitor_acceso.webp"
-  },
-  "SVG/More/Olivetti_Prodest_PC_128S_spie.svg": {
-    "path": "SVG/Accesi/Olivetti_Prodest_PC_128S_spie_acceso.svg"
   },
   "SVG/BBC_Master_Compact.svg": {
     "path": "SVG/Accesi/BBC_Master_Compact_acceso.svg",
@@ -7779,7 +7779,7 @@ const assetVersions = {
   "SVG/Macintosh_SE_HD.svg": "24cb607da96f",
   "SVG/Macintosh_TV.svg": "150f6369708f",
   "SVG/Macintosh_XL.svg": "c183654b5d0a",
-  "SVG/Olivetti_Prodest_PC_128S.svg": "fb07fee1be3f",
+  "SVG/Olivetti_Prodest_PC_128S.svg": "af4a58d6bb29",
   "SVG/Oric-1.svg": "e463ed30d7ae",
   "SVG/Oric_Atmos.svg": "6c7c1d72f0ce",
   "SVG/Philips_VG-8020.svg": "53292c987720",
@@ -8913,8 +8913,8 @@ const assetVersions = {
   "SVG/More/Macintosh_XL_tastiera.svg": "4573090dde04",
   "SVG/More/Macintosh_XL_tastierino.svg": "a3407c1b6bac",
   "SVG/More/Macintosh_XL_unita.svg": "87f46a831dbb",
-  "SVG/More/Olivetti_Prodest_PC_128S_frontale.svg": "9769cc5f3c0d",
-  "SVG/More/Olivetti_Prodest_PC_128S_logo.svg": "f7790aecfc99",
+  "SVG/More/Olivetti_Prodest_PC_128S_frontale.svg": "47bd45ce7276",
+  "SVG/More/Olivetti_Prodest_PC_128S_logo.svg": "2183068f885c",
   "SVG/More/Olivetti_Prodest_PC_128S_spie.svg": "390a406742b5",
   "SVG/More/Olivetti_Prodest_PC_128S_tastiera.svg": "559db4fb7f1b",
   "SVG/More/Olivetti_Prodest_PC_128S_tastierino.svg": "17787961391d",
@@ -10129,14 +10129,14 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Amstrad_CPC_464_monitor.webp": "52b23ecb9a55",
   "SVG/Monitor/BBC_Master_AIV_monitor.svg": "85f24fe4ac78",
   "gallery/thumbs/Monitor/BBC_Master_AIV_monitor.webp": "03bb21fc4193",
+  "SVG/Monitor/Olivetti_Prodest_PC_128S_monitor.svg": "054f617b92ca",
+  "gallery/thumbs/Monitor/Olivetti_Prodest_PC_128S_monitor.webp": "673c2deb5a91",
   "SVG/Monitor/BBC_Master_512_monitor.svg": "56b4b8db41cd",
   "gallery/thumbs/Monitor/BBC_Master_512_monitor.webp": "78b2aae96878",
   "SVG/Monitor/BBC_Export_US_monitor.svg": "454bcd237de6",
   "gallery/thumbs/Monitor/BBC_Export_US_monitor.webp": "f4fdfc77c0ca",
   "SVG/Monitor/BBC_Export_DE_monitor.svg": "b4bf25b2bde2",
   "gallery/thumbs/Monitor/BBC_Export_DE_monitor.webp": "567aa6d9dc40",
-  "SVG/Monitor/Olivetti_Prodest_PC_128S_monitor.svg": "83fb962ccc00",
-  "gallery/thumbs/Monitor/Olivetti_Prodest_PC_128S_monitor.webp": "ca47189d2492",
   "SVG/Monitor/BBC_Master_Compact_monitor.svg": "2dd598ea7487",
   "gallery/thumbs/Monitor/BBC_Master_Compact_monitor.webp": "04240f44b222",
   "SVG/Monitor/BBC_Master_ET_monitor.svg": "4980df189f6e",
@@ -11349,6 +11349,11 @@ const assetVersions = {
   "SVG/Accesi/BBC_Master_AIV_laserdisc_acceso.svg": "0b52b6600319",
   "SVG/Accesi/BBC_Master_AIV_spie_acceso.svg": "6d2de9905264",
   "SVG/Accesi/BBC_Master_AIV_unita_acceso.svg": "8f03a63bbe87",
+  "SVG/Accesi/Olivetti_Prodest_PC_128S_acceso.svg": "5194c1215c5e",
+  "gallery/thumbs/Accesi/Olivetti_Prodest_PC_128S_acceso.webp": "8b9403f49ebb",
+  "SVG/Accesi/Olivetti_Prodest_PC_128S_monitor_acceso.svg": "6aa25a62daec",
+  "gallery/thumbs/Accesi/Olivetti_Prodest_PC_128S_monitor_acceso.webp": "61245454377c",
+  "SVG/Accesi/Olivetti_Prodest_PC_128S_spie_acceso.svg": "60e3a105fd06",
   "SVG/Accesi/BBC_Master_512_acceso.svg": "c4ac60106e00",
   "gallery/thumbs/Accesi/BBC_Master_512_acceso.webp": "9357eed0ce53",
   "SVG/Accesi/BBC_Master_512_monitor_acceso.svg": "b42cfed11b8c",
@@ -11364,11 +11369,6 @@ const assetVersions = {
   "SVG/Accesi/BBC_Export_DE_monitor_acceso.svg": "ae70f8254b68",
   "gallery/thumbs/Accesi/BBC_Export_DE_monitor_acceso.webp": "cf8e7d59b162",
   "SVG/Accesi/BBC_Export_DE_spie_acceso.svg": "78744ed2fe5a",
-  "SVG/Accesi/Olivetti_Prodest_PC_128S_acceso.svg": "146caf115842",
-  "gallery/thumbs/Accesi/Olivetti_Prodest_PC_128S_acceso.webp": "f9e840787576",
-  "SVG/Accesi/Olivetti_Prodest_PC_128S_monitor_acceso.svg": "992a7825e02b",
-  "gallery/thumbs/Accesi/Olivetti_Prodest_PC_128S_monitor_acceso.webp": "c24dc183361e",
-  "SVG/Accesi/Olivetti_Prodest_PC_128S_spie_acceso.svg": "60e3a105fd06",
   "SVG/Accesi/BBC_Master_Compact_acceso.svg": "0f8eccd39ee2",
   "gallery/thumbs/Accesi/BBC_Master_Compact_acceso.webp": "914e0e05115b",
   "SVG/Accesi/BBC_Master_Compact_monitor_acceso.svg": "83dc25845276",
@@ -11828,7 +11828,7 @@ const assetVersions = {
   "gallery/thumbs/Macintosh_SE_HD.webp": "5b8b6f7b44f3",
   "gallery/thumbs/Macintosh_TV.webp": "57d0b82d9aba",
   "gallery/thumbs/Macintosh_XL.webp": "bccab6d09767",
-  "gallery/thumbs/Olivetti_Prodest_PC_128S.webp": "f83a5ea2492f",
+  "gallery/thumbs/Olivetti_Prodest_PC_128S.webp": "5bae73b451af",
   "gallery/thumbs/Oric-1.webp": "0285d8020874",
   "gallery/thumbs/Oric_Atmos.webp": "7692f8b0739e",
   "gallery/thumbs/Philips_VG-8020.webp": "20b15a68fdf4",

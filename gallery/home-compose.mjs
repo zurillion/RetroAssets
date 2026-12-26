@@ -49,7 +49,7 @@ function acornStation(id,view) {
   const compact=/Compact|Olivetti/.test(id);
   const base='SVG/More/'+id+'_';
   const pc=device(aiv?base+'unita':'SVG/'+id,'pc',null,1);
-  const tv=device('gallery/monitors/'+view.display,'crt',706);
+  const tv=device('gallery/monitors/'+view.display,'crt',id==='Olivetti_Prodest_PC_128S'?900:706);
   const drive=(compact||aiv)&&device(base+'frontale','drive',null,1);
   const laser=aiv&&device(base+'laserdisc','laser',null,1);
   const y=tv.h+(drive?drive.h-9:0);
