@@ -8,9 +8,10 @@
 
 ### Stato alla chiusura della chat
 
-- **Ultimo aggiornamento del catalogo** · Macintosh LC III+ e LC 475 con frontale curvo e tastiera USA M0487. La targhetta del modello a 33 MHz riporta LC III senza il segno più. In galleria cerca LC III+ o LC III Plus. Conserva gli ID `Macintosh_LC_IIIPlus` e `Macintosh_LC_originale` per evitare sovrapposizioni fra i dettagli degli LC. Il frontale dei Macintosh modulari è già in scala sotto la tastiera, quindi non aggiungerlo in `separateFronts`.
-- **Controllo eseguito** · 99 schede raggruppate, 154 disegni completi, 616 dettagli, 154 PNG e 154 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
-- **Prossima attività** · Continuare con i Macintosh modulari. Gli LC all-in-one della serie 500 sono già presenti.
+- **Ultimo aggiornamento del catalogo** · [Macintosh Quadra 700](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_700) e [Quadra 900](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_900). Vista frontale della torre sopra la tastiera Apple Extended Keyboard II M3501 USA, vista dall’alto. Il dettaglio `unita` isola la torre. Sul 700 il floppy è verticale. Sul 900 il vano sotto il floppy è chiuso e il selettore è senza chiave inserita.
+- **Controllo eseguito** · 101 schede raggruppate, 156 disegni completi, 630 dettagli, 156 PNG e 156 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
+- **Prossima attività** · Continuare con i Macintosh modulari. Il prossimo Quadra in ordine cronologico è il 950.
+- **Serie LC** · La targhetta del modello a 33 MHz riporta LC III senza il segno più. In galleria cerca LC III+ o LC III Plus. Conserva gli ID `Macintosh_LC_IIIPlus` e `Macintosh_LC_originale` per evitare sovrapposizioni fra i dettagli degli LC. I frontali dei Macintosh modulari sono già inclusi nella vista completa, quindi non aggiungerli in `separateFronts`.
 - **Segnalibro all-in-one** · Quando si tornerà agli all-in-one, iniziare dagli **iMac G3**, ancora da disegnare. Il Power Macintosh G3 All-in-One è già in catalogo.
 - **Altri filoni** · Ultimi Commodore trattati SX-64 e famiglia Educator 64 / PET 64 / 4064. L’utente ha escluso i cloni dalla ricerca su Sinclair.
 - **Ambiente** · Il checkout completo su questo Mac è nella cartella GitHub indicata sopra. La cartella della conversazione contiene prove e generatori temporanei. Non dipendere dalla loro presenza. Lascia fuori dal commit i file `.DS_Store` e le modifiche estranee.
