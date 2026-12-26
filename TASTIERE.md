@@ -1,0 +1,127 @@
+# Tastiere e proporzioni
+
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 71 computer con tastiera separata e 91 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+
+## Misure di riferimento
+
+Le dimensioni sono in millimetri, nell’ordine larghezza × profondità. La percentuale confronta le larghezze. Per esempio, la tastiera della XEGS supera la console di 25 mm, quindi sporge di 12,5 mm per lato se centrata.
+
+| Computer | Tastiera | Larghezza chassis | Rapporto reale | Fonte |
+|---|---:|---:|---:|---|
+| Macintosh 128K | M0110 · 336 × 146 | 246 | 136,6% | [Macintosh, 1984](https://vintageapple.org/macmanuals/pdf/Macintosh_1984.pdf) |
+| Macintosh Plus | M0110A · 395 × 146 | 246 | 160,6% | [Guide to the Macintosh Family Hardware, appendice A](https://vintageapple.org/inside_o/pdf/Guide_to_Macintosh_Family_Hardware_2nd_Edition_1990.pdf#page=508) |
+| Macintosh Classic | M0487 · 405 × 151 | 246 | 164,6% | [Apple, TIL 6172](https://savagetaylor.com/TIL/TIL06172.pdf#page=2) |
+| Macintosh IIfx | M0116 · 418 × 142 | 474 | 88,2% | [Apple, TIL 5212](https://savagetaylor.com/TIL/TIL05212.pdf#page=3) |
+| Macintosh Quadra 650 | M3501 · 475 × 195 | 330,2 | 143,9% | [Apple, TIL 13697](https://savagetaylor.com/TIL/TIL13697.pdf#page=3) |
+| Amiga 1000 | circa 405 di larghezza | 451 | circa 89,8% | [Tastiera](https://collections.ingenium.ca/en/id/2002.0381.003/) e [computer](https://www.esocop.org/model.php?id=116) |
+| Atari XEGS | 350 × 162 | 325 | 107,7% | [Manuale Atari, specifiche](https://media.gamemedium.com/Atari-XEGS-Manual-Consall.pdf#page=27) |
+| Atari Mega STE | 500 × 175 | 495 | 101,0% | [Scheda Atari](https://atarimuseum.nl/wp-content/uploads/2017/10/mega_st_de.pdf#page=2) |
+
+La stessa periferica può accompagnare chassis diversi. Le misure usate per le tastiere ADB sono 418 × 142 per la [Standard M0116](https://www.dimensioncupertino.com/producto/index.php?id=apple-standard-keyboard-1987&lang=en), 405 × 151 per la [Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf), 475 × 195 per la [Extended Keyboard II M3501](https://savagetaylor.com/til/TIL05214.pdf#page=2) e 475 × 175 per la [AppleDesign M2980](https://savagetaylor.com/TIL/TIL15984.pdf#page=1). Per il TT030 il riferimento è la tastiera da 498 × 170 rilevata dall’[Atari Museum](https://atarimuseum.de/st_peri.htm). Le dimensioni rilevate su un esemplare possono differire dalle quote arrotondate dei produttori.
+
+## Varianti e legende
+
+- La [tastiera USA dell’Amiga 1000](https://bboah.claunia.com/a1000keyus_big.jpg) ha il tastierino a tre colonne. L’[Amiga 600](https://upload.wikimedia.org/wikipedia/commons/b/bc/Amiga_600_Top_View.jpg) conserva le frecce a destra pur senza tastierino.
+- Le funzioni aggiuntive dei [Timex 2068](https://timexsinclair.com/wp-content/uploads/2023/05/TS-2068-Keyword-Ref-V2.pdf#page=1) sono FREE su A, STICK su S, ON ERR su F, SOUND su G e RESET su P. Vedi anche [TC 2068](https://loadzx.com/timexcomputerworld/tc2068/) e [TS 1500](https://loadzx.com/timexcomputerworld/ts1500/).
+- Sul [TI-99/4A](https://upload.wikimedia.org/wikipedia/commons/f/f5/TI-99-4A_Tastaturfeld.jpg) è montata la striscia rimovibile delle funzioni. La versione dello Spectrum 128K con i colori del 48K resta una reinterpretazione.
+- Colori e forme dei caratteri sono ricostruzioni grafiche. Illuminazione, invecchiamento delle plastiche e differenze tra lotti limitano il confronto fotografico.
+
+## Rapporti nei disegni
+
+Le tabelle riportano unità SVG arrotondate e il loro rapporto, senza i margini della pagina. Il decimale serve a confrontare i disegni. Dove mancano quote fisiche abbinate, la proporzione resta una stima. Le viste di dettaglio vengono ingrandite indipendentemente dal visualizzatore, quindi la loro dimensione sullo schermo non indica la scala.
+
+### Tastiere separate
+
+Si confrontano le larghezze esterne della periferica e del corpo macchina frontale, senza mouse o monitor esterno. Per le torri conta la larghezza della facciata.
+
+| Modello e varianti | Tastiera | Chassis | Rapporto SVG |
+|---|---:|---:|---:|
+| [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
+| [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
+| [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |
+| [Amiga 3000 T](https://zurillion.github.io/RetroAssets/#Amiga_3000_T/tastiera) · [Amiga 4000 T](https://zurillion.github.io/RetroAssets/#Amiga_4000_T/tastiera) | 1000 | 404 | 247,5% |
+| [Amiga 4000](https://zurillion.github.io/RetroAssets/#Amiga_4000/tastiera) · [Amiga 4000 030](https://zurillion.github.io/RetroAssets/#Amiga_4000_030/tastiera) | 1018 | 825 | 123,4% |
+| [Atari ATW800](https://zurillion.github.io/RetroAssets/#Atari_ATW800/tastiera) | 2500 | 904 | 276,5% |
+| [Atari Mega STE](https://zurillion.github.io/RetroAssets/#Atari_Mega_STE/tastiera) | 2626 | 2600 | 101,0% |
+| [Atari Mega ST 1](https://zurillion.github.io/RetroAssets/#Atari_Mega_ST_1/tastiera) · [Atari Mega ST 2](https://zurillion.github.io/RetroAssets/#Atari_Mega_ST_2/tastiera) · [Atari Mega ST 4](https://zurillion.github.io/RetroAssets/#Atari_Mega_ST_4/tastiera) · [Atari Mega ST ST2](https://zurillion.github.io/RetroAssets/#Atari_Mega_ST_ST2/tastiera) · [Atari Mega ST ST4](https://zurillion.github.io/RetroAssets/#Atari_Mega_ST_ST4/tastiera) | 2500 | 1800 | 138,9% |
+| [Atari TT030](https://zurillion.github.io/RetroAssets/#Atari_TT030/tastiera) | 2616 | 2600 | 100,6% |
+| [Atari XEGS](https://zurillion.github.io/RetroAssets/#Atari_XEGS/tastiera) | 1680 | 1560 | 107,7% |
+| [Commodore 128 D](https://zurillion.github.io/RetroAssets/#Commodore_128_D/tastiera) · [Commodore 128 DCR](https://zurillion.github.io/RetroAssets/#Commodore_128_DCR/tastiera) | 2260 | 2180 | 103,7% |
+| [Commodore CDTV](https://zurillion.github.io/RetroAssets/#Commodore_CDTV/tastiera) | 995 | 898 | 110,8% |
+| [Commodore SX-64](https://zurillion.github.io/RetroAssets/#Commodore_SX-64/tastiera) | 1440 | 1500 | 96,0% |
+| [Macintosh 128K](https://zurillion.github.io/RetroAssets/#Macintosh_128K/tastiera) | 683 | 500 | 136,6% |
+| [Macintosh 512Ke](https://zurillion.github.io/RetroAssets/#Macintosh_512Ke/tastiera) · [Macintosh Plus Beige](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_Beige/tastiera) · [Macintosh Plus Platino](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_Platino/tastiera) | 803 | 500 | 160,6% |
+| [Macintosh Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Classic/tastiera) · [Macintosh ClassicII](https://zurillion.github.io/RetroAssets/#Macintosh_ClassicII/tastiera) | 810 | 493 | 164,3% |
+| [Macintosh Color Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Color_Classic/tastiera) · [Macintosh Color ClassicII](https://zurillion.github.io/RetroAssets/#Macintosh_Color_ClassicII/tastiera) | 810 | 503 | 161,0% |
+| [Macintosh II](https://zurillion.github.io/RetroAssets/#Macintosh_II/tastiera) · [Macintosh IIfx](https://zurillion.github.io/RetroAssets/#Macintosh_IIfx/tastiera) · [Macintosh IIx](https://zurillion.github.io/RetroAssets/#Macintosh_IIx/tastiera) | 836 | 950 | 88,0% |
+| [Macintosh IIci](https://zurillion.github.io/RetroAssets/#Macintosh_IIci/tastiera) · [Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx/tastiera) | 836 | 605 | 138,2% |
+| [Macintosh IIsi](https://zurillion.github.io/RetroAssets/#Macintosh_IIsi/tastiera) | 810 | 630 | 128,6% |
+| [Macintosh IIvi](https://zurillion.github.io/RetroAssets/#Macintosh_IIvi/tastiera) · [Macintosh IIvx](https://zurillion.github.io/RetroAssets/#Macintosh_IIvx/tastiera) | 810 | 660 | 122,7% |
+| [Macintosh LC 475](https://zurillion.github.io/RetroAssets/#Macintosh_LC_475/tastiera) · [Macintosh LC II](https://zurillion.github.io/RetroAssets/#Macintosh_LC_II/tastiera) · [Macintosh LC III](https://zurillion.github.io/RetroAssets/#Macintosh_LC_III/tastiera) · [Macintosh LC IIIPlus](https://zurillion.github.io/RetroAssets/#Macintosh_LC_IIIPlus/tastiera) · [Macintosh LC originale](https://zurillion.github.io/RetroAssets/#Macintosh_LC_originale/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh LC 520](https://zurillion.github.io/RetroAssets/#Macintosh_LC_520/tastiera) · [Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550/tastiera) · [Macintosh LC 575](https://zurillion.github.io/RetroAssets/#Macintosh_LC_575/tastiera) · [Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580/tastiera) · [Macintosh TV](https://zurillion.github.io/RetroAssets/#Macintosh_TV/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 5400 180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_180/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Quadra 605](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_605/tastiera) | 950 | 620 | 153,2% |
+| [Macintosh Quadra 610](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_610/tastiera) · [Macintosh Quadra 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_660AV/tastiera) | 950 | 828 | 114,7% |
+| [Macintosh Quadra 650](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_650/tastiera) | 950 | 660 | 143,9% |
+| [Macintosh Quadra 700](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_700/tastiera) | 950 | 279 | 340,5% |
+| [Macintosh Quadra 800](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_800/tastiera) · [Macintosh Quadra 840AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_840AV/tastiera) | 950 | 391 | 243,0% |
+| [Macintosh Quadra 900](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_900/tastiera) · [Macintosh Quadra 950](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_950/tastiera) | 950 | 452 | 210,2% |
+| [Macintosh SE/30](https://zurillion.github.io/RetroAssets/#Macintosh_SE30/tastiera) · [Macintosh SE Dual](https://zurillion.github.io/RetroAssets/#Macintosh_SE_Dual/tastiera) · [Macintosh SE FDHD](https://zurillion.github.io/RetroAssets/#Macintosh_SE_FDHD/tastiera) · [Macintosh SE HD](https://zurillion.github.io/RetroAssets/#Macintosh_SE_HD/tastiera) | 850 | 500 | 170,0% |
+| [Power Macintosh 5200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5200/tastiera) · [Power Macintosh 5300](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5300/tastiera) · [Power Macintosh 5400 120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_120/tastiera) · [Power Macintosh 5400 180](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_180/tastiera) · [Power Macintosh 5500 225](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_225/tastiera) · [Power Macintosh 5500 275](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_275/tastiera) | 950 | 767 | 123,9% |
+| [Power Macintosh G3 AIO](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO/tastiera) | 950 | 816 | 116,4% |
+| [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh/tastiera) | 580 | 838 | 69,2% |
+
+### Tastiere integrate
+
+Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono compresi i cursori e il tastierino, se presenti nel gruppo, inclusa la variante del TRS-80 con tastierino separato. I pulsanti di sistema esterni al gruppo restano esclusi. La misura può includere la cornice del gruppo o piccole sporgenze della scocca.
+
+| Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
+|---|---:|---:|---:|
+| [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
+| [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
+| [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |
+| [Amstrad CPC 464](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464/tastiera) | 758 | 1156 | 65,6% |
+| [Apple IIc](https://zurillion.github.io/RetroAssets/#Apple_IIc/tastiera) | 469 | 489 | 95,9% |
+| [Apple IIc Plus](https://zurillion.github.io/RetroAssets/#Apple_IIc_Plus/tastiera) | 469 | 488 | 96,1% |
+| [Apple IIe](https://zurillion.github.io/RetroAssets/#Apple_IIe/tastiera) | 1782 | 2304 | 77,3% |
+| [Atari 1200XL](https://zurillion.github.io/RetroAssets/#Atari_1200XL/tastiera) | 1172 | 1540 | 76,1% |
+| [Atari 130XE](https://zurillion.github.io/RetroAssets/#Atari_130XE/tastiera) · [Atari 65XE](https://zurillion.github.io/RetroAssets/#Atari_65XE/tastiera) · [Atari 800XE](https://zurillion.github.io/RetroAssets/#Atari_800XE/tastiera) | 1392 | 1696 | 82,1% |
+| [Atari 400](https://zurillion.github.io/RetroAssets/#Atari_400/tastiera) | 758 | 1080 | 70,2% |
+| [Atari 600XL](https://zurillion.github.io/RetroAssets/#Atari_600XL/tastiera) | 1172 | 1520 | 77,1% |
+| [Atari 800](https://zurillion.github.io/RetroAssets/#Atari_800/tastiera) | 1797 | 2560 | 70,2% |
+| [Atari 800XL](https://zurillion.github.io/RetroAssets/#Atari_800XL/tastiera) | 1172 | 1504 | 77,9% |
+| [Atari Falcon030](https://zurillion.github.io/RetroAssets/#Atari_Falcon030/tastiera) · [Atari ST 1040STE](https://zurillion.github.io/RetroAssets/#Atari_ST_1040STE/tastiera) · [Atari ST 1040STF](https://zurillion.github.io/RetroAssets/#Atari_ST_1040STF/tastiera) · [Atari ST 1040STFM](https://zurillion.github.io/RetroAssets/#Atari_ST_1040STFM/tastiera) · [Atari ST 260ST](https://zurillion.github.io/RetroAssets/#Atari_ST_260ST/tastiera) · [Atari ST 520ST](https://zurillion.github.io/RetroAssets/#Atari_ST_520ST/tastiera) · [Atari ST 520STE](https://zurillion.github.io/RetroAssets/#Atari_ST_520STE/tastiera) · [Atari ST 520STF](https://zurillion.github.io/RetroAssets/#Atari_ST_520STF/tastiera) · [Atari ST 520STFM](https://zurillion.github.io/RetroAssets/#Atari_ST_520STFM/tastiera) · [Atari ST 520STM](https://zurillion.github.io/RetroAssets/#Atari_ST_520STM/tastiera) · [Atari ST 520STplus](https://zurillion.github.io/RetroAssets/#Atari_ST_520STplus/tastiera) | 2310 | 2498 | 92,5% |
+| [Atari Portfolio](https://zurillion.github.io/RetroAssets/#Atari_Portfolio/tastiera) | 1688 | 1992 | 84,7% |
+| [Atari ST Book](https://zurillion.github.io/RetroAssets/#Atari_ST_Book/tastiera) | 1550 | 1640 | 94,5% |
+| [Atari STacy 1](https://zurillion.github.io/RetroAssets/#Atari_STacy_1/tastiera) · [Atari STacy 2](https://zurillion.github.io/RetroAssets/#Atari_STacy_2/tastiera) · [Atari STacy 4](https://zurillion.github.io/RetroAssets/#Atari_STacy_4/tastiera) | 1876 | 2010 | 93,3% |
+| [BBC Micro](https://zurillion.github.io/RetroAssets/#BBC_Micro/tastiera) | 1671 | 2148 | 77,8% |
+| [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116/tastiera) | 1193 | 1336 | 89,3% |
+| [Commodore 128](https://zurillion.github.io/RetroAssets/#Commodore_128/tastiera) | 2074 | 2260 | 91,8% |
+| [Commodore 16](https://zurillion.github.io/RetroAssets/#Commodore_16/tastiera) · [Commodore 64](https://zurillion.github.io/RetroAssets/#Commodore_64/tastiera) · [Commodore 64 Aldi](https://zurillion.github.io/RetroAssets/#Commodore_64_Aldi/tastiera) · [Commodore 64 G](https://zurillion.github.io/RetroAssets/#Commodore_64_G/tastiera) · [Commodore 64 Silver Label](https://zurillion.github.io/RetroAssets/#Commodore_64_Silver_Label/tastiera) · [Commodore VIC-20 Computer](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_Computer/tastiera) · [Commodore VIC-20 Eurostile](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_Eurostile/tastiera) · [Commodore VIC-20 Lechmere](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_Lechmere/tastiera) · [Commodore VIC-20 Strisce](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_Strisce/tastiera) · [Commodore VIC-20 VC Color](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_VC_Color/tastiera) · [Commodore VIC-20 VC Strisce](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_VC_Strisce/tastiera) · [Commodore VIC-20 VIC Color](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_VIC_Color/tastiera) | 1328 | 1472 | 90,2% |
+| [Commodore 64 C](https://zurillion.github.io/RetroAssets/#Commodore_64_C/tastiera) · [Commodore 64 C seconda serie](https://zurillion.github.io/RetroAssets/#Commodore_64_C_seconda_serie/tastiera) | 1328 | 1470 | 90,3% |
+| [Commodore Educator 64](https://zurillion.github.io/RetroAssets/#Commodore_Educator_64/tastiera) · [Commodore Educator 64 4064](https://zurillion.github.io/RetroAssets/#Commodore_Educator_64_4064/tastiera) · [Commodore Educator 64 PET](https://zurillion.github.io/RetroAssets/#Commodore_Educator_64_PET/tastiera) | 1328 | 1480 | 89,7% |
+| [Commodore MAX Machine](https://zurillion.github.io/RetroAssets/#Commodore_MAX_Machine/tastiera) | 1435 | 1832 | 78,3% |
+| [Commodore Plus 4](https://zurillion.github.io/RetroAssets/#Commodore_Plus_4/tastiera) | 1507 | 1672 | 90,1% |
+| [Commodore VIC-20 1001](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_1001/tastiera) · [Commodore VIC-20 PET](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_PET/tastiera) | 1330 | 1472 | 90,4% |
+| [DK Tronics](https://zurillion.github.io/RetroAssets/#DK_Tronics/tastiera) | 1663 | 2000 | 83,2% |
+| [Dragon 32](https://zurillion.github.io/RetroAssets/#Dragon_32/tastiera) | 1354 | 1610 | 84,1% |
+| [Oric-1](https://zurillion.github.io/RetroAssets/#Oric-1/tastiera) | 664 | 696 | 95,4% |
+| [Oric Atmos](https://zurillion.github.io/RetroAssets/#Oric_Atmos/tastiera) | 1396 | 1428 | 97,8% |
+| [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
+| [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
+| [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |
+| [TRS-80 Color Computer 1](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_1/tastiera) · [TRS-80 Color Computer 1 Logo SX](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_1_Logo_SX/tastiera) | 1413 | 1946 | 72,6% |
+| [TRS-80 Color Computer 2](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2/tastiera) · [TRS-80 Color Computer 2 64K](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2_64K/tastiera) | 1398 | 1948 | 71,8% |
+| [TRS-80 Model I](https://zurillion.github.io/RetroAssets/#TRS-80_Model_I/tastiera) | 1421 | 2200 | 64,6% |
+| [TRS-80 Model I Keypad](https://zurillion.github.io/RetroAssets/#TRS-80_Model_I_Keypad/tastiera) | 1831 | 2200 | 83,2% |
+| [Timex Computer 2048](https://zurillion.github.io/RetroAssets/#Timex_Computer_2048/tastiera) | 1142 | 1340 | 85,2% |
+| [Timex Computer 2068 Black](https://zurillion.github.io/RetroAssets/#Timex_Computer_2068_Black/tastiera) · [Timex Computer 2068 Silver](https://zurillion.github.io/RetroAssets/#Timex_Computer_2068_Silver/tastiera) · [Timex Sinclair 2068](https://zurillion.github.io/RetroAssets/#Timex_Sinclair_2068/tastiera) | 1142 | 1820 | 62,7% |
+| [Timex Sinclair 1000](https://zurillion.github.io/RetroAssets/#Timex_Sinclair_1000/tastiera) | 956 | 1086 | 88,0% |
+| [Timex Sinclair 1500](https://zurillion.github.io/RetroAssets/#Timex_Sinclair_1500/tastiera) | 1140 | 1260 | 90,5% |
+| [ZX80](https://zurillion.github.io/RetroAssets/#ZX80/tastiera) | 1468 | 1750 | 83,9% |
+| [ZX81](https://zurillion.github.io/RetroAssets/#ZX81/tastiera) | 956 | 1086 | 88,0% |
+| [ZX Spectrum 128K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_128K/tastiera) · [ZX Spectrum 128K Colori 48K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_128K_Colori_48K/tastiera) | 1499 | 1994 | 75,2% |
+| [ZX Spectrum 48K](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_48K/tastiera) · [ZX Spectrum Issue 1](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Issue_1/tastiera) · [ZX Spectrum Portogallo](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Portogallo/tastiera) | 932 | 996 | 93,6% |
+| [ZX Spectrum Plus](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus/tastiera) | 1499 | 1849 | 81,1% |
+| [ZX Spectrum Plus2](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus2/tastiera) · [ZX Spectrum Plus2 AB](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus2_AB/tastiera) | 1118 | 1896 | 59,0% |
+| [ZX Spectrum Plus3](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus3/tastiera) | 1118 | 1798 | 62,2% |

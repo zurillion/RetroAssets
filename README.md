@@ -30,6 +30,10 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### Tastiere
+
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 162 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+
 ### Schermate a computer acceso
 
 La risoluzione in galleria descrive l’area attiva della modalità scelta. Il bordo del televisore è separato. I pixel possono essere rettangolari, come nelle 80 colonne del Commodore 128D a 640 × 200. Per il BBC Micro in MODE 7 conta la griglia teletext di 40 × 25 caratteri. Sull’Electron in MODE 6 le 200 linee di caratteri sono distribuite su 25 righe con interlinea.

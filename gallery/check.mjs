@@ -122,6 +122,38 @@ for (const card of list) {
       'La data della famiglia non coincide con il primo modello · ' + card.id);
   }
 }
+// Anche le varianti con una tastiera condivisa devono mostrare gli stessi tasti.
+function checkKeyboard(name, path) {
+  check(Boolean(path) === (name !== 'Amiga_CD32'), 'Presenza tastiera · ' + name);
+  if (!path) return;
+  const body = file => read(file).toString().split('</defs>').at(-1).split('</svg>')[0].trim();
+  const full = body('SVG/' + name + '.svg');
+  const detail = body(path);
+  check(detail.length > 0, 'Tastiera vuota · ' + name);
+  if (full.includes(detail)) return;
+  // Alcune viste isolano i tasti in un gruppo con trasformazioni diverse.
+  function keys(svg) {
+    const groups = new Map();
+    const stack = [];
+    for (const tag of svg.replaceAll(' />', '/>').matchAll(/<\/?g\b[^>]*>/g)) {
+      if (tag[0] === '</g>') {
+        const start = stack.pop();
+        if (start?.id) groups.set(start.id, start.svg.slice(start.index, tag.index + 4));
+      } else if (!tag[0].endsWith('/>')) {
+        const id = tag[0].match(/\bid="((?:tasto|key)-[^"]+)"/)?.[1];
+        stack.push({id, index:tag.index, svg:tag.input});
+      }
+    }
+    return groups;
+  }
+  const expected = keys(full);
+  const actual = keys(detail);
+  check(actual.size > 0, 'Tastiera diversa dal disegno completo · ' + name);
+  compare([...actual.keys()], [...expected.keys()], 'Tasti di ' + name);
+  for (const [id, key] of actual)
+    check(key === expected.get(id), 'Tasto diverso nel dettaglio · ' + name + '/' + id);
+}
+
 const routes = new Set();
 const drawings = new Set();
 const usedParts = new Set();
@@ -161,6 +193,7 @@ for (const [id,,,,,base] of models) {
       details.set(view.key, view.path);
       usedParts.add(view.path);
     }
+    checkKeyboard(name, details.get('tastiera'));
     for (const part of Object.keys(partLabels)) {
       const common = 'SVG/More/' + (base || id) + '_' + part + '.svg';
       const specific = 'SVG/More/' + name + '_' + part + '.svg';
