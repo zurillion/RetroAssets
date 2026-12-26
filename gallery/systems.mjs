@@ -1,6 +1,14 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  PowerBook_G4_Aluminium_17: ["10.2.4", 1440, 900, "finder", "Pictures", {"width": 1098, "control": "trackpad", "label": "LCD 17″ colore attivo", "levels": 0}],
+  PowerBook_G4_Aluminium_15: ["10.2.7", 1280, 854, "finder", "Applications", {"width": 963, "control": "trackpad", "label": "LCD 15,2″ colore attivo", "levels": 0}],
+  PowerBook_G4_Aluminium_12: ["10.2.3", 1024, 768, "finder", "Documents", {"width": 738, "control": "trackpad", "label": "LCD 12,1″ colore attivo", "levels": 0}],
+  PowerBook_G4_Titanium: ["9.1", 1152, 768, "finder", "Titanium", {"width": 964, "control": "trackpad", "label": "LCD 15,2″ colore attivo", "levels": 0}],
+  PowerBook_G3_Pismo: ["9.0.2", 1024, 768, "movie", "QuickTime", {"width": 860, "control": "trackpad", "label": "LCD 14,1″ colore attivo", "levels": 0}],
+  PowerBook_G3_Lombard: ["8.6", 1024, 768, "wave", "Live", {"width": 860, "control": "trackpad", "label": "LCD 14,1″ colore attivo", "levels": 0}],
+  PowerBook_G3_Wallstreet: ["8.1", 800, 600, "paint", "Cascade", {"width": 738, "control": "trackpad", "label": "LCD 12,1″ colore passivo", "levels": 0}],
+  PowerBook_G3_Kanga: ["8.0", 800, 600, "finder", "Kanga HD", {"width": 738, "control": "trackpad", "label": "LCD 12,1″ colore attivo", "levels": 0}],
   PowerBook_3400c: ["7.6", 800, 600, "movie", "Multimedia", {"width": 738, "control": "trackpad", "label": "LCD 12,1″ colore attivo", "levels": 0}],
   PowerBook_2400c: ["7.6.1", 800, 600, "notes", "Tokyo", {"width": 634, "control": "trackpad", "label": "LCD 10,4″ colore attivo", "levels": 0}],
   PowerBook_1400c: ["7.5.3", 800, 600, "paint", "Festival", {"width": 689, "control": "trackpad", "label": "LCD 11,3″ colore attivo", "levels": 0}],

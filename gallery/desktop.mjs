@@ -9,7 +9,11 @@ const group = (x,y,body) => `<g transform="translate(${x} ${y})">${body}</g>`;
 const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('');
 
 export function desktop({w,h,mono,scene,version,system,document: title}) {
-  if (version.startsWith('10.')) return jaguar[w];
+  if (version.startsWith('10.')) {
+    const scene = jaguar[w+'x'+h];
+    if (!scene) throw new Error('Scena Jaguar mancante per '+w+' × '+h);
+    return scene;
+  }
   const {text,measure,defs} = macType();
   const modern = parseFloat(version)>=7, platinum = parseFloat(version)>=8;
   const early = parseFloat(version)<4;

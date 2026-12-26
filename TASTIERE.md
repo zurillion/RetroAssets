@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 106 computer con tastiera separata e 125 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 106 computer con tastiera separata e 133 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -149,6 +149,14 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [PowerBook 1400c](https://zurillion.github.io/RetroAssets/#PowerBook_1400c/tastiera) | 817 | 928 | 88,0% |
 | [PowerBook 2400c](https://zurillion.github.io/RetroAssets/#PowerBook_2400c/tastiera) | 708 | 801 | 88,4% |
 | [PowerBook 3400c](https://zurillion.github.io/RetroAssets/#PowerBook_3400c/tastiera) | 820 | 972 | 84,4% |
+| [PowerBook G3 Kanga](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Kanga/tastiera) | 820 | 972 | 84,4% |
+| [PowerBook G3 Wallstreet](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Wallstreet/tastiera) | 847 | 1060 | 79,9% |
+| [PowerBook G3 Lombard](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Lombard/tastiera) | 845 | 1032 | 81,9% |
+| [PowerBook G3 Pismo](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Pismo/tastiera) | 845 | 1032 | 81,9% |
+| [PowerBook G4 Titanium](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Titanium/tastiera) | 846 | 1020 | 82,9% |
+| [PowerBook G4 Aluminium 12″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_12/tastiera) | 807 | 831 | 97,1% |
+| [PowerBook G4 Aluminium 15″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_15/tastiera) | 845 | 1044 | 80,9% |
+| [PowerBook G4 Aluminium 17″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_17/tastiera) | 845 | 1176 | 71,9% |
 | [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |

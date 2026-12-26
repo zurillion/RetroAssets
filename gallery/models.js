@@ -1,5 +1,13 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["PowerBook_G4_Aluminium_17", "Apple", "PowerBook G4 Aluminium 17″", "#aec7db", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Aluminium_17 LCD 17″ colore attivo trackpad G4 17 1.0", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_G4_Aluminium_15", "Apple", "PowerBook G4 Aluminium 15″", "#aec7db", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Aluminium_15 LCD 15,2″ colore attivo trackpad G4 15 1.25", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_G4_Aluminium_12", "Apple", "PowerBook G4 Aluminium 12″", "#aec7db", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Aluminium_12 LCD 12,1″ colore attivo trackpad G4 12 867", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_G4_Titanium", "Apple", "PowerBook G4 Titanium", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Titanium LCD 15,2″ colore attivo trackpad G4 Titanium 400", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_G3_Pismo", "Apple", "PowerBook G3 Pismo", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G3_Pismo LCD 14,1″ colore attivo trackpad G3 Pismo 400", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_G3_Lombard", "Apple", "PowerBook G3 Lombard", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G3_Lombard LCD 14,1″ colore attivo trackpad G3 Lombard 333", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_G3_Wallstreet", "Apple", "PowerBook G3 Wallstreet", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G3_Wallstreet LCD 12,1″ colore passivo trackpad G3 Wallstreet 233", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_G3_Kanga", "Apple", "PowerBook G3 Kanga", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G3_Kanga LCD 12,1″ colore attivo trackpad G3 250 Kanga", "Tastiera integrata USA · trackpad"],
   ["PowerBook_3400c", "Apple", "PowerBook 3400c", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_3400c LCD 12,1″ colore attivo trackpad 3400c", "Tastiera integrata USA · trackpad"],
   ["PowerBook_2400c", "Apple", "PowerBook 2400c", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_2400c LCD 10,4″ colore attivo trackpad 2400c", "Tastiera integrata USA · trackpad"],
   ["PowerBook_1400c", "Apple", "PowerBook 1400c", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_1400c LCD 11,3″ colore attivo trackpad 1400c", "Tastiera integrata USA · trackpad"],
@@ -413,6 +421,14 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  PowerBook_G4_Aluminium_17: '2003-03',
+  PowerBook_G4_Aluminium_15: '2003-09',
+  PowerBook_G4_Aluminium_12: '2003-01',
+  PowerBook_G4_Titanium: '2001-01',
+  PowerBook_G3_Pismo: '2000-02',
+  PowerBook_G3_Lombard: '1999-05',
+  PowerBook_G3_Wallstreet: '1998-05',
+  PowerBook_G3_Kanga: '1997-11',
   PowerBook_3400c: '1997-02',
   PowerBook_2400c: '1997-05',
   PowerBook_1400c: '1996-11',

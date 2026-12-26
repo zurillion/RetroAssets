@@ -52,7 +52,7 @@ Per 120 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 231 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 239 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 232 disegni, varianti comprese. Su 162 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 70 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 240 disegni, varianti comprese. Su 162 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 78 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -107,7 +107,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
-**Accendi** si applica a 118 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+**Accendi** si applica a 126 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
 
 Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
 
@@ -120,6 +120,9 @@ Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e appli
 | Multiple Scan 15″ e 17″ | 640 × 480, 800 × 600 o 832 × 624 | Colore |
 | Studio Display CRT e LCD | 1024 × 768 | Colore |
 | Cinema Display 22″ e 20″ | 1600 × 1024 e 1680 × 1050 | Colore |
+| Macintosh Portable e PowerBook 68k | 640 × 400 o 640 × 480 | Monocromatica, grigi o colore secondo il modello |
+| PowerBook PowerPC fino ai G3 | 640 × 480, 800 × 600 o 1024 × 768 | Grigi o colore |
+| PowerBook G4 Titanium e Aluminium | 1152 × 768, 1024 × 768, 1280 × 854 o 1440 × 900 | Colore |
 | Monitor da 16″ | 832 × 624 | Colore |
 | Serie 5000, Twentieth Anniversary e G3 All-in-One | 640 × 480, 800 × 600 o 832 × 624 a seconda del modello | Colore |
 
@@ -132,6 +135,8 @@ Le tavole mostrano il display di fronte e il piano della tastiera dall’alto. L
 Il [Macintosh Portable M5120](https://zurillion.github.io/RetroAssets/?power=1#Macintosh_Portable_M5120) è raffigurato senza aggiornamenti. Il [M5126](https://zurillion.github.io/RetroAssets/?power=1#Macintosh_Portable_M5126) mostra la retroilluminazione, come descritto nella [nota Apple sui due Portable](https://savagetaylor.com/TIL/TIL17219.pdf). Per entrambi la trackball è installata a destra.
 
 Per le scale di grigio della serie 100 si vedano le note Apple sul [150](https://savagetaylor.com/TIL/TIL15730.pdf) e sui [160 e 180](https://savagetaylor.com/TIL/TIL10839.pdf). La serie 500 introduce il trackpad. Il [550c](https://savagetaylor.com/TIL/TIL18177.pdf) è rappresentato con tastiera JIS e una scena in inglese per coerenza con le altre scrivanie del catalogo.
+
+Le quattro generazioni G3 rappresentate sono Kanga, Wallstreet, Lombard e Pismo. I nomi di progetto servono a identificarle in galleria. Per Wallstreet è raffigurata la configurazione da 12,1″. Sul [Titanium](https://zurillion.github.io/RetroAssets/?power=1#PowerBook_G4_Titanium) è in esecuzione Mac OS 9.1, sui tre modelli Aluminium è invece illustrato Mac OS X Jaguar. Per il 17″ è indicato il mese delle prime consegne, successivo alla presentazione di gennaio 2003.
 
 ### [Macintosh modulari con monitor](https://zurillion.github.io/RetroAssets/?monitor=1)
 
@@ -411,13 +416,21 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1997 | [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh) · [Data e dimensioni Apple](https://support.apple.com/en-ca/112062). LCD spento, sportello verticale del CD-ROM, unità bassi Bose e tastiera USA con poggiapolsi e trackpad estraibile. |
 | Novembre 1997 | [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_dt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Novembre 1997 | [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_mt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
+| Novembre 1997 | [PowerBook G3 Kanga](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Kanga) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_1st.html) · LCD 12,1″ colore attivo, 800 × 600, Mac OS 8.0, trackpad. |
 | Aprile 1998 | [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO) · [Scheda Apple](https://support.apple.com/en-tm/112283). Il Molar Mac con [Zip opzionale a sinistra, floppy a destra e doppia presa per cuffie](https://www.wap.org/journal/molarmac/), CRT spento e AppleDesign Keyboard USA. Per entrambi i disegni la scala delle unità segue le misure Apple. Tinte, curvature, dimensioni delle tastiere, scritte e percorsi dei cavi sono stimati dalle foto. |
+| Maggio 1998 | [PowerBook G3 Wallstreet](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Wallstreet) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_233.html) · LCD 12,1″ colore passivo, 800 × 600, Mac OS 8.1, trackpad. |
 | Gennaio 1999 | [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_350_bl.html) · Apple Studio Display 17″ CRT · Blueberry, 8.5.1 a 1024 × 768, Apple USB Keyboard M2452 USA. |
+| Maggio 1999 | [PowerBook G3 Lombard](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Lombard) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_333.html) · LCD 14,1″ colore attivo, 1024 × 768, Mac OS 8.6, trackpad. |
 | Agosto 1999 | [Power Mac G4 Graphite](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Graphite) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_350.html) · Apple Studio Display 17″ CRT · Graphite, 8.6 a 1024 × 768, Apple USB Keyboard M2452 USA. |
+| Febbraio 2000 | [PowerBook G3 Pismo](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Pismo) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_400_fw.html) · LCD 14,1″ colore attivo, 1024 × 768, Mac OS 9.0.2, trackpad. |
 | Luglio 2000 | [Power Mac G4 Cube](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Cube) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_450_cube.html) · Apple Studio Display 15″ ADC, 9.0.4 a 1024 × 768, Apple Pro Keyboard M7803 USA. |
+| Gennaio 2001 | [PowerBook G4 Titanium](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Titanium) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_400.html) · LCD 15,2″ colore attivo, 1152 × 768, Mac OS 9.1, trackpad. |
 | Luglio 2001 | [Power Mac G4 Quicksilver](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Quicksilver) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_733_qs.html) · Apple Cinema Display 22″ ADC, 9.2 a 1600 × 1024, Apple Pro Keyboard M7803 USA. |
 | Agosto 2002 | [Power Mac G4 Mirrored Drive Doors](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Mirrored_Drive_Doors) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_1.0_dp_mdd.html) · Apple Cinema Display 22″ ADC, 10.2 a 1600 × 1024, Apple Pro Keyboard M7803 USA. |
+| Gennaio 2003 | [PowerBook G4 Aluminium 12″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_12) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_867_12.html) · LCD 12,1″ colore attivo, 1024 × 768, Mac OS X 10.2.3, trackpad. |
+| Marzo 2003 | [PowerBook G4 Aluminium 17″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_17) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_1.0_17.html) · LCD 17″ colore attivo, 1440 × 900, Mac OS X 10.2.4, trackpad. |
 | Giugno 2003 | [Power Mac G5](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G5) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g5/faq/differences-between-original-powermac-g5-models.html) · Apple Cinema Display 20″ ADC, 10.2.7 a 1680 × 1050, Apple Keyboard A1048 USA. |
+| Settembre 2003 | [PowerBook G4 Aluminium 15″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_15) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_1.25_15.html) · LCD 15,2″ colore attivo, 1280 × 854, Mac OS X 10.2.7, trackpad. |
 
 Per l’[Atari 400](https://zurillion.github.io/RetroAssets/#Atari_400) si usa novembre 1979, quando Sears iniziò le vendite di prova in California. [Atari History](https://www.atari-history.com/computers/atari-400-800/) distingue queste vendite dalle prime spedizioni di ottobre. Le proporzioni seguono le misure del [manuale di assistenza Atari](https://jsobola.atari8.info/DEREATARI/literatdere/400_800sm.pdf#page=17) di 13,5 × 11,5 pollici. Le foto di riferimento mostrano la [tastiera a membrana](https://zurillion.github.io/RetroAssets/#Atari_400/tastiera) da 57 tasti e quattro comandi laterali. Il disegno presenta lo sportello chiuso e la spia accesa.
 

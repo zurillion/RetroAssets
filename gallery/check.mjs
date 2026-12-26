@@ -265,6 +265,10 @@ for (const id of macs) {
   if (p.lcd) {
     const screen = 'SVG/More/'+id+'_schermo.svg';
     checkScreen(screen,p);
+    for (const path of [source,screen]) {
+      const file = powered[path]?.path;
+      check(file && read(file).toString().includes('id="scrivania"'), 'Scrivania LCD mancante · '+path);
+    }
     check(powered[screen]?.label===p.label,'Display LCD spento · '+id);
     check(paths.has('SVG/More/'+id+'_'+p.lcd.control+'.svg'),'Puntatore integrato assente · '+id);
   } else if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
