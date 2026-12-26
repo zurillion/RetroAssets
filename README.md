@@ -48,11 +48,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 165 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 170 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 310 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 315 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 311 disegni, varianti comprese. Su 189 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 122 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 316 disegni, varianti comprese. Su 193 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 123 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -367,6 +367,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1991 | [Macintosh Portable Backlit](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5126) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable_bl.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 6.0.7, trackball. |
 | Maggio 1991 | [Commodore CDTV](https://zurillion.github.io/RetroAssets/#Commodore_CDTV) · Prime spedizioni nei negozi californiani, dopo la [presentazione di marzo](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-amiga-cdtv/). Tastiera USA opzionale, frontale separato con orario illustrativo. [Fonte](https://commodore.international/2021/11/21/gail-wellington-far-more-than-just-a-herder-of-cats-and-mother-of-cdtv/) |
 | Luglio 1991 | [Atari Mega STE](https://www.atarimuseum.de/megaste.htm) · disponibilità USA secondo la tabella per mercato. Il testo generale indica settembre 1991 |
+| Settembre 1991 | [Acorn A5000](https://zurillion.github.io/RetroAssets/#Acorn_A5000) · ARM3 e monitor multiscan. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A5000.html). |
 | Ottobre 1991 | [Apple Macintosh Classic II](https://zurillion.github.io/RetroAssets/#Macintosh_ClassicII) · [Presentato il 21 ottobre](https://support.apple.com/en-la/112201). Il frontale conserva il lettore da 3,5″ nella scanalatura orizzontale. La sigla accanto alla mela distingue i due modelli. |
 | Ottobre 1991 | [Apple Macintosh Quadra 700](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_700) · [Presentato il 21 ottobre](https://support.apple.com/en-us/112219). Scocca in verticale, con il lettore floppy accanto alla griglia. Per questa posizione altezza e larghezza sono scambiate rispetto alle misure Apple. |
 | Ottobre 1991 | [Apple Macintosh Quadra 900](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_900) · [Presentato il 21 ottobre](https://support.apple.com/en-ca/112218). Lettore orizzontale, vano sottostante chiuso e selettore a chiave. Entrambi i Quadra mostrano la torre di fronte e la tastiera Apple Extended Keyboard II M3501 USA dall’alto. Dimensioni delle torri dalle schede Apple. Scala della tastiera, griglie, scritte, tinte e percorso del cavo ADB stimati dalle fotografie. |
@@ -379,10 +380,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1992 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600_varianti) · Data della famiglia. Tastiera USA compatta, senza tastierino numerico. La [variante HD](https://www.scuzzscink.com/amiga/a_scuzz_mar14/a_scuzz_march13_04.jpg) mostra la sigla sulla targhetta. [Fonte](https://www.computinghistory.org.uk/det/11989/Commodore-Amiga-A600HD/) |
 | Marzo 1992 | [Apple Macintosh LC II](https://zurillion.github.io/RetroAssets/#Macintosh_LC_II) · [Presentato il 23 marzo](https://support.apple.com/en-us/112198). Un solo lettore a destra, con scanalatura orizzontale a sinistra. |
 | Maggio 1992 | [Apple Macintosh Quadra 950](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_950) · [Presentato il 18 maggio](https://support.apple.com/en-us/112221). Torre grande con selettore a chiave e lettore CD-ROM sotto il floppy. |
+| Giugno 1992 | [Acorn A4](https://zurillion.github.io/RetroAssets/#Acorn_A4) · Portatile con LCD 640 × 480 a 16 grigi. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4.html). |
 | Agosto 1992 | [PowerBook 145](https://zurillion.github.io/RetroAssets/#PowerBook_145) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook145.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
 | Settembre 1992 | [Amiga 4000](https://zurillion.github.io/RetroAssets/#Amiga_4000_varianti) · Debutto del 4000/040. [4000/030](https://www.esocop.org/90/model.php?id=9) da aprile 1993. La [torre Commodore](https://amiga.resource.cx/mod/a4000t.html) del [1994](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-4000t/) ha la targhetta in alto e la griglia inferiore corta. Mese di vendita incerto. [Fonte](https://amigaland.com/dataz/press_magazine/CU_AMIGA/PDF_TXT/CU_AMIGA_Issue_032_1992_Oct.pdf#page=7) |
 | Settembre 1992 | [Macintosh Performa 400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_400) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_400.html) · Apple Macintosh Color Display 14″, 7.0.1P a 640 × 480, Apple Keyboard II M0487 USA. |
 | Settembre 1992 | [Macintosh Performa 600](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_600) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_600.html) · Apple Macintosh Color Display 14″, 7.0.1P a 640 × 480, Apple Keyboard II M0487 USA. |
+| Settembre 1992 | [Acorn A3010](https://zurillion.github.io/RetroAssets/#Acorn_A3010) · Tasti funzione verdi e monitor della configurazione Learning Curve. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A3010.html). |
+| Settembre 1992 | [Acorn A3020](https://zurillion.github.io/RetroAssets/#Acorn_A3020) · Tasti funzione rossi e disco rigido. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A3020.html). |
+| Settembre 1992 | [Acorn A4000](https://zurillion.github.io/RetroAssets/#Acorn_A4000) · Desktop ribassato con ARM250. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4000.html). |
 | Ottobre 1992 | [Apple Macintosh IIvi](https://zurillion.github.io/RetroAssets/#Macintosh_IIvi) · [Presentato il 19 ottobre](https://support.apple.com/en-me/112194). Modello destinato ai mercati fuori dagli Stati Uniti. Vano ottico chiuso e Apple Keyboard II M0487 USA scelta per confronto con il IIsi e il IIvx. |
 | Ottobre 1992 | [Apple Macintosh IIvx](https://zurillion.github.io/RetroAssets/#Macintosh_IIvx) · [Presentato il 19 ottobre](https://support.apple.com/en-euro/112197). Configurazione con [CD-ROM interno opzionale a doppia velocità](https://everymac.com/systems/apple/mac_ii/specs/mac_iivx.html). Per IIvi e IIvx il cabinet segue le dimensioni Apple, con il frontale in scala sotto la tastiera. Tinte, griglie, scritte e percorso del cavo ADB stimati dalle foto. |
 | Ottobre 1992 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200_varianti) · Lancio del modello base. La [configurazione HD](https://bigbookofamigahardware.com/bboah/product.aspx?id=15) eredita la data della famiglia. La spia accesa illustra l’attività del disco interno, la scocca e la targhetta restano uguali. [Fonte](https://www.computinghistory.org.uk/det/7798/Commodore-Amiga-1200/) |

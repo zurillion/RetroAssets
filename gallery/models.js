@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Acorn_A4000", "Acorn", "A4000", "#cedecc", "", "", "A4000 Desktop ribassato con ARM250. riscos31 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_A3020", "Acorn", "A3020", "#cedecc", "", "", "A3020 Tasti funzione rossi e disco rigido. riscos31 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_A3010", "Acorn", "A3010", "#cedecc", "", "", "A3010 Tasti funzione verdi e monitor della configurazione Learning Curve. riscos31 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_A4", "Acorn", "A4", "#cedecc", "", "", "A4 Portatile con LCD 640 × 480 a 16 grigi. riscos3 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_A5000", "Acorn", "A5000", "#cedecc", "", "", "A5000 ARM3 e monitor multiscan. riscos3 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_Archimedes_A540", "Acorn", "Archimedes A540", "#cedecc", "", "", "Archimedes A540 ARM3 e SCSI, debutto in fiera secondo Acorn. riscos2 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_A3000", "Acorn", "BBC A3000", "#cedecc", "", "", "BBC A3000 Lancio alla fiera di luglio, tastiera integrata. riscos2 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_Archimedes_A440rev1", "Acorn", "Archimedes A440/1", "#cedecc", "", "", "Archimedes A440/1 Disco da 50 MB. riscos2 Archimedes ARM RISC OS", "Regno Unito"],
@@ -466,6 +471,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Acorn_A4000: '1992-09',
+  Acorn_A3020: '1992-09',
+  Acorn_A3010: '1992-09',
+  Acorn_A4: '1992-06',
+  Acorn_A5000: '1991-09',
   Acorn_Archimedes_A540: '1990-09',
   Acorn_A3000: '1989-07',
   Acorn_Archimedes_A440rev1: '1989-05',

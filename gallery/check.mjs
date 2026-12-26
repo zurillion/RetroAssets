@@ -319,14 +319,14 @@ for (const id of retro) {
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
 compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
 for(const id of others){
-  const integrated=/^Commodore_(Educator_64|SX-64)/.test(id);
+  const integrated=id==='Acorn_A4'||/^Commodore_(Educator_64|SX-64)/.test(id);
   if(!integrated) modular.push(id);
   const source=integrated?'SVG/'+id+'.svg':expectedViews[id]?.path;
   const p=homeScene(id);
   checkScreen(source, p);
   const {label}=p;
   check(powered[source]?.label===label && !!powered[source]?.thumb,'Schermo mancante · '+id);
-  if(integrated) check(powered['SVG/More/'+id+'_monitor.svg']?.label===label,'Dettaglio monitor · '+id);
+  if(integrated) check(powered['SVG/More/'+id+(id==='Acorn_A4'?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
 }
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Computer con monitor esterno');
 for (const path of [...svg,...thumbs]) {

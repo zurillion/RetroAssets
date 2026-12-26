@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 149 computer con tastiera separata e 161 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 151 computer con tastiera separata e 164 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -118,6 +118,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Acorn Archimedes A420/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A420rev1/tastiera) | 838 | 850 | 98,6% |
 | [Acorn Archimedes A440/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A440rev1/tastiera) | 838 | 850 | 98,6% |
 | [Acorn Archimedes A540](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A540/tastiera) | 838 | 850 | 98,6% |
+| [Acorn A5000](https://zurillion.github.io/RetroAssets/#Acorn_A5000/tastiera) | 838 | 850 | 98,6% |
+| [Acorn A4000](https://zurillion.github.io/RetroAssets/#Acorn_A4000/tastiera) | 838 | 850 | 98,6% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |
@@ -230,6 +232,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Acorn BBC Micro Model B · Germania](https://zurillion.github.io/RetroAssets/#BBC_Export_DE/tastiera) | 1671 | 2148 | 77,8% |
 | [Acorn BBC Micro Model B · USA](https://zurillion.github.io/RetroAssets/#BBC_Export_US/tastiera) | 1671 | 2148 | 77,8% |
 | [Acorn BBC A3000](https://zurillion.github.io/RetroAssets/#Acorn_A3000/tastiera) | 838 | 950 | 88,2% |
+| [Acorn A4](https://zurillion.github.io/RetroAssets/#Acorn_A4/tastiera) | 576 | 594 | 97,0% |
+| [Acorn A3010](https://zurillion.github.io/RetroAssets/#Acorn_A3010/tastiera) | 838 | 950 | 88,2% |
+| [Acorn A3020](https://zurillion.github.io/RetroAssets/#Acorn_A3020/tastiera) | 838 | 950 | 88,2% |
 | [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |

@@ -37,3 +37,9 @@ pair('Trinitron','Sony Trinitron',{vic:'Commodore_VIC-20_1001 Commodore_VIC-20_P
 pair('Portable','TV portatile B/N da 12 pollici',{atom:'Acorn_Atom',zx80:'ZX80',zx81:'ZX81 Timex_Sinclair_1000 Timex_Sinclair_1500'});
 
 pair('AKF12','Acorn AKF12',{"arthur": "Acorn_Archimedes_A305 Acorn_Archimedes_A310 Acorn_Archimedes_A410 Acorn_Archimedes_A440", "riscos2": "Acorn_Archimedes_A410rev1 Acorn_Archimedes_A420rev1 Acorn_Archimedes_A440rev1 Acorn_A3000 Acorn_Archimedes_A540"});
+
+pair('AKF18','Acorn AKF18',{"riscos3": "Acorn_A5000"});
+
+pair(null,null,{"riscos3": "Acorn_A4"});
+
+pair('AKF52','Acorn AKF52',{"riscos31": "Acorn_A3010 Acorn_A3020 Acorn_A4000"});

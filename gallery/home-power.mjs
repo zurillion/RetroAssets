@@ -51,7 +51,7 @@ export function* homePowered(){
       const original=readFileSync(new URL(source,root),'utf8');
       let svg=lamps(original,id);
       const internal=!monitorViews[id];
-      const marker=internal?'<path d="M4 23 Q5 8 15 7':'<g id="crt-raster"/>';
+      const marker=id==='Acorn_A4'?'<g id="lcd-raster"/>':internal?'<path d="M4 23 Q5 8 15 7':'<g id="crt-raster"/>';
       const visible=svg.includes(marker);
       if(visible) svg=svg.replace(marker,()=>raster(id,internal)+marker);
       if(original===svg) continue;
