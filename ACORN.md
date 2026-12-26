@@ -40,3 +40,13 @@ Per l’[A4](https://zurillion.github.io/RetroAssets/?power=1#Acorn_A4) si seguo
 ## Manutenzione
 
 Le sei tappe aggiungono 35 configurazioni, comprese le varianti e l’Olivetti. Gli indirizzi originari di BBC Micro e Acorn Electron restano validi. I profili video sono associati al computer in `gallery/home-systems.mjs`. Le tavole ARM usano `gallery/acorn-desktop.mjs`. Rigenerare le viste con `node gallery/render-home.mjs`, poi eseguire `node gallery/update.mjs` e `node gallery/check.mjs`. Le tastiere, le sagome dei controller e gli abbinamenti sono descritti anche in [TASTIERE.md](TASTIERE.md) e [MOUSE.md](MOUSE.md).
+
+## Confronti fotografici dei frontali ARM
+
+| Tavole | Riferimenti e limiti |
+| --- | --- |
+| A305, A310, A410 e A440 | [A310](https://chrisacorns.computinghistory.org.uk/Pics/A3101A.JPG) e [A440](https://chrisacorns.computinghistory.org.uk/Pics/A440A.JPG) per la fessura asimmetrica. Per A305 e A410 la geometria è dedotta dalla serie. |
+| A410/1, A420/1, A440/1 e A540 | [Lettore A410/1](https://chrisacorns.computinghistory.org.uk/Pics/Acorn_A41012A.jpg), [targhetta 420/1](https://chrisacorns.computinghistory.org.uk/Pics/A4202B.jpg), [440/1](https://www.computinghistory.org.uk/det/6025/Acorn-Archimedes-A440-1/) e [spie del 540](https://chrisacorns.computinghistory.org.uk/Pics/A5401B.jpg). La grafica è ridisegnata. Il colore dei tasti funzione può cambiare con la tastiera abbinata. |
+| A3000, A3010 e A3020 | [Griglie e marchio A3000](https://chrisacorns.computinghistory.org.uk/Pics/A30002A.jpg), [A3010 verde](https://chrisacorns.computinghistory.org.uk/Pics/A30102B.jpg) e [A3020 rosso](https://chrisacorns.computinghistory.org.uk/Pics/A3020C-2.jpg). |
+| A4000 e A5000 | [A4000](https://chrisacorns.computinghistory.org.uk/Pics/A40001-B.jpg) e [A5000](https://chrisacorns.computinghistory.org.uk/Pics/A5000A1.jpg). Sul secondo si distinguono il vano inferiore e le spie sopra il marchio. Posizione delle spie sul primo approssimata. |
+| A7000 e A7000+ | Dettagli delle targhette [senza](https://chrisacorns.computinghistory.org.uk/Pics/A7000B.JPG) e [con il più](https://chrisacorns.computinghistory.org.uk/Pics/A7000%2B2.JPG). |
