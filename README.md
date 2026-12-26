@@ -265,6 +265,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
 | Dicembre 1981 | [Acorn BBC Micro Model B](https://www.computinghistory.org.uk/det/1345/Acorn-BBC-Micro-Model-B/) · lancio nel Regno Unito |
 | Dicembre 1981 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A) · 16 KB, avvio senza DFS. La scocca è comune al B. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCMicros.html). |
+| 1982 | [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7) · AZERTY a membrana. [Fonti](THOMSON.md). |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
@@ -282,6 +283,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
 | 1984 | [ZX Spectrum portoghese](https://loadzx.com/timexcomputerworld/zxspectrum/) · Variante con scocca nera ricavata dallo stampo del TS 1500 e targhetta argentata. [Anno di produzione indicativo](https://www.sinclaircollection.site/?page_id=425), mese non documentato. |
 | 1984 | [Timex Computer 2048](https://oldcomputer.info/8bit/timex2048/index.htm) · [Edizione PAL portoghese](https://loadzx.com/timexcomputerworld/tc2048/). |
+| 1984 | [Thomson TO7/70 · Meccanica](https://zurillion.github.io/RetroAssets/#Thomson_TO770_Meccanico) · QWERTY internazionale. [Fonti](THOMSON.md). |
+| 1984 | [Thomson TO7/70 · Gomma](https://zurillion.github.io/RetroAssets/#Thomson_TO770_Gomma) · AZERTY francese. [Fonti](THOMSON.md). |
 | 1984 | [Acorn Electron + Plus 3](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus3) · Lettore da 3½″ sul fianco e ADFS. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_Plus3UG.pdf#page=15). |
 | 1984 | [Acorn BBC Micro Model B · Germania](https://zurillion.github.io/RetroAssets/#BBC_Export_DE) · Anno indicativo. Econet e avvio Acorn OS. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCBDE.html). |
 | 1984 | [Acorn BBC Micro Model B · USA](https://zurillion.github.io/RetroAssets/#BBC_Export_US) · UNB09 con sintesi vocale e BASIC III. [Fonte](https://www.computinghistory.org.uk/det/33658/Acorn-BBC-Micro-%28US-Model-UNB09%29/). |

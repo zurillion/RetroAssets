@@ -30,6 +30,7 @@ function lamps(svg,id) {
   if(id==='Sinclair_QL') svg=svg.replace(/(id="(?:pc-)?alimentazione"[\s\S]*?)fill="url\(#(?:pc-)?guide\)"/,'$1fill="#ffdc39"');
   if(id==='Atari_XEGS') light('#33252a');
   if (/^Acorn_(Archimedes|A[3457]|Risc)/.test(id)) light('#26462d',green,true);
+  if (id.startsWith('Thomson_')) { light('#622124'); light('#254835',green); }
   if (id==='Olivetti_Prodest_PC_128') light('#254835',green);
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) { light('#772223',red,true); light('#772224',red,true); }
   if(id.startsWith('BBC_')) svg=svg.replace(/(id="(?:pc-)?spia-caps"[\s\S]*?)fill="url\(#(?:pc-)?redGlass\)"/,'$1fill="'+red+'"');

@@ -4,6 +4,8 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  to7:['TO7 · BASIC 1.0',40,25,'#101425','#40dcec','#40dcec'],
+  to70:['TO7/70 · MEMO7 BASIC 1.0',40,25,'#16202a','#72cacc','#72cacc'],
   pc128:['PC 128 · menu iniziale SIMIV',40,25,'#232184','#c5c6ff','#c5c6ff',8,8],
   prodest:['Prodest · scena pubblicitaria ricostruita',40,32,'#214570','#93bbd7','#93bbd7',8,8],
   usbasic:['BBC BASIC III · MODE 1 USA',40,25,white,black,black,8,8],
@@ -66,7 +68,7 @@ export function raster(id,internal) {
   const is=(...keys)=>keys.includes(key);
   const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
-    is('pc128')?'terminal':is('cpc','vic')?key:is('electron','prodest')?'acorn':'narrow';
+    is('to7','to70','pc128')?'terminal':is('cpc','vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
   function rect(x,y,a,b,color) {
@@ -122,6 +124,24 @@ export function raster(id,internal) {
     }
     case 'usbasic':
       lines(0,0,'>COLOR 2');line(0,1,'>PRINT "ACORN"','#ffff00');line(0,2,'ACORN','#ffff00');line(0,3,'>','#ffff00');rect(8,31,8,1,'#ffff00');break;
+    case 'to7':
+      lines(0,0,'LIST','10 FOR I=1 TO 5','20 PRINT "THOMSON TO7"','30 NEXT I','OK','RUN');
+      for (let i=0;i<5;i++) line(0,6+i,'THOMSON TO7');
+      line(0,11,'OK');block(0,12);break;
+    case 'to70': {
+      const blue='#293ea4',lime='#b0ef38';
+      for(const y of [16,168]){
+        rect(112,y,112,21,lime);rect(224,y,68,21,blue);
+        art+='<path fill="none" stroke="'+blue+'" stroke-width="3" d="M118 '+(y+5)+'h21m-11 0v13m19 -7a7 7 0 1 0 14 0a7 7 0 1 0 -14 0m3 0h8m33 -6h22l-14 13m-8 -8h10"/>';
+        art+=type.text('70',234,y+1,3,lime);
+      }
+      for(let j=0;j<3;j++){
+        rect(22,76+32*j,6,7,'#b3c9ff');line(5,9+4*j,String(j+1));
+      }
+      line(7,9,'BASIC MICROSOFT 1.0');
+      art+='<path stroke="'+fg+'" stroke-width="2" fill="none" d="M63 101h28v13H63ZM67 107h5m8 0h5m-13 6l3 -4h4l3 4M60 138l8 -3h48v6H68ZM117 138h31m-24 0q-6 10 2 6t2 -6m10 0q-6 10 2 6t2 -6"/>';
+      break;
+    }
     case 'pc128': {
       // Pagina di testa senza cartuccia. Marchio ridisegnato sul reticolo video.
       const violet='#6941d6',yellow='#ffff71';

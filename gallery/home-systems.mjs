@@ -47,3 +47,5 @@ pair(null,null,{"riscos3": "Acorn_A4"});
 pair('AKF52','Acorn AKF52',{"riscos31": "Acorn_A3010 Acorn_A3020 Acorn_A4000"});
 
 pair('AKF60','Acorn AKF60',{"riscos35": "Acorn_RiscPC_600 Acorn_RiscPC_Duo600", "riscos36": "Acorn_RiscPC_700 Acorn_A7000", "riscos37": "Acorn_RiscPC_StrongARM Acorn_A7000plus"});
+
+pair('Peritel','monitor RGB Péritel',{"to7": "Thomson_TO7", "to70": "Thomson_TO770_Gomma Thomson_TO770_Meccanico"});

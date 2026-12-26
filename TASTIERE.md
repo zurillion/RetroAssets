@@ -166,6 +166,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Thomson TO7/70 · Meccanica](https://zurillion.github.io/RetroAssets/#Thomson_TO770_Meccanico/tastiera) | 772 | 1080 | 71,5% |
+| [Thomson TO7/70 · Gomma](https://zurillion.github.io/RetroAssets/#Thomson_TO770_Gomma/tastiera) | 772 | 1080 | 71,5% |
+| [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7/tastiera) | 772 | 1080 | 71,5% |
 | [Macintosh Portable](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5120/tastiera) | 841 | 1162 | 72,4% |
 | [Macintosh Portable Backlit](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5126/tastiera) | 841 | 1162 | 72,4% |
 | [PowerBook 100](https://zurillion.github.io/RetroAssets/#PowerBook_100/tastiera) | 785 | 839 | 93,6% |

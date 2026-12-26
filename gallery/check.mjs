@@ -154,7 +154,7 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = [
+    const yearOnly = entry.id.startsWith('Thomson_') || [
       'Acorn_Archimedes_A440',
       'BBC_Export_US',
       'BBC_Export_DE',
