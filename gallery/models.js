@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Power_Macintosh_G3_AIO', 'Apple', 'Power Macintosh G3 All-in-One', '#bfcfda', '', '', 'Molar Mac G3 AIO PowerMac Zip M2980', 'AppleDesign Keyboard M2980 · Layout USA'],
+  ['Twentieth_Anniversary_Macintosh', 'Apple', 'Twentieth Anniversary Macintosh', '#dac19a', '', '', 'TAM 20th Spartacus Bose trackpad', 'Tastiera TAM con trackpad estraibile · Layout USA'],
   ['Power_Macintosh_5500', 'Apple', 'Power Macintosh 5500', '#b9daca', '', '', 'PowerMac Power Mac 5500/225 5500/275 PowerPC 603ev M2980'],
   ['Macintosh_Performa_5400_180', 'Apple', 'Macintosh Performa 5400/180', '#c4b8df', '', '', 'Performa 5400 nero black PPC 603e M2980', 'AppleDesign Keyboard nera · Layout USA'],
   ['Power_Macintosh_5400', 'Apple', 'Power Macintosh 5400', '#c4d5e6', '', '', 'PowerMac Power Mac 5400/120 5400/180 PowerPC 603e M2980'],
@@ -320,6 +322,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Twentieth_Anniversary_Macintosh: '1997-06',
+  Power_Macintosh_G3_AIO: '1998-04',
   Power_Macintosh_5200: '1995-04',
   Power_Macintosh_5300: '1995-08',
   Power_Macintosh_5400: '1996-04',
@@ -467,7 +471,7 @@ const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  lettore: 'Lettore floppy', cdrom: 'Lettore CD-ROM', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  lettore: 'Lettore floppy', cdrom: 'Lettore CD-ROM', zip: 'Unità Zip', trackpad: 'Trackpad', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };

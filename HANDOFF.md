@@ -4,13 +4,15 @@
 
 ## Ripartire in una nuova chat
 
-> Continuiamo RetroAssets in italiano. Apri il checkout in `/Users/giovanni/Documents/GitHub/RetroAssets` oppure il repository `zurillion/RetroAssets` su GitHub. Leggi `AGENTS.md` e `HANDOFF.md`, poi verifica lo stato corrente. L’ultimo modello aggiunto in questa chat è lo ZX Spectrum portoghese. Aspetta la mia indicazione sul prossimo modello.
+> Continuiamo RetroAssets in italiano. Apri il checkout in `/Users/giovanni/Documents/GitHub/RetroAssets` oppure il repository `zurillion/RetroAssets` su GitHub. Leggi `AGENTS.md` e `HANDOFF.md`, poi verifica lo stato corrente. Riprendi dai Macintosh modulari, a partire dal Macintosh II. La serie all-in-one è in pausa prima degli iMac G3.
 
 ### Stato alla chiusura della chat
 
-- **Ultimo aggiornamento del catalogo** · [fb8284e](https://github.com/zurillion/RetroAssets/commit/fb8284e8888b068ab84b66479f968a6c196c18f1) ha aggiunto lo [ZX Spectrum portoghese](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Portogallo). Pubblicato su entrambi i rami. Verificate sul sito le tre varianti, i dettagli e i download. Il commit di questo documento è successivo. Riparti dalla punta corrente, senza tornare al commit indicato.
-- **Controllo eseguito** · 66 schede raggruppate, 115 disegni completi, 359 dettagli, 115 PNG e 115 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
-- **Prossima attività** · Nessun modello già assegnato. Prima della parentesi Sinclair e Timex si lavorava sui Commodore. Gli ultimi di quel filone sono SX-64 e la famiglia Educator 64 / PET 64 / 4064. L’utente ha escluso i cloni dalla ricerca su Sinclair.
+- **Ultimo aggiornamento del catalogo** · [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh) e [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO). Il secondo è il Molar Mac con Zip opzionale.
+- **Controllo eseguito** · 86 schede raggruppate, 141 disegni completi, 537 dettagli, 141 PNG e 141 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
+- **Prossima attività** · Per indicazione di Giovanni, fermarsi dopo questi due modelli. Alla ripresa tornare ai primi Macintosh con monitor separato, iniziando dal **Macintosh II** e proseguendo con i successivi modulari.
+- **Segnalibro all-in-one** · Quando si tornerà agli all-in-one, iniziare dagli **iMac G3**, ancora da disegnare. Il Power Macintosh G3 All-in-One è già in catalogo.
+- **Altri filoni** · Ultimi Commodore trattati SX-64 e famiglia Educator 64 / PET 64 / 4064. L’utente ha escluso i cloni dalla ricerca su Sinclair.
 - **Ambiente** · Il checkout completo su questo Mac è nella cartella GitHub indicata sopra. La cartella della conversazione contiene prove e generatori temporanei. Non dipendere dalla loro presenza. Lascia fuori dal commit i file `.DS_Store` e le modifiche estranee.
 
 ### Come riprendere
