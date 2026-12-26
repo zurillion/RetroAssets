@@ -30,7 +30,7 @@ function type(id) {
     if (/_(128K|512Ke|Plus_Beige)$/.test(id)) return 'beige';
     if (id.endsWith('Plus_Platino')) return 'platinum';
     if (['Macintosh_TV','Macintosh_Performa_5400_180','Power_Macintosh_5500_275'].includes(id)) return 'tv';
-    if (/^Power_|_Performa|_LC_(III|475|5)|_Color_Classic|_Quadra_(800|605|610|650|660AV|840AV)/.test(id)) return 'adb2';
+    if (/^Power_|_Centris|_Performa|_Quadra_630|_LC_(III|475|5)|_Color_Classic|_Quadra_(800|605|610|650|660AV|840AV)/.test(id)) return 'adb2';
     return 'adb';
   }
   if (!stations[id] || !stations[id][0] || id==='Amiga_CD32') return;
@@ -160,7 +160,7 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
     if (/_LC_|_Classic|_II(vx|vi|si)|_TV/.test(id)) {
       target=right-56*s;
       ty=bottom-137*s;
-    } else if (id.includes('Quadra')) {
+    } else if (/Quadra|Centris/.test(id)) {
       target=right-2*s;
       ty=bottom-150*s;
     } else {

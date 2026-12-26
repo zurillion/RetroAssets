@@ -5,7 +5,8 @@ import { runInNewContext } from 'node:vm';
 
 import { monitorViews as expectedViews, monitorPaths, compose } from './monitors.mjs';
 import { keyboardMeasurements } from './keyboards.mjs';
-import { mice, mouseSizes as expectedSizes, mouseNames as expectedNames, mouseFile, mouseDetail, refreshMouse } from './mouse.mjs';
+import { gunzipSync } from 'node:zlib';
+import { withoutMouse, mice, mouseSizes as expectedSizes, mouseNames as expectedNames, mouseFile, mouseDetail, refreshMouse } from './mouse.mjs';
 import { home } from './home-systems.mjs';
 import { sceneInfo as homeScene } from './home-desktop.mjs';
 import { poweredAssets, powerFiles } from './power.mjs';
@@ -60,9 +61,9 @@ const png = files('PNG', '.png');
 const thumbs = files('gallery/thumbs', '.webp');
 const assets = [...svg, ...parts, ...png];
 const paths = new Set(assets);
-const { inventory, previewIds, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
+const { inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
   runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
-    '({inventory, previewIds, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
+    '({inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
   ].join('\n'));
 
 check(JSON.stringify(keyboardProfiles) === JSON.stringify(keyboardMeasurements(read('TASTIERE.md').toString())),
@@ -102,6 +103,18 @@ for (const {source,view,svg} of poweredAssets()) {
   check(read(view.path).toString() === svg,'Vista accesa da aggiornare · '+source);
 }
 check(JSON.stringify(powerViews) === JSON.stringify(powered),'Viste accese da aggiornare');
+for (const id of mice) {
+  const file = 'gallery/bare/'+id+'.js';
+  check(version(file) === bareVersions[id],'Versione senza mouse · '+id);
+  const data = JSON.parse(read(file).toString().slice('registerDrawings('.length,-3));
+  for (const source of ['SVG/'+id+'.svg',expectedViews[id]?.path].filter(Boolean)) {
+    for (const path of [source,powered[source]?.path].filter(Boolean)) {
+      const drawing = gunzipSync(Buffer.from(data[path],'base64')).toString();
+      check(!drawing.includes('id="mouse"') && drawing === withoutMouse(read(path).toString()),
+        'Disegno senza mouse · '+path);
+    }
+  }
+}
 const onPaths = powerFiles(powered);
 compare([...files('SVG/Accesi','.svg'),...files('PNG/Accesi','.png'),...files('gallery/thumbs/Accesi','.webp')].sort(),
   onPaths.slice().sort(), 'Vista accesa');
@@ -253,7 +266,7 @@ for (const id of macs) {
   check(powered[source]?.label === p.label && !!powered[source]?.png,'Schermo mancante · '+id);
   if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
 }
-const modular = [...drawings].filter(id => /^Macintosh_(II|Quadra_|LC_(originale|II|475))/.test(id));
+const modular = [...drawings].filter(id => /^(Macintosh_(II|Centris_|Quadra_|LC_(originale|II|475)|Performa_(?!5400))|Power_Macintosh_(?!5[2345]00|G3_AIO))/.test(id));
 const retro = [...drawings].filter(id => /^(Amiga_|Commodore_CDTV|Atari_(ATW|Falcon|Mega|Portfolio|ST|TT))/.test(id));
 compare(Object.keys(stations).sort(),retro.sort(),'Profilo Amiga o Atari');
 for (const id of retro) {

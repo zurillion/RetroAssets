@@ -56,7 +56,7 @@ nav .gh { gap:8px }
 }
 @media (max-width:460px) {
   .collection-switches { display:grid; grid-template-columns:auto auto }
-  .collection-switches .split-control:last-child { grid-column:1 / -1 }
+
 }
 @media (max-height:480px) and (orientation:landscape) {
   #monitor-label,#keyboard-label { display:none }
@@ -198,6 +198,9 @@ dialog::backdrop { background:#151519b8 }
   .expand { width:36px; height:36px }
   .tools { gap:8px }
   h1 { font-size:clamp(42px,4.6vw,54px) }
+}
+@media (max-width:1120px) {
+  .collection-switches { column-gap:16px }
 }
 @media (max-width:980px) {
   .intro { flex-direction:column; align-items:stretch; padding:32px 0 24px; gap:22px }

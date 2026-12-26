@@ -42,9 +42,9 @@ const lenses = ['#41493a','#50573b','#60694c','#41483a','#282d23','#35392c','#33
   '#b5cb51','#515743','#272b23','#5d6052','#424d3c'];
 function illuminate(rect,id) {
   const fill = rect.match(/ fill="([^"]+)"/)?.[1];
-  const slot = /^(Macintosh_(IIvi|IIvx|Quadra_650))$/.test(id)
+  const slot = /^(Macintosh_(IIvi|IIvx|Centris_650|Quadra_650))$/.test(id)
     ? 'x="569" y="271" width="6" height="12"' : 'x="31" y="119" width="5" height="5"';
-  const powerSlot = /IIvi|IIvx|Quadra_(650|610|660AV)/.test(id) && rect.includes(slot);
+  const powerSlot = /IIvi|IIvx|Centris_|Quadra_(650|610|660AV)/.test(id) && rect.includes(slot);
   if (!powerSlot && !lenses.includes(fill) && !(fill==='#272b24' && id!=='Macintosh_TV')) return rect;
   const amber = fill==='#272b23';
   const glow = amber ? '#ffa822' : '#89ff35';

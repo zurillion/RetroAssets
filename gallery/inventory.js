@@ -88,6 +88,9 @@ const inventory = [
   "SVG/Dragon_32.svg",
   "SVG/Macintosh_128K.svg",
   "SVG/Macintosh_512Ke.svg",
+  "SVG/Macintosh_Centris_610.svg",
+  "SVG/Macintosh_Centris_650.svg",
+  "SVG/Macintosh_Centris_660AV.svg",
   "SVG/Macintosh_Classic.svg",
   "SVG/Macintosh_ClassicII.svg",
   "SVG/Macintosh_Color_Classic.svg",
@@ -468,6 +471,36 @@ const inventory = [
   "SVG/More/Macintosh_512Ke_tastiera.svg",
   "SVG/More/Macintosh_512Ke_tastierino.svg",
   "SVG/More/Macintosh_512Ke_unita.svg",
+  "SVG/More/Macintosh_Centris_610_cdrom.svg",
+  "SVG/More/Macintosh_Centris_610_comandi.svg",
+  "SVG/More/Macintosh_Centris_610_cursori.svg",
+  "SVG/More/Macintosh_Centris_610_frontale.svg",
+  "SVG/More/Macintosh_Centris_610_lettore.svg",
+  "SVG/More/Macintosh_Centris_610_mouse.svg",
+  "SVG/More/Macintosh_Centris_610_targhetta.svg",
+  "SVG/More/Macintosh_Centris_610_tastiera.svg",
+  "SVG/More/Macintosh_Centris_610_tastierino.svg",
+  "SVG/More/Macintosh_Centris_610_unita.svg",
+  "SVG/More/Macintosh_Centris_650_cdrom.svg",
+  "SVG/More/Macintosh_Centris_650_comandi.svg",
+  "SVG/More/Macintosh_Centris_650_cursori.svg",
+  "SVG/More/Macintosh_Centris_650_frontale.svg",
+  "SVG/More/Macintosh_Centris_650_lettore.svg",
+  "SVG/More/Macintosh_Centris_650_mouse.svg",
+  "SVG/More/Macintosh_Centris_650_targhetta.svg",
+  "SVG/More/Macintosh_Centris_650_tastiera.svg",
+  "SVG/More/Macintosh_Centris_650_tastierino.svg",
+  "SVG/More/Macintosh_Centris_650_unita.svg",
+  "SVG/More/Macintosh_Centris_660AV_cdrom.svg",
+  "SVG/More/Macintosh_Centris_660AV_comandi.svg",
+  "SVG/More/Macintosh_Centris_660AV_cursori.svg",
+  "SVG/More/Macintosh_Centris_660AV_frontale.svg",
+  "SVG/More/Macintosh_Centris_660AV_lettore.svg",
+  "SVG/More/Macintosh_Centris_660AV_mouse.svg",
+  "SVG/More/Macintosh_Centris_660AV_targhetta.svg",
+  "SVG/More/Macintosh_Centris_660AV_tastiera.svg",
+  "SVG/More/Macintosh_Centris_660AV_tastierino.svg",
+  "SVG/More/Macintosh_Centris_660AV_unita.svg",
   "SVG/More/Macintosh_ClassicII_lettore.svg",
   "SVG/More/Macintosh_ClassicII_logo.svg",
   "SVG/More/Macintosh_ClassicII_mouse.svg",
@@ -995,6 +1028,9 @@ const inventory = [
   "PNG/Dragon_32.png",
   "PNG/Macintosh_128K.png",
   "PNG/Macintosh_512Ke.png",
+  "PNG/Macintosh_Centris_610.png",
+  "PNG/Macintosh_Centris_650.png",
+  "PNG/Macintosh_Centris_660AV.png",
   "PNG/Macintosh_Classic.png",
   "PNG/Macintosh_ClassicII.png",
   "PNG/Macintosh_Color_Classic.png",
@@ -1159,6 +1195,9 @@ const previewIds = [
   "Dragon_32",
   "Macintosh_128K",
   "Macintosh_512Ke",
+  "Macintosh_Centris_610",
+  "Macintosh_Centris_650",
+  "Macintosh_Centris_660AV",
   "Macintosh_Classic",
   "Macintosh_ClassicII",
   "Macintosh_Color_Classic",
@@ -1234,7 +1273,11 @@ const previewIds = [
   "ZX_Spectrum_Plus3",
   "ZX_Spectrum_Portogallo"
 ];
+const bareVersions = {"Macintosh_Centris_660AV":"44c1eafef344","Macintosh_Centris_650":"548ed90f7b11","Macintosh_Centris_610":"4c8f694cb658","Macintosh_128K":"0ddc12ac9a02","Macintosh_Plus_Beige":"465a82573827","Macintosh_512Ke":"16d0d38366b5","Macintosh_Plus_Platino":"dd1c8b1912d0","Macintosh_SE_Dual":"ea93387a470b","Macintosh_SE_HD":"2989f911d97a","Macintosh_SE30":"977d1cc93b2a","Macintosh_SE_FDHD":"f98a474f82f0","Macintosh_Classic":"31187aeba6b1","Macintosh_ClassicII":"c579675a8d98","Macintosh_II":"340ba8200443","Macintosh_IIx":"5cfbc3896aea","Macintosh_IIcx":"a03c88217066","Macintosh_IIci":"e32944fb1667","Macintosh_IIfx":"b65b03f8d5da","Macintosh_IIsi":"17eecefee45e","Macintosh_LC_originale":"1f180c24ef5b","Macintosh_LC_II":"137d2a0fce20","Macintosh_Quadra_700":"21373628af3d","Macintosh_Quadra_900":"4e0cdc85392a","Macintosh_Quadra_950":"32c2b20b3697","Macintosh_IIvi":"f2f1ffb1db56","Macintosh_IIvx":"9bcbff7e9430","Macintosh_LC_III":"5a22af8f1869","Macintosh_Quadra_800":"d46173b7205a","Macintosh_Color_Classic":"21eca696898b","Macintosh_LC_520":"0eb050a8cd9f","Macintosh_Quadra_840AV":"c6eea0a55379","Macintosh_Quadra_660AV":"f1f89c70d91b","Macintosh_LC_IIIPlus":"c9545649d786","Macintosh_LC_475":"f571ee9449e3","Macintosh_Quadra_605":"36354edafed3","Macintosh_Quadra_610":"3d42196c3d10","Macintosh_Quadra_650":"974e8ca14b98","Macintosh_Color_ClassicII":"b574b10c47c8","Macintosh_TV":"db9dc5a0b6aa","Macintosh_LC_550":"ab97a5c06005","Macintosh_LC_575":"d624a760b776","Macintosh_LC_580":"04986d43ae89","Power_Macintosh_5200":"e78121de40d7","Power_Macintosh_5300":"f23db6350b9f","Power_Macintosh_5400_120":"e2b08ff69664","Macintosh_Performa_5400_180":"481d9af5f6a0","Power_Macintosh_5400_180":"cb5c8a04548f","Power_Macintosh_5500_225":"fb20537ebfac","Power_Macintosh_5500_275":"43b4a0dfe7c6","Power_Macintosh_G3_AIO":"e9912b8785e9","Amiga_1000":"a8e8ff5b8cb7","Amiga_500_Prima_serie":"e4446ed5fd72","Amiga_500":"cab97d71632d","Amiga_500_A500":"20ddd3643db0","Amiga_500_Plus":"2d53a7241402","Amiga_2000":"e23406c426eb","Amiga_2000_1500":"1e5c44e68426","Amiga_2000_2500":"988a49cda556","Amiga_3000":"85d308a908e7","Amiga_3000_T":"c10e577623b8","Amiga_3000_UX":"011efe623a86","Amiga_600":"1b2e76137351","Amiga_600_HD":"79dca815250d","Amiga_1200":"bbe036930dd1","Amiga_1200_HD":"3cf0fa293b3e","Amiga_4000":"6daa0c379700","Amiga_4000_030":"2913259fe004","Amiga_4000_T":"52a3ca1081fd","Commodore_CDTV":"290655a22a66","Atari_ST_520ST":"66c1540d8c70","Atari_ST_260ST":"24a5e16f2e1c","Atari_ST_520STplus":"9fcc6e894851","Atari_ST_520STM":"d3b4a10aff33","Atari_ST_520STF":"f946c39b7cf1","Atari_ST_1040STF":"6f096f1aaefd","Atari_ST_520STFM":"e3eb03605a0a","Atari_ST_1040STFM":"f853985f6558","Atari_ST_520STE":"8516425d1210","Atari_ST_1040STE":"c123b93ce553","Atari_Mega_ST_ST2":"ff693df18aea","Atari_Mega_ST_ST4":"ee27da42faec","Atari_Mega_ST_1":"7952dad07be6","Atari_Mega_ST_2":"818cb1169f50","Atari_Mega_ST_4":"4e3079810939","Atari_Mega_STE":"08d2554f9d28","Atari_TT030":"447f165c9805","Atari_Falcon030":"6f4a2298afcf","Atari_ATW800":"4a3fc7bb7c8b"};
 const mouseNames = {
+  "Macintosh_Centris_660AV": "Apple Desktop Bus Mouse II M2706",
+  "Macintosh_Centris_650": "Apple Desktop Bus Mouse II M2706",
+  "Macintosh_Centris_610": "Apple Desktop Bus Mouse II M2706",
   "Macintosh_128K": "Apple Macintosh Mouse M0100",
   "Macintosh_Plus_Beige": "Apple Macintosh Mouse M0100",
   "Macintosh_512Ke": "Apple Macintosh Mouse M0100",
@@ -1321,8 +1364,8 @@ const mouseNames = {
   "Atari_Falcon030": "Atari STM1",
   "Atari_ATW800": "Atari STM1"
 };
-const keyboardProfiles = {"Amiga_1000":{"type":"Separata","ratio":"89,9%"},"Amiga_2000":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_1500":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_2500":{"type":"Separata","ratio":"103,6%"},"Amiga_3000":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_UX":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000":{"type":"Separata","ratio":"123,4%"},"Amiga_4000_030":{"type":"Separata","ratio":"123,4%"},"Atari_ATW800":{"type":"Separata","ratio":"276,5%"},"Atari_Mega_STE":{"type":"Separata","ratio":"101,0%"},"Atari_Mega_ST_1":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_4":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST4":{"type":"Separata","ratio":"138,9%"},"Atari_TT030":{"type":"Separata","ratio":"100,6%"},"Atari_XEGS":{"type":"Separata","ratio":"107,7%"},"Commodore_128_D":{"type":"Separata","ratio":"103,7%"},"Commodore_128_DCR":{"type":"Separata","ratio":"103,7%"},"Commodore_CDTV":{"type":"Separata","ratio":"110,8%"},"Commodore_SX-64":{"type":"Separata","ratio":"96,0%"},"Macintosh_128K":{"type":"Separata","ratio":"136,6%"},"Macintosh_512Ke":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Beige":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Platino":{"type":"Separata","ratio":"160,6%"},"Macintosh_Classic":{"type":"Separata","ratio":"164,3%"},"Macintosh_ClassicII":{"type":"Separata","ratio":"164,3%"},"Macintosh_Color_Classic":{"type":"Separata","ratio":"161,0%"},"Macintosh_Color_ClassicII":{"type":"Separata","ratio":"161,0%"},"Macintosh_II":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIfx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIci":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIcx":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIsi":{"type":"Separata","ratio":"128,6%"},"Macintosh_IIvi":{"type":"Separata","ratio":"122,7%"},"Macintosh_IIvx":{"type":"Separata","ratio":"122,7%"},"Macintosh_LC_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_II":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_III":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_IIIPlus":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_originale":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_520":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_550":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_575":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_580":{"type":"Separata","ratio":"118,1%"},"Macintosh_TV":{"type":"Separata","ratio":"118,1%"},"Macintosh_Performa_5400_180":{"type":"Separata","ratio":"123,9%"},"Macintosh_Quadra_605":{"type":"Separata","ratio":"153,2%"},"Macintosh_Quadra_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Quadra_700":{"type":"Separata","ratio":"340,5%"},"Macintosh_Quadra_800":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_840AV":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_900":{"type":"Separata","ratio":"210,2%"},"Macintosh_Quadra_950":{"type":"Separata","ratio":"210,2%"},"Macintosh_SE30":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_Dual":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_FDHD":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_HD":{"type":"Separata","ratio":"170,0%"},"Power_Macintosh_5200":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5300":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_120":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_180":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_225":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_275":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_G3_AIO":{"type":"Separata","ratio":"116,4%"},"Twentieth_Anniversary_Macintosh":{"type":"Separata","ratio":"69,2%"},"Acorn_Electron":{"type":"Integrata","ratio":"83,9%"},"Amiga_1200":{"type":"Integrata","ratio":"95,8%"},"Amiga_1200_HD":{"type":"Integrata","ratio":"95,8%"},"Amiga_500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_A500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Plus":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Prima_serie":{"type":"Integrata","ratio":"95,8%"},"Amiga_600":{"type":"Integrata","ratio":"93,2%"},"Amiga_600_HD":{"type":"Integrata","ratio":"93,2%"},"Amstrad_CPC_464":{"type":"Integrata","ratio":"65,6%"},"Apple_IIc":{"type":"Integrata","ratio":"95,9%"},"Apple_IIc_Plus":{"type":"Integrata","ratio":"96,1%"},"Apple_IIe":{"type":"Integrata","ratio":"77,3%"},"Atari_1200XL":{"type":"Integrata","ratio":"76,1%"},"Atari_130XE":{"type":"Integrata","ratio":"82,1%"},"Atari_65XE":{"type":"Integrata","ratio":"82,1%"},"Atari_800XE":{"type":"Integrata","ratio":"82,1%"},"Atari_400":{"type":"Integrata","ratio":"70,2%"},"Atari_600XL":{"type":"Integrata","ratio":"77,1%"},"Atari_800":{"type":"Integrata","ratio":"70,2%"},"Atari_800XL":{"type":"Integrata","ratio":"77,9%"},"Atari_Falcon030":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_260ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STplus":{"type":"Integrata","ratio":"92,5%"},"Atari_Portfolio":{"type":"Integrata","ratio":"84,7%"},"Atari_ST_Book":{"type":"Integrata","ratio":"94,5%"},"Atari_STacy_1":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_2":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_4":{"type":"Integrata","ratio":"93,3%"},"BBC_Micro":{"type":"Integrata","ratio":"77,8%"},"Commodore_116":{"type":"Integrata","ratio":"89,3%"},"Commodore_128":{"type":"Integrata","ratio":"91,8%"},"Commodore_16":{"type":"Integrata","ratio":"90,2%"},"Commodore_64":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Aldi":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_G":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Silver_Label":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Computer":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Eurostile":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VIC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_C":{"type":"Integrata","ratio":"90,3%"},"Commodore_64_C_seconda_serie":{"type":"Integrata","ratio":"90,3%"},"Commodore_Educator_64":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_4064":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_PET":{"type":"Integrata","ratio":"89,7%"},"Commodore_MAX_Machine":{"type":"Integrata","ratio":"78,3%"},"Commodore_Plus_4":{"type":"Integrata","ratio":"90,1%"},"Commodore_VIC-20_1001":{"type":"Integrata","ratio":"90,4%"},"Commodore_VIC-20_PET":{"type":"Integrata","ratio":"90,4%"},"DK_Tronics":{"type":"Integrata","ratio":"83,2%"},"Dragon_32":{"type":"Integrata","ratio":"84,1%"},"Oric-1":{"type":"Integrata","ratio":"95,4%"},"Oric_Atmos":{"type":"Integrata","ratio":"97,8%"},"Philips_VG-8020":{"type":"Integrata","ratio":"89,6%"},"Sinclair_QL":{"type":"Integrata","ratio":"67,1%"},"TI-99_4A":{"type":"Integrata","ratio":"59,1%"},"TRS-80_Color_Computer_1":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_1_Logo_SX":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_2":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Color_Computer_2_64K":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Model_I":{"type":"Integrata","ratio":"64,6%"},"TRS-80_Model_I_Keypad":{"type":"Integrata","ratio":"83,2%"},"Timex_Computer_2048":{"type":"Integrata","ratio":"85,2%"},"Timex_Computer_2068_Black":{"type":"Integrata","ratio":"62,7%"},"Timex_Computer_2068_Silver":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_2068":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_1000":{"type":"Integrata","ratio":"88,0%"},"Timex_Sinclair_1500":{"type":"Integrata","ratio":"90,5%"},"ZX80":{"type":"Integrata","ratio":"83,9%"},"ZX81":{"type":"Integrata","ratio":"88,0%"},"ZX_Spectrum_128K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_128K_Colori_48K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_48K":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Issue_1":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Portogallo":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Plus":{"type":"Integrata","ratio":"81,1%"},"ZX_Spectrum_Plus2":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus2_AB":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus3":{"type":"Integrata","ratio":"62,2%"}};
-const mouseSizes = {"Macintosh_128K":{"w":62,"h":97,"estimated":false},"Macintosh_Plus_Beige":{"w":62,"h":97,"estimated":false},"Macintosh_512Ke":{"w":62,"h":97,"estimated":false},"Macintosh_Plus_Platino":{"w":62,"h":97,"estimated":false},"Macintosh_SE_Dual":{"w":53,"h":97,"estimated":false},"Macintosh_SE_HD":{"w":53,"h":97,"estimated":false},"Macintosh_SE30":{"w":53,"h":97,"estimated":false},"Macintosh_SE_FDHD":{"w":53,"h":97,"estimated":false},"Macintosh_Classic":{"w":53,"h":97,"estimated":false},"Macintosh_ClassicII":{"w":53,"h":97,"estimated":false},"Macintosh_II":{"w":53,"h":97,"estimated":false},"Macintosh_IIx":{"w":53,"h":97,"estimated":false},"Macintosh_IIcx":{"w":53,"h":97,"estimated":false},"Macintosh_IIci":{"w":53,"h":97,"estimated":false},"Macintosh_IIfx":{"w":53,"h":97,"estimated":false},"Macintosh_IIsi":{"w":53,"h":97,"estimated":false},"Macintosh_LC_originale":{"w":53,"h":97,"estimated":false},"Macintosh_LC_II":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_700":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_900":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_950":{"w":53,"h":97,"estimated":false},"Macintosh_IIvi":{"w":53,"h":97,"estimated":false},"Macintosh_IIvx":{"w":53,"h":97,"estimated":false},"Macintosh_LC_III":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_800":{"w":62,"h":106,"estimated":false},"Macintosh_Color_Classic":{"w":62,"h":106,"estimated":false},"Macintosh_LC_520":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_840AV":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_660AV":{"w":62,"h":106,"estimated":false},"Macintosh_LC_IIIPlus":{"w":62,"h":106,"estimated":false},"Macintosh_LC_475":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_605":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_610":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_650":{"w":62,"h":106,"estimated":false},"Macintosh_Color_ClassicII":{"w":62,"h":106,"estimated":false},"Macintosh_TV":{"w":62,"h":106,"estimated":false},"Macintosh_LC_550":{"w":62,"h":106,"estimated":false},"Macintosh_LC_575":{"w":62,"h":106,"estimated":false},"Macintosh_LC_580":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5200":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5300":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5400_120":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_5400_180":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5400_180":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5500_225":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5500_275":{"w":62,"h":106,"estimated":false},"Power_Macintosh_G3_AIO":{"w":62,"h":106,"estimated":false},"Amiga_1000":{"w":67,"h":108,"estimated":true},"Amiga_500_Prima_serie":{"w":67,"h":108,"estimated":true},"Amiga_500":{"w":67,"h":108,"estimated":true},"Amiga_500_A500":{"w":67,"h":108,"estimated":true},"Amiga_500_Plus":{"w":67,"h":108,"estimated":true},"Amiga_2000":{"w":67,"h":108,"estimated":true},"Amiga_2000_1500":{"w":67,"h":108,"estimated":true},"Amiga_2000_2500":{"w":67,"h":108,"estimated":true},"Amiga_3000":{"w":65,"h":103,"estimated":true},"Amiga_3000_T":{"w":65,"h":103,"estimated":true},"Amiga_3000_UX":{"w":65,"h":103,"estimated":true},"Amiga_600":{"w":67,"h":108,"estimated":true},"Amiga_600_HD":{"w":67,"h":108,"estimated":true},"Amiga_1200":{"w":60,"h":105,"estimated":true},"Amiga_1200_HD":{"w":60,"h":105,"estimated":true},"Amiga_4000":{"w":60,"h":105,"estimated":true},"Amiga_4000_030":{"w":60,"h":105,"estimated":true},"Amiga_4000_T":{"w":60,"h":105,"estimated":true},"Commodore_CDTV":{"w":60,"h":105,"estimated":true},"Atari_ST_520ST":{"w":62,"h":99,"estimated":false},"Atari_ST_260ST":{"w":62,"h":99,"estimated":false},"Atari_ST_520STplus":{"w":62,"h":99,"estimated":false},"Atari_ST_520STM":{"w":62,"h":99,"estimated":false},"Atari_ST_520STF":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STF":{"w":62,"h":99,"estimated":false},"Atari_ST_520STFM":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STFM":{"w":62,"h":99,"estimated":false},"Atari_ST_520STE":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STE":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_ST2":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_ST4":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_1":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_2":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_4":{"w":62,"h":99,"estimated":false},"Atari_Mega_STE":{"w":62,"h":99,"estimated":false},"Atari_TT030":{"w":62,"h":99,"estimated":false},"Atari_Falcon030":{"w":62,"h":99,"estimated":false},"Atari_ATW800":{"w":62,"h":99,"estimated":false}};
+const keyboardProfiles = {"Macintosh_Centris_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Centris_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Centris_660AV":{"type":"Separata","ratio":"114,7%"},"Amiga_1000":{"type":"Separata","ratio":"89,9%"},"Amiga_2000":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_1500":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_2500":{"type":"Separata","ratio":"103,6%"},"Amiga_3000":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_UX":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000":{"type":"Separata","ratio":"123,4%"},"Amiga_4000_030":{"type":"Separata","ratio":"123,4%"},"Atari_ATW800":{"type":"Separata","ratio":"276,5%"},"Atari_Mega_STE":{"type":"Separata","ratio":"101,0%"},"Atari_Mega_ST_1":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_4":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST4":{"type":"Separata","ratio":"138,9%"},"Atari_TT030":{"type":"Separata","ratio":"100,6%"},"Atari_XEGS":{"type":"Separata","ratio":"107,7%"},"Commodore_128_D":{"type":"Separata","ratio":"103,7%"},"Commodore_128_DCR":{"type":"Separata","ratio":"103,7%"},"Commodore_CDTV":{"type":"Separata","ratio":"110,8%"},"Commodore_SX-64":{"type":"Separata","ratio":"96,0%"},"Macintosh_128K":{"type":"Separata","ratio":"136,6%"},"Macintosh_512Ke":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Beige":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Platino":{"type":"Separata","ratio":"160,6%"},"Macintosh_Classic":{"type":"Separata","ratio":"164,3%"},"Macintosh_ClassicII":{"type":"Separata","ratio":"164,3%"},"Macintosh_Color_Classic":{"type":"Separata","ratio":"161,0%"},"Macintosh_Color_ClassicII":{"type":"Separata","ratio":"161,0%"},"Macintosh_II":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIfx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIci":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIcx":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIsi":{"type":"Separata","ratio":"128,6%"},"Macintosh_IIvi":{"type":"Separata","ratio":"122,7%"},"Macintosh_IIvx":{"type":"Separata","ratio":"122,7%"},"Macintosh_LC_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_II":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_III":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_IIIPlus":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_originale":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_520":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_550":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_575":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_580":{"type":"Separata","ratio":"118,1%"},"Macintosh_TV":{"type":"Separata","ratio":"118,1%"},"Macintosh_Performa_5400_180":{"type":"Separata","ratio":"123,9%"},"Macintosh_Quadra_605":{"type":"Separata","ratio":"153,2%"},"Macintosh_Quadra_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Quadra_700":{"type":"Separata","ratio":"340,5%"},"Macintosh_Quadra_800":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_840AV":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_900":{"type":"Separata","ratio":"210,2%"},"Macintosh_Quadra_950":{"type":"Separata","ratio":"210,2%"},"Macintosh_SE30":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_Dual":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_FDHD":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_HD":{"type":"Separata","ratio":"170,0%"},"Power_Macintosh_5200":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5300":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_120":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_180":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_225":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_275":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_G3_AIO":{"type":"Separata","ratio":"116,4%"},"Twentieth_Anniversary_Macintosh":{"type":"Separata","ratio":"69,2%"},"Acorn_Electron":{"type":"Integrata","ratio":"83,9%"},"Amiga_1200":{"type":"Integrata","ratio":"95,8%"},"Amiga_1200_HD":{"type":"Integrata","ratio":"95,8%"},"Amiga_500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_A500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Plus":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Prima_serie":{"type":"Integrata","ratio":"95,8%"},"Amiga_600":{"type":"Integrata","ratio":"93,2%"},"Amiga_600_HD":{"type":"Integrata","ratio":"93,2%"},"Amstrad_CPC_464":{"type":"Integrata","ratio":"65,6%"},"Apple_IIc":{"type":"Integrata","ratio":"95,9%"},"Apple_IIc_Plus":{"type":"Integrata","ratio":"96,1%"},"Apple_IIe":{"type":"Integrata","ratio":"77,3%"},"Atari_1200XL":{"type":"Integrata","ratio":"76,1%"},"Atari_130XE":{"type":"Integrata","ratio":"82,1%"},"Atari_65XE":{"type":"Integrata","ratio":"82,1%"},"Atari_800XE":{"type":"Integrata","ratio":"82,1%"},"Atari_400":{"type":"Integrata","ratio":"70,2%"},"Atari_600XL":{"type":"Integrata","ratio":"77,1%"},"Atari_800":{"type":"Integrata","ratio":"70,2%"},"Atari_800XL":{"type":"Integrata","ratio":"77,9%"},"Atari_Falcon030":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_260ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STplus":{"type":"Integrata","ratio":"92,5%"},"Atari_Portfolio":{"type":"Integrata","ratio":"84,7%"},"Atari_ST_Book":{"type":"Integrata","ratio":"94,5%"},"Atari_STacy_1":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_2":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_4":{"type":"Integrata","ratio":"93,3%"},"BBC_Micro":{"type":"Integrata","ratio":"77,8%"},"Commodore_116":{"type":"Integrata","ratio":"89,3%"},"Commodore_128":{"type":"Integrata","ratio":"91,8%"},"Commodore_16":{"type":"Integrata","ratio":"90,2%"},"Commodore_64":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Aldi":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_G":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Silver_Label":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Computer":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Eurostile":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VIC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_C":{"type":"Integrata","ratio":"90,3%"},"Commodore_64_C_seconda_serie":{"type":"Integrata","ratio":"90,3%"},"Commodore_Educator_64":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_4064":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_PET":{"type":"Integrata","ratio":"89,7%"},"Commodore_MAX_Machine":{"type":"Integrata","ratio":"78,3%"},"Commodore_Plus_4":{"type":"Integrata","ratio":"90,1%"},"Commodore_VIC-20_1001":{"type":"Integrata","ratio":"90,4%"},"Commodore_VIC-20_PET":{"type":"Integrata","ratio":"90,4%"},"DK_Tronics":{"type":"Integrata","ratio":"83,2%"},"Dragon_32":{"type":"Integrata","ratio":"84,1%"},"Oric-1":{"type":"Integrata","ratio":"95,4%"},"Oric_Atmos":{"type":"Integrata","ratio":"97,8%"},"Philips_VG-8020":{"type":"Integrata","ratio":"89,6%"},"Sinclair_QL":{"type":"Integrata","ratio":"67,1%"},"TI-99_4A":{"type":"Integrata","ratio":"59,1%"},"TRS-80_Color_Computer_1":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_1_Logo_SX":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_2":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Color_Computer_2_64K":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Model_I":{"type":"Integrata","ratio":"64,6%"},"TRS-80_Model_I_Keypad":{"type":"Integrata","ratio":"83,2%"},"Timex_Computer_2048":{"type":"Integrata","ratio":"85,2%"},"Timex_Computer_2068_Black":{"type":"Integrata","ratio":"62,7%"},"Timex_Computer_2068_Silver":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_2068":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_1000":{"type":"Integrata","ratio":"88,0%"},"Timex_Sinclair_1500":{"type":"Integrata","ratio":"90,5%"},"ZX80":{"type":"Integrata","ratio":"83,9%"},"ZX81":{"type":"Integrata","ratio":"88,0%"},"ZX_Spectrum_128K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_128K_Colori_48K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_48K":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Issue_1":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Portogallo":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Plus":{"type":"Integrata","ratio":"81,1%"},"ZX_Spectrum_Plus2":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus2_AB":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus3":{"type":"Integrata","ratio":"62,2%"}};
+const mouseSizes = {"Macintosh_Centris_660AV":{"w":62,"h":106,"estimated":false},"Macintosh_Centris_650":{"w":62,"h":106,"estimated":false},"Macintosh_Centris_610":{"w":62,"h":106,"estimated":false},"Macintosh_128K":{"w":62,"h":97,"estimated":false},"Macintosh_Plus_Beige":{"w":62,"h":97,"estimated":false},"Macintosh_512Ke":{"w":62,"h":97,"estimated":false},"Macintosh_Plus_Platino":{"w":62,"h":97,"estimated":false},"Macintosh_SE_Dual":{"w":53,"h":97,"estimated":false},"Macintosh_SE_HD":{"w":53,"h":97,"estimated":false},"Macintosh_SE30":{"w":53,"h":97,"estimated":false},"Macintosh_SE_FDHD":{"w":53,"h":97,"estimated":false},"Macintosh_Classic":{"w":53,"h":97,"estimated":false},"Macintosh_ClassicII":{"w":53,"h":97,"estimated":false},"Macintosh_II":{"w":53,"h":97,"estimated":false},"Macintosh_IIx":{"w":53,"h":97,"estimated":false},"Macintosh_IIcx":{"w":53,"h":97,"estimated":false},"Macintosh_IIci":{"w":53,"h":97,"estimated":false},"Macintosh_IIfx":{"w":53,"h":97,"estimated":false},"Macintosh_IIsi":{"w":53,"h":97,"estimated":false},"Macintosh_LC_originale":{"w":53,"h":97,"estimated":false},"Macintosh_LC_II":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_700":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_900":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_950":{"w":53,"h":97,"estimated":false},"Macintosh_IIvi":{"w":53,"h":97,"estimated":false},"Macintosh_IIvx":{"w":53,"h":97,"estimated":false},"Macintosh_LC_III":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_800":{"w":62,"h":106,"estimated":false},"Macintosh_Color_Classic":{"w":62,"h":106,"estimated":false},"Macintosh_LC_520":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_840AV":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_660AV":{"w":62,"h":106,"estimated":false},"Macintosh_LC_IIIPlus":{"w":62,"h":106,"estimated":false},"Macintosh_LC_475":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_605":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_610":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_650":{"w":62,"h":106,"estimated":false},"Macintosh_Color_ClassicII":{"w":62,"h":106,"estimated":false},"Macintosh_TV":{"w":62,"h":106,"estimated":false},"Macintosh_LC_550":{"w":62,"h":106,"estimated":false},"Macintosh_LC_575":{"w":62,"h":106,"estimated":false},"Macintosh_LC_580":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5200":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5300":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5400_120":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_5400_180":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5400_180":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5500_225":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5500_275":{"w":62,"h":106,"estimated":false},"Power_Macintosh_G3_AIO":{"w":62,"h":106,"estimated":false},"Amiga_1000":{"w":67,"h":108,"estimated":true},"Amiga_500_Prima_serie":{"w":67,"h":108,"estimated":true},"Amiga_500":{"w":67,"h":108,"estimated":true},"Amiga_500_A500":{"w":67,"h":108,"estimated":true},"Amiga_500_Plus":{"w":67,"h":108,"estimated":true},"Amiga_2000":{"w":67,"h":108,"estimated":true},"Amiga_2000_1500":{"w":67,"h":108,"estimated":true},"Amiga_2000_2500":{"w":67,"h":108,"estimated":true},"Amiga_3000":{"w":65,"h":103,"estimated":true},"Amiga_3000_T":{"w":65,"h":103,"estimated":true},"Amiga_3000_UX":{"w":65,"h":103,"estimated":true},"Amiga_600":{"w":67,"h":108,"estimated":true},"Amiga_600_HD":{"w":67,"h":108,"estimated":true},"Amiga_1200":{"w":60,"h":105,"estimated":true},"Amiga_1200_HD":{"w":60,"h":105,"estimated":true},"Amiga_4000":{"w":60,"h":105,"estimated":true},"Amiga_4000_030":{"w":60,"h":105,"estimated":true},"Amiga_4000_T":{"w":60,"h":105,"estimated":true},"Commodore_CDTV":{"w":60,"h":105,"estimated":true},"Atari_ST_520ST":{"w":62,"h":99,"estimated":false},"Atari_ST_260ST":{"w":62,"h":99,"estimated":false},"Atari_ST_520STplus":{"w":62,"h":99,"estimated":false},"Atari_ST_520STM":{"w":62,"h":99,"estimated":false},"Atari_ST_520STF":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STF":{"w":62,"h":99,"estimated":false},"Atari_ST_520STFM":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STFM":{"w":62,"h":99,"estimated":false},"Atari_ST_520STE":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STE":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_ST2":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_ST4":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_1":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_2":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_4":{"w":62,"h":99,"estimated":false},"Atari_Mega_STE":{"w":62,"h":99,"estimated":false},"Atari_TT030":{"w":62,"h":99,"estimated":false},"Atari_Falcon030":{"w":62,"h":99,"estimated":false},"Atari_ATW800":{"w":62,"h":99,"estimated":false}};
 const monitorViews = {
   "Macintosh_II": {
     "display": "AppleColor_13",
@@ -1436,6 +1479,13 @@ const monitorViews = {
     "png": "PNG/Monitor/Macintosh_Quadra_610_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_610_monitor.webp"
   },
+  "Macintosh_Centris_610": {
+    "display": "Color_14",
+    "name": "Apple Macintosh Color Display 14″",
+    "path": "SVG/Monitor/Macintosh_Centris_610_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Centris_610_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Centris_610_monitor.webp"
+  },
   "Macintosh_Quadra_800": {
     "display": "Color_16",
     "name": "Apple Macintosh 16″ Color Display",
@@ -1464,6 +1514,13 @@ const monitorViews = {
     "png": "PNG/Monitor/Macintosh_Quadra_650_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_650_monitor.webp"
   },
+  "Macintosh_Centris_650": {
+    "display": "Color_16",
+    "name": "Apple Macintosh 16″ Color Display",
+    "path": "SVG/Monitor/Macintosh_Centris_650_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Centris_650_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Centris_650_monitor.webp"
+  },
   "Macintosh_Quadra_660AV": {
     "display": "AudioVision_14",
     "name": "Apple AudioVision 14 Display",
@@ -1477,6 +1534,13 @@ const monitorViews = {
     "path": "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg",
     "png": "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp"
+  },
+  "Macintosh_Centris_660AV": {
+    "display": "AudioVision_14",
+    "name": "Apple AudioVision 14 Display",
+    "path": "SVG/Monitor/Macintosh_Centris_660AV_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Centris_660AV_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Centris_660AV_monitor.webp"
   },
   "Amiga_1000": {
     "display": "C1080",
@@ -2215,6 +2279,48 @@ const monitorViews = {
   }
 };
 const powerViews = {
+  "SVG/Macintosh_Centris_660AV.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_660AV_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Centris_660AV_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_660AV_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Centris_660AV_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_660AV_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_Centris_660AV_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_660AV_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Centris_660AV_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_660AV_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_Centris_650.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_650_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Centris_650_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_650_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Centris_650_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_650_monitor_acceso.svg",
+    "label": "System 7.1 · 832 × 624 · Colore",
+    "png": "PNG/Accesi/Macintosh_Centris_650_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_650_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Centris_650_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_650_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_Centris_610.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_610_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Centris_610_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_610_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Centris_610_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_610_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_Centris_610_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_610_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Centris_610_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_Centris_610_frontale_acceso.svg"
+  },
   "SVG/Macintosh_128K.svg": {
     "path": "SVG/Accesi/Macintosh_128K_acceso.svg",
     "label": "System 1.0 · 512 × 342 · B/N",
@@ -4218,6 +4324,9 @@ const assetVersions = {
   "SVG/Dragon_32.svg": "c55e289367d6",
   "SVG/Macintosh_128K.svg": "dc71d9b0d4a4",
   "SVG/Macintosh_512Ke.svg": "a431055dab91",
+  "SVG/Macintosh_Centris_610.svg": "c9cca60bf1ab",
+  "SVG/Macintosh_Centris_650.svg": "d7dbd55d7e97",
+  "SVG/Macintosh_Centris_660AV.svg": "8e2c17d95548",
   "SVG/Macintosh_Classic.svg": "ac43190d908f",
   "SVG/Macintosh_ClassicII.svg": "7ece3cdb74b4",
   "SVG/Macintosh_Color_Classic.svg": "5bc3f07689fc",
@@ -4598,6 +4707,36 @@ const assetVersions = {
   "SVG/More/Macintosh_512Ke_tastiera.svg": "acfd529ebd9f",
   "SVG/More/Macintosh_512Ke_tastierino.svg": "34c97b2e75fa",
   "SVG/More/Macintosh_512Ke_unita.svg": "c1ebd5fd12e4",
+  "SVG/More/Macintosh_Centris_610_cdrom.svg": "612c20b37f85",
+  "SVG/More/Macintosh_Centris_610_comandi.svg": "7e7a93c82029",
+  "SVG/More/Macintosh_Centris_610_cursori.svg": "c396183d741a",
+  "SVG/More/Macintosh_Centris_610_frontale.svg": "787934662e8b",
+  "SVG/More/Macintosh_Centris_610_lettore.svg": "daae1a558fa7",
+  "SVG/More/Macintosh_Centris_610_mouse.svg": "a5499e118e14",
+  "SVG/More/Macintosh_Centris_610_targhetta.svg": "8020adf4c88f",
+  "SVG/More/Macintosh_Centris_610_tastiera.svg": "dc8452629e73",
+  "SVG/More/Macintosh_Centris_610_tastierino.svg": "7b58bfb4a725",
+  "SVG/More/Macintosh_Centris_610_unita.svg": "7726eb1af4c0",
+  "SVG/More/Macintosh_Centris_650_cdrom.svg": "b1adb035cfc0",
+  "SVG/More/Macintosh_Centris_650_comandi.svg": "00b88224ef80",
+  "SVG/More/Macintosh_Centris_650_cursori.svg": "5360dbe4b157",
+  "SVG/More/Macintosh_Centris_650_frontale.svg": "4a2e7519e7f1",
+  "SVG/More/Macintosh_Centris_650_lettore.svg": "e92eda7901ee",
+  "SVG/More/Macintosh_Centris_650_mouse.svg": "a5499e118e14",
+  "SVG/More/Macintosh_Centris_650_targhetta.svg": "b8427eab26be",
+  "SVG/More/Macintosh_Centris_650_tastiera.svg": "009ecbf25fc7",
+  "SVG/More/Macintosh_Centris_650_tastierino.svg": "d4e6a1f8d89d",
+  "SVG/More/Macintosh_Centris_650_unita.svg": "cd1dda242f9c",
+  "SVG/More/Macintosh_Centris_660AV_cdrom.svg": "1d0460c2e0ca",
+  "SVG/More/Macintosh_Centris_660AV_comandi.svg": "83f556962fde",
+  "SVG/More/Macintosh_Centris_660AV_cursori.svg": "c93aaf9c82c9",
+  "SVG/More/Macintosh_Centris_660AV_frontale.svg": "1a2abef746d5",
+  "SVG/More/Macintosh_Centris_660AV_lettore.svg": "44ac76620a38",
+  "SVG/More/Macintosh_Centris_660AV_mouse.svg": "a5499e118e14",
+  "SVG/More/Macintosh_Centris_660AV_targhetta.svg": "a7ebe54c6d6b",
+  "SVG/More/Macintosh_Centris_660AV_tastiera.svg": "9606f9149aff",
+  "SVG/More/Macintosh_Centris_660AV_tastierino.svg": "bfddbc06641c",
+  "SVG/More/Macintosh_Centris_660AV_unita.svg": "626a17c8c922",
   "SVG/More/Macintosh_ClassicII_lettore.svg": "ff672e7a7f57",
   "SVG/More/Macintosh_ClassicII_logo.svg": "6e93cf075789",
   "SVG/More/Macintosh_ClassicII_mouse.svg": "3820c6117589",
@@ -5125,6 +5264,9 @@ const assetVersions = {
   "PNG/Dragon_32.png": "96a5ecd2cf9b",
   "PNG/Macintosh_128K.png": "437f22b3938a",
   "PNG/Macintosh_512Ke.png": "a6bbf6203f05",
+  "PNG/Macintosh_Centris_610.png": "a3c8ca822356",
+  "PNG/Macintosh_Centris_650.png": "749a54e91773",
+  "PNG/Macintosh_Centris_660AV.png": "427af8bd21bf",
   "PNG/Macintosh_Classic.png": "8bb61de84141",
   "PNG/Macintosh_ClassicII.png": "69aa0edc55b0",
   "PNG/Macintosh_Color_Classic.png": "21bed1d68832",
@@ -5247,6 +5389,9 @@ const assetVersions = {
   "SVG/Monitor/Macintosh_Quadra_610_monitor.svg": "f41a0a4963a0",
   "PNG/Monitor/Macintosh_Quadra_610_monitor.png": "9846f58770cb",
   "gallery/thumbs/Monitor/Macintosh_Quadra_610_monitor.webp": "258167f4ea4b",
+  "SVG/Monitor/Macintosh_Centris_610_monitor.svg": "bac3ed01ea77",
+  "PNG/Monitor/Macintosh_Centris_610_monitor.png": "e3d91b294f87",
+  "gallery/thumbs/Monitor/Macintosh_Centris_610_monitor.webp": "8c7f2384441a",
   "SVG/Monitor/Macintosh_Quadra_800_monitor.svg": "bcb3583a217d",
   "PNG/Monitor/Macintosh_Quadra_800_monitor.png": "c4de694c089a",
   "gallery/thumbs/Monitor/Macintosh_Quadra_800_monitor.webp": "2df06d20cf15",
@@ -5259,12 +5404,18 @@ const assetVersions = {
   "SVG/Monitor/Macintosh_Quadra_650_monitor.svg": "9476ba2f494f",
   "PNG/Monitor/Macintosh_Quadra_650_monitor.png": "da8877161158",
   "gallery/thumbs/Monitor/Macintosh_Quadra_650_monitor.webp": "50ed14c1808a",
+  "SVG/Monitor/Macintosh_Centris_650_monitor.svg": "d7b1cd756a6a",
+  "PNG/Monitor/Macintosh_Centris_650_monitor.png": "7553c63eb8af",
+  "gallery/thumbs/Monitor/Macintosh_Centris_650_monitor.webp": "56841000cafa",
   "SVG/Monitor/Macintosh_Quadra_660AV_monitor.svg": "d9c555d68fc2",
   "PNG/Monitor/Macintosh_Quadra_660AV_monitor.png": "c00ea887fee3",
   "gallery/thumbs/Monitor/Macintosh_Quadra_660AV_monitor.webp": "18653fc403a5",
   "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg": "aa85fa33f051",
   "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png": "83b89101e08b",
   "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp": "38b509577fd2",
+  "SVG/Monitor/Macintosh_Centris_660AV_monitor.svg": "e04ed49b7d13",
+  "PNG/Monitor/Macintosh_Centris_660AV_monitor.png": "61fc1e61aa17",
+  "gallery/thumbs/Monitor/Macintosh_Centris_660AV_monitor.webp": "f8221aa51896",
   "SVG/Monitor/Amiga_1000_monitor.svg": "536cc5be0bfb",
   "PNG/Monitor/Amiga_1000_monitor.png": "c07a3a00e5f6",
   "gallery/thumbs/Monitor/Amiga_1000_monitor.webp": "9535491eea35",
@@ -5580,6 +5731,27 @@ const assetVersions = {
   "SVG/Monitor/Timex_Sinclair_1500_monitor.svg": "7e025e6c06f8",
   "PNG/Monitor/Timex_Sinclair_1500_monitor.png": "7790760a1c12",
   "gallery/thumbs/Monitor/Timex_Sinclair_1500_monitor.webp": "539ef96029b8",
+  "SVG/Accesi/Macintosh_Centris_660AV_acceso.svg": "f5fe53fd39fa",
+  "PNG/Accesi/Macintosh_Centris_660AV_acceso.png": "a5e6e02bef08",
+  "gallery/thumbs/Accesi/Macintosh_Centris_660AV_acceso.webp": "3feb4cf4956e",
+  "SVG/Accesi/Macintosh_Centris_660AV_monitor_acceso.svg": "0d859f2d592c",
+  "PNG/Accesi/Macintosh_Centris_660AV_monitor_acceso.png": "48efa0bb0186",
+  "gallery/thumbs/Accesi/Macintosh_Centris_660AV_monitor_acceso.webp": "e8be5cf43e30",
+  "SVG/Accesi/Macintosh_Centris_660AV_frontale_acceso.svg": "7181e5803624",
+  "SVG/Accesi/Macintosh_Centris_650_acceso.svg": "73ee33c8e531",
+  "PNG/Accesi/Macintosh_Centris_650_acceso.png": "4cbe55263f82",
+  "gallery/thumbs/Accesi/Macintosh_Centris_650_acceso.webp": "b7c5f6b29ee6",
+  "SVG/Accesi/Macintosh_Centris_650_monitor_acceso.svg": "5661640e94b0",
+  "PNG/Accesi/Macintosh_Centris_650_monitor_acceso.png": "bb61c67e4585",
+  "gallery/thumbs/Accesi/Macintosh_Centris_650_monitor_acceso.webp": "2f6d3ee69784",
+  "SVG/Accesi/Macintosh_Centris_650_frontale_acceso.svg": "d5c9150ac1d1",
+  "SVG/Accesi/Macintosh_Centris_610_acceso.svg": "d3d54c7fedf0",
+  "PNG/Accesi/Macintosh_Centris_610_acceso.png": "37ccf7a44ff3",
+  "gallery/thumbs/Accesi/Macintosh_Centris_610_acceso.webp": "3e6ca82d677f",
+  "SVG/Accesi/Macintosh_Centris_610_monitor_acceso.svg": "d34b28f97b8f",
+  "PNG/Accesi/Macintosh_Centris_610_monitor_acceso.png": "bd7a80f91800",
+  "gallery/thumbs/Accesi/Macintosh_Centris_610_monitor_acceso.webp": "258f862b2317",
+  "SVG/Accesi/Macintosh_Centris_610_frontale_acceso.svg": "dda2c22be1fa",
   "SVG/Accesi/Macintosh_128K_acceso.svg": "e7dbbaea9880",
   "PNG/Accesi/Macintosh_128K_acceso.png": "227e9b579cd2",
   "gallery/thumbs/Accesi/Macintosh_128K_acceso.webp": "5aaa33c95193",
@@ -6589,6 +6761,9 @@ const assetVersions = {
   "gallery/thumbs/Dragon_32.webp": "27587ce1e5a0",
   "gallery/thumbs/Macintosh_128K.webp": "d7630858899f",
   "gallery/thumbs/Macintosh_512Ke.webp": "53849ab8cc53",
+  "gallery/thumbs/Macintosh_Centris_610.webp": "8c0f8cedc8da",
+  "gallery/thumbs/Macintosh_Centris_650.webp": "41b0bc9be6d2",
+  "gallery/thumbs/Macintosh_Centris_660AV.webp": "926dc4cf9cfc",
   "gallery/thumbs/Macintosh_Classic.webp": "124af0f7c9c8",
   "gallery/thumbs/Macintosh_ClassicII.webp": "8b12d6bee6f6",
   "gallery/thumbs/Macintosh_Color_Classic.webp": "4c5878340d8e",

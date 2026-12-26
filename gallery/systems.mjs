@@ -1,6 +1,9 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  Macintosh_Centris_660AV: ["7.1", 640, 480, "movie", "Movie Capture"],
+  Macintosh_Centris_650: ["7.1", 832, 624, "chart", "Sales"],
+  Macintosh_Centris_610: ["7.1", 640, 480, "finder", "System Folder"],
   Macintosh_128K: ['1.0',512,342,'paint','Mountains'],
   Macintosh_Plus_Beige: ['3.0',512,342,'write','MacWrite'],
   Macintosh_512Ke: ['3.2',512,342,'finder','Utilities'],

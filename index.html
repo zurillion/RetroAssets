@@ -7,10 +7,10 @@
   <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css?v=0125edd06af4">
-  <script defer src="gallery/inventory.js?v=2f205ef24b62"></script>
-  <script defer src="gallery/models.js?v=2b3ad3fe41a8"></script>
-  <script defer src="gallery/app.js?v=94bcbe1bd950"></script>
+  <link rel="stylesheet" href="gallery/style.css?v=55c1fb4d446e">
+  <script defer src="gallery/inventory.js?v=6ce310585f51"></script>
+  <script defer src="gallery/models.js?v=34aef942be0c"></script>
+  <script defer src="gallery/app.js?v=f58b78f0fb27"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -63,6 +63,7 @@
           <label class="split-control"><input type="checkbox" role="switch" id="whole" aria-controls="grid">Mostra computer</label>
         </div>
         <div class="collection-switches">
+          <label class="split-control"><input type="checkbox" role="switch" id="show-mouse" aria-controls="grid">Mostra mouse</label>
           <label class="split-control"><input type="checkbox" role="switch" id="show-monitor" aria-controls="grid">Mostra monitor</label>
           <label class="split-control"><input type="checkbox" role="switch" id="power" aria-controls="grid">Accendi</label>
           <label class="split-control"><input type="checkbox" role="switch" id="split" aria-controls="grid">Separa varianti</label>
@@ -146,6 +147,7 @@
       <div class="viewer-head">
         <div class="title-group"><p class="mono"><span id="maker"></span><time id="released"></time></p><h2 id="model"></h2><p id="keyboard-label" hidden></p>
           <div id="monitor-control" hidden>
+            <label class="split-control"><input type="checkbox" role="switch" id="viewer-mouse" aria-controls="image">Mostra mouse</label>
             <label class="split-control"><input type="checkbox" role="switch" id="viewer-monitor" aria-controls="image">Mostra monitor</label>
             <label class="split-control"><input type="checkbox" role="switch" id="viewer-power" aria-controls="image">Accendi</label>
             <span id="monitor-label"></span>

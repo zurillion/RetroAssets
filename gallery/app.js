@@ -161,6 +161,46 @@ function showDate(time,item) {
   else time.removeAttribute('datetime');
 }
 
+const mouseSwitch = $('show-mouse'), viewerMouse = $('viewer-mouse');
+const bundles = new Map(), packed = new Map(), plain = new Map();
+function registerDrawings(data) {
+  for (const [path,bytes] of Object.entries(data)) packed.set(path,bytes);
+}
+async function bareDrawing(id,path) {
+  if (!bundles.has(id)) bundles.set(id,new Promise((resolve,reject)=>{
+    const script = document.createElement('script');
+    script.src = 'gallery/bare/'+encodeURIComponent(id)+'.js?v='+bareVersions[id];
+    script.onload = resolve;
+    script.onerror = reject;
+    document.head.append(script);
+  }));
+  await bundles.get(id);
+  if (!plain.has(path)) {
+    const bytes = Uint8Array.from(atob(packed.get(path)),c=>c.charCodeAt(0));
+    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    const svg = new Blob([await new Response(stream).arrayBuffer()],{type:'image/svg+xml'});
+    plain.set(path,URL.createObjectURL(svg));
+  }
+  return plain.get(path);
+}
+
+function showBare(id) { return !mouseSwitch.checked && !!bareVersions[id]; }
+let viewerRequest = 0;
+function downloadPNG(event) {
+  event.preventDefault();
+  const link = document.createElement('a');
+  link.download = event.currentTarget.download;
+  const canvas = document.createElement('canvas');
+  const scale = 4096/Math.max(image.naturalWidth,image.naturalHeight);
+  canvas.width = Math.round(image.naturalWidth*scale);
+  canvas.height = Math.round(image.naturalHeight*scale);
+  canvas.getContext('2d').drawImage(image,0,0,canvas.width,canvas.height);
+  canvas.toBlob(blob=>{
+    link.href = URL.createObjectURL(blob);
+    link.click();
+    setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+  });
+}
 const monitorSwitch = $('show-monitor');
 const viewerSwitch = $('viewer-monitor');
 const powerSwitch = $('power');
@@ -168,9 +208,19 @@ const viewerPower = $('viewer-power');
 const activePower = path => powerSwitch.checked && powerViews[path];
 const activeMonitor = item => monitorSwitch.checked && monitorViews[item.id];
 
+const waiting = new IntersectionObserver(entries=>{
+  for (const entry of entries) if (entry.isIntersecting) {
+    waiting.unobserve(entry.target);
+    entry.target.loadBare?.();
+  }
+},{rootMargin:'500px'});
+
 function setPreview(item) {
   const img = item.tile.querySelector('img');
   const preview = item.cover || item;
+  waiting.unobserve(img);
+  img.loadBare = null;
+  const request = img.request = Symbol();
   img.classList.remove('scaled-mouse');
   if (item.focusPart && !whole.checked) {
     img.onerror = null;
@@ -188,6 +238,15 @@ function setPreview(item) {
     const comparison = item.views.find(v=>v.key===item.comparison);
     badge.src = assetURL(activePower(comparison.path)?.path || comparison.path);
   }
+  if (showBare(preview.id)) {
+    img.onerror = null;
+    img.removeAttribute('src');
+    img.loadBare = () => bareDrawing(preview.id,alt?.path || item.views[0].path).then(url=>{
+      if (request === img.request) img.src = url;
+    }).catch(()=>{ if (request === img.request) img.alt = 'Anteprima non disponibile'; });
+    waiting.observe(img);
+    return;
+  }
   const thumb = previewIds.includes(preview.id) && 'gallery/thumbs/'+preview.id+'.webp';
   const sources = (alt ? [alt.thumb,alt.path,alt.png] : [thumb,item.views[0].path,preview.png])
     .filter(Boolean).map(assetURL);
@@ -197,7 +256,7 @@ function setPreview(item) {
 
 function bindSwitch(key,main,local) {
   const requested = new URLSearchParams(location.search).get(key);
-  main.checked = requested === null ? prefs.read(key) === 'true' : requested === '1';
+  main.checked = requested === null ? (key==='mouse' ? prefs.read(key)!=='false' : prefs.read(key)==='true') : requested === '1';
   main.onchange = local.onchange = event => {
     main.checked = local.checked = event.target.checked;
     prefs.write(key,String(main.checked));
@@ -208,7 +267,7 @@ function bindSwitch(key,main,local) {
     }
     for (const item of [...items,...(family?.variants || [])]) {
       const preview = item.cover || item;
-      if (monitorViews[preview.id] || (key==='power' && powerViews[preview.views[0].path]))
+      if (bareVersions[preview.id] || monitorViews[preview.id] || (key==='power' && powerViews[preview.views[0].path]))
         setPreview(item);
     }
     if (viewer.open) show(current,detail);
@@ -285,6 +344,7 @@ function render() {
   fillOptions(brand,'brand');
   fillOptions(year,'year');
   orderItems();
+  waiting.disconnect();
   const fragment = document.createDocumentFragment();
   for (const item of items) {
     fragment.append(makeTile(item));
@@ -373,7 +433,12 @@ function show(item, part = item.views[0]) {
   const svgPath = powered?.path || source;
   const modular = !part.key && !!monitorViews[item.id];
   viewerSwitch.parentElement.hidden = !modular;
-  $('monitor-control').hidden = !modular && !powerViews[powerSource];
+  const hasMouse = !part.key && !!bareVersions[item.id];
+  const bare = hasMouse && !mouseSwitch.checked;
+  const request = ++viewerRequest;
+  viewerMouse.parentElement.hidden = !hasMouse;
+  viewerMouse.checked = mouseSwitch.checked;
+  $('monitor-control').hidden = !hasMouse && !modular && !powerViews[powerSource];
   viewerSwitch.checked = monitorSwitch.checked;
   viewerPower.checked = powerSwitch.checked;
   const hint = modular && !monitor && powerSwitch.checked && !powered
@@ -396,7 +461,8 @@ function show(item, part = item.views[0]) {
   document.title = [titleOf(item),part.key && viewLabel(item,part),'RetroAssets'].filter(Boolean).join(' · ');
   for (const [id,path] of [['svg-file',svgPath],['png-file',!part.key && (powered?.png || monitor?.png || item.png)]]) {
     const link = $(id);
-    link.hidden = !path;
+    link.onclick = null;
+    link.hidden = bare || !path;
     if (path) {
       link.href = assetURL(path);
       link.download = path.split('/').pop();
@@ -431,8 +497,28 @@ function show(item, part = item.views[0]) {
     front.onload = front.onerror = null;
     front.removeAttribute('src');
   }
-  image.src = assetURL(svgPath);
-  ready();
+  if (!bare) {
+    image.src = assetURL(svgPath);
+    ready();
+    return;
+  }
+  image.removeAttribute('src');
+  bareDrawing(item.id,svgPath).then(url=>{
+    if (request !== viewerRequest || !viewer.open) return;
+    image.onload = () => {
+      if (request !== viewerRequest) return;
+      ready();
+      for (const ext of ['svg','png']) {
+        const link = $(ext+'-file');
+        link.hidden = false;
+        link.href = url;
+        link.download = svgPath.split('/').pop().replace('.svg','_senza_mouse.'+ext);
+        link.title = 'Scarica '+link.download;
+        if (ext==='png') link.onclick = downloadPNG;
+      }
+    };
+    image.src = url;
+  }).catch(()=>{ if (request===viewerRequest) $('error').hidden = false; });
 }
 
 function replace(item,part=item.views[0]) {
@@ -642,6 +728,7 @@ theme(prefs.read('theme')==='night');
 layout(prefs.read('view')==='list');
 const savedSort = prefs.read('sort');
 if ([...sort.options].some(option=>option.value===savedSort)) sort.value = savedSort;
+bindSwitch('mouse',mouseSwitch,viewerMouse);
 bindSwitch('monitor',monitorSwitch,viewerSwitch);
 bindSwitch('power',powerSwitch,viewerPower);
 split.checked = prefs.read('split') === 'true';

@@ -1,5 +1,5 @@
 import { keyboardMeasurements } from './keyboards.mjs';
-import { mice, mouseNames, mouseSizes, mouseDetail, mouseFile, refreshMouse } from './mouse.mjs';
+import { withoutMouse, mice, mouseNames, mouseSizes, mouseDetail, mouseFile, refreshMouse } from './mouse.mjs';
 // Eseguire dalla radice con Node. L'opzione --thumbs richiede ImageMagick.
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -54,6 +54,24 @@ async function version(path) {
   const bytes = await readFile(new URL(path, root));
   return createHash('sha256').update(bytes).digest('hex').slice(0, 12);
 }
+// Una risorsa compressa per macchina, caricata solo se si nasconde il mouse.
+// Anche da file:// il browser può leggere lo script locale senza richieste fetch.
+const bareVersions = {};
+const {gzipSync} = await import('node:zlib');
+await mkdir(new URL('gallery/bare/',root),{recursive:true});
+for (const id of mice) {
+  const bundle = {};
+  for (const source of ['SVG/'+id+'.svg',monitorViews[id]?.path].filter(Boolean)) {
+    for (const path of [source,powerViews[source]?.path].filter(Boolean)) {
+      const drawing = withoutMouse(await readFile(new URL(path,root),'utf8'));
+      bundle[path] = gzipSync(drawing,{level:9}).toString('base64');
+    }
+  }
+  const file = 'gallery/bare/'+id+'.js';
+  const payload = 'registerDrawings('+JSON.stringify(bundle,null,1)+');\n';
+  await writeFile(new URL(file,root),payload);
+  bareVersions[id] = await version(file);
+}
 const versions = {};
 for (const path of [...assets, ...monitorPaths, ...powerFiles(powerViews), ...thumbs.map(id => 'gallery/thumbs/' + id + '.webp')]) {
   versions[path] = await version(path);
@@ -61,6 +79,7 @@ for (const path of [...assets, ...monitorPaths, ...powerFiles(powerViews), ...th
 await writeFile(new URL('gallery/inventory.js', root),
   '// File generato con node gallery/update.mjs\nconst inventory = ' + JSON.stringify(assets,null,2) +
   ';\nconst previewIds = ' + JSON.stringify(thumbs,null,2) +
+  ';\nconst bareVersions = ' + JSON.stringify(bareVersions) +
   ';\nconst mouseNames = ' + JSON.stringify(mouseNames,null,2) +
   ';\nconst keyboardProfiles = ' + JSON.stringify(keyboardProfiles) +
   ';\nconst mouseSizes = ' + JSON.stringify(mouseSizes) +
