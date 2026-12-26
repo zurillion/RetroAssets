@@ -1,5 +1,11 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_IIsi', 'Apple', 'Macintosh IIsi', '#bfcfda', '', '', 'Mac IIsi Mac 2si 68030 M0487 ADB', 'Apple Keyboard II M0487 · Layout USA'],
+  ['Macintosh_IIfx', 'Apple', 'Macintosh IIfx', '#d2b2c8', '', '', 'Mac IIfx Mac 2fx 68030 M0116 ADB', 'Apple M0116 · Layout USA'],
+  ['Macintosh_IIci', 'Apple', 'Macintosh IIci', '#c4b8df', '', '', 'Mac IIci Mac 2ci 68030 M0116 ADB', 'Apple M0116 · Layout USA'],
+  ['Macintosh_IIcx', 'Apple', 'Macintosh IIcx', '#c4d5e6', '', '', 'Mac IIcx Mac 2cx 68030 M0116 ADB', 'Apple M0116 · Layout USA'],
+  ['Macintosh_IIx', 'Apple', 'Macintosh IIx', '#b9daca', '', '', 'Mac IIx Mac 2x 68030 M0116 ADB', 'Apple M0116 · Layout USA'],
+  ['Macintosh_II', 'Apple', 'Macintosh II', '#dfcba9', '', '', 'Mac II Mac 2 68020 M0116 ADB', 'Apple M0116 · Layout USA'],
   ['Power_Macintosh_G3_AIO', 'Apple', 'Power Macintosh G3 All-in-One', '#bfcfda', '', '', 'Molar Mac G3 AIO PowerMac Zip M2980', 'AppleDesign Keyboard M2980 · Layout USA'],
   ['Twentieth_Anniversary_Macintosh', 'Apple', 'Twentieth Anniversary Macintosh', '#dac19a', '', '', 'TAM 20th Spartacus Bose trackpad', 'Tastiera TAM con trackpad estraibile · Layout USA'],
   ['Power_Macintosh_5500', 'Apple', 'Power Macintosh 5500', '#b9daca', '', '', 'PowerMac Power Mac 5500/225 5500/275 PowerPC 603ev M2980'],
@@ -322,6 +328,12 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_II: '1987-03',
+  Macintosh_IIx: '1988-09',
+  Macintosh_IIcx: '1989-03',
+  Macintosh_IIci: '1989-09',
+  Macintosh_IIfx: '1990-03',
+  Macintosh_IIsi: '1990-10',
   Twentieth_Anniversary_Macintosh: '1997-06',
   Power_Macintosh_G3_AIO: '1998-04',
   Power_Macintosh_5200: '1995-04',

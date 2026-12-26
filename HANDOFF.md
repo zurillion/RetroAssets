@@ -4,13 +4,13 @@
 
 ## Ripartire in una nuova chat
 
-> Continuiamo RetroAssets in italiano. Apri il checkout in `/Users/giovanni/Documents/GitHub/RetroAssets` oppure il repository `zurillion/RetroAssets` su GitHub. Leggi `AGENTS.md` e `HANDOFF.md`, poi verifica lo stato corrente. Riprendi dai Macintosh modulari, a partire dal Macintosh II. La serie all-in-one è in pausa prima degli iMac G3.
+> Continuiamo RetroAssets in italiano. Apri il checkout in `/Users/giovanni/Documents/GitHub/RetroAssets` oppure il repository `zurillion/RetroAssets` su GitHub. Leggi `AGENTS.md` e `HANDOFF.md`, poi verifica lo stato corrente. I primi Macintosh modulari sono in catalogo fino al IIsi incluso. La serie all-in-one è in pausa prima degli iMac G3.
 
 ### Stato alla chiusura della chat
 
-- **Ultimo aggiornamento del catalogo** · [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh) e [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO). Il secondo è il Molar Mac con Zip opzionale.
-- **Controllo eseguito** · 86 schede raggruppate, 141 disegni completi, 537 dettagli, 141 PNG e 141 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
-- **Prossima attività** · Per indicazione di Giovanni, fermarsi dopo questi due modelli. Alla ripresa tornare ai primi Macintosh con monitor separato, iniziando dal **Macintosh II** e proseguendo con i successivi modulari.
+- **Ultimo aggiornamento del catalogo** · Macintosh II, IIx, IIcx, IIci, IIfx e IIsi. Sei schede autonome. La vista completa include il frontale alla stessa scala sotto la tastiera. Non aggiungerlo di nuovo in `separateFronts`. Tastiera USA M0116 per i primi cinque e M0487 per il IIsi.
+- **Controllo eseguito** · 92 schede raggruppate, 147 disegni completi, 573 dettagli, 147 PNG e 147 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
+- **Prossima attività** · Continuare con i Macintosh modulari. Per completare la serie II restano IIvi e IIvx.
 - **Segnalibro all-in-one** · Quando si tornerà agli all-in-one, iniziare dagli **iMac G3**, ancora da disegnare. Il Power Macintosh G3 All-in-One è già in catalogo.
 - **Altri filoni** · Ultimi Commodore trattati SX-64 e famiglia Educator 64 / PET 64 / 4064. L’utente ha escluso i cloni dalla ricerca su Sinclair.
 - **Ambiente** · Il checkout completo su questo Mac è nella cartella GitHub indicata sopra. La cartella della conversazione contiene prove e generatori temporanei. Non dipendere dalla loro presenza. Lascia fuori dal commit i file `.DS_Store` e le modifiche estranee.
