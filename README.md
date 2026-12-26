@@ -48,11 +48,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 177 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 176 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 322 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 321 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 323 disegni, varianti comprese. Su 200 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 123 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 322 disegni, varianti comprese. Su 199 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 123 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -107,7 +107,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Acorn · Modelli, varianti e fonti](ACORN.md)
 
-Le [36 nuove configurazioni](ACORN.md) includono anche il Prodest italiano, la ricostruzione dell’A410 annunciato e il prototipo Phoebe. Prova il [Domesday](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#BBC_Master_AIV), [Arthur](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Archimedes_A310) e [RISC OS](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_RiscPC_StrongARM). La serie parte dall’[Atom](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Atom). Il [BBC Micro Model B](https://zurillion.github.io/RetroAssets/?power=1&monitor=1#BBC_Micro) mantiene il collegamento originale.
+Le [35 nuove configurazioni](ACORN.md) includono il Prodest italiano e la ricostruzione dell’A410 annunciato. Prova il [Domesday](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#BBC_Master_AIV), [Arthur](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Archimedes_A310) e [RISC OS](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_RiscPC_StrongARM). La serie parte dall’[Atom](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Atom). Il [BBC Micro Model B](https://zurillion.github.io/RetroAssets/?power=1&monitor=1#BBC_Micro) mantiene il collegamento originale.
 
 ### Apple · Viste e varianti
 
@@ -484,7 +484,6 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1997 | [PowerBook G3 Kanga](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Kanga) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_1st.html) · LCD 12,1″ colore attivo, 800 × 600, Mac OS 8.0, trackpad. |
 | Aprile 1998 | [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO) · [Scheda Apple](https://support.apple.com/en-tm/112283). Il Molar Mac con [Zip opzionale a sinistra, floppy a destra e doppia presa per cuffie](https://www.wap.org/journal/molarmac/), CRT spento e AppleDesign Keyboard USA. Per entrambi i disegni la scala delle unità segue le misure Apple. Tinte, curvature, dimensioni delle tastiere, scritte e percorsi dei cavi sono stimati dalle foto. |
 | Maggio 1998 | [PowerBook G3 Wallstreet](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Wallstreet) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_233.html) · LCD 12,1″ colore passivo, 800 × 600, Mac OS 8.1, trackpad. |
-| Maggio 1998 | [Acorn Phoebe 2100 · prototipo](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_Phoebe) · Risc PC 2, presentazione a Wakefield. Simulazione dimostrativa di Ursula. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/Phoebe.html). |
 | Agosto 1998 | [iMac G3 Bondi Blue · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Bondi_Blue) · [Scheda tecnica](https://everymac.com/systems/apple/imac/faq/differences-between-original-bondi-imac-g3-models.html) · CRT 15″ colore, 800 × 600, Mac OS 8.1, mouse. |
 | Gennaio 1999 | [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_350_bl.html) · Apple Studio Display 17″ CRT · Blueberry, 8.5.1 a 1024 × 768, Apple USB Keyboard M2452 USA. |
 | Gennaio 1999 | [iMac G3 Blueberry · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Blueberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |

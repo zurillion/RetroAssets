@@ -1,6 +1,5 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
-  ["Acorn_RiscPC_Phoebe", "Acorn", "Phoebe 2100 · prototipo", "#cedecc", "", "", "Phoebe 2100 · prototipo Risc PC 2, presentazione a Wakefield. Simulazione dimostrativa di Ursula. riscos38 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_A7000plus", "Acorn", "A7000+", "#cedecc", "", "", "A7000+ ARM7500FE, configurazione con lettore CD. riscos37 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_RiscPC_StrongARM", "Acorn", "StrongARM Risc PC", "#cedecc", "", "", "StrongARM Risc PC Configurazione espansa a tre livelli. riscos37 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_A7000", "Acorn", "A7000", "#cedecc", "", "", "A7000 Desktop compatto con ARM7500. riscos36 Archimedes ARM RISC OS", "Regno Unito"],
@@ -478,7 +477,6 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
-  Acorn_RiscPC_Phoebe: '1998-05',
   Acorn_A7000plus: '1997-05',
   Acorn_RiscPC_StrongARM: '1996-09',
   Acorn_A7000: '1995-07',
@@ -896,7 +894,6 @@ function deviceKey(item,view) {
 }
 
 function viewLabel(item,view) {
-  if (item.id==='Acorn_RiscPC_Phoebe' && view.key==='unita') return 'Pulsanti e spie';
   if (item.id==='BBC_Master_AIV' && view.key==='mouse') return 'Trackerball';
   if (view.key==='targhetta' && /^Power_Macintosh_(G3_Blue_and_White|G4_Graphite|G4_Quicksilver)$/.test(item.id)) return 'Altoparlante';
   return controllerLabels[deviceKey(item,view)] || view.label;

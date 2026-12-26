@@ -7,7 +7,7 @@ export function armMode(id,key) {
     arthur:['Arthur Desktop',640,256],riscos2:['RISC OS 2',640,256],
     riscos3:['RISC OS 3',640,480],riscos31:['RISC OS 3.1',640,480],
     riscosTV:['RISC OS 3.1',640,256],riscos35:['RISC OS 3.5',800,600],
-    riscos36:['RISC OS 3.6',800,600],riscos37:['RISC OS 3.7',800,600],riscos38:['Ursula 3.80 · simulazione',800,600]
+    riscos36:['RISC OS 3.6',800,600],riscos37:['RISC OS 3.7',800,600]
   }[key];
   return {key,w,h,label:name+' · '+w+' × '+h+(id==='Acorn_A4'?' · LCD 16 grigi':'')};
 }
@@ -53,12 +53,6 @@ export function armScreen(id,key) {
     text('Bor Ms1 Ms2',x+17,y+179);
   }
   rect(0,0,w,H,desk);rect(0,H-59,w,59,arthur?'#ddbb88':paper,black);
-  if(key==='riscos38') {
-    for(let i=0;i<5;i++) for(let j=0;j<6;j++) {
-      const x=i*168-76*(j%2),y=20+j*92;
-      icon(x+25,y,'','acorn');text('PHOEBE',x+46,y+6);text('2 1 0 0',x+46,y+26);
-    }
-  }
   const floppy=/A30[015]|A310|A410/.test(id)&&!id.endsWith('3020');
   if(!floppy)icon(48,H-56,'HardDisc4','disk');
   icon(floppy?38:124,H-56,':0','disk');
@@ -84,10 +78,10 @@ export function armScreen(id,key) {
       colours(w-160,54);
     }
   }
-  if(/^riscos3[5678]$/.test(key)){
+  if(/^riscos3[567]$/.test(key)){
     frame(365,304,352,157,'About this computer');
     icon(414,350,'','acorn');
-    text(key==='riscos38'?'Ursula 3.80':'RISC OS '+label.split(' ')[2],460,351);
+    text(label.split(' · ')[0],460,351);
     text('Acorn Computers',460,380);
   }
   art+='<path d="M330 277v28l7 -7 7 11 5 -3 -7 -12h10Z" fill="white" stroke="black"/>';

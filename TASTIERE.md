@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 158 computer con tastiera separata e 164 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 157 computer con tastiera separata e 164 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -126,7 +126,6 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Acorn A7000](https://zurillion.github.io/RetroAssets/#Acorn_A7000/tastiera) | 838 | 710 | 118,0% |
 | [Acorn StrongARM Risc PC](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_StrongARM/tastiera) | 838 | 710 | 118,0% |
 | [Acorn A7000+](https://zurillion.github.io/RetroAssets/#Acorn_A7000plus/tastiera) | 838 | 710 | 118,0% |
-| [Acorn Phoebe 2100 · prototipo](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_Phoebe/tastiera) | 838 | 410 | 204,4% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |
