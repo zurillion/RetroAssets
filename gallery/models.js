@@ -1,5 +1,12 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Acorn_RiscPC_Phoebe", "Acorn", "Phoebe 2100 · prototipo", "#cedecc", "", "", "Phoebe 2100 · prototipo Risc PC 2, presentazione a Wakefield. Simulazione dimostrativa di Ursula. riscos38 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_A7000plus", "Acorn", "A7000+", "#cedecc", "", "", "A7000+ ARM7500FE, configurazione con lettore CD. riscos37 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_RiscPC_StrongARM", "Acorn", "StrongARM Risc PC", "#cedecc", "", "", "StrongARM Risc PC Configurazione espansa a tre livelli. riscos37 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_A7000", "Acorn", "A7000", "#cedecc", "", "", "A7000 Desktop compatto con ARM7500. riscos36 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_RiscPC_700", "Acorn", "Risc PC 700", "#cedecc", "", "", "Risc PC 700 ARM710 e due moduli. riscos36 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_RiscPC_Duo600", "Acorn", "Risc PC 600 · due livelli", "#cedecc", "", "", "Risc PC 600 · due livelli Configurazione espansa con secondo modulo. riscos35 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_RiscPC_600", "Acorn", "Risc PC 600", "#cedecc", "", "", "Risc PC 600 ARM610, chassis a un livello. riscos35 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_A4000", "Acorn", "A4000", "#cedecc", "", "", "A4000 Desktop ribassato con ARM250. riscos31 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_A3020", "Acorn", "A3020", "#cedecc", "", "", "A3020 Tasti funzione rossi e disco rigido. riscos31 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_A3010", "Acorn", "A3010", "#cedecc", "", "", "A3010 Tasti funzione verdi e monitor della configurazione Learning Curve. riscos31 Archimedes ARM RISC OS", "Regno Unito"],
@@ -471,6 +478,13 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Acorn_RiscPC_Phoebe: '1998-05',
+  Acorn_A7000plus: '1997-05',
+  Acorn_RiscPC_StrongARM: '1996-09',
+  Acorn_A7000: '1995-07',
+  Acorn_RiscPC_700: '1995-07',
+  Acorn_RiscPC_Duo600: '1994-04',
+  Acorn_RiscPC_600: '1994-04',
   Acorn_A4000: '1992-09',
   Acorn_A3020: '1992-09',
   Acorn_A3010: '1992-09',
@@ -808,7 +822,7 @@ const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  retro: 'Pannello posteriore', espansione: 'Espansione', laserdisc: 'Lettore LaserDisc', lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  retro: 'Pannello posteriore', espansione: 'Espansione', sportello: 'Sportello aperto', laserdisc: 'Lettore LaserDisc', lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };
@@ -882,6 +896,8 @@ function deviceKey(item,view) {
 }
 
 function viewLabel(item,view) {
+  if (item.id==='Acorn_RiscPC_Phoebe' && view.key==='unita') return 'Pulsanti e spie';
+  if (item.id==='BBC_Master_AIV' && view.key==='mouse') return 'Trackerball';
   if (view.key==='targhetta' && /^Power_Macintosh_(G3_Blue_and_White|G4_Graphite|G4_Quicksilver)$/.test(item.id)) return 'Altoparlante';
   return controllerLabels[deviceKey(item,view)] || view.label;
 }

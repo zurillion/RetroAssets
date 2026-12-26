@@ -69,6 +69,15 @@ function armStation(id,view) {
   const display=device('gallery/monitors/'+view.display,'crt',view.display==='AKF60'?770:706);
   const unit=device(base+(integrated?'unita':'frontale'),'pc',null,1);
   const kb=integrated?null:device(base+'tastiera','kb',null,1);
+  if (id==='Acorn_RiscPC_Phoebe') {
+    const height=Math.max(display.h,unit.h);
+    const width=770+42+unit.width;
+    const bottom=height+48+kb.h;
+    const body='<g transform="translate('+((770-width)/2)+' 0)">'+display.at(height-display.h)+'</g>'+
+      '<g transform="translate('+((width-unit.width)/2)+' 0)">'+unit.at(height-unit.h)+'</g>'+kb.at(height+48);
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(width+20)*2+'" height="'+2*(bottom+20)+'" viewBox="'+[-width/2-10,-10,width+20,bottom+20].join(' ')+'" role="img" aria-labelledby="titolo"><title id="titolo">Acorn Phoebe 2100 · Postazione ipotetica</title>'+body+'</svg>\n';
+    return withMouse(svg,id,kb.width/2,bottom,true);
+  }
   const width=Math.max(unit.width,kb?.width||0)+20;
   const y=display.h+(integrated?23:-5);
   const bottom=y+unit.h;

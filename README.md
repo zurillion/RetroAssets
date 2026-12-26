@@ -48,11 +48,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 170 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 177 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 315 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 322 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 316 disegni, varianti comprese. Su 193 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 123 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 323 disegni, varianti comprese. Su 200 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 123 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -107,7 +107,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Acorn · Modelli, varianti e fonti](ACORN.md)
 
-La serie parte dall’[Atom](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Atom). Il [BBC Micro Model B](https://zurillion.github.io/RetroAssets/?power=1&monitor=1#BBC_Micro) mantiene il collegamento originale.
+Le [36 nuove configurazioni](ACORN.md) includono anche il Prodest italiano, la ricostruzione dell’A410 annunciato e il prototipo Phoebe. Prova il [Domesday](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#BBC_Master_AIV), [Arthur](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Archimedes_A310) e [RISC OS](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_RiscPC_StrongARM). La serie parte dall’[Atom](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Atom). Il [BBC Micro Model B](https://zurillion.github.io/RetroAssets/?power=1&monitor=1#BBC_Micro) mantiene il collegamento originale.
 
 ### Apple · Viste e varianti
 
@@ -428,6 +428,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1994 | [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6100_60.html) · Apple Macintosh Color Display 14″, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Marzo 1994 | [Power Macintosh 7100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7100_66.html) · Apple AudioVision 14 Display, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Marzo 1994 | [Power Macintosh 8100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_8100_80.html) · Apple AudioVision 14 Display, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
+| Aprile 1994 | [Acorn Risc PC 600](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_600) · ARM610, chassis a un livello. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/RiscPC600.html). |
+| Aprile 1994 | [Acorn Risc PC 600 · due livelli](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_Duo600) · Configurazione espansa con secondo modulo. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/RiscPC600.html). |
 | Maggio 1994 | [PowerBook Duo 280](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_280) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo280.html) · LCD 9,1″ 16 grigi attivo, 640 × 400, System 7.1, trackball. |
 | Maggio 1994 | [PowerBook Duo 280c](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_280c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo280c.html) · LCD 8,4″ colore attivo, 640 × 480, System 7.1, trackball. |
 | Maggio 1994 | [PowerBook 520](https://zurillion.github.io/RetroAssets/#PowerBook_520) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook520.html) · LCD 9,5″ 16 grigi passivo, 640 × 480, System 7.1.1, trackpad. |
@@ -443,6 +445,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Maggio 1995 | [PowerBook 550c](https://zurillion.github.io/RetroAssets/#PowerBook_550c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook550c.html) · LCD 10,4″ colore attivo, 640 × 480, System 7.5.1, trackpad. |
 | Giugno 1995 | [Power Macintosh 9500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_9500_120.html) · Apple Multiple Scan 17 Display, 7.5.2 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Luglio 1995 | [Macintosh Performa 6200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6200) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6200cd.html) · Apple Multiple Scan 15 Display, 7.5.1 a 640 × 480, AppleDesign Keyboard M2980 USA. |
+| Luglio 1995 | [Acorn Risc PC 700](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_700) · ARM710 e due moduli. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/RiscPC700.html). |
+| Luglio 1995 | [Acorn A7000](https://zurillion.github.io/RetroAssets/#Acorn_A7000) · Desktop compatto con ARM7500. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A7000.html). |
 | Agosto 1995 | [Power Macintosh 5300/100 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5300) · [Scheda Apple](https://support.apple.com/en-us/112106). |
 | Agosto 1995 | [Power Macintosh 7200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7200_75.html) · Apple Multiple Scan 15 Display, 7.5.2 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Agosto 1995 | [Power Macintosh 7500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7500_100.html) · Apple Multiple Scan 17 Display, 7.5.2 a 832 × 624, AppleDesign Keyboard M2980 USA. |
@@ -459,6 +463,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1996 | [Power Macintosh 7600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7600_120.html) · Apple Multiple Scan 17 Display, 7.5.3 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Agosto 1996 | [Macintosh Performa 5400/180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_180) · [Data Apple](https://support.apple.com/en-la/112357) e [finitura nera documentata dal Centre for Computing History](https://www.computinghistory.org.uk/det/3416/Apple-Macintosh-Performa-5400-180/). La targhetta Performa lo distingue dal Power Macintosh. |
 | Agosto 1996 | [Macintosh Performa 6400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6400_180.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
+| Settembre 1996 | [Acorn StrongARM Risc PC](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_StrongARM) · Configurazione espansa a tre livelli. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/SARiscPC.html). |
 | Ottobre 1996 | [Power Macintosh 5400/180](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_180) · [Scheda Apple](https://support.apple.com/en-us/112103), versione platino. |
 | Ottobre 1996 | [Macintosh Performa 6360](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6360) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6360_160.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Novembre 1996 | [Power Macintosh 4400](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_4400_160.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
@@ -472,12 +477,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1997 | [Power Macintosh 5500/275](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_275) · [Versione europea nera](https://everymac.com/systems/apple/powermac/specs/powermac_5500_275.html). |
 | Aprile 1997 | [Power Macintosh 6500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6500_275.html) · Apple Multiple Scan 15 Display, 7.5.5 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Maggio 1997 | [PowerBook 2400c](https://zurillion.github.io/RetroAssets/#PowerBook_2400c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook2400c_180.html) · LCD 10,4″ colore attivo, 800 × 600, Mac OS 7.6.1, trackpad. |
+| Maggio 1997 | [Acorn A7000+](https://zurillion.github.io/RetroAssets/#Acorn_A7000plus) · ARM7500FE, configurazione con lettore CD. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A7000%2B.html). |
 | Giugno 1997 | [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh) · [Data e dimensioni Apple](https://support.apple.com/en-ca/112062). LCD spento, sportello verticale del CD-ROM, unità bassi Bose e tastiera USA con poggiapolsi e trackpad estraibile. |
 | Novembre 1997 | [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_dt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Novembre 1997 | [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_mt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Novembre 1997 | [PowerBook G3 Kanga](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Kanga) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_1st.html) · LCD 12,1″ colore attivo, 800 × 600, Mac OS 8.0, trackpad. |
 | Aprile 1998 | [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO) · [Scheda Apple](https://support.apple.com/en-tm/112283). Il Molar Mac con [Zip opzionale a sinistra, floppy a destra e doppia presa per cuffie](https://www.wap.org/journal/molarmac/), CRT spento e AppleDesign Keyboard USA. Per entrambi i disegni la scala delle unità segue le misure Apple. Tinte, curvature, dimensioni delle tastiere, scritte e percorsi dei cavi sono stimati dalle foto. |
 | Maggio 1998 | [PowerBook G3 Wallstreet](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Wallstreet) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_233.html) · LCD 12,1″ colore passivo, 800 × 600, Mac OS 8.1, trackpad. |
+| Maggio 1998 | [Acorn Phoebe 2100 · prototipo](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_Phoebe) · Risc PC 2, presentazione a Wakefield. Simulazione dimostrativa di Ursula. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/Phoebe.html). |
 | Agosto 1998 | [iMac G3 Bondi Blue · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Bondi_Blue) · [Scheda tecnica](https://everymac.com/systems/apple/imac/faq/differences-between-original-bondi-imac-g3-models.html) · CRT 15″ colore, 800 × 600, Mac OS 8.1, mouse. |
 | Gennaio 1999 | [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_350_bl.html) · Apple Studio Display 17″ CRT · Blueberry, 8.5.1 a 1024 × 768, Apple USB Keyboard M2452 USA. |
 | Gennaio 1999 | [iMac G3 Blueberry · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Blueberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |
