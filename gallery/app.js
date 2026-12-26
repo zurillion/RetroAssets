@@ -319,11 +319,13 @@ function show(item, part = item.views[0]) {
   detail = part;
   const monitor = !part.key && activeMonitor(item);
   const source = monitor?.path || part.path;
-  const powered = activePower(source);
+  // Le STacy condividono il dettaglio spento, ma hanno scrivanie diverse.
+  const powerSource = source.replace('Atari_STacy_schermo.svg',item.id+'_schermo.svg');
+  const powered = activePower(powerSource);
   const svgPath = powered?.path || source;
   const modular = !part.key && !!monitorViews[item.id];
   viewerSwitch.parentElement.hidden = !modular;
-  $('monitor-control').hidden = !modular && !powerViews[source];
+  $('monitor-control').hidden = !modular && !powerViews[powerSource];
   viewerSwitch.checked = monitorSwitch.checked;
   viewerPower.checked = powerSwitch.checked;
   const hint = modular && !monitor && powerSwitch.checked && !powered
@@ -359,7 +361,7 @@ function show(item, part = item.views[0]) {
   fit();
   image.alt = titleOf(item) + (monitor ? ' con '+monitor.name : part.key ? ', ' + part.label : '')
     + (powered ? ', ' + (powered.label || 'spia accesa') : '');
-  const panel = !part.key && separateFronts.has(item.group || item.id) && item.views.find(v => v.key === 'frontale');
+  const panel = !part.key && !monitor && !powered && separateFronts.has(item.group || item.id) && item.views.find(v => v.key === 'frontale');
   front.hidden = !panel;
   front.style.marginTop = (frontGap * 100) + '%';
   front.alt = panel ? titleOf(item) + ', ' + panel.label : '';

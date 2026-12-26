@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { monitorViews } from './monitors.mjs';
 import { systems, profile } from './systems.mjs';
+import { retroPowered } from './retro-power.mjs';
 import { desktop } from './desktop.mjs';
 
 const root = new URL('../',import.meta.url);
@@ -74,6 +75,11 @@ function light(id,source) {
 }
 
 export function* poweredAssets() {
+  yield* macPowered();
+  yield* retroPowered();
+}
+
+export function* macPowered() {
   for (const id of Object.keys(systems)) {
     const monitor = monitorViews[id];
     const sources = ['SVG/'+id+'.svg'];

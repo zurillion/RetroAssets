@@ -1333,6 +1333,279 @@ const monitorViews = {
     "path": "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg",
     "png": "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp"
+  },
+  "Amiga_1000": {
+    "display": "C1081",
+    "name": "Commodore Amiga 1081",
+    "path": "SVG/Monitor/Amiga_1000_monitor.svg",
+    "png": "PNG/Monitor/Amiga_1000_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_1000_monitor.webp"
+  },
+  "Amiga_500_Prima_serie": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_500_Prima_serie_monitor.svg",
+    "png": "PNG/Monitor/Amiga_500_Prima_serie_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_500_Prima_serie_monitor.webp"
+  },
+  "Amiga_500": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_500_monitor.svg",
+    "png": "PNG/Monitor/Amiga_500_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_500_monitor.webp"
+  },
+  "Amiga_500_A500": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_500_A500_monitor.svg",
+    "png": "PNG/Monitor/Amiga_500_A500_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_500_A500_monitor.webp"
+  },
+  "Amiga_500_Plus": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_500_Plus_monitor.svg",
+    "png": "PNG/Monitor/Amiga_500_Plus_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_500_Plus_monitor.webp"
+  },
+  "Amiga_2000": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_2000_monitor.svg",
+    "png": "PNG/Monitor/Amiga_2000_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_2000_monitor.webp"
+  },
+  "Amiga_2000_1500": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_2000_1500_monitor.svg",
+    "png": "PNG/Monitor/Amiga_2000_1500_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_2000_1500_monitor.webp"
+  },
+  "Amiga_2000_2500": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_2000_2500_monitor.svg",
+    "png": "PNG/Monitor/Amiga_2000_2500_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_2000_2500_monitor.webp"
+  },
+  "Amiga_600": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_600_monitor.svg",
+    "png": "PNG/Monitor/Amiga_600_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_600_monitor.webp"
+  },
+  "Amiga_600_HD": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_600_HD_monitor.svg",
+    "png": "PNG/Monitor/Amiga_600_HD_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_600_HD_monitor.webp"
+  },
+  "Amiga_1200": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_1200_monitor.svg",
+    "png": "PNG/Monitor/Amiga_1200_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_1200_monitor.webp"
+  },
+  "Amiga_1200_HD": {
+    "display": "C1084",
+    "name": "Commodore 1084S",
+    "path": "SVG/Monitor/Amiga_1200_HD_monitor.svg",
+    "png": "PNG/Monitor/Amiga_1200_HD_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_1200_HD_monitor.webp"
+  },
+  "Amiga_3000": {
+    "display": "C1950",
+    "name": "Commodore 1950",
+    "path": "SVG/Monitor/Amiga_3000_monitor.svg",
+    "png": "PNG/Monitor/Amiga_3000_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_3000_monitor.webp"
+  },
+  "Amiga_3000_T": {
+    "display": "C1950",
+    "name": "Commodore 1950",
+    "path": "SVG/Monitor/Amiga_3000_T_monitor.svg",
+    "png": "PNG/Monitor/Amiga_3000_T_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_3000_T_monitor.webp"
+  },
+  "Amiga_3000_UX": {
+    "display": "C1950",
+    "name": "Commodore 1950",
+    "path": "SVG/Monitor/Amiga_3000_UX_monitor.svg",
+    "png": "PNG/Monitor/Amiga_3000_UX_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_3000_UX_monitor.webp"
+  },
+  "Amiga_4000": {
+    "display": "C1960",
+    "name": "Commodore 1960",
+    "path": "SVG/Monitor/Amiga_4000_monitor.svg",
+    "png": "PNG/Monitor/Amiga_4000_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_4000_monitor.webp"
+  },
+  "Amiga_4000_030": {
+    "display": "C1960",
+    "name": "Commodore 1960",
+    "path": "SVG/Monitor/Amiga_4000_030_monitor.svg",
+    "png": "PNG/Monitor/Amiga_4000_030_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_4000_030_monitor.webp"
+  },
+  "Amiga_4000_T": {
+    "display": "C1960",
+    "name": "Commodore 1960",
+    "path": "SVG/Monitor/Amiga_4000_T_monitor.svg",
+    "png": "PNG/Monitor/Amiga_4000_T_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_4000_T_monitor.webp"
+  },
+  "Commodore_CDTV": {
+    "display": "CBlack",
+    "name": "Commodore 1084S-D2 nero",
+    "path": "SVG/Monitor/Commodore_CDTV_monitor.svg",
+    "png": "PNG/Monitor/Commodore_CDTV_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Commodore_CDTV_monitor.webp"
+  },
+  "Amiga_CD32": {
+    "display": "CBlack",
+    "name": "Commodore 1084S-D2 nero",
+    "path": "SVG/Monitor/Amiga_CD32_monitor.svg",
+    "png": "PNG/Monitor/Amiga_CD32_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Amiga_CD32_monitor.webp"
+  },
+  "Atari_ST_520ST": {
+    "display": "SC1224",
+    "name": "Atari SC1224",
+    "path": "SVG/Monitor/Atari_ST_520ST_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_520ST_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_520ST_monitor.webp"
+  },
+  "Atari_ST_260ST": {
+    "display": "SC1224",
+    "name": "Atari SC1224",
+    "path": "SVG/Monitor/Atari_ST_260ST_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_260ST_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_260ST_monitor.webp"
+  },
+  "Atari_ST_520STM": {
+    "display": "SC1224",
+    "name": "Atari SC1224",
+    "path": "SVG/Monitor/Atari_ST_520STM_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_520STM_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_520STM_monitor.webp"
+  },
+  "Atari_ST_520STF": {
+    "display": "SC1224",
+    "name": "Atari SC1224",
+    "path": "SVG/Monitor/Atari_ST_520STF_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_520STF_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_520STF_monitor.webp"
+  },
+  "Atari_ST_520STFM": {
+    "display": "SC1224",
+    "name": "Atari SC1224",
+    "path": "SVG/Monitor/Atari_ST_520STFM_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_520STFM_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_520STFM_monitor.webp"
+  },
+  "Atari_ST_1040STFM": {
+    "display": "SC1224",
+    "name": "Atari SC1224",
+    "path": "SVG/Monitor/Atari_ST_1040STFM_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_1040STFM_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_1040STFM_monitor.webp"
+  },
+  "Atari_ST_520STplus": {
+    "display": "SM124",
+    "name": "Atari SM124",
+    "path": "SVG/Monitor/Atari_ST_520STplus_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_520STplus_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_520STplus_monitor.webp"
+  },
+  "Atari_ST_1040STF": {
+    "display": "SM124",
+    "name": "Atari SM124",
+    "path": "SVG/Monitor/Atari_ST_1040STF_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_1040STF_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_1040STF_monitor.webp"
+  },
+  "Atari_Mega_ST_ST2": {
+    "display": "SM124",
+    "name": "Atari SM124",
+    "path": "SVG/Monitor/Atari_Mega_ST_ST2_monitor.svg",
+    "png": "PNG/Monitor/Atari_Mega_ST_ST2_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_ST2_monitor.webp"
+  },
+  "Atari_Mega_ST_ST4": {
+    "display": "SM124",
+    "name": "Atari SM124",
+    "path": "SVG/Monitor/Atari_Mega_ST_ST4_monitor.svg",
+    "png": "PNG/Monitor/Atari_Mega_ST_ST4_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_ST4_monitor.webp"
+  },
+  "Atari_Mega_ST_1": {
+    "display": "SM124",
+    "name": "Atari SM124",
+    "path": "SVG/Monitor/Atari_Mega_ST_1_monitor.svg",
+    "png": "PNG/Monitor/Atari_Mega_ST_1_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_1_monitor.webp"
+  },
+  "Atari_Mega_ST_2": {
+    "display": "SM124",
+    "name": "Atari SM124",
+    "path": "SVG/Monitor/Atari_Mega_ST_2_monitor.svg",
+    "png": "PNG/Monitor/Atari_Mega_ST_2_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_2_monitor.webp"
+  },
+  "Atari_Mega_ST_4": {
+    "display": "SM124",
+    "name": "Atari SM124",
+    "path": "SVG/Monitor/Atari_Mega_ST_4_monitor.svg",
+    "png": "PNG/Monitor/Atari_Mega_ST_4_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_4_monitor.webp"
+  },
+  "Atari_ST_520STE": {
+    "display": "SC1435",
+    "name": "Atari SC1435",
+    "path": "SVG/Monitor/Atari_ST_520STE_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_520STE_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_520STE_monitor.webp"
+  },
+  "Atari_ST_1040STE": {
+    "display": "SC1435",
+    "name": "Atari SC1435",
+    "path": "SVG/Monitor/Atari_ST_1040STE_monitor.svg",
+    "png": "PNG/Monitor/Atari_ST_1040STE_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ST_1040STE_monitor.webp"
+  },
+  "Atari_Mega_STE": {
+    "display": "SC1435",
+    "name": "Atari SC1435",
+    "path": "SVG/Monitor/Atari_Mega_STE_monitor.svg",
+    "png": "PNG/Monitor/Atari_Mega_STE_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_Mega_STE_monitor.webp"
+  },
+  "Atari_TT030": {
+    "display": "PTC1426",
+    "name": "Atari PTC1426",
+    "path": "SVG/Monitor/Atari_TT030_monitor.svg",
+    "png": "PNG/Monitor/Atari_TT030_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_TT030_monitor.webp"
+  },
+  "Atari_Falcon030": {
+    "display": "PTC1426",
+    "name": "Atari PTC1426",
+    "path": "SVG/Monitor/Atari_Falcon030_monitor.svg",
+    "png": "PNG/Monitor/Atari_Falcon030_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_Falcon030_monitor.webp"
+  },
+  "Atari_ATW800": {
+    "display": "ATW",
+    "name": "CRT RGB per ATW800",
+    "path": "SVG/Monitor/Atari_ATW800_monitor.svg",
+    "png": "PNG/Monitor/Atari_ATW800_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Atari_ATW800_monitor.webp"
   }
 };
 const powerViews = {
@@ -1951,6 +2224,572 @@ const powerViews = {
   "SVG/More/Power_Macintosh_G3_AIO_unita.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G3_AIO_unita_acceso.svg",
     "label": "Mac OS 8.1 · 832 × 624 · Colore"
+  },
+  "SVG/Amiga_1000.svg": {
+    "path": "SVG/Accesi/Amiga_1000_acceso.svg",
+    "png": "PNG/Accesi/Amiga_1000_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_1000_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_1000_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_1000_monitor_acceso.svg",
+    "label": "Workbench 1.0 · 640 × 200 · Colore",
+    "png": "PNG/Accesi/Amiga_1000_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_1000_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_1000_frontale.svg": {
+    "path": "SVG/Accesi/Amiga_1000_frontale_acceso.svg"
+  },
+  "SVG/Amiga_500_Prima_serie.svg": {
+    "path": "SVG/Accesi/Amiga_500_Prima_serie_acceso.svg",
+    "png": "PNG/Accesi/Amiga_500_Prima_serie_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_500_Prima_serie_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_500_Prima_serie_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_500_Prima_serie_monitor_acceso.svg",
+    "label": "Workbench 1.2 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_500_Prima_serie_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_500_Prima_serie_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_500_Prima_serie_spie.svg": {
+    "path": "SVG/Accesi/Amiga_500_Prima_serie_spie_acceso.svg"
+  },
+  "SVG/Amiga_500.svg": {
+    "path": "SVG/Accesi/Amiga_500_acceso.svg",
+    "png": "PNG/Accesi/Amiga_500_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_500_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_500_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_500_monitor_acceso.svg",
+    "label": "Workbench 1.3 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_500_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_500_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_500_A500_spie.svg": {
+    "path": "SVG/Accesi/Amiga_500_A500_spie_acceso.svg"
+  },
+  "SVG/More/Amiga_500_Plus_spie.svg": {
+    "path": "SVG/Accesi/Amiga_500_Plus_spie_acceso.svg"
+  },
+  "SVG/More/Amiga_500_spie.svg": {
+    "path": "SVG/Accesi/Amiga_500_spie_acceso.svg"
+  },
+  "SVG/Amiga_500_A500.svg": {
+    "path": "SVG/Accesi/Amiga_500_A500_acceso.svg",
+    "png": "PNG/Accesi/Amiga_500_A500_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_500_A500_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_500_A500_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_500_A500_monitor_acceso.svg",
+    "label": "Workbench 1.3 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_500_A500_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_500_A500_monitor_acceso.webp"
+  },
+  "SVG/Amiga_500_Plus.svg": {
+    "path": "SVG/Accesi/Amiga_500_Plus_acceso.svg",
+    "png": "PNG/Accesi/Amiga_500_Plus_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_500_Plus_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_500_Plus_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_500_Plus_monitor_acceso.svg",
+    "label": "Workbench 2.04 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_500_Plus_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_500_Plus_monitor_acceso.webp"
+  },
+  "SVG/Amiga_2000.svg": {
+    "path": "SVG/Accesi/Amiga_2000_acceso.svg",
+    "png": "PNG/Accesi/Amiga_2000_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_2000_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_2000_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_2000_monitor_acceso.svg",
+    "label": "Workbench 1.2 · 640 × 200 · Colore",
+    "png": "PNG/Accesi/Amiga_2000_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_2000_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_2000_1500_frontale.svg": {
+    "path": "SVG/Accesi/Amiga_2000_1500_frontale_acceso.svg"
+  },
+  "SVG/More/Amiga_2000_2500_frontale.svg": {
+    "path": "SVG/Accesi/Amiga_2000_2500_frontale_acceso.svg"
+  },
+  "SVG/More/Amiga_2000_frontale.svg": {
+    "path": "SVG/Accesi/Amiga_2000_frontale_acceso.svg"
+  },
+  "SVG/Amiga_2000_1500.svg": {
+    "path": "SVG/Accesi/Amiga_2000_1500_acceso.svg",
+    "png": "PNG/Accesi/Amiga_2000_1500_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_2000_1500_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_2000_1500_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_2000_1500_monitor_acceso.svg",
+    "label": "Workbench 1.3 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_2000_1500_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_2000_1500_monitor_acceso.webp"
+  },
+  "SVG/Amiga_2000_2500.svg": {
+    "path": "SVG/Accesi/Amiga_2000_2500_acceso.svg",
+    "png": "PNG/Accesi/Amiga_2000_2500_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_2000_2500_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_2000_2500_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_2000_2500_monitor_acceso.svg",
+    "label": "Workbench 1.3 · 640 × 200 · Colore",
+    "png": "PNG/Accesi/Amiga_2000_2500_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_2000_2500_monitor_acceso.webp"
+  },
+  "SVG/Amiga_3000.svg": {
+    "path": "SVG/Accesi/Amiga_3000_acceso.svg",
+    "png": "PNG/Accesi/Amiga_3000_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_3000_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_3000_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_3000_monitor_acceso.svg",
+    "label": "Workbench 2.0 · 640 × 400 · Colore",
+    "png": "PNG/Accesi/Amiga_3000_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_3000_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_3000_UX_frontale.svg": {
+    "path": "SVG/Accesi/Amiga_3000_UX_frontale_acceso.svg"
+  },
+  "SVG/More/Amiga_3000_frontale.svg": {
+    "path": "SVG/Accesi/Amiga_3000_frontale_acceso.svg"
+  },
+  "SVG/Amiga_3000_T.svg": {
+    "path": "SVG/Accesi/Amiga_3000_T_acceso.svg",
+    "png": "PNG/Accesi/Amiga_3000_T_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_3000_T_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_3000_T_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_3000_T_monitor_acceso.svg",
+    "label": "Workbench 2.04 · 640 × 400 · Colore",
+    "png": "PNG/Accesi/Amiga_3000_T_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_3000_T_monitor_acceso.webp"
+  },
+  "SVG/Amiga_3000_UX.svg": {
+    "path": "SVG/Accesi/Amiga_3000_UX_acceso.svg",
+    "png": "PNG/Accesi/Amiga_3000_UX_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_3000_UX_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_3000_UX_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_3000_UX_monitor_acceso.svg",
+    "label": "Amiga UNIX · X11 · 640 × 400 · Colore",
+    "png": "PNG/Accesi/Amiga_3000_UX_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_3000_UX_monitor_acceso.webp"
+  },
+  "SVG/Amiga_600.svg": {
+    "path": "SVG/Accesi/Amiga_600_acceso.svg",
+    "png": "PNG/Accesi/Amiga_600_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_600_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_600_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_600_monitor_acceso.svg",
+    "label": "Workbench 2.05 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_600_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_600_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_600_HD_spie.svg": {
+    "path": "SVG/Accesi/Amiga_600_HD_spie_acceso.svg"
+  },
+  "SVG/More/Amiga_600_spie.svg": {
+    "path": "SVG/Accesi/Amiga_600_spie_acceso.svg"
+  },
+  "SVG/Amiga_600_HD.svg": {
+    "path": "SVG/Accesi/Amiga_600_HD_acceso.svg",
+    "png": "PNG/Accesi/Amiga_600_HD_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_600_HD_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_600_HD_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_600_HD_monitor_acceso.svg",
+    "label": "Workbench 2.05 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_600_HD_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_600_HD_monitor_acceso.webp"
+  },
+  "SVG/Amiga_1200.svg": {
+    "path": "SVG/Accesi/Amiga_1200_acceso.svg",
+    "png": "PNG/Accesi/Amiga_1200_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_1200_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_1200_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_1200_monitor_acceso.svg",
+    "label": "Workbench 3.0 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_1200_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_1200_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_1200_HD_spie.svg": {
+    "path": "SVG/Accesi/Amiga_1200_HD_spie_acceso.svg"
+  },
+  "SVG/More/Amiga_1200_spie.svg": {
+    "path": "SVG/Accesi/Amiga_1200_spie_acceso.svg"
+  },
+  "SVG/Amiga_1200_HD.svg": {
+    "path": "SVG/Accesi/Amiga_1200_HD_acceso.svg",
+    "png": "PNG/Accesi/Amiga_1200_HD_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_1200_HD_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_1200_HD_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_1200_HD_monitor_acceso.svg",
+    "label": "Workbench 3.0 · 640 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_1200_HD_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_1200_HD_monitor_acceso.webp"
+  },
+  "SVG/Amiga_4000.svg": {
+    "path": "SVG/Accesi/Amiga_4000_acceso.svg",
+    "png": "PNG/Accesi/Amiga_4000_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_4000_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_4000_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_4000_monitor_acceso.svg",
+    "label": "Workbench 3.0 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Amiga_4000_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_4000_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_4000_030_frontale.svg": {
+    "path": "SVG/Accesi/Amiga_4000_030_frontale_acceso.svg"
+  },
+  "SVG/More/Amiga_4000_frontale.svg": {
+    "path": "SVG/Accesi/Amiga_4000_frontale_acceso.svg"
+  },
+  "SVG/Amiga_4000_030.svg": {
+    "path": "SVG/Accesi/Amiga_4000_030_acceso.svg",
+    "png": "PNG/Accesi/Amiga_4000_030_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_4000_030_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_4000_030_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_4000_030_monitor_acceso.svg",
+    "label": "Workbench 3.0 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Amiga_4000_030_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_4000_030_monitor_acceso.webp"
+  },
+  "SVG/Amiga_4000_T.svg": {
+    "path": "SVG/Accesi/Amiga_4000_T_acceso.svg",
+    "png": "PNG/Accesi/Amiga_4000_T_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_4000_T_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_4000_T_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_4000_T_monitor_acceso.svg",
+    "label": "Workbench 3.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Amiga_4000_T_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_4000_T_monitor_acceso.webp"
+  },
+  "SVG/Commodore_CDTV.svg": {
+    "path": "SVG/Accesi/Commodore_CDTV_acceso.svg",
+    "png": "PNG/Accesi/Commodore_CDTV_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Commodore_CDTV_acceso.webp"
+  },
+  "SVG/Monitor/Commodore_CDTV_monitor.svg": {
+    "path": "SVG/Accesi/Commodore_CDTV_monitor_acceso.svg",
+    "label": "CDTV · CD Player · 320 × 256 · Colore",
+    "png": "PNG/Accesi/Commodore_CDTV_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Commodore_CDTV_monitor_acceso.webp"
+  },
+  "SVG/More/Commodore_CDTV_frontale.svg": {
+    "path": "SVG/Accesi/Commodore_CDTV_frontale_acceso.svg"
+  },
+  "SVG/Amiga_CD32.svg": {
+    "path": "SVG/Accesi/Amiga_CD32_acceso.svg",
+    "png": "PNG/Accesi/Amiga_CD32_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_CD32_acceso.webp"
+  },
+  "SVG/Monitor/Amiga_CD32_monitor.svg": {
+    "path": "SVG/Accesi/Amiga_CD32_monitor_acceso.svg",
+    "label": "CD32 · CD Player · 320 × 256 · Colore",
+    "png": "PNG/Accesi/Amiga_CD32_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Amiga_CD32_monitor_acceso.webp"
+  },
+  "SVG/More/Amiga_CD32_console.svg": {
+    "path": "SVG/Accesi/Amiga_CD32_console_acceso.svg"
+  },
+  "SVG/More/Amiga_CD32_spie.svg": {
+    "path": "SVG/Accesi/Amiga_CD32_spie_acceso.svg"
+  },
+  "SVG/Atari_ST_520ST.svg": {
+    "path": "SVG/Accesi/Atari_ST_520ST_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_520ST_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520ST_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_520ST_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_520ST_monitor_acceso.svg",
+    "label": "TOS 1.00 · 320 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_ST_520ST_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520ST_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_260ST.svg": {
+    "path": "SVG/Accesi/Atari_ST_260ST_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_260ST_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_260ST_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_260ST_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_260ST_monitor_acceso.svg",
+    "label": "TOS 1.00 · 640 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_ST_260ST_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_260ST_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_520STplus.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STplus_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_520STplus_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STplus_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_520STplus_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STplus_monitor_acceso.svg",
+    "label": "TOS 1.00 · 640 × 400 · B/N",
+    "png": "PNG/Accesi/Atari_ST_520STplus_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STplus_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_520STM.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STM_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_520STM_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STM_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_520STM_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STM_monitor_acceso.svg",
+    "label": "TOS 1.00 · 320 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_ST_520STM_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STM_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_520STF.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STF_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_520STF_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STF_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_520STF_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STF_monitor_acceso.svg",
+    "label": "TOS 1.00 · 640 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_ST_520STF_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STF_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_1040STF.svg": {
+    "path": "SVG/Accesi/Atari_ST_1040STF_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_1040STF_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STF_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_1040STF_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_1040STF_monitor_acceso.svg",
+    "label": "TOS 1.00 · 640 × 400 · B/N",
+    "png": "PNG/Accesi/Atari_ST_1040STF_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STF_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_520STFM.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STFM_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_520STFM_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STFM_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_520STFM_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STFM_monitor_acceso.svg",
+    "label": "TOS 1.02 · 320 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_ST_520STFM_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STFM_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_1040STFM.svg": {
+    "path": "SVG/Accesi/Atari_ST_1040STFM_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_1040STFM_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STFM_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_1040STFM_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_1040STFM_monitor_acceso.svg",
+    "label": "TOS 1.02 · 640 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_ST_1040STFM_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STFM_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_520STE.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STE_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_520STE_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STE_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_520STE_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_520STE_monitor_acceso.svg",
+    "label": "TOS 1.06 · 320 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_ST_520STE_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_520STE_monitor_acceso.webp"
+  },
+  "SVG/Atari_ST_1040STE.svg": {
+    "path": "SVG/Accesi/Atari_ST_1040STE_acceso.svg",
+    "png": "PNG/Accesi/Atari_ST_1040STE_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STE_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ST_1040STE_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ST_1040STE_monitor_acceso.svg",
+    "label": "TOS 1.06 · 640 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_ST_1040STE_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STE_monitor_acceso.webp"
+  },
+  "SVG/Atari_Mega_ST_ST2.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_ST2_acceso.svg",
+    "png": "PNG/Accesi/Atari_Mega_ST_ST2_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_ST2_acceso.webp"
+  },
+  "SVG/Monitor/Atari_Mega_ST_ST2_monitor.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_ST2_monitor_acceso.svg",
+    "label": "TOS 1.02 · 640 × 400 · B/N",
+    "png": "PNG/Accesi/Atari_Mega_ST_ST2_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_ST2_monitor_acceso.webp"
+  },
+  "SVG/More/Atari_Mega_ST_tastiera.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_tastiera_acceso.svg"
+  },
+  "SVG/Atari_Mega_ST_ST4.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_ST4_acceso.svg",
+    "png": "PNG/Accesi/Atari_Mega_ST_ST4_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_ST4_acceso.webp"
+  },
+  "SVG/Monitor/Atari_Mega_ST_ST4_monitor.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_ST4_monitor_acceso.svg",
+    "label": "TOS 1.02 · 640 × 400 · B/N",
+    "png": "PNG/Accesi/Atari_Mega_ST_ST4_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_ST4_monitor_acceso.webp"
+  },
+  "SVG/Atari_Mega_ST_1.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_1_acceso.svg",
+    "png": "PNG/Accesi/Atari_Mega_ST_1_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_1_acceso.webp"
+  },
+  "SVG/Monitor/Atari_Mega_ST_1_monitor.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_1_monitor_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · B/N",
+    "png": "PNG/Accesi/Atari_Mega_ST_1_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_1_monitor_acceso.webp"
+  },
+  "SVG/More/Atari_Mega_ST_1_frontale.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_1_frontale_acceso.svg"
+  },
+  "SVG/Atari_Mega_ST_2.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_2_acceso.svg",
+    "png": "PNG/Accesi/Atari_Mega_ST_2_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_2_acceso.webp"
+  },
+  "SVG/Monitor/Atari_Mega_ST_2_monitor.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_2_monitor_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · B/N",
+    "png": "PNG/Accesi/Atari_Mega_ST_2_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_2_monitor_acceso.webp"
+  },
+  "SVG/More/Atari_Mega_ST_2_frontale.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_2_frontale_acceso.svg"
+  },
+  "SVG/Atari_Mega_ST_4.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_4_acceso.svg",
+    "png": "PNG/Accesi/Atari_Mega_ST_4_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_4_acceso.webp"
+  },
+  "SVG/Monitor/Atari_Mega_ST_4_monitor.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_4_monitor_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · B/N",
+    "png": "PNG/Accesi/Atari_Mega_ST_4_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_4_monitor_acceso.webp"
+  },
+  "SVG/More/Atari_Mega_ST_4_frontale.svg": {
+    "path": "SVG/Accesi/Atari_Mega_ST_4_frontale_acceso.svg"
+  },
+  "SVG/Atari_Mega_STE.svg": {
+    "path": "SVG/Accesi/Atari_Mega_STE_acceso.svg",
+    "png": "PNG/Accesi/Atari_Mega_STE_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_STE_acceso.webp"
+  },
+  "SVG/Monitor/Atari_Mega_STE_monitor.svg": {
+    "path": "SVG/Accesi/Atari_Mega_STE_monitor_acceso.svg",
+    "label": "TOS 2.05 · 640 × 200 · Colore",
+    "png": "PNG/Accesi/Atari_Mega_STE_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Mega_STE_monitor_acceso.webp"
+  },
+  "SVG/More/Atari_Mega_STE_frontale.svg": {
+    "path": "SVG/Accesi/Atari_Mega_STE_frontale_acceso.svg"
+  },
+  "SVG/Atari_TT030.svg": {
+    "path": "SVG/Accesi/Atari_TT030_acceso.svg",
+    "png": "PNG/Accesi/Atari_TT030_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_TT030_acceso.webp"
+  },
+  "SVG/Monitor/Atari_TT030_monitor.svg": {
+    "path": "SVG/Accesi/Atari_TT030_monitor_acceso.svg",
+    "label": "TOS 3.01 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Atari_TT030_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_TT030_monitor_acceso.webp"
+  },
+  "SVG/More/Atari_TT030_frontale.svg": {
+    "path": "SVG/Accesi/Atari_TT030_frontale_acceso.svg"
+  },
+  "SVG/Atari_Falcon030.svg": {
+    "path": "SVG/Accesi/Atari_Falcon030_acceso.svg",
+    "png": "PNG/Accesi/Atari_Falcon030_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Falcon030_acceso.webp"
+  },
+  "SVG/Monitor/Atari_Falcon030_monitor.svg": {
+    "path": "SVG/Accesi/Atari_Falcon030_monitor_acceso.svg",
+    "label": "TOS 4.02 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Atari_Falcon030_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Falcon030_monitor_acceso.webp"
+  },
+  "SVG/Atari_ATW800.svg": {
+    "path": "SVG/Accesi/Atari_ATW800_acceso.svg",
+    "png": "PNG/Accesi/Atari_ATW800_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ATW800_acceso.webp"
+  },
+  "SVG/Monitor/Atari_ATW800_monitor.svg": {
+    "path": "SVG/Accesi/Atari_ATW800_monitor_acceso.svg",
+    "label": "Helios · X11 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Atari_ATW800_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ATW800_monitor_acceso.webp"
+  },
+  "SVG/More/Atari_ATW800_comandi.svg": {
+    "path": "SVG/Accesi/Atari_ATW800_comandi_acceso.svg"
+  },
+  "SVG/More/Atari_ATW800_tastiera.svg": {
+    "path": "SVG/Accesi/Atari_ATW800_tastiera_acceso.svg"
+  },
+  "SVG/More/Atari_ATW800_unita.svg": {
+    "path": "SVG/Accesi/Atari_ATW800_unita_acceso.svg"
+  },
+  "SVG/Atari_STacy_1.svg": {
+    "path": "SVG/Accesi/Atari_STacy_1_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · LCD monocromatico",
+    "png": "PNG/Accesi/Atari_STacy_1_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_STacy_1_acceso.webp"
+  },
+  "SVG/More/Atari_STacy_1_schermo.svg": {
+    "path": "SVG/Accesi/Atari_STacy_1_schermo_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · LCD monocromatico"
+  },
+  "SVG/More/Atari_STacy_comandi.svg": {
+    "path": "SVG/Accesi/Atari_STacy_comandi_acceso.svg"
+  },
+  "SVG/Atari_STacy_2.svg": {
+    "path": "SVG/Accesi/Atari_STacy_2_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · LCD monocromatico",
+    "png": "PNG/Accesi/Atari_STacy_2_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_STacy_2_acceso.webp"
+  },
+  "SVG/More/Atari_STacy_2_schermo.svg": {
+    "path": "SVG/Accesi/Atari_STacy_2_schermo_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · LCD monocromatico"
+  },
+  "SVG/Atari_STacy_4.svg": {
+    "path": "SVG/Accesi/Atari_STacy_4_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · LCD monocromatico",
+    "png": "PNG/Accesi/Atari_STacy_4_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_STacy_4_acceso.webp"
+  },
+  "SVG/More/Atari_STacy_4_schermo.svg": {
+    "path": "SVG/Accesi/Atari_STacy_4_schermo_acceso.svg",
+    "label": "TOS 1.04 · 640 × 400 · LCD monocromatico"
+  },
+  "SVG/Atari_ST_Book.svg": {
+    "path": "SVG/Accesi/Atari_ST_Book_acceso.svg",
+    "label": "TOS 2.06 · 640 × 400 · LCD monocromatico",
+    "png": "PNG/Accesi/Atari_ST_Book_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_ST_Book_acceso.webp"
+  },
+  "SVG/More/Atari_ST_Book_schermo.svg": {
+    "path": "SVG/Accesi/Atari_ST_Book_schermo_acceso.svg",
+    "label": "TOS 2.06 · 640 × 400 · LCD monocromatico"
+  },
+  "SVG/Atari_Portfolio.svg": {
+    "path": "SVG/Accesi/Atari_Portfolio_acceso.svg",
+    "label": "DIP DOS 2.11 · 240 × 64 · LCD monocromatico",
+    "png": "PNG/Accesi/Atari_Portfolio_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Atari_Portfolio_acceso.webp"
+  },
+  "SVG/More/Atari_Portfolio_schermo.svg": {
+    "path": "SVG/Accesi/Atari_Portfolio_schermo_acceso.svg",
+    "label": "DIP DOS 2.11 · 240 × 64 · LCD monocromatico"
   }
 };
 const assetVersions = {
@@ -3033,6 +3872,123 @@ const assetVersions = {
   "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg": "9dd8018c7e04",
   "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png": "deb3c3068d46",
   "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp": "04ee849304b9",
+  "SVG/Monitor/Amiga_1000_monitor.svg": "117306191696",
+  "PNG/Monitor/Amiga_1000_monitor.png": "55c950423737",
+  "gallery/thumbs/Monitor/Amiga_1000_monitor.webp": "4a3a8c1cad40",
+  "SVG/Monitor/Amiga_500_Prima_serie_monitor.svg": "756095f9fad2",
+  "PNG/Monitor/Amiga_500_Prima_serie_monitor.png": "ed549d052950",
+  "gallery/thumbs/Monitor/Amiga_500_Prima_serie_monitor.webp": "963f1b82e35b",
+  "SVG/Monitor/Amiga_500_monitor.svg": "ed5d878b7560",
+  "PNG/Monitor/Amiga_500_monitor.png": "a40afb40c240",
+  "gallery/thumbs/Monitor/Amiga_500_monitor.webp": "964bcab9bba7",
+  "SVG/Monitor/Amiga_500_A500_monitor.svg": "a515aca65cfa",
+  "PNG/Monitor/Amiga_500_A500_monitor.png": "56381f60a2f6",
+  "gallery/thumbs/Monitor/Amiga_500_A500_monitor.webp": "e9b831e72f81",
+  "SVG/Monitor/Amiga_500_Plus_monitor.svg": "79a65f8ebb67",
+  "PNG/Monitor/Amiga_500_Plus_monitor.png": "a3c5d3adb430",
+  "gallery/thumbs/Monitor/Amiga_500_Plus_monitor.webp": "86cbed9f2ea8",
+  "SVG/Monitor/Amiga_2000_monitor.svg": "46e3a4946168",
+  "PNG/Monitor/Amiga_2000_monitor.png": "eb3770c010ee",
+  "gallery/thumbs/Monitor/Amiga_2000_monitor.webp": "d72aeb7d991e",
+  "SVG/Monitor/Amiga_2000_1500_monitor.svg": "28f771affbe5",
+  "PNG/Monitor/Amiga_2000_1500_monitor.png": "1b6605b18ac8",
+  "gallery/thumbs/Monitor/Amiga_2000_1500_monitor.webp": "eeac75419447",
+  "SVG/Monitor/Amiga_2000_2500_monitor.svg": "b4cb0d3612f5",
+  "PNG/Monitor/Amiga_2000_2500_monitor.png": "fae7b2886435",
+  "gallery/thumbs/Monitor/Amiga_2000_2500_monitor.webp": "82dbc03eed00",
+  "SVG/Monitor/Amiga_600_monitor.svg": "375d8c1863ca",
+  "PNG/Monitor/Amiga_600_monitor.png": "33ba1bd24c5c",
+  "gallery/thumbs/Monitor/Amiga_600_monitor.webp": "8414047ebaa4",
+  "SVG/Monitor/Amiga_600_HD_monitor.svg": "123b70a032e3",
+  "PNG/Monitor/Amiga_600_HD_monitor.png": "098fffa8a361",
+  "gallery/thumbs/Monitor/Amiga_600_HD_monitor.webp": "e060a62d5c0e",
+  "SVG/Monitor/Amiga_1200_monitor.svg": "546c9ee31362",
+  "PNG/Monitor/Amiga_1200_monitor.png": "bd0b991e700a",
+  "gallery/thumbs/Monitor/Amiga_1200_monitor.webp": "b0fae6a497b5",
+  "SVG/Monitor/Amiga_1200_HD_monitor.svg": "7261e394e43a",
+  "PNG/Monitor/Amiga_1200_HD_monitor.png": "652645923c21",
+  "gallery/thumbs/Monitor/Amiga_1200_HD_monitor.webp": "8f906418524a",
+  "SVG/Monitor/Amiga_3000_monitor.svg": "47a7c75ec9cf",
+  "PNG/Monitor/Amiga_3000_monitor.png": "0cb5ae110d49",
+  "gallery/thumbs/Monitor/Amiga_3000_monitor.webp": "2153af97af58",
+  "SVG/Monitor/Amiga_3000_T_monitor.svg": "5460811534b5",
+  "PNG/Monitor/Amiga_3000_T_monitor.png": "3aa55f3661a8",
+  "gallery/thumbs/Monitor/Amiga_3000_T_monitor.webp": "1d6e9862986f",
+  "SVG/Monitor/Amiga_3000_UX_monitor.svg": "791529b91ec2",
+  "PNG/Monitor/Amiga_3000_UX_monitor.png": "87d95cea4b82",
+  "gallery/thumbs/Monitor/Amiga_3000_UX_monitor.webp": "2e04f8f51444",
+  "SVG/Monitor/Amiga_4000_monitor.svg": "2d2228464c16",
+  "PNG/Monitor/Amiga_4000_monitor.png": "d487542cbdba",
+  "gallery/thumbs/Monitor/Amiga_4000_monitor.webp": "7cc330e1cfba",
+  "SVG/Monitor/Amiga_4000_030_monitor.svg": "730f552556fe",
+  "PNG/Monitor/Amiga_4000_030_monitor.png": "04dbddc7c6c2",
+  "gallery/thumbs/Monitor/Amiga_4000_030_monitor.webp": "abd2d9f47c66",
+  "SVG/Monitor/Amiga_4000_T_monitor.svg": "0bbd6a33e353",
+  "PNG/Monitor/Amiga_4000_T_monitor.png": "3c803deea280",
+  "gallery/thumbs/Monitor/Amiga_4000_T_monitor.webp": "721183f1e816",
+  "SVG/Monitor/Commodore_CDTV_monitor.svg": "2700285cee74",
+  "PNG/Monitor/Commodore_CDTV_monitor.png": "75556f33ca14",
+  "gallery/thumbs/Monitor/Commodore_CDTV_monitor.webp": "bc4a3e739db4",
+  "SVG/Monitor/Amiga_CD32_monitor.svg": "7dc3b99eeb73",
+  "PNG/Monitor/Amiga_CD32_monitor.png": "26ba54e39855",
+  "gallery/thumbs/Monitor/Amiga_CD32_monitor.webp": "039bee43f5d4",
+  "SVG/Monitor/Atari_ST_520ST_monitor.svg": "8f9c99709d9f",
+  "PNG/Monitor/Atari_ST_520ST_monitor.png": "a3d513115a2e",
+  "gallery/thumbs/Monitor/Atari_ST_520ST_monitor.webp": "75deaf6820b2",
+  "SVG/Monitor/Atari_ST_260ST_monitor.svg": "5bfe6dba1e8a",
+  "PNG/Monitor/Atari_ST_260ST_monitor.png": "dcb9abe01ca3",
+  "gallery/thumbs/Monitor/Atari_ST_260ST_monitor.webp": "7c8db9d312ec",
+  "SVG/Monitor/Atari_ST_520STM_monitor.svg": "db1e218a80a3",
+  "PNG/Monitor/Atari_ST_520STM_monitor.png": "e339020599bb",
+  "gallery/thumbs/Monitor/Atari_ST_520STM_monitor.webp": "d8c12b0dce88",
+  "SVG/Monitor/Atari_ST_520STF_monitor.svg": "960052811252",
+  "PNG/Monitor/Atari_ST_520STF_monitor.png": "478dc7ef38eb",
+  "gallery/thumbs/Monitor/Atari_ST_520STF_monitor.webp": "28bb1ec9011c",
+  "SVG/Monitor/Atari_ST_520STFM_monitor.svg": "80ec6b50ed8f",
+  "PNG/Monitor/Atari_ST_520STFM_monitor.png": "c3e98d5be44b",
+  "gallery/thumbs/Monitor/Atari_ST_520STFM_monitor.webp": "cbe6d9482844",
+  "SVG/Monitor/Atari_ST_1040STFM_monitor.svg": "e718a4933048",
+  "PNG/Monitor/Atari_ST_1040STFM_monitor.png": "be83d3c43ade",
+  "gallery/thumbs/Monitor/Atari_ST_1040STFM_monitor.webp": "083804879160",
+  "SVG/Monitor/Atari_ST_520STplus_monitor.svg": "721fa9a61e88",
+  "PNG/Monitor/Atari_ST_520STplus_monitor.png": "b3d709bfaa0d",
+  "gallery/thumbs/Monitor/Atari_ST_520STplus_monitor.webp": "f49dccf9073e",
+  "SVG/Monitor/Atari_ST_1040STF_monitor.svg": "49d4f6a5d2c6",
+  "PNG/Monitor/Atari_ST_1040STF_monitor.png": "7efe682b8a39",
+  "gallery/thumbs/Monitor/Atari_ST_1040STF_monitor.webp": "46cd84aecf9f",
+  "SVG/Monitor/Atari_Mega_ST_ST2_monitor.svg": "3ed7757d60fc",
+  "PNG/Monitor/Atari_Mega_ST_ST2_monitor.png": "dfe94c6d256f",
+  "gallery/thumbs/Monitor/Atari_Mega_ST_ST2_monitor.webp": "895240411a60",
+  "SVG/Monitor/Atari_Mega_ST_ST4_monitor.svg": "687c488be358",
+  "PNG/Monitor/Atari_Mega_ST_ST4_monitor.png": "468d2db0cf1f",
+  "gallery/thumbs/Monitor/Atari_Mega_ST_ST4_monitor.webp": "17f13d1d21e0",
+  "SVG/Monitor/Atari_Mega_ST_1_monitor.svg": "eb79ad28d004",
+  "PNG/Monitor/Atari_Mega_ST_1_monitor.png": "b16586650daf",
+  "gallery/thumbs/Monitor/Atari_Mega_ST_1_monitor.webp": "e00582b70ddc",
+  "SVG/Monitor/Atari_Mega_ST_2_monitor.svg": "4e1c06cc0516",
+  "PNG/Monitor/Atari_Mega_ST_2_monitor.png": "55536501df15",
+  "gallery/thumbs/Monitor/Atari_Mega_ST_2_monitor.webp": "0d600d934542",
+  "SVG/Monitor/Atari_Mega_ST_4_monitor.svg": "b28d2430c1e2",
+  "PNG/Monitor/Atari_Mega_ST_4_monitor.png": "81a9ece79b7d",
+  "gallery/thumbs/Monitor/Atari_Mega_ST_4_monitor.webp": "723df073c51e",
+  "SVG/Monitor/Atari_ST_520STE_monitor.svg": "c3a69b9534f5",
+  "PNG/Monitor/Atari_ST_520STE_monitor.png": "293ee54fb629",
+  "gallery/thumbs/Monitor/Atari_ST_520STE_monitor.webp": "78dcb001cac0",
+  "SVG/Monitor/Atari_ST_1040STE_monitor.svg": "12c33a01f879",
+  "PNG/Monitor/Atari_ST_1040STE_monitor.png": "7a745a925253",
+  "gallery/thumbs/Monitor/Atari_ST_1040STE_monitor.webp": "da09ced8bbaa",
+  "SVG/Monitor/Atari_Mega_STE_monitor.svg": "7cc10974ad07",
+  "PNG/Monitor/Atari_Mega_STE_monitor.png": "46d60c4c7cf1",
+  "gallery/thumbs/Monitor/Atari_Mega_STE_monitor.webp": "69c6c35b9832",
+  "SVG/Monitor/Atari_TT030_monitor.svg": "5e363d3ebe50",
+  "PNG/Monitor/Atari_TT030_monitor.png": "843e8cab4fe0",
+  "gallery/thumbs/Monitor/Atari_TT030_monitor.webp": "316e70d9c20f",
+  "SVG/Monitor/Atari_Falcon030_monitor.svg": "45c11a99fbfe",
+  "PNG/Monitor/Atari_Falcon030_monitor.png": "5540d9841a41",
+  "gallery/thumbs/Monitor/Atari_Falcon030_monitor.webp": "c97be43e8fb6",
+  "SVG/Monitor/Atari_ATW800_monitor.svg": "3a782cbdc37b",
+  "PNG/Monitor/Atari_ATW800_monitor.png": "1eead6bba867",
+  "gallery/thumbs/Monitor/Atari_ATW800_monitor.webp": "7d2648313ca1",
   "SVG/Accesi/Macintosh_128K_acceso.svg": "0367f8101adf",
   "PNG/Accesi/Macintosh_128K_acceso.png": "d0abe2a84b1c",
   "gallery/thumbs/Accesi/Macintosh_128K_acceso.webp": "d586afd04ffd",
@@ -3303,6 +4259,289 @@ const assetVersions = {
   "gallery/thumbs/Accesi/Power_Macintosh_G3_AIO_acceso.webp": "25fdfad8c0bd",
   "SVG/Accesi/Power_Macintosh_G3_AIO_comandi_acceso.svg": "0a76f6ff08e2",
   "SVG/Accesi/Power_Macintosh_G3_AIO_unita_acceso.svg": "60d549a0afda",
+  "SVG/Accesi/Amiga_1000_acceso.svg": "32f6f4976c90",
+  "PNG/Accesi/Amiga_1000_acceso.png": "08ebbd8dac21",
+  "gallery/thumbs/Accesi/Amiga_1000_acceso.webp": "d32a09ebbd0c",
+  "SVG/Accesi/Amiga_1000_monitor_acceso.svg": "f5504fb515ec",
+  "PNG/Accesi/Amiga_1000_monitor_acceso.png": "16557b8cb3ae",
+  "gallery/thumbs/Accesi/Amiga_1000_monitor_acceso.webp": "cf8faa74fc18",
+  "SVG/Accesi/Amiga_1000_frontale_acceso.svg": "60c2096dd02e",
+  "SVG/Accesi/Amiga_500_Prima_serie_acceso.svg": "0096d7d45b9c",
+  "PNG/Accesi/Amiga_500_Prima_serie_acceso.png": "8b623ae93866",
+  "gallery/thumbs/Accesi/Amiga_500_Prima_serie_acceso.webp": "e6fc3dd39718",
+  "SVG/Accesi/Amiga_500_Prima_serie_monitor_acceso.svg": "05349f7c85de",
+  "PNG/Accesi/Amiga_500_Prima_serie_monitor_acceso.png": "4bd8c8b02fee",
+  "gallery/thumbs/Accesi/Amiga_500_Prima_serie_monitor_acceso.webp": "551785b796a2",
+  "SVG/Accesi/Amiga_500_Prima_serie_spie_acceso.svg": "31cecc71bf83",
+  "SVG/Accesi/Amiga_500_acceso.svg": "58df22200757",
+  "PNG/Accesi/Amiga_500_acceso.png": "ae1341cc7322",
+  "gallery/thumbs/Accesi/Amiga_500_acceso.webp": "770934c3349a",
+  "SVG/Accesi/Amiga_500_monitor_acceso.svg": "8e3594eb2344",
+  "PNG/Accesi/Amiga_500_monitor_acceso.png": "d5229eca9497",
+  "gallery/thumbs/Accesi/Amiga_500_monitor_acceso.webp": "1208ef5d03a7",
+  "SVG/Accesi/Amiga_500_A500_spie_acceso.svg": "7998188a5d03",
+  "SVG/Accesi/Amiga_500_Plus_spie_acceso.svg": "469059c01b68",
+  "SVG/Accesi/Amiga_500_spie_acceso.svg": "3cc7e992091b",
+  "SVG/Accesi/Amiga_500_A500_acceso.svg": "e68871d38750",
+  "PNG/Accesi/Amiga_500_A500_acceso.png": "0fa77ba8e361",
+  "gallery/thumbs/Accesi/Amiga_500_A500_acceso.webp": "69a525ec9b67",
+  "SVG/Accesi/Amiga_500_A500_monitor_acceso.svg": "94b781451b04",
+  "PNG/Accesi/Amiga_500_A500_monitor_acceso.png": "f79980bb589e",
+  "gallery/thumbs/Accesi/Amiga_500_A500_monitor_acceso.webp": "f4ccd8da357a",
+  "SVG/Accesi/Amiga_500_Plus_acceso.svg": "cf9c37d01f7e",
+  "PNG/Accesi/Amiga_500_Plus_acceso.png": "f3b98debc698",
+  "gallery/thumbs/Accesi/Amiga_500_Plus_acceso.webp": "8589623eab71",
+  "SVG/Accesi/Amiga_500_Plus_monitor_acceso.svg": "cdd84420effa",
+  "PNG/Accesi/Amiga_500_Plus_monitor_acceso.png": "4423b95e4548",
+  "gallery/thumbs/Accesi/Amiga_500_Plus_monitor_acceso.webp": "4783bc8f312b",
+  "SVG/Accesi/Amiga_2000_acceso.svg": "c4dd3d2fefcb",
+  "PNG/Accesi/Amiga_2000_acceso.png": "4a7fb469efee",
+  "gallery/thumbs/Accesi/Amiga_2000_acceso.webp": "f8621b3c3943",
+  "SVG/Accesi/Amiga_2000_monitor_acceso.svg": "cc5311a2e5eb",
+  "PNG/Accesi/Amiga_2000_monitor_acceso.png": "d9ea606d16ef",
+  "gallery/thumbs/Accesi/Amiga_2000_monitor_acceso.webp": "504bb2b6426e",
+  "SVG/Accesi/Amiga_2000_1500_frontale_acceso.svg": "c1d20108bd42",
+  "SVG/Accesi/Amiga_2000_2500_frontale_acceso.svg": "293ba5aab7fa",
+  "SVG/Accesi/Amiga_2000_frontale_acceso.svg": "580987a04355",
+  "SVG/Accesi/Amiga_2000_1500_acceso.svg": "6764b579aad3",
+  "PNG/Accesi/Amiga_2000_1500_acceso.png": "68ff9e1dcacd",
+  "gallery/thumbs/Accesi/Amiga_2000_1500_acceso.webp": "0301a24b3109",
+  "SVG/Accesi/Amiga_2000_1500_monitor_acceso.svg": "46c231eade09",
+  "PNG/Accesi/Amiga_2000_1500_monitor_acceso.png": "17a651218838",
+  "gallery/thumbs/Accesi/Amiga_2000_1500_monitor_acceso.webp": "4d34036089f1",
+  "SVG/Accesi/Amiga_2000_2500_acceso.svg": "cbe8c58f5272",
+  "PNG/Accesi/Amiga_2000_2500_acceso.png": "1fef0343aa81",
+  "gallery/thumbs/Accesi/Amiga_2000_2500_acceso.webp": "d026eb0e71d9",
+  "SVG/Accesi/Amiga_2000_2500_monitor_acceso.svg": "bc4ba9f5d298",
+  "PNG/Accesi/Amiga_2000_2500_monitor_acceso.png": "df5af63391b9",
+  "gallery/thumbs/Accesi/Amiga_2000_2500_monitor_acceso.webp": "cbdd3b7d98cb",
+  "SVG/Accesi/Amiga_3000_acceso.svg": "a1e200826deb",
+  "PNG/Accesi/Amiga_3000_acceso.png": "dea50b9086f5",
+  "gallery/thumbs/Accesi/Amiga_3000_acceso.webp": "569657960606",
+  "SVG/Accesi/Amiga_3000_monitor_acceso.svg": "5519bcffe159",
+  "PNG/Accesi/Amiga_3000_monitor_acceso.png": "87a1dc6c8e25",
+  "gallery/thumbs/Accesi/Amiga_3000_monitor_acceso.webp": "042ade0c76c7",
+  "SVG/Accesi/Amiga_3000_UX_frontale_acceso.svg": "5d3f60f2708f",
+  "SVG/Accesi/Amiga_3000_frontale_acceso.svg": "733f5670ff9c",
+  "SVG/Accesi/Amiga_3000_T_acceso.svg": "84c9f04d42b5",
+  "PNG/Accesi/Amiga_3000_T_acceso.png": "a224e9b3fcb5",
+  "gallery/thumbs/Accesi/Amiga_3000_T_acceso.webp": "434fb82f1c0b",
+  "SVG/Accesi/Amiga_3000_T_monitor_acceso.svg": "f3591226963b",
+  "PNG/Accesi/Amiga_3000_T_monitor_acceso.png": "601d844270bc",
+  "gallery/thumbs/Accesi/Amiga_3000_T_monitor_acceso.webp": "93deb59b26a9",
+  "SVG/Accesi/Amiga_3000_UX_acceso.svg": "82016b496219",
+  "PNG/Accesi/Amiga_3000_UX_acceso.png": "4ce3349479a6",
+  "gallery/thumbs/Accesi/Amiga_3000_UX_acceso.webp": "2c5adb7cbdaa",
+  "SVG/Accesi/Amiga_3000_UX_monitor_acceso.svg": "f26656c85ea5",
+  "PNG/Accesi/Amiga_3000_UX_monitor_acceso.png": "7f89627569e6",
+  "gallery/thumbs/Accesi/Amiga_3000_UX_monitor_acceso.webp": "1dceaa44d750",
+  "SVG/Accesi/Amiga_600_acceso.svg": "91eda501b48f",
+  "PNG/Accesi/Amiga_600_acceso.png": "7eeba719f3fe",
+  "gallery/thumbs/Accesi/Amiga_600_acceso.webp": "07a288a69d8d",
+  "SVG/Accesi/Amiga_600_monitor_acceso.svg": "2fc63766b999",
+  "PNG/Accesi/Amiga_600_monitor_acceso.png": "b23d54ee8867",
+  "gallery/thumbs/Accesi/Amiga_600_monitor_acceso.webp": "05669227e980",
+  "SVG/Accesi/Amiga_600_HD_spie_acceso.svg": "5318e601ab5a",
+  "SVG/Accesi/Amiga_600_spie_acceso.svg": "d97584b31b6a",
+  "SVG/Accesi/Amiga_600_HD_acceso.svg": "67c877d7496c",
+  "PNG/Accesi/Amiga_600_HD_acceso.png": "1d15b0d9a1b0",
+  "gallery/thumbs/Accesi/Amiga_600_HD_acceso.webp": "a4a941e77ba3",
+  "SVG/Accesi/Amiga_600_HD_monitor_acceso.svg": "239cc9652ea1",
+  "PNG/Accesi/Amiga_600_HD_monitor_acceso.png": "a2053d651acc",
+  "gallery/thumbs/Accesi/Amiga_600_HD_monitor_acceso.webp": "63e6ef33e0df",
+  "SVG/Accesi/Amiga_1200_acceso.svg": "491f3d8418f9",
+  "PNG/Accesi/Amiga_1200_acceso.png": "e0d240f9093a",
+  "gallery/thumbs/Accesi/Amiga_1200_acceso.webp": "ca928c4b783e",
+  "SVG/Accesi/Amiga_1200_monitor_acceso.svg": "5aa3b8e01787",
+  "PNG/Accesi/Amiga_1200_monitor_acceso.png": "cd8929d228c3",
+  "gallery/thumbs/Accesi/Amiga_1200_monitor_acceso.webp": "5db9705ab0e4",
+  "SVG/Accesi/Amiga_1200_HD_spie_acceso.svg": "c3e37c78a99f",
+  "SVG/Accesi/Amiga_1200_spie_acceso.svg": "796485ae7279",
+  "SVG/Accesi/Amiga_1200_HD_acceso.svg": "4bfed96a4f62",
+  "PNG/Accesi/Amiga_1200_HD_acceso.png": "b798ebe470ca",
+  "gallery/thumbs/Accesi/Amiga_1200_HD_acceso.webp": "2e1f2923fa85",
+  "SVG/Accesi/Amiga_1200_HD_monitor_acceso.svg": "b88e64b64d14",
+  "PNG/Accesi/Amiga_1200_HD_monitor_acceso.png": "00106171fc62",
+  "gallery/thumbs/Accesi/Amiga_1200_HD_monitor_acceso.webp": "8e2c08577e0f",
+  "SVG/Accesi/Amiga_4000_acceso.svg": "99556f92c8e6",
+  "PNG/Accesi/Amiga_4000_acceso.png": "234feeb7a590",
+  "gallery/thumbs/Accesi/Amiga_4000_acceso.webp": "9ffc3dce8d5f",
+  "SVG/Accesi/Amiga_4000_monitor_acceso.svg": "3fff4af7100e",
+  "PNG/Accesi/Amiga_4000_monitor_acceso.png": "4202214c2fd7",
+  "gallery/thumbs/Accesi/Amiga_4000_monitor_acceso.webp": "1712127710e8",
+  "SVG/Accesi/Amiga_4000_030_frontale_acceso.svg": "ed3640b9b019",
+  "SVG/Accesi/Amiga_4000_frontale_acceso.svg": "34e073421976",
+  "SVG/Accesi/Amiga_4000_030_acceso.svg": "42ce1cd5d33c",
+  "PNG/Accesi/Amiga_4000_030_acceso.png": "ebd12f76a737",
+  "gallery/thumbs/Accesi/Amiga_4000_030_acceso.webp": "2743ac2c8293",
+  "SVG/Accesi/Amiga_4000_030_monitor_acceso.svg": "e5ba1069bfc7",
+  "PNG/Accesi/Amiga_4000_030_monitor_acceso.png": "bb1dfd416464",
+  "gallery/thumbs/Accesi/Amiga_4000_030_monitor_acceso.webp": "a1b87a953c0d",
+  "SVG/Accesi/Amiga_4000_T_acceso.svg": "d4c8a500197a",
+  "PNG/Accesi/Amiga_4000_T_acceso.png": "0d440f2e68bb",
+  "gallery/thumbs/Accesi/Amiga_4000_T_acceso.webp": "017533d60fbe",
+  "SVG/Accesi/Amiga_4000_T_monitor_acceso.svg": "436556e2542f",
+  "PNG/Accesi/Amiga_4000_T_monitor_acceso.png": "0e4522acb7f5",
+  "gallery/thumbs/Accesi/Amiga_4000_T_monitor_acceso.webp": "244748ef5a9d",
+  "SVG/Accesi/Commodore_CDTV_acceso.svg": "22c0e62c708b",
+  "PNG/Accesi/Commodore_CDTV_acceso.png": "4c5229fbf997",
+  "gallery/thumbs/Accesi/Commodore_CDTV_acceso.webp": "6bbbadb70813",
+  "SVG/Accesi/Commodore_CDTV_monitor_acceso.svg": "7d634d52f940",
+  "PNG/Accesi/Commodore_CDTV_monitor_acceso.png": "cdde819447a3",
+  "gallery/thumbs/Accesi/Commodore_CDTV_monitor_acceso.webp": "bce40c4fb62c",
+  "SVG/Accesi/Commodore_CDTV_frontale_acceso.svg": "7a4257d028c6",
+  "SVG/Accesi/Amiga_CD32_acceso.svg": "1d471a6e3216",
+  "PNG/Accesi/Amiga_CD32_acceso.png": "49518b579a34",
+  "gallery/thumbs/Accesi/Amiga_CD32_acceso.webp": "b4f6f254184f",
+  "SVG/Accesi/Amiga_CD32_monitor_acceso.svg": "b6a64a2bc4dc",
+  "PNG/Accesi/Amiga_CD32_monitor_acceso.png": "616671dbb4fa",
+  "gallery/thumbs/Accesi/Amiga_CD32_monitor_acceso.webp": "718cbad8b53c",
+  "SVG/Accesi/Amiga_CD32_console_acceso.svg": "42903c5606a8",
+  "SVG/Accesi/Amiga_CD32_spie_acceso.svg": "f722034fae92",
+  "SVG/Accesi/Atari_ST_520ST_acceso.svg": "a61ac890fbf8",
+  "PNG/Accesi/Atari_ST_520ST_acceso.png": "92202ac50d96",
+  "gallery/thumbs/Accesi/Atari_ST_520ST_acceso.webp": "df663b74ecd7",
+  "SVG/Accesi/Atari_ST_520ST_monitor_acceso.svg": "63a7dea5842c",
+  "PNG/Accesi/Atari_ST_520ST_monitor_acceso.png": "37a645cf44ab",
+  "gallery/thumbs/Accesi/Atari_ST_520ST_monitor_acceso.webp": "7971a07fc91d",
+  "SVG/Accesi/Atari_ST_260ST_acceso.svg": "cfd4082fc7b9",
+  "PNG/Accesi/Atari_ST_260ST_acceso.png": "cb80b9695966",
+  "gallery/thumbs/Accesi/Atari_ST_260ST_acceso.webp": "3451e7acf99e",
+  "SVG/Accesi/Atari_ST_260ST_monitor_acceso.svg": "d8848cb67be9",
+  "PNG/Accesi/Atari_ST_260ST_monitor_acceso.png": "f26a55ff3e9c",
+  "gallery/thumbs/Accesi/Atari_ST_260ST_monitor_acceso.webp": "87554ad1126b",
+  "SVG/Accesi/Atari_ST_520STplus_acceso.svg": "a91940c3d440",
+  "PNG/Accesi/Atari_ST_520STplus_acceso.png": "5eed779fe32e",
+  "gallery/thumbs/Accesi/Atari_ST_520STplus_acceso.webp": "6341ef3b9df1",
+  "SVG/Accesi/Atari_ST_520STplus_monitor_acceso.svg": "c13e9ac262c3",
+  "PNG/Accesi/Atari_ST_520STplus_monitor_acceso.png": "728affcdc1fe",
+  "gallery/thumbs/Accesi/Atari_ST_520STplus_monitor_acceso.webp": "96e969c4c467",
+  "SVG/Accesi/Atari_ST_520STM_acceso.svg": "e38b5a24947c",
+  "PNG/Accesi/Atari_ST_520STM_acceso.png": "4c2160ac4520",
+  "gallery/thumbs/Accesi/Atari_ST_520STM_acceso.webp": "18401cf66df4",
+  "SVG/Accesi/Atari_ST_520STM_monitor_acceso.svg": "47c2f29f7bff",
+  "PNG/Accesi/Atari_ST_520STM_monitor_acceso.png": "415b26479d62",
+  "gallery/thumbs/Accesi/Atari_ST_520STM_monitor_acceso.webp": "c5ef70239b53",
+  "SVG/Accesi/Atari_ST_520STF_acceso.svg": "807f182183d2",
+  "PNG/Accesi/Atari_ST_520STF_acceso.png": "c2371b990bb2",
+  "gallery/thumbs/Accesi/Atari_ST_520STF_acceso.webp": "be16bdf9115b",
+  "SVG/Accesi/Atari_ST_520STF_monitor_acceso.svg": "460fd7f6edf1",
+  "PNG/Accesi/Atari_ST_520STF_monitor_acceso.png": "1a12a62aae3b",
+  "gallery/thumbs/Accesi/Atari_ST_520STF_monitor_acceso.webp": "eac3d5a7e93a",
+  "SVG/Accesi/Atari_ST_1040STF_acceso.svg": "4a3a328fe0d8",
+  "PNG/Accesi/Atari_ST_1040STF_acceso.png": "436d7970b5f4",
+  "gallery/thumbs/Accesi/Atari_ST_1040STF_acceso.webp": "1ef599e1d7c9",
+  "SVG/Accesi/Atari_ST_1040STF_monitor_acceso.svg": "cbddeb11ad39",
+  "PNG/Accesi/Atari_ST_1040STF_monitor_acceso.png": "627c20fa20af",
+  "gallery/thumbs/Accesi/Atari_ST_1040STF_monitor_acceso.webp": "68824b91f3b6",
+  "SVG/Accesi/Atari_ST_520STFM_acceso.svg": "1913478b2f8a",
+  "PNG/Accesi/Atari_ST_520STFM_acceso.png": "858a8455403b",
+  "gallery/thumbs/Accesi/Atari_ST_520STFM_acceso.webp": "2f89de54f5d3",
+  "SVG/Accesi/Atari_ST_520STFM_monitor_acceso.svg": "e9a94f275d4b",
+  "PNG/Accesi/Atari_ST_520STFM_monitor_acceso.png": "9ec4aef23c1e",
+  "gallery/thumbs/Accesi/Atari_ST_520STFM_monitor_acceso.webp": "e64e11ecdbf9",
+  "SVG/Accesi/Atari_ST_1040STFM_acceso.svg": "86660fc70b3d",
+  "PNG/Accesi/Atari_ST_1040STFM_acceso.png": "9a069125ed1c",
+  "gallery/thumbs/Accesi/Atari_ST_1040STFM_acceso.webp": "95d44e6934ca",
+  "SVG/Accesi/Atari_ST_1040STFM_monitor_acceso.svg": "900880ef9af3",
+  "PNG/Accesi/Atari_ST_1040STFM_monitor_acceso.png": "d6d47f1f8f3c",
+  "gallery/thumbs/Accesi/Atari_ST_1040STFM_monitor_acceso.webp": "b8c34d1ff156",
+  "SVG/Accesi/Atari_ST_520STE_acceso.svg": "8cb057a9de39",
+  "PNG/Accesi/Atari_ST_520STE_acceso.png": "646955e96302",
+  "gallery/thumbs/Accesi/Atari_ST_520STE_acceso.webp": "a5d67030902f",
+  "SVG/Accesi/Atari_ST_520STE_monitor_acceso.svg": "ab87a0ebabcc",
+  "PNG/Accesi/Atari_ST_520STE_monitor_acceso.png": "06a443874bab",
+  "gallery/thumbs/Accesi/Atari_ST_520STE_monitor_acceso.webp": "053b9c6eaeb2",
+  "SVG/Accesi/Atari_ST_1040STE_acceso.svg": "7f7e1863c563",
+  "PNG/Accesi/Atari_ST_1040STE_acceso.png": "4ea65ef2f4e4",
+  "gallery/thumbs/Accesi/Atari_ST_1040STE_acceso.webp": "8b12728a0bb1",
+  "SVG/Accesi/Atari_ST_1040STE_monitor_acceso.svg": "f85e16dc25c2",
+  "PNG/Accesi/Atari_ST_1040STE_monitor_acceso.png": "6f0e97ac799e",
+  "gallery/thumbs/Accesi/Atari_ST_1040STE_monitor_acceso.webp": "3d0e4e15036f",
+  "SVG/Accesi/Atari_Mega_ST_ST2_acceso.svg": "a89a67a5e34a",
+  "PNG/Accesi/Atari_Mega_ST_ST2_acceso.png": "4a51cdce9dd2",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_ST2_acceso.webp": "bf7f85515e58",
+  "SVG/Accesi/Atari_Mega_ST_ST2_monitor_acceso.svg": "f140968fe237",
+  "PNG/Accesi/Atari_Mega_ST_ST2_monitor_acceso.png": "d7523595e28f",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_ST2_monitor_acceso.webp": "af4c92da76d7",
+  "SVG/Accesi/Atari_Mega_ST_tastiera_acceso.svg": "b9416559ed89",
+  "SVG/Accesi/Atari_Mega_ST_ST4_acceso.svg": "1524a69e5d58",
+  "PNG/Accesi/Atari_Mega_ST_ST4_acceso.png": "4dc06d8d5282",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_ST4_acceso.webp": "34309c5d6ca0",
+  "SVG/Accesi/Atari_Mega_ST_ST4_monitor_acceso.svg": "9cdee1e32817",
+  "PNG/Accesi/Atari_Mega_ST_ST4_monitor_acceso.png": "6749be6ba3f3",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_ST4_monitor_acceso.webp": "bf613a5ce825",
+  "SVG/Accesi/Atari_Mega_ST_1_acceso.svg": "2c2a3a2b81fc",
+  "PNG/Accesi/Atari_Mega_ST_1_acceso.png": "f88be330e8e5",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_1_acceso.webp": "34c17ad24bc9",
+  "SVG/Accesi/Atari_Mega_ST_1_monitor_acceso.svg": "c8680708ca6a",
+  "PNG/Accesi/Atari_Mega_ST_1_monitor_acceso.png": "92d89b01226a",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_1_monitor_acceso.webp": "553a433fd4ea",
+  "SVG/Accesi/Atari_Mega_ST_1_frontale_acceso.svg": "2218cbcb7bee",
+  "SVG/Accesi/Atari_Mega_ST_2_acceso.svg": "ed99a9e6cd23",
+  "PNG/Accesi/Atari_Mega_ST_2_acceso.png": "e66d45469677",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_2_acceso.webp": "658d176c551b",
+  "SVG/Accesi/Atari_Mega_ST_2_monitor_acceso.svg": "a280bbee5729",
+  "PNG/Accesi/Atari_Mega_ST_2_monitor_acceso.png": "5be6f12dcb1a",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_2_monitor_acceso.webp": "55e8fb8654bd",
+  "SVG/Accesi/Atari_Mega_ST_2_frontale_acceso.svg": "2a5354ed89a5",
+  "SVG/Accesi/Atari_Mega_ST_4_acceso.svg": "937c1032b3f5",
+  "PNG/Accesi/Atari_Mega_ST_4_acceso.png": "70953822d3b5",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_4_acceso.webp": "9fa8bad8c030",
+  "SVG/Accesi/Atari_Mega_ST_4_monitor_acceso.svg": "0ca12b2dd016",
+  "PNG/Accesi/Atari_Mega_ST_4_monitor_acceso.png": "fedb85fa3338",
+  "gallery/thumbs/Accesi/Atari_Mega_ST_4_monitor_acceso.webp": "b0773457c595",
+  "SVG/Accesi/Atari_Mega_ST_4_frontale_acceso.svg": "26cfcce4e954",
+  "SVG/Accesi/Atari_Mega_STE_acceso.svg": "e6a0165428d4",
+  "PNG/Accesi/Atari_Mega_STE_acceso.png": "ae68961a91de",
+  "gallery/thumbs/Accesi/Atari_Mega_STE_acceso.webp": "fe4e4e4502a2",
+  "SVG/Accesi/Atari_Mega_STE_monitor_acceso.svg": "a73c731ea691",
+  "PNG/Accesi/Atari_Mega_STE_monitor_acceso.png": "1b0e92755d72",
+  "gallery/thumbs/Accesi/Atari_Mega_STE_monitor_acceso.webp": "490ad10e7c68",
+  "SVG/Accesi/Atari_Mega_STE_frontale_acceso.svg": "e19a2ce63377",
+  "SVG/Accesi/Atari_TT030_acceso.svg": "39b807b6dc1e",
+  "PNG/Accesi/Atari_TT030_acceso.png": "fcb4400a36b7",
+  "gallery/thumbs/Accesi/Atari_TT030_acceso.webp": "736e89314e22",
+  "SVG/Accesi/Atari_TT030_monitor_acceso.svg": "811b29575d58",
+  "PNG/Accesi/Atari_TT030_monitor_acceso.png": "76b21d474d1d",
+  "gallery/thumbs/Accesi/Atari_TT030_monitor_acceso.webp": "f0bc209778fb",
+  "SVG/Accesi/Atari_TT030_frontale_acceso.svg": "e626da796e5a",
+  "SVG/Accesi/Atari_Falcon030_acceso.svg": "b13932aafd9a",
+  "PNG/Accesi/Atari_Falcon030_acceso.png": "f4f73662d4d4",
+  "gallery/thumbs/Accesi/Atari_Falcon030_acceso.webp": "a6121aaf9258",
+  "SVG/Accesi/Atari_Falcon030_monitor_acceso.svg": "d98622c87f26",
+  "PNG/Accesi/Atari_Falcon030_monitor_acceso.png": "05b1394fda60",
+  "gallery/thumbs/Accesi/Atari_Falcon030_monitor_acceso.webp": "230c56d1e9c8",
+  "SVG/Accesi/Atari_ATW800_acceso.svg": "5fb04cf06dbc",
+  "PNG/Accesi/Atari_ATW800_acceso.png": "4876ecd60abd",
+  "gallery/thumbs/Accesi/Atari_ATW800_acceso.webp": "f99932d7a3e4",
+  "SVG/Accesi/Atari_ATW800_monitor_acceso.svg": "ec310687471d",
+  "PNG/Accesi/Atari_ATW800_monitor_acceso.png": "c1b258c33936",
+  "gallery/thumbs/Accesi/Atari_ATW800_monitor_acceso.webp": "e61df5e56635",
+  "SVG/Accesi/Atari_ATW800_comandi_acceso.svg": "2f739a6eae48",
+  "SVG/Accesi/Atari_ATW800_tastiera_acceso.svg": "d89ca39c2fd1",
+  "SVG/Accesi/Atari_ATW800_unita_acceso.svg": "16747829d53c",
+  "SVG/Accesi/Atari_STacy_1_acceso.svg": "568ee0b05b57",
+  "PNG/Accesi/Atari_STacy_1_acceso.png": "e911bb8e1429",
+  "gallery/thumbs/Accesi/Atari_STacy_1_acceso.webp": "18052e1befa6",
+  "SVG/Accesi/Atari_STacy_1_schermo_acceso.svg": "2e8023f00075",
+  "SVG/Accesi/Atari_STacy_comandi_acceso.svg": "aefed079d972",
+  "SVG/Accesi/Atari_STacy_2_acceso.svg": "e9e9918cac59",
+  "PNG/Accesi/Atari_STacy_2_acceso.png": "3c030c039288",
+  "gallery/thumbs/Accesi/Atari_STacy_2_acceso.webp": "1ea98803b9af",
+  "SVG/Accesi/Atari_STacy_2_schermo_acceso.svg": "9356b9f0c615",
+  "SVG/Accesi/Atari_STacy_4_acceso.svg": "8dd8c6f8a4aa",
+  "PNG/Accesi/Atari_STacy_4_acceso.png": "1973277cd8f6",
+  "gallery/thumbs/Accesi/Atari_STacy_4_acceso.webp": "97aa838ca53a",
+  "SVG/Accesi/Atari_STacy_4_schermo_acceso.svg": "4df2a4f64da3",
+  "SVG/Accesi/Atari_ST_Book_acceso.svg": "807521e9ee6b",
+  "PNG/Accesi/Atari_ST_Book_acceso.png": "01eabe17c825",
+  "gallery/thumbs/Accesi/Atari_ST_Book_acceso.webp": "c2db8ee2a2da",
+  "SVG/Accesi/Atari_ST_Book_schermo_acceso.svg": "1d5a7536679f",
+  "SVG/Accesi/Atari_Portfolio_acceso.svg": "3d36fbcf75a9",
+  "PNG/Accesi/Atari_Portfolio_acceso.png": "7c3548f9ccbb",
+  "gallery/thumbs/Accesi/Atari_Portfolio_acceso.webp": "8910c6745ca9",
+  "SVG/Accesi/Atari_Portfolio_schermo_acceso.svg": "2588ed24f812",
   "gallery/thumbs/Acorn_Electron.webp": "078c72ced7dd",
   "gallery/thumbs/Amiga_1000.webp": "a28227d33900",
   "gallery/thumbs/Amiga_1200.webp": "e8d1009ac22d",

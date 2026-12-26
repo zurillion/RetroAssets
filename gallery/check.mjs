@@ -6,6 +6,8 @@ import { runInNewContext } from 'node:vm';
 import { monitorViews as expectedViews, monitorPaths, compose } from './monitors.mjs';
 import { poweredAssets, powerFiles } from './power.mjs';
 import { systems, profile } from './systems.mjs';
+import { stations } from './retro-systems.mjs';
+import { sceneInfo } from './retro-desktop.mjs';
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root));
 const errors = new Set();
@@ -172,6 +174,18 @@ for (const id of macs) {
   if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
 }
 const modular = [...drawings].filter(id => /^Macintosh_(II|Quadra_|LC_(originale|II|475))/.test(id));
+const retro = [...drawings].filter(id => /^(Amiga_|Commodore_CDTV|Atari_(ATW|Falcon|Mega|Portfolio|ST|TT))/.test(id));
+compare(Object.keys(stations).sort(),retro.sort(),'Profilo Amiga o Atari');
+for (const id of retro) {
+  const laptop = /^Atari_(Portfolio|STacy|ST_Book)/.test(id);
+  const p = sceneInfo(id);
+  if (!laptop) modular.push(id);
+  const base='SVG/'+id+'.svg';
+  const display=laptop?base:expectedViews[id]?.path;
+  check(!!powered[base]?.png,'Vista accesa senza monitor · '+id);
+  check(powered[display]?.label===p.label && !!powered[display]?.png,'Schermo mancante · '+id);
+  if (laptop) check(powered['SVG/More/'+id+'_schermo.svg']?.label===p.label,'Dettaglio LCD · '+id);
+}
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Macintosh con monitor');
 for (const path of [...svg,...png,...thumbs]) {
   const id = path.slice(path.lastIndexOf('/') + 1, path.lastIndexOf('.'));
@@ -183,4 +197,4 @@ for (const warning of warnings) console.warn('Avviso · ' + warning);
 for (const error of errors) console.error('Errore · ' + error);
 if (errors.size) process.exitCode = 1;
 else console.log('OK ·', list.length, 'schede,', svg.length, 'disegni,', parts.length,
-  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP,', monitorPaths.length/3, 'viste con monitor,', macs.length, 'Macintosh accendibili');
+  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP,', monitorPaths.length/3, 'viste con monitor,', macs.length, 'Macintosh e', retro.length, 'Amiga e Atari accendibili');

@@ -30,6 +30,25 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### [Monitor e accensione degli Amiga e degli Atari a 16 e 32 bit](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
+
+**Mostra monitor** aggiunge un CRT a 39 disegni. Sui desktop con tastiera separata il monitor è sopra il frontale, sulle torri è accanto al computer. Nei modelli con tastiera integrata e sulla CD32 rimane visibile la vista dall’alto sotto lo schermo. **Accendi** controlla separatamente le spie e il contenuto degli schermi, compresi i cinque LCD. La versione e la modalità video scelte per ciascun computer sono in [retro-systems.mjs](gallery/retro-systems.mjs).
+
+| Macchine | Monitor scelti | Scena |
+| --- | --- | --- |
+| Amiga 1000 | [Commodore Amiga 1081](https://bigbookofamigahardware.com/bboah/product.aspx?id=847) | Workbench 1.0, 640 × 200 |
+| Amiga 500, 500+, 600, 1200, 1500, 2000, 2500 | [Commodore 1084S](https://bboah.claunia.com/1084.html) | Workbench 1.2–3.0, 640 × 200 o 640 × 256 |
+| Amiga 3000, 3000T e 3000UX | [Commodore 1950](https://bigbookofamigahardware.com/bboah/product.aspx?id=856) | Workbench 2 oppure Amiga UNIX con X11, 640 × 400 |
+| Amiga 4000 e 4000T | Commodore 1960 | Workbench 3.0 o 3.1, 640 × 480 |
+| CDTV e CD32 | [Commodore 1084S-D2 nero](https://bboah.claunia.com/1084.html) | Pannelli dei lettori CD, 320 × 256 |
+| Atari ST, STE, Mega ST e Mega STE | [SC1224 o SM124](https://ftp.pigwa.net/stuff/collections/AtariSTarchive/unpacked/Atari%20Document%20Archive/Monitor_Spec_5-14-1986.pdf), SC1435 | GEM a colori a 320 × 200 o 640 × 200, oppure monocromatico a 640 × 400 |
+| TT030 e Falcon030 | [Atari PTC1426](https://www.atari-computermuseum.de/archiv/archiv/werbung/st/PTC_1426.pdf) | GEM a 640 × 480 |
+| [ATW800](https://dunfield.classiccmp.org/atw800/index.htm) | CRT RGB ricostruito dalle immagini della workstation | Helios con X11, [modo 2](https://www.atari-wiki.com/index.php?title=ABAQ_ATW_800) a 640 × 480 |
+| [STacy](https://www.atarimania.com/documents/atari-stacy-Atari_Explorer_September_October_1989.pdf) e [ST Book](https://www.atarimuseum.de/nst.htm) | LCD integrato | GEM monocromatico a 640 × 400 |
+| [Portfolio](https://www.homecomputermuseum.nl/en/collectie/atari/atari-portfolio/) | LCD integrato | DIP DOS 2.11 a 240 × 64 |
+
+Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e risoluzioni seguono la [storia di AmigaOS](https://amigaos.net/content/10/history-amigaos), le [modalità video Amiga](https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_Workbench_Monitors) e la [cronologia di TOS](https://www.atarimuseum.de/tos.htm). I pixel rettangolari occupano la superficie visibile del tubo. Le combinazioni sono illustrative. Marchi, comandi, cavi, luminosità, colori delle spie e proporzioni dei monitor sono stimati. Il modello esatto del CRT dell’ATW800 resta incerto. Le spie accese rappresentano un istante di funzionamento, con attività dei lettori solo in alcune scene. Le viste originali conservano le tinte iniziali delle lenti.
+
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
 **Accendi** si applica ai 48 disegni Macintosh, incluse le varianti. Sugli all-in-one la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
