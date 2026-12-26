@@ -1,0 +1,35 @@
+export const home = {};
+export const homeDisplays = {};
+
+// Abbinamenti illustrativi. Il profilo video resta legato alla macchina.
+function pair(display, name, profiles) {
+  const models=[];
+  for(const [scene,list] of Object.entries(profiles)) {
+    for(const id of list.split(' ')) {
+      if(home[id]) throw new Error('Doppio profilo '+id);
+      home[id]=scene;
+      models.push(id);
+    }
+  }
+  if(display) homeDisplays[display]={name,models};
+}
+pair(null,null,{green:'Commodore_Educator_64 Commodore_Educator_64_4064 Commodore_Educator_64_PET',sx:'Commodore_SX-64'});
+pair('CBM1702','Commodore 1702',{
+  cbm:'Commodore_64 Commodore_64_Silver_Label Commodore_64_Aldi',
+  cart:'Atari_800',atari:'Atari_800XL',test:'Atari_1200XL'
+});
+pair('CBM1701','Commodore 1701',{vic:'Commodore_VIC-20_Computer Commodore_VIC-20_Eurostile Commodore_VIC-20_Strisce Commodore_VIC-20_VC_Color Commodore_VIC-20_VC_Strisce Commodore_VIC-20_VIC_Color'});
+pair('CBM1802','Commodore 1802',{ted:'Commodore_16 Commodore_116',plus:'Commodore_Plus_4',cbm:'Commodore_64_C Commodore_64_C_seconda_serie Commodore_64_G'});
+pair('CBM1901','Commodore 1901',{c128:'Commodore_128',vdc:'Commodore_128_D Commodore_128_DCR'});
+pair('AppleII','Apple Monitor II',{apple:'Apple_IIe'});
+pair('AppleIIc','Apple Monitor IIc',{compact:'Apple_IIc'});
+pair('AppleColorIIc','AppleColor Monitor IIc',{color:'Apple_IIc_Plus'});
+pair('CTM640','Amstrad CTM 640',{cpc:'Amstrad_CPC_464'});
+pair('Cub','Microvitec Cub',{bbc:'BBC_Micro',electron:'Acorn_Electron'});
+pair('CM8833','Philips CM8833',{msx:'Philips_VG-8020',oric:'Oric-1',atmos:'Oric_Atmos',ab:'ZX_Spectrum_Plus2_AB',disk:'ZX_Spectrum_Plus3',atari:'Atari_65XE Atari_130XE Atari_800XE'});
+pair('Vision','Sinclair QL Vision',{ql:'Sinclair_QL'});
+pair('Ferguson','Ferguson TX',{dragon:'Dragon_32',uk:'ZX_Spectrum_48K ZX_Spectrum_Issue_1 ZX_Spectrum_Plus ZX_Spectrum_Portogallo DK_Tronics Timex_Computer_2048',menu:'ZX_Spectrum_128K ZX_Spectrum_128K_Colori_48K',tape:'ZX_Spectrum_Plus2',timex:'Timex_Computer_2068_Black Timex_Computer_2068_Silver'});
+pair('RadioShack','Radio Shack TRS-80 Video Display',{level1:'TRS-80_Model_I',level2:'TRS-80_Model_I_Keypad'});
+pair('TIColor','Texas Instruments PHA4100A',{ti:'TI-99_4A'});
+pair('Trinitron','Sony Trinitron',{vic:'Commodore_VIC-20_1001 Commodore_VIC-20_Lechmere Commodore_VIC-20_PET',max:'Commodore_MAX_Machine',memo:'Atari_400',atari:'Atari_600XL Atari_XEGS',coco:'TRS-80_Color_Computer_1 TRS-80_Color_Computer_1_Logo_SX',extended:'TRS-80_Color_Computer_2 TRS-80_Color_Computer_2_64K',timex:'Timex_Sinclair_2068'});
+pair('Portable','TV portatile B/N da 12 pollici',{zx80:'ZX80',zx81:'ZX81 Timex_Sinclair_1000 Timex_Sinclair_1500'});

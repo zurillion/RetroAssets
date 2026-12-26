@@ -4,6 +4,8 @@ import { createHash } from 'node:crypto';
 import { runInNewContext } from 'node:vm';
 
 import { monitorViews as expectedViews, monitorPaths, compose } from './monitors.mjs';
+import { home } from './home-systems.mjs';
+import { sceneInfo as homeScene } from './home-desktop.mjs';
 import { poweredAssets, powerFiles } from './power.mjs';
 import { systems, profile } from './systems.mjs';
 import { stations } from './retro-systems.mjs';
@@ -186,7 +188,17 @@ for (const id of retro) {
   check(powered[display]?.label===p.label && !!powered[display]?.png,'Schermo mancante · '+id);
   if (laptop) check(powered['SVG/More/'+id+'_schermo.svg']?.label===p.label,'Dettaglio LCD · '+id);
 }
-compare(Object.keys(expectedViews).sort(), modular.sort(), 'Macintosh con monitor');
+const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
+compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
+for(const id of others){
+  const integrated=/^Commodore_(Educator_64|SX-64)/.test(id);
+  if(!integrated) modular.push(id);
+  const source=integrated?'SVG/'+id+'.svg':expectedViews[id]?.path;
+  const {label}=homeScene(id);
+  check(powered[source]?.label===label && !!powered[source]?.png,'Schermo mancante · '+id);
+  if(integrated) check(powered['SVG/More/'+id+'_monitor.svg']?.label===label,'Dettaglio monitor · '+id);
+}
+compare(Object.keys(expectedViews).sort(), modular.sort(), 'Computer con monitor esterno');
 for (const path of [...svg,...png,...thumbs]) {
   const id = path.slice(path.lastIndexOf('/') + 1, path.lastIndexOf('.'));
   check(drawings.has(id), 'File senza modello · ' + path);
@@ -197,4 +209,4 @@ for (const warning of warnings) console.warn('Avviso · ' + warning);
 for (const error of errors) console.error('Errore · ' + error);
 if (errors.size) process.exitCode = 1;
 else console.log('OK ·', list.length, 'schede,', svg.length, 'disegni,', parts.length,
-  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP,', monitorPaths.length/3, 'viste con monitor,', macs.length, 'Macintosh e', retro.length, 'Amiga e Atari accendibili');
+  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP,', monitorPaths.length/3, 'viste con monitor,', drawings.size, 'computer accendibili');

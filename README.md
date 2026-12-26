@@ -30,6 +30,21 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
+
+**Accendi** copre tutti i 163 disegni, varianti comprese. Su 128 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+
+Per i 71 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+
+| Famiglia | Schermo e configurazione |
+| --- | --- |
+| Commodore | I VIC-20 usano 22 colonne, i C64 il BASIC V2, i 116, 16 e Plus/4 il V3.5. Il 128 usa 40 colonne, i D e DCR il VDC a 80. Per il [MAX](https://www.c64-wiki.com/wiki/MAX_Machine) è inserita la cartuccia BASIC. SX-64 ed Educator usano il tubo integrato. |
+| Apple II | Monitor II e IIc verdi, AppleColor Monitor IIc sul Plus. Esempio di programma Applesoft. |
+| Atari 8 bit | Memo Pad sul 400, cartuccia BASIC sull’800, [autodiagnosi](https://www.atarimania.com/machines/atari-400-800-xl-xe/faq/20) sul 1200XL, BASIC sugli altri XL e XE. XEGS con tastiera collegata. |
+| Acorn, Amstrad, Oric, Philips | Microvitec Cub, CTM 640 e CM8833 con i rispettivi interpreti. [Philips VG-8020](https://www.valoroso.it/en/philips-vg-8020-msx-computer/) in MSX BASIC. |
+| Radio Shack, Dragon, TI | Video Display monocromatico per il Model I, TV per CoCo e Dragon. [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
+| Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
+
 ### [Monitor e accensione degli Amiga e degli Atari a 16 e 32 bit](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
 **Mostra monitor** aggiunge un CRT a 39 disegni. Sui desktop con tastiera separata il monitor è sopra il frontale, sulle torri è accanto al computer. Nei modelli con tastiera integrata e sulla CD32 rimane visibile la vista dall’alto sotto lo schermo. **Accendi** controlla separatamente le spie e il contenuto degli schermi, compresi i cinque LCD. La versione e la modalità video scelte per ciascun computer sono in [retro-systems.mjs](gallery/retro-systems.mjs).

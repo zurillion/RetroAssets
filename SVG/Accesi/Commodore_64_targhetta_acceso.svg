@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1240" height="56" viewBox="100 92 1240 56" role="img" aria-labelledby="title description">
+<title id="title">Commodore 64 - targhetta</title>
+<desc id="description">Identificazione del Commodore 64.</desc>
+<defs>
+<linearGradient id="upper" x2="0%" y2="100%"><stop offset="0%" stop-color="#aaa09c"/><stop offset="6%" stop-color="#c2b9b5"/><stop offset="13%" stop-color="#bbb2af"/><stop offset="37%" stop-color="#b9b1ae"/><stop offset="78%" stop-color="#c2bbb7"/><stop offset="94%" stop-color="#c7c1bd"/><stop offset="99%" stop-color="#bbb3ae"/><stop offset="100%" stop-color="#8e8481"/></linearGradient>
+<linearGradient id="ivory" x2="100%" y2="0%"><stop offset="0%" stop-color="#aaa19c"/><stop offset="6%" stop-color="#b5ada9"/><stop offset="33%" stop-color="#bbb3af"/><stop offset="82%" stop-color="#bbb3af"/><stop offset="94%" stop-color="#c2bbb7"/><stop offset="99%" stop-color="#c7c0bb"/><stop offset="100%" stop-color="#b1a8a4"/></linearGradient>
+<linearGradient id="deck" x2="0%" y2="100%"><stop offset="0%" stop-color="#b8aea9"/><stop offset="10%" stop-color="#c0b9b5"/><stop offset="30%" stop-color="#c2bcb9"/><stop offset="78%" stop-color="#bbb4b1"/><stop offset="91%" stop-color="#c0b9b5"/><stop offset="100%" stop-color="#c7c0ba"/></linearGradient>
+<linearGradient id="edgeTone" x2="100%" y2="0%"><stop offset="0%" stop-color="#7c7169" stop-opacity=".44"/><stop offset="1%" stop-color="#b1a7a5" stop-opacity="0"/><stop offset="4%" stop-color="#faf7ee" stop-opacity=".02"/><stop offset="24%" stop-color="#8a7472" stop-opacity=".022"/><stop offset="78%" stop-color="#f2f0f3" stop-opacity=".075"/><stop offset="97%" stop-color="#e7e1df" stop-opacity=".1"/><stop offset="99.6%" stop-color="#f3eae3" stop-opacity=".23"/><stop offset="100%" stop-color="#857c78" stop-opacity=".5"/></linearGradient>
+<linearGradient id="lip" x2="0%" y2="100%"><stop offset="0%" stop-color="#c6beba"/><stop offset="4%" stop-color="#cdc5c1"/><stop offset="17%" stop-color="#bfb7b3"/><stop offset="35%" stop-color="#b5ada9"/><stop offset="65%" stop-color="#a09894"/><stop offset="84%" stop-color="#8e847f"/><stop offset="95%" stop-color="#827570"/><stop offset="100%" stop-color="#726966"/></linearGradient>
+<linearGradient id="grainEdge" x1="0%" y1="0%" x2="100%" y2="8%"><stop offset="0%" stop-color="#7f7571"/><stop offset="3%" stop-color="#a09791"/><stop offset="14%" stop-color="#b9b2ad"/><stop offset="80%" stop-color="#c2bcb7"/><stop offset="95%" stop-color="#beb8b2"/><stop offset="100%" stop-color="#b6aca6"/></linearGradient>
+<linearGradient id="well" x2="0%" y2="100%"><stop offset="0%" stop-color="#998f8b"/><stop offset="18%" stop-color="#6c625e"/><stop offset="35%" stop-color="#655c59"/><stop offset="70%" stop-color="#857b77"/><stop offset="94%" stop-color="#928985"/><stop offset="100%" stop-color="#6c6561"/></linearGradient>
+<linearGradient id="slots" x2="0%" y2="100%"><stop offset="0%" stop-color="#554b47"/><stop offset="12%" stop-color="#5a4f4b"/><stop offset="30%" stop-color="#756965"/><stop offset="52%" stop-color="#968a85"/><stop offset="79%" stop-color="#aba09b"/><stop offset="100%" stop-color="#b4aaa5"/></linearGradient>
+<linearGradient id="ribs" x2="0%" y2="100%"><stop offset="0%" stop-color="#bdb4af"/><stop offset="18%" stop-color="#d8d0ca"/><stop offset="29%" stop-color="#d2cac4"/><stop offset="55%" stop-color="#c7bfba"/><stop offset="80%" stop-color="#bbb3ad"/><stop offset="95%" stop-color="#a89d97"/><stop offset="100%" stop-color="#887f7a"/></linearGradient>
+<linearGradient id="badgeSkin" x2="0%" y2="100%"><stop offset="0%" stop-color="#807775"/><stop offset="12%" stop-color="#766f6f"/><stop offset="52%" stop-color="#787274"/><stop offset="100%" stop-color="#7e787b"/></linearGradient>
+<linearGradient id="badgerim" x2="0%" y2="100%"><stop offset="0%" stop-color="#9c928c"/><stop offset="30%" stop-color="#c7bcb7"/><stop offset="73%" stop-color="#cac0bc"/><stop offset="100%" stop-color="#e6dcd5"/></linearGradient>
+<linearGradient id="polished" x2="100%" y2="0%"><stop offset="0%" stop-color="#6a615e"/><stop offset="6%" stop-color="#938885"/><stop offset="27%" stop-color="#d9ceca"/><stop offset="50%" stop-color="#f2e7e1"/><stop offset="78%" stop-color="#ccc3bf"/><stop offset="100%" stop-color="#7d706d"/></linearGradient>
+<linearGradient id="lampPlate" x2="0%" y2="100%"><stop offset="0%" stop-color="#89888c"/><stop offset="18%" stop-color="#94939a"/><stop offset="87%" stop-color="#8d8e96"/><stop offset="100%" stop-color="#73747b"/></linearGradient>
+<linearGradient id="lampCup" x2="0%" y2="100%"><stop offset="0%" stop-color="#313035"/><stop offset="24%" stop-color="#49464b"/><stop offset="72%" stop-color="#504e53"/><stop offset="98%" stop-color="#1a181c"/></linearGradient>
+<radialGradient id="ledOuter" cx="64%" cy="28%" r="76%"><stop offset="0%" stop-color="#ae454b"/><stop offset="45%" stop-color="#822a33"/><stop offset="72%" stop-color="#4c0d16"/><stop offset="100%" stop-color="#260e16"/></radialGradient>
+<radialGradient id="led" cx="32%" cy="68%" r="64%"><stop offset="0%" stop-color="#ae1826"/><stop offset="43%" stop-color="#8c0c1b"/><stop offset="85%" stop-color="#5b0d17"/><stop offset="100%" stop-color="#47151c"/></radialGradient>
+<linearGradient id="casingGloss" x2="100%" y2="0%"><stop offset="0%" stop-color="#f0e2d9" stop-opacity=".25"/><stop offset="34%" stop-color="#f7f2ef" stop-opacity="0"/><stop offset="60%" stop-color="#f2eff1" stop-opacity="0"/><stop offset="97%" stop-color="#f8f4f3" stop-opacity=".3"/></linearGradient>
+<linearGradient id="sides" x2="100%" y2="0%"><stop offset="0%" stop-color="#100e10"/><stop offset="8%" stop-color="#201b1d"/><stop offset="24%" stop-color="#31282a"/><stop offset="60%" stop-color="#211b1e"/><stop offset="92%" stop-color="#2d2427"/><stop offset="100%" stop-color="#151215"/></linearGradient>
+<linearGradient id="side-reflection" x2="0%" y2="100%"><stop offset="0%" stop-color="#8f8180" stop-opacity=".83"/><stop offset="5%" stop-color="#615457" stop-opacity=".66"/><stop offset="19%" stop-color="#2e2728" stop-opacity=".3"/><stop offset="51%" stop-color="#261f20" stop-opacity=".12"/><stop offset="86%" stop-color="#140f12" stop-opacity=".34"/><stop offset="100%" stop-color="#080708" stop-opacity=".5"/></linearGradient>
+<linearGradient id="front" x2="0%" y2="100%"><stop offset="0%" stop-color="#31282b"/><stop offset="19%" stop-color="#211b1e"/><stop offset="58%" stop-color="#1d171a"/><stop offset="87%" stop-color="#171113"/><stop offset="100%" stop-color="#0f0c0e"/></linearGradient>
+<linearGradient id="lower-front" x2="0%" y2="100%"><stop offset="0%" stop-color="#3f3739"/><stop offset="14%" stop-color="#2d2427"/><stop offset="54%" stop-color="#281f21"/><stop offset="86%" stop-color="#21191c"/><stop offset="100%" stop-color="#171314"/></linearGradient>
+<linearGradient id="top0" x2="0%" y2="100%"><stop offset="0%" stop-color="#352e31"/><stop offset="17%" stop-color="#40383b"/><stop offset="52%" stop-color="#474043"/><stop offset="90%" stop-color="#4d4448"/><stop offset="100%" stop-color="#4e464a"/></linearGradient>
+<linearGradient id="top1" x2="0%" y2="100%"><stop offset="0%" stop-color="#3e3639"/><stop offset="23%" stop-color="#473e41"/><stop offset="68%" stop-color="#4b4346"/><stop offset="99%" stop-color="#52494e"/></linearGradient>
+<linearGradient id="top2" x2="0%" y2="100%"><stop offset="0%" stop-color="#433b3e"/><stop offset="34%" stop-color="#4d4448"/><stop offset="86%" stop-color="#51484c"/><stop offset="100%" stop-color="#554b4f"/></linearGradient>
+<linearGradient id="top3" x2="0%" y2="100%"><stop offset="0%" stop-color="#494045"/><stop offset="24%" stop-color="#51474c"/><stop offset="68%" stop-color="#544b50"/><stop offset="100%" stop-color="#564e55"/></linearGradient>
+<linearGradient id="rounding" x2="100%" y2="0%"><stop offset="0%" stop-color="#b49e98" stop-opacity=".17"/><stop offset="6%" stop-color="#98888b" stop-opacity=".07"/><stop offset="19%" stop-color="#ffffff" stop-opacity="0"/><stop offset="62%" stop-color="#050309" stop-opacity=".014"/><stop offset="81%" stop-color="#151118" stop-opacity=".045"/><stop offset="97%" stop-color="#b0a5a9" stop-opacity=".08"/><stop offset="100%" stop-color="#ede0dc" stop-opacity=".2"/></linearGradient>
+<radialGradient id="scoop" cx="54%" cy="28%" r="79%"><stop offset="0%" stop-color="#281f23" stop-opacity=".035"/><stop offset="57%" stop-color="#30242b" stop-opacity=".035"/><stop offset="99%" stop-color="#c0b9c9" stop-opacity=".089"/></radialGradient>
+<linearGradient id="fillet" x2="0%" y2="100%"><stop offset="0%" stop-color="#817475"/><stop offset="7%" stop-color="#61585a"/><stop offset="26%" stop-color="#4d4346"/><stop offset="69%" stop-color="#3f3639"/><stop offset="100%" stop-color="#2d2428"/></linearGradient>
+<linearGradient id="glint" x2="100%" y2="0%"><stop offset="0%" stop-color="#cfc0b6" stop-opacity=".05"/><stop offset="75%" stop-color="#d4cacf" stop-opacity=".48"/><stop offset="100%" stop-color="#e2d9d4" stop-opacity=".2"/></linearGradient>
+<linearGradient id="sidefx" x2="100%" y2="0%"><stop offset="0%" stop-color="#30282a"/><stop offset="18%" stop-color="#4a3f40"/><stop offset="52%" stop-color="#554b4d"/><stop offset="94%" stop-color="#4c4345"/><stop offset="100%" stop-color="#463e40"/></linearGradient>
+<linearGradient id="frontfx" x2="0%" y2="100%"><stop offset="0%" stop-color="#675f64"/><stop offset="17%" stop-color="#5b5458"/><stop offset="58%" stop-color="#483f40"/><stop offset="84%" stop-color="#362e30"/><stop offset="100%" stop-color="#221e20"/></linearGradient>
+<linearGradient id="fx0" x2="0%" y2="100%"><stop offset="0%" stop-color="#60595c"/><stop offset="43%" stop-color="#786f74"/><stop offset="86%" stop-color="#817b81"/><stop offset="100%" stop-color="#8b858b"/></linearGradient>
+<linearGradient id="fx1" x2="0%" y2="100%"><stop offset="0%" stop-color="#635d61"/><stop offset="35%" stop-color="#786f74"/><stop offset="86%" stop-color="#857f86"/><stop offset="100%" stop-color="#8f8990"/></linearGradient>
+<linearGradient id="fx2" x2="0%" y2="100%"><stop offset="0%" stop-color="#6a6368"/><stop offset="45%" stop-color="#817980"/><stop offset="86%" stop-color="#8c8790"/><stop offset="100%" stop-color="#96919b"/></linearGradient>
+<linearGradient id="fx3" x2="0%" y2="100%"><stop offset="0%" stop-color="#706970"/><stop offset="43%" stop-color="#867f88"/><stop offset="86%" stop-color="#918d96"/><stop offset="100%" stop-color="#99969e"/></linearGradient>
+<linearGradient id="fx-rim" x2="0%" y2="100%"><stop offset="0%" stop-color="#91898c"/><stop offset="6%" stop-color="#948a8e"/><stop offset="50%" stop-color="#756d6e"/><stop offset="100%" stop-color="#595054"/></linearGradient>
+<linearGradient id="sideFade" x2="100%" y2="0%"><stop offset="0%" stop-color="#030205" stop-opacity=".12"/><stop offset="12%" stop-color="#070508" stop-opacity=".02"/><stop offset="60%" stop-color="#0b080c" stop-opacity=".03"/><stop offset="80%" stop-color="#060408" stop-opacity=".25"/><stop offset="98%" stop-color="#060308" stop-opacity=".68"/></linearGradient>
+<linearGradient id="frontFade" x2="100%" y2="0%"><stop offset="0%" stop-color="#130b0d" stop-opacity=".42"/><stop offset="15%" stop-color="#321d26" stop-opacity=".14"/><stop offset="75%" stop-color="#13090b" stop-opacity="0"/><stop offset="97%" stop-color="#0b0809" stop-opacity=".12"/></linearGradient>
+<linearGradient id="cap-base" x2="0%" y2="100%"><stop offset="0%" stop-color="#191516"/><stop offset="45%" stop-color="#2e2727"/><stop offset="91%" stop-color="#251d21"/><stop offset="100%" stop-color="#100d0f"/></linearGradient>
+<linearGradient id="bar" x2="0%" y2="100%"><stop offset="0%" stop-color="#383033"/><stop offset="5%" stop-color="#5e5457"/><stop offset="10%" stop-color="#655b5d"/><stop offset="28%" stop-color="#565055"/><stop offset="53%" stop-color="#51484c"/><stop offset="83%" stop-color="#40383a"/><stop offset="97%" stop-color="#383032"/><stop offset="100%" stop-color="#271f22"/></linearGradient>
+<linearGradient id="bar-front" x2="0%" y2="100%"><stop offset="0%" stop-color="#211c1d"/><stop offset="43%" stop-color="#302728"/><stop offset="73%" stop-color="#352b28"/><stop offset="100%" stop-color="#221c1b"/></linearGradient>
+<linearGradient id="bar-edge" x2="100%" y2="0%"><stop offset="0%" stop-color="#130e12" stop-opacity=".37"/><stop offset="2%" stop-color="#aba0a2" stop-opacity=".07"/><stop offset="51%" stop-color="#6d6167" stop-opacity="0"/><stop offset="97%" stop-color="#c1c2d0" stop-opacity=".1"/><stop offset="100%" stop-color="#211c22" stop-opacity=".33"/></linearGradient>
+<linearGradient id="metal" x2="0" y2="1"><stop offset="0" stop-color="#979697"/><stop offset="0.25" stop-color="#dddedf"/><stop offset="0.5" stop-color="#f4f4f4"/><stop offset="0.75" stop-color="#c5c9cc"/><stop offset="1" stop-color="#e6e6e5"/></linearGradient><linearGradient id="shell" x2="0" y2="1"><stop offset="0" stop-color="#bdb7aa"/><stop offset="0.2" stop-color="#f1eee5"/><stop offset="0.4" stop-color="#e6e2d5"/><stop offset="0.6" stop-color="#e4dfd2"/><stop offset="0.8" stop-color="#eae7de"/><stop offset="1" stop-color="#dcd7ca"/></linearGradient><linearGradient id="sill" x2="0" y2="1"><stop offset="0" stop-color="#eeeade"/><stop offset="0.3333333333333333" stop-color="#ddd8cb"/><stop offset="0.6666666666666666" stop-color="#bcb6aa"/><stop offset="1" stop-color="#938f84"/></linearGradient><linearGradient id="rib" x2="0" y2="1"><stop offset="0" stop-color="#faf8ed"/><stop offset="0.3333333333333333" stop-color="#e7e2d5"/><stop offset="0.6666666666666666" stop-color="#ccc7bb"/><stop offset="1" stop-color="#a09a8e"/></linearGradient><linearGradient id="gap" x2="0" y2="1"><stop offset="0" stop-color="#544e45"/><stop offset="0.5" stop-color="#766f63"/><stop offset="1" stop-color="#b2ab9e"/></linearGradient><linearGradient id="plate" x2="0" y2="1"><stop offset="0" stop-color="#867e76"/><stop offset="0.5" stop-color="#a49b90"/><stop offset="1" stop-color="#90877f"/></linearGradient></defs>
+<g id="nameplates">
+<g id="commodore-64-plaque" transform="translate(110.5 101.4)">
+<rect x="-6.1" y="-4.5" width="414.2" height="47" rx="23.5" fill="url(#badgerim)" />
+<rect x="-3" y="-2.1" width="408" height="42.2" rx="21.1" fill="#c6bdb8" />
+<rect x="-0.9" y="-0.6" width="403.8" height="39.2" rx="20" fill="#9b908b" />
+<rect x="0.2" y="0.3" width="401.6" height="37.4" rx="19" fill="url(#badgeSkin)" stroke="#625a5a" stroke-width=".92"/>
+<path d="M3 25 Q8 37 19 37.25 H383 Q394 37 399 25" fill="none" stroke="#ded5d2" stroke-width="0.55" opacity="0.65"/>
+<g transform="translate(11.25 7.4) scale(1.015 1.041)">
+<path d="M16.4 .95A11 11 0 1 0 16.4 21.05V15.05A5.55 5.55 0 1 1 16.4 6.95Z M16.4 6.3H26L22.5 10.1H16.4Z M16.4 11.9H22.5L26 15.7H16.4Z" fill="#faf9fa"/>
+</g>
+<g id="commodore-lettering" transform="translate(45.8 12.25) scale(0.972 1)">
+<path d="M15.9 4.65H10.55C10.52 3.38 9.94 3.18 8.05 3.18C5.59 3.18 5.32 3.63 5.32 5.74S5.7 8.25 8.07 8.25C9.98 8.25 10.53 8.05 10.58 6.64H16C16 10.86 14.13 11.58 8.08 11.58C1.29 11.58 0 10.35 0 5.82S1.41 0 8.17 0C14.3 0 15.9 .82 15.9 4.65Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(0 0)"/>
+<path d="M0 5.78C0 1.27 1.25 0 8.25 0S16.5 1.27 16.5 5.78 15.25 11.56 8.25 11.56 0 10.29 0 5.78Z M5.22 5.78C5.22 8.14 5.7 8.38 8.25 8.38S11.28 8.14 11.28 5.78 10.8 3.18 8.25 3.18 5.22 3.42 5.22 5.78Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(17.85 0)"/>
+<path d="M0 .24H4.84V1.6Q5.9 0 9.34 0Q13.17 0 14.18 1.82Q15.42 0 19.3 0Q24.6 0 24.6 4.05V11.32H19.48V5.26Q19.48 3.3 17.22 3.3Q14.83 3.3 14.83 5.55V11.32H9.76V5.26Q9.76 3.3 7.53 3.3Q5.09 3.3 5.09 5.55V11.32H0Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(36.2 0)"/>
+<path d="M0 .24H4.84V1.6Q5.9 0 9.34 0Q13.17 0 14.18 1.82Q15.42 0 19.3 0Q24.6 0 24.6 4.05V11.32H19.48V5.26Q19.48 3.3 17.22 3.3Q14.83 3.3 14.83 5.55V11.32H9.76V5.26Q9.76 3.3 7.53 3.3Q5.09 3.3 5.09 5.55V11.32H0Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(62.65 0)"/>
+<path d="M0 5.78C0 1.27 1.25 0 8.25 0S16.5 1.27 16.5 5.78 15.25 11.56 8.25 11.56 0 10.29 0 5.78Z M5.22 5.78C5.22 8.14 5.7 8.38 8.25 8.38S11.28 8.14 11.28 5.78 10.8 3.18 8.25 3.18 5.22 3.42 5.22 5.78Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(89.1 0)"/>
+<path d="M11.5 -4.4H16.7V11.29H11.64V10.1Q10.51 11.56 6.66 11.56C1.5 11.56 0 10.6 0 5.78S1.5 0 6.66 0Q10.51 0 11.5 1.5Z M5.21 5.78C5.21 8.13 5.7 8.38 8.36 8.38S11.52 8.15 11.52 5.78 11.04 3.18 8.36 3.18 5.21 3.41 5.21 5.78Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(107.45 0)"/>
+<path d="M0 5.78C0 1.27 1.25 0 8.25 0S16.5 1.27 16.5 5.78 15.25 11.56 8.25 11.56 0 10.29 0 5.78Z M5.22 5.78C5.22 8.14 5.7 8.38 8.25 8.38S11.28 8.14 11.28 5.78 10.8 3.18 8.25 3.18 5.22 3.42 5.22 5.78Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(126 0)"/>
+<path d="M0 .24H4.9V1.84Q5.82 0 9.12 0Q13.35 0 13.35 3.96V5.55H8.98V4.87Q8.98 3.2 7.23 3.2Q5.12 3.2 5.12 5.5V11.32H0Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(144.35 0)"/>
+<path d="M15.9 6.76H5.16C5.16 8.56 5.47 8.87 8.26 8.87Q10.75 8.87 10.92 7.67H15.88C15.78 10.66 14.25 11.56 8 11.56C1.63 11.56 0 10.56 0 5.78S1.63 0 8 0C14.98 0 15.9 1.11 15.9 5.76Z M5.14 4.45H10.9C10.9 2.89 10.61 2.64 8.05 2.64S5.14 2.89 5.14 4.45Z" fill="#faf9fa" fill-rule="evenodd" transform="translate(159.55 0)"/>
+</g>
+<g id="rainbow">
+<rect x="223.4" y="5.08" width="105.8" height="3.98" rx="0.2" fill="#e35e68" />
+<rect x="223.4" y="11.13" width="105.8" height="3.98" rx="0.2" fill="#ef9465" />
+<rect x="223.4" y="17.18" width="105.8" height="3.98" rx="0.2" fill="#fff1a3" />
+<rect x="223.4" y="23.23" width="105.8" height="3.98" rx="0.2" fill="#86c49c" />
+<rect x="223.4" y="29.28" width="105.8" height="3.98" rx="0.2" fill="#70b8dd" />
+</g>
+<g id="badge-number" transform="translate(336.3 8.05)">
+<path d="M23.35 5.85H17.04Q16.94 4.13 12.22 4.13C6.26 4.13 6.17 4.75 6.17 8.44Q7.84 7.01 13.12 7.01C21.75 7.01 23.88 8.47 23.88 13.48C23.88 18.99 21.22 20.02 12.22 20.02C2.53 20.02 0 18.8 0 10.27C0 1.5 1.91 0 12.04 0C20.8 0 23.15 .91 23.35 5.85Z M6.23 13.4C6.23 15.22 6.86 15.63 12.13 15.63C17.01 15.63 17.83 15.21 17.83 13.4S17.01 11.26 12.13 11.26C6.86 11.26 6.23 11.61 6.23 13.4Z M26 10.42L41.82 .28H48.47V11.68H51.64V16.26H48.47V19.72H42.31V16.26H26Z M33.36 11.68H42.31V5.9Z" fill="#faf9fa" fill-rule="evenodd"/>
+</g>
+</g>
+<g id="power-panel" transform="translate(1237.5 101.5)">
+<rect x="-6.1" y="-4.5" width="103.9" height="47" rx="23.5" fill="url(#badgerim)" />
+<rect x="-3" y="-2.1" width="97.7" height="42.2" rx="21.1" fill="#c6bdb8" />
+<rect x="-0.9" y="-0.6" width="93.5" height="39.2" rx="20" fill="#9b908b" />
+<rect x="0.2" y="0.3" width="91.3" height="37.4" rx="19" fill="url(#lampPlate)" stroke="#625a5a" stroke-width=".92"/>
+<path d="M3 25 Q8 37 19 37.25 H72.7 Q83.7 37 88.7 25" fill="none" stroke="#ded5d2" stroke-width="0.55" opacity="0.65"/>
+<g id="power-led" transform="translate(72 19)">
+<ellipse cx="0" cy="0" rx="14.7" ry="14.7" fill="url(#polished)" />
+<ellipse cx="0" cy="0.25" rx="14.1" ry="14.1" fill="url(#lampCup)" />
+<ellipse cx="0" cy="0.35" rx="11.4" ry="11.4" fill="#221e23" />
+<ellipse cx="0" cy="0" rx="10.45" ry="10.45" fill="url(#ledOuter)" />
+<ellipse cx="0.1" cy="0.45" rx="8.6" ry="8.6" fill="#ff3421" />
+<path d="M-8 -3Q-6 -9.3 1 -8.7Q7 -8.5 8 -2Q3 -6 -8 -3" fill="#e6a4ad" opacity="0.19"/>
+<ellipse cx="3.9" cy="-6.8" rx="2.4" ry="1.22" fill="#fff0ed" transform="rotate(39 3.9 -6.8)" opacity=".84"/>
+<ellipse cx="-3.85" cy="4.2" rx="2.5" ry="1.8" fill="#e34546" opacity="0.23"/>
+</g>
+<g transform="translate(28 19.5) scale(0.496 0.458) translate(0 -8)" fill="none" stroke="#f9fafc" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="square">
+<path transform="translate(-45.2 0)" d="M0 16V0H5Q9.7 0 9.7 4.51T5 9.02H0"/>
+<path transform="translate(-26.9 0)" d="M0 4.5C0 1.48 1.9 -.14 5.2 -.14S10.4 1.48 10.4 4.5V11.5C10.4 14.52 8.5 16.14 5.2 16.14S0 14.52 0 11.5Z"/>
+<path transform="translate(-7.9 0)" d="M0 0L3.67 16H4.11L8.5 .8H8.8L13.19 16H13.63L17.3 0"/>
+<path transform="translate(18 0)" d="M8.6 0H0V16H8.6M0 7.64H7.46"/>
+<path transform="translate(35.2 0)" d="M0 16V0H5.11Q9.82 0 9.82 4.22T5.11 8.44H0M5.22 8.44L10 16"/>
+</g>
+</g>
+</g>
+</svg>

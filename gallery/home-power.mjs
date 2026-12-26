@@ -1,0 +1,66 @@
+import {readFileSync,readdirSync} from 'node:fs';
+import {monitorViews} from './monitors.mjs';
+import {home} from './home-systems.mjs';
+import {raster,sceneInfo} from './home-desktop.mjs';
+
+const root=new URL('../',import.meta.url);
+const details=readdirSync(new URL('SVG/More/',root)).sort();
+const ids=Object.keys(home).sort((a,b)=>b.length-a.length);
+const red='#ff3421',green='#62ff5a';
+
+function lamps(svg,id) {
+  // Conserva i riflessi e lascia a riposo registratori, floppy e Microdrive.
+  const light=(fill,color=red,all=false)=>{
+    for(const prefix of ['', 'pc-','kb-']){
+      const old='fill="'+(fill.startsWith('#')?fill:'url(#'+prefix+fill+')')+'"';
+      const lit='fill="'+color+'"';
+      svg=all?svg.replaceAll(old,lit):svg.replace(old,lit);
+    }
+  };
+  if(/^Commodore_|^Atari_/.test(id)) light('led',id==='Commodore_64_G'?green:red);
+  if(id.startsWith('Commodore_64_C')) light('#963931');
+  if(id.startsWith('Commodore_128_D')) light('#8c3530');
+  if(id==='Commodore_116') light('power');
+  if(id==='Commodore_Educator_64_PET') light('#9b2518');
+  if(id==='Amstrad_CPC_464') light('gemma');
+  if(id==='Apple_IIe') light('spia','#fff995');
+  if(id.startsWith('Apple_IIc')) svg=svg.replace('M450 297h5l-6.7 22h-5z" fill="#46423e','M450 297h5l-6.7 22h-5z" fill="'+green);
+  if(id==='Atari_800') light('vetro','#fb412e',true);
+  if(/^Atari_(65|130|800)XE$/.test(id)) light('#56545a');
+  if(id==='Sinclair_QL') svg=svg.replace(/(id="(?:pc-)?alimentazione"[\s\S]*?)fill="url\(#(?:pc-)?guide\)"/,'$1fill="#ffdc39"');
+  if(id==='Atari_XEGS') light('#33252a');
+  if(id==='BBC_Micro') svg=svg.replace(/(id="(?:pc-)?spia-caps"[\s\S]*?)fill="url\(#(?:pc-)?redGlass\)"/,'$1fill="'+red+'"');
+  if(id==='Philips_VG-8020') light('led-rosso');
+  if(id==='TI-99_4A') light('#c7392b');
+  if(id.startsWith('TRS-80_Model_I')) light('rubis');
+  if(id.startsWith('ZX_Spectrum_Plus')) light('#7a2526');
+  return svg.replace(/(id="crt-lamp"[^>]+fill=")(#[a-f0-9]+)/,(_,pre,c)=>pre+(c==='#274928'?green:red));
+}
+
+export function* homePowered(){
+  for(const id of Object.keys(home)){
+    const sources=['SVG/'+id+'.svg'];
+    if(monitorViews[id]) sources.push(monitorViews[id].path);
+    for(const part of details){
+      if(part.endsWith('.svg') && part.startsWith(id+'_') && ids.find(name=>part.startsWith(name+'_'))===id)
+        sources.push('SVG/More/'+part);
+    }
+    for(const source of sources){
+      const original=readFileSync(new URL(source,root),'utf8');
+      let svg=lamps(original,id);
+      const internal=!monitorViews[id];
+      const marker=internal?'<path d="M4 23 Q5 8 15 7':'<g id="crt-raster"/>';
+      const visible=svg.includes(marker);
+      if(visible) svg=svg.replace(marker,()=>raster(id,internal)+marker);
+      if(original===svg) continue;
+      const base='Accesi/'+source.split('/').pop().slice(0,-4)+'_acceso';
+      const view={path:'SVG/'+base+'.svg'};
+      if(visible) view.label=sceneInfo(id).label;
+      if(!source.startsWith('SVG/More/')){
+        view.png='PNG/'+base+'.png';
+        view.thumb='gallery/thumbs/'+base+'.webp';
+      }
+      yield {source,view,svg:svg.replace(/[ \t]+$/gm,'')};
+    }
+  }
+}

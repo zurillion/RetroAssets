@@ -1,9 +1,11 @@
+import { home, homeDisplays } from './home-systems.mjs';
+import { homeStation } from './home-compose.mjs';
 import { stations, retroDisplays } from './retro-systems.mjs';
 import { workstation } from './retro-compose.mjs';
 import { readFileSync } from 'node:fs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
-const displays = {...JSON.parse(read('gallery/monitors.json')), ...retroDisplays};
+const displays = {...JSON.parse(read('gallery/monitors.json')), ...retroDisplays, ...homeDisplays};
 export const monitorViews = {};
 for (const [display, { name, models }] of Object.entries(displays)) {
   for (const id of models) {
@@ -50,6 +52,7 @@ function cable(tower, unitX, unitWidth, base, left, keyboard) {
 
 export function compose(id) {
   const view = monitorViews[id];
+  if (home[id]) return homeStation(id,view);
   if (stations[id]) return workstation(id,view);
   const tower = /^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
   const monitor = component('gallery/monitors/' + view.display + '.svg','monitor');

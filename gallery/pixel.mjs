@@ -1,5 +1,5 @@
 // Glifi della scrivania, disegnati per colonne di sette punti, dal basso verso l'alto.
-const alphabet = {
+export const alphabet = {
   [String.fromCharCode(92)]:'01061860','>':'41221408',
   A:'7e0909097e',B:'7f49494936',C:'3e41414122',D:'7f4141221c',E:'7f49494941',
   F:'7f09090901',G:'3e4141497a',H:'7f0808087f',I:'417f41',J:'2040413f01',

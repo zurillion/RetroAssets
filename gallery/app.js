@@ -329,7 +329,7 @@ function show(item, part = item.views[0]) {
   viewerSwitch.checked = monitorSwitch.checked;
   viewerPower.checked = powerSwitch.checked;
   const hint = modular && !monitor && powerSwitch.checked && !powered
-    ? 'Attiva Mostra monitor per vedere la scrivania.' : '';
+    ? 'Attiva Mostra monitor per vedere lo schermo.' : '';
   $('monitor-label').textContent = [monitor?.name,powered?.label,hint].filter(Boolean).join(' · ');
   updateCycle('',item);
   $('maker').textContent = item.brand;

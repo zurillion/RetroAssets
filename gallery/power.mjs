@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { monitorViews } from './monitors.mjs';
 import { systems, profile } from './systems.mjs';
+import { homePowered } from './home-power.mjs';
 import { retroPowered } from './retro-power.mjs';
 import { desktop } from './desktop.mjs';
 
@@ -77,6 +78,7 @@ function light(id,source) {
 export function* poweredAssets() {
   yield* macPowered();
   yield* retroPowered();
+  yield* homePowered();
 }
 
 export function* macPowered() {
