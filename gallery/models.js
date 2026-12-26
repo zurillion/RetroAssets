@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_Quadra_840AV', 'Apple', 'Macintosh Quadra 840AV', '#c4b8df', '', '', 'Mac Quadra840AV Q840AV 68040 40 MHz DSP M3501 ADB torre CD-ROM', 'Apple Extended Keyboard II M3501 · Layout USA'],
+  ['Macintosh_Quadra_800', 'Apple', 'Macintosh Quadra 800', '#dfcba9', '', '', 'Mac Quadra800 Q800 68040 33 MHz M3501 ADB torre', 'Apple Extended Keyboard II M3501 · Layout USA'],
+  ['Macintosh_Quadra_950', 'Apple', 'Macintosh Quadra 950', '#c4d5e6', '', '', 'Mac Quadra950 Q950 68040 33 MHz M3501 ADB torre CD-ROM', 'Apple Extended Keyboard II M3501 · Layout USA'],
   ['Macintosh_Quadra_900', 'Apple', 'Macintosh Quadra 900', '#c4b8df', '', '', 'Mac Quadra900 Q900 68040 25 MHz M3501 ADB torre', 'Apple Extended Keyboard II M3501 · Layout USA'],
   ['Macintosh_Quadra_700', 'Apple', 'Macintosh Quadra 700', '#b9daca', '', '', 'Mac Quadra700 Q700 68040 25 MHz M3501 ADB torre', 'Apple Extended Keyboard II M3501 · Layout USA'],
   ['Macintosh_LC_475', 'Apple', 'Macintosh LC 475', '#dfcba9', '', '', 'Mac LC475 LC 475 68LC040 M0487 ADB pizza box', 'Apple Keyboard II M0487 · Layout USA'],
@@ -337,6 +340,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_Quadra_950: '1992-05',
+  Macintosh_Quadra_800: '1993-02',
+  Macintosh_Quadra_840AV: '1993-07',
   Macintosh_Quadra_700: '1991-10',
   Macintosh_Quadra_900: '1991-10',
   Macintosh_LC_IIIPlus: '1993-10',
