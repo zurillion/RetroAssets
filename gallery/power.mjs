@@ -28,7 +28,27 @@ function aperture(id) {
   return [343,294,490];
 }
 
+// L'area LCD è locale al gruppo del vetro, anche nel dettaglio isolato.
+function laptopScreen(p) {
+  const {width,levels,tone} = p.lcd;
+  const height = width*p.h/p.w;
+  let content = desktop(p);
+  if (levels) {
+    const [dark,light] = tone;
+    content = content.replace(/(fill|stroke)="(#[0-9a-f]{3}|#[0-9a-f]{6})"/gi,(_,attr,hex)=>{
+      const rgb = hex.length===4 ? [...hex.slice(1)].map(c=>parseInt(c+c,16)) :
+        hex.slice(1).match(/../g).map(c=>parseInt(c,16));
+      const luma = (rgb[0]*.299+rgb[1]*.587+rgb[2]*.114)/255;
+      const t = Math.round(luma*(levels-1))/(levels-1);
+      const color = light.map((v,i)=>Math.round(dark[i]+(v-dark[i])*t));
+      return attr+'="rgb('+color.join(',')+')"';
+    });
+  }
+  return `<svg x="0" y="0" width="${width}" height="${height}" viewBox="0 0 ${p.w} ${p.h}" aria-label="${p.label}">${content}</svg>`;
+}
+
 function screen(p) {
+  if (p.lcd) return laptopScreen(p);
   const [x,y,width] = aperture(p.id);
   const height = width*p.h/p.w;
   const r = p.id.includes('Anniversary') ? 0 : 7;
@@ -89,7 +109,7 @@ export function* macPowered() {
     const sources = ['SVG/'+id+'.svg'];
     if (monitor) sources.push(monitor.path);
     for (const file of details) {
-      if (file.startsWith(id+'_') && /_(unita|frontale|comandi|lettore|cdrom|zip)\.svg$/.test(file))
+      if ((file===id+'_schermo.svg' && profile(id).lcd) || file.startsWith(id+'_') && /_(unita|frontale|comandi|lettore|cdrom|zip)\.svg$/.test(file))
         sources.push('SVG/More/'+file);
     }
     for (const source of sources) {

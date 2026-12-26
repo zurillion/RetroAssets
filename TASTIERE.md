@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 106 computer con tastiera separata e 90 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 106 computer con tastiera separata e 95 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -114,6 +114,11 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Macintosh Portable](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5120/tastiera) | 841 | 1162 | 72,4% |
+| [Macintosh Portable Backlit](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5126/tastiera) | 841 | 1162 | 72,4% |
+| [PowerBook 100](https://zurillion.github.io/RetroAssets/#PowerBook_100/tastiera) | 785 | 839 | 93,6% |
+| [PowerBook 140](https://zurillion.github.io/RetroAssets/#PowerBook_140/tastiera) | 785 | 871 | 90,1% |
+| [PowerBook 170](https://zurillion.github.io/RetroAssets/#PowerBook_170/tastiera) | 785 | 871 | 90,1% |
 | [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |

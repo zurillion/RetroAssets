@@ -1,6 +1,11 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  PowerBook_170: ["7.0.1", 640, 400, "paint", "Sierra", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico attivo", "levels": 2, "tone": [[15, 20, 30], [222, 232, 238]]}],
+  PowerBook_140: ["7.0.1", 640, 400, "spread", "Expenses", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico passivo", "levels": 2, "tone": [[31, 45, 65], [174, 198, 195]]}],
+  PowerBook_100: ["7.0.1", 640, 400, "calc", "Accounts", {"width": 582, "control": "trackball", "label": "LCD 9″ monocromatico passivo", "levels": 2, "tone": [[31, 45, 65], [174, 198, 195]]}],
+  Macintosh_Portable_M5126: ["6.0.7", 640, 400, "finder", "Portable HD", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico attivo", "levels": 2, "tone": [[15, 20, 30], [222, 232, 238]]}],
+  Macintosh_Portable_M5120: ["6.0.4", 640, 400, "write", "Travel Notes", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico riflettente", "levels": 2, "tone": [[33, 42, 45], [166, 178, 169]]}],
   Power_Macintosh_G5: ["10.2.7", 1680, 1050, "finder", "Applications"],
   Power_Macintosh_G4_Mirrored_Drive_Doors: ["10.2", 1600, 1024, "finder", "Pictures"],
   Power_Macintosh_G4_Quicksilver: ["9.2", 1600, 1024, "paint", "Horizon"],
@@ -87,9 +92,9 @@ export const systems = {
 };
 
 export function profile(id) {
-  const [version,w,h,scene,document] = systems[id];
-  const mono = h === 342 || h === 870;
+  const [version,w,h,scene,document,lcd] = systems[id];
+  const mono = lcd ? lcd.levels===2 : h === 342 || h === 870;
   const system = (version.startsWith('10.') ? 'Mac OS X ' : parseFloat(version) >= 7.6 ? 'Mac OS ' : 'System ') + version;
-  const label = system + ' · ' + w + ' × ' + h + (mono ? ' · B/N' : ' · Colore');
-  return {id,version,system,w,h,scene,document,mono,label};
+  const label = system + ' · ' + w + ' × ' + h + (lcd ? ' · '+lcd.label : mono ? ' · B/N' : ' · Colore');
+  return {id,version,system,w,h,scene,document,mono,label,lcd};
 }

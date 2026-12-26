@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["PowerBook_170", "Apple", "PowerBook 170", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_170 LCD 9,8″ monocromatico attivo trackball 170", "Tastiera integrata USA · trackball"],
+  ["PowerBook_140", "Apple", "PowerBook 140", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_140 LCD 9,8″ monocromatico passivo trackball 140", "Tastiera integrata USA · trackball"],
+  ["PowerBook_100", "Apple", "PowerBook 100", "#bbcfd9", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_100 LCD 9″ monocromatico passivo trackball 100", "Tastiera integrata USA · trackball"],
+  ["Macintosh_Portable_M5126", "Apple", "Macintosh Portable Backlit", "#c6d9cd", "", "", "Macintosh PowerBook Apple portatile laptop notebook Macintosh_Portable_M5126 LCD 9,8″ monocromatico attivo trackball Macintosh Portable Backlit", "Tastiera integrata USA · trackball"],
+  ["Macintosh_Portable_M5120", "Apple", "Macintosh Portable", "#c6d9cd", "", "", "Macintosh PowerBook Apple portatile laptop notebook Macintosh_Portable_M5120 LCD 9,8″ monocromatico riflettente trackball Macintosh Portable", "Tastiera integrata USA · trackball"],
   ["Power_Macintosh_G5", "Apple", "Power Mac G5", "#d9d4c7", "", "", "Power Macintosh G5 Mac Apple A1048 Applications", "Apple Keyboard A1048 USA"],
   ["Power_Macintosh_G4_Mirrored_Drive_Doors", "Apple", "Power Mac G4 Mirrored Drive Doors", "#c8cede", "", "", "Power Macintosh G4 Mirrored Drive Doors Mac Apple M7803 Pictures", "Apple Pro Keyboard M7803 USA"],
   ["Power_Macintosh_G4_Quicksilver", "Apple", "Power Mac G4 Quicksilver", "#e6cebc", "", "", "Power Macintosh G4 Quicksilver Mac Apple M7803 Horizon", "Apple Pro Keyboard M7803 USA"],
@@ -378,6 +383,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  PowerBook_170: '1991-10',
+  PowerBook_140: '1991-10',
+  PowerBook_100: '1991-10',
+  Macintosh_Portable_M5126: '1991-02',
+  Macintosh_Portable_M5120: '1989-09',
   Power_Macintosh_G5: '2003-06',
   Power_Macintosh_G4_Mirrored_Drive_Doors: '2002-08',
   Power_Macintosh_G4_Quicksilver: '2001-07',

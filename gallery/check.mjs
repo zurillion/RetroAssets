@@ -255,14 +255,19 @@ function checkScreen(source, p) {
     tag.includes('aria-label="'+p.label+'"')), 'Modalità video errata · '+source);
 }
 
-const macs = [...drawings].filter(id => id.includes('Macintosh'));
+const macs = [...drawings].filter(id => id.includes('Macintosh') || id.startsWith('PowerBook_'));
 compare(Object.keys(systems).sort(),macs.sort(),'Profilo Macintosh');
 for (const id of macs) {
   const source = expectedViews[id]?.path || 'SVG/'+id+'.svg';
   const p = profile(id);
   checkScreen(source, p);
   check(powered[source]?.label === p.label && !!powered[source]?.thumb,'Schermo mancante · '+id);
-  if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
+  if (p.lcd) {
+    const screen = 'SVG/More/'+id+'_schermo.svg';
+    checkScreen(screen,p);
+    check(powered[screen]?.label===p.label,'Display LCD spento · '+id);
+    check(paths.has('SVG/More/'+id+'_'+p.lcd.control+'.svg'),'Puntatore integrato assente · '+id);
+  } else if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
 }
 const modular = [...drawings].filter(id => /^(Macintosh_(II|Centris_|Quadra_|LC_(originale|II|475)|Performa_(?!5400))|Power_Macintosh_(?!5[2345]00|G3_AIO))/.test(id));
 const retro = [...drawings].filter(id => /^(Amiga_|Commodore_CDTV|Atari_(ATW|Falcon|Mega|Portfolio|ST|TT))/.test(id));

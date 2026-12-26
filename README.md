@@ -52,7 +52,7 @@ Per 120 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 196 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 201 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 197 disegni, varianti comprese. Su 162 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 202 disegni, varianti comprese. Su 162 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 40 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -107,7 +107,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
-**Accendi** si applica agli 83 disegni Macintosh, incluse le varianti. Sugli all-in-one la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+**Accendi** si applica a 88 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
 
 Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
 
@@ -124,6 +124,12 @@ Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e appli
 | Serie 5000, Twentieth Anniversary e G3 All-in-One | 640 × 480, 800 × 600 o 832 × 624 a seconda del modello | Colore |
 
 Le spie sono rappresentate in attività. Il verde e l’ambra del disco dell’SE/30 sono stime cromatiche. Sulle unità senza una spia disegnata non sono stati aggiunti indicatori. Tastiera e connettori restano invariati.
+
+### Portatili Apple
+
+Le tavole mostrano il display di fronte e il piano della tastiera dall’alto. Le due superfici sono accostate per rendere leggibili tasti e schermo. Rapporti e tonalità LCD sono stime basate su misure e fotografie. La tabella cronologica riporta la configurazione rappresentata. **Accendi** funziona anche sul dettaglio dello schermo. Trackball e trackpad sono integrati e compaiono anche in [Controller](https://zurillion.github.io/RetroAssets/?catalogo=controller).
+
+Il [Macintosh Portable M5120](https://zurillion.github.io/RetroAssets/?power=1#Macintosh_Portable_M5120) è raffigurato senza aggiornamenti. Il [M5126](https://zurillion.github.io/RetroAssets/?power=1#Macintosh_Portable_M5126) mostra la retroilluminazione, come descritto nella [nota Apple sui due Portable](https://savagetaylor.com/TIL/TIL17219.pdf). Per entrambi la trackball è installata a destra.
 
 ### [Macintosh modulari con monitor](https://zurillion.github.io/RetroAssets/?monitor=1)
 
@@ -291,6 +297,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
 | Settembre 1989 | [Atari STacy](https://www.atarimuseum.de/stacy.htm) · LST-1124 da 1 MB nel Regno Unito |
 | Settembre 1989 | [Apple Macintosh IIci](https://zurillion.github.io/RetroAssets/#Macintosh_IIci) · [Presentato il 20 settembre](https://support.apple.com/en-us/112191). Stessa scocca compatta del IIcx con la sigla IIci. |
+| Settembre 1989 | [Macintosh Portable](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5120) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable.html) · LCD 9,8″ monocromatico riflettente, 640 × 400, System 6.0.4, trackball. |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
 | Gennaio 1990 | [Atari STacy 2 e 4](https://www.atarimuseum.de/stacy.htm) · disponibilità professionale USA dopo il debutto britannico di dicembre 1989 |
 | Marzo 1990 | [Apple Macintosh IIfx](https://zurillion.github.io/RetroAssets/#Macintosh_IIfx) · [Presentato il 19 marzo](https://support.apple.com/en-ca/112196). Versione con due lettori da 1,44 MB nel cabinet largo a sei slot. |
@@ -299,11 +306,15 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1990 | [Apple Macintosh IIsi](https://zurillion.github.io/RetroAssets/#Macintosh_IIsi) · [Presentato il 15 ottobre](https://support.apple.com/en-ca/112193). Profilo ribassato, bordo anteriore curvo e tastiera Apple Keyboard II M0487 USA. |
 | Ottobre 1990 | [Apple Macintosh LC](https://zurillion.github.io/RetroAssets/#Macintosh_LC_originale) · In galleria vale il [lancio del 15 ottobre](https://support.apple.com/en-us/112199). [Electronics Australia](https://www.worldradiohistory.com/AUSTRALIA/Electronics-Australia/EA-1991-04.pdf#page=50) colloca l’inizio delle consegne a gennaio 1991. Configurazione con [due lettori da 1,44 MB](https://everymac.com/systems/apple/mac_lc/specs/mac_lc.html). |
 | Novembre 1990 | [Atari TT030](https://www.atarimuseum.de/tt030.htm) · prima vendita professionale USA indicata nella scheda tecnica, prima dell’autorizzazione per uso domestico del 1993 |
+| Febbraio 1991 | [Macintosh Portable Backlit](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5126) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable_bl.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 6.0.7, trackball. |
 | Maggio 1991 | [Commodore CDTV](https://zurillion.github.io/RetroAssets/#Commodore_CDTV) · Prime spedizioni nei negozi californiani, dopo la [presentazione di marzo](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-amiga-cdtv/). Tastiera USA opzionale, frontale separato con orario illustrativo. [Fonte](https://commodore.international/2021/11/21/gail-wellington-far-more-than-just-a-herder-of-cats-and-mother-of-cdtv/) |
 | Luglio 1991 | [Atari Mega STE](https://www.atarimuseum.de/megaste.htm) · disponibilità USA secondo la tabella per mercato. Il testo generale indica settembre 1991 |
 | Ottobre 1991 | [Apple Macintosh Classic II](https://zurillion.github.io/RetroAssets/#Macintosh_ClassicII) · [Presentato il 21 ottobre](https://support.apple.com/en-la/112201). Il frontale conserva il lettore da 3,5″ nella scanalatura orizzontale. La sigla accanto alla mela distingue i due modelli. |
 | Ottobre 1991 | [Apple Macintosh Quadra 700](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_700) · [Presentato il 21 ottobre](https://support.apple.com/en-us/112219). Scocca in verticale, con il lettore floppy accanto alla griglia. Per questa posizione altezza e larghezza sono scambiate rispetto alle misure Apple. |
 | Ottobre 1991 | [Apple Macintosh Quadra 900](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_900) · [Presentato il 21 ottobre](https://support.apple.com/en-ca/112218). Lettore orizzontale, vano sottostante chiuso e selettore a chiave. Entrambi i Quadra mostrano la torre di fronte e la tastiera Apple Extended Keyboard II M3501 USA dall’alto. Dimensioni delle torri dalle schede Apple. Scala della tastiera, griglie, scritte, tinte e percorso del cavo ADB stimati dalle fotografie. |
+| Ottobre 1991 | [PowerBook 100](https://zurillion.github.io/RetroAssets/#PowerBook_100) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook100.html) · LCD 9″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
+| Ottobre 1991 | [PowerBook 140](https://zurillion.github.io/RetroAssets/#PowerBook_140) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook140.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
+| Ottobre 1991 | [PowerBook 170](https://zurillion.github.io/RetroAssets/#PowerBook_170) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook170.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 7.0.1, trackball. |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
 | Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |
 | Marzo 1992 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600_varianti) · Data della famiglia. Tastiera USA compatta, senza tastierino numerico. La [variante HD](https://www.scuzzscink.com/amiga/a_scuzz_mar14/a_scuzz_march13_04.jpg) mostra la sigla sulla targhetta. [Fonte](https://www.computinghistory.org.uk/det/11989/Commodore-Amiga-A600HD/) |
