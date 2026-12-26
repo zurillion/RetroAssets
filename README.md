@@ -30,6 +30,22 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### [Macintosh modulari con monitor](https://zurillion.github.io/RetroAssets/?monitor=1)
+
+**Mostra monitor** alterna la vista originale e quella frontale per 17 desktop e 5 torri. La galleria ricorda la scelta anche dopo la chiusura del browser. Un link con `?monitor=1` apre la vista con monitor senza cambiare la preferenza salvata. Gli SVG e PNG della vista completa seguono il selettore. I dettagli restano indipendenti.
+
+Gli abbinamenti sono scelte illustrative fra monitor Apple dell’epoca. Le configurazioni vendute potevano variare e alcune richiedevano una scheda video specifica. Le proporzioni e i dettagli, in particolare la base del Two-Page e le sagome del Portrait e del 12″ RGB, sono ricostruiti anche da fotografie. I cavi del monitor restano dietro il computer.
+
+| Monitor e specifiche Apple | Macintosh |
+| --- | --- |
+| [AppleColor High-Resolution RGB 13″](https://support.apple.com/en-kg/112395) | II, IIx, IIcx, IIsi |
+| [Macintosh Portrait Display](https://support.apple.com/en-us/112401) | IIci, Quadra 700 |
+| [Macintosh Two-Page Monochrome Display](https://support.apple.com/en-am/112405) | IIfx |
+| [Macintosh 12″ RGB Display](https://support.apple.com/en-us/112397) | LC, LC II |
+| [Macintosh Color Display 14″](https://support.apple.com/en-us/112398) | IIvi, IIvx, LC III, LC III+, LC 475, Quadra 605 e 610 |
+| [Macintosh 16″ Color Display](https://support.apple.com/en-us/112042) | Quadra 650, 800, 900 e 950 |
+| [AudioVision 14 Display](https://support.apple.com/en-qa/112392) | Quadra 660AV e 840AV |
+
 ### Atari 65XE, 130XE e 800XE
 
 Nelle versioni con tastiera inglese qui riprodotte, la sigla sulla targhetta distingue il [65XE](https://zurillion.github.io/RetroAssets/#Atari_65XE/targhetta), il [130XE](https://zurillion.github.io/RetroAssets/#Atari_130XE/targhetta) e l’[800XE](https://zurillion.github.io/RetroAssets/#Atari_800XE/targhetta). I tre modelli condividono la scocca da 35 × 23,3 cm, la tastiera da 57 tasti e i cinque comandi obliqui. La [versione araba del 65XE](https://www.savetz.com/vintagecomputers/arabic65xe/) ha anche legende in arabo.

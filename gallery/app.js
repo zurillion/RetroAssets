@@ -131,9 +131,37 @@ function showDate(time,item) {
   else time.removeAttribute('datetime');
 }
 
+const monitorSwitch = $('show-monitor');
+const viewerSwitch = $('viewer-monitor');
+const activeMonitor = item => monitorSwitch.checked && monitorViews[item.id];
+
+function setPreview(item) {
+  const img = item.tile.querySelector('img');
+  const preview = item.cover || item;
+  const alt = activeMonitor(preview);
+  const thumb = previewIds.includes(preview.id) && 'gallery/thumbs/'+preview.id+'.webp';
+  const sources = (alt ? [alt.thumb,alt.path,alt.png] : [thumb,item.views[0].path,preview.png])
+    .filter(Boolean).map(assetURL);
+  img.onerror = () => { if (sources.length) img.src = sources.shift(); };
+  img.src = sources.shift();
+}
+
+monitorSwitch.onchange = viewerSwitch.onchange = event => {
+  monitorSwitch.checked = viewerSwitch.checked = event.target.checked;
+  prefs.write('monitor',String(monitorSwitch.checked));
+  const url = new URL(location.href);
+  if (url.searchParams.has('monitor')) {
+    url.searchParams.delete('monitor');
+    history.replaceState(history.state,'',url);
+  }
+  for (const item of [...items,...(family?.variants || [])]) {
+    if (monitorViews[(item.cover || item).id]) setPreview(item);
+  }
+  if (viewer.open) show(current,detail);
+};
+
 function makeTile(item, inFamily = false) {
   const tile = $('tile').content.firstElementChild.cloneNode(true);
-  const preview = item.cover || item;
   item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,item.dateLabel,...item.views.slice(1).map(v=>v.label)].join(' '));
   item.tile = tile;
   tile.setAttribute('href',hashFor(item,item.views[0]));
@@ -155,13 +183,8 @@ function makeTile(item, inFamily = false) {
     const aspect = img.naturalWidth/img.naturalHeight;
     tile.dataset.shape = aspect > 2.45 ? 'panorama' : aspect < 1.33 ? 'alto' : 'normale';
   });
-  const sources = [assetURL(item.views[0].path)];
-  if (preview.png) sources.push(assetURL(preview.png));
-  if (typeof previewIds !== 'undefined' && previewIds.includes(preview.id))
-    sources.unshift(assetURL('gallery/thumbs/'+preview.id+'.webp'));
-  img.addEventListener('error',()=>{ if (sources.length) img.src = sources.shift(); });
   if (item.number<=3) img.loading = 'eager';
-  img.src = sources.shift();
+  setPreview(item);
   tile.querySelector('.serial').textContent = serial(item.number);
   tile.querySelector('.producer').textContent = item.brand;
   showDate(tile.querySelector('time'),item);
@@ -279,6 +302,11 @@ function updateCycle(prefix, item) {
 function show(item, part = item.views[0]) {
   current = item;
   detail = part;
+  const monitor = !part.key && activeMonitor(item);
+  const svgPath = monitor?.path || part.path;
+  $('monitor-control').hidden = !!part.key || !monitorViews[item.id];
+  viewerSwitch.checked = monitorSwitch.checked;
+  $('monitor-label').textContent = monitor?.name || '';
   updateCycle('',item);
   $('maker').textContent = item.brand;
   showDate($('released'),item);
@@ -292,7 +320,7 @@ function show(item, part = item.views[0]) {
   select.parentElement.hidden = item.views.length === 1;
   viewer.style.setProperty('--hue',item.hue);
   document.title = [titleOf(item),part.key && part.label,'RetroAssets'].filter(Boolean).join(' · ');
-  for (const [id,path] of [['svg-file',part.path],['png-file',!part.key && item.png]]) {
+  for (const [id,path] of [['svg-file',svgPath],['png-file',!part.key && (monitor?.png || item.png)]]) {
     const link = $(id);
     link.hidden = !path;
     if (path) {
@@ -304,10 +332,10 @@ function show(item, part = item.views[0]) {
   pointers.clear();
   stage.classList.remove('moving','ready','zoomed');
   $('error').hidden = true;
-  $('raw-link').href = 'https://github.com/'+repo+'/blob/main/'+part.path.split('/').map(encodeURIComponent).join('/');
+  $('raw-link').href = 'https://github.com/'+repo+'/blob/main/'+svgPath.split('/').map(encodeURIComponent).join('/');
   if (!viewer.open) viewer.showModal();
   fit();
-  image.alt = titleOf(item) + (part.key ? ', ' + part.label : '');
+  image.alt = titleOf(item) + (monitor ? ' con '+monitor.name : part.key ? ', ' + part.label : '');
   const panel = !part.key && separateFronts.has(item.group || item.id) && item.views.find(v => v.key === 'frontale');
   front.hidden = !panel;
   front.style.marginTop = (frontGap * 100) + '%';
@@ -328,7 +356,7 @@ function show(item, part = item.views[0]) {
     front.onload = front.onerror = null;
     front.removeAttribute('src');
   }
-  image.src = assetURL(part.path);
+  image.src = assetURL(svgPath);
   ready();
 }
 
@@ -527,6 +555,8 @@ theme(prefs.read('theme')==='night');
 layout(prefs.read('view')==='list');
 const savedSort = prefs.read('sort');
 if ([...sort.options].some(option=>option.value===savedSort)) sort.value = savedSort;
+const requestedMonitor = new URLSearchParams(location.search).get('monitor');
+monitorSwitch.checked = requestedMonitor === null ? prefs.read('monitor') === 'true' : requestedMonitor === '1';
 split.checked = prefs.read('split') === 'true';
 render();
 openHash();

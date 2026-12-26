@@ -3,6 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { runInNewContext } from 'node:vm';
 
+import { monitorViews as expectedViews, monitorPaths, compose } from './monitors.mjs';
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root));
 const errors = new Set();
@@ -51,15 +52,22 @@ const png = files('PNG', '.png');
 const thumbs = files('gallery/thumbs', '.webp');
 const assets = [...svg, ...parts, ...png];
 const paths = new Set(assets);
-const { inventory, previewIds, assetVersions, models, groups, partLabels, list } =
+const { inventory, previewIds, monitorViews, assetVersions, models, groups, partLabels, list } =
   runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
-    '({inventory, previewIds, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
+    '({inventory, previewIds, monitorViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
   ].join('\n'));
 
+check(JSON.stringify(monitorViews) === JSON.stringify(expectedViews), 'Abbinamenti monitor da aggiornare');
+compare([...files('SVG/Monitor','.svg'),...files('PNG/Monitor','.png'),...files('gallery/thumbs/Monitor','.webp')].sort(),
+  monitorPaths.slice().sort(), 'Vista con monitor');
+for (const path of files('gallery/monitors','.svg')) version(path);
+for (const [id,view] of Object.entries(expectedViews)) {
+  check(read(view.path).toString() === compose(id), 'Composizione da aggiornare · ' + id);
+}
 compare(inventory, assets, 'Percorso in inventory');
 compare(previewIds, thumbs.map(p => p.slice('gallery/thumbs/'.length,-5)), 'ID in previewIds');
-compare(Object.keys(assetVersions).sort(), [...assets,...thumbs].sort(), 'Percorso in assetVersions');
-for (const path of [...assets,...thumbs]) {
+compare(Object.keys(assetVersions).sort(), [...assets,...monitorPaths,...thumbs].sort(), 'Percorso in assetVersions');
+for (const path of [...assets,...monitorPaths,...thumbs]) {
   check(assetVersions[path] === version(path), 'Versione da aggiornare · ' + path);
 }
 const html = read('index.html').toString();
@@ -144,6 +152,8 @@ for (const [id,,,,,base] of models) {
   }
 }
 for (const id of Object.keys(groups)) check(models.some(row => row[0] === id), 'Gruppo senza scheda · ' + id);
+const modular = [...drawings].filter(id => /^Macintosh_(II|Quadra_|LC_(originale|II|475))/.test(id));
+compare(Object.keys(expectedViews).sort(), modular.sort(), 'Macintosh con monitor');
 for (const path of [...svg,...png,...thumbs]) {
   const id = path.slice(path.lastIndexOf('/') + 1, path.lastIndexOf('.'));
   check(drawings.has(id), 'File senza modello · ' + path);
@@ -154,4 +164,4 @@ for (const warning of warnings) console.warn('Avviso · ' + warning);
 for (const error of errors) console.error('Errore · ' + error);
 if (errors.size) process.exitCode = 1;
 else console.log('OK ·', list.length, 'schede,', svg.length, 'disegni,', parts.length,
-  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP');
+  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP,', monitorPaths.length/3, 'viste con monitor');

@@ -1179,6 +1179,162 @@ const previewIds = [
   "ZX_Spectrum_Plus3",
   "ZX_Spectrum_Portogallo"
 ];
+const monitorViews = {
+  "Macintosh_II": {
+    "display": "AppleColor_13",
+    "name": "AppleColor High-Resolution RGB Monitor 13″",
+    "path": "SVG/Monitor/Macintosh_II_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_II_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_II_monitor.webp"
+  },
+  "Macintosh_IIx": {
+    "display": "AppleColor_13",
+    "name": "AppleColor High-Resolution RGB Monitor 13″",
+    "path": "SVG/Monitor/Macintosh_IIx_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_IIx_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_IIx_monitor.webp"
+  },
+  "Macintosh_IIcx": {
+    "display": "AppleColor_13",
+    "name": "AppleColor High-Resolution RGB Monitor 13″",
+    "path": "SVG/Monitor/Macintosh_IIcx_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_IIcx_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_IIcx_monitor.webp"
+  },
+  "Macintosh_IIsi": {
+    "display": "AppleColor_13",
+    "name": "AppleColor High-Resolution RGB Monitor 13″",
+    "path": "SVG/Monitor/Macintosh_IIsi_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_IIsi_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_IIsi_monitor.webp"
+  },
+  "Macintosh_IIci": {
+    "display": "Portrait",
+    "name": "Apple Macintosh Portrait Display",
+    "path": "SVG/Monitor/Macintosh_IIci_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_IIci_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_IIci_monitor.webp"
+  },
+  "Macintosh_Quadra_700": {
+    "display": "Portrait",
+    "name": "Apple Macintosh Portrait Display",
+    "path": "SVG/Monitor/Macintosh_Quadra_700_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_700_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_700_monitor.webp"
+  },
+  "Macintosh_IIfx": {
+    "display": "Two_Page",
+    "name": "Apple Macintosh Two-Page Monochrome Display",
+    "path": "SVG/Monitor/Macintosh_IIfx_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_IIfx_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_IIfx_monitor.webp"
+  },
+  "Macintosh_LC_originale": {
+    "display": "RGB_12",
+    "name": "Apple Macintosh 12″ RGB Display",
+    "path": "SVG/Monitor/Macintosh_LC_originale_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_LC_originale_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_LC_originale_monitor.webp"
+  },
+  "Macintosh_LC_II": {
+    "display": "RGB_12",
+    "name": "Apple Macintosh 12″ RGB Display",
+    "path": "SVG/Monitor/Macintosh_LC_II_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_LC_II_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_LC_II_monitor.webp"
+  },
+  "Macintosh_IIvi": {
+    "display": "Color_14",
+    "name": "Apple Macintosh Color Display 14″",
+    "path": "SVG/Monitor/Macintosh_IIvi_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_IIvi_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_IIvi_monitor.webp"
+  },
+  "Macintosh_IIvx": {
+    "display": "Color_14",
+    "name": "Apple Macintosh Color Display 14″",
+    "path": "SVG/Monitor/Macintosh_IIvx_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_IIvx_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_IIvx_monitor.webp"
+  },
+  "Macintosh_LC_III": {
+    "display": "Color_14",
+    "name": "Apple Macintosh Color Display 14″",
+    "path": "SVG/Monitor/Macintosh_LC_III_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_LC_III_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_LC_III_monitor.webp"
+  },
+  "Macintosh_LC_IIIPlus": {
+    "display": "Color_14",
+    "name": "Apple Macintosh Color Display 14″",
+    "path": "SVG/Monitor/Macintosh_LC_IIIPlus_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_LC_IIIPlus_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_LC_IIIPlus_monitor.webp"
+  },
+  "Macintosh_LC_475": {
+    "display": "Color_14",
+    "name": "Apple Macintosh Color Display 14″",
+    "path": "SVG/Monitor/Macintosh_LC_475_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_LC_475_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_LC_475_monitor.webp"
+  },
+  "Macintosh_Quadra_605": {
+    "display": "Color_14",
+    "name": "Apple Macintosh Color Display 14″",
+    "path": "SVG/Monitor/Macintosh_Quadra_605_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_605_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_605_monitor.webp"
+  },
+  "Macintosh_Quadra_610": {
+    "display": "Color_14",
+    "name": "Apple Macintosh Color Display 14″",
+    "path": "SVG/Monitor/Macintosh_Quadra_610_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_610_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_610_monitor.webp"
+  },
+  "Macintosh_Quadra_800": {
+    "display": "Color_16",
+    "name": "Apple Macintosh 16″ Color Display",
+    "path": "SVG/Monitor/Macintosh_Quadra_800_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_800_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_800_monitor.webp"
+  },
+  "Macintosh_Quadra_900": {
+    "display": "Color_16",
+    "name": "Apple Macintosh 16″ Color Display",
+    "path": "SVG/Monitor/Macintosh_Quadra_900_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_900_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_900_monitor.webp"
+  },
+  "Macintosh_Quadra_950": {
+    "display": "Color_16",
+    "name": "Apple Macintosh 16″ Color Display",
+    "path": "SVG/Monitor/Macintosh_Quadra_950_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_950_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_950_monitor.webp"
+  },
+  "Macintosh_Quadra_650": {
+    "display": "Color_16",
+    "name": "Apple Macintosh 16″ Color Display",
+    "path": "SVG/Monitor/Macintosh_Quadra_650_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_650_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_650_monitor.webp"
+  },
+  "Macintosh_Quadra_660AV": {
+    "display": "AudioVision_14",
+    "name": "Apple AudioVision 14 Display",
+    "path": "SVG/Monitor/Macintosh_Quadra_660AV_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_660AV_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_660AV_monitor.webp"
+  },
+  "Macintosh_Quadra_840AV": {
+    "display": "AudioVision_14",
+    "name": "Apple AudioVision 14 Display",
+    "path": "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg",
+    "png": "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png",
+    "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp"
+  }
+};
 const assetVersions = {
   "SVG/Acorn_Electron.svg": "cc7ad0a1238d",
   "SVG/Amiga_1000.svg": "66cfaae1cff0",
@@ -2193,6 +2349,72 @@ const assetVersions = {
   "PNG/ZX_Spectrum_Plus2_AB.png": "1be065b477b0",
   "PNG/ZX_Spectrum_Plus3.png": "b960fd659671",
   "PNG/ZX_Spectrum_Portogallo.png": "b39f69c3e2a6",
+  "SVG/Monitor/Macintosh_II_monitor.svg": "2cf810ba3770",
+  "PNG/Monitor/Macintosh_II_monitor.png": "263a96f41a43",
+  "gallery/thumbs/Monitor/Macintosh_II_monitor.webp": "e9c6ba6ab8a2",
+  "SVG/Monitor/Macintosh_IIx_monitor.svg": "18a9571ae3f9",
+  "PNG/Monitor/Macintosh_IIx_monitor.png": "409388179515",
+  "gallery/thumbs/Monitor/Macintosh_IIx_monitor.webp": "8505482ff731",
+  "SVG/Monitor/Macintosh_IIcx_monitor.svg": "4d08a3c882cc",
+  "PNG/Monitor/Macintosh_IIcx_monitor.png": "1385f0514d6e",
+  "gallery/thumbs/Monitor/Macintosh_IIcx_monitor.webp": "7a18cd01661c",
+  "SVG/Monitor/Macintosh_IIsi_monitor.svg": "958ba11d2a29",
+  "PNG/Monitor/Macintosh_IIsi_monitor.png": "260ce4d6f911",
+  "gallery/thumbs/Monitor/Macintosh_IIsi_monitor.webp": "0ba00b86c176",
+  "SVG/Monitor/Macintosh_IIci_monitor.svg": "c78e4e71cf85",
+  "PNG/Monitor/Macintosh_IIci_monitor.png": "69a12979ae42",
+  "gallery/thumbs/Monitor/Macintosh_IIci_monitor.webp": "aed5ff3ae854",
+  "SVG/Monitor/Macintosh_Quadra_700_monitor.svg": "b7124ade5349",
+  "PNG/Monitor/Macintosh_Quadra_700_monitor.png": "c2993a17255c",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_700_monitor.webp": "0eba3a9b2b01",
+  "SVG/Monitor/Macintosh_IIfx_monitor.svg": "e0bd058cd987",
+  "PNG/Monitor/Macintosh_IIfx_monitor.png": "a4444e75acaa",
+  "gallery/thumbs/Monitor/Macintosh_IIfx_monitor.webp": "caf4be980abb",
+  "SVG/Monitor/Macintosh_LC_originale_monitor.svg": "5bf00b8d0ba6",
+  "PNG/Monitor/Macintosh_LC_originale_monitor.png": "f5e8f1a1ea9d",
+  "gallery/thumbs/Monitor/Macintosh_LC_originale_monitor.webp": "46d58b5583e3",
+  "SVG/Monitor/Macintosh_LC_II_monitor.svg": "c6f5dd5f0022",
+  "PNG/Monitor/Macintosh_LC_II_monitor.png": "fcbfa5158873",
+  "gallery/thumbs/Monitor/Macintosh_LC_II_monitor.webp": "07076dc3cfb6",
+  "SVG/Monitor/Macintosh_IIvi_monitor.svg": "d261165cd9c5",
+  "PNG/Monitor/Macintosh_IIvi_monitor.png": "a5df01eba8a3",
+  "gallery/thumbs/Monitor/Macintosh_IIvi_monitor.webp": "e74a3c7d59c1",
+  "SVG/Monitor/Macintosh_IIvx_monitor.svg": "2b9e526487c3",
+  "PNG/Monitor/Macintosh_IIvx_monitor.png": "e70a5dfd5546",
+  "gallery/thumbs/Monitor/Macintosh_IIvx_monitor.webp": "353789b6f0f0",
+  "SVG/Monitor/Macintosh_LC_III_monitor.svg": "cbabdcfb77ab",
+  "PNG/Monitor/Macintosh_LC_III_monitor.png": "96014bfbf4b2",
+  "gallery/thumbs/Monitor/Macintosh_LC_III_monitor.webp": "772a41fce7dd",
+  "SVG/Monitor/Macintosh_LC_IIIPlus_monitor.svg": "39422de52aa2",
+  "PNG/Monitor/Macintosh_LC_IIIPlus_monitor.png": "868caf34e104",
+  "gallery/thumbs/Monitor/Macintosh_LC_IIIPlus_monitor.webp": "4a336cf03986",
+  "SVG/Monitor/Macintosh_LC_475_monitor.svg": "c881e151d9a3",
+  "PNG/Monitor/Macintosh_LC_475_monitor.png": "5b0412301819",
+  "gallery/thumbs/Monitor/Macintosh_LC_475_monitor.webp": "4bdba69070c0",
+  "SVG/Monitor/Macintosh_Quadra_605_monitor.svg": "54da9add1894",
+  "PNG/Monitor/Macintosh_Quadra_605_monitor.png": "386e1cb3bc0d",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_605_monitor.webp": "e121176b61e8",
+  "SVG/Monitor/Macintosh_Quadra_610_monitor.svg": "22c9bf15dcfd",
+  "PNG/Monitor/Macintosh_Quadra_610_monitor.png": "d4d8c0db3c23",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_610_monitor.webp": "93e308d3c7a3",
+  "SVG/Monitor/Macintosh_Quadra_800_monitor.svg": "3536c536cfcb",
+  "PNG/Monitor/Macintosh_Quadra_800_monitor.png": "4de69686da39",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_800_monitor.webp": "8f0afd7853a0",
+  "SVG/Monitor/Macintosh_Quadra_900_monitor.svg": "5bf8c3a19666",
+  "PNG/Monitor/Macintosh_Quadra_900_monitor.png": "e7c39f0ba1f5",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_900_monitor.webp": "6bbce696b7ca",
+  "SVG/Monitor/Macintosh_Quadra_950_monitor.svg": "5086c1f9f7d7",
+  "PNG/Monitor/Macintosh_Quadra_950_monitor.png": "d79f49173dd7",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_950_monitor.webp": "ca95a9a487d4",
+  "SVG/Monitor/Macintosh_Quadra_650_monitor.svg": "9872dd8376cb",
+  "PNG/Monitor/Macintosh_Quadra_650_monitor.png": "954faf468e14",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_650_monitor.webp": "2558e2ad22d7",
+  "SVG/Monitor/Macintosh_Quadra_660AV_monitor.svg": "f5c6444f1ab5",
+  "PNG/Monitor/Macintosh_Quadra_660AV_monitor.png": "f6f6f174c7e7",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_660AV_monitor.webp": "ef6a1f4053a7",
+  "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg": "9dd8018c7e04",
+  "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png": "deb3c3068d46",
+  "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp": "04ee849304b9",
   "gallery/thumbs/Acorn_Electron.webp": "078c72ced7dd",
   "gallery/thumbs/Amiga_1000.webp": "a28227d33900",
   "gallery/thumbs/Amiga_1200.webp": "e8d1009ac22d",

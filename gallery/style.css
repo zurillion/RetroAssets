@@ -40,12 +40,19 @@ nav .gh { gap:8px }
 #theme { border:1px solid var(--edge) }
 .gh:hover,#about:hover,#top-link:hover { color:var(--accent) }
 .collection-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:14px; flex-wrap:wrap }
+.collection-switches,#monitor-control { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px }
+#monitor-control { margin-top:4px; column-gap:12px; font-size:13px }
+#monitor-control .split-control { font-size:13px; min-height:32px }
 .split-control { display:inline-flex; align-items:center; gap:9px; min-height:36px; cursor:pointer; font-size:15px; font-weight:600 }
-#split { appearance:none; cursor:pointer; margin:0; width:38px; height:22px; background:var(--muted); border-radius:14px }
-#split::before { content:""; display:block; margin:3px; width:16px; height:16px; background:white; border-radius:50% }
-#split:checked { background:var(--accent) }
-#split:checked::before { transform:translateX(16px) }
-@media (forced-colors:active) { #split { appearance:auto } #split::before { display:none } }
+.split-control input { appearance:none; cursor:pointer; margin:0; width:38px; height:22px; background:var(--muted); border-radius:14px }
+.split-control input::before { content:""; display:block; margin:3px; width:16px; height:16px; background:white; border-radius:50% }
+.split-control input:checked { background:var(--accent) }
+.split-control input:checked::before { transform:translateX(16px) }
+@media (max-width:580px) {
+  .collection-switches { column-gap:12px }
+  .collection-switches .split-control { gap:6px; font-size:13px }
+}
+@media (forced-colors:active) { .split-control input { appearance:auto } .split-control input::before { display:none } }
 .intro { display:flex; flex-direction:column; padding:40px 0 24px; gap:27px }
 .eyebrow,.mono,.cycle span,.zoom output { font:600 12px/1.3 var(--mono); letter-spacing:.075em; text-transform:uppercase }
 .eyebrow { display:flex; align-items:center; gap:12px; color:var(--muted); margin:0 0 13px 3px }

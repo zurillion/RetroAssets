@@ -1,0 +1,30 @@
+{
+  "AppleColor_13": {
+    "name": "AppleColor High-Resolution RGB Monitor 13″",
+    "models": ["Macintosh_II", "Macintosh_IIx", "Macintosh_IIcx", "Macintosh_IIsi"]
+  },
+  "Portrait": {
+    "name": "Apple Macintosh Portrait Display",
+    "models": ["Macintosh_IIci", "Macintosh_Quadra_700"]
+  },
+  "Two_Page": {
+    "name": "Apple Macintosh Two-Page Monochrome Display",
+    "models": ["Macintosh_IIfx"]
+  },
+  "RGB_12": {
+    "name": "Apple Macintosh 12″ RGB Display",
+    "models": ["Macintosh_LC_originale", "Macintosh_LC_II"]
+  },
+  "Color_14": {
+    "name": "Apple Macintosh Color Display 14″",
+    "models": ["Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610"]
+  },
+  "Color_16": {
+    "name": "Apple Macintosh 16″ Color Display",
+    "models": ["Macintosh_Quadra_800", "Macintosh_Quadra_900", "Macintosh_Quadra_950", "Macintosh_Quadra_650"]
+  },
+  "AudioVision_14": {
+    "name": "Apple AudioVision 14 Display",
+    "models": ["Macintosh_Quadra_660AV", "Macintosh_Quadra_840AV"]
+  }
+}
