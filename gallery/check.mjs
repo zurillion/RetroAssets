@@ -66,7 +66,15 @@ const { inventory, previewIds, monitorViews, powerViews, assetVersions, models, 
 check(JSON.stringify(monitorViews) === JSON.stringify(expectedViews), 'Abbinamenti monitor da aggiornare');
 compare([...files('SVG/Monitor','.svg'),...files('PNG/Monitor','.png'),...files('gallery/thumbs/Monitor','.webp')].sort(),
   monitorPaths.slice().sort(), 'Vista con monitor');
-for (const path of files('gallery/monitors','.svg')) version(path);
+const masters = files('gallery/monitors','.svg');
+const referenced = new Set(Object.values(expectedViews).map(v=>'gallery/monitors/'+v.display+'.svg'));
+compare(masters,[...referenced].sort(),'Master monitor');
+for (const path of masters) {
+  version(path);
+  const design = read(path).toString();
+  check(!/\bid=["']os-\d+["']/.test(design),'Glifi dello schermo sulla scocca · '+path);
+  check(!/<(?:text|image)\b/.test(design),'Marchio da convertire in tracciati · '+path);
+}
 for (const [id,view] of Object.entries(expectedViews)) {
   check(read(view.path).toString() === compose(id), 'Composizione da aggiornare · ' + id);
 }

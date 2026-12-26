@@ -1,7 +1,7 @@
 // Le dimensioni sono quelle del raster. Sui CRT i pixel non sono sempre quadrati.
 export const stations = {
-  Amiga_1000: ['C1081','Workbench 1.0',640,200,'Preferences'],
-  Amiga_500_Prima_serie: ['C1084','Workbench 1.2',640,256,'Utilities'],
+  Amiga_1000: ['C1080','Workbench 1.0',640,200,'Preferences'],
+  Amiga_500_Prima_serie: ['C1081','Workbench 1.2',640,256,'Utilities'],
   Amiga_500: ['C1084','Workbench 1.3',640,256,'Demos'],
   Amiga_500_A500: ['C1084','Workbench 1.3',640,256,'System'],
   Amiga_500_Plus: ['C1084','Workbench 2.04',640,256,'Prefs'],
@@ -47,7 +47,7 @@ export const stations = {
 };
 
 const names = {
-  C1081:'Commodore Amiga 1081', C1084:'Commodore 1084S', CBlack:'Commodore 1084S-D2 nero',
+  C1080:'Commodore Amiga 1080', C1081:'Commodore Amiga 1081', C1084:'Commodore 1084S', CBlack:'Commodore 1084S-D2 nero',
   C1950:'Commodore 1950', C1960:'Commodore 1960', SC1224:'Atari SC1224',
   SM124:'Atari SM124', SC1435:'Atari SC1435', PTC1426:'Atari PTC1426', ATW:'CRT RGB per ATW800'
 };

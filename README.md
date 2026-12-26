@@ -39,11 +39,17 @@ Per i 71 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Ca
 | Famiglia | Schermo e configurazione |
 | --- | --- |
 | Commodore | I VIC-20 usano 22 colonne, i C64 il BASIC V2, i 116, 16 e Plus/4 il V3.5. Il 128 usa 40 colonne, i D e DCR il VDC a 80. Per il [MAX](https://www.c64-wiki.com/wiki/MAX_Machine) è inserita la cartuccia BASIC. SX-64 ed Educator usano il tubo integrato. |
-| Apple II | Monitor II e IIc verdi, AppleColor Monitor IIc sul Plus. Esempio di programma Applesoft. |
+| Apple II | Monitor II e IIc verdi, AppleColor Composite Monitor IIc in finitura platino sul Plus. Esempio di programma Applesoft. |
 | Atari 8 bit | Memo Pad sul 400, cartuccia BASIC sull’800, [autodiagnosi](https://www.atarimania.com/machines/atari-400-800-xl-xe/faq/20) sul 1200XL, BASIC sugli altri XL e XE. XEGS con tastiera collegata. |
-| Acorn, Amstrad, Oric, Philips | Microvitec Cub, CTM 640 e CM8833 con i rispettivi interpreti. [Philips VG-8020](https://www.valoroso.it/en/philips-vg-8020-msx-computer/) in MSX BASIC. |
+| Acorn, Amstrad, Oric, Philips | Microvitec Cub per BBC ed Electron, CTM 640 per CPC 464, TV Ferguson TX per Oric e [Philips CM 8500](https://www.msx.org/wiki/Philips_CM_8500) per MSX. [Philips VG-8020](https://www.valoroso.it/en/philips-vg-8020-msx-computer/) in MSX BASIC. |
 | Radio Shack, Dragon, TI | Video Display monocromatico per il Model I, TV per CoCo e Dragon. [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
+
+I 35 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+
+- Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
+- Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
+- I TV illustrano l’uso domestico. Ferguson TX per le configurazioni PAL, Trinitron per quelle NTSC e portatili monocromatici per ZX80, ZX81 e Timex Sinclair 1000 e 1500. Si presuppongono un sintonizzatore locale e un modulatore RF esterno dove necessario.
 
 I frontali del **1701** e del **1901** sono rappresentati con lo sportello chiuso. Per il 1701 si sono usati il [manuale Commodore](https://hardwarecomputerist.atariverse.com/media/pdf/manual/Commodore%201701%20-%20Manual.pdf) e le [fotografie di CRT Database](https://crtdatabase.com/crts/commodore/commodore-1701). Per il 1901 le proporzioni sono stimate dalle [foto con il C128](https://oldcrap.org/2021/03/05/commodore-1901-monitor/) e dal [restauro del modello del 1987](https://retrorepairsandrefurbs.com/2022/08/20/1987-commodore-1901-crt-monitor-repair-modification-restoration/).
 
@@ -53,7 +59,8 @@ I frontali del **1701** e del **1901** sono rappresentati con lo sportello chius
 
 | Macchine | Monitor scelti | Scena |
 | --- | --- | --- |
-| Amiga 1000 | [Commodore Amiga 1081](https://bigbookofamigahardware.com/bboah/product.aspx?id=847) | Workbench 1.0, 640 × 200 |
+| Amiga 1000 | [Commodore Amiga 1080](https://archive.mith.umd.edu/vintage-computers/items/show/74/index.html) per la configurazione USA | Workbench 1.0, 640 × 200 |
+| Amiga 500 prima serie | [Commodore Amiga 1081](https://neuraweb.io/machina.nw/library/commodore-1081) per il segnale PAL | Workbench 1.2, 640 × 256 |
 | Amiga 500, 500+, 600, 1200, 1500, 2000, 2500 | [Commodore 1084S](https://bboah.claunia.com/1084.html) | Workbench 1.2–3.0, 640 × 200 o 640 × 256 |
 | Amiga 3000, 3000T e 3000UX | [Commodore 1950](https://bigbookofamigahardware.com/bboah/product.aspx?id=856) | Workbench 2 oppure Amiga UNIX con X11, 640 × 400 |
 | Amiga 4000 e 4000T | Commodore 1960 | Workbench 3.0 o 3.1, 640 × 480 |
