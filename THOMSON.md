@@ -7,4 +7,9 @@ Sono ricostruzioni vettoriali. Misure relative, tinte, caratteri, profili dei ta
 - [TO7 a membrana](https://www.radiopiffret.fr/Informatique_Ordinateur_Thomson_TO7.JPG). Spazio lungo e marcatura Télé/Ordinateur. [Storia della serie](https://www.ordileers.fr/musee/materiel-thomson/).
 - [TO7/70 AZERTY](https://i0.wp.com/oldcrap.org/wp-content/uploads/2020/09/dsc_0039-2.jpeg) e [QWERTY meccanico](https://commons.wikimedia.org/wiki/File:Thomson_TO7-70.jpg). Nel secondo cambiano anche logo, cursori e posizione della spia minuscole. [Scheda museale](https://artsandculture.google.com/asset/micro-ordinateur-thomson-to7-70/0gHz14Rs_1IcKw?hl=fr).
 - Vano aperto e penna solidale in Controller, cavo abbreviato. [ACONIT](https://db.aconit.org/dbaconit/consulter.php?db=0&idcollection=186).
-- [Configurazione con BASIC 1.0 e monitor RGB](https://i0.wp.com/oldcrap.org/wp-content/uploads/2020/09/dsc_0070.jpeg). Monitor illustrativo privo di sigla certa, comandi inferiori stimati. Menu TO7/70 ridisegnato, esempio BASIC sul TO7. Reticolo 320 × 200, glifi e colori approssimati. La spia min resta spenta.
+- [Configurazione con BASIC 1.0 e monitor RGB](https://i0.wp.com/oldcrap.org/wp-content/uploads/2020/09/dsc_0070.jpeg). Monitor illustrativo privo di sigla certa, comandi inferiori stimati. Menu TO7/70 ridisegnato, avvio BASIC sul TO7. Reticolo 320 × 200, glifi e colori approssimati. La spia min resta spenta.
+
+## MO5
+
+- [Gomma](https://www.system-cfg.com/photos/thomson_mo5_a1.jpg), [meccanica](https://www.system-cfg.com/photos/thomson_mo5_b2.jpg) e [Michel Platini](https://retroordenadoresorty.blogspot.com/2021/07/thomson-mo5-serie-limitada-michel.html). Cambiano la posizione di MERGE e PLAY, la lunghezza della barra, i colori e le serigrafie. Firma ripassata a vista. [Dettaglio della firma](https://20thcenturyvideogames.com/sistemas/Thomson/modelos/ThomsonMO5MichelPlatini.jpg).
+- [Foto delle accensioni e delle periferiche](https://retroordenadoresorty.blogspot.com/p/thomson.html). BASIC 1.0 integrato. Nessuna spia di alimentazione visibile dall’alto. Penna esterna a spirale in Controller, accessorio separato dalla tavola.

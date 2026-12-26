@@ -1,5 +1,6 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Thomson_MO5", "Thomson", "MO5", "#948c82", "", "", "MO 5 Michel Platini crayon optique", "AZERTY in gomma"],
   ["Thomson_TO770", "Thomson", "TO7/70", "#d7d4c9", "", "", "TO770 TO7-70 MEMO7 crayon optique", "AZERTY francese"],
   ["Thomson_TO7", "Thomson", "TO7", "#d7d4c9", "", "", "Téléordinateur MEMO7 crayon optique", "AZERTY a membrana"],
   ["Acorn_A7000plus", "Acorn", "A7000+", "#cedecc", "", "", "A7000+ ARM7500FE, configurazione con lettore CD. riscos37 Archimedes ARM RISC OS", "Regno Unito"],
@@ -240,6 +241,7 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Thomson_MO5: {"cover": "Gomma", "comparison": "tastiera", "variants": [["Gomma", "Gomma", "#948c82", "Gomma", "AZERTY in gomma"], ["Meccanico", "Meccanica", "#66616a", "Meccanica", "AZERTY meccanica"], ["Platini", "Michel Platini", "#eae6d9", "Michel Platini", "AZERTY meccanica · serie limitata"]]},
   Thomson_TO770: {"cover": "Gomma", "comparison": "tastiera", "variants": [["Gomma", "Gomma", "#d7d4c9", "Gomma", "AZERTY francese"], ["Meccanico", "Meccanica", "#bfb6ad", "Meccanica", "QWERTY internazionale"]]},
   Lisa: {"cover": "1", "comparison": null, "variants": [["1", "Lisa originale", "#ebd9b8", "Due lettori Twiggy", "Lisa Keyboard · USA"], ["2", "Lisa 2", "#e1d3b8", "Solo Micro Floppy", "Lisa Keyboard · USA"], ["2_5", "Lisa 2/5", "#e7dabf", "ProFile da 5 MB", "Lisa Keyboard · USA"], ["2_10", "Lisa 2/10", "#decaad", "Widget da 10 MB", "Lisa Keyboard · USA"]]},
   iMac_G5: {"cover": "17", "comparison": null, "variants": [["17", "17″", "#d4dfe3", "1,6 GHz", "Apple Keyboard A1048 USA"], ["20", "20″", "#d4dfe3", "1,8 GHz", "Apple Keyboard A1048 USA"], ["iSight_17", "iSight 17″", "#d4dfe3", "1,9 GHz", "Apple Keyboard A1048 USA"], ["iSight_20", "iSight 20″", "#d4dfe3", "2,1 GHz", "Apple Keyboard A1048 USA"]]},
@@ -480,6 +482,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Thomson_MO5: '1984-06',
+  Thomson_MO5_Gomma: '1984-06',
+  Thomson_MO5_Meccanico: '1984',
+  Thomson_MO5_Platini: '1985',
   Thomson_TO770: '1984-06',
   Thomson_TO770_Gomma: '1984-06',
   Thomson_TO770_Meccanico: '1984',

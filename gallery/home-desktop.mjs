@@ -4,7 +4,8 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
-  to7:['TO7 · BASIC 1.0',40,25,'#101425','#40dcec','#40dcec'],
+  mo5:['MO5 · BASIC 1.0',40,25,'#18258d','#37d6e7','#37d6e7'],
+  to7:['TO7 · BASIC 1.0',40,25,'#192697','#48d4ec','#48d4ec'],
   to70:['TO7/70 · MEMO7 BASIC 1.0',40,25,'#16202a','#72cacc','#72cacc'],
   pc128:['PC 128 · menu iniziale SIMIV',40,25,'#232184','#c5c6ff','#c5c6ff',8,8],
   prodest:['Prodest · scena pubblicitaria ricostruita',40,32,'#214570','#93bbd7','#93bbd7',8,8],
@@ -68,7 +69,7 @@ export function raster(id,internal) {
   const is=(...keys)=>keys.includes(key);
   const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
-    is('to7','to70','pc128')?'terminal':is('cpc','vic')?key:is('electron','prodest')?'acorn':'narrow';
+    is('to7','to70','mo5','pc128')?'terminal':is('cpc','vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
   function rect(x,y,a,b,color) {
@@ -124,10 +125,10 @@ export function raster(id,internal) {
     }
     case 'usbasic':
       lines(0,0,'>COLOR 2');line(0,1,'>PRINT "ACORN"','#ffff00');line(0,2,'ACORN','#ffff00');line(0,3,'>','#ffff00');rect(8,31,8,1,'#ffff00');break;
+    case 'mo5':
+      lines(0,0,'MO5 BASIC 1.0','(C) Microsoft 1984','OK');block(0,3);break;
     case 'to7':
-      lines(0,0,'LIST','10 FOR I=1 TO 5','20 PRINT "THOMSON TO7"','30 NEXT I','OK','RUN');
-      for (let i=0;i<5;i++) line(0,6+i,'THOMSON TO7');
-      line(0,11,'OK');block(0,12);break;
+      lines(0,0,'BASIC MICROSOFT 1.0','(C) MICROSOFT 1982','','OK');block(0,4);break;
     case 'to70': {
       const blue='#293ea4',lime='#b0ef38';
       for(const y of [16,168]){

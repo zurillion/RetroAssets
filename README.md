@@ -283,6 +283,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
 | 1984 | [ZX Spectrum portoghese](https://loadzx.com/timexcomputerworld/zxspectrum/) · Variante con scocca nera ricavata dallo stampo del TS 1500 e targhetta argentata. [Anno di produzione indicativo](https://www.sinclaircollection.site/?page_id=425), mese non documentato. |
 | 1984 | [Timex Computer 2048](https://oldcomputer.info/8bit/timex2048/index.htm) · [Edizione PAL portoghese](https://loadzx.com/timexcomputerworld/tc2048/). |
+| 1984 | [Thomson MO5 · Meccanica](https://zurillion.github.io/RetroAssets/#Thomson_MO5_Meccanico) · AZERTY meccanica. [Fonti](THOMSON.md). |
+| 1984 | [Thomson MO5 · Gomma](https://zurillion.github.io/RetroAssets/#Thomson_MO5_Gomma) · AZERTY in gomma. [Fonti](THOMSON.md). |
 | 1984 | [Thomson TO7/70 · Meccanica](https://zurillion.github.io/RetroAssets/#Thomson_TO770_Meccanico) · QWERTY internazionale. [Fonti](THOMSON.md). |
 | 1984 | [Thomson TO7/70 · Gomma](https://zurillion.github.io/RetroAssets/#Thomson_TO770_Gomma) · AZERTY francese. [Fonti](THOMSON.md). |
 | 1984 | [Acorn Electron + Plus 3](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus3) · Lettore da 3½″ sul fianco e ADFS. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_Plus3UG.pdf#page=15). |
@@ -301,6 +303,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | 1985 | [Timex Computer 2068](https://www.zxpress.ru/en/ezines/subliminal-extacy/03/history-of-timex-in-portugal-development-of-tc2068-and-tc2048-computers-tos-operating-system-with) · Anno indicativo della famiglia portoghese per entrambe le [finiture argento e nera](https://loadzx.com/timexcomputerworld/tc2068/). |
+| 1985 | [Thomson MO5 · Michel Platini](https://zurillion.github.io/RetroAssets/#Thomson_MO5_Platini) · AZERTY meccanica · serie limitata. [Fonti](THOMSON.md). |
 | 1985 | [Acorn BBC Micro Model B+ 64K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_64) · Targhetta 64K e MOS 2.00. [Fonte](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=192). |
 | 1985 | [Acorn BBC Micro Model B+ 128K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_128) · Esemplare con tre etichette 128K. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCB%2B128.html). |
 | Gennaio 1985 | [Macintosh XL](https://zurillion.github.io/RetroAssets/#Macintosh_XL) · Scocca Lisa 2/10, MacWorks XL su CRT standard. [Fonte](https://support.apple.com/en-us/112184). |

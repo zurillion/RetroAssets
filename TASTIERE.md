@@ -166,6 +166,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Thomson MO5 · Michel Platini](https://zurillion.github.io/RetroAssets/#Thomson_MO5_Platini/tastiera) | 640 | 700 | 91,4% |
+| [Thomson MO5 · Meccanica](https://zurillion.github.io/RetroAssets/#Thomson_MO5_Meccanico/tastiera) | 640 | 700 | 91,4% |
+| [Thomson MO5 · Gomma](https://zurillion.github.io/RetroAssets/#Thomson_MO5_Gomma/tastiera) | 640 | 700 | 91,4% |
 | [Thomson TO7/70 · Meccanica](https://zurillion.github.io/RetroAssets/#Thomson_TO770_Meccanico/tastiera) | 772 | 1080 | 71,5% |
 | [Thomson TO7/70 · Gomma](https://zurillion.github.io/RetroAssets/#Thomson_TO770_Gomma/tastiera) | 772 | 1080 | 71,5% |
 | [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7/tastiera) | 772 | 1080 | 71,5% |
