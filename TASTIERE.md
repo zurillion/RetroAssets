@@ -222,7 +222,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [iBook G4 12,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_12/tastiera) | 805 | 855 | 94,2% |
 | [iBook G4 14,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_14/tastiera) | 805 | 969 | 83,1% |
 | [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170/tastiera) | 785 | 871 | 90,1% |
-| [Acorn Atom](https://zurillion.github.io/RetroAssets/#Acorn_Atom/tastiera) | 682 | 960 | 71,0% |
+| [Acorn Atom](https://zurillion.github.io/RetroAssets/#Acorn_Atom/tastiera) | 742 | 960 | 77,3% |
 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A/tastiera) | 1671 | 2148 | 77,8% |
 | [Acorn BBC Micro Model B+ 64K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_64/tastiera) | 1671 | 2148 | 77,8% |
 | [Acorn BBC Micro Model B+ 128K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_128/tastiera) | 1671 | 2148 | 77,8% |

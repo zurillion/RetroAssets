@@ -45,8 +45,22 @@ Le sei tappe aggiungono 35 configurazioni, comprese le varianti e l’Olivetti. 
 
 | Tavole | Riferimenti e limiti |
 | --- | --- |
-| A305, A310, A410 e A440 | [A310](https://chrisacorns.computinghistory.org.uk/Pics/A3101A.JPG) e [A440](https://chrisacorns.computinghistory.org.uk/Pics/A440A.JPG) per la fessura asimmetrica. Per A305 e A410 la geometria è dedotta dalla serie. |
+| A305, A310, A410 e A440 | [A310](https://chrisacorns.computinghistory.org.uk/Pics/A3101A.JPG) e [A440](https://chrisacorns.computinghistory.org.uk/Pics/A440A.JPG) per la fessura asimmetrica. Il frontale [A305 restaurato](https://ctrl-alt-rees.com/2020-08-18-archimedes-restoration-update-video-audio-mods-keyboard-rebuild.html) conferma la fessura. La tastiera di quell’esemplare è diversa. L’A410 resta ipotetico. |
 | A410/1, A420/1, A440/1 e A540 | [Lettore A410/1](https://chrisacorns.computinghistory.org.uk/Pics/Acorn_A41012A.jpg), [targhetta 420/1](https://chrisacorns.computinghistory.org.uk/Pics/A4202B.jpg), [440/1](https://www.computinghistory.org.uk/det/6025/Acorn-Archimedes-A440-1/) e [spie del 540](https://chrisacorns.computinghistory.org.uk/Pics/A5401B.jpg). La grafica è ridisegnata. Il colore dei tasti funzione può cambiare con la tastiera abbinata. |
 | A3000, A3010 e A3020 | [Griglie e marchio A3000](https://chrisacorns.computinghistory.org.uk/Pics/A30002A.jpg), [A3010 verde](https://chrisacorns.computinghistory.org.uk/Pics/A30102B.jpg) e [A3020 rosso](https://chrisacorns.computinghistory.org.uk/Pics/A3020C-2.jpg). |
 | A4000 e A5000 | [A4000](https://chrisacorns.computinghistory.org.uk/Pics/A40001-B.jpg) e [A5000](https://chrisacorns.computinghistory.org.uk/Pics/A5000A1.jpg). Sul secondo si distinguono il vano inferiore e le spie sopra il marchio. Posizione delle spie sul primo approssimata. |
 | A7000 e A7000+ | Dettagli delle targhette [senza](https://chrisacorns.computinghistory.org.uk/Pics/A7000B.JPG) e [con il più](https://chrisacorns.computinghistory.org.uk/Pics/A7000%2B2.JPG). |
+
+## Confronti fotografici degli 8 bit
+
+| Tavole | Riferimenti e limiti |
+| --- | --- |
+| Atom | [Vista frontale](https://chrisacorns.computinghistory.org.uk/Pics/Acorn_Atom4.jpg). Il pannello nero occupa circa sette ottavi della larghezza. |
+| BBC A e B, B+ 64 e 128 | [Model A](https://www.computinghistory.org.uk/det/37632/Acorn-BBC-Micro-Model-A-%28Issue-2-Board%29/), [Model B](https://www.retro-kit.co.uk/page.cfm/content/Original-BBC-Micro-Model-B/), [64K](https://www.computinghistory.org.uk/det/192/Acorn-BBC-Micro-Model-B-%2864K%29/) e [128K](https://www.computinghistory.org.uk/det/61486/Acorn-BBC-Micro-Model-B-%28128K%29/). Le etichette del 128K seguono questo esemplare specifico. |
+| BBC B per Germania e Stati Uniti | [Versione tedesca](https://chrisacorns.computinghistory.org.uk/Pics/BBCDE1.JPG) e [UNB09](https://www.computinghistory.org.uk/det/33658/Acorn-BBC-Micro-%28US-Model-UNB09%29/). Verifica dall’alto, i pannelli posteriori restano schematici. |
+| Master 128, Turbo, ET e 512 | [128](https://chrisacorns.computinghistory.org.uk/Pics/M128B.JPG), [Turbo](https://chrisacorns.computinghistory.org.uk/Pics/M128TA.JPG), [ET](https://chrisacorns.computinghistory.org.uk/Pics/META.JPG) e [512](https://chrisacorns.computinghistory.org.uk/Pics/M512A.JPG). La fascia guida è un esempio comune, con abbreviazioni. Le unità esterne delle singole postazioni non sono incluse. |
+| Master Compact e Prodest PC 128 S | [Tastiera Compact](https://retrobug.org/system/bbc_masterc), [floppy](https://chrisacorns.computinghistory.org.uk/Pics/MComp3J.jpg) e [Olivetti](https://retroordenadoresorty.blogspot.com/2020/04/ordenador-olivetti-prodest-pc-128-s-1987.html). Le venature del pannello italiano sono simulate. |
+| Master AIV | [Postazione con trackerball e lettore video](https://en.wikipedia.org/wiki/BBC_Domesday_Project). Nove indicatori in linea, standby e ricevitore separati. La guida colorata rimane illustrativa. |
+| Electron, Plus 1 e Plus 3 | [Electron tedesco](https://chrisacorns.computinghistory.org.uk/Pics/Elk04.jpg), [Plus 1](https://www.computinghistory.org.uk/det/32447/Acorn-Electron-Plus-1-Expansion-Unit/) e [Plus 3](https://retroisle.com/others/acornelectron/general.php). Le espansioni sono presentate separatamente. |
+
+La verifica riguarda le forme esterne e la disposizione delle componenti visibili. Le fotografie d’insieme non consentono di certificare tutte le legende, le misure fisiche o le periferiche opzionali. I collegamenti documentano i singoli esemplari confrontati.
