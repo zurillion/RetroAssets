@@ -155,6 +155,8 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      'BBC_Bplus_128',
+      'BBC_Bplus_64',
       'PowerBook_JLPGA_170',
       'Macintosh_512Ke', 'Macintosh_Plus_Platino',
       'Timex_Computer_2048', 'Timex_Computer_2068', 'Timex_Computer_2068_Silver', 'Timex_Computer_2068_Black',

@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["BBC_Bplus_128", "Acorn", "BBC Micro Model B+ 128K", "#e4b7a9", "", "", "BBC Micro Model B+ 128K Esemplare con tre etichette 128K. bbc BBC BASIC", "Regno Unito"],
+  ["BBC_Bplus_64", "Acorn", "BBC Micro Model B+ 64K", "#e4b7a9", "", "", "BBC Micro Model B+ 64K Targhetta 64K e MOS 2.00. bbc BBC BASIC", "Regno Unito"],
+  ["BBC_Model_A", "Acorn", "BBC Micro Model A", "#e4b7a9", "", "", "BBC Micro Model A 16 KB, avvio senza DFS. La scocca è comune al B. bbc BBC BASIC", "Regno Unito"],
+  ["Acorn_Atom", "Acorn", "Atom", "#e4b7a9", "", "", "Atom Tastiera britannica, uscita TV monocromatica. atom Atom BASIC", "Regno Unito"],
   ["PowerBook_DuoDockII_280c", "Apple", "PowerBook Duo 280c con Duo Dock II", "#bdd0e7", "", "", "Duo Dock espansione", "Apple Extended Keyboard II M3501 · USA"],
   ["PowerBook_DuoDock_230", "Apple", "PowerBook Duo 230 con Duo Dock", "#bdd0e7", "", "", "Duo Dock espansione", "Apple Extended Keyboard II M3501 · USA"],
   ["PowerBook_JLPGA_170", "Apple", "PowerBook 170 JLPGA", "#bdd0e7", "", "", "JLPGA Japan Golf", "Giappone · kana"],
@@ -169,7 +173,7 @@ const models = [
   ['ZX_Spectrum_128K', 'Sinclair', 'ZX Spectrum 128K', '#ebaca3', '', '', 'Speccy Toastrack Toast Rack ZX128 Spectrum 128 Investrónica'],
   ['Commodore_128', 'Commodore', 'Commodore 128', '#aac9d8', '', '', 'C128 CBM 128 C 128 Personal Computer C128D C128DCR 128D 128DCR 1571'],
   ['Atari_ST', 'Atari', 'Atari ST', '#b6cfea', '', '', '260 ST 260ST 520ST Plus Enhanced'],
-  ['BBC_Micro', 'Acorn', 'BBC Micro', '#e4b7a9', '', '', 'BBC Microcomputer System Beeb BBC Model B'],
+  ['BBC_Micro', 'Acorn', 'BBC Micro Model B', '#e4b7a9', '', '', 'BBC Microcomputer System Beeb BBC Model B'],
   ['Oric_Atmos', 'Oric', 'Oric Atmos', '#efad97', '', '', '48K 48 KB Oric International'],
   ['Commodore_16', 'Commodore', 'Commodore 16', '#9ccee1', '', '', 'C16 C 16 CBM 16 TED 264'],
   ['Commodore_116', 'Commodore', 'Commodore 116', '#a7c7d4', '', '', 'C116 C 116 C-116 CBM 116 TED 264 gomma'],
@@ -442,6 +446,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  BBC_Bplus_128: '1985',
+  BBC_Bplus_64: '1985',
+  BBC_Model_A: '1981-12',
+  Acorn_Atom: '1980-03',
   PowerBook_DuoDockII_280c: '1994-05',
   PowerBook_DuoDock_230: '1992-10',
   PowerBook_JLPGA_170: '1992',

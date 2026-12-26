@@ -15,7 +15,7 @@ function device(file,prefix,w,unitScale) {
 
 export function homeStation(id,view) {
   const separate=id.startsWith('Commodore_128_D');
-  const width=/ZX8|Timex_Sinclair_1/.test(id)?420:/ZX_Spectrum_(48|Issue|Port)|Oric|Timex_Computer_2048/.test(id)?500:
+  const width=id==="Acorn_Atom"?788:/ZX8|Timex_Sinclair_1/.test(id)?420:/ZX_Spectrum_(48|Issue|Port)|Oric|Timex_Computer_2048/.test(id)?500:
     /CPC|XEGS|128|Apple_IIe|BBC|Atari_1200|QL/.test(id)?944:784;
   const tv=device('gallery/monitors/'+view.display,'crt',/Ferguson|Trinitron|RadioShack/.test(view.display)?800:/Portable|AppleIIc|TIColor/.test(view.display)?560:700);
   const pc=device(separate?'SVG/More/'+id+'_frontale':'SVG/'+id,'pc',width);

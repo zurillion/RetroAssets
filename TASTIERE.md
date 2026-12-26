@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 141 computer con tastiera separata e 145 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 141 computer con tastiera separata e 149 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -206,6 +206,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [iBook G4 12,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_12/tastiera) | 805 | 855 | 94,2% |
 | [iBook G4 14,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_14/tastiera) | 805 | 969 | 83,1% |
 | [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170/tastiera) | 785 | 871 | 90,1% |
+| [Acorn Atom](https://zurillion.github.io/RetroAssets/#Acorn_Atom/tastiera) | 682 | 960 | 71,0% |
+| [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A/tastiera) | 1671 | 2148 | 77,8% |
+| [Acorn BBC Micro Model B+ 64K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_64/tastiera) | 1671 | 2148 | 77,8% |
+| [Acorn BBC Micro Model B+ 128K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_128/tastiera) | 1671 | 2148 | 77,8% |
 | [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |
@@ -223,7 +227,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Atari Portfolio](https://zurillion.github.io/RetroAssets/#Atari_Portfolio/tastiera) | 1688 | 1992 | 84,7% |
 | [Atari ST Book](https://zurillion.github.io/RetroAssets/#Atari_ST_Book/tastiera) | 1550 | 1640 | 94,5% |
 | [Atari STacy 1](https://zurillion.github.io/RetroAssets/#Atari_STacy_1/tastiera) · [Atari STacy 2](https://zurillion.github.io/RetroAssets/#Atari_STacy_2/tastiera) · [Atari STacy 4](https://zurillion.github.io/RetroAssets/#Atari_STacy_4/tastiera) | 1876 | 2010 | 93,3% |
-| [BBC Micro](https://zurillion.github.io/RetroAssets/#BBC_Micro/tastiera) | 1671 | 2148 | 77,8% |
+| [BBC Micro Model B](https://zurillion.github.io/RetroAssets/#BBC_Micro/tastiera) | 1671 | 2148 | 77,8% |
 | [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116/tastiera) | 1193 | 1336 | 89,3% |
 | [Commodore 128](https://zurillion.github.io/RetroAssets/#Commodore_128/tastiera) | 2074 | 2260 | 91,8% |
 | [Commodore 16](https://zurillion.github.io/RetroAssets/#Commodore_16/tastiera) · [Commodore 64](https://zurillion.github.io/RetroAssets/#Commodore_64/tastiera) · [Commodore 64 Aldi](https://zurillion.github.io/RetroAssets/#Commodore_64_Aldi/tastiera) · [Commodore 64 G](https://zurillion.github.io/RetroAssets/#Commodore_64_G/tastiera) · [Commodore 64 Silver Label](https://zurillion.github.io/RetroAssets/#Commodore_64_Silver_Label/tastiera) · [Commodore VIC-20 Computer](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_Computer/tastiera) · [Commodore VIC-20 Eurostile](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_Eurostile/tastiera) · [Commodore VIC-20 Strisce](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_Strisce/tastiera) · [Commodore VIC-20 VC Color](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_VC_Color/tastiera) · [Commodore VIC-20 VC Strisce](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_VC_Strisce/tastiera) · [Commodore VIC-20 VIC Color](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_VIC_Color/tastiera) | 1328 | 1472 | 90,2% |

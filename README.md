@@ -52,7 +52,7 @@ Per 155 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 286 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 290 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 287 disegni, varianti comprese. Su 165 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 122 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 291 disegni, varianti comprese. Su 169 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 122 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -104,6 +104,10 @@ I frontali del **1701** e del **1901** sono rappresentati con lo sportello chius
 | [Portfolio](https://www.homecomputermuseum.nl/en/collectie/atari/atari-portfolio/) | LCD integrato | DIP DOS 2.11 a 240 × 64 |
 
 Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e risoluzioni seguono la [storia di AmigaOS](https://amigaos.net/content/10/history-amigaos), le [modalità video Amiga](https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_Workbench_Monitors) e la [cronologia di TOS](https://www.atarimuseum.de/tos.htm). I pixel rettangolari occupano la superficie visibile del tubo. Le combinazioni sono illustrative. Marchi, comandi, cavi, luminosità, colori delle spie e proporzioni dei monitor sono stimati. Il modello esatto del CRT dell’ATW800 resta incerto. Le spie accese rappresentano un istante di funzionamento, con attività dei lettori solo in alcune scene. Le viste originali conservano le tinte iniziali delle lenti.
+
+### [Acorn · Modelli, varianti e fonti](ACORN.md)
+
+La serie parte dall’[Atom](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Atom). Il [BBC Micro Model B](https://zurillion.github.io/RetroAssets/?power=1&monitor=1#BBC_Micro) mantiene il collegamento originale.
 
 ### Apple · Viste e varianti
 
@@ -252,12 +256,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1977 | [TRS-80 Model I](https://time.com/3968790/tandy-trs-80-history/) |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
 | Gennaio 1980 | [Sinclair ZX80](https://www.computinghistory.org.uk/det/5445/Sinclair-ZX80-Launched/) |
+| Marzo 1980 | [Acorn Atom](https://zurillion.github.io/RetroAssets/#Acorn_Atom) · Tastiera britannica, uscita TV monocromatica. [Fonte](https://www.homecomputermuseum.nl/en/collectie/acorn/acorn-atom/). |
 | Luglio 1980 | [TRS-80 Color Computer 1](https://www.trs-80.org/color-computer-1.html) |
 | Ottobre 1980 | [VIC-1001 giapponese](https://www.masswerk.at/misc/vic-1001-kana.html) · prima versione della famiglia, con [katakana e yen](https://www.vic-20.it/wp-content/uploads/2020/12/vic_1001_japan_1.jpg) |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
 | Maggio 1981 | [Commodore VIC-20](https://www.computinghistory.org.uk/det/10388/VIC-20%20Released%20in%20Europe%20%26%20US) · uscita con il nome VIC-20 |
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
-| Dicembre 1981 | [Acorn BBC Micro](https://www.computinghistory.org.uk/det/1345/Acorn-BBC-Micro-Model-B/) · lancio nel Regno Unito |
+| Dicembre 1981 | [Acorn BBC Micro Model B](https://www.computinghistory.org.uk/det/1345/Acorn-BBC-Micro-Model-B/) · lancio nel Regno Unito |
+| Dicembre 1981 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A) · 16 KB, avvio senza DFS. La scocca è comune al B. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCMicros.html). |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
@@ -287,6 +293,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | 1985 | [Timex Computer 2068](https://www.zxpress.ru/en/ezines/subliminal-extacy/03/history-of-timex-in-portugal-development-of-tc2068-and-tc2048-computers-tos-operating-system-with) · Anno indicativo della famiglia portoghese per entrambe le [finiture argento e nera](https://loadzx.com/timexcomputerworld/tc2068/). |
+| 1985 | [Acorn BBC Micro Model B+ 64K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_64) · Targhetta 64K e MOS 2.00. [Fonte](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=192). |
+| 1985 | [Acorn BBC Micro Model B+ 128K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_128) · Esemplare con tre etichette 128K. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCB%2B128.html). |
 | Gennaio 1985 | [Macintosh XL](https://zurillion.github.io/RetroAssets/#Macintosh_XL) · Scocca Lisa 2/10, MacWorks XL su CRT standard. [Fonte](https://support.apple.com/en-us/112184). |
 | Marzo 1985 | [Atari 130XE](https://www.atarimuseum.de/130xe.htm) · Stati Uniti, dopo la presentazione al Winter CES di gennaio |
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |

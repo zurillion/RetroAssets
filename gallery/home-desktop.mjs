@@ -3,6 +3,7 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  atom:['Acorn Atom · testo 32 × 16',32,16,white,black,black,8,12],
   cbm:['Commodore 64 BASIC V2',40,25,'#887ecb','#50459b','#887ecb'],
   green:['Commodore BASIC V2 · fosfori verdi',40,25,phosphor,'#0e271a','#40804a'],
   pet:['Commodore BASIC V2 · verde su nero',40,25,phosphor,black,black],
@@ -95,8 +96,12 @@ export function raster(id,internal) {
       art+=type.text('SELF TEST',88,24,2,fg);rect(32,54,256,1,white);rect(32,142,256,1,white);
       ['MEMORY','AUDIO-VISUAL','KEYBOARD','ALL TESTS'].forEach((s,i)=>line(10,9+i*2,s,i?'#c978ef':fg));
       center(20,'SELECT START OR RESET','#bffa45');break;
+    case 'atom':
+      lines(0,0,'ACORN ATOM','','>');block(1,2);break;
     case 'bbc':case 'electron':{
-      const boot=key==='bbc'?['BBC Computer 32K','','Acorn DFS','','BASIC','','>']:['Acorn Electron','','BASIC','','>'];
+      const boot=id==='BBC_Model_A'?['BBC Computer 16K','','BASIC','','>']:
+        id.startsWith('BBC_Bplus_')?['Acorn OS '+id.split('_').at(-1)+'K','','Acorn 1770 DFS','','BASIC','','>']:
+        key==='bbc'?['BBC Computer 32K','','Acorn DFS','','BASIC','','>']:['Acorn Electron','','BASIC','','>'];
       lines(0,0,...boot);rect(cw,boot.length*ch-2,cw,teletext?2:1,fg);break;
     }
     case 'cpc':
