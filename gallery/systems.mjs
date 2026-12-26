@@ -1,6 +1,9 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  PowerBook_DuoDockII_280c: ["7.1", 832, 624, "paint", "Color"],
+  PowerBook_DuoDock_230: ["7.1", 640, 480, "finder", "Duo HD"],
+  PowerBook_JLPGA_170: ["7.0.1", 640, 400, "paint", "Golf", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico attivo", "levels": 2, "tone": [[15, 20, 30], [222, 232, 238]]}],
   Macintosh_XL: ["1.1", 720, 364, "finder", "Macintosh XL", {"width": 478, "height": 346, "label": "CRT 12″ monocromatico", "levels": 2, "tone": [[22, 28, 30], [221, 231, 225]]}],
   Lisa_2_10: ["3.0", 720, 364, "lisaCalc", "LisaCalc", {"width": 478, "height": 346, "label": "CRT 12″ monocromatico", "levels": 2, "tone": [[22, 28, 30], [221, 231, 225]]}],
   Lisa_2_5: ["2.0", 720, 364, "lisaWrite", "LisaWrite", {"width": 478, "height": 346, "label": "CRT 12″ monocromatico", "levels": 2, "tone": [[22, 28, 30], [221, 231, 225]]}],

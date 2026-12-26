@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["PowerBook_DuoDockII_280c", "Apple", "PowerBook Duo 280c con Duo Dock II", "#bdd0e7", "", "", "Duo Dock espansione", "Apple Extended Keyboard II M3501 · USA"],
+  ["PowerBook_DuoDock_230", "Apple", "PowerBook Duo 230 con Duo Dock", "#bdd0e7", "", "", "Duo Dock espansione", "Apple Extended Keyboard II M3501 · USA"],
+  ["PowerBook_JLPGA_170", "Apple", "PowerBook 170 JLPGA", "#bdd0e7", "", "", "JLPGA Japan Golf", "Giappone · kana"],
   ["Macintosh_XL", "Apple", "Macintosh XL", "#bdd0e7", "", "", "Apple Lisa 2/10 MacWorks XL", "Lisa Keyboard · USA"],
   ["Lisa", "Apple", "Lisa", "#d7c8ad", "", "", "Lisa 1 Lisa 2/5 2/10 Twiggy ProFile Widget Office System", "Lisa Keyboard · USA"],
   ["Mac_mini_G4", "Apple", "Mac mini G4", "#d4dfe3", "", "", "Macintosh PowerPC Mac mini G4 Apple Cinema Display 20″ DVI 1,25 GHz", "Apple Keyboard A1048 USA"],
@@ -439,6 +442,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  PowerBook_DuoDockII_280c: '1994-05',
+  PowerBook_DuoDock_230: '1992-10',
+  PowerBook_JLPGA_170: '1992',
   Macintosh_XL: '1985-01',
   Lisa_2_10: '1984-01',
   Lisa_2_5: '1984-01',

@@ -48,11 +48,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 153 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 155 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 283 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 286 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 284 disegni, varianti comprese. Su 163 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 121 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 287 disegni, varianti comprese. Su 165 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 122 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -107,7 +107,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
-**Accendi** si applica a 166 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+**Accendi** si applica a 169 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
 
 Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
 
@@ -342,6 +342,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1991 | [PowerBook 140](https://zurillion.github.io/RetroAssets/#PowerBook_140) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook140.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
 | Ottobre 1991 | [PowerBook 170](https://zurillion.github.io/RetroAssets/#PowerBook_170) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook170.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 7.0.1, trackball. |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
+| 1992 | [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170) · Edizione giapponese multicolore, con legende kana. [Fonte](https://www.rrauction.com/auctions/lot-detail/349790407146084-jlpga-powerbook-170-japanese-ladies-professional-golf-association-promo-model-limited-to-500/). |
 | Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |
 | Marzo 1992 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600_varianti) · Data della famiglia. Tastiera USA compatta, senza tastierino numerico. La [variante HD](https://www.scuzzscink.com/amiga/a_scuzz_mar14/a_scuzz_march13_04.jpg) mostra la sigla sulla targhetta. [Fonte](https://www.computinghistory.org.uk/det/11989/Commodore-Amiga-A600HD/) |
 | Marzo 1992 | [Apple Macintosh LC II](https://zurillion.github.io/RetroAssets/#Macintosh_LC_II) · [Presentato il 23 marzo](https://support.apple.com/en-us/112198). Un solo lettore a destra, con scanalatura orizzontale a sinistra. |
@@ -357,6 +358,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1992 | [PowerBook 180](https://zurillion.github.io/RetroAssets/#PowerBook_180) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook180.html) · LCD 9,8″ 16 grigi attivo, 640 × 400, System 7.1, trackball. |
 | Ottobre 1992 | [PowerBook Duo 210](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_210) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo210.html) · LCD 9,1″ 16 grigi passivo, 640 × 400, System 7.1, trackball. |
 | Ottobre 1992 | [PowerBook Duo 230](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_230) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo230.html) · LCD 9,1″ 16 grigi passivo, 640 × 400, System 7.1, trackball. |
+| Ottobre 1992 | [PowerBook Duo 230 con Duo Dock](https://zurillion.github.io/RetroAssets/#PowerBook_DuoDock_230) · Postazione ADB con Macintosh Color Display 14″. [Fonte](https://support.apple.com/en-la/112160). |
 | Febbraio 1993 | [Apple Macintosh Color Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Color_Classic) · [Presentato il 10 febbraio](https://support.apple.com/en-by/112200). Per entrambi i Color Classic la scala segue le dimensioni Apple. Il frontale riprende il [modello con adesivo QuickTime](https://www.mac-museum.com/var/media/091cf10/l/1993-macintosh-color-classic_03.jpg). Curvature, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh LC III](https://zurillion.github.io/RetroAssets/#Macintosh_LC_III) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112230). Frontale con scanalatura continua. Per LC, LC II e LC III la scocca segue le misure Apple. Tastiera Apple Keyboard II M0487 USA e frontale in scala. Tinte, feritoie, scritte e percorso del cavo ADB stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh Quadra 800](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_800) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112217). Torre compatta con il vano superiore chiuso e due pulsanti in basso a destra. |
@@ -395,6 +397,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Maggio 1994 | [PowerBook 520c](https://zurillion.github.io/RetroAssets/#PowerBook_520c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook520c.html) · LCD 9,5″ colore passivo, 640 × 480, System 7.1.1, trackpad. |
 | Maggio 1994 | [PowerBook 540](https://zurillion.github.io/RetroAssets/#PowerBook_540) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook540.html) · LCD 9,5″ 16 grigi attivo, 640 × 480, System 7.1.1, trackpad. |
 | Maggio 1994 | [PowerBook 540c](https://zurillion.github.io/RetroAssets/#PowerBook_540c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook540c.html) · LCD 9,5″ colore attivo, 640 × 480, System 7.1.1, trackpad. |
+| Maggio 1994 | [PowerBook Duo 280c con Duo Dock II](https://zurillion.github.io/RetroAssets/#PowerBook_DuoDockII_280c) · Postazione ADB con Macintosh 16″ Color Display. [Fonte](https://support.apple.com/en-me/112179). |
 | Luglio 1994 | [Macintosh Quadra 630](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_quadra/specs/mac_quadra_630.html) · Apple Macintosh Color Display 14″, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Luglio 1994 | [Macintosh Performa 630](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_630.html) · Apple Multiple Scan 15 Display, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Luglio 1994 | [PowerBook 150](https://zurillion.github.io/RetroAssets/#PowerBook_150) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook150.html) · LCD 9,5″ 4 grigi passivo, 640 × 480, System 7.1.1, trackball. |

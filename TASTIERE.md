@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 139 computer con tastiera separata e 144 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 141 computer con tastiera separata e 145 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -108,6 +108,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Apple Lisa 2/5](https://zurillion.github.io/RetroAssets/#Lisa_2_5/tastiera) | 958 | 950 | 100,8% |
 | [Apple Lisa 2/10](https://zurillion.github.io/RetroAssets/#Lisa_2_10/tastiera) | 958 | 950 | 100,8% |
 | [Macintosh XL](https://zurillion.github.io/RetroAssets/#Macintosh_XL/tastiera) | 958 | 950 | 100,8% |
+| [PowerBook Duo 230 con Duo Dock](https://zurillion.github.io/RetroAssets/#PowerBook_DuoDock_230/tastiera) | 950 | 625 | 152,0% |
+| [PowerBook Duo 280c con Duo Dock II](https://zurillion.github.io/RetroAssets/#PowerBook_DuoDockII_280c/tastiera) | 950 | 625 | 152,0% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |
@@ -203,6 +205,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [iBook G3 Dual USB 14,1″](https://zurillion.github.io/RetroAssets/#iBook_G3_14/tastiera) | 805 | 969 | 83,1% |
 | [iBook G4 12,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_12/tastiera) | 805 | 855 | 94,2% |
 | [iBook G4 14,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_14/tastiera) | 805 | 969 | 83,1% |
+| [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170/tastiera) | 785 | 871 | 90,1% |
 | [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |

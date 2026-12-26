@@ -97,6 +97,7 @@ function type(id) {
     if (id.endsWith('G4_Graphite')) return 'graphite';
     if (/G4_(Cube|Quicksilver)/.test(id)) return 'pro';
     if (/G4_Mirrored|_G5$/.test(id)) return 'snow';
+    if (id.startsWith('PowerBook_DuoDock')) return id.includes('II_') ? 'adb2' : 'adb';
     if (/^(Twentieth|Macintosh_Portable_|PowerBook_)/.test(id)) return;
     if (/_(128K|512Ke|Plus_Beige)$/.test(id)) return 'beige';
     if (id.endsWith('Plus_Platino')) return 'platinum';

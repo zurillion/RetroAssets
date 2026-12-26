@@ -21,11 +21,11 @@
   },
   "Color_14": {
     "name": "Apple Macintosh Color Display 14″",
-    "models": ["Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630", "Macintosh_Performa_400", "Macintosh_Performa_450", "Macintosh_Performa_460", "Macintosh_Performa_475", "Macintosh_Performa_600", "Power_Macintosh_6100"]
+    "models": ["PowerBook_DuoDock_230", "Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630", "Macintosh_Performa_400", "Macintosh_Performa_450", "Macintosh_Performa_460", "Macintosh_Performa_475", "Macintosh_Performa_600", "Power_Macintosh_6100"]
   },
   "Color_16": {
     "name": "Apple Macintosh 16″ Color Display",
-    "models": ["Macintosh_Quadra_800", "Macintosh_Quadra_900", "Macintosh_Quadra_950", "Macintosh_Quadra_650", "Macintosh_Centris_650"]
+    "models": ["PowerBook_DuoDockII_280c", "Macintosh_Quadra_800", "Macintosh_Quadra_900", "Macintosh_Quadra_950", "Macintosh_Quadra_650", "Macintosh_Centris_650"]
   },
   "AudioVision_14": {
     "name": "Apple AudioVision 14 Display",

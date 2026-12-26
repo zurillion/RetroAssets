@@ -1,8 +1,10 @@
 # Mouse e proporzioni
 
-Il mouse è presente su 153 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
+Il mouse è presente su 155 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
 
 Le misure sono larghezza × lunghezza del corpo in millimetri, escluso il cavo. Per i modelli Commodore e per i mouse ottici Apple le misure sono stime. Gli abbinamenti descrivono una configurazione tipica, con possibili variazioni per lotto, paese e periodo di vendita.
+
+Le postazioni Duo Dock e Duo Dock II usano rispettivamente Apple Desktop Bus Mouse e Mouse II. Il Duo da solo mantiene la trackball.
 
 | Esempio | Periferica e abbinamenti | Corpo | Riferimento |
 |---|---|---:|---|
