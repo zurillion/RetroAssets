@@ -30,9 +30,26 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
+
+**Accendi** si applica ai 48 disegni Macintosh, incluse le varianti. Sugli all-in-one la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+
+Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
+
+| Schermo | Risoluzione della scena | Resa |
+| --- | --- | --- |
+| Compatti da 9″, dal 128K al Classic II | 512 × 342 | Bianco e nero |
+| Portrait, Two-Page | 640 × 870, 1152 × 870 | Monocromatica con retini |
+| Color Classic e Color Classic II, RGB da 12″ | 512 × 384 | Colore |
+| LC serie 500, Macintosh TV, AppleColor 13″, Color Display e AudioVision 14″ | 640 × 480 | Colore |
+| Monitor da 16″ | 832 × 624 | Colore |
+| Serie 5000, Twentieth Anniversary e G3 All-in-One | 640 × 480, 800 × 600 o 832 × 624 a seconda del modello | Colore |
+
+Le spie sono rappresentate in attività. Il verde e l’ambra del disco dell’SE/30 sono stime cromatiche. Sulle unità senza una spia disegnata non sono stati aggiunti indicatori. Tastiera e connettori restano invariati.
+
 ### [Macintosh modulari con monitor](https://zurillion.github.io/RetroAssets/?monitor=1)
 
-**Mostra monitor** alterna la vista originale e quella frontale per 17 desktop e 5 torri. La galleria ricorda la scelta anche dopo la chiusura del browser. Un link con `?monitor=1` apre la vista con monitor senza cambiare la preferenza salvata. Gli SVG e PNG della vista completa seguono il selettore. I dettagli restano indipendenti.
+**Mostra monitor** alterna la vista originale e quella frontale per 17 desktop e 5 torri. La galleria ricorda la scelta anche dopo la chiusura del browser. Un link con `?monitor=1` apre la vista con monitor senza cambiare la preferenza salvata. Gli SVG e PNG della vista completa seguono il selettore. Mostra monitor lascia invariati i singoli dettagli.
 
 Gli abbinamenti sono scelte illustrative fra monitor Apple dell’epoca. Le configurazioni vendute potevano variare e alcune richiedevano una scheda video specifica. Le proporzioni e i dettagli, in particolare la base del Two-Page e le sagome del Portrait e del 12″ RGB, sono ricostruiti anche da fotografie. I cavi del monitor restano dietro il computer.
 

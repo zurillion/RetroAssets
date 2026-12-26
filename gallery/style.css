@@ -42,6 +42,8 @@ nav .gh { gap:8px }
 .collection-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:14px; flex-wrap:wrap }
 .collection-switches,#monitor-control { display:flex; flex-wrap:wrap; align-items:center; gap:0 20px }
 #monitor-control { margin-top:4px; column-gap:12px; font-size:13px }
+#monitor-label { max-width:100%; line-height:1.35 }
+#monitor-label:empty { display:none }
 #monitor-control .split-control { font-size:13px; min-height:32px }
 .split-control { display:inline-flex; align-items:center; gap:9px; min-height:36px; cursor:pointer; font-size:15px; font-weight:600 }
 .split-control input { appearance:none; cursor:pointer; margin:0; width:38px; height:22px; background:var(--muted); border-radius:14px }
@@ -51,6 +53,13 @@ nav .gh { gap:8px }
 @media (max-width:580px) {
   .collection-switches { column-gap:12px }
   .collection-switches .split-control { gap:6px; font-size:13px }
+}
+@media (max-width:460px) {
+  .collection-switches { display:grid; grid-template-columns:auto auto }
+  .collection-switches .split-control:last-child { grid-column:1 / -1 }
+}
+@media (max-height:480px) and (orientation:landscape) {
+  #monitor-label,#keyboard-label { display:none }
 }
 @media (forced-colors:active) { .split-control input { appearance:auto } .split-control input::before { display:none } }
 .intro { display:flex; flex-direction:column; padding:40px 0 24px; gap:27px }

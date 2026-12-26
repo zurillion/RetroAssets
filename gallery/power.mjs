@@ -1,0 +1,97 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { monitorViews } from './monitors.mjs';
+import { systems, profile } from './systems.mjs';
+import { desktop } from './desktop.mjs';
+
+const root = new URL('../',import.meta.url);
+const details = readdirSync(new URL('SVG/More/',root)).sort();
+
+// Area visibile nel sistema di coordinate locale del vetro, escluso l'overscan.
+const tubes = {
+  AppleColor_13:[253,192,476], RGB_12:[243,181.5,448], Color_14:[258,195.5,484],
+  Color_16:[323,247,610], Two_Page:[418,312.5,780], Portrait:[220,281,390],
+  AudioVision_14:[257,194.5,482]
+};
+function aperture(id) {
+  if (monitorViews[id]) return tubes[monitorViews[id].display];
+  if (id.includes('Color_Classic')) return [251.5,236,346];
+  if (id.includes('_Classic')) return [246.5,216,342];
+  if (id.includes('_SE')) return [250,221,350];
+  if (/128K|512Ke|Plus/.test(id)) return [250,219,358];
+  if (id.includes('Anniversary')) return [419,240,512];
+  if (id.includes('_G3')) return [408,373,586];
+  if (/Power_|Performa/.test(id)) return [383.5,318,540];
+  return [343,294,490];
+}
+
+function screen(p) {
+  const [x,y,width] = aperture(p.id);
+  const height = width*p.h/p.w;
+  const r = p.id.includes('Anniversary') ? 0 : 7;
+  return `<svg x="${x-width/2}" y="${y-height/2}" width="${width}" height="${height}" viewBox="0 0 ${p.w} ${p.h}" aria-label="${p.label}">
+<defs><clipPath id="os-bounds"><rect width="${p.w}" height="${p.h}" rx="${r}"/></clipPath>
+<radialGradient id="os-vignette" r=".7"><stop offset=".52" stop-opacity="0"/><stop offset="1" stop-opacity=".19"/></radialGradient></defs>
+<g clip-path="url(#os-bounds)">${desktop(p)}
+<rect width="${p.w}" height="${p.h}" fill="url(#os-vignette)"/></g></svg>`;
+}
+
+// Seleziona le lenti già presenti. Esclude fori di espulsione, prese e tasti.
+const lenses = ['#41493a','#50573b','#60694c','#41483a','#282d23','#35392c','#334032',
+  '#b5cb51','#515743','#272b23','#5d6052','#424d3c'];
+function illuminate(rect,id) {
+  const fill = rect.match(/ fill="([^"]+)"/)?.[1];
+  const slot = /^(Macintosh_(IIvi|IIvx|Quadra_650))$/.test(id)
+    ? 'x="569" y="271" width="6" height="12"' : 'x="31" y="119" width="5" height="5"';
+  const powerSlot = /IIvi|IIvx|Quadra_(650|610|660AV)/.test(id) && rect.includes(slot);
+  if (!powerSlot && !lenses.includes(fill) && !(fill==='#272b24' && id!=='Macintosh_TV')) return rect;
+  const amber = fill==='#272b23';
+  const glow = amber ? '#ffa822' : '#89ff35';
+  const core = amber ? '#ffe27c' : '#c1ff68';
+  const halo = (size,opacity) => rect.replace(/ stroke=.*/, ` stroke="${glow}" stroke-width="${size}" opacity="${opacity}"/>`);
+  return `<g class="spia-accesa">${halo(10,.12)}${halo(5,.25)}${rect.replace(/ fill=.*/, ` fill="${core}" stroke="${glow}" stroke-width="1"/>`)}</g>`;
+}
+
+function light(id,source) {
+  const p = profile(id);
+  const original = readFileSync(new URL(source,root),'utf8');
+  let visible = false;
+  const svg = original.replace(/<rect [^>]+\/>/g,rect=>illuminate(rect,id))
+    .replace(/<(?:path|rect) [^>]*fill="url\(#(?:monitor-)?(?:glass|phosphor|lcd)\)"[^>]*\/>/,glass=>{
+      visible = true;
+      return glass + screen(p);
+    });
+  if (svg===original) return null;
+  const key = 'Accesi/'+source.split('/').pop().slice(0,-4)+'_acceso';
+  const view = {path:'SVG/'+key+'.svg'};
+  if (visible) view.label = p.label;
+  if (!source.startsWith('SVG/More/')) {
+    view.png = 'PNG/'+key+'.png';
+    view.thumb = 'gallery/thumbs/'+key+'.webp';
+  }
+  const description = visible ? 'Schermo acceso con '+p.label+', '+p.document+'.' : 'Spia di funzionamento accesa.';
+  return {source,view,svg:svg.replace('</title>',' · Acceso</title>').replace(/<desc id="descrizione">.*?<\/desc>/,
+    '<desc id="descrizione">'+description+'</desc>')};
+}
+
+export function* poweredAssets() {
+  for (const id of Object.keys(systems)) {
+    const monitor = monitorViews[id];
+    const sources = ['SVG/'+id+'.svg'];
+    if (monitor) sources.push(monitor.path);
+    for (const file of details) {
+      if (file.startsWith(id+'_') && /_(unita|frontale|comandi|lettore|cdrom|zip)\.svg$/.test(file))
+        sources.push('SVG/More/'+file);
+    }
+    for (const source of sources) {
+      const result = light(id,source);
+      if (result) yield result;
+    }
+  }
+}
+
+export function powerIndex() {
+  return Object.fromEntries([...poweredAssets()].map(({source,view})=>[source,view]));
+}
+export function powerFiles(views) {
+  return Object.values(views).flatMap(v=>v.png?[v.path,v.png,v.thumb]:[v.path]);
+}

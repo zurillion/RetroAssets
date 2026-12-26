@@ -4,6 +4,8 @@ import { createHash } from 'node:crypto';
 import { runInNewContext } from 'node:vm';
 
 import { monitorViews as expectedViews, monitorPaths, compose } from './monitors.mjs';
+import { poweredAssets, powerFiles } from './power.mjs';
+import { systems, profile } from './systems.mjs';
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root));
 const errors = new Set();
@@ -52,9 +54,9 @@ const png = files('PNG', '.png');
 const thumbs = files('gallery/thumbs', '.webp');
 const assets = [...svg, ...parts, ...png];
 const paths = new Set(assets);
-const { inventory, previewIds, monitorViews, assetVersions, models, groups, partLabels, list } =
+const { inventory, previewIds, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
   runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
-    '({inventory, previewIds, monitorViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
+    '({inventory, previewIds, monitorViews, powerViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
   ].join('\n'));
 
 check(JSON.stringify(monitorViews) === JSON.stringify(expectedViews), 'Abbinamenti monitor da aggiornare');
@@ -64,10 +66,19 @@ for (const path of files('gallery/monitors','.svg')) version(path);
 for (const [id,view] of Object.entries(expectedViews)) {
   check(read(view.path).toString() === compose(id), 'Composizione da aggiornare · ' + id);
 }
+const powered = {};
+for (const {source,view,svg} of poweredAssets()) {
+  powered[source] = view;
+  check(read(view.path).toString() === svg,'Vista accesa da aggiornare · '+source);
+}
+check(JSON.stringify(powerViews) === JSON.stringify(powered),'Viste accese da aggiornare');
+const onPaths = powerFiles(powered);
+compare([...files('SVG/Accesi','.svg'),...files('PNG/Accesi','.png'),...files('gallery/thumbs/Accesi','.webp')].sort(),
+  onPaths.slice().sort(), 'Vista accesa');
 compare(inventory, assets, 'Percorso in inventory');
 compare(previewIds, thumbs.map(p => p.slice('gallery/thumbs/'.length,-5)), 'ID in previewIds');
-compare(Object.keys(assetVersions).sort(), [...assets,...monitorPaths,...thumbs].sort(), 'Percorso in assetVersions');
-for (const path of [...assets,...monitorPaths,...thumbs]) {
+compare(Object.keys(assetVersions).sort(), [...assets,...monitorPaths,...onPaths,...thumbs].sort(), 'Percorso in assetVersions');
+for (const path of [...assets,...monitorPaths,...onPaths,...thumbs]) {
   check(assetVersions[path] === version(path), 'Versione da aggiornare · ' + path);
 }
 const html = read('index.html').toString();
@@ -152,6 +163,14 @@ for (const [id,,,,,base] of models) {
   }
 }
 for (const id of Object.keys(groups)) check(models.some(row => row[0] === id), 'Gruppo senza scheda · ' + id);
+const macs = [...drawings].filter(id => id.includes('Macintosh'));
+compare(Object.keys(systems).sort(),macs.sort(),'Profilo Macintosh');
+for (const id of macs) {
+  const source = expectedViews[id]?.path || 'SVG/'+id+'.svg';
+  const p = profile(id);
+  check(powered[source]?.label === p.label && !!powered[source]?.png,'Schermo mancante · '+id);
+  if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
+}
 const modular = [...drawings].filter(id => /^Macintosh_(II|Quadra_|LC_(originale|II|475))/.test(id));
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Macintosh con monitor');
 for (const path of [...svg,...png,...thumbs]) {
@@ -164,4 +183,4 @@ for (const warning of warnings) console.warn('Avviso · ' + warning);
 for (const error of errors) console.error('Errore · ' + error);
 if (errors.size) process.exitCode = 1;
 else console.log('OK ·', list.length, 'schede,', svg.length, 'disegni,', parts.length,
-  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP,', monitorPaths.length/3, 'viste con monitor');
+  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP,', monitorPaths.length/3, 'viste con monitor,', macs.length, 'Macintosh accendibili');

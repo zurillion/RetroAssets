@@ -3,6 +3,7 @@ import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { monitorViews, monitorPaths, compose } from './monitors.mjs';
+import { powerIndex, powerFiles } from './power.mjs';
 const root = new URL('../', import.meta.url);
 const assets = [];
 const rebuild = process.argv.includes('--monitors');
@@ -18,6 +19,7 @@ if (rebuild || process.argv.includes('--thumbs')) {
   for (const {png,thumb} of Object.values(monitorViews))
     execFileSync('magick',[png,'-resize','960x780>','-quality','91','-strip',thumb],{cwd:root});
 }
+const powerViews = powerIndex();
 for (const dir of ['SVG', 'SVG/More', 'PNG']) {
   for (const f of (await readdir(new URL(dir + '/', root))).sort()) {
     if (!f.startsWith('.') && f.endsWith(dir === 'PNG' ? '.png' : '.svg')) assets.push(dir + '/' + f);
@@ -41,13 +43,14 @@ async function version(path) {
   return createHash('sha256').update(bytes).digest('hex').slice(0, 12);
 }
 const versions = {};
-for (const path of [...assets, ...monitorPaths, ...thumbs.map(id => 'gallery/thumbs/' + id + '.webp')]) {
+for (const path of [...assets, ...monitorPaths, ...powerFiles(powerViews), ...thumbs.map(id => 'gallery/thumbs/' + id + '.webp')]) {
   versions[path] = await version(path);
 }
 await writeFile(new URL('gallery/inventory.js', root),
   '// File generato con node gallery/update.mjs\nconst inventory = ' + JSON.stringify(assets,null,2) +
   ';\nconst previewIds = ' + JSON.stringify(thumbs,null,2) +
   ';\nconst monitorViews = ' + JSON.stringify(monitorViews,null,2) +
+  ';\nconst powerViews = ' + JSON.stringify(powerViews,null,2) +
   ';\nconst assetVersions = ' + JSON.stringify(versions,null,2) + ';\n');
 
 const index = new URL('index.html', root);

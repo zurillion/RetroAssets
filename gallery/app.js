@@ -133,12 +133,21 @@ function showDate(time,item) {
 
 const monitorSwitch = $('show-monitor');
 const viewerSwitch = $('viewer-monitor');
+const powerSwitch = $('power');
+const viewerPower = $('viewer-power');
+const activePower = path => powerSwitch.checked && powerViews[path];
 const activeMonitor = item => monitorSwitch.checked && monitorViews[item.id];
 
 function setPreview(item) {
   const img = item.tile.querySelector('img');
   const preview = item.cover || item;
-  const alt = activeMonitor(preview);
+  const monitor = activeMonitor(preview);
+  const alt = activePower(monitor?.path || item.views[0].path) || monitor;
+  const badge = item.tile.querySelector('.badge-preview');
+  if (badge) {
+    const comparison = item.views.find(v=>v.key===item.comparison);
+    badge.src = assetURL(activePower(comparison.path)?.path || comparison.path);
+  }
   const thumb = previewIds.includes(preview.id) && 'gallery/thumbs/'+preview.id+'.webp';
   const sources = (alt ? [alt.thumb,alt.path,alt.png] : [thumb,item.views[0].path,preview.png])
     .filter(Boolean).map(assetURL);
@@ -146,19 +155,25 @@ function setPreview(item) {
   img.src = sources.shift();
 }
 
-monitorSwitch.onchange = viewerSwitch.onchange = event => {
-  monitorSwitch.checked = viewerSwitch.checked = event.target.checked;
-  prefs.write('monitor',String(monitorSwitch.checked));
-  const url = new URL(location.href);
-  if (url.searchParams.has('monitor')) {
-    url.searchParams.delete('monitor');
-    history.replaceState(history.state,'',url);
-  }
-  for (const item of [...items,...(family?.variants || [])]) {
-    if (monitorViews[(item.cover || item).id]) setPreview(item);
-  }
-  if (viewer.open) show(current,detail);
-};
+function bindSwitch(key,main,local) {
+  const requested = new URLSearchParams(location.search).get(key);
+  main.checked = requested === null ? prefs.read(key) === 'true' : requested === '1';
+  main.onchange = local.onchange = event => {
+    main.checked = local.checked = event.target.checked;
+    prefs.write(key,String(main.checked));
+    const url = new URL(location.href);
+    if (url.searchParams.has(key)) {
+      url.searchParams.delete(key);
+      history.replaceState(history.state,'',url);
+    }
+    for (const item of [...items,...(family?.variants || [])]) {
+      const preview = item.cover || item;
+      if (monitorViews[preview.id] || (key==='power' && powerViews[preview.views[0].path]))
+        setPreview(item);
+    }
+    if (viewer.open) show(current,detail);
+  };
+}
 
 function makeTile(item, inFamily = false) {
   const tile = $('tile').content.firstElementChild.cloneNode(true);
@@ -196,7 +211,7 @@ function makeTile(item, inFamily = false) {
     if (comparison) {
       const badge = document.createElement('img');
       badge.className = 'badge-preview';
-      badge.src = assetURL(comparison.path);
+      badge.src = assetURL(activePower(comparison.path)?.path || comparison.path);
       badge.alt = '';
       tile.querySelector('.caption').before(badge);
     }
@@ -303,10 +318,17 @@ function show(item, part = item.views[0]) {
   current = item;
   detail = part;
   const monitor = !part.key && activeMonitor(item);
-  const svgPath = monitor?.path || part.path;
-  $('monitor-control').hidden = !!part.key || !monitorViews[item.id];
+  const source = monitor?.path || part.path;
+  const powered = activePower(source);
+  const svgPath = powered?.path || source;
+  const modular = !part.key && !!monitorViews[item.id];
+  viewerSwitch.parentElement.hidden = !modular;
+  $('monitor-control').hidden = !modular && !powerViews[source];
   viewerSwitch.checked = monitorSwitch.checked;
-  $('monitor-label').textContent = monitor?.name || '';
+  viewerPower.checked = powerSwitch.checked;
+  const hint = modular && !monitor && powerSwitch.checked && !powered
+    ? 'Attiva Mostra monitor per vedere la scrivania.' : '';
+  $('monitor-label').textContent = [monitor?.name,powered?.label,hint].filter(Boolean).join(' · ');
   updateCycle('',item);
   $('maker').textContent = item.brand;
   showDate($('released'),item);
@@ -320,7 +342,7 @@ function show(item, part = item.views[0]) {
   select.parentElement.hidden = item.views.length === 1;
   viewer.style.setProperty('--hue',item.hue);
   document.title = [titleOf(item),part.key && part.label,'RetroAssets'].filter(Boolean).join(' · ');
-  for (const [id,path] of [['svg-file',svgPath],['png-file',!part.key && (monitor?.png || item.png)]]) {
+  for (const [id,path] of [['svg-file',svgPath],['png-file',!part.key && (powered?.png || monitor?.png || item.png)]]) {
     const link = $(id);
     link.hidden = !path;
     if (path) {
@@ -335,7 +357,8 @@ function show(item, part = item.views[0]) {
   $('raw-link').href = 'https://github.com/'+repo+'/blob/main/'+svgPath.split('/').map(encodeURIComponent).join('/');
   if (!viewer.open) viewer.showModal();
   fit();
-  image.alt = titleOf(item) + (monitor ? ' con '+monitor.name : part.key ? ', ' + part.label : '');
+  image.alt = titleOf(item) + (monitor ? ' con '+monitor.name : part.key ? ', ' + part.label : '')
+    + (powered ? ', ' + (powered.label || 'spia accesa') : '');
   const panel = !part.key && separateFronts.has(item.group || item.id) && item.views.find(v => v.key === 'frontale');
   front.hidden = !panel;
   front.style.marginTop = (frontGap * 100) + '%';
@@ -555,8 +578,8 @@ theme(prefs.read('theme')==='night');
 layout(prefs.read('view')==='list');
 const savedSort = prefs.read('sort');
 if ([...sort.options].some(option=>option.value===savedSort)) sort.value = savedSort;
-const requestedMonitor = new URLSearchParams(location.search).get('monitor');
-monitorSwitch.checked = requestedMonitor === null ? prefs.read('monitor') === 'true' : requestedMonitor === '1';
+bindSwitch('monitor',monitorSwitch,viewerSwitch);
+bindSwitch('power',powerSwitch,viewerPower);
 split.checked = prefs.read('split') === 'true';
 render();
 openHash();

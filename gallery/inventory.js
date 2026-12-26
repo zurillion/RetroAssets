@@ -1335,6 +1335,624 @@ const monitorViews = {
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp"
   }
 };
+const powerViews = {
+  "SVG/Macintosh_128K.svg": {
+    "path": "SVG/Accesi/Macintosh_128K_acceso.svg",
+    "label": "System 1.0 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_128K_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_128K_acceso.webp"
+  },
+  "SVG/More/Macintosh_128K_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_128K_unita_acceso.svg",
+    "label": "System 1.0 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_Plus_Beige.svg": {
+    "path": "SVG/Accesi/Macintosh_Plus_Beige_acceso.svg",
+    "label": "System 3.0 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_Plus_Beige_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Plus_Beige_acceso.webp"
+  },
+  "SVG/More/Macintosh_Plus_Beige_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Plus_Beige_unita_acceso.svg",
+    "label": "System 3.0 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_512Ke.svg": {
+    "path": "SVG/Accesi/Macintosh_512Ke_acceso.svg",
+    "label": "System 3.2 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_512Ke_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_512Ke_acceso.webp"
+  },
+  "SVG/More/Macintosh_512Ke_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_512Ke_unita_acceso.svg",
+    "label": "System 3.2 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_Plus_Platino.svg": {
+    "path": "SVG/Accesi/Macintosh_Plus_Platino_acceso.svg",
+    "label": "System 4.0 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_Plus_Platino_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Plus_Platino_acceso.webp"
+  },
+  "SVG/More/Macintosh_Plus_Platino_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Plus_Platino_unita_acceso.svg",
+    "label": "System 4.0 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_SE_Dual.svg": {
+    "path": "SVG/Accesi/Macintosh_SE_Dual_acceso.svg",
+    "label": "System 4.0 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_SE_Dual_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_SE_Dual_acceso.webp"
+  },
+  "SVG/More/Macintosh_SE_Dual_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_SE_Dual_unita_acceso.svg",
+    "label": "System 4.0 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_SE_HD.svg": {
+    "path": "SVG/Accesi/Macintosh_SE_HD_acceso.svg",
+    "label": "System 4.0 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_SE_HD_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_SE_HD_acceso.webp"
+  },
+  "SVG/More/Macintosh_SE_HD_lettore.svg": {
+    "path": "SVG/Accesi/Macintosh_SE_HD_lettore_acceso.svg"
+  },
+  "SVG/More/Macintosh_SE_HD_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_SE_HD_unita_acceso.svg",
+    "label": "System 4.0 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_SE30.svg": {
+    "path": "SVG/Accesi/Macintosh_SE30_acceso.svg",
+    "label": "System 6.0.3 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_SE30_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_SE30_acceso.webp"
+  },
+  "SVG/More/Macintosh_SE30_lettore.svg": {
+    "path": "SVG/Accesi/Macintosh_SE30_lettore_acceso.svg"
+  },
+  "SVG/More/Macintosh_SE30_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_SE30_unita_acceso.svg",
+    "label": "System 6.0.3 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_SE_FDHD.svg": {
+    "path": "SVG/Accesi/Macintosh_SE_FDHD_acceso.svg",
+    "label": "System 6.0.3 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_SE_FDHD_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_SE_FDHD_acceso.webp"
+  },
+  "SVG/More/Macintosh_SE_FDHD_lettore.svg": {
+    "path": "SVG/Accesi/Macintosh_SE_FDHD_lettore_acceso.svg"
+  },
+  "SVG/More/Macintosh_SE_FDHD_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_SE_FDHD_unita_acceso.svg",
+    "label": "System 6.0.3 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_Classic.svg": {
+    "path": "SVG/Accesi/Macintosh_Classic_acceso.svg",
+    "label": "System 6.0.7 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_Classic_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Classic_acceso.webp"
+  },
+  "SVG/More/Macintosh_Classic_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Classic_unita_acceso.svg",
+    "label": "System 6.0.7 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_ClassicII.svg": {
+    "path": "SVG/Accesi/Macintosh_ClassicII_acceso.svg",
+    "label": "System 7.0.1 · 512 × 342 · B/N",
+    "png": "PNG/Accesi/Macintosh_ClassicII_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_ClassicII_acceso.webp"
+  },
+  "SVG/More/Macintosh_ClassicII_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_ClassicII_unita_acceso.svg",
+    "label": "System 7.0.1 · 512 × 342 · B/N"
+  },
+  "SVG/Macintosh_II.svg": {
+    "path": "SVG/Accesi/Macintosh_II_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_II_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_II_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_II_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_II_monitor_acceso.svg",
+    "label": "System 4.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_II_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_II_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_II_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_II_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_IIx.svg": {
+    "path": "SVG/Accesi/Macintosh_IIx_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_IIx_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIx_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_IIx_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_IIx_monitor_acceso.svg",
+    "label": "System 6.0.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_IIx_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIx_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_IIx_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_IIx_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_IIcx.svg": {
+    "path": "SVG/Accesi/Macintosh_IIcx_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_IIcx_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIcx_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_IIcx_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_IIcx_monitor_acceso.svg",
+    "label": "System 6.0.3 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_IIcx_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIcx_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_IIcx_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_IIcx_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_IIci.svg": {
+    "path": "SVG/Accesi/Macintosh_IIci_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_IIci_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIci_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_IIci_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_IIci_monitor_acceso.svg",
+    "label": "System 6.0.4 · 640 × 870 · B/N",
+    "png": "PNG/Accesi/Macintosh_IIci_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIci_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_IIci_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_IIci_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_IIfx.svg": {
+    "path": "SVG/Accesi/Macintosh_IIfx_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_IIfx_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIfx_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_IIfx_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_IIfx_monitor_acceso.svg",
+    "label": "System 6.0.5 · 1152 × 870 · B/N",
+    "png": "PNG/Accesi/Macintosh_IIfx_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIfx_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_IIfx_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_IIfx_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_IIsi.svg": {
+    "path": "SVG/Accesi/Macintosh_IIsi_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_IIsi_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIsi_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_IIsi_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_IIsi_monitor_acceso.svg",
+    "label": "System 6.0.7 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_IIsi_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIsi_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_IIsi_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_IIsi_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_LC_originale.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_originale_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_LC_originale_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_originale_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_LC_originale_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_originale_monitor_acceso.svg",
+    "label": "System 6.0.7 · 512 × 384 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_originale_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_originale_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_LC_originale_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_originale_frontale_acceso.svg"
+  },
+  "SVG/More/Macintosh_LC_originale_lettore.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_originale_lettore_acceso.svg"
+  },
+  "SVG/Macintosh_LC_II.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_II_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_LC_II_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_II_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_LC_II_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_II_monitor_acceso.svg",
+    "label": "System 7.0.1 · 512 × 384 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_II_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_II_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_LC_II_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_II_frontale_acceso.svg"
+  },
+  "SVG/More/Macintosh_LC_II_lettore.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_II_lettore_acceso.svg"
+  },
+  "SVG/Macintosh_Quadra_700.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_700_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Quadra_700_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_700_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_700_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_700_monitor_acceso.svg",
+    "label": "System 7.0.1 · 640 × 870 · B/N",
+    "png": "PNG/Accesi/Macintosh_Quadra_700_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_700_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Quadra_700_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_700_unita_acceso.svg"
+  },
+  "SVG/Macintosh_Quadra_900.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_900_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Quadra_900_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_900_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_900_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_900_monitor_acceso.svg",
+    "label": "System 7.0.1 · 832 × 624 · Colore",
+    "png": "PNG/Accesi/Macintosh_Quadra_900_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_900_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Quadra_900_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_900_unita_acceso.svg"
+  },
+  "SVG/Macintosh_Quadra_950.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_950_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Quadra_950_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_950_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_950_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_950_monitor_acceso.svg",
+    "label": "System 7.0.1 · 832 × 624 · Colore",
+    "png": "PNG/Accesi/Macintosh_Quadra_950_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_950_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Quadra_950_cdrom.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_950_cdrom_acceso.svg"
+  },
+  "SVG/More/Macintosh_Quadra_950_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_950_unita_acceso.svg"
+  },
+  "SVG/Macintosh_IIvi.svg": {
+    "path": "SVG/Accesi/Macintosh_IIvi_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_IIvi_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIvi_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_IIvi_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_IIvi_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_IIvi_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIvi_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_IIvi_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_IIvi_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_IIvx.svg": {
+    "path": "SVG/Accesi/Macintosh_IIvx_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_IIvx_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIvx_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_IIvx_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_IIvx_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_IIvx_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_IIvx_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_IIvx_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_IIvx_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_LC_III.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_III_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_LC_III_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_III_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_LC_III_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_III_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_III_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_III_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_LC_III_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_III_frontale_acceso.svg"
+  },
+  "SVG/More/Macintosh_LC_III_lettore.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_III_lettore_acceso.svg"
+  },
+  "SVG/Macintosh_Quadra_800.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_800_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Quadra_800_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_800_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_800_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_800_monitor_acceso.svg",
+    "label": "System 7.1 · 832 × 624 · Colore",
+    "png": "PNG/Accesi/Macintosh_Quadra_800_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_800_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Quadra_800_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_800_unita_acceso.svg"
+  },
+  "SVG/Macintosh_Color_Classic.svg": {
+    "path": "SVG/Accesi/Macintosh_Color_Classic_acceso.svg",
+    "label": "System 7.1 · 512 × 384 · Colore",
+    "png": "PNG/Accesi/Macintosh_Color_Classic_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Color_Classic_acceso.webp"
+  },
+  "SVG/More/Macintosh_Color_Classic_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_Color_Classic_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_Color_Classic_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Color_Classic_unita_acceso.svg",
+    "label": "System 7.1 · 512 × 384 · Colore"
+  },
+  "SVG/Macintosh_LC_520.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_520_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_520_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_520_acceso.webp"
+  },
+  "SVG/More/Macintosh_LC_520_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_520_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_LC_520_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_520_unita_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore"
+  },
+  "SVG/Macintosh_Quadra_840AV.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_840AV_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Quadra_840AV_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_840AV_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_840AV_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_Quadra_840AV_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_840AV_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Quadra_840AV_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_840AV_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_Quadra_840AV_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_840AV_unita_acceso.svg"
+  },
+  "SVG/Macintosh_Quadra_660AV.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_660AV_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Quadra_660AV_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_660AV_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_660AV_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_660AV_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_Quadra_660AV_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_660AV_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Quadra_660AV_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_660AV_frontale_acceso.svg"
+  },
+  "SVG/Monitor/Macintosh_LC_IIIPlus_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_LC_475_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_475_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_475_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_475_monitor_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_605_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_605_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_Quadra_605_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_605_monitor_acceso.webp"
+  },
+  "SVG/Macintosh_Quadra_610.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_610_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Quadra_610_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_610_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_610_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_610_monitor_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_Quadra_610_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_610_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Quadra_610_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_610_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_Quadra_650.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_650_acceso.svg",
+    "png": "PNG/Accesi/Macintosh_Quadra_650_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_650_acceso.webp"
+  },
+  "SVG/Monitor/Macintosh_Quadra_650_monitor.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_650_monitor_acceso.svg",
+    "label": "System 7.1 · 832 × 624 · Colore",
+    "png": "PNG/Accesi/Macintosh_Quadra_650_monitor_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_650_monitor_acceso.webp"
+  },
+  "SVG/More/Macintosh_Quadra_650_frontale.svg": {
+    "path": "SVG/Accesi/Macintosh_Quadra_650_frontale_acceso.svg"
+  },
+  "SVG/Macintosh_Color_ClassicII.svg": {
+    "path": "SVG/Accesi/Macintosh_Color_ClassicII_acceso.svg",
+    "label": "System 7.1 · 512 × 384 · Colore",
+    "png": "PNG/Accesi/Macintosh_Color_ClassicII_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Color_ClassicII_acceso.webp"
+  },
+  "SVG/More/Macintosh_Color_ClassicII_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_Color_ClassicII_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_Color_ClassicII_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Color_ClassicII_unita_acceso.svg",
+    "label": "System 7.1 · 512 × 384 · Colore"
+  },
+  "SVG/Macintosh_TV.svg": {
+    "path": "SVG/Accesi/Macintosh_TV_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_TV_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_TV_acceso.webp"
+  },
+  "SVG/More/Macintosh_TV_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_TV_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_TV_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_TV_unita_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore"
+  },
+  "SVG/Macintosh_LC_550.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_550_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_550_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_550_acceso.webp"
+  },
+  "SVG/More/Macintosh_LC_550_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_550_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_LC_550_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_550_unita_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore"
+  },
+  "SVG/Macintosh_LC_575.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_575_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_575_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_575_acceso.webp"
+  },
+  "SVG/More/Macintosh_LC_575_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_575_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_LC_575_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_575_unita_acceso.svg",
+    "label": "System 7.1 · 640 × 480 · Colore"
+  },
+  "SVG/Macintosh_LC_580.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_580_acceso.svg",
+    "label": "System 7.5 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Macintosh_LC_580_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_LC_580_acceso.webp"
+  },
+  "SVG/More/Macintosh_LC_580_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_580_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_LC_580_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_LC_580_unita_acceso.svg",
+    "label": "System 7.5 · 640 × 480 · Colore"
+  },
+  "SVG/Power_Macintosh_5200.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5200_acceso.svg",
+    "label": "System 7.5.1 · 640 × 480 · Colore",
+    "png": "PNG/Accesi/Power_Macintosh_5200_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5200_acceso.webp"
+  },
+  "SVG/More/Power_Macintosh_5200_comandi.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5200_comandi_acceso.svg"
+  },
+  "SVG/More/Power_Macintosh_5200_unita.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5200_unita_acceso.svg",
+    "label": "System 7.5.1 · 640 × 480 · Colore"
+  },
+  "SVG/Power_Macintosh_5300.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5300_acceso.svg",
+    "label": "System 7.5.1 · 800 × 600 · Colore",
+    "png": "PNG/Accesi/Power_Macintosh_5300_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5300_acceso.webp"
+  },
+  "SVG/More/Power_Macintosh_5300_comandi.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5300_comandi_acceso.svg"
+  },
+  "SVG/More/Power_Macintosh_5300_unita.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5300_unita_acceso.svg",
+    "label": "System 7.5.1 · 800 × 600 · Colore"
+  },
+  "SVG/Power_Macintosh_5400_120.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5400_120_acceso.svg",
+    "label": "System 7.5.3 · 800 × 600 · Colore",
+    "png": "PNG/Accesi/Power_Macintosh_5400_120_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5400_120_acceso.webp"
+  },
+  "SVG/More/Power_Macintosh_5400_120_comandi.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5400_120_comandi_acceso.svg"
+  },
+  "SVG/More/Power_Macintosh_5400_120_unita.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5400_120_unita_acceso.svg",
+    "label": "System 7.5.3 · 800 × 600 · Colore"
+  },
+  "SVG/Macintosh_Performa_5400_180.svg": {
+    "path": "SVG/Accesi/Macintosh_Performa_5400_180_acceso.svg",
+    "label": "System 7.5.3 · 800 × 600 · Colore",
+    "png": "PNG/Accesi/Macintosh_Performa_5400_180_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_5400_180_acceso.webp"
+  },
+  "SVG/More/Macintosh_Performa_5400_180_comandi.svg": {
+    "path": "SVG/Accesi/Macintosh_Performa_5400_180_comandi_acceso.svg"
+  },
+  "SVG/More/Macintosh_Performa_5400_180_unita.svg": {
+    "path": "SVG/Accesi/Macintosh_Performa_5400_180_unita_acceso.svg",
+    "label": "System 7.5.3 · 800 × 600 · Colore"
+  },
+  "SVG/Power_Macintosh_5400_180.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5400_180_acceso.svg",
+    "label": "System 7.5.3 · 832 × 624 · Colore",
+    "png": "PNG/Accesi/Power_Macintosh_5400_180_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5400_180_acceso.webp"
+  },
+  "SVG/More/Power_Macintosh_5400_180_comandi.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5400_180_comandi_acceso.svg"
+  },
+  "SVG/More/Power_Macintosh_5400_180_unita.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5400_180_unita_acceso.svg",
+    "label": "System 7.5.3 · 832 × 624 · Colore"
+  },
+  "SVG/Power_Macintosh_5500_225.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5500_225_acceso.svg",
+    "label": "System 7.5.5 · 832 × 624 · Colore",
+    "png": "PNG/Accesi/Power_Macintosh_5500_225_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5500_225_acceso.webp"
+  },
+  "SVG/More/Power_Macintosh_5500_225_comandi.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5500_225_comandi_acceso.svg"
+  },
+  "SVG/More/Power_Macintosh_5500_225_unita.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5500_225_unita_acceso.svg",
+    "label": "System 7.5.5 · 832 × 624 · Colore"
+  },
+  "SVG/Power_Macintosh_5500_275.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5500_275_acceso.svg",
+    "label": "System 7.5.5 · 800 × 600 · Colore",
+    "png": "PNG/Accesi/Power_Macintosh_5500_275_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5500_275_acceso.webp"
+  },
+  "SVG/More/Power_Macintosh_5500_275_comandi.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5500_275_comandi_acceso.svg"
+  },
+  "SVG/More/Power_Macintosh_5500_275_unita.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_5500_275_unita_acceso.svg",
+    "label": "System 7.5.5 · 800 × 600 · Colore"
+  },
+  "SVG/Twentieth_Anniversary_Macintosh.svg": {
+    "path": "SVG/Accesi/Twentieth_Anniversary_Macintosh_acceso.svg",
+    "label": "Mac OS 7.6.1 · 800 × 600 · Colore",
+    "png": "PNG/Accesi/Twentieth_Anniversary_Macintosh_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Twentieth_Anniversary_Macintosh_acceso.webp"
+  },
+  "SVG/More/Twentieth_Anniversary_Macintosh_comandi.svg": {
+    "path": "SVG/Accesi/Twentieth_Anniversary_Macintosh_comandi_acceso.svg"
+  },
+  "SVG/More/Twentieth_Anniversary_Macintosh_unita.svg": {
+    "path": "SVG/Accesi/Twentieth_Anniversary_Macintosh_unita_acceso.svg",
+    "label": "Mac OS 7.6.1 · 800 × 600 · Colore"
+  },
+  "SVG/Power_Macintosh_G3_AIO.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_G3_AIO_acceso.svg",
+    "label": "Mac OS 8.1 · 832 × 624 · Colore",
+    "png": "PNG/Accesi/Power_Macintosh_G3_AIO_acceso.png",
+    "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G3_AIO_acceso.webp"
+  },
+  "SVG/More/Power_Macintosh_G3_AIO_comandi.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_G3_AIO_comandi_acceso.svg"
+  },
+  "SVG/More/Power_Macintosh_G3_AIO_unita.svg": {
+    "path": "SVG/Accesi/Power_Macintosh_G3_AIO_unita_acceso.svg",
+    "label": "Mac OS 8.1 · 832 × 624 · Colore"
+  }
+};
 const assetVersions = {
   "SVG/Acorn_Electron.svg": "cc7ad0a1238d",
   "SVG/Amiga_1000.svg": "66cfaae1cff0",
@@ -2415,6 +3033,276 @@ const assetVersions = {
   "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg": "9dd8018c7e04",
   "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png": "deb3c3068d46",
   "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp": "04ee849304b9",
+  "SVG/Accesi/Macintosh_128K_acceso.svg": "0367f8101adf",
+  "PNG/Accesi/Macintosh_128K_acceso.png": "d0abe2a84b1c",
+  "gallery/thumbs/Accesi/Macintosh_128K_acceso.webp": "d586afd04ffd",
+  "SVG/Accesi/Macintosh_128K_unita_acceso.svg": "8f22f4d0a242",
+  "SVG/Accesi/Macintosh_Plus_Beige_acceso.svg": "8357d115f1b8",
+  "PNG/Accesi/Macintosh_Plus_Beige_acceso.png": "9c15790ee0dc",
+  "gallery/thumbs/Accesi/Macintosh_Plus_Beige_acceso.webp": "b2d023f93ee1",
+  "SVG/Accesi/Macintosh_Plus_Beige_unita_acceso.svg": "a113944e439f",
+  "SVG/Accesi/Macintosh_512Ke_acceso.svg": "e15c041ebc0c",
+  "PNG/Accesi/Macintosh_512Ke_acceso.png": "71d0b6ff0612",
+  "gallery/thumbs/Accesi/Macintosh_512Ke_acceso.webp": "a13d22e23480",
+  "SVG/Accesi/Macintosh_512Ke_unita_acceso.svg": "ca514c94d879",
+  "SVG/Accesi/Macintosh_Plus_Platino_acceso.svg": "b5a5fb40c7c3",
+  "PNG/Accesi/Macintosh_Plus_Platino_acceso.png": "e9a06fdbf954",
+  "gallery/thumbs/Accesi/Macintosh_Plus_Platino_acceso.webp": "1464ad2a2902",
+  "SVG/Accesi/Macintosh_Plus_Platino_unita_acceso.svg": "017589d5baff",
+  "SVG/Accesi/Macintosh_SE_Dual_acceso.svg": "d26a3867b690",
+  "PNG/Accesi/Macintosh_SE_Dual_acceso.png": "b9b4fbda2825",
+  "gallery/thumbs/Accesi/Macintosh_SE_Dual_acceso.webp": "2c344b06fe0c",
+  "SVG/Accesi/Macintosh_SE_Dual_unita_acceso.svg": "a8b3f2186f95",
+  "SVG/Accesi/Macintosh_SE_HD_acceso.svg": "9068e3b322b1",
+  "PNG/Accesi/Macintosh_SE_HD_acceso.png": "d162efb2ac9d",
+  "gallery/thumbs/Accesi/Macintosh_SE_HD_acceso.webp": "2ad0e47dd441",
+  "SVG/Accesi/Macintosh_SE_HD_lettore_acceso.svg": "6932fe13dbc4",
+  "SVG/Accesi/Macintosh_SE_HD_unita_acceso.svg": "bb5291635122",
+  "SVG/Accesi/Macintosh_SE30_acceso.svg": "6c3272110c7b",
+  "PNG/Accesi/Macintosh_SE30_acceso.png": "0384e978e1a9",
+  "gallery/thumbs/Accesi/Macintosh_SE30_acceso.webp": "8cf7ad0af573",
+  "SVG/Accesi/Macintosh_SE30_lettore_acceso.svg": "2f9083df3ddc",
+  "SVG/Accesi/Macintosh_SE30_unita_acceso.svg": "bb06b851ab68",
+  "SVG/Accesi/Macintosh_SE_FDHD_acceso.svg": "c52287502ccf",
+  "PNG/Accesi/Macintosh_SE_FDHD_acceso.png": "768a5b77f91e",
+  "gallery/thumbs/Accesi/Macintosh_SE_FDHD_acceso.webp": "414ce1ac7712",
+  "SVG/Accesi/Macintosh_SE_FDHD_lettore_acceso.svg": "6b7af9289cc5",
+  "SVG/Accesi/Macintosh_SE_FDHD_unita_acceso.svg": "c0261d3c532f",
+  "SVG/Accesi/Macintosh_Classic_acceso.svg": "6c86d3b8adee",
+  "PNG/Accesi/Macintosh_Classic_acceso.png": "50672e539e35",
+  "gallery/thumbs/Accesi/Macintosh_Classic_acceso.webp": "a83819d9d558",
+  "SVG/Accesi/Macintosh_Classic_unita_acceso.svg": "e79446003790",
+  "SVG/Accesi/Macintosh_ClassicII_acceso.svg": "660c5257248e",
+  "PNG/Accesi/Macintosh_ClassicII_acceso.png": "b41fca4af3e5",
+  "gallery/thumbs/Accesi/Macintosh_ClassicII_acceso.webp": "6ef6098a1572",
+  "SVG/Accesi/Macintosh_ClassicII_unita_acceso.svg": "090fc91d9fb0",
+  "SVG/Accesi/Macintosh_II_acceso.svg": "65dc838401d3",
+  "PNG/Accesi/Macintosh_II_acceso.png": "94004eeca390",
+  "gallery/thumbs/Accesi/Macintosh_II_acceso.webp": "5112e70661aa",
+  "SVG/Accesi/Macintosh_II_monitor_acceso.svg": "4b1e49e371b0",
+  "PNG/Accesi/Macintosh_II_monitor_acceso.png": "b3076c3ea7f8",
+  "gallery/thumbs/Accesi/Macintosh_II_monitor_acceso.webp": "e7538e1a9ad0",
+  "SVG/Accesi/Macintosh_II_frontale_acceso.svg": "5afd6aed1f58",
+  "SVG/Accesi/Macintosh_IIx_acceso.svg": "bd451ebb9bf5",
+  "PNG/Accesi/Macintosh_IIx_acceso.png": "770c3bb61a1c",
+  "gallery/thumbs/Accesi/Macintosh_IIx_acceso.webp": "c132d0950304",
+  "SVG/Accesi/Macintosh_IIx_monitor_acceso.svg": "4cab2f697a18",
+  "PNG/Accesi/Macintosh_IIx_monitor_acceso.png": "2c22eeef628e",
+  "gallery/thumbs/Accesi/Macintosh_IIx_monitor_acceso.webp": "1028a9e8abb1",
+  "SVG/Accesi/Macintosh_IIx_frontale_acceso.svg": "22ceeb1d293e",
+  "SVG/Accesi/Macintosh_IIcx_acceso.svg": "0e8075e42574",
+  "PNG/Accesi/Macintosh_IIcx_acceso.png": "b1c4195e060f",
+  "gallery/thumbs/Accesi/Macintosh_IIcx_acceso.webp": "43bdae7baaa4",
+  "SVG/Accesi/Macintosh_IIcx_monitor_acceso.svg": "4defdcc379a0",
+  "PNG/Accesi/Macintosh_IIcx_monitor_acceso.png": "7e8a87c07120",
+  "gallery/thumbs/Accesi/Macintosh_IIcx_monitor_acceso.webp": "befe8fa0837b",
+  "SVG/Accesi/Macintosh_IIcx_frontale_acceso.svg": "d549d6d2c73e",
+  "SVG/Accesi/Macintosh_IIci_acceso.svg": "645a710f609f",
+  "PNG/Accesi/Macintosh_IIci_acceso.png": "353a998c6718",
+  "gallery/thumbs/Accesi/Macintosh_IIci_acceso.webp": "0b265d74de90",
+  "SVG/Accesi/Macintosh_IIci_monitor_acceso.svg": "6eee8afabde7",
+  "PNG/Accesi/Macintosh_IIci_monitor_acceso.png": "e3195771be52",
+  "gallery/thumbs/Accesi/Macintosh_IIci_monitor_acceso.webp": "7075a2f75b0a",
+  "SVG/Accesi/Macintosh_IIci_frontale_acceso.svg": "e2ca88b787ff",
+  "SVG/Accesi/Macintosh_IIfx_acceso.svg": "5f2f9e963ddd",
+  "PNG/Accesi/Macintosh_IIfx_acceso.png": "0c531f24d444",
+  "gallery/thumbs/Accesi/Macintosh_IIfx_acceso.webp": "d337d0bbc8a9",
+  "SVG/Accesi/Macintosh_IIfx_monitor_acceso.svg": "f44b47f88760",
+  "PNG/Accesi/Macintosh_IIfx_monitor_acceso.png": "f68ccc7b3a90",
+  "gallery/thumbs/Accesi/Macintosh_IIfx_monitor_acceso.webp": "398cf57db3ec",
+  "SVG/Accesi/Macintosh_IIfx_frontale_acceso.svg": "b36c2f10ab03",
+  "SVG/Accesi/Macintosh_IIsi_acceso.svg": "ad7cdfab9526",
+  "PNG/Accesi/Macintosh_IIsi_acceso.png": "a07f3c5bb98b",
+  "gallery/thumbs/Accesi/Macintosh_IIsi_acceso.webp": "28bb4b8ac217",
+  "SVG/Accesi/Macintosh_IIsi_monitor_acceso.svg": "741ad014229d",
+  "PNG/Accesi/Macintosh_IIsi_monitor_acceso.png": "de75eb06dbfe",
+  "gallery/thumbs/Accesi/Macintosh_IIsi_monitor_acceso.webp": "0cacaa9574ec",
+  "SVG/Accesi/Macintosh_IIsi_frontale_acceso.svg": "bae318ed6062",
+  "SVG/Accesi/Macintosh_LC_originale_acceso.svg": "b01d2570cde5",
+  "PNG/Accesi/Macintosh_LC_originale_acceso.png": "6ef246cf6ef0",
+  "gallery/thumbs/Accesi/Macintosh_LC_originale_acceso.webp": "1e8bfb3a04be",
+  "SVG/Accesi/Macintosh_LC_originale_monitor_acceso.svg": "87c80fff0839",
+  "PNG/Accesi/Macintosh_LC_originale_monitor_acceso.png": "cb71c7b9a72d",
+  "gallery/thumbs/Accesi/Macintosh_LC_originale_monitor_acceso.webp": "034e40334977",
+  "SVG/Accesi/Macintosh_LC_originale_frontale_acceso.svg": "1daa33dc1a75",
+  "SVG/Accesi/Macintosh_LC_originale_lettore_acceso.svg": "2e8b6c7d102b",
+  "SVG/Accesi/Macintosh_LC_II_acceso.svg": "699c9f22510e",
+  "PNG/Accesi/Macintosh_LC_II_acceso.png": "b4139fc32dd7",
+  "gallery/thumbs/Accesi/Macintosh_LC_II_acceso.webp": "6e1ec9e82c07",
+  "SVG/Accesi/Macintosh_LC_II_monitor_acceso.svg": "bec05786deca",
+  "PNG/Accesi/Macintosh_LC_II_monitor_acceso.png": "83e42fbcd818",
+  "gallery/thumbs/Accesi/Macintosh_LC_II_monitor_acceso.webp": "25518635de3c",
+  "SVG/Accesi/Macintosh_LC_II_frontale_acceso.svg": "eeb9f29b2729",
+  "SVG/Accesi/Macintosh_LC_II_lettore_acceso.svg": "6fcf78e8c579",
+  "SVG/Accesi/Macintosh_Quadra_700_acceso.svg": "d7047eab25b9",
+  "PNG/Accesi/Macintosh_Quadra_700_acceso.png": "5123c9dd0efc",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_700_acceso.webp": "c5f84e2ad207",
+  "SVG/Accesi/Macintosh_Quadra_700_monitor_acceso.svg": "65b8af47bb1e",
+  "PNG/Accesi/Macintosh_Quadra_700_monitor_acceso.png": "bda339d62ee3",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_700_monitor_acceso.webp": "1bb010d290f4",
+  "SVG/Accesi/Macintosh_Quadra_700_unita_acceso.svg": "147e6b066e9b",
+  "SVG/Accesi/Macintosh_Quadra_900_acceso.svg": "f0b56adba2e7",
+  "PNG/Accesi/Macintosh_Quadra_900_acceso.png": "604f371a9248",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_900_acceso.webp": "25a20b079491",
+  "SVG/Accesi/Macintosh_Quadra_900_monitor_acceso.svg": "0264ad8f413f",
+  "PNG/Accesi/Macintosh_Quadra_900_monitor_acceso.png": "68922be1864d",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_900_monitor_acceso.webp": "ce3925615bb8",
+  "SVG/Accesi/Macintosh_Quadra_900_unita_acceso.svg": "6ea49b24eac7",
+  "SVG/Accesi/Macintosh_Quadra_950_acceso.svg": "9b1506a21565",
+  "PNG/Accesi/Macintosh_Quadra_950_acceso.png": "caa5ad204b0f",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_950_acceso.webp": "9ce7da3cd3c7",
+  "SVG/Accesi/Macintosh_Quadra_950_monitor_acceso.svg": "d8373c93b757",
+  "PNG/Accesi/Macintosh_Quadra_950_monitor_acceso.png": "9a36278c5752",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_950_monitor_acceso.webp": "dd9d0d36ca43",
+  "SVG/Accesi/Macintosh_Quadra_950_cdrom_acceso.svg": "26ae73a49be4",
+  "SVG/Accesi/Macintosh_Quadra_950_unita_acceso.svg": "547bb1181eba",
+  "SVG/Accesi/Macintosh_IIvi_acceso.svg": "b5758a209eab",
+  "PNG/Accesi/Macintosh_IIvi_acceso.png": "ebb0db573e64",
+  "gallery/thumbs/Accesi/Macintosh_IIvi_acceso.webp": "3dc33eb0fd14",
+  "SVG/Accesi/Macintosh_IIvi_monitor_acceso.svg": "01b6f9fb3521",
+  "PNG/Accesi/Macintosh_IIvi_monitor_acceso.png": "ee1b4615d0b7",
+  "gallery/thumbs/Accesi/Macintosh_IIvi_monitor_acceso.webp": "a37d8bcbcab2",
+  "SVG/Accesi/Macintosh_IIvi_frontale_acceso.svg": "4296bff150cb",
+  "SVG/Accesi/Macintosh_IIvx_acceso.svg": "758912308609",
+  "PNG/Accesi/Macintosh_IIvx_acceso.png": "53ff5f974648",
+  "gallery/thumbs/Accesi/Macintosh_IIvx_acceso.webp": "2fa1aaa1e0bd",
+  "SVG/Accesi/Macintosh_IIvx_monitor_acceso.svg": "1bbd56223f1a",
+  "PNG/Accesi/Macintosh_IIvx_monitor_acceso.png": "e70168e8989a",
+  "gallery/thumbs/Accesi/Macintosh_IIvx_monitor_acceso.webp": "77fe6c2623b0",
+  "SVG/Accesi/Macintosh_IIvx_frontale_acceso.svg": "502545ba313c",
+  "SVG/Accesi/Macintosh_LC_III_acceso.svg": "fce0435aecd9",
+  "PNG/Accesi/Macintosh_LC_III_acceso.png": "27daabb6673c",
+  "gallery/thumbs/Accesi/Macintosh_LC_III_acceso.webp": "de3a4ea7ded5",
+  "SVG/Accesi/Macintosh_LC_III_monitor_acceso.svg": "25aff724ff5b",
+  "PNG/Accesi/Macintosh_LC_III_monitor_acceso.png": "4d92ada0426f",
+  "gallery/thumbs/Accesi/Macintosh_LC_III_monitor_acceso.webp": "aacf24ae03a4",
+  "SVG/Accesi/Macintosh_LC_III_frontale_acceso.svg": "f21968ddde46",
+  "SVG/Accesi/Macintosh_LC_III_lettore_acceso.svg": "c6d8455070c2",
+  "SVG/Accesi/Macintosh_Quadra_800_acceso.svg": "065e4b752738",
+  "PNG/Accesi/Macintosh_Quadra_800_acceso.png": "8607ee934a84",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_800_acceso.webp": "2c74991a0bc8",
+  "SVG/Accesi/Macintosh_Quadra_800_monitor_acceso.svg": "5f658c90b668",
+  "PNG/Accesi/Macintosh_Quadra_800_monitor_acceso.png": "96a5ac7bacea",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_800_monitor_acceso.webp": "824512596562",
+  "SVG/Accesi/Macintosh_Quadra_800_unita_acceso.svg": "c70d4a8109a4",
+  "SVG/Accesi/Macintosh_Color_Classic_acceso.svg": "9d572c9d017b",
+  "PNG/Accesi/Macintosh_Color_Classic_acceso.png": "6c90839873c9",
+  "gallery/thumbs/Accesi/Macintosh_Color_Classic_acceso.webp": "6a278717a75b",
+  "SVG/Accesi/Macintosh_Color_Classic_comandi_acceso.svg": "50d7e8b6a9ba",
+  "SVG/Accesi/Macintosh_Color_Classic_unita_acceso.svg": "a77ed52ea27b",
+  "SVG/Accesi/Macintosh_LC_520_acceso.svg": "aa3a159ff82e",
+  "PNG/Accesi/Macintosh_LC_520_acceso.png": "eac2a1553542",
+  "gallery/thumbs/Accesi/Macintosh_LC_520_acceso.webp": "320b70f0be2e",
+  "SVG/Accesi/Macintosh_LC_520_comandi_acceso.svg": "abc56231b3af",
+  "SVG/Accesi/Macintosh_LC_520_unita_acceso.svg": "a76a4e236881",
+  "SVG/Accesi/Macintosh_Quadra_840AV_acceso.svg": "392e38ff1411",
+  "PNG/Accesi/Macintosh_Quadra_840AV_acceso.png": "f1f4bf077fa2",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_840AV_acceso.webp": "83cd42f2c0c2",
+  "SVG/Accesi/Macintosh_Quadra_840AV_monitor_acceso.svg": "dedac0ce0e5c",
+  "PNG/Accesi/Macintosh_Quadra_840AV_monitor_acceso.png": "5ad9a96abd03",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_840AV_monitor_acceso.webp": "87fe80f6528f",
+  "SVG/Accesi/Macintosh_Quadra_840AV_comandi_acceso.svg": "39645b03ca98",
+  "SVG/Accesi/Macintosh_Quadra_840AV_unita_acceso.svg": "8647314daeaa",
+  "SVG/Accesi/Macintosh_Quadra_660AV_acceso.svg": "885217b491e0",
+  "PNG/Accesi/Macintosh_Quadra_660AV_acceso.png": "b7b69f6ef052",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_660AV_acceso.webp": "d6a32918fc97",
+  "SVG/Accesi/Macintosh_Quadra_660AV_monitor_acceso.svg": "6460f55e9529",
+  "PNG/Accesi/Macintosh_Quadra_660AV_monitor_acceso.png": "88b099e6ffdb",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_660AV_monitor_acceso.webp": "ca524bc19db2",
+  "SVG/Accesi/Macintosh_Quadra_660AV_frontale_acceso.svg": "a985318c66b0",
+  "SVG/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.svg": "b8c8c398d967",
+  "PNG/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.png": "baf9773711f9",
+  "gallery/thumbs/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.webp": "e22c9f4854b0",
+  "SVG/Accesi/Macintosh_LC_475_monitor_acceso.svg": "77362713c0b6",
+  "PNG/Accesi/Macintosh_LC_475_monitor_acceso.png": "f34b408538b3",
+  "gallery/thumbs/Accesi/Macintosh_LC_475_monitor_acceso.webp": "f8d902044877",
+  "SVG/Accesi/Macintosh_Quadra_605_monitor_acceso.svg": "10c7df82c13f",
+  "PNG/Accesi/Macintosh_Quadra_605_monitor_acceso.png": "bb3b776d1121",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_605_monitor_acceso.webp": "a7f4b7db2abc",
+  "SVG/Accesi/Macintosh_Quadra_610_acceso.svg": "2976f6f6fa73",
+  "PNG/Accesi/Macintosh_Quadra_610_acceso.png": "d2d1422acb85",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_610_acceso.webp": "a92519490833",
+  "SVG/Accesi/Macintosh_Quadra_610_monitor_acceso.svg": "437063e5e0e6",
+  "PNG/Accesi/Macintosh_Quadra_610_monitor_acceso.png": "078c0aab6d39",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_610_monitor_acceso.webp": "2770c77586af",
+  "SVG/Accesi/Macintosh_Quadra_610_frontale_acceso.svg": "88967b29f65d",
+  "SVG/Accesi/Macintosh_Quadra_650_acceso.svg": "d20fcd133d9c",
+  "PNG/Accesi/Macintosh_Quadra_650_acceso.png": "6b37b86627b9",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_650_acceso.webp": "7e840fcb7963",
+  "SVG/Accesi/Macintosh_Quadra_650_monitor_acceso.svg": "15e715b8b6d8",
+  "PNG/Accesi/Macintosh_Quadra_650_monitor_acceso.png": "18c0785c13dd",
+  "gallery/thumbs/Accesi/Macintosh_Quadra_650_monitor_acceso.webp": "fbc3d252d628",
+  "SVG/Accesi/Macintosh_Quadra_650_frontale_acceso.svg": "71ba9f2bf9d1",
+  "SVG/Accesi/Macintosh_Color_ClassicII_acceso.svg": "95ad1cc367f1",
+  "PNG/Accesi/Macintosh_Color_ClassicII_acceso.png": "f2c5569137f0",
+  "gallery/thumbs/Accesi/Macintosh_Color_ClassicII_acceso.webp": "5f197f13d400",
+  "SVG/Accesi/Macintosh_Color_ClassicII_comandi_acceso.svg": "6239b35fb57f",
+  "SVG/Accesi/Macintosh_Color_ClassicII_unita_acceso.svg": "2aa0ebf99840",
+  "SVG/Accesi/Macintosh_TV_acceso.svg": "7f9ec818e168",
+  "PNG/Accesi/Macintosh_TV_acceso.png": "fa7db09d0c20",
+  "gallery/thumbs/Accesi/Macintosh_TV_acceso.webp": "8d68db78dc79",
+  "SVG/Accesi/Macintosh_TV_comandi_acceso.svg": "39745184553e",
+  "SVG/Accesi/Macintosh_TV_unita_acceso.svg": "c5a240a66a90",
+  "SVG/Accesi/Macintosh_LC_550_acceso.svg": "166a22564063",
+  "PNG/Accesi/Macintosh_LC_550_acceso.png": "2bfb766956ec",
+  "gallery/thumbs/Accesi/Macintosh_LC_550_acceso.webp": "12dadf7b626a",
+  "SVG/Accesi/Macintosh_LC_550_comandi_acceso.svg": "d7458389e4a4",
+  "SVG/Accesi/Macintosh_LC_550_unita_acceso.svg": "ee67dc9dc014",
+  "SVG/Accesi/Macintosh_LC_575_acceso.svg": "d5c076e304da",
+  "PNG/Accesi/Macintosh_LC_575_acceso.png": "5df971df735a",
+  "gallery/thumbs/Accesi/Macintosh_LC_575_acceso.webp": "d613d48cf28b",
+  "SVG/Accesi/Macintosh_LC_575_comandi_acceso.svg": "f593518afa40",
+  "SVG/Accesi/Macintosh_LC_575_unita_acceso.svg": "cb76486fb73b",
+  "SVG/Accesi/Macintosh_LC_580_acceso.svg": "aa42b7f7c001",
+  "PNG/Accesi/Macintosh_LC_580_acceso.png": "6edbf57b5819",
+  "gallery/thumbs/Accesi/Macintosh_LC_580_acceso.webp": "8cf0ccd79346",
+  "SVG/Accesi/Macintosh_LC_580_comandi_acceso.svg": "d5ffbdf8c3ba",
+  "SVG/Accesi/Macintosh_LC_580_unita_acceso.svg": "3f0c24c582b3",
+  "SVG/Accesi/Power_Macintosh_5200_acceso.svg": "3a7d0975d50a",
+  "PNG/Accesi/Power_Macintosh_5200_acceso.png": "ff4b0369a2ba",
+  "gallery/thumbs/Accesi/Power_Macintosh_5200_acceso.webp": "dddcaddc442d",
+  "SVG/Accesi/Power_Macintosh_5200_comandi_acceso.svg": "0a70b1a96b4d",
+  "SVG/Accesi/Power_Macintosh_5200_unita_acceso.svg": "c0a95d850dd5",
+  "SVG/Accesi/Power_Macintosh_5300_acceso.svg": "8156d78a8443",
+  "PNG/Accesi/Power_Macintosh_5300_acceso.png": "fb34cb184aa4",
+  "gallery/thumbs/Accesi/Power_Macintosh_5300_acceso.webp": "0e8b9ec23cba",
+  "SVG/Accesi/Power_Macintosh_5300_comandi_acceso.svg": "12966942d50f",
+  "SVG/Accesi/Power_Macintosh_5300_unita_acceso.svg": "85cec6e849ea",
+  "SVG/Accesi/Power_Macintosh_5400_120_acceso.svg": "ee0d2296d0b8",
+  "PNG/Accesi/Power_Macintosh_5400_120_acceso.png": "bd43e8ef4d2e",
+  "gallery/thumbs/Accesi/Power_Macintosh_5400_120_acceso.webp": "4f370db7c5ac",
+  "SVG/Accesi/Power_Macintosh_5400_120_comandi_acceso.svg": "d8a8680b7a8e",
+  "SVG/Accesi/Power_Macintosh_5400_120_unita_acceso.svg": "612d2ee43f94",
+  "SVG/Accesi/Macintosh_Performa_5400_180_acceso.svg": "6d197f41461b",
+  "PNG/Accesi/Macintosh_Performa_5400_180_acceso.png": "e87b8e5718fc",
+  "gallery/thumbs/Accesi/Macintosh_Performa_5400_180_acceso.webp": "522cf01679e7",
+  "SVG/Accesi/Macintosh_Performa_5400_180_comandi_acceso.svg": "a679e1827b5a",
+  "SVG/Accesi/Macintosh_Performa_5400_180_unita_acceso.svg": "6b8a75b59452",
+  "SVG/Accesi/Power_Macintosh_5400_180_acceso.svg": "57dee0db10cd",
+  "PNG/Accesi/Power_Macintosh_5400_180_acceso.png": "2cd30aceafe1",
+  "gallery/thumbs/Accesi/Power_Macintosh_5400_180_acceso.webp": "e91815d0888d",
+  "SVG/Accesi/Power_Macintosh_5400_180_comandi_acceso.svg": "a220a35e46a2",
+  "SVG/Accesi/Power_Macintosh_5400_180_unita_acceso.svg": "8814b42bcf7b",
+  "SVG/Accesi/Power_Macintosh_5500_225_acceso.svg": "f10760dfdf5c",
+  "PNG/Accesi/Power_Macintosh_5500_225_acceso.png": "9e210314ec46",
+  "gallery/thumbs/Accesi/Power_Macintosh_5500_225_acceso.webp": "86c824d82348",
+  "SVG/Accesi/Power_Macintosh_5500_225_comandi_acceso.svg": "05a3d6db6a09",
+  "SVG/Accesi/Power_Macintosh_5500_225_unita_acceso.svg": "0df91924d4cc",
+  "SVG/Accesi/Power_Macintosh_5500_275_acceso.svg": "b0a8cb3b96f6",
+  "PNG/Accesi/Power_Macintosh_5500_275_acceso.png": "3399166d64b8",
+  "gallery/thumbs/Accesi/Power_Macintosh_5500_275_acceso.webp": "cdc54cda8717",
+  "SVG/Accesi/Power_Macintosh_5500_275_comandi_acceso.svg": "79fb2235cdd6",
+  "SVG/Accesi/Power_Macintosh_5500_275_unita_acceso.svg": "e02ca4d7ab21",
+  "SVG/Accesi/Twentieth_Anniversary_Macintosh_acceso.svg": "807fa51c436c",
+  "PNG/Accesi/Twentieth_Anniversary_Macintosh_acceso.png": "4f19aa907070",
+  "gallery/thumbs/Accesi/Twentieth_Anniversary_Macintosh_acceso.webp": "89989b97d480",
+  "SVG/Accesi/Twentieth_Anniversary_Macintosh_comandi_acceso.svg": "070671f3b7ce",
+  "SVG/Accesi/Twentieth_Anniversary_Macintosh_unita_acceso.svg": "1c7cb12fb5fc",
+  "SVG/Accesi/Power_Macintosh_G3_AIO_acceso.svg": "93fe3cf9d7d1",
+  "PNG/Accesi/Power_Macintosh_G3_AIO_acceso.png": "649b086c2468",
+  "gallery/thumbs/Accesi/Power_Macintosh_G3_AIO_acceso.webp": "25fdfad8c0bd",
+  "SVG/Accesi/Power_Macintosh_G3_AIO_comandi_acceso.svg": "0a76f6ff08e2",
+  "SVG/Accesi/Power_Macintosh_G3_AIO_unita_acceso.svg": "60d549a0afda",
   "gallery/thumbs/Acorn_Electron.webp": "078c72ced7dd",
   "gallery/thumbs/Amiga_1000.webp": "a28227d33900",
   "gallery/thumbs/Amiga_1200.webp": "e8d1009ac22d",
