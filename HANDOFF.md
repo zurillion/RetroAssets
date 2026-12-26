@@ -8,9 +8,9 @@
 
 ### Stato alla chiusura della chat
 
-- **Ultimo aggiornamento del catalogo** · [Quadra 950](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_950), [800](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_800) e [840AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_840AV). Come per 700 e 900, la torre è frontale e la tastiera Apple Extended Keyboard II M3501 USA è vista dall’alto. Il dettaglio `unita` isola la torre. Il 950 ha il CD-ROM sotto il floppy, l’840AV sopra. L’800 ha il vano superiore chiuso.
-- **Controllo eseguito** · 104 schede raggruppate, 159 disegni completi, 653 dettagli, 159 PNG e 159 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
-- **Prossima attività** · Continuare con i Macintosh modulari. Per la serie Quadra resta da affrontare il 660AV, poi i desktop 605, 610 e 650.
+- **Ultimo aggiornamento del catalogo** · Quadra desktop 660AV, 605, 610 e 650. Tastiera Apple Extended Keyboard II M3501 USA e frontale in scala sotto la vista dall’alto. Il 605 ha solo il floppy. Il 610 e il 660AV hanno il CD-ROM al centro, il 650 sotto il floppy. La targhetta e il frontale del 660AV sono stimati per analogia con il 610.
+- **Controllo eseguito** · 108 schede raggruppate, 163 disegni completi, 687 dettagli, 163 PNG e 163 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
+- **Prossima attività** · I nove modelli principali della famiglia Quadra sono presenti. Per proseguire con i modulari si possono affrontare i Centris 610, 650 e 660AV. Verificare le differenze di targhetta e lettori rispetto ai Quadra.
 - **Serie LC** · La targhetta del modello a 33 MHz riporta LC III senza il segno più. In galleria cerca LC III+ o LC III Plus. Conserva gli ID `Macintosh_LC_IIIPlus` e `Macintosh_LC_originale` per evitare sovrapposizioni fra i dettagli degli LC. I frontali dei Macintosh modulari sono già inclusi nella vista completa, quindi non aggiungerli in `separateFronts`.
 - **Segnalibro all-in-one** · Quando si tornerà agli all-in-one, iniziare dagli **iMac G3**, ancora da disegnare. Il Power Macintosh G3 All-in-One è già in catalogo.
 - **Altri filoni** · Ultimi Commodore trattati SX-64 e famiglia Educator 64 / PET 64 / 4064. L’utente ha escluso i cloni dalla ricerca su Sinclair.

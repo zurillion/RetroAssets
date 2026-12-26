@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_Quadra_650', 'Apple', 'Macintosh Quadra 650', '#c4d5e6', '', '', 'Mac Quadra650 Q650 68040 33 MHz M3501 ADB desktop CD-ROM', 'Apple Extended Keyboard II M3501 · Layout USA'],
+  ['Macintosh_Quadra_610', 'Apple', 'Macintosh Quadra 610', '#b9daca', '', '', 'Mac Quadra610 Q610 68040 25 MHz M3501 ADB desktop CD-ROM', 'Apple Extended Keyboard II M3501 · Layout USA'],
+  ['Macintosh_Quadra_605', 'Apple', 'Macintosh Quadra 605', '#dfcba9', '', '', 'Mac Quadra605 Q605 68LC040 25 MHz M3501 ADB desktop', 'Apple Extended Keyboard II M3501 · Layout USA'],
+  ['Macintosh_Quadra_660AV', 'Apple', 'Macintosh Quadra 660AV', '#c4b8df', '', '', 'Mac Quadra660AV Q660AV 68040 25 MHz DSP M3501 ADB desktop CD-ROM', 'Apple Extended Keyboard II M3501 · Layout USA'],
   ['Macintosh_Quadra_840AV', 'Apple', 'Macintosh Quadra 840AV', '#c4b8df', '', '', 'Mac Quadra840AV Q840AV 68040 40 MHz DSP M3501 ADB torre CD-ROM', 'Apple Extended Keyboard II M3501 · Layout USA'],
   ['Macintosh_Quadra_800', 'Apple', 'Macintosh Quadra 800', '#dfcba9', '', '', 'Mac Quadra800 Q800 68040 33 MHz M3501 ADB torre', 'Apple Extended Keyboard II M3501 · Layout USA'],
   ['Macintosh_Quadra_950', 'Apple', 'Macintosh Quadra 950', '#c4d5e6', '', '', 'Mac Quadra950 Q950 68040 33 MHz M3501 ADB torre CD-ROM', 'Apple Extended Keyboard II M3501 · Layout USA'],
@@ -340,6 +344,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_Quadra_660AV: '1993-10',
+  Macintosh_Quadra_605: '1993-10',
+  Macintosh_Quadra_610: '1993-10',
+  Macintosh_Quadra_650: '1993-10',
   Macintosh_Quadra_950: '1992-05',
   Macintosh_Quadra_800: '1993-02',
   Macintosh_Quadra_840AV: '1993-07',
