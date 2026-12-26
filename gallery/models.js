@@ -1,7 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
   ["Acorn_A7000plus", "Acorn", "A7000+", "#cedecc", "", "", "A7000+ ARM7500FE, configurazione con lettore CD. riscos37 Archimedes ARM RISC OS", "Regno Unito"],
-  ["Acorn_RiscPC_StrongARM", "Acorn", "StrongARM Risc PC", "#cedecc", "", "", "StrongARM Risc PC Configurazione espansa a tre livelli. riscos37 Archimedes ARM RISC OS", "Regno Unito"],
+  ["Acorn_RiscPC_StrongARM", "Acorn", "StrongARM Risc PC", "#cedecc", "", "", "StrongARM Risc PC Un modulo sopra la base, come negli esemplari SRP26. riscos37 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_A7000", "Acorn", "A7000", "#cedecc", "", "", "A7000 Desktop compatto con ARM7500. riscos36 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_RiscPC_700", "Acorn", "Risc PC 700", "#cedecc", "", "", "Risc PC 700 ARM710 e due moduli. riscos36 Archimedes ARM RISC OS", "Regno Unito"],
   ["Acorn_RiscPC_Duo600", "Acorn", "Risc PC 600 · due livelli", "#cedecc", "", "", "Risc PC 600 · due livelli Configurazione espansa con secondo modulo. riscos35 Archimedes ARM RISC OS", "Regno Unito"],
