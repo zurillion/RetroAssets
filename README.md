@@ -45,6 +45,8 @@ Per i 71 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Ca
 | Radio Shack, Dragon, TI | Video Display monocromatico per il Model I, TV per CoCo e Dragon. [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
+I frontali del **1701** e del **1901** sono rappresentati con lo sportello chiuso. Per il 1701 si sono usati il [manuale Commodore](https://hardwarecomputerist.atariverse.com/media/pdf/manual/Commodore%201701%20-%20Manual.pdf) e le [fotografie di CRT Database](https://crtdatabase.com/crts/commodore/commodore-1701). Per il 1901 le proporzioni sono stimate dalle [foto con il C128](https://oldcrap.org/2021/03/05/commodore-1901-monitor/) e dal [restauro del modello del 1987](https://retrorepairsandrefurbs.com/2022/08/20/1987-commodore-1901-crt-monitor-repair-modification-restoration/).
+
 ### [Monitor e accensione degli Amiga e degli Atari a 16 e 32 bit](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
 **Mostra monitor** aggiunge un CRT a 39 disegni. Sui desktop con tastiera separata il monitor è sopra il frontale, sulle torri è accanto al computer. Nei modelli con tastiera integrata e sulla CD32 rimane visibile la vista dall’alto sotto lo schermo. **Accendi** controlla separatamente le spie e il contenuto degli schermi, compresi i cinque LCD. La versione e la modalità video scelte per ciascun computer sono in [retro-systems.mjs](gallery/retro-systems.mjs).

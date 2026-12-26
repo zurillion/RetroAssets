@@ -8,6 +8,7 @@
 
 ### Stato alla chiusura della chat
 
+- **Commodore 1701 e 1901** · I due master SVG adottano il marchio a tracciati della targhetta del C64. Mantieni i glifi a pixel sullo schermo. Su entrambi la spia rettangolare verde usa l’ID `lamp`. Il 1701 serve sei VIC-20, il 1901 i tre C128.
 - **Copertura completa** · Accendi per tutti i 163 disegni, Mostra monitor per i 128 senza schermo integrato. Gli ultimi 71 profili includono SX-64 e tre Educator con display integrato. Gli abbinamenti con i 16 monitor e TV sono illustrativi. Il guscio DK’Tronics ospita uno Spectrum 48K.
 - **Sorgenti home computer** · Per questa serie usa `gallery/home-systems.mjs`, i master SVG in `gallery/monitors/`, `home-compose.mjs`, `home-desktop.mjs` e `home-power.mjs`. Da radice esegui `node gallery/render-home.mjs` con Sharp disponibile, poi `node gallery/update.mjs` e `node gallery/check.mjs`. Usa `--all` con render-home per forzare l’esportazione. Verifica gli indicatori anche nei dettagli e mantieni spenti i lettori inattivi.
 - **Aggiornamento Amiga e Atari** · Mostra monitor e Accendi coprono anche 20 disegni della famiglia Amiga (compresi CDTV e CD32) e 24 Atari a 16 e 32 bit. Sono 39 composizioni con CRT e 5 LCD. I 9 Atari a 8 bit restano invariati. In totale 61 viste con monitor e 92 computer accendibili. Il catalogo resta a 108 schede, 163 disegni e 687 dettagli.
