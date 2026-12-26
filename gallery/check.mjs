@@ -272,7 +272,7 @@ function checkScreen(source, p) {
     tag.includes('aria-label="'+p.label+'"')), 'Modalità video errata · '+source);
 }
 
-const macs = [...drawings].filter(id => id.includes('Macintosh') || /^(PowerBook_|iMac_|iBook_|eMac|Mac_mini)/.test(id));
+const macs = [...drawings].filter(id => id.includes('Macintosh') || /^(Lisa_|PowerBook_|iMac_|iBook_|eMac|Mac_mini)/.test(id));
 compare(Object.keys(systems).sort(),macs.sort(),'Profilo Macintosh');
 for (const id of macs) {
   const source = expectedViews[id]?.path || 'SVG/'+id+'.svg';

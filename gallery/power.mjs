@@ -31,7 +31,7 @@ function aperture(id) {
 // L'area LCD è locale al gruppo del vetro, anche nel dettaglio isolato.
 function laptopScreen(p) {
   const {width,levels,tone} = p.lcd;
-  const height = width*p.h/p.w;
+  const height = p.lcd.height || width*p.h/p.w;
   let content = desktop(p);
   if (levels) {
     const [dark,light] = tone;
@@ -44,7 +44,7 @@ function laptopScreen(p) {
       return attr+'="rgb('+color.join(',')+')"';
     });
   }
-  return `<svg x="0" y="0" width="${width}" height="${height}" viewBox="0 0 ${p.w} ${p.h}" aria-label="${p.label}">${content}</svg>`;
+  return `<svg x="0" y="0"${p.lcd.height ? ' preserveAspectRatio="none"' : ''} width="${width}" height="${height}" viewBox="0 0 ${p.w} ${p.h}" aria-label="${p.label}">${content}</svg>`;
 }
 
 function screen(p) {
@@ -70,8 +70,10 @@ function illuminate(rect,id) {
   if (!powerSlot && !lenses.includes(fill) && !(fill==='#272b24' && id!=='Macintosh_TV')) return rect;
   const white = /^(iMac_G[45]|eMac|Mac_mini)/.test(id) || /^Power_Macintosh_(G3_Blue|G4|G5)/.test(id);
   const amber = fill==='#272b23';
-  const glow = white ? "#d9efff" : amber ? '#ffa822' : '#89ff35';
-  const core = white ? "#ffffff" : amber ? '#ffe27c' : '#c1ff68';
+  const lisa = /^(Lisa_|Macintosh_XL)/.test(id);
+  const ready = lisa && fill==='#50573b';
+  const glow = ready ? '#ff5042' : lisa ? '#ffd78c' : white ? "#d9efff" : amber ? '#ffa822' : '#89ff35';
+  const core = ready ? '#ff352d' : lisa ? '#fff1cb' : white ? "#ffffff" : amber ? '#ffe27c' : '#c1ff68';
   const halo = (size,opacity) => rect.replace(/ stroke=.*/, ` stroke="${glow}" stroke-width="${size}" opacity="${opacity}"/>`);
   return `<g class="spia-accesa">${halo(10,.12)}${halo(5,.25)}${rect.replace(/ fill=.*/, ` fill="${core}" stroke="${glow}" stroke-width="1"/>`)}</g>`;
 }
@@ -109,7 +111,7 @@ export function* macPowered() {
     const sources = ['SVG/'+id+'.svg'];
     if (monitor) sources.push(monitor.path);
     for (const file of details) {
-      if ((file===id+'_schermo.svg' && profile(id).lcd) || file.startsWith(id+'_') && /_(unita|frontale|comandi|lettore|cdrom|zip)\.svg$/.test(file))
+      if ((file===id+'_schermo.svg' && profile(id).lcd) || file.startsWith(id+'_') && /^(unita|frontale|comandi|lettore|cdrom|zip|profile)\.svg$/.test(file.slice(id.length+1)))
         sources.push('SVG/More/'+file);
     }
     for (const source of sources) {

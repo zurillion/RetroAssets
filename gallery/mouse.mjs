@@ -3,6 +3,7 @@ import { systems } from './systems.mjs';
 import { stations } from './retro-systems.mjs';
 
 const models = {
+  lisa: ['Apple Lisa Mouse A9M0050',68,88,'sand'],
   mighty: ['Apple Mighty Mouse A1152',59,114,'grey'],
   puck: ['Apple USB Mouse M4848 · Blueberry',75,75,'grey'],
   graphite: ['Apple USB Mouse M4848 · Graphite',75,75,'grey'],
@@ -85,6 +86,7 @@ function mouseName(id) {
 }
 function type(id) {
   if (systems[id]) {
+    if (/^(Lisa_|Macintosh_XL)/.test(id)) return 'lisa';
     if (id.startsWith('iBook_')) return;
     if (fruit[id]) return 'puck';
     if (id.startsWith('iMac_G3_')) return 'pro';
@@ -156,6 +158,10 @@ function design(id) {
       '<g transform="translate(22 61) scale(.62)">'+path(apple,kind==='pro'?'#eee':'#9aa3ae')+'</g>';
     if (kind==='mighty') shape+=rect(24,16,11,11,5.5,'#adb5bc','#fff',.8)+
       rect(25,17,9,9,4.5,'#dee1e2','#797f83',.5)+rect(.5,44,2,25,1,'#adb2b8')+rect(56.5,44,2,25,1,'#adb2b8');
+  } else if (kind==='lisa') {
+    shape=rect(1,1,66,86,6,side,edge)+rect(8,2,57,84,5,dome,light)+
+      rect(15,9,43,14,2,dark)+rect(16,10,41,12,1,cap,light)+
+      rect(16,68,12,12,1,face,edge)+relief(apple,17,68,.4);
   } else if (kind==='beige'||kind==='platinum') {
     shape=rect(.3,.3,61.4,96.4,4,side,dark)+rect(1,1,60,94,4,top)+
       path('M2 91L10 75H52L60 91Q60 95 56 95H6Q2 95 2 91',edge)+
@@ -290,5 +296,5 @@ export const mouseNames=Object.fromEntries(mice.map(id=>[id,mouseName(id)]));
 
 export const mouseSizes=Object.fromEntries(mice.map(id=>{
   const [name,w,h]=models[type(id)];
-  return [id,{w,h,estimated:name.startsWith('Commodore') || name.includes('M5769') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
+  return [id,{w,h,estimated:name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
 }));

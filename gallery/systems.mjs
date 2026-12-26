@@ -1,6 +1,11 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  Macintosh_XL: ["1.1", 720, 364, "finder", "Macintosh XL", {"width": 478, "height": 346, "label": "CRT 12″ monocromatico", "levels": 2, "tone": [[22, 28, 30], [221, 231, 225]]}],
+  Lisa_2_10: ["3.0", 720, 364, "lisaCalc", "LisaCalc", {"width": 478, "height": 346, "label": "CRT 12″ monocromatico", "levels": 2, "tone": [[22, 28, 30], [221, 231, 225]]}],
+  Lisa_2_5: ["2.0", 720, 364, "lisaWrite", "LisaWrite", {"width": 478, "height": 346, "label": "CRT 12″ monocromatico", "levels": 2, "tone": [[22, 28, 30], [221, 231, 225]]}],
+  Lisa_2: ["ROM", 720, 364, "lisaBoot", "Startup", {"width": 478, "height": 346, "label": "CRT 12″ monocromatico", "levels": 2, "tone": [[22, 28, 30], [221, 231, 225]]}],
+  Lisa_1: ["1.0", 720, 364, "lisaWrite", "LisaWrite", {"width": 478, "height": 346, "label": "CRT 12″ monocromatico", "levels": 2, "tone": [[22, 28, 30], [221, 231, 225]]}],
   Mac_mini_G4: ["10.3.7", 1680, 1050, "finder", "Documents", {"width": 868, "label": "Apple Cinema Display 20″ DVI", "levels": 0}],
   iMac_G5_iSight_20: ["10.4.2", 1680, 1050, "finder", "Documents", {"width": 868, "label": "LCD 20″", "levels": 0}],
   iMac_G5_iSight_17: ["10.4.2", 1440, 900, "finder", "Documents", {"width": 732, "label": "LCD 17″", "levels": 0}],
@@ -171,7 +176,9 @@ export const systems = {
 export function profile(id) {
   const [version,w,h,scene,document,lcd] = systems[id];
   const mono = lcd ? lcd.levels===2 : h === 342 || h === 870;
-  const system = (version.startsWith('10.') ? 'Mac OS X ' : parseFloat(version) >= 7.6 ? 'Mac OS ' : 'System ') + version;
+  const system = id==='Macintosh_XL' ? 'MacWorks XL' : id.startsWith('Lisa_')
+    ? (version==='ROM' ? 'Lisa Startup' : 'Lisa Office System '+version)
+    : (version.startsWith('10.') ? 'Mac OS X ' : parseFloat(version) >= 7.6 ? 'Mac OS ' : 'System ') + version;
   const label = system + ' · ' + w + ' × ' + h + (lcd ? ' · '+lcd.label : mono ? ' · B/N' : ' · Colore');
   return {id,version,system,w,h,scene,document,mono,label,lcd};
 }

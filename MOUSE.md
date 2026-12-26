@@ -1,11 +1,12 @@
 # Mouse e proporzioni
 
-Il mouse è presente su 148 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
+Il mouse è presente su 153 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
 
 Le misure sono larghezza × lunghezza del corpo in millimetri, escluso il cavo. Per i modelli Commodore e per i mouse ottici Apple le misure sono stime. Gli abbinamenti descrivono una configurazione tipica, con possibili variazioni per lotto, paese e periodo di vendita.
 
 | Esempio | Periferica e abbinamenti | Corpo | Riferimento |
 |---|---|---:|---|
+| [Lisa](https://zurillion.github.io/RetroAssets/#Lisa_1/mouse) e Macintosh XL | Lisa Mouse A9M0050 a un pulsante | ≈ 68 × 88 | [ESOCOP](https://www.esocop.org/model.php?id=378), dimensioni stimate |
 | [Macintosh 128K](https://zurillion.github.io/RetroAssets/#Macintosh_128K/mouse) | M0100 beige sui primi Macintosh e sul Plus beige. Platino sul [Plus platino](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_Platino/mouse) | 62 × 97 | [Museums Victoria, esemplare del 1984](https://collections.museumsvictoria.com.au/items/1223787) |
 | [Macintosh II](https://zurillion.github.io/RetroAssets/#Macintosh_II/mouse) | Apple Desktop Bus Mouse squadrato sugli ADB fino al 1992 | 53 × 97 | [Apple, TIL 5212](https://savagetaylor.com/TIL/TIL05212.pdf#page=3), quote arrotondate |
 | [iMac G4](https://zurillion.github.io/RetroAssets/#iMac_G4_15/mouse), eMac, iMac G5 e Mac mini G4 | Apple Pro Mouse bianco e successivo Apple Mouse bianco. Per il mini è un accessorio. [iMac G5 iSight](https://zurillion.github.io/RetroAssets/#iMac_G5_iSight_20/mouse) con [Mighty Mouse A1152](https://www.apple.com/newsroom/2005/10/12Apple-Introduces-the-New-iMac-G5/), ingombro stimato. | ≈ 59 × 114 | [Apple](https://www.apple.com/newsroom/2005/10/12Apple-Introduces-the-New-iMac-G5/) |

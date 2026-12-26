@@ -1,3 +1,4 @@
+import { lisaDesktop } from './lisa.mjs';
 import { finder } from './finder.mjs';
 import { jaguar } from './aqua.mjs';
 import { macType } from './mac-type.mjs';
@@ -10,6 +11,7 @@ const group = (x,y,body) => `<g transform="translate(${x} ${y})">${body}</g>`;
 const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('');
 
 export function desktop({w,h,mono,scene,version,system,document: title}) {
+  if (scene.startsWith('lisa')) return lisaDesktop(scene);
   if (version.startsWith('10.')) {
     const scene = finder[version.slice(0,4)+'-'+w+'x'+h] || jaguar[w+'x'+h];
     if (!scene) throw new Error('Scena Aqua mancante per '+w+' × '+h);

@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Macintosh_XL", "Apple", "Macintosh XL", "#bdd0e7", "", "", "Apple Lisa 2/10 MacWorks XL", "Lisa Keyboard · USA"],
+  ["Lisa", "Apple", "Lisa", "#d7c8ad", "", "", "Lisa 1 Lisa 2/5 2/10 Twiggy ProFile Widget Office System", "Lisa Keyboard · USA"],
   ["Mac_mini_G4", "Apple", "Mac mini G4", "#d4dfe3", "", "", "Macintosh PowerPC Mac mini G4 Apple Cinema Display 20″ DVI 1,25 GHz", "Apple Keyboard A1048 USA"],
   ["iMac_G5", "Apple", "iMac G5", "#d4dfe3", "", "", "Macintosh PowerPC iMac G5 LCD 17″ 1,6 GHz", "Apple Keyboard A1048 USA"],
   ["eMac", "Apple", "eMac", "#d4dfe3", "", "", "Macintosh PowerPC eMac CRT 17″ colore PowerPC G4", "Apple Pro Keyboard M7803 USA"],
@@ -198,6 +200,7 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Lisa: {"cover": "1", "comparison": null, "variants": [["1", "Lisa originale", "#ebd9b8", "Due lettori Twiggy", "Lisa Keyboard · USA"], ["2", "Lisa 2", "#e1d3b8", "Solo Micro Floppy", "Lisa Keyboard · USA"], ["2_5", "Lisa 2/5", "#e7dabf", "ProFile da 5 MB", "Lisa Keyboard · USA"], ["2_10", "Lisa 2/10", "#decaad", "Widget da 10 MB", "Lisa Keyboard · USA"]]},
   iMac_G5: {"cover": "17", "comparison": null, "variants": [["17", "17″", "#d4dfe3", "1,6 GHz", "Apple Keyboard A1048 USA"], ["20", "20″", "#d4dfe3", "1,8 GHz", "Apple Keyboard A1048 USA"], ["iSight_17", "iSight 17″", "#d4dfe3", "1,9 GHz", "Apple Keyboard A1048 USA"], ["iSight_20", "iSight 20″", "#d4dfe3", "2,1 GHz", "Apple Keyboard A1048 USA"]]},
   eMac: {"cover": "700", "comparison": null, "variants": [["700", "700 MHz", "#d4dfe3", "PowerPC G4", "Apple Pro Keyboard M7803 USA"], ["1420", "1,42 GHz", "#d4dfe3", "PowerPC G4", "Apple Keyboard A1048 USA"]]},
   iMac_G4: {"cover": "15", "comparison": null, "variants": [["15", "15″", "#d4dfe3", "800 MHz", "Apple Pro Keyboard M7803 USA"], ["17", "17″", "#d4dfe3", "800 MHz", "Apple Pro Keyboard M7803 USA"], ["20", "20″", "#d4dfe3", "1,25 GHz", "Apple Keyboard A1048 USA"]]},
@@ -436,6 +439,12 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_XL: '1985-01',
+  Lisa_2_10: '1984-01',
+  Lisa_2_5: '1984-01',
+  Lisa_2: '1984-01',
+  Lisa_1: '1983-01',
+  Lisa: '1983-01',
   Mac_mini_G4: '2005-01',
   iMac_G5_iSight_20: '2005-10',
   iMac_G5_iSight_17: '2005-10',
@@ -729,7 +738,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
-  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', fianco: 'Fianco', diffusori: 'Apple Pro Speakers',
+  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', profile: 'ProFile', fianco: 'Fianco', diffusori: 'Apple Pro Speakers',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',

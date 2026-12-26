@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 134 computer con tastiera separata e 144 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 139 computer con tastiera separata e 144 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -103,6 +103,11 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [iMac G5 iSight 17″](https://zurillion.github.io/RetroAssets/#iMac_G5_iSight_17/tastiera) | 870 | 852 | 102,1% |
 | [iMac G5 iSight 20″](https://zurillion.github.io/RetroAssets/#iMac_G5_iSight_20/tastiera) | 870 | 986 | 88,2% |
 | [Mac mini G4](https://zurillion.github.io/RetroAssets/#Mac_mini_G4/tastiera) | 870 | 330 | 263,6% |
+| [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1/tastiera) | 958 | 950 | 100,8% |
+| [Apple Lisa 2](https://zurillion.github.io/RetroAssets/#Lisa_2/tastiera) | 958 | 950 | 100,8% |
+| [Apple Lisa 2/5](https://zurillion.github.io/RetroAssets/#Lisa_2_5/tastiera) | 958 | 950 | 100,8% |
+| [Apple Lisa 2/10](https://zurillion.github.io/RetroAssets/#Lisa_2_10/tastiera) | 958 | 950 | 100,8% |
+| [Macintosh XL](https://zurillion.github.io/RetroAssets/#Macintosh_XL/tastiera) | 958 | 950 | 100,8% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |
