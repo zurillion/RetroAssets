@@ -48,11 +48,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 120 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 138 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 239 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 257 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 240 disegni, varianti comprese. Su 162 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 78 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 258 disegni, varianti comprese. Su 162 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 96 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -107,7 +107,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
-**Accendi** si applica a 126 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+**Accendi** si applica a 144 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
 
 Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
 
@@ -127,6 +127,10 @@ Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e appli
 | Serie 5000, Twentieth Anniversary e G3 All-in-One | 640 × 480, 800 × 600 o 832 × 624 a seconda del modello | Colore |
 
 Le spie sono rappresentate in attività. Il verde e l’ambra del disco dell’SE/30 sono stime cromatiche. Sulle unità senza una spia disegnata non sono stati aggiunti indicatori. Tastiera e connettori restano invariati.
+
+### [iMac G3](https://zurillion.github.io/RetroAssets/#iMac_G3)
+
+Scegli una finitura e apri **Fianco** per vedere il guscio traslucido. I motivi Flower Power e Blue Dalmatian sono ricostruzioni vettoriali. La selezione distingue il lettore a cassetto da quello a fessura e riporta una configurazione rappresentativa per colore, senza duplicare tutte le frequenze.
 
 ### Portatili Apple
 
@@ -419,12 +423,30 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1997 | [PowerBook G3 Kanga](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Kanga) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_1st.html) · LCD 12,1″ colore attivo, 800 × 600, Mac OS 8.0, trackpad. |
 | Aprile 1998 | [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO) · [Scheda Apple](https://support.apple.com/en-tm/112283). Il Molar Mac con [Zip opzionale a sinistra, floppy a destra e doppia presa per cuffie](https://www.wap.org/journal/molarmac/), CRT spento e AppleDesign Keyboard USA. Per entrambi i disegni la scala delle unità segue le misure Apple. Tinte, curvature, dimensioni delle tastiere, scritte e percorsi dei cavi sono stimati dalle foto. |
 | Maggio 1998 | [PowerBook G3 Wallstreet](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Wallstreet) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_233.html) · LCD 12,1″ colore passivo, 800 × 600, Mac OS 8.1, trackpad. |
+| Agosto 1998 | [iMac G3 Bondi Blue · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Bondi_Blue) · [Scheda tecnica](https://everymac.com/systems/apple/imac/faq/differences-between-original-bondi-imac-g3-models.html) · CRT 15″ colore, 800 × 600, Mac OS 8.1, mouse. |
 | Gennaio 1999 | [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_350_bl.html) · Apple Studio Display 17″ CRT · Blueberry, 8.5.1 a 1024 × 768, Apple USB Keyboard M2452 USA. |
+| Gennaio 1999 | [iMac G3 Blueberry · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Blueberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |
+| Gennaio 1999 | [iMac G3 Lime · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Lime) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |
+| Gennaio 1999 | [iMac G3 Tangerine · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Tangerine) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |
+| Gennaio 1999 | [iMac G3 Strawberry · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Strawberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |
+| Gennaio 1999 | [iMac G3 Grape · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Grape) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |
 | Maggio 1999 | [PowerBook G3 Lombard](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Lombard) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_333.html) · LCD 14,1″ colore attivo, 1024 × 768, Mac OS 8.6, trackpad. |
 | Agosto 1999 | [Power Mac G4 Graphite](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Graphite) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_350.html) · Apple Studio Display 17″ CRT · Graphite, 8.6 a 1024 × 768, Apple USB Keyboard M2452 USA. |
+| Ottobre 1999 | [iMac G3 Blueberry · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Blueberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
+| Ottobre 1999 | [iMac G3 Lime · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Lime) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
+| Ottobre 1999 | [iMac G3 Tangerine · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Tangerine) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
+| Ottobre 1999 | [iMac G3 Strawberry · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Strawberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
+| Ottobre 1999 | [iMac G3 Grape · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Grape) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
+| Ottobre 1999 | [iMac G3 Graphite · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Graphite) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_se_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
 | Febbraio 2000 | [PowerBook G3 Pismo](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Pismo) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_400_fw.html) · LCD 14,1″ colore attivo, 1024 × 768, Mac OS 9.0.2, trackpad. |
 | Luglio 2000 | [Power Mac G4 Cube](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Cube) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_450_cube.html) · Apple Studio Display 15″ ADC, 9.0.4 a 1024 × 768, Apple Pro Keyboard M7803 USA. |
+| Luglio 2000 | [iMac G3 Indigo · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Indigo) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400_indigo.html) · CRT 15″ colore, 1024 × 768, Mac OS 9.0.4, mouse. |
+| Luglio 2000 | [iMac G3 Ruby · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Ruby) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400_indigo.html) · CRT 15″ colore, 1024 × 768, Mac OS 9.0.4, mouse. |
+| Luglio 2000 | [iMac G3 Sage · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Sage) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_plus_450.html) · CRT 15″ colore, 1024 × 768, Mac OS 9.0.4, mouse. |
+| Luglio 2000 | [iMac G3 Snow · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Snow) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_se_500.html) · CRT 15″ colore, 1024 × 768, Mac OS 9.0.4, mouse. |
 | Gennaio 2001 | [PowerBook G4 Titanium](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Titanium) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_400.html) · LCD 15,2″ colore attivo, 1152 × 768, Mac OS 9.1, trackpad. |
+| Febbraio 2001 | [iMac G3 Flower Power · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Flower_Power) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_500_fp_bd.html) · CRT 15″ colore, 1024 × 768, Mac OS 9.1, mouse. |
+| Febbraio 2001 | [iMac G3 Blue Dalmatian · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Blue_Dalmatian) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_500_fp_bd.html) · CRT 15″ colore, 1024 × 768, Mac OS 9.1, mouse. |
 | Luglio 2001 | [Power Mac G4 Quicksilver](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Quicksilver) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_733_qs.html) · Apple Cinema Display 22″ ADC, 9.2 a 1600 × 1024, Apple Pro Keyboard M7803 USA. |
 | Agosto 2002 | [Power Mac G4 Mirrored Drive Doors](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Mirrored_Drive_Doors) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_1.0_dp_mdd.html) · Apple Cinema Display 22″ ADC, 10.2 a 1600 × 1024, Apple Pro Keyboard M7803 USA. |
 | Gennaio 2003 | [PowerBook G4 Aluminium 12″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_12) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_867_12.html) · LCD 12,1″ colore attivo, 1024 × 768, Mac OS X 10.2.3, trackpad. |

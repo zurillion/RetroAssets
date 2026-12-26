@@ -1,5 +1,6 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["iMac_G3", "Apple", "iMac G3", "#0086a4", "", "", "Macintosh PowerPC iMac G3 CRT 15″ colore 233 MHz", "Apple USB Keyboard M2452 USA"],
   ["PowerBook_G4_Aluminium_17", "Apple", "PowerBook G4 Aluminium 17″", "#aec7db", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Aluminium_17 LCD 17″ colore attivo trackpad G4 17 1.0", "Tastiera integrata USA · trackpad"],
   ["PowerBook_G4_Aluminium_15", "Apple", "PowerBook G4 Aluminium 15″", "#aec7db", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Aluminium_15 LCD 15,2″ colore attivo trackpad G4 15 1.25", "Tastiera integrata USA · trackpad"],
   ["PowerBook_G4_Aluminium_12", "Apple", "PowerBook G4 Aluminium 12″", "#aec7db", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Aluminium_12 LCD 12,1″ colore attivo trackpad G4 12 867", "Tastiera integrata USA · trackpad"],
@@ -190,6 +191,7 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  iMac_G3: {"cover": "Bondi_Blue", "comparison": "fianco", "variants": [["Bondi_Blue", "Bondi Blue · cassetto", "#0086a4", "233 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Blueberry", "Blueberry · cassetto", "#008fab", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Lime", "Lime · cassetto", "#69ba38", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Tangerine", "Tangerine · cassetto", "#f2791e", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Strawberry", "Strawberry · cassetto", "#df4370", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Grape", "Grape · cassetto", "#7652a4", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Blueberry", "Blueberry · fessura", "#008fab", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Lime", "Lime · fessura", "#69ba38", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Tangerine", "Tangerine · fessura", "#f2791e", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Strawberry", "Strawberry · fessura", "#df4370", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Grape", "Grape · fessura", "#7652a4", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Graphite", "Graphite · fessura", "#526472", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Indigo", "Indigo · fessura", "#153894", "400 MHz", "Apple Pro Keyboard M7803 USA"], ["Ruby", "Ruby · fessura", "#af1834", "400 MHz", "Apple Pro Keyboard M7803 USA"], ["Sage", "Sage · fessura", "#4b8972", "450 MHz", "Apple Pro Keyboard M7803 USA"], ["Snow", "Snow · fessura", "#d4dfe3", "500 MHz", "Apple Pro Keyboard M7803 USA"], ["Flower_Power", "Flower Power · fessura", "#ef9779", "500 MHz", "Apple Pro Keyboard M7803 USA"], ["Blue_Dalmatian", "Blue Dalmatian · fessura", "#77badc", "500 MHz", "Apple Pro Keyboard M7803 USA"]]},
   Power_Macintosh_5400: {
     cover: '120',
     comparison: 'targhetta',
@@ -421,6 +423,25 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  iMac_G3_Blue_Dalmatian: '2001-02',
+  iMac_G3_Flower_Power: '2001-02',
+  iMac_G3_Snow: '2000-07',
+  iMac_G3_Sage: '2000-07',
+  iMac_G3_Ruby: '2000-07',
+  iMac_G3_Indigo: '2000-07',
+  iMac_G3_Graphite: '1999-10',
+  iMac_G3_Slot_Grape: '1999-10',
+  iMac_G3_Slot_Strawberry: '1999-10',
+  iMac_G3_Slot_Tangerine: '1999-10',
+  iMac_G3_Slot_Lime: '1999-10',
+  iMac_G3_Slot_Blueberry: '1999-10',
+  iMac_G3_Tray_Grape: '1999-01',
+  iMac_G3_Tray_Strawberry: '1999-01',
+  iMac_G3_Tray_Tangerine: '1999-01',
+  iMac_G3_Tray_Lime: '1999-01',
+  iMac_G3_Tray_Blueberry: '1999-01',
+  iMac_G3_Bondi_Blue: '1998-08',
+  iMac_G3: '1998-08',
   PowerBook_G4_Aluminium_17: '2003-03',
   PowerBook_G4_Aluminium_15: '2003-09',
   PowerBook_G4_Aluminium_12: '2003-01',
@@ -668,13 +689,13 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
-  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo LCD',
+  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', fianco: 'Fianco',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  lettore: 'Lettore floppy', cdrom: 'Lettore CD-ROM', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };

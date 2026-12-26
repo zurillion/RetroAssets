@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 106 computer con tastiera separata e 133 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 124 computer con tastiera separata e 133 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -73,6 +73,24 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Power Mac G4 Quicksilver](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Quicksilver/tastiera) | 920 | 452 | 203,5% |
 | [Power Mac G4 Mirrored Drive Doors](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Mirrored_Drive_Doors/tastiera) | 920 | 452 | 203,5% |
 | [Power Mac G5](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G5/tastiera) | 870 | 412 | 211,2% |
+| [iMac G3 Bondi Blue · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Bondi_Blue/tastiera) | 780 | 762 | 102,4% |
+| [iMac G3 Blueberry · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Blueberry/tastiera) | 780 | 762 | 102,4% |
+| [iMac G3 Lime · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Lime/tastiera) | 780 | 762 | 102,4% |
+| [iMac G3 Tangerine · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Tangerine/tastiera) | 780 | 762 | 102,4% |
+| [iMac G3 Strawberry · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Strawberry/tastiera) | 780 | 762 | 102,4% |
+| [iMac G3 Grape · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Grape/tastiera) | 780 | 762 | 102,4% |
+| [iMac G3 Blueberry · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Blueberry/tastiera) | 780 | 760 | 102,6% |
+| [iMac G3 Lime · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Lime/tastiera) | 780 | 760 | 102,6% |
+| [iMac G3 Tangerine · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Tangerine/tastiera) | 780 | 760 | 102,6% |
+| [iMac G3 Strawberry · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Strawberry/tastiera) | 780 | 760 | 102,6% |
+| [iMac G3 Grape · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Grape/tastiera) | 780 | 760 | 102,6% |
+| [iMac G3 Graphite · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Graphite/tastiera) | 780 | 760 | 102,6% |
+| [iMac G3 Indigo · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Indigo/tastiera) | 920 | 760 | 121,1% |
+| [iMac G3 Ruby · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Ruby/tastiera) | 920 | 760 | 121,1% |
+| [iMac G3 Sage · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Sage/tastiera) | 920 | 760 | 121,1% |
+| [iMac G3 Snow · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Snow/tastiera) | 920 | 760 | 121,1% |
+| [iMac G3 Flower Power · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Flower_Power/tastiera) | 920 | 760 | 121,1% |
+| [iMac G3 Blue Dalmatian · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Blue_Dalmatian/tastiera) | 920 | 760 | 121,1% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |

@@ -68,7 +68,7 @@ function illuminate(rect,id) {
     ? 'x="569" y="271" width="6" height="12"' : 'x="31" y="119" width="5" height="5"';
   const powerSlot = /IIvi|IIvx|Performa_600|Power_Macintosh_[67]100|Centris_|Quadra_(650|610|660AV)/.test(id) && rect.includes(slot);
   if (!powerSlot && !lenses.includes(fill) && !(fill==='#272b24' && id!=='Macintosh_TV')) return rect;
-  const white = /^Power_Macintosh_(G3_Blue|G4|G5)/.test(id);
+  const white = /^(iMac_G[45]|eMac|Mac_mini)/.test(id) || /^Power_Macintosh_(G3_Blue|G4|G5)/.test(id);
   const amber = fill==='#272b23';
   const glow = white ? "#d9efff" : amber ? '#ffa822' : '#89ff35';
   const core = white ? "#ffffff" : amber ? '#ffe27c' : '#c1ff68';

@@ -28,8 +28,65 @@ const colors = {
   black: ['#68696b','#39393e','#2a2a2f','#161619','#070708','#333337']
 };
 
+const fruit = {
+  "iMac_G3_Bondi_Blue": [
+    "#0086a4",
+    "Bondi Blue"
+  ],
+  "iMac_G3_Tray_Blueberry": [
+    "#008fab",
+    "Blueberry"
+  ],
+  "iMac_G3_Tray_Lime": [
+    "#69ba38",
+    "Lime"
+  ],
+  "iMac_G3_Tray_Tangerine": [
+    "#f2791e",
+    "Tangerine"
+  ],
+  "iMac_G3_Tray_Strawberry": [
+    "#df4370",
+    "Strawberry"
+  ],
+  "iMac_G3_Tray_Grape": [
+    "#7652a4",
+    "Grape"
+  ],
+  "iMac_G3_Slot_Blueberry": [
+    "#008fab",
+    "Blueberry"
+  ],
+  "iMac_G3_Slot_Lime": [
+    "#69ba38",
+    "Lime"
+  ],
+  "iMac_G3_Slot_Tangerine": [
+    "#f2791e",
+    "Tangerine"
+  ],
+  "iMac_G3_Slot_Strawberry": [
+    "#df4370",
+    "Strawberry"
+  ],
+  "iMac_G3_Slot_Grape": [
+    "#7652a4",
+    "Grape"
+  ],
+  "iMac_G3_Graphite": [
+    "#526472",
+    "Graphite"
+  ]
+};
+function mouseName(id) {
+  return fruit[id] ? "Apple USB Mouse M4848 · "+fruit[id][1] : models[type(id)][0];
+}
 function type(id) {
   if (systems[id]) {
+    if (id.startsWith('iBook_')) return;
+    if (fruit[id]) return 'puck';
+    if (id.startsWith('iMac_G3_')) return 'pro';
+    if (/^(iMac_G[45]|Mac_mini|eMac)/.test(id)) return 'snow';
     if (/^Macintosh_Performa_(400|600)$/.test(id)) return 'adb';
     if (id.endsWith('G3_Blue_and_White')) return 'puck';
     if (id.endsWith('G4_Graphite')) return 'graphite';
@@ -59,7 +116,8 @@ export function mouseFile(id) {
 
 function design(id) {
   const kind=type(id);
-  const [name,w,h,tone]=models[kind];
+  const name=mouseName(id);
+  const [,w,h,tone]=models[kind];
   const [light,face,mid,edge,dark,button]=colors[tone];
   const gradient=(key,values,axis='x2="0" y2="1"') =>
     '<linearGradient id="ms-'+key+'" '+axis+'>'+values.map(([at,c])=>'<stop offset="'+at+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
@@ -78,7 +136,7 @@ function design(id) {
   const apple='M13 8C12 4 16 1 19 1Q19 7 13 8ZM13 10C8 8 4 8 2 13C-1 19 5 30 9 29Q13 27 17 29C20 30 23 25 24 22C19 20 18 15 23 12Q20 6 13 10Z';
   let shape='';
   if (kind==='puck'||kind==='graphite') {
-    const color=kind==='puck'?'#2097a9':'#495967';
+    const color=kind==='puck'?(fruit[id]?.[0] || '#2097a9'):'#495967';
     shape=rect(.4,.4,74.2,74.2,37.1,dome,'#677f82')+
       rect(3,3,69,69,34.5,color,'#fff')+rect(6,6,63,63,31.5,side,'#7b9599')+
       rect(9,9,57,57,28.5,dome,light)+rect(13,13,49,49,24.5,'none','#a9b8bc')+
@@ -223,7 +281,7 @@ export function refreshMouse(svg,id) {
   return withMouse(withoutMouse(svg),id,right,bottom);
 }
 
-export const mouseNames=Object.fromEntries(mice.map(id=>[id,models[type(id)][0]]));
+export const mouseNames=Object.fromEntries(mice.map(id=>[id,mouseName(id)]));
 
 export const mouseSizes=Object.fromEntries(mice.map(id=>{
   const [name,w,h]=models[type(id)];
