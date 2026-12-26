@@ -77,6 +77,9 @@ Per una famiglia usa `groups` con `variants` nell’ordine desiderato, `cover` u
 
 ## Galleria e navigazione
 
+- I cataloghi `?catalogo=tastiere` e `?catalogo=controller` derivano da `peripheralItems` in `gallery/models.js`. Una scheda per abbinamento, comprese le varianti con SVG condiviso. Le misure provengono dalle tabelle di `TASTIERE.md` e dai profili in `gallery/mouse.mjs`, inclusi nell’inventario con `node gallery/update.mjs`. Un nuovo dettaglio compare anche se mancano le misure.
+- Per un controller usa il suffisso registrato in `controllerLabels`, ad esempio `_gamepad.svg`, `_lightpen.svg` o `_lightgun.svg`. Il filtro propone solo tipi presenti. Il gamepad del CD32 conserva il collegamento storico `#Amiga_CD32/comandi`. Verifica anche **Mostra computer**, filtri, ritorno dalla scheda e download.
+
 - Con **Separa varianti** disattivato, ← e → scorrono le schede principali e si fermano sulla famiglia. ↑ entra nelle varianti, ← e → scorrono il gruppo e ↓ torna alla famiglia.
 - Con il toggle attivo, ogni disegno occupa la propria posizione nella cronologia globale. Verifica che anno, marchio, ricerca e frecce seguano l’elenco filtrato anche in ordine inverso. La preferenza è salvata in `retro.split`. Un link diretto a una famiglia deve funzionare anche con la preferenza attiva.
 - Prova griglia ed elenco su desktop e mobile. Lo slider delle anteprime condivide la preferenza tra galleria e famiglie. Mantieni la consultazione offline da `index.html`. La galleria usa l’inventario versionato locale.

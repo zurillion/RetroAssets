@@ -27,6 +27,34 @@ const grouped = catalogue(inventory);
 const singles = grouped.flatMap(item => item.variants || [item])
   .map((item,i) => ({...item, number:i+1}));
 const split = $('split');
+const mode = new URLSearchParams(location.search).get('catalogo');
+const catalogLink = [...document.querySelectorAll('[data-catalog]')].find(a=>a.dataset.catalog===mode)
+  || document.querySelector('[data-catalog=""]');
+catalogLink.setAttribute('aria-current','page');
+const devices = catalogLink.dataset.catalog ? peripheralItems(singles,mode) : null;
+const deviceType = $('device-type'), whole = $('whole');
+const entryPart = item => item.focusPart && !whole.checked ? item.focusPart : item.views[0];
+if (devices) {
+  const keyboards = mode==='tastiere';
+  const heading = catalogLink.textContent;
+  document.title = heading+' · RetroAssets';
+  $('heading').textContent = heading;
+  grid.setAttribute('aria-label',heading);
+  document.querySelector('.collection-switches').hidden = true;
+  $('peripheral-options').hidden = $('catalog-note').hidden = false;
+  query.placeholder = keyboards ? 'Cerca tastiera o computer' : 'Cerca controller o computer';
+  query.setAttribute('aria-label',query.placeholder);
+  $('catalog-note').textContent = keyboards
+    ? 'La percentuale confronta la larghezza della tastiera o del blocco tasti con quella dello chassis nel disegno.'
+    : 'I mouse sono alla stessa scala. Le misure escludono il cavo e ≈ indica una stima. Gli altri controller si adattano alla scheda.';
+  deviceType.onchange = filter;
+  whole.onchange = () => {
+    for (const item of items) {
+      item.tile.href = hashFor(item,entryPart(item));
+      setPreview(item);
+    }
+  };
+}
 let items;
 let selection = [], current, detail, session = [];
 let previousTile = null, family = null, galleryY = 0;
@@ -104,13 +132,15 @@ function filter() {
       showDate(item.tile.querySelector('time'),dated);
       item.tile.setAttribute('aria-description',dated.dateLabel);
     }
-    const matches = (!brand.value || item.brand === brand.value) &&
+    const matches = (!devices || !deviceType.value || item.deviceType===deviceType.value) &&
+      (!brand.value || item.brand === brand.value) &&
       (!year.value || dated.year === year.value) && words.every(s => item.index.includes(s));
     item.tile.hidden = !matches;
     return matches;
   });
   const n = selection.length;
-  $('count').textContent = n + (n === 1 ? ' modello' : ' modelli');
+  const unit = devices ? (n === 1 ? ' configurazione' : ' configurazioni') : (n === 1 ? ' modello' : ' modelli');
+  $('count').textContent = n + unit;
   $('empty').hidden = n !== 0;
   $('clear').hidden = !query.value;
 }
@@ -141,6 +171,16 @@ const activeMonitor = item => monitorSwitch.checked && monitorViews[item.id];
 function setPreview(item) {
   const img = item.tile.querySelector('img');
   const preview = item.cover || item;
+  img.classList.remove('scaled-mouse');
+  if (item.focusPart && !whole.checked) {
+    img.onerror = null;
+    if (item.mouseHeight) {
+      img.classList.add('scaled-mouse');
+      img.style.setProperty('--mouse-height', (item.mouseHeight/130*83)+'%');
+    }
+    img.src = assetURL(item.focusPart.path);
+    return;
+  }
   const monitor = activeMonitor(preview);
   const alt = activePower(monitor?.path || item.views[0].path) || monitor;
   const badge = item.tile.querySelector('.badge-preview');
@@ -177,9 +217,9 @@ function bindSwitch(key,main,local) {
 
 function makeTile(item, inFamily = false) {
   const tile = $('tile').content.firstElementChild.cloneNode(true);
-  item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,mouseNames[item.id],item.dateLabel,...item.views.slice(1).map(v=>v.label)].join(' '));
+  item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,item.summary,item.deviceType,mouseNames[item.id],item.dateLabel,...item.views.slice(1).map(v=>v.label)].join(' '));
   item.tile = tile;
-  tile.setAttribute('href',hashFor(item,item.views[0]));
+  tile.setAttribute('href',hashFor(item,entryPart(item)));
   tile.setAttribute('aria-label','Ingrandisci ' + titleOf(item));
   if (item.release) tile.setAttribute('aria-description',item.dateLabel);
   if (item.variants) {
@@ -216,11 +256,18 @@ function makeTile(item, inFamily = false) {
       tile.querySelector('.caption').before(badge);
     }
   }
+  if (item.summary) {
+    const summary = document.createElement('span');
+    summary.className = 'device-summary';
+    summary.textContent = item.summary;
+    tile.querySelector('h2').append(summary);
+    tile.setAttribute('aria-label',titleOf(item)+' · '+item.summary);
+  }
   if (inFamily ? item.description : item.variation) {
     const sub = document.createElement('span');
     sub.className = 'variant';
     sub.textContent = inFamily ? item.description : item.variation;
-    tile.querySelector('h2').append(sub);
+    tile.querySelector('h2').insertBefore(sub,tile.querySelector('.device-summary'));
   }
   tile.addEventListener('click',e=>{
     if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
@@ -233,7 +280,8 @@ function makeTile(item, inFamily = false) {
 }
 
 function render() {
-  items = split.checked ? singles : grouped;
+  items = devices || (split.checked ? singles : grouped);
+  if (devices) fillOptions(deviceType,'deviceType');
   fillOptions(brand,'brand');
   fillOptions(year,'year');
   orderItems();
@@ -275,7 +323,7 @@ sort.onchange = () => {
   year.onchange();
 };
 $('clear').onclick = () => { query.value = ''; filter(); query.focus(); };
-$('reset').onclick = () => { query.value = brand.value = year.value = ''; year.onchange(); query.focus(); };
+$('reset').onclick = () => { query.value = brand.value = year.value = deviceType.value = ''; year.onchange(); query.focus(); };
 
 // Ogni vista ha un indirizzo stabile. Avanti e indietro chiudono o riaprono la scheda.
 function hashFor(item, part) {
@@ -336,15 +384,16 @@ function show(item, part = item.views[0]) {
   showDate($('released'),item);
   $('model').textContent = titleOf(item);
   const keyboardLabel = $('keyboard-label');
-  const accessory = part.key === 'mouse' ? mouseNames[item.id] : item.keyboardLabel;
+  const accessory = item.focusPart && part.key===item.focusPart.key ? item.summary :
+    part.key === 'mouse' ? mouseNames[item.id] : item.keyboardLabel;
   keyboardLabel.textContent = accessory || '';
   keyboardLabel.hidden = !accessory;
   const select = $('parts');
-  select.replaceChildren(...item.views.map(v=>new Option(v.label,v.key)));
+  select.replaceChildren(...item.views.map(v=>new Option(viewLabel(item,v),v.key)));
   select.value = part.key;
   select.parentElement.hidden = item.views.length === 1;
   viewer.style.setProperty('--hue',item.hue);
-  document.title = [titleOf(item),part.key && part.label,'RetroAssets'].filter(Boolean).join(' · ');
+  document.title = [titleOf(item),part.key && viewLabel(item,part),'RetroAssets'].filter(Boolean).join(' · ');
   for (const [id,path] of [['svg-file',svgPath],['png-file',!part.key && (powered?.png || monitor?.png || item.png)]]) {
     const link = $(id);
     link.hidden = !path;
@@ -360,7 +409,7 @@ function show(item, part = item.views[0]) {
   $('raw-link').href = 'https://github.com/'+repo+'/blob/main/'+svgPath.split('/').map(encodeURIComponent).join('/');
   if (!viewer.open) viewer.showModal();
   fit();
-  image.alt = titleOf(item) + (monitor ? ' con '+monitor.name : part.key ? ', ' + part.label : '')
+  image.alt = titleOf(item) + (monitor ? ' con '+monitor.name : part.key ? ', ' + viewLabel(item,part) : '')
     + (powered ? ', ' + (powered.label || 'spia accesa') : '');
   const panel = !part.key && !monitor && !powered && separateFronts.has(item.group || item.id) && item.views.find(v => v.key === 'frontale');
   front.hidden = !panel;
@@ -395,7 +444,7 @@ function cycle(delta) {
   if (session.length < 2) return;
   const active = viewer.open ? current : family;
   const target = session[(session.indexOf(active)+delta+session.length)%session.length];
-  history.replaceState(history.state,'',hashFor(target,target.views[0]));
+  history.replaceState(history.state,'',hashFor(target,entryPart(target)));
   openHash();
 }
 
@@ -433,7 +482,7 @@ function openHash() {
     history.replaceState(null, '', '#' + id + (key ? '/' + encodeURIComponent(key) : ''));
   }
   // Un link diretto a una famiglia resta valido anche in modalità separata.
-  if (split.checked && grouped.some(it => it.variants && it.id === id)) {
+  if (!devices && split.checked && grouped.some(it => it.variants && it.id === id)) {
     split.checked = false;
     render();
   }
@@ -442,7 +491,9 @@ function openHash() {
     render();
   }
   const group = items.find(it=>it.variants && (it.id===id || it.variants.some(v=>v.id===id))) || null;
-  const item = (group ? group.variants : items).find(it=>it.id===id);
+  const candidates = group ? group.variants : items;
+  const item = (devices && candidates.find(it=>it.id===id && it.focusPart.key===key))
+    || candidates.find(it=>it.id===id);
   if (!item || family !== group) closeViewer();
   if (info.open) info.close();
   setFamily(group);
@@ -453,7 +504,7 @@ function openHash() {
     if (group) updateCycle('family-',group);
     return;
   }
-  show(item,item.views.find(p=>p.key===key));
+  show(item,item.views.find(p=>p.key===key) || entryPart(item));
 }
 
 $('family-prev').onclick = $('prev').onclick = () => cycle(-1);

@@ -12,6 +12,10 @@ Ricostruzioni vettoriali degli home computer visti dall’alto. Scegli un modell
 
 ## Consultazione
 
+La barra in alto apre i cataloghi [Computer](https://zurillion.github.io/RetroAssets/), [Tastiere](https://zurillion.github.io/RetroAssets/?catalogo=tastiere) e [Controller](https://zurillion.github.io/RetroAssets/?catalogo=controller). Ogni scheda di periferica corrisponde a un abbinamento con un computer. Filtra per tipo, marchio o anno del computer. Con **Mostra computer** passi dalla periferica alla tavola completa.
+
+Fra i controller trovi i mouse, il [gamepad del CD32](https://zurillion.github.io/RetroAssets/?catalogo=controller#Amiga_CD32/comandi), la trackball, il trackpad e il Vector Pad. Le frecce scorrono i risultati filtrati. Dal dettaglio puoi ingrandire il disegno, scaricare l’SVG o passare a un’altra vista.
+
 Alla prima visita la galleria mostra **Prima i più vecchi**. Puoi cercare un modello, combinare i filtri per marchio e anno di uscita e ordinare i risultati per nome o data in entrambe le direzioni. Scegli **Ordine di aggiunta** per seguire la sequenza con cui i modelli sono entrati nella raccolta. Il browser ricorda l’ordinamento scelto.
 
 Nella vista **Griglia** e nelle pagine delle varianti sposta il cursore verso **−** per vedere più anteprime per riga o verso **+** per ingrandirle. Puoi anche premere i due pulsanti. Il browser ricorda la scelta per entrambe le viste e adatta il numero di colonne allo spazio disponibile.

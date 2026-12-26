@@ -345,3 +345,24 @@ dialog::backdrop { background:#151519b8 }
 @container (max-width:290px) {
   #variants h2 { font-size:clamp(16px,8cqw,20px) }
 }
+
+.catalogs { gap:3px; border:1px solid var(--edge); border-radius:14px; padding:4px; background:var(--card) }
+.catalogs a { padding:9px 16px; border-radius:10px; text-align:center; font-size:14px; font-weight:600 }
+.catalogs a:hover { color:var(--accent) }
+.catalogs a[aria-current] { color:var(--bg); background:var(--ink) }
+#peripheral-options { display:flex; flex-wrap:wrap; gap:10px 20px; align-items:center }
+#catalog-note { font-size:14px; color:var(--muted); margin-top:-9px }
+.device-summary { display:block; font-size:14px; font-weight:500; line-height:1.35; letter-spacing:0; margin-top:9px }
+.grid .tile .display img.scaled-mouse { height:var(--mouse-height) }
+@media (max-width:980px) {
+  .mast .bar { flex-wrap:wrap; height:auto; padding-block:14px; gap:14px 0 }
+  .catalogs { order:3; width:100% }
+  .catalogs a { flex:1; padding-inline:4px }
+}
+@media (max-width:580px) {
+  .catalogs a { font-size:13px }
+  #peripheral-options { width:100%; gap:10px; justify-content:space-between }
+  #peripheral-options .select { width:46% }
+  #peripheral-options label { font-size:13px; gap:6px }
+  .device-summary { font-size:13px }
+}

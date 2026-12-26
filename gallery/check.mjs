@@ -4,7 +4,8 @@ import { createHash } from 'node:crypto';
 import { runInNewContext } from 'node:vm';
 
 import { monitorViews as expectedViews, monitorPaths, compose } from './monitors.mjs';
-import { mice, mouseNames as expectedNames, mouseFile, mouseDetail, refreshMouse } from './mouse.mjs';
+import { keyboardMeasurements } from './keyboards.mjs';
+import { mice, mouseSizes as expectedSizes, mouseNames as expectedNames, mouseFile, mouseDetail, refreshMouse } from './mouse.mjs';
 import { home } from './home-systems.mjs';
 import { sceneInfo as homeScene } from './home-desktop.mjs';
 import { poweredAssets, powerFiles } from './power.mjs';
@@ -59,11 +60,26 @@ const png = files('PNG', '.png');
 const thumbs = files('gallery/thumbs', '.webp');
 const assets = [...svg, ...parts, ...png];
 const paths = new Set(assets);
-const { inventory, previewIds, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
+const { inventory, previewIds, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
   runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
-    '({inventory, previewIds, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
+    '({inventory, previewIds, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
   ].join('\n'));
 
+check(JSON.stringify(keyboardProfiles) === JSON.stringify(keyboardMeasurements(read('TASTIERE.md').toString())),
+  'Misure tastiere da aggiornare');
+check(JSON.stringify(mouseSizes) === JSON.stringify(expectedSizes), 'Misure mouse da aggiornare');
+const computers = list.flatMap(item=>item.variants || [item]);
+const keyboards = peripheralItems(computers,'tastiere');
+const controllers = peripheralItems(computers,'controller');
+compare(keyboards.map(item=>item.id).sort(),computers.filter(c=>c.id!=='Amiga_CD32').map(c=>c.id).sort(),
+  'Catalogo Tastiere');
+compare(controllers.filter(c=>c.focusPart.key==='mouse').map(c=>c.id).sort(),mice.slice().sort(),
+  'Mouse nel catalogo Controller');
+for (const item of keyboards)
+  if (!keyboardProfiles[item.id]) warnings.push('Misure da aggiungere a TASTIERE.md · '+item.id);
+for (const item of [...keyboards,...controllers])
+  check(paths.has(item.focusPart.path) && item.summary, 'Periferica incompleta · '+item.id);
+check(controllers.some(c=>c.id==='Amiga_CD32' && c.deviceType==='Gamepad'), 'Gamepad CD32 assente');
 check(JSON.stringify(mouseNames) === JSON.stringify(expectedNames), 'Nomi mouse da aggiornare');
 check(JSON.stringify(monitorViews) === JSON.stringify(expectedViews), 'Abbinamenti monitor da aggiornare');
 compare([...files('SVG/Monitor','.svg'),...files('PNG/Monitor','.png'),...files('gallery/thumbs/Monitor','.webp')].sort(),

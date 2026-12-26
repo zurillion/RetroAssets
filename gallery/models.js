@@ -506,14 +506,19 @@ function compareModels(a,b,mode) {
   return (mode === 'date-desc' ? -byDate : byDate) || byName;
 }
 
+// Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
+const controllerLabels = {
+  mouse: 'Mouse', gamepad: 'Gamepad', trackball: 'Trackball', trackpad: 'Trackpad',
+  vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
+};
 const partLabels = {
-  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo LCD', trackball: 'Trackball', vector_pad: 'Vector Pad',
+  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo LCD',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
-  tastiera: 'Tastiera', tastierino: 'Tastierino numerico', mouse: 'Mouse', registratore: 'Registratore',
+  tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  lettore: 'Lettore floppy', cdrom: 'Lettore CD-ROM', zip: 'Unità Zip', trackpad: 'Trackpad', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  lettore: 'Lettore floppy', cdrom: 'Lettore CD-ROM', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };
@@ -582,4 +587,33 @@ function catalogue(paths) {
       views:[{label:'Vista completa', path:'SVG/'+id+'.svg', key:''}, ...details]
     };
   });
+}
+
+// Conserva l’indirizzo storico del gamepad senza includere i pannelli comandi.
+function deviceKey(item,view) {
+  return item.id==='Amiga_CD32' && view.key==='comandi' ? 'gamepad' : view.key;
+}
+
+function viewLabel(item,view) {
+  return controllerLabels[deviceKey(item,view)] || view.label;
+}
+
+function peripheralItems(computers, mode) {
+  const result = [];
+  for (const computer of computers) {
+    for (const view of computer.views) {
+      const key = deviceKey(computer,view);
+      const keyboard = mode==='tastiere';
+      if (keyboard ? key!=='tastiera' : !Object.hasOwn(controllerLabels,key)) continue;
+      const profile = keyboardProfiles[computer.id];
+      const type = keyboard ? profile?.type || 'Tastiera' : controllerLabels[key];
+      const mouse = key==='mouse' && mouseSizes[computer.id];
+      const label = mouse ? mouseNames[computer.id] : keyboard ? computer.keyboardLabel : type;
+      const measure = mouse ? (mouse.estimated ? '≈ ' : '') + mouse.w+' × '+mouse.h+' mm' : profile?.ratio;
+      const summary = keyboard ? [type,measure,label] : [label,mouse && measure];
+      result.push({...computer, number:result.length+1, deviceType:type, focusPart:view,
+        mouseHeight:mouse && mouse.h+24, summary:summary.filter(Boolean).join(' · ')});
+    }
+  }
+  return result;
 }

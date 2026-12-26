@@ -7,10 +7,10 @@
   <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css?v=b40947a1fc87">
-  <script defer src="gallery/inventory.js?v=89a7fd3c2a5d"></script>
-  <script defer src="gallery/models.js?v=dcd21834d60e"></script>
-  <script defer src="gallery/app.js?v=d583f302d303"></script>
+  <link rel="stylesheet" href="gallery/style.css?v=0125edd06af4">
+  <script defer src="gallery/inventory.js?v=2f205ef24b62"></script>
+  <script defer src="gallery/models.js?v=2b3ad3fe41a8"></script>
+  <script defer src="gallery/app.js?v=94bcbe1bd950"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -37,6 +37,11 @@
   <header class="mast">
     <div class="wrap bar">
       <a class="brand" href="./" aria-label="RetroAssets, pagina iniziale"><img width="40" height="37" src="gallery/mark.svg" alt="">RetroAssets</a>
+      <nav class="catalogs" aria-label="Cataloghi">
+        <a href="index.html" data-catalog="">Computer</a>
+        <a href="?catalogo=tastiere" data-catalog="tastiere">Tastiere</a>
+        <a href="?catalogo=controller" data-catalog="controller">Controller</a>
+      </nav>
       <nav aria-label="Menu">
         <button id="about">Il progetto</button>
         <a class="gh" href="https://github.com/zurillion/RetroAssets" target="_blank" rel="noopener" aria-label="RetroAssets su GitHub"><svg><use href="#i-github"/></svg><span>GitHub</span><svg class="out"><use href="#i-external"/></svg></a>
@@ -51,7 +56,11 @@
       <div class="collection-heading">
         <div>
         <p class="eyebrow"><span class="led"></span>Galleria<span aria-hidden="true">/</span><span id="count" aria-live="polite"></span></p>
-        <h1>Home computer<span class="cursor" aria-hidden="true"></span></h1>
+        <h1><span id="heading">Home computer</span><span class="cursor" aria-hidden="true"></span></h1>
+        </div>
+        <div id="peripheral-options" hidden>
+          <div class="select"><select id="device-type" aria-label="Filtra per tipo"><option value="">Tutti i tipi</option></select><svg aria-hidden="true"><use href="#i-down"/></svg></div>
+          <label class="split-control"><input type="checkbox" role="switch" id="whole" aria-controls="grid">Mostra computer</label>
         </div>
         <div class="collection-switches">
           <label class="split-control"><input type="checkbox" role="switch" id="show-monitor" aria-controls="grid">Mostra monitor</label>
@@ -59,6 +68,7 @@
           <label class="split-control"><input type="checkbox" role="switch" id="split" aria-controls="grid">Separa varianti</label>
         </div>
       </div>
+      <p id="catalog-note" hidden></p>
       <div class="tools" role="search" aria-label="Filtra la collezione">
         <div class="search">
           <svg aria-hidden="true"><use href="#i-search"/></svg>

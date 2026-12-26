@@ -196,3 +196,8 @@ export function refreshMouse(svg,id) {
 }
 
 export const mouseNames=Object.fromEntries(mice.map(id=>[id,models[type(id)][0]]));
+
+export const mouseSizes=Object.fromEntries(mice.map(id=>{
+  const [name,w,h]=models[type(id)];
+  return [id,{w,h,estimated:name.startsWith('Commodore')}];
+}));
