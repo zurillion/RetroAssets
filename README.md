@@ -316,6 +316,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Dicembre 1985 | [Commodore 128D](https://www.computinghistory.org.uk/det/7652/Commodore-128D/) · versione europea con scocca in plastica e maniglia |
+| 1986 | [Thomson TO8](https://zurillion.github.io/RetroAssets/#Thomson_TO8) · AZERTY · 81 tasti. [Fonti](THOMSON.md). |
+| 1986 | [Thomson MO6](https://zurillion.github.io/RetroAssets/#Thomson_MO6) · AZERTY · 69 tasti. [Fonti](THOMSON.md). |
 | 1986 | [Thomson MO5NR](https://zurillion.github.io/RetroAssets/#Thomson_MO5NR) · AZERTY · Nanoréseau. [Fonti](THOMSON.md). |
 | 1986 | [Thomson MO5E · Étendu](https://zurillion.github.io/RetroAssets/#Thomson_MO5E_Etendu) · AZERTY. [Fonti](THOMSON.md). |
 | 1986 | [Olivetti Prodest PC 128](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC_128) · Versione italiana del Thomson MO6. Il [Museo del Calcolatore](https://www.museodelcalcolatore.it/singolo.php?cod=83&ord=4) indica l’anno. [Manuale Olivetti](https://www.valoroso.it/file-share/documenti-manuali/Olivetti-Prodest-PC128-manuale-utente.pdf) e [foto della tastiera](https://www.system-cfg.com/detailcollection.php?ident=217). |
@@ -332,6 +334,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1986 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact) · Unità disco da 3½″ separata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/MasterCompact.html). |
 | Novembre 1986 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV) · Postazione Domesday, Philips VP415 e trackerball. [Fonte](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html). |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| 1987 | [Thomson TO8D](https://zurillion.github.io/RetroAssets/#Thomson_TO8D) · AZERTY · 81 tasti. [Fonti](THOMSON.md). |
 | 1987 | [Macintosh 512Ke platino](https://zurillion.github.io/RetroAssets/#Macintosh_512Ke) e [Macintosh Plus platino](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_Platino) · [Seconda finitura](https://earlymacintosh.org/), mese incerto. Il 512Ke adotta la posizione del logo del Plus e la M0110A, senza la scritta sul frontale. |
 | Metà 1987 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · periodo indicativo per la nuova tastiera |
 | 1987 | [Olivetti Prodest PC 128 S](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC_128S) · Variante italiana del Master Compact. [Fonte](https://www.esocop.org/model.php?id=312). |

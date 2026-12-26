@@ -166,6 +166,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Thomson TO8D](https://zurillion.github.io/RetroAssets/#Thomson_TO8D/tastiera) | 800 | 900 | 88,9% |
+| [Thomson TO8](https://zurillion.github.io/RetroAssets/#Thomson_TO8/tastiera) | 800 | 900 | 88,9% |
+| [Thomson MO6](https://zurillion.github.io/RetroAssets/#Thomson_MO6/tastiera) | 1020 | 1140 | 89,5% |
 | [Thomson MO5NR](https://zurillion.github.io/RetroAssets/#Thomson_MO5NR/tastiera) | 745 | 900 | 82,8% |
 | [Thomson MO5E · Étendu](https://zurillion.github.io/RetroAssets/#Thomson_MO5E_Etendu/tastiera) | 745 | 900 | 82,8% |
 | [Thomson MO5E · Export](https://zurillion.github.io/RetroAssets/#Thomson_MO5E_Export/tastiera) | 745 | 900 | 82,8% |

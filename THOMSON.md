@@ -17,3 +17,9 @@ Sono ricostruzioni vettoriali. Misure relative, tinte, caratteri, profili dei ta
 ## MO5E e MO5NR
 
 [Confronto fotografico dei tre esemplari e dei relativi schermi](https://retroordenadoresorty.blogspot.com/p/thomson.html). Nel catalogo Export indica la disposizione QWERTY ed Étendu quella francese, entrambe con targa MO5 E. Le denominazioni e le date non identificano univocamente il mercato. [Esemplare QWERTY](https://www.system-cfg.com/photos/thomson_mo5e_3.jpg). [MO5NR Léanord](https://retroordenadoresorty.blogspot.com/2021/08/ordenador-thomson-mo5-nr-1986-red.html) con menu di rete e RAM da 128 K, [manuale di servizio](https://www.nanoreseau.net/lib/exe/fetch.php?media=mo5nr.pdf). Connettori frontali accennati in proiezione. Alcune legende secondarie sono stimate.
+
+## MO6, TO8, TO8D
+
+- [Manuel MO6, 1986](https://www.retronik.fr/DOCUMENTS/Info/Thomson_MOTO/Thomson%20MO6%20Guide%20%28Thomson%201986%29.pdf) e [foto delle tastiere e accensione MO6](https://retroordenadoresorty.blogspot.com/p/thomson.html). Stessa base del Prodest PC 128 italiano con marchio, legende e trasporto nastro francesi.
+- TO8 e TO8D con 256 K, tastierino scuro, tasti doppi F1–F10. Il floppy laterale del TO8D non è visibile dall’alto. [Fotografie](https://to8.boitasite.com/) e [menu di confronto, pagina 3](https://megarom.forler.ch/docs/megaromt2_v20_um_fr.pdf#page=3). Menu ridisegnati senza cartuccia e con data da impostare.
+- Monitor RGB a tre manopole in base alla [foto del MO6](https://amoweb.fr/pluxml/data/images/objetht/thomson/mo6.jpg). Abbinamento illustrativo, sigla del telaio incerta. Penna con cavo liscio e spina DIN in Controller, cavo accorciato.

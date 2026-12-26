@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Thomson_TO8D", "Thomson", "TO8D", "#d7d4c9", "", "", "SIMIV 6809E crayon optique", "AZERTY · 81 tasti"],
+  ["Thomson_TO8", "Thomson", "TO8", "#d7d4c9", "", "", "SIMIV 6809E crayon optique", "AZERTY · 81 tasti"],
+  ["Thomson_MO6", "Thomson", "MO6", "#d7d4c9", "", "", "SIMIV 6809E crayon optique", "AZERTY · 69 tasti"],
   ["Thomson_MO5NR", "Thomson", "MO5NR", "#d7d4c9", "", "", "Léanord Nanoréseau MO5 NR", "AZERTY · Nanoréseau"],
   ["Thomson_MO5E", "Thomson", "MO5E", "#d7d4c9", "", "", "MO5 E Étendu Export", "QWERTY"],
   ["Thomson_MO5", "Thomson", "MO5", "#948c82", "", "", "MO 5 Michel Platini crayon optique", "AZERTY in gomma"],
@@ -485,6 +488,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Thomson_TO8D: '1987',
+  Thomson_TO8: '1986',
+  Thomson_MO6: '1986',
   Thomson_MO5NR: '1986',
   Thomson_MO5E: '1985',
   Thomson_MO5E_Export: '1985',

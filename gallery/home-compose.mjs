@@ -19,7 +19,7 @@ export function homeStation(id,view) {
   if (/^Acorn_(Archimedes|A[3457]|Risc)/.test(id)) return armStation(id,view);
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
-  const width=id.startsWith("Thomson_MO5_")?642:id.startsWith("Thomson_TO7")?1030:id==="Acorn_Elk_Plus3"?1067:id==="Acorn_Atom"?788:/ZX8|Timex_Sinclair_1/.test(id)?420:/ZX_Spectrum_(48|Issue|Port)|Oric|Timex_Computer_2048/.test(id)?500:
+  const width=id==="Thomson_MO6"?756:id.startsWith("Thomson_TO8")?910:id.startsWith("Thomson_MO5_")?642:id.startsWith("Thomson_TO7")?1030:id==="Acorn_Elk_Plus3"?1067:id==="Acorn_Atom"?788:/ZX8|Timex_Sinclair_1/.test(id)?420:/ZX_Spectrum_(48|Issue|Port)|Oric|Timex_Computer_2048/.test(id)?500:
     /CPC|XEGS|128|Apple_IIe|BBC|Atari_1200|QL/.test(id)?944:784;
   const tv=device('gallery/monitors/'+view.display,'crt',view.display==='Soundcolor'?940:/Ferguson|Trinitron|RadioShack/.test(view.display)?800:/Portable|AppleIIc|TIColor/.test(view.display)?560:700);
   const pc=device(separate?'SVG/More/'+id+'_frontale':'SVG/'+id,'pc',width);

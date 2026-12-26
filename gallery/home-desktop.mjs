@@ -4,6 +4,9 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  mo6:['MO6 · BASIC 128',40,25,'#14223a','#90e0ed','#90e0ed'],
+  to8:['TO8 · BASIC 512',40,25,'#14223a','#a7ebf8','#a7ebf8'],
+  to8d:['TO8D · BASIC 512',40,25,'#14223a','#a7ebf8','#a7ebf8'],
   mo5nr:['MO5NR · Nanoréseau',40,25,'#14223a','#accaef','#accaef'],
   mo5:['MO5 · BASIC 1.0',40,25,'#18258d','#37d6e7','#37d6e7'],
   to7:['TO7 · BASIC 1.0',40,25,'#192697','#48d4ec','#48d4ec'],
@@ -126,6 +129,33 @@ export function raster(id,internal) {
     }
     case 'usbasic':
       lines(0,0,'>COLOR 2');line(0,1,'>PRINT "ACORN"','#ffff00');line(0,2,'ACORN','#ffff00');line(0,3,'>','#ffff00');rect(8,31,8,1,'#ffff00');break;
+    case 'mo6': case 'to8': case 'to8d': {
+      const mo=key==='mo6',blue='#116393';
+      rect(0,4,320,55,blue);
+      const glyphs={
+        M:'M0 44V0H12L26 30L40 0H52V44H40V18L31 44H21L12 18V44Z',
+        T:'M0 0H52V11H32V44H20V11H0Z',
+        O:'M0 9L9 0H43L52 9V35L43 44H9L0 35ZM12 14L16 10H36L40 14V30L36 34H16L12 30Z',
+        6:'M52 11H15L12 17H44L52 25V36L44 44H9L0 35V9L9 0H44ZM12 27V34H40V27Z',
+        8:'M9 0H43L52 8V16L46 22L52 28V36L43 44H9L0 36V28L6 22L0 16V8ZM12 10V17H40V10ZM12 27V34H40V27Z',
+        D:'M0 0H38L48 7L52 17V27L48 37L38 44H0ZM12 10V34H34L40 28V16L34 10Z'};
+      for(const [i,c] of [...key.toUpperCase()].entries())
+        art+='<path stroke="'+bg+'" fill="none" transform="translate('+(10+i*60)+' 10)" d="'+glyphs[c]+'"/>';
+      line(31,key==='to8d'?8:5,'THOMSON');
+      if(!mo)line(0,14,'DATE: jj-mm-aa',blue);
+      line(31,14,mo?'RAM: 128K':'RAM: 256K',blue);
+      const bar=(x,y)=>{rect(x,y,32,8,blue);rect(x+1,y+1,30,7,'#ffec70')};
+      const items=mo?['1 BASIC 128 MICROSOFT 1.0','2 BASIC MICROSOFT 1.0','3 Réglages et préférences']:
+        ['1 BASIC 512 MICROSOFT 1.0','2 BASIC MICROSOFT 1.0','','3 Réglage et préférences','4 Appel de programme','5 Exploitation de fichiers'];
+      rect(0,122,320,1,blue);rect(0,mo?154:180,320,1,blue);
+      if(!mo)rect(0,147,320,1,blue);
+      items.forEach((s,j)=>{
+        if(!s)return;
+        bar(0,128+j*8);line(5,16+j,s);
+        if(!mo && [0,1,4].includes(j)){bar(280,128+j*8);line(39,16+j,'BC  E'[j])}
+      });
+      break;
+    }
     case 'mo5nr': {
       const blue='#154679';
       rect(0,4,320,58,blue);
