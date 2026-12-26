@@ -13,7 +13,7 @@ function pair(display, name, profiles) {
   }
   if(display) homeDisplays[display]={name,models};
 }
-pair(null,null,{green:'Commodore_Educator_64 Commodore_Educator_64_4064 Commodore_Educator_64_PET',sx:'Commodore_SX-64'});
+pair(null,null,{green:'Commodore_Educator_64',pet:'Commodore_Educator_64_4064 Commodore_Educator_64_PET',sx:'Commodore_SX-64'});
 pair('CBM1702','Commodore 1702',{
   cbm:'Commodore_64 Commodore_64_Silver_Label Commodore_64_Aldi',
   cart:'Atari_800',atari:'Atari_800XL',test:'Atari_1200XL'

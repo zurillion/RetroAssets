@@ -30,6 +30,14 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### Schermate a computer acceso
+
+La risoluzione in galleria descrive l’area attiva della modalità scelta. Il bordo del televisore è separato. I pixel possono essere rettangolari, come nelle 80 colonne del Commodore 128D a 640 × 200. Per il BBC Micro in MODE 7 conta la griglia teletext di 40 × 25 caratteri. Sull’Electron in MODE 6 le 200 linee di caratteri sono distribuite su 25 righe con interlinea.
+
+I caratteri sono ridisegnati su griglie di punti, con larghezze proporzionali nei menu Macintosh. Testi, icone e finestre ricostruiscono scene tipiche. Le forme dei glifi e la resa RGB dei segnali analogici restano approssimazioni. I file non incorporano ROM o font di sistema.
+
+Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://www.devili.iki.fi/pub/Commodore/docs/books/Mapping_the_Commodore_128.pdf#page=44), il [manuale dello Spectrum +3](https://datassette.s3.us-west-004.backblazeb2.com/manuais/sinclair_zx_spectrum_3_manual.pdf#page=18), il [manuale Oric Microdisc](https://www.museo8bits.com/biblioteca/oric/The%20Oric%20Microdisc%20Manual.pdf#page=21) e le [preferenze Workbench](https://wiki.amigaos.net/wiki/AmigaOS_Manual:_Workbench_Preferences).
+
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
 **Accendi** copre tutti i 163 disegni, varianti comprese. Su 128 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.

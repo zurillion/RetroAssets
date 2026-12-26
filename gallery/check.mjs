@@ -175,11 +175,21 @@ for (const [id,,,,,base] of models) {
   }
 }
 for (const id of Object.keys(groups)) check(models.some(row => row[0] === id), 'Gruppo senza scheda · ' + id);
+function checkScreen(source, p) {
+  const view = powered[source];
+  if (!view) return;
+  const svg = read(view.path).toString();
+  const screen = svg.match(/<svg [^>]*aria-label="[^"]+"[^>]*>/g) || [];
+  check(screen.some(tag => tag.includes('viewBox="0 0 '+p.w+' '+p.h+'"') &&
+    tag.includes('aria-label="'+p.label+'"')), 'Modalità video errata · '+source);
+}
+
 const macs = [...drawings].filter(id => id.includes('Macintosh'));
 compare(Object.keys(systems).sort(),macs.sort(),'Profilo Macintosh');
 for (const id of macs) {
   const source = expectedViews[id]?.path || 'SVG/'+id+'.svg';
   const p = profile(id);
+  checkScreen(source, p);
   check(powered[source]?.label === p.label && !!powered[source]?.png,'Schermo mancante · '+id);
   if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
 }
@@ -192,6 +202,7 @@ for (const id of retro) {
   if (!laptop) modular.push(id);
   const base='SVG/'+id+'.svg';
   const display=laptop?base:expectedViews[id]?.path;
+  checkScreen(display, p);
   check(!!powered[base]?.png,'Vista accesa senza monitor · '+id);
   check(powered[display]?.label===p.label && !!powered[display]?.png,'Schermo mancante · '+id);
   if (laptop) check(powered['SVG/More/'+id+'_schermo.svg']?.label===p.label,'Dettaglio LCD · '+id);
@@ -202,7 +213,9 @@ for(const id of others){
   const integrated=/^Commodore_(Educator_64|SX-64)/.test(id);
   if(!integrated) modular.push(id);
   const source=integrated?'SVG/'+id+'.svg':expectedViews[id]?.path;
-  const {label}=homeScene(id);
+  const p=homeScene(id);
+  checkScreen(source, p);
+  const {label}=p;
   check(powered[source]?.label===label && !!powered[source]?.png,'Schermo mancante · '+id);
   if(integrated) check(powered['SVG/More/'+id+'_monitor.svg']?.label===label,'Dettaglio monitor · '+id);
 }

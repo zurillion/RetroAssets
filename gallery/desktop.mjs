@@ -1,6 +1,6 @@
-import { lettering, measure } from './pixel.mjs';
+import { macType } from './mac-type.mjs';
 
-const ink = '#101115', paper = '#fffffc';
+const ink = '#000', paper = '#fff';
 const box = (x,y,w,h,fill,stroke='none',r=0) =>
   `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}"/>`;
 const path = (d,fill=ink,stroke='none') => `<path d="${d}" fill="${fill}" stroke="${stroke}"/>`;
@@ -8,7 +8,7 @@ const group = (x,y,body) => `<g transform="translate(${x} ${y})">${body}</g>`;
 const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('');
 
 export function desktop({w,h,mono,scene,version,system,document: title}) {
-  const {text,defs} = lettering();
+  const {text,measure,defs} = macType();
   const modern = parseFloat(version)>=7, platinum = parseFloat(version)>=8;
   const early = parseFloat(version)<4;
   const seed = [...title].reduce((a,c)=>a+c.charCodeAt(0),0);
@@ -17,8 +17,7 @@ export function desktop({w,h,mono,scene,version,system,document: title}) {
   const accent = mono ? ink : '#3449a2';
   const palette = ['#52aa33','#ffe13b','#ff912e','#dc2941','#9847a5','#3499e5'];
   const volume = early || title==='Work Disk' ? 'System Disk' : 'Macintosh HD';
-  const background = mono || !modern ? gray : platinum ? '#4c729a' :
-    ['#587e94','#7e829e','#748997','#6a819f','#678687'][seed%5];
+  const background = mono || early ? gray : platinum ? '#9999cc' : modern ? '#aaaaaa' : 'url(#os-blue)';
 
   function icon(type,x,y,label) {
     let a;
@@ -36,17 +35,23 @@ export function desktop({w,h,mono,scene,version,system,document: title}) {
       a = path('M5 0H20L27 7V31H5Z',paper,ink)+path('M20 0V7H27','none',ink)
         +repeat(4,i=>box(9,11+4*i,i===3?9:14,1,dark));
     }
-    const tw=measure(label)*1.23;
-    return group(x-16,y,a+box(13-tw/2,34,tw+6,13,paper)+text(label,16,36,1.23,ink,true));
+    if(platinum && type==='folder') a=path('M1 3L12 5L15 9L30 12V31L1 26Z','#7475a3',ink)
+      +path('M3 8L28 12L25 22L2 17Z',paper,ink)+path('M1 10L27 14L30 31L3 26Z','#a7acdc',ink)
+      +path('M3 12L26 15L28 28','none',paper);
+    const tw=measure(label,1.23);
+    return group(x-16,y,a+box(13-tw/2,34,tw+6,13,paper)+text(label,16,37,1.23,ink,true));
   }
 
-  function frame(x,y,width,height,name,body,scroll=false) {
-    const tw=measure(name)*1.44;
+  function frame(x,y,width,height,name,body,scroll=false,active=true) {
+    const tw=measure(name);
     let a=box(2,2,width,height,ink)+box(0,0,width,height,paper,ink);
     a+=box(0,0,width,19,platinum?'#c9cad0':paper,ink);
-    a+=repeat(6,i=>box(2,4+i*2,width-4,1,platinum?'#898b92':ink));
-    a+=box(width/2-tw/2-5,2,tw+10,15,platinum?'#c9cad0':paper)+text(name,width/2,4,1.44,ink,true);
-    for(const pos of modern?[8,width-19]:[8]) {
+    a+=repeat(6,i=>box(2,4+i*2,width-4,1,platinum?'#828282':ink));
+    if(platinum) a+=repeat(6,i=>box(2,5+i*2,width-4,1,paper))+box(2,20,width-4,2,'#777');
+    a+=box(width/2-tw/2-5,2,tw+10,15,platinum?'#c9cad0':paper)+text(name,width/2,5,1.44,ink,true);
+    if(!active) a=box(0,0,width,height,paper,ink)+box(0,0,width,19,platinum?face:paper,ink)
+      +text(name,width/2,5,1.44,mono?ink:'#666',true);
+    for(const pos of !active?[]:modern?[8,width-19]:[8]) {
       a+=box(pos-2,2,15,15,paper)+box(pos,4,11,11,platinum?face:paper,ink);
       if(pos!==8) a+=box(pos,4,6,6,paper,ink);
     }
@@ -60,7 +65,7 @@ export function desktop({w,h,mono,scene,version,system,document: title}) {
     return group(x,y,a+body);
   }
 
-  function files(x,y,width,height,name) {
+  function files(x,y,width,height,name,active=true) {
     const names = name==='Applications' ? [platinum?'SimpleText':'TeachText','QuickTime','Utilities',platinum?'Graphing':'Drawing','Read Me','Apple Extras'] :
       name==='Utilities' ? ['Disk First Aid','Key Caps','Fonts','Clock','Disk Copy','Scrapbook'] :
       name==='School' || name==='Library' || name==='Projects' ? ['Drawings','Stories','Lessons','Science','Journal','Reports'] :
@@ -72,11 +77,11 @@ export function desktop({w,h,mono,scene,version,system,document: title}) {
     const rows = Math.min(3,Math.floor((height-58)/62));
     const free = volume==='System Disk' ? '83K available' : platinum ? '1.8 GB available' : modern ? '32 MB available' : '12 MB available';
     names.push('Pictures','Samples','Help');
-    let a = text(cols*rows+' items',12,25,1.2)+text(free,width-28-measure(free)*1.2,25,1.2)
+    let a = text(cols*rows+' items',12,25,1.2)+text(free,width-28-measure(free,1.2),25,1.2)
       +box(0,40,width-15,1,ink)+box(0,42,width-15,1,ink);
     a+=repeat(cols*rows,i=>icon(i===4 || name==='Control Panels' || (name==='Applications' && i<2)?'file':'folder',
       Math.round((i%cols+.5)*(width-16)/cols),53+Math.floor(i/cols)*Math.min(83,Math.floor((height-62)/rows)),names[i]));
-    return frame(x,y,width,height,name,a,true);
+    return frame(x,y,width,height,name,a,true,active);
   }
 
   // Paesaggio originale a tinte piatte con retino per gli schermi a un bit.
@@ -106,31 +111,66 @@ export function desktop({w,h,mono,scene,version,system,document: title}) {
     return `<g transform="translate(${x} ${y}) scale(${width/400} ${height/200})">${a}</g>`;
   }
 
+  let patterns='';
   const paint=scene==='paint', writer=['write','spread'].includes(scene);
   let ui=box(0,0,w,h,background)+box(0,0,w,20,platinum?face:paper,ink);
+  if(platinum) ui+=box(0,1,w,1,paper)+box(0,18,w,2,'#777');
   const apple='M7 4Q10 0 12 0Q12 4 7 4M7 5Q-1 1 0 9Q1 15 5 15L7 14L10 15Q13 15 14 11Q10 8 14 6Q12 3 7 5Z';
   ui+=group(13,2,mono || early ? path(apple) : `<g clip-path="url(#os-apple)">${palette.map((c,i)=>box(0,i?3+i*2:0,15,i?2:5,c)).join('')}</g>`);
   let mx=42;
   for(const name of platinum ? ['File','Edit','View','Special','Help'] : paint ? ['File','Edit','Goodies','Font','FontSize','Style'] : writer ?
     ['File','Edit','Search','Format','Font','Style'] : ['File','Edit','View',modern?'Label':'Special',...(modern?['Special']:[])]) {
-    ui+=text(name,mx,4,1.56); mx+=Math.round(measure(name)*1.56)+17;
+    ui+=text(name,mx,5,1.56); mx+=Math.round(measure(name))+17;
   }
-  if(modern) ui+=text('10:42 AM',w-98,5,1.32)+box(w-24,3,15,14,folder,ink)+path(`M${w-21} 12q4 5 9 0`,'none',ink)+box(w-21,6,1,3,ink)+box(w-13,6,1,3,ink);
+  if(parseFloat(version)>=7.5) ui+=text('10:42 AM',w-105,5,1.32);
+  if(modern) ui+=box(w-24,3,15,14,folder,ink)+path(`M${w-21} 12q4 5 9 0`,'none',ink)+box(w-21,6,1,3,ink)+box(w-13,6,1,3,ink);
+  if(modern && !platinum) ui+=group(w-39,4,box(0,0,12,11,paper,ink,3)+text('?',4,2,1.2));
   if(!paint && !writer) ui+=icon('disk',w-49,31,volume)+icon('trash',w-49,h-57,'Trash');
   const ww=Math.round(w*.62), wh=Math.min(300,Math.round(h*.58));
   const fx=Math.round(w*.07), fy=Math.round(h*.14);
   let cx=fx+ww-36,cy=fy+wh-36;
   if(scene==='finder') {
-    ui+=files(fx-10,fy-12,ww,wh,volume)+files(fx+Math.round(w*.14),fy+Math.round(h*.19),ww,wh,title);
+    ui+=files(fx-10,fy-12,ww,wh,volume,false)+files(fx+Math.round(w*.14),fy+Math.round(h*.19),ww,wh,title);
   } else if(paint || scene==='movie') {
     const pw=Math.round(w*(paint?.77:.63)), ph=Math.round(h*(paint?.72:.64));
     if(paint) {
-      let tools=box(0,0,49,221,paper,ink);
-      for(let i=0;i<18;i++) {
-        const d=['M4 4H20V20H4Z','M4 18L18 4L21 7L7 21H4Z','M3 19L20 4','M5 5Q22 0 20 13T5 18Z','M5 19L12 4L19 19M8 14H16','M4 6H20V17H4Z'][i%6];
-        tools+=group(i%2*24,Math.floor(i/2)*24,box(0,0,24,24,i===1?ink:paper,ink)+path(d,i===1?paper:i>10?ink:'none',ink));
-      }
-      ui+=group(7,37,tools)+repeat(18,i=>box(10+i*26,h-28,24,18,mono?[paper,gray,ink][i%3]:palette[i%6],ink));
+      const icons=[
+        'M9 17C0 21 5 4 14 4C24 4 20 17 10 14L6 21',
+        'M4 4H20V20H4Z',
+        'M4 18L17 5L20 8L7 21H4Z M14 8L17 11',
+        'M5 18Q10 19 10 12L19 3L21 6L12 15Q12 21 4 20Z',
+        'M7 12L13 6L20 13L13 20ZM7 12V5L12 9M6 17L4 20H8Z',
+        'M4 19L10 4H13L19 19M7 13H16M3 19H9M14 19H21',
+        'M4 14L13 5L20 11L11 20H9ZM9 10L16 16',
+        'M5 13V9L8 13V5H10V10H11V3H13V10H14V5H16V11H17V7H19V15L15 20H9Z',
+        'M4 20L20 4','M5 18Q14 2 17 7T4 13Q18 19 19 12',
+        'M4 6H20V18H4Z','M4 6H20V18H4Z',
+        'M7 6H17Q20 6 20 9V15Q20 18 17 18H7Q4 18 4 15V9Q4 6 7 6Z',
+        'M7 6H17Q20 6 20 9V15Q20 18 17 18H7Q4 18 4 15V9Q4 6 7 6Z',
+        'M4 12A8 7 0 1 0 20 12A8 7 0 1 0 4 12Z','M4 12A8 7 0 1 0 20 12A8 7 0 1 0 4 12Z',
+        'M4 11L14 4L20 14L13 19L6 18Z','M4 11L14 4L20 14L13 19L6 18Z'
+      ];
+      let tools=repeat(icons.length,i=>{
+        const active=i===2;
+        return group(i%2*24,Math.floor(i/2)*24,box(0,0,24,24,active?ink:paper,ink)
+          +path(icons[i],active?paper:i>10&&i%2?ink:'none',active?paper:ink));
+      });
+      tools+=box(0,216,48,66,paper,ink)+repeat(5,i=>box(8,223+i*11,32,i+1,ink));
+      const swatches=Array.from({length:36},(_,i)=>{
+        if(!mono) return palette[i%6];
+        if(!i) return paper;
+        if(i===1) return ink;
+        let dots='';
+        for(let v=0;v<8;v++) for(let u=0;u<8;u++){
+          const set=[u,v,u+v,u-v,u^v,u*v,u|v,u&v,u*u+v*v][i%9];
+          if((set&7)<1+2*Math.floor(i/9)) dots+='M'+u+' '+v+'h1v1h-1Z';
+        }
+        patterns+='<pattern id="swatch-'+i+'" width="8" height="8" patternUnits="userSpaceOnUse">'+box(0,0,8,8,paper)+path(dots)+'</pattern>';
+        return 'url(#swatch-'+i+')';
+      });
+      const stride=Math.floor((w-93)/18);
+      ui+=group(9,34,tools)+box(73,h-46,stride*18+2,35,paper,ink)
+        +repeat(36,i=>box(74+(i%18)*stride,h-45+Math.floor(i/18)*16,stride,16,swatches[i],ink));
     } else ui+=files(fx,fy,ww,wh,volume);
     const x=paint?Math.round(w*.145):Math.round(w*.19),y=paint?35:Math.round(h*.23);
     let a=landscape(3,22,pw-6,ph-(paint?25:47));
@@ -188,6 +228,7 @@ export function desktop({w,h,mono,scene,version,system,document: title}) {
     }
   }
   ui+=group(cx,cy,path('M0 0V17L4 13L7 20L10 18L7 12H13Z',ink,paper));
-  return `<defs>${defs()}<pattern id="os-gray" width="2" height="2" patternUnits="userSpaceOnUse"><path fill="${paper}" d="M0 0H2V2H0Z"/><path fill="${ink}" d="M0 0H1V1H0ZM1 1H2V2H1Z"/></pattern><clipPath id="os-apple">${path(apple)}</clipPath></defs>
+  const blue=background==='url(#os-blue)'?'<pattern id="os-blue" width="2" height="2" patternUnits="userSpaceOnUse"><path fill="#3399cc" d="M0 0H2V2H0Z"/><path fill="#006699" d="M0 0H1V1H0ZM1 1H2V2H1Z"/></pattern>':'';
+  return `<defs>${defs()}${blue}${patterns}<pattern id="os-gray" width="2" height="2" patternUnits="userSpaceOnUse"><path fill="${paper}" d="M0 0H2V2H0Z"/><path fill="${ink}" d="M0 0H1V1H0ZM1 1H2V2H1Z"/></pattern><clipPath id="os-apple">${path(apple)}</clipPath></defs>
 <g id="scrivania" shape-rendering="crispEdges">${ui}</g>`;
 }
