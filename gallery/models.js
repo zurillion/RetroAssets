@@ -71,7 +71,7 @@ const models = [
   ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC'],
   ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81'],
   ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY'],
-  ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno VIC1001 VIC-1001 Giappone katakana PET Microgramma Eurostile Euro Lechmere VIC21 VIC-21'],
+  ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno VIC1001 VIC-1001 Giappone katakana PET Microgramma Eurostile Euro'],
   ['Commodore_Plus_4', 'Commodore', 'Commodore Plus/4', '#ecb798', '', '', 'CBM Plus4 Plus 4 264 TED'],
   ['ZX_Spectrum_Plus2', 'Sinclair', 'ZX Spectrum +2', '#b6dce5', '', '', 'Amstrad Plus 2 Plus2A Plus2B +2A +2B 128K Datacorder'],
   ['ZX_Spectrum_Plus3', 'Sinclair', 'ZX Spectrum +3', '#f4c274', '', '', 'Amstrad Plus 3 Plus3B +3B 128K FDD floppy', 'Tastiera britannica'],
@@ -336,7 +336,6 @@ const groups = {
       ['1001', 'VIC-1001', '#e8bcb2', 'Katakana e yen', 'Tastiera giapponese'],
       ['PET', 'VIC-20 PET', '#c2d5e6', 'Tasti piatti · Microgramma', 'Tastiera USA'],
       ['Eurostile', 'VIC-20 Eurostile', '#d9cae6', 'Tasti concavi · Eurostile', 'Tastiera USA'],
-      ['Lechmere', 'VIC-21', '#eed29f', 'Confezione Lechmere · 16 KB extra', 'Tastiera USA']
     ]
   }
 };
@@ -469,7 +468,6 @@ const releases = {
   Commodore_128: '1985-07',
   Commodore_128_D: '1985-12',
   Commodore_128_DCR: '1986',
-  'Commodore_VIC-20_Lechmere': '1983-02',
   'Commodore_VIC-20_1001': '1980-10',
   Atari_ST: '1985-07',
   Atari_ST_260ST: '1985-12',
@@ -512,7 +510,7 @@ const partLabels = {
   guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo LCD', trackball: 'Trackball', vector_pad: 'Vector Pad',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
-  tastiera: 'Tastiera', tastierino: 'Tastierino numerico', registratore: 'Registratore',
+  tastiera: 'Tastiera', tastierino: 'Tastierino numerico', mouse: 'Mouse', registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
   lettore: 'Lettore floppy', cdrom: 'Lettore CD-ROM', zip: 'Unità Zip', trackpad: 'Trackpad', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',

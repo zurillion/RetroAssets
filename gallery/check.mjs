@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { runInNewContext } from 'node:vm';
 
 import { monitorViews as expectedViews, monitorPaths, compose } from './monitors.mjs';
+import { mice, mouseNames as expectedNames, mouseFile, mouseDetail, refreshMouse } from './mouse.mjs';
 import { home } from './home-systems.mjs';
 import { sceneInfo as homeScene } from './home-desktop.mjs';
 import { poweredAssets, powerFiles } from './power.mjs';
@@ -58,11 +59,12 @@ const png = files('PNG', '.png');
 const thumbs = files('gallery/thumbs', '.webp');
 const assets = [...svg, ...parts, ...png];
 const paths = new Set(assets);
-const { inventory, previewIds, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
+const { inventory, previewIds, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
   runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
-    '({inventory, previewIds, monitorViews, powerViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
+    '({inventory, previewIds, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
   ].join('\n'));
 
+check(JSON.stringify(mouseNames) === JSON.stringify(expectedNames), 'Nomi mouse da aggiornare');
 check(JSON.stringify(monitorViews) === JSON.stringify(expectedViews), 'Abbinamenti monitor da aggiornare');
 compare([...files('SVG/Monitor','.svg'),...files('PNG/Monitor','.png'),...files('gallery/thumbs/Monitor','.webp')].sort(),
   monitorPaths.slice().sort(), 'Vista con monitor');
@@ -194,6 +196,15 @@ for (const [id,,,,,base] of models) {
       usedParts.add(view.path);
     }
     checkKeyboard(name, details.get('tastiera'));
+    const mouse = details.get('mouse');
+    const full = read('SVG/'+name+'.svg').toString();
+    check((full.match(/<g id="mouse"/g) || []).length === Number(mice.includes(name)),
+      'Presenza mouse nella tavola · '+name);
+    check(mouse === (mice.includes(name) ? mouseFile(name) : undefined), 'Abbinamento mouse · '+name);
+    if (mouse) {
+      check(read(mouse).toString() === mouseDetail(name), 'Dettaglio mouse · '+name);
+      check(refreshMouse(full,name) === full, 'Scala o disegno del mouse · '+name);
+    }
     for (const part of Object.keys(partLabels)) {
       const common = 'SVG/More/' + (base || id) + '_' + part + '.svg';
       const specific = 'SVG/More/' + name + '_' + part + '.svg';

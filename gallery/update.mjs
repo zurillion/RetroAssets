@@ -1,3 +1,4 @@
+import { mice, mouseNames, mouseDetail, mouseFile, refreshMouse } from './mouse.mjs';
 // Eseguire dalla radice con Node. L'opzione --thumbs richiede ImageMagick.
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -6,6 +7,15 @@ import { monitorViews, monitorPaths, compose } from './monitors.mjs';
 import { powerIndex, powerFiles } from './power.mjs';
 const root = new URL('../', import.meta.url);
 const assets = [];
+if (process.argv.includes('--mice')) {
+  for (const id of mice) {
+    const file = new URL('SVG/'+id+'.svg', root);
+    const original = await readFile(file, 'utf8');
+    const refreshed = refreshMouse(original,id);
+    if (original !== refreshed) await writeFile(file,refreshed);
+    await writeFile(new URL(mouseFile(id),root),mouseDetail(id));
+  }
+}
 const rebuild = process.argv.includes('--monitors');
 if (rebuild) {
   for (const dir of ['SVG/Monitor','PNG/Monitor','gallery/thumbs/Monitor'])
@@ -49,6 +59,7 @@ for (const path of [...assets, ...monitorPaths, ...powerFiles(powerViews), ...th
 await writeFile(new URL('gallery/inventory.js', root),
   '// File generato con node gallery/update.mjs\nconst inventory = ' + JSON.stringify(assets,null,2) +
   ';\nconst previewIds = ' + JSON.stringify(thumbs,null,2) +
+  ';\nconst mouseNames = ' + JSON.stringify(mouseNames,null,2) +
   ';\nconst monitorViews = ' + JSON.stringify(monitorViews,null,2) +
   ';\nconst powerViews = ' + JSON.stringify(powerViews,null,2) +
   ';\nconst assetVersions = ' + JSON.stringify(versions,null,2) + ';\n');

@@ -1,0 +1,198 @@
+// Sagome in millimetri, viste dall’alto. Le quote stimate sono indicate in MOUSE.md.
+import { systems } from './systems.mjs';
+import { stations } from './retro-systems.mjs';
+
+const models = {
+  beige: ['Apple Macintosh Mouse M0100',62,97,'sand'],
+  platinum: ['Apple Macintosh Mouse M0100 platino',62,97,'platinum'],
+  adb: ['Apple Desktop Bus Mouse',53,97,'platinum'],
+  adb2: ['Apple Desktop Bus Mouse II M2706',62,106,'platinum'],
+  tv: ['Apple Desktop Bus Mouse II nero',62,106,'black'],
+  st: ['Atari STM1',62,99,'grey'],
+  tt: ['Atari PCM1',62,99,'ivory'],
+  tank: ['Commodore Amiga · Tank Mouse',67,108,'ivory'],
+  a3000: ['Commodore Amiga 3000 · 313254-01',65,103,'ivory'],
+  unix: ['Commodore Amiga 3000UX · 313255-02',65,103,'ivory'],
+  amiga: ['Commodore Amiga · 327 124',60,105,'ivory'],
+  cdtv: ['Commodore CDTV · CD-1253',60,105,'black']
+};
+const colors = {
+  sand: ['#f5edd6','#ded3b5','#c6b99b','#998868','#655847','#ad9e7e'],
+  platinum: ['#faf9f2','#e1dfd5','#d0cec4','#aaa89e','#696960','#c4c1b6'],
+  ivory: ['#fffef7','#efede3','#dedbcf','#b8b4a8','#79756b','#bcb7aa'],
+  grey: ['#f2f2ef','#d6d6d0','#bebeb9','#94948e','#62635f','#b5b5af'],
+  black: ['#68696b','#39393e','#2a2a2f','#161619','#070708','#333337']
+};
+
+function type(id) {
+  if (systems[id]) {
+    if (id.startsWith('Twentieth')) return;
+    if (/_(128K|512Ke|Plus_Beige)$/.test(id)) return 'beige';
+    if (id.endsWith('Plus_Platino')) return 'platinum';
+    if (['Macintosh_TV','Macintosh_Performa_5400_180','Power_Macintosh_5500_275'].includes(id)) return 'tv';
+    if (/^Power_|_Performa|_LC_(III|475|5)|_Color_Classic|_Quadra_(800|605|610|650|660AV|840AV)/.test(id)) return 'adb2';
+    return 'adb';
+  }
+  if (!stations[id] || !stations[id][0] || id==='Amiga_CD32') return;
+  if (id.startsWith('Atari')) return id==='Atari_TT030' ? 'tt' : 'st';
+  if (id==='Commodore_CDTV') return 'cdtv';
+  if (id==='Amiga_3000_UX') return 'unix';
+  if (id.startsWith('Amiga_3000')) return 'a3000';
+  if (/^Amiga_(1200|4000)/.test(id)) return 'amiga';
+  return 'tank';
+}
+
+export const mice = Object.keys({...systems,...stations}).filter(type);
+export function mouseFile(id) {
+  const root = ['Amiga_3000_UX','Power_Macintosh_5500_275'].includes(id) ? id : id.replace(/^(Atari_Mega_ST|Atari_ST|Macintosh_SE|Power_Macintosh_5[45]00|Amiga_\d+)_.+$/, '$1');
+  return 'SVG/More/'+root+'_mouse.svg';
+}
+
+function design(id) {
+  const kind=type(id);
+  const [name,w,h,tone]=models[kind];
+  const [light,face,mid,edge,dark,button]=colors[tone];
+  const gradient=(key,values,axis='x2="0" y2="1"') =>
+    '<linearGradient id="ms-'+key+'" '+axis+'>'+values.map(([at,c])=>'<stop offset="'+at+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
+  const defs=gradient('top',[[0,light],[.05,face],[.5,mid],[.76,face],[1,edge]])+
+    gradient('side',[[0,edge],[.048,face],[.21,light],[.55,face],[.92,mid],[1,edge]],'x2="1" y2="0"')+
+    gradient('key',[[0,light],[.08,face],[.8,mid],[.95,edge],[1,dark]])+
+    gradient('cap',[[0,light],[.12,mid],[.85,button],[1,edge]])+
+    '<radialGradient id="ms-dome" cx=".35" cy=".35" r=".7"><stop stop-color="'+light+'"/><stop offset=".64" stop-color="'+face+'"/><stop offset=".92" stop-color="'+mid+'"/><stop offset="1" stop-color="'+edge+'"/></radialGradient>';
+  const path=(d,fill='none',stroke='none',width=.45)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'"/>';
+  const rect=(x,y,a,b,r,c,stroke='none')=>'<rect x="'+x+'" y="'+y+'" width="'+a+'" height="'+b+'" rx="'+r+'" fill="'+c+'" stroke="'+stroke+'" stroke-width=".45"/>';
+  const side='url(#ms-side)',top='url(#ms-top)',key='url(#ms-key)',dome='url(#ms-dome)',cap='url(#ms-cap)';
+  function relief(d,x,y,s=1) {
+    return '<g transform="translate('+x+' '+y+') scale('+s+')" opacity=".77">'+
+      path(d,mid,light,1.3)+path(d,mid,edge,.85)+'</g>';
+  }
+  const apple='M13 8C12 4 16 1 19 1Q19 7 13 8ZM13 10C8 8 4 8 2 13C-1 19 5 30 9 29Q13 27 17 29C20 30 23 25 24 22C19 20 18 15 23 12Q20 6 13 10Z';
+  let shape='';
+  if (kind==='beige'||kind==='platinum') {
+    shape=rect(.3,.3,61.4,96.4,4,side,dark)+rect(1,1,60,94,4,top)+
+      path('M2 91L10 75H52L60 91Q60 95 56 95H6Q2 95 2 91',edge)+
+      path('M60 91L51 75V8L58 2Q61 2 61 6Z',button)+
+      rect(9,7,44,69,2.4,face)+rect(11.6,8,38.8,24,2,dark)+rect(12.4,8.5,37.2,22,1.6,cap,edge)+
+      rect(12,61,11,12,1.3,mid,edge)+relief(apple,13.3,61.7,.35);
+  } else if (kind==='adb') {
+    shape=rect(.25,.25,52.5,96.5,3.8,top,dark)+rect(1,1,51,93,3,side)+
+      rect(2.7,2,47.6,88,2,top)+rect(6,7,41,26,1.5,dark)+rect(6.6,7.5,39.8,24.6,1,key)+relief(apple,7,74,.38);
+  } else if (kind==='st'||kind==='tt') {
+    shape=rect(.3,.3,61.4,98.4,4,side,dark)+rect(1.7,1,58.6,96,3,top)+
+      path('M2 31H60V91L54 96H8L2 91Z',face)+path('M2 91H60L56 98H6Z',edge)+
+      rect(2,1,58,31,2,dark)+rect(2.3,1,28.2,30,2,key)+rect(31.5,1,28.2,30,2,key)+
+      relief('M-1 0H1V14H-1ZM-2 0H-4Q-4 9 -9 12V14Q-2 12 -2 0ZM2 0H4Q4 9 9 12V14Q2 12 2 0',31,75,.8);
+  } else if (kind==='tank') {
+    shape=rect(.3,.3,66.4,107.4,5,side,dark)+rect(1,1,65,105,4,top)+
+      path('M2 102L13 79H54L65 102Q65 106 60 106H7Q2 106 2 102',mid)+
+      path('M65 102L54 79V8L64 3Q66 3 66 8Z',button)+path('M2 102L13 79V8L3 3Q1 3 1 8Z',light)+
+      rect(12,5,43,75,2,face);
+    for(const x of [13,37]) shape+=rect(x,8,17,28,2.1,dark)+rect(x+.3,7,16.5,27.5,2,cap,edge);
+  } else if (kind==='a3000'||kind==='unix') {
+    const n=kind==='unix'?3:2;
+    shape=path('M1 7Q1 1 7 1H58Q64 1 64 7V84Q64 102 48 102H17Q1 102 1 84Z',dome,dark)+
+      rect(1,2,63,29,3,dark);
+    for(let i=0;i<n;i++) shape+=rect(1.3+i*63/n,1,63/n-.7,29,2,cap);
+    shape+=relief('M10 1C-3 -1 -3 17 10 15V11C3 13 3 3 10 5ZM11 5H18L14 8H11ZM11 9H14L18 12H11Z',8,78,.7);
+  } else if (kind==='adb2'||kind==='tv') {
+    shape=path('M1 22Q2 1 31 .5Q60 1 61 22Q63 70 57 86C48 112 14 112 5 86Q-1 70 1 22Z',dome,dark)+
+      path('M1 29Q-1 1 31 .5Q63 1 61 29Q31 21 1 29Z',side,dark,.6)+relief(apple,26.5,73,.39);
+  } else {
+    shape=path('M1 10Q1 .5 30 .5Q59 .5 59 10L59.5 68C60 116 .1 116 .5 68Z',dome,dark)+
+      path('M1 29V10Q1 .5 30 .5Q59 .5 59 10V29Q30 26 1 29Z',side,dark,.6)+path('M30 .5V27.5','none',dark,.8);
+  }
+  const grip=rect(w/2-3,-8,6,9,1,side,edge)+[2,4,6].map(y=>rect(w/2-3.4,-y,6.8,.9,.35,edge)).join('');
+  return {name,w,h,defs,shape:grip+shape,dark,mid,edge};
+}
+
+export function mouseDetail(id) {
+  const {name,w,h,defs,shape,mid,edge}=design(id);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${(w+6)*10}" height="${(h+24)*10}" viewBox="-3 -21 ${w+6} ${h+24}" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">${name}</title><desc id="descrizione">Mouse visto dall’alto con il primo tratto del cavo.</desc>
+<defs>${defs}</defs>
+<path d="M${w/2} -21v15" stroke="${edge}" stroke-width="3.6"/><path d="M${w/2} -21v15" stroke="${mid}" stroke-width="2.4"/>
+${shape}
+</svg>
+`;
+}
+
+// Scala della tavola di partenza, in unità SVG per mm. Le viste Atari con CRT
+// riducono insieme la macchina, la tastiera e la periferica.
+function scaleOf(id) {
+  if (systems[id]) return /_(128K|512Ke|Plus_|SE)/.test(id) ? 500/246 : 2;
+  if (id.startsWith('Atari')) {
+    if (/Mega_STE|TT030/.test(id)) return 2600/495;
+    if (/Mega|ATW/.test(id)) return 2500/470;
+    return 2480/470;
+  }
+  if (/Amiga_1000/.test(id)) return 728/405;
+  if (/Amiga_500/.test(id)) return 980/470;
+  if (/Amiga_600/.test(id)) return 750/350;
+  if (/Amiga_1200/.test(id)) return 980/470;
+  return 2;
+}
+
+// Mantieni la cornice originale per poter ricomporre le viste senza accumulare margini.
+export function withoutMouse(svg) {
+  const size=svg.match(/<g id="mouse" data-frame="([^"]+)"/);
+  if (!size) return svg;
+  const [width,box]=size[1].split('/');
+  return svg.replace(/width="[^"]+"/,'width="'+width+'"').replace(/viewBox="[^"]+"/,'viewBox="'+box+'"')
+    .replace(/\n<g id="mouse" [\s\S]*?<!-- fine mouse -->\n/,'');
+}
+
+export function withMouse(svg,id,right,bottom,monitor=false) {
+  const {w,h,defs,shape,mid,edge,dark,name}=design(id);
+  const old=svg.match(/viewBox="([^"]+)"/)[1];
+  const [x,y,width,height]=old.split(' ').map(Number);
+  const nominal=Number(svg.match(/width="([^"]+)"/)[1]);
+  const s=scaleOf(id)*(monitor && id.startsWith('Atari') ? .4 : 1);
+  const mx=Math.max(right+22*s,x+width+4*s);
+  const my=bottom-(h+13)*s;
+  const total=Math.ceil(mx+w*s-x+Math.max(8,3*s));
+  const n=a=>Math.round(a*100)/100;
+  const p=(a,b)=>n((a-mx)/s)+' '+n((b-my)/s);
+  const mac=!!systems[id], kind=type(id);
+  const integrated=/^Atari_(ST_|Falcon)|^Amiga_(500|600|1200)/.test(id);
+  // Il cavo passa dietro l’unità. Le Keyboard II hanno un alloggiamento ADB arretrato.
+  let target=right-35*s, ty=my-39*s;
+  if (mac) {
+    if (/_LC_|_Classic|_II(vx|vi|si)|_TV/.test(id)) {
+      target=right-56*s;
+      ty=bottom-137*s;
+    } else if (id.includes('Quadra')) {
+      target=right-2*s;
+      ty=bottom-150*s;
+    } else {
+      target=right-157*s;
+      ty=bottom-(kind==='adb2'||kind==='tv'?159:189)*s;
+    }
+  } else if (!integrated) {
+    if (id.startsWith('Atari')) {
+      target=right-12*s;
+      ty=bottom-148*s;
+    } else {
+      target=right-(monitor?155:110)*s;
+      if (id.endsWith('_T')) target=monitor?width-145:291;
+      ty=bottom-(id==='Amiga_1000'?(monitor?257:211):233)*s;
+    }
+  }
+  const d='M'+w/2+' -5 C'+w/2+' -62 '+p(mx-9*s,ty)+' '+p(target,ty);
+  const cable=[ [dark,3.8],[edge,3.3],[mid,2.1] ].map(([color,size])=>
+    '<path d="'+d+'" stroke="'+color+'" stroke-width="'+size+'"/>').join('');
+  const layer=`<g id="mouse" data-frame="${nominal}/${old}" data-keyboard="${right} ${bottom}" transform="translate(${n(mx)} ${n(my)}) scale(${s.toFixed(5)})" aria-label="${name}"><defs>${defs}</defs><g fill="none">${cable}</g>${shape}</g><!-- fine mouse -->\n`;
+  return svg.replace(/width="[^"]+"/,'width="'+Math.round(nominal*total/width)+'"')
+    .replace(/viewBox="[^"]+"/,`viewBox="${x} ${y} ${total} ${height}"`)
+    .replace(/<\/title>(?:\s*<desc[^>]*>[\s\S]*?<\/desc>)?/,match=>match+'\n'+layer);
+}
+
+// L’angolo inferiore destro della tastiera è registrato nella tavola completa.
+// Le composizioni con monitor calcolano invece la posizione durante il montaggio.
+export function refreshMouse(svg,id) {
+  const corner=svg.match(/<g id="mouse" [^>]*data-keyboard="([^"]+)"/);
+  if (!corner) throw new Error('Posizione della tastiera mancante · '+id);
+  const [right,bottom]=corner[1].split(' ').map(Number);
+  return withMouse(withoutMouse(svg),id,right,bottom);
+}
+
+export const mouseNames=Object.fromEntries(mice.map(id=>[id,models[type(id)][0]]));

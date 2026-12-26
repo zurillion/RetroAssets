@@ -1,3 +1,4 @@
+import { withMouse } from './mouse.mjs';
 import { home, homeDisplays } from './home-systems.mjs';
 import { homeStation } from './home-compose.mjs';
 import { stations, retroDisplays } from './retro-systems.mjs';
@@ -63,7 +64,7 @@ export function compose(id) {
   const ux = tower ? width - unit.w : (width - unit.w)/2;
   const kx = (width - keyboard.w)/2;
   const w = width+116, h = base+48+keyboard.h+32;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${2*w}" height="${2*h}" viewBox="-58 -16 ${w} ${h}" role="img" aria-labelledby="titolo descrizione">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${2*w}" height="${2*h}" viewBox="-58 -16 ${w} ${h}" role="img" aria-labelledby="titolo descrizione">
 <title id="titolo">${unit.title.split(' · ')[0]} con ${view.name}</title>
 <desc id="descrizione">Vista frontale con monitor ${tower ? 'a sinistra della torre' : 'sopra il computer'} e tastiera ADB in primo piano.</desc>
 ${cable(tower,ux,unit.w,base,kx,keyboard)}
@@ -72,4 +73,5 @@ ${monitor.at(tower ? 0 : (width-monitor.w)/2,tower ? base-monitor.h : 0)}
 ${keyboard.at(kx,base+48)}
 </svg>
 `;
+  return withMouse(svg,id,kx+keyboard.w,base+48+keyboard.h,true);
 }

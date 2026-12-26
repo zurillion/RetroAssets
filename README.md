@@ -16,7 +16,9 @@ Alla prima visita la galleria mostra **Prima i più vecchi**. Puoi cercare un mo
 
 Nella vista **Griglia** e nelle pagine delle varianti sposta il cursore verso **−** per vedere più anteprime per riga o verso **+** per ingrandirle. Puoi anche premere i due pulsanti. Il browser ricorda la scelta per entrambe le viste e adatta il numero di colonne allo spazio disponibile.
 
-[Commodore VIC-20](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20) riunisce nove varianti in una scheda. Aprila per confrontare le targhette e scegli una variante per ingrandire il computer, la tastiera o il logo. Con **Galleria** torni ai risultati filtrati.
+[Commodore VIC-20](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20) riunisce otto varianti in una scheda. Aprila per confrontare le targhette e scegli una variante per ingrandire il computer, la tastiera o il logo. Con **Galleria** torni ai risultati filtrati.
+
+Nel 1983 [Lechmere vendeva il VIC-21](https://commodore.international/2021/08/10/the-infamous-commodore-vic-21-computer/) abbinando al VIC-20 una cartuccia VIC-1111 da 16 KB. La [targhetta ritagliata su un esemplare](https://www.zimmers.net/cbmpics/cvic1.html) documenta la storia della confezione, senza identificare un modello di fabbrica distinto.
 
 Le [tastiere del VIC-20](https://sleepingelephant.com/denial/wiki/index.php/Keyboard) comprendono la versione PET con tasti quasi piatti e lettere larghe, la Eurostile con tratti più sottili e le tastiere successive. PET ed Eurostile riportano la data del VIC-20, senza attribuire un mese al cambio di caratteri. I glifi, i segni grafici secondari e gli abbinamenti fra tastiere e targhette sono ricostruzioni visive. Per il [VIC-1001](https://zurillion.github.io/RetroAssets/#Commodore_VIC-20_1001) si è mantenuta la tastiera giapponese.
 
@@ -30,9 +32,13 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### Mouse
+
+Per 85 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 162 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 161 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -44,9 +50,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 163 disegni, varianti comprese. Su 128 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 162 disegni, varianti comprese. Su 127 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 71 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -205,7 +211,6 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1983 | [Educator 64, PET 64 e CBM 4064](https://zurillion.github.io/RetroAssets/#Commodore_Educator_64_varianti) · Tre allestimenti scolastici distinti per la fascia identificativa. [Educator e PET 64](https://zimmers.net/cbmpics/ced64s.html) e [Model 4064](https://www.esocop.org/model.php?id=518). Anno di famiglia, mese e successione delle targhette incerti. Monitor frontale spento e piano tastiera USA visto dall’alto. Proporzioni stimate e promemoria BASIC ricostruiti, con testi semplificati nelle parti poco leggibili. |
 | Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
-| Febbraio 1983 | [VIC-21 Lechmere](https://commodore.international/2021/08/10/the-infamous-commodore-vic-21-computer/) · confezione del rivenditore con VIC-20 e cartuccia da 16 KB. Il disegno riprende la [targhetta tagliata](https://www.zimmers.net/cbmpics/cbm/VICnTED/vic21.gif) di un esemplare e mostra il solo computer. |
 | Marzo 1983 | [Atari 1200XL](https://www.atarimuseum.de/xl.htm) · primo modello della serie XL. Le proporzioni della scocca seguono le [specifiche Atari del dicembre 1982](https://atarimuseum.ctrl-alt-rees.com/computers/8bits/1200xl/1200XL_Test_Spec-23DEC82.pdf#page=2), la disposizione dei comandi è ricavata dalle fotografie |
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
 | Settembre 1983 | [Timex Sinclair 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/) · Consegne rinviate da luglio. [Tastiera e scocca](https://loadzx.com/timexcomputerworld/ts1500/). |

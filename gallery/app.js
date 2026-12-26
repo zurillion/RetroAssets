@@ -177,7 +177,7 @@ function bindSwitch(key,main,local) {
 
 function makeTile(item, inFamily = false) {
   const tile = $('tile').content.firstElementChild.cloneNode(true);
-  item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,item.dateLabel,...item.views.slice(1).map(v=>v.label)].join(' '));
+  item.index = normalize([item.brand,item.name,item.id,item.variation,item.aliases,mouseNames[item.id],item.dateLabel,...item.views.slice(1).map(v=>v.label)].join(' '));
   item.tile = tile;
   tile.setAttribute('href',hashFor(item,item.views[0]));
   tile.setAttribute('aria-label','Ingrandisci ' + titleOf(item));
@@ -336,8 +336,9 @@ function show(item, part = item.views[0]) {
   showDate($('released'),item);
   $('model').textContent = titleOf(item);
   const keyboardLabel = $('keyboard-label');
-  keyboardLabel.textContent = item.keyboardLabel || '';
-  keyboardLabel.hidden = !item.keyboardLabel;
+  const accessory = part.key === 'mouse' ? mouseNames[item.id] : item.keyboardLabel;
+  keyboardLabel.textContent = accessory || '';
+  keyboardLabel.hidden = !accessory;
   const select = $('parts');
   select.replaceChildren(...item.views.map(v=>new Option(v.label,v.key)));
   select.value = part.key;
@@ -426,6 +427,11 @@ function openHash() {
   let id, key;
   try { [id,key] = location.hash.slice(1).split('/').map(decodeURIComponent); }
   catch { id = ''; }
+  // Il VIC-21 di Lechmere era un pacchetto commerciale del VIC-20.
+  if (id === 'Commodore_VIC-20_Lechmere') {
+    id = 'Commodore_VIC-20_Strisce';
+    history.replaceState(null, '', '#' + id + (key ? '/' + encodeURIComponent(key) : ''));
+  }
   // Un link diretto a una famiglia resta valido anche in modalità separata.
   if (split.checked && grouped.some(it => it.variants && it.id === id)) {
     split.checked = false;
@@ -478,8 +484,13 @@ function fit() {
   if (!viewer.open) return;
   w = stage.clientWidth;
   h = stage.clientHeight;
-  // Entrambe le viste occupano la stessa larghezza e si ingrandiscono insieme.
-  const extra = front.hidden ? 0 : frontGap + front.naturalHeight / front.naturalWidth;
+  // L’unità e il frontale Atari sono disegnati nella stessa scala.
+  // Il mouse aumenta la larghezza della tavola, senza ingrandire il frontale.
+  const extra = front.hidden ? 0 : frontGap + front.naturalHeight / image.naturalWidth;
+  if (!front.hidden && image.naturalWidth) {
+    front.style.width = 100 * front.naturalWidth / image.naturalWidth + '%';
+    front.style.marginLeft = 100 * (front.naturalWidth === 1820 ? 350 : 370) / image.naturalWidth + '%';
+  }
   const ratio = 1 / (image.naturalHeight / image.naturalWidth + extra) || 1;
   baseW = Math.min(w * (w<700 ? .95 : .87), h*.9*ratio);
   baseH = baseW/ratio;

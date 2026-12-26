@@ -55,7 +55,7 @@ function withFront(svg,id) {
     .replaceAll('id="','id="panel-').replaceAll('url(#','url(#panel-').replaceAll('href="#','href="#panel-');
   return svg.replace(/height="[^"]+"/,'height="'+total+'"')
     .replace(/viewBox="[^"]+"/,`viewBox="${x} ${y} ${w} ${total}"`)
-    .replace('</svg>',`<g id="frontale" transform="translate(${x+(w-fw)/2-fx} ${y+total-fh-fy})">${body}</g></svg>`);
+    .replace('</svg>',`<g id="frontale" transform="translate(${x+(fw===1820?350:370)-fx} ${y+total-fh-fy})">${body}</g></svg>`);
 }
 
 function insert(svg,id) {

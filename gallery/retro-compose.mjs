@@ -1,7 +1,8 @@
+import { withMouse, withoutMouse } from './mouse.mjs';
 import { readFileSync } from 'node:fs';
 
 function piece(path, prefix, scale=1) {
-  const svg=readFileSync(new URL('../'+path+'.svg',import.meta.url),'utf8');
+  const svg=withoutMouse(readFileSync(new URL('../'+path+'.svg',import.meta.url),'utf8'));
   const [x,y,w,h]=svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
   const title=svg.match(/<title[^>]*>([^<]+)/)[1];
   const body=svg.slice(svg.indexOf('<defs>'),svg.lastIndexOf('</svg>')).trim()
@@ -11,8 +12,8 @@ function piece(path, prefix, scale=1) {
     at:(left,top)=>`<g id="${prefix}" transform="translate(${left} ${top}) scale(${scale})">${body}</g>`};
 }
 
-function lead(x,y,gap) {
-  const path=`M${x+48} ${y-15}v24q0 10 -12 10h-24q-12 0 -12 12v${gap-24}`;
+function lead(x,y,gap,rise) {
+  const path=`M${x+48} ${y-15-rise}v${24+rise}q0 10 -12 10h-24q-12 0 -12 12v${gap-24}`;
   return `<g fill="none" stroke-linecap="round"><path d="${path}" stroke="#716e63" stroke-width="8"/><path d="${path}" stroke="#c6c3b9" stroke-width="5"/><path d="${path}" stroke="#e0ded7" stroke-width="2"/></g>`;
 }
 
@@ -30,12 +31,14 @@ export function workstation(id,view) {
   const left=tower?width-unit.w:(width-unit.w)/2;
   const kx=keys?(width-keys.w)/2:0;
   const title=unit.title.split(' · ')[0]+' con '+view.name;
-  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${Math.round(2*(width+40))}" height="${Math.round(2*(bottom+40))}" viewBox="-20 -20 ${width+40} ${bottom+40}" role="img" aria-labelledby="titolo descrizione">
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${Math.round(2*(width+40))}" height="${Math.round(2*(bottom+40))}" viewBox="-20 -20 ${width+40} ${bottom+40}" role="img" aria-labelledby="titolo descrizione">
 <title id="titolo">${title}</title><desc id="descrizione">Monitor frontale ${tower?'accanto alla torre':integrated?'dietro il computer':'sopra il computer'}, ${id==='Amiga_CD32'?'console e controller':'tastiera'} in primo piano.</desc>
-${keys?lead(tower?left+30:width/2-48,base,gap):''}
+${keys?lead(tower?left+30:width/2-48,base,gap,id==='Amiga_1000'?74:0):''}
 ${unit.at(left,base-unit.h)}
 ${crt.at(tower?0:(width-crt.w)/2,tower?base-crt.h:0)}
 ${keys?keys.at(kx,base+gap):''}
 </svg>
 `;
+  if (id==='Amiga_CD32') return svg;
+  return withMouse(svg,id,keys?kx+keys.w:left+unit.w,bottom,true);
 }
