@@ -1,6 +1,17 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  PowerBook_3400c: ["7.6", 800, 600, "movie", "Multimedia", {"width": 738, "control": "trackpad", "label": "LCD 12,1″ colore attivo", "levels": 0}],
+  PowerBook_2400c: ["7.6.1", 800, 600, "notes", "Tokyo", {"width": 634, "control": "trackpad", "label": "LCD 10,4″ colore attivo", "levels": 0}],
+  PowerBook_1400c: ["7.5.3", 800, 600, "paint", "Festival", {"width": 689, "control": "trackpad", "label": "LCD 11,3″ colore attivo", "levels": 0}],
+  PowerBook_1400cs: ["7.5.3", 800, 600, "chart", "Projects", {"width": 689, "control": "trackpad", "label": "LCD 11,3″ colore passivo", "levels": 0}],
+  PowerBook_5300ce: ["7.5.2", 800, 600, "movie", "Video", {"width": 634, "control": "trackpad", "label": "LCD 10,4″ colore attivo", "levels": 0}],
+  PowerBook_5300c: ["7.5.2", 640, 480, "wave", "Concert", {"width": 634, "control": "trackpad", "label": "LCD 10,4″ colore attivo", "levels": 0}],
+  PowerBook_5300cs: ["7.5.2", 640, 480, "finder", "PowerPC", {"width": 634, "control": "trackpad", "label": "LCD 10,4″ colore passivo", "levels": 0}],
+  PowerBook_5300: ["7.5.2", 640, 480, "notes", "Research", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ 16 grigi passivo", "levels": 16, "tone": [[27, 33, 49], [192, 205, 214]]}],
+  PowerBook_190cs: ["7.5.2", 640, 480, "paint", "Harbour", {"width": 634, "control": "trackpad", "label": "LCD 10,4″ colore passivo", "levels": 0}],
+  PowerBook_190: ["7.5.2", 640, 480, "write", "Letter", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ 16 grigi passivo", "levels": 16, "tone": [[27, 33, 49], [192, 205, 214]]}],
+  PowerBook_Duo_2300c: ["7.5.2", 640, 480, "finder", "Duo HD", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ colore attivo", "levels": 0}],
   PowerBook_550c: ["7.5.1", 640, 480, "movie", "Fuji", {"width": 634, "control": "trackpad", "label": "LCD 10,4″ colore attivo", "levels": 0}],
   PowerBook_540c: ["7.1.1", 640, 480, "paint", "Sunset", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ colore attivo", "levels": 0}],
   PowerBook_540: ["7.1.1", 640, 480, "notes", "Project", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ 16 grigi attivo", "levels": 16, "tone": [[21, 23, 30], [223, 230, 237]]}],

@@ -1,5 +1,16 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["PowerBook_3400c", "Apple", "PowerBook 3400c", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_3400c LCD 12,1″ colore attivo trackpad 3400c", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_2400c", "Apple", "PowerBook 2400c", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_2400c LCD 10,4″ colore attivo trackpad 2400c", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_1400c", "Apple", "PowerBook 1400c", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_1400c LCD 11,3″ colore attivo trackpad 1400c", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_1400cs", "Apple", "PowerBook 1400cs", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_1400cs LCD 11,3″ colore passivo trackpad 1400cs", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_5300ce", "Apple", "PowerBook 5300ce", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_5300ce LCD 10,4″ colore attivo trackpad 5300ce", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_5300c", "Apple", "PowerBook 5300c", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_5300c LCD 10,4″ colore attivo trackpad 5300c", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_5300cs", "Apple", "PowerBook 5300cs", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_5300cs LCD 10,4″ colore passivo trackpad 5300cs", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_5300", "Apple", "PowerBook 5300", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_5300 LCD 9,5″ 16 grigi passivo trackpad 5300", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_190cs", "Apple", "PowerBook 190cs", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_190cs LCD 10,4″ colore passivo trackpad 190cs", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_190", "Apple", "PowerBook 190", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_190 LCD 9,5″ 16 grigi passivo trackpad 190", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_Duo_2300c", "Apple", "PowerBook Duo 2300c", "#d7cdbf", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_Duo_2300c LCD 9,5″ colore attivo trackpad Duo 2300c", "Tastiera integrata USA · trackpad"],
   ["PowerBook_550c", "Apple", "PowerBook 550c", "#c1d9d4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_550c LCD 10,4″ colore attivo trackpad 550c", "Tastiera integrata JIS · trackpad"],
   ["PowerBook_540c", "Apple", "PowerBook 540c", "#c1d9d4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_540c LCD 9,5″ colore attivo trackpad 540c", "Tastiera integrata USA · trackpad"],
   ["PowerBook_540", "Apple", "PowerBook 540", "#c1d9d4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_540 LCD 9,5″ 16 grigi attivo trackpad 540", "Tastiera integrata USA · trackpad"],
@@ -402,6 +413,17 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  PowerBook_3400c: '1997-02',
+  PowerBook_2400c: '1997-05',
+  PowerBook_1400c: '1996-11',
+  PowerBook_1400cs: '1996-11',
+  PowerBook_5300ce: '1995-08',
+  PowerBook_5300c: '1995-08',
+  PowerBook_5300cs: '1995-08',
+  PowerBook_5300: '1995-08',
+  PowerBook_190cs: '1995-08',
+  PowerBook_190: '1995-08',
+  PowerBook_Duo_2300c: '1995-08',
   PowerBook_550c: '1995-05',
   PowerBook_540c: '1994-05',
   PowerBook_540: '1994-05',
