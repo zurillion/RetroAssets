@@ -3,6 +3,7 @@ import { systems } from './systems.mjs';
 import { stations } from './retro-systems.mjs';
 
 const models = {
+  mighty: ['Apple Mighty Mouse A1152',59,114,'grey'],
   puck: ['Apple USB Mouse M4848 · Blueberry',75,75,'grey'],
   graphite: ['Apple USB Mouse M4848 · Graphite',75,75,'grey'],
   pro: ['Apple Pro Mouse M5769 · nero',59,114,'black'],
@@ -79,6 +80,7 @@ const fruit = {
   ]
 };
 function mouseName(id) {
+  if (/^(iMac_G4_20|iMac_G5_(17|20)|eMac_1420|Mac_mini_)/.test(id)) return 'Apple Mouse · bianco';
   return fruit[id] ? "Apple USB Mouse M4848 · "+fruit[id][1] : models[type(id)][0];
 }
 function type(id) {
@@ -86,6 +88,7 @@ function type(id) {
     if (id.startsWith('iBook_')) return;
     if (fruit[id]) return 'puck';
     if (id.startsWith('iMac_G3_')) return 'pro';
+    if (id.startsWith('iMac_G5_iSight_')) return 'mighty';
     if (/^(iMac_G[45]|Mac_mini|eMac)/.test(id)) return 'snow';
     if (/^Macintosh_Performa_(400|600)$/.test(id)) return 'adb';
     if (id.endsWith('G3_Blue_and_White')) return 'puck';
@@ -144,13 +147,15 @@ function design(id) {
       path('M17 15Q37 2 58 15','none','#b8dee2',1.3)+rect(27,29,21,21,10.5,cap,light)+
       '<g transform="translate(30 30) scale(.6)">'+path(apple,color)+'</g>'+
       path('M11 49Q32 82 64 54','none','#fff',1.3);
-  } else if (kind==='pro'||kind==='snow') {
+  } else if (kind==='pro'||kind==='snow'||kind==='mighty') {
     const body='M1 43C1 -13 58 -13 58 43V73C58 127 1 127 1 73Z';
     shape=path(body,'#c7cfd4','#757d87',.9)+
       '<g transform="translate(2 2) scale(.93 .957)">'+path(body,dome,'#fff',1.2)+'</g>'+
       path('M5 70C3 23 10 5 31 5Q15 7 11 28Z','#ffffff85')+
       path('M53 69Q51 101 29 109Q54 106 53 69','#fff')+
       '<g transform="translate(22 61) scale(.62)">'+path(apple,kind==='pro'?'#eee':'#9aa3ae')+'</g>';
+    if (kind==='mighty') shape+=rect(24,16,11,11,5.5,'#adb5bc','#fff',.8)+
+      rect(25,17,9,9,4.5,'#dee1e2','#797f83',.5)+rect(.5,44,2,25,1,'#adb2b8')+rect(56.5,44,2,25,1,'#adb2b8');
   } else if (kind==='beige'||kind==='platinum') {
     shape=rect(.3,.3,61.4,96.4,4,side,dark)+rect(1,1,60,94,4,top)+
       path('M2 91L10 75H52L60 91Q60 95 56 95H6Q2 95 2 91',edge)+
@@ -240,7 +245,7 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
   // Il cavo passa dietro l’unità. Le Keyboard II hanno un alloggiamento ADB arretrato.
   let target=right-35*s, ty=my-39*s;
   if (mac) {
-    if (/^(puck|graphite|pro|snow)$/.test(kind)) {
+    if (/^(puck|graphite|pro|snow|mighty)$/.test(kind)) {
       target=right-10*s;
       ty=bottom-125*s;
     } else if (/_Performa_(4[0-9][0-9]|600)$|_LC_|_Classic|_II(vx|vi|si)|_TV/.test(id)) {
@@ -285,5 +290,5 @@ export const mouseNames=Object.fromEntries(mice.map(id=>[id,mouseName(id)]));
 
 export const mouseSizes=Object.fromEntries(mice.map(id=>{
   const [name,w,h]=models[type(id)];
-  return [id,{w,h,estimated:name.startsWith('Commodore') || name.includes('M5769')}];
+  return [id,{w,h,estimated:name.startsWith('Commodore') || name.includes('M5769') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
 }));

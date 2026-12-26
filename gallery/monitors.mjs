@@ -34,7 +34,7 @@ function component(path, prefix) {
 function cable(tower, unitX, unitWidth, base, left, keyboard) {
   if (/M2452|M7803|A1048/.test(keyboard.title)) {
     const x = left + keyboard.w / 2;
-    const d = 'M'+(unitX+unitWidth/2)+' '+(base-40)+' v42 q0 20 -20 20 H'+(x+20)+' q-20 0 -20 22 v12';
+    const d = unitWidth===330 ? 'M'+x+' '+(base-32)+'v88' : 'M'+(unitX+unitWidth/2)+' '+(base-40)+' v42 q0 20 -20 20 H'+(x+20)+' q-20 0 -20 22 v12';
     return '<g id="usb" fill="none"><path d="'+d+'" stroke="#919ca1" stroke-width="8"/><path d="'+d+'" stroke="#e0e6ea" stroke-width="5"/></g>';
   }
   const right = keyboard.title.includes('M0116');

@@ -1,6 +1,16 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  Mac_mini_G4: ["10.3.7", 1680, 1050, "finder", "Documents", {"width": 868, "label": "Apple Cinema Display 20″ DVI", "levels": 0}],
+  iMac_G5_iSight_20: ["10.4.2", 1680, 1050, "finder", "Documents", {"width": 868, "label": "LCD 20″", "levels": 0}],
+  iMac_G5_iSight_17: ["10.4.2", 1440, 900, "finder", "Documents", {"width": 732, "label": "LCD 17″", "levels": 0}],
+  iMac_G5_20: ["10.3.5", 1680, 1050, "finder", "Documents", {"width": 868, "label": "LCD 20″", "levels": 0}],
+  iMac_G5_17: ["10.3.5", 1440, 900, "finder", "Documents", {"width": 732, "label": "LCD 17″", "levels": 0}],
+  eMac_1420: ["10.4", 1280, 960, "finder", "Documents", {"width": 650, "label": "CRT 17″ colore", "levels": 0}],
+  eMac_700: ["10.1.4", 1024, 768, "finder", "Documents", {"width": 650, "label": "CRT 17″ colore", "levels": 0}],
+  iMac_G4_20: ["10.3.1", 1680, 1050, "finder", "Documents", {"width": 868, "label": "LCD 20″", "levels": 0}],
+  iMac_G4_17: ["10.1.5", 1440, 900, "finder", "Pictures", {"width": 732, "label": "LCD 17″", "levels": 0}],
+  iMac_G4_15: ["10.1.2", 1024, 768, "finder", "Documents", {"width": 610, "label": "LCD 15″", "levels": 0}],
   iBook_G4_14: ["10.3", 1024, 768, "finder", "Documents", {"width": 860, "label": "LCD 14,1″ TFT", "levels": 0, "control": "trackpad"}],
   iBook_G4_12: ["10.3", 1024, 768, "finder", "Documents", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
   iBook_G3_14: ["9.2.1", 1024, 768, "movie", "QuickTime", {"width": 860, "label": "LCD 14,1″ TFT", "levels": 0, "control": "trackpad"}],

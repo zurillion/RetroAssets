@@ -48,11 +48,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 138 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 148 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 268 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 278 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 269 disegni, varianti comprese. Su 162 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 107 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 279 disegni, varianti comprese. Su 163 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 116 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -107,7 +107,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
-**Accendi** si applica a 155 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+**Accendi** si applica a 165 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
 
 Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
 
@@ -127,6 +127,12 @@ Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e appli
 | Serie 5000, Twentieth Anniversary e G3 All-in-One | 640 × 480, 800 × 600 o 832 × 624 a seconda del modello | Colore |
 
 Le spie sono rappresentate in attività. Il verde e l’ambra del disco dell’SE/30 sono stime cromatiche. Sulle unità senza una spia disegnata non sono stati aggiunti indicatori. Tastiera e connettori restano invariati.
+
+### Ultimi Mac PowerPC
+
+Le tavole degli [iMac G4](https://zurillion.github.io/RetroAssets/#iMac_G4) comprendono gli Apple Pro Speakers. Per [eMac](https://zurillion.github.io/RetroAssets/#eMac) sono rappresentati il primo modello e l’ultima serie. Gli [iMac G5](https://zurillion.github.io/RetroAssets/#iMac_G5) distinguono i due formati e la revisione con iSight. Le scrivanie Aqua sono ricostruzioni vettoriali alla risoluzione indicata nella scheda.
+
+Il [Mac mini G4](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Mac_mini_G4) era [venduto separatamente dalle periferiche](https://www.apple.com/newsroom/2005/01/11Apple-Introduces-Mac-mini/). La postazione illustrata abbina Apple Keyboard, Apple Mouse e Cinema Display DVI da 20″.
 
 ### [iMac G3](https://zurillion.github.io/RetroAssets/#iMac_G3)
 
@@ -457,6 +463,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Maggio 2001 | [iBook G3 Dual USB 12,1″](https://zurillion.github.io/RetroAssets/#iBook_G3_12) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/specs/ibook_500.html) · LCD 12,1″ TFT, 1024 × 768, Mac OS 9.1, trackpad. |
 | Luglio 2001 | [Power Mac G4 Quicksilver](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Quicksilver) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_733_qs.html) · Apple Cinema Display 22″ ADC, 9.2 a 1600 × 1024, Apple Pro Keyboard M7803 USA. |
 | Gennaio 2002 | [iBook G3 Dual USB 14,1″](https://zurillion.github.io/RetroAssets/#iBook_G3_14) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/faq/differences-between-late-2001-early-2002-ibook-500-600-models.html) · LCD 14,1″ TFT, 1024 × 768, Mac OS 9.2.1, trackpad. |
+| Gennaio 2002 | [iMac G4 15″](https://zurillion.github.io/RetroAssets/#iMac_G4_15) · [Scheda tecnica](https://everymac.com/systems/apple/imac/imac-g4-flat-panel-faq/differences-between-original-imac-g4-flat-panel-models.html) · LCD 15″, 1024 × 768, Mac OS X 10.1.2, mouse. |
+| Aprile 2002 | [eMac 700 MHz](https://zurillion.github.io/RetroAssets/#eMac_700) · [Scheda tecnica](https://everymac.com/systems/apple/emac/specs/emac_700.html) · CRT 17″ colore, 1024 × 768, Mac OS X 10.1.4, mouse. |
+| Luglio 2002 | [iMac G4 17″](https://zurillion.github.io/RetroAssets/#iMac_G4_17) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_800_17_fp.html) · LCD 17″, 1440 × 900, Mac OS X 10.1.5, mouse. |
 | Agosto 2002 | [Power Mac G4 Mirrored Drive Doors](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Mirrored_Drive_Doors) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_1.0_dp_mdd.html) · Apple Cinema Display 22″ ADC, 10.2 a 1600 × 1024, Apple Pro Keyboard M7803 USA. |
 | Gennaio 2003 | [PowerBook G4 Aluminium 12″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_12) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_867_12.html) · LCD 12,1″ colore attivo, 1024 × 768, Mac OS X 10.2.3, trackpad. |
 | Marzo 2003 | [PowerBook G4 Aluminium 17″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_17) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_1.0_17.html) · LCD 17″ colore attivo, 1440 × 900, Mac OS X 10.2.4, trackpad. |
@@ -464,6 +473,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 2003 | [PowerBook G4 Aluminium 15″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_15) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_1.25_15.html) · LCD 15,2″ colore attivo, 1280 × 854, Mac OS X 10.2.7, trackpad. |
 | Ottobre 2003 | [iBook G4 12,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_12) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/specs/ibook_g4_800_12.html) · LCD 12,1″ TFT, 1024 × 768, Mac OS X 10.3, trackpad. |
 | Ottobre 2003 | [iBook G4 14,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_14) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/specs/ibook_g4_933_14.html) · LCD 14,1″ TFT, 1024 × 768, Mac OS X 10.3, trackpad. |
+| Novembre 2003 | [iMac G4 20″](https://zurillion.github.io/RetroAssets/#iMac_G4_20) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_1.25_20_fp.html) · LCD 20″, 1680 × 1050, Mac OS X 10.3.1, mouse. |
+| Agosto 2004 | [iMac G5 17″](https://zurillion.github.io/RetroAssets/#iMac_G5_17) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_g5_1.6_17.html) · LCD 17″, 1440 × 900, Mac OS X 10.3.5, mouse. |
+| Agosto 2004 | [iMac G5 20″](https://zurillion.github.io/RetroAssets/#iMac_G5_20) · [Scheda tecnica](https://everymac.com/systems/apple/imac/faq_g5/differences-between-original-imac-g5-models.html) · LCD 20″, 1680 × 1050, Mac OS X 10.3.5, mouse. |
+| Gennaio 2005 | [Mac mini G4](https://zurillion.github.io/RetroAssets/#Mac_mini_G4) · [Scheda tecnica](https://everymac.com/systems/apple/mac_mini/specs/mac_mini_g4_1.25.html) · Apple Cinema Display 20″ DVI, 1680 × 1050, Mac OS X 10.3.7, mouse. |
+| Maggio 2005 | [eMac 1,42 GHz](https://zurillion.github.io/RetroAssets/#eMac_1420) · [Scheda tecnica](https://everymac.com/systems/apple/emac/specs/emac_1.42.html) · CRT 17″ colore, 1280 × 960, Mac OS X 10.4, mouse. |
+| Ottobre 2005 | [iMac G5 iSight 17″](https://zurillion.github.io/RetroAssets/#iMac_G5_iSight_17) · [Scheda tecnica](https://everymac.com/systems/apple/imac/faq_g5/differences-between-imac-g5-isight-models.html) · LCD 17″, 1440 × 900, Mac OS X 10.4.2, mouse. |
+| Ottobre 2005 | [iMac G5 iSight 20″](https://zurillion.github.io/RetroAssets/#iMac_G5_iSight_20) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_g5_2.1_20.html) · LCD 20″, 1680 × 1050, Mac OS X 10.4.2, mouse. |
 
 Per l’[Atari 400](https://zurillion.github.io/RetroAssets/#Atari_400) si usa novembre 1979, quando Sears iniziò le vendite di prova in California. [Atari History](https://www.atari-history.com/computers/atari-400-800/) distingue queste vendite dalle prime spedizioni di ottobre. Le proporzioni seguono le misure del [manuale di assistenza Atari](https://jsobola.atari8.info/DEREATARI/literatdere/400_800sm.pdf#page=17) di 13,5 × 11,5 pollici. Le foto di riferimento mostrano la [tastiera a membrana](https://zurillion.github.io/RetroAssets/#Atari_400/tastiera) da 57 tasti e quattro comandi laterali. Il disegno presenta lo sportello chiuso e la spia accesa.
 

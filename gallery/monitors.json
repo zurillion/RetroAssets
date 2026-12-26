@@ -1,4 +1,8 @@
 {
+  "Cinema_20_DVI": {
+    "name": "Apple Cinema Display 20″ DVI",
+    "models": ["Mac_mini_G4"]
+  },
   "AppleColor_13": {
     "name": "AppleColor High-Resolution RGB Monitor 13″",
     "models": ["Macintosh_II", "Macintosh_IIx", "Macintosh_IIcx", "Macintosh_IIsi"]

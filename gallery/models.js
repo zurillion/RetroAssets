@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Mac_mini_G4", "Apple", "Mac mini G4", "#d4dfe3", "", "", "Macintosh PowerPC Mac mini G4 Apple Cinema Display 20″ DVI 1,25 GHz", "Apple Keyboard A1048 USA"],
+  ["iMac_G5", "Apple", "iMac G5", "#d4dfe3", "", "", "Macintosh PowerPC iMac G5 LCD 17″ 1,6 GHz", "Apple Keyboard A1048 USA"],
+  ["eMac", "Apple", "eMac", "#d4dfe3", "", "", "Macintosh PowerPC eMac CRT 17″ colore PowerPC G4", "Apple Pro Keyboard M7803 USA"],
+  ["iMac_G4", "Apple", "iMac G4", "#d4dfe3", "", "", "Macintosh PowerPC iMac G4 LCD 15″ 800 MHz", "Apple Pro Keyboard M7803 USA"],
   ["iBook_G4", "Apple", "iBook G4", "#d4dfe3", "", "", "Macintosh PowerPC iBook G4 LCD 12,1″ TFT 800 MHz", "Tastiera integrata USA · trackpad"],
   ["iBook_G3", "Apple", "iBook G3 Dual USB", "#d4dfe3", "", "", "Macintosh PowerPC iBook G3 Dual USB LCD 12,1″ TFT 500 MHz", "Tastiera integrata USA · trackpad"],
   ["iBook_Clamshell", "Apple", "iBook Clamshell", "#008fab", "", "", "Macintosh PowerPC iBook Clamshell LCD 12,1″ TFT 300 MHz", "Tastiera integrata USA · trackpad"],
@@ -194,6 +198,9 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  iMac_G5: {"cover": "17", "comparison": null, "variants": [["17", "17″", "#d4dfe3", "1,6 GHz", "Apple Keyboard A1048 USA"], ["20", "20″", "#d4dfe3", "1,8 GHz", "Apple Keyboard A1048 USA"], ["iSight_17", "iSight 17″", "#d4dfe3", "1,9 GHz", "Apple Keyboard A1048 USA"], ["iSight_20", "iSight 20″", "#d4dfe3", "2,1 GHz", "Apple Keyboard A1048 USA"]]},
+  eMac: {"cover": "700", "comparison": null, "variants": [["700", "700 MHz", "#d4dfe3", "PowerPC G4", "Apple Pro Keyboard M7803 USA"], ["1420", "1,42 GHz", "#d4dfe3", "PowerPC G4", "Apple Keyboard A1048 USA"]]},
+  iMac_G4: {"cover": "15", "comparison": null, "variants": [["15", "15″", "#d4dfe3", "800 MHz", "Apple Pro Keyboard M7803 USA"], ["17", "17″", "#d4dfe3", "800 MHz", "Apple Pro Keyboard M7803 USA"], ["20", "20″", "#d4dfe3", "1,25 GHz", "Apple Keyboard A1048 USA"]]},
   iBook_G4: {"cover": "12", "comparison": null, "variants": [["12", "12,1″", "#d4dfe3", "800 MHz", "Tastiera integrata USA · trackpad"], ["14", "14,1″", "#d4dfe3", "933 MHz", "Tastiera integrata USA · trackpad"]]},
   iBook_G3: {"cover": "12", "comparison": null, "variants": [["12", "12,1″", "#d4dfe3", "500 MHz", "Tastiera integrata USA · trackpad"], ["14", "14,1″", "#d4dfe3", "600 MHz", "Tastiera integrata USA · trackpad"]]},
   iBook_Clamshell: {"cover": "Blueberry", "comparison": null, "variants": [["Blueberry", "Blueberry", "#008fab", "300 MHz", "Tastiera integrata USA · trackpad"], ["Tangerine", "Tangerine", "#f2791e", "300 MHz", "Tastiera integrata USA · trackpad"], ["SE_Graphite", "Graphite SE", "#526472", "366 MHz", "Tastiera integrata USA · trackpad"], ["FW_Indigo", "Indigo FireWire", "#153894", "366 MHz", "Tastiera integrata USA · trackpad"], ["FW_Key_Lime", "Key Lime FireWire", "#a7d823", "366 MHz", "Tastiera integrata USA · trackpad"], ["FW_SE_Graphite", "Graphite SE FireWire", "#526472", "466 MHz", "Tastiera integrata USA · trackpad"], ["FW_SE_Key_Lime", "Key Lime SE FireWire", "#a7d823", "466 MHz", "Tastiera integrata USA · trackpad"]]},
@@ -429,6 +436,19 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Mac_mini_G4: '2005-01',
+  iMac_G5_iSight_20: '2005-10',
+  iMac_G5_iSight_17: '2005-10',
+  iMac_G5_20: '2004-08',
+  iMac_G5_17: '2004-08',
+  iMac_G5: '2004-08',
+  eMac_1420: '2005-05',
+  eMac_700: '2002-04',
+  eMac: '2002-04',
+  iMac_G4_20: '2003-11',
+  iMac_G4_17: '2002-07',
+  iMac_G4_15: '2002-01',
+  iMac_G4: '2002-01',
   iBook_G4_14: '2003-10',
   iBook_G4_12: '2003-10',
   iBook_G4: '2003-10',
@@ -709,7 +729,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
-  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', fianco: 'Fianco',
+  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', fianco: 'Fianco', diffusori: 'Apple Pro Speakers',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',

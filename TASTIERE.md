@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 124 computer con tastiera separata e 144 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 134 computer con tastiera separata e 144 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -91,6 +91,16 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [iMac G3 Snow · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Snow/tastiera) | 920 | 760 | 121,1% |
 | [iMac G3 Flower Power · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Flower_Power/tastiera) | 920 | 760 | 121,1% |
 | [iMac G3 Blue Dalmatian · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Blue_Dalmatian/tastiera) | 920 | 760 | 121,1% |
+| [iMac G4 15″](https://zurillion.github.io/RetroAssets/#iMac_G4_15/tastiera) | 920 | 766 | 120,1% |
+| [iMac G4 17″](https://zurillion.github.io/RetroAssets/#iMac_G4_17/tastiera) | 920 | 846 | 108,7% |
+| [iMac G4 20″](https://zurillion.github.io/RetroAssets/#iMac_G4_20/tastiera) | 870 | 982 | 88,6% |
+| [eMac 700 MHz](https://zurillion.github.io/RetroAssets/#eMac_700/tastiera) | 920 | 812 | 113,3% |
+| [eMac 1,42 GHz](https://zurillion.github.io/RetroAssets/#eMac_1420/tastiera) | 870 | 812 | 107,1% |
+| [iMac G5 17″](https://zurillion.github.io/RetroAssets/#iMac_G5_17/tastiera) | 870 | 852 | 102,1% |
+| [iMac G5 20″](https://zurillion.github.io/RetroAssets/#iMac_G5_20/tastiera) | 870 | 986 | 88,2% |
+| [iMac G5 iSight 17″](https://zurillion.github.io/RetroAssets/#iMac_G5_iSight_17/tastiera) | 870 | 852 | 102,1% |
+| [iMac G5 iSight 20″](https://zurillion.github.io/RetroAssets/#iMac_G5_iSight_20/tastiera) | 870 | 986 | 88,2% |
+| [Mac mini G4](https://zurillion.github.io/RetroAssets/#Mac_mini_G4/tastiera) | 870 | 330 | 263,6% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |
