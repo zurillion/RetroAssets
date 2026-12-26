@@ -40,11 +40,11 @@ Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commod
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Il browser genera il PNG senza mouse a 4096 pixel sul lato lungo. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 88 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 89 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 164 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 165 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -56,7 +56,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 165 disegni, varianti comprese. Su 130 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 166 disegni, varianti comprese. Su 131 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 35 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -99,7 +99,7 @@ Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e 
 
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
-**Accendi** si applica ai 51 disegni Macintosh, incluse le varianti. Sugli all-in-one la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+**Accendi** si applica ai 52 disegni Macintosh, incluse le varianti. Sugli all-in-one la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
 
 Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
 
@@ -316,6 +316,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1993 | [Apple Macintosh TV](https://zurillion.github.io/RetroAssets/#Macintosh_TV) · [Presentato il 25 ottobre](https://support.apple.com/en-us/112205). Scocca e tastiera nere, [sportellino del CD-ROM color platino](https://tidbits.com/1993/11/22/macintosh-tv-redux/), mela senza scritta e targhetta Macintosh TV. Disegno con monitor spento e tastiera USA, senza mouse e telecomando. |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |
 | Febbraio 1994 | [Apple Macintosh LC 575](https://zurillion.github.io/RetroAssets/#Macintosh_LC_575) · Lettore CD-ROM a cassetto. La [scheda Apple](https://support.apple.com/en-ca/112222) riporta novembre, ma il [Los Angeles Times del 3 febbraio](https://www.latimes.com/archives/la-xpm-1994-02-03-fi-18731-story.html) indicava già i prezzi dei due LC e la [descrizione tecnica Apple](https://savagetaylor.com/TIL/TIL14671.pdf) risale al 17 febbraio. |
+| Luglio 1994 | [Macintosh Quadra 630](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_quadra/specs/mac_quadra_630.html) · Apple Macintosh Color Display 14″, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Aprile 1995 | [Apple Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580) · [Presentato il 3 aprile](https://support.apple.com/en-us/112226). Configurazione con lettore CD-ROM a cassetto e Apple Keyboard II M0487 USA, scelta per il confronto con gli altri LC. Il [monitor differisce da quello del 575](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_580.html). Per LC 580 e Macintosh TV la scala segue le dimensioni Apple. Curvature, tinte, scritte e percorso del cavo sono stimati dalle foto. |
 | Aprile 1995 | [Power Macintosh 5200/75 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5200) · [Scheda Apple](https://support.apple.com/en-us/112109). Per gli all-in-one della serie 5000 la scala del computer segue le misure Apple. Ho usato la [AppleDesign Keyboard](https://i0.wp.com/applerescueofdenver.com/wp-content/uploads/apple-design-kybd-A-1.jpg) USA come riferimento comune, anche per le finiture nere. Curvature, fori delle griglie, caratteri, tinte e percorso del cavo sono stimati dalle fotografie. |
 | Agosto 1995 | [Power Macintosh 5300/100 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5300) · [Scheda Apple](https://support.apple.com/en-us/112106). |

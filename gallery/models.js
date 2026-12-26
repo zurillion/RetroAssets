@@ -1,5 +1,6 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Macintosh_Quadra_630", "Apple", "Macintosh Quadra 630", "#d9d4c7", "", "", "Quadra 630 Mac Apple M2980 Orchard", "AppleDesign Keyboard M2980 USA"],
   ["Macintosh_Centris_660AV", "Apple", "Macintosh Centris 660AV", "#b3d4cf", "", "", "Centris 660AV Mac Apple M3501 Movie Capture", "Apple Extended Keyboard II M3501 USA"],
   ["Macintosh_Centris_650", "Apple", "Macintosh Centris 650", "#c5d4de", "", "", "Centris 650 Mac Apple M3501 Sales", "Apple Extended Keyboard II M3501 USA"],
   ["Macintosh_Centris_610", "Apple", "Macintosh Centris 610", "#d9d4c7", "", "", "Centris 610 Mac Apple M3501 System Folder", "Apple Extended Keyboard II M3501 USA"],
@@ -346,6 +347,7 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_Quadra_630: '1994-07',
   Macintosh_Centris_660AV: '1993-07',
   Macintosh_Centris_650: '1993-02',
   Macintosh_Centris_610: '1993-02',

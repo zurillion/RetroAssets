@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 74 computer con tastiera separata e 90 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 75 computer con tastiera separata e 90 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -39,6 +39,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Macintosh Centris 610](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_610/tastiera) | 950 | 828 | 114,7% |
 | [Macintosh Centris 650](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_650/tastiera) | 950 | 660 | 143,9% |
 | [Macintosh Centris 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_660AV/tastiera) | 950 | 828 | 114,7% |
+| [Macintosh Quadra 630](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_630/tastiera) | 950 | 640 | 148,4% |
 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000/tastiera) | 728 | 810 | 89,9% |
 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000/tastiera) · [Amiga 2000 1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500/tastiera) · [Amiga 2000 2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500/tastiera) | 912 | 880 | 103,6% |
 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000/tastiera) · [Amiga 3000 UX](https://zurillion.github.io/RetroAssets/#Amiga_3000_UX/tastiera) | 997 | 816 | 122,2% |

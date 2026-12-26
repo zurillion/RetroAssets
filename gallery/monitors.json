@@ -17,7 +17,7 @@
   },
   "Color_14": {
     "name": "Apple Macintosh Color Display 14″",
-    "models": ["Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610"]
+    "models": ["Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630"]
   },
   "Color_16": {
     "name": "Apple Macintosh 16″ Color Display",
