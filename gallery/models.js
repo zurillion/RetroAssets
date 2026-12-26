@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Power_Macintosh_5500', 'Apple', 'Power Macintosh 5500', '#b9daca', '', '', 'PowerMac Power Mac 5500/225 5500/275 PowerPC 603ev M2980'],
+  ['Macintosh_Performa_5400_180', 'Apple', 'Macintosh Performa 5400/180', '#c4b8df', '', '', 'Performa 5400 nero black PPC 603e M2980', 'AppleDesign Keyboard nera · Layout USA'],
+  ['Power_Macintosh_5400', 'Apple', 'Power Macintosh 5400', '#c4d5e6', '', '', 'PowerMac Power Mac 5400/120 5400/180 PowerPC 603e M2980'],
+  ['Power_Macintosh_5300', 'Apple', 'Power Macintosh 5300/100 LC', '#dfcba9', '', '', 'PowerMac Power Mac 5300 LC PowerPC 603e M2980', 'AppleDesign Keyboard · Layout USA'],
+  ['Power_Macintosh_5200', 'Apple', 'Power Macintosh 5200/75 LC', '#b9daca', '', '', 'PowerMac Power Mac 5200 LC PowerPC 603 M2980', 'AppleDesign Keyboard · Layout USA'],
   ['Macintosh_LC_580', 'Apple', 'Macintosh LC 580', '#c4d5e6', '', '', 'Mac LC580 68LC040 M0487 CD-ROM', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_TV', 'Apple', 'Macintosh TV', '#d2b2c8', '', '', 'Mac TV MacTV 68030 M0487 CD-ROM televisione nero', 'Apple Keyboard II M0487 nera · Layout USA'],
   ['Macintosh_LC_575', 'Apple', 'Macintosh LC 575', '#c4d5e6', '', '', 'Mac LC575 68LC040 M0487 CD-ROM', 'Apple Keyboard II M0487 · Layout USA'],
@@ -83,6 +88,22 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Power_Macintosh_5400: {
+    cover: '120',
+    comparison: 'targhetta',
+    variants: [
+      ['120', '120 MHz', '#c4d5e6', 'Platino', 'AppleDesign Keyboard · Layout USA'],
+      ['180', '180 MHz', '#dfcba9', 'Platino', 'AppleDesign Keyboard · Layout USA']
+    ]
+  },
+  Power_Macintosh_5500: {
+    cover: '225',
+    comparison: 'targhetta',
+    variants: [
+      ['225', '225 MHz · Platino', '#b9daca', '5500/225', 'AppleDesign Keyboard · Layout USA'],
+      ['275', '275 MHz · Nero', '#c4b8df', '5500/275', 'AppleDesign Keyboard nera · Layout USA']
+    ]
+  },
   Macintosh_SE: {
     cover: 'Dual',
     comparison: 'lettore',
@@ -299,6 +320,13 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Power_Macintosh_5200: '1995-04',
+  Power_Macintosh_5300: '1995-08',
+  Power_Macintosh_5400: '1996-04',
+  Power_Macintosh_5400_180: '1996-10',
+  Macintosh_Performa_5400_180: '1996-08',
+  Power_Macintosh_5500: '1997-02',
+  Power_Macintosh_5500_275: '1997-03',
   Macintosh_TV: '1993-10',
   Macintosh_LC_580: '1995-04',
   Macintosh_LC_520: '1993-06',
