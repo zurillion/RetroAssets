@@ -122,7 +122,8 @@ for (const path of assets.filter(p=>p.endsWith('_fianco.svg'))) {
   const main = 'SVG/'+id+'.svg';
   const unitPath = 'SVG/More/'+id+'_unita.svg';
   const unit = paths.has(unitPath) && read(unitPath).toString();
-  for (const source of [main,powered[main]?.path].filter(Boolean)) {
+  const station = expectedViews[id]?.path;
+  for (const source of [main,powered[main]?.path,station,powered[station]?.path].filter(Boolean)) {
     for (const bare of mice.includes(id) ? [true,false] : [false]) {
       const expected = read(source).toString();
       const svg = gunzipSync(Buffer.from(data[(bare?'bare-side:':'side:')+source],'base64')).toString();

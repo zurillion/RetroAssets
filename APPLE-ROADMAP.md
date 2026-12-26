@@ -1,0 +1,41 @@
+# Apple · Dove riprendere
+
+La serie è in pausa. Il limite concordato per i Macintosh resta la generazione **PowerPC inclusa**. Prima di introdurre i Mac Intel va ridiscusso il limite. Per le convenzioni di disegno e la pubblicazione vedi [AGENTS.md](AGENTS.md) e [HANDOFF.md](HANDOFF.md).
+
+## Stato al passaggio di consegne
+
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 169 configurazioni Macintosh, di cui 54 all-in-one, 60 modulari e 55 portatili. Le quattro configurazioni Lisa sono conteggiate a parte. I totali includono varianti e postazioni.
+
+- [Lisa originale](https://zurillion.github.io/RetroAssets/?side=1&power=1#Lisa_1), [Lisa 2](https://zurillion.github.io/RetroAssets/?power=1#Lisa_2), [2/5](https://zurillion.github.io/RetroAssets/?power=1#Lisa_2_5) e [2/10](https://zurillion.github.io/RetroAssets/?power=1#Lisa_2_10). Conservare la differenza tra doppio Twiggy, avvio senza disco fisso, ProFile esterno e Widget interno. Il [Macintosh XL](https://zurillion.github.io/RetroAssets/?power=1#Macintosh_XL) riprende il 2/10 con MacWorks XL e CRT standard.
+- [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170/pannello) e postazioni [Duo 230 con Duo Dock](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#PowerBook_DuoDock_230) e [Duo 280c con Duo Dock II](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#PowerBook_DuoDockII_280c). Sono abbinamenti rappresentativi. I due portatili aperti conservano schede proprie.
+- **Mostra fianco** copre 48 configurazioni Macintosh e quattro Lisa. Ai 18 iMac G3 si aggiungono compatti fino al Color Classic II, XL, Twentieth Anniversary, G3 Blue & White, G4 Graphite, Quicksilver, Mirrored Drive Doors e Cube, G5, iMac G4, eMac, iMac G5 e Mac mini G4.
+- **Pannello superiore** copre tutti i 55 portatili, compresi i sette iBook Clamshell già disponibili. È un dettaglio selezionabile con il computer chiuso.
+
+## Prossima tappa suggerita · i 66 fianchi rimanenti
+
+Il conteggio riguarda le configurazioni da scrivania già presenti. Condividere la geometria solo dopo aver verificato prese d’aria, raccordi e aperture. Per i desktop bassi controllare l’altezza sul frontale anche quando la tavola principale mostra l’unità dall’alto.
+
+| Fatto | Gruppo | Configurazioni |
+| --- | --- | --- |
+| [ ] | All-in-one (13) | LC 520, 550, 575, 580, Macintosh TV, Power Macintosh 5200, 5300, 5400/120 e /180, Performa 5400/180, Power Macintosh 5500/225 e /275, G3 All-in-One |
+| [ ] | Macintosh II (8) | II, IIx, IIcx, IIci, IIfx, IIsi, IIvi, IIvx |
+| [ ] | LC modulari (5) | LC, II, III, III+, 475 |
+| [ ] | Centris e Quadra (13) | Centris 610, 650, 660AV. Quadra 605, 610, 630, 650, 660AV, 700, 800, 840AV, 900, 950 |
+| [ ] | Performa modulari (10) | 400, 450, 460, 475, 600, 630, 6200, 6300, 6360, 6400 |
+| [ ] | Power Macintosh (15) | 4400, 6100, 6500, 7100, 7200, 7300, 7500, 7600, 8100, 8500, 8600, 9500, 9600, G3 Desktop e Minitower |
+| [ ] | Postazioni Duo (2) | Duo Dock e Duo Dock II |
+
+## Altre piste da esaminare
+
+- [ ] **Varianti**. Confrontare i Performa con LC, Quadra e Power Macintosh, le versioni per la scuola e per i mercati esteri, in particolare il Giappone. Controllare anche le tastiere locali. Per modelli indistinguibili esternamente registrare l’alias nella ricerca o nelle note. Servono fotografie di differenze visibili per motivare un nuovo disegno.
+- [ ] **Server**. Censire Apple Workgroup Server, Macintosh Server G3 e G4, Xserve G4 e G5, incluse le configurazioni Cluster Node. Separare le scocche in comune con i desktop dalle macchine rack. Verificare unità, spie, porte e dotazione reale prima di proporre monitor e periferiche.
+- [ ] **Apple precedenti e paralleli al Mac**. Aprire un filone autonomo per Apple I, Apple II, II Plus, IIe, IIc, IIc Plus, IIGS, III e III Plus. Per Apple I distinguere la scheda dai contenitori costruiti dai proprietari. Per i successivi documentare monitor, tastiere, controller, floppy e schermate di avvio.
+- [ ] **Verifica fotografica**. Affinare le quote stimate del mouse Lisa, le legende JLPGA e le misure di profili e coperchi, soprattutto quando si trovano nuove fotografie ortogonali. Per JLPGA è confermato solo l’anno. Le scene accese sono ricostruzioni e i dettagli come feritoie e connettori sono semplificati.
+
+## Controlli per ripartire
+
+1. Confrontare l’elenco con [i profili](gallery/systems.mjs) e i file in [SVG/More](SVG/More). Per un profilo laterale usare il suffisso `_fianco.svg`, per il coperchio `_pannello.svg`.
+2. In [side.mjs](gallery/side.mjs) la scala dipende dall’altezza dell’unità. Per il Mac mini il fianco indica l’altezza del frontale con `data-height`. In una postazione il profilo segue la quota del gruppo `computer`.
+3. Eseguire `node gallery/update.mjs` e `node gallery/check.mjs`. Provare le combinazioni dei selettori e i download SVG e PNG, anche su schermo stretto. Pubblicare a gruppi e controllare GitHub Pages.
+
+Riferimenti fotografici per il confronto dei profili e dei coperchi. [SE](https://www.vectronicscollections.org/apple/macintoshse.php) · [Classic](https://www.applepc.org/classic) · [Color Classic](https://www.mac-museum.com/apple-geraete/macintosh-color-classic.html) · [Twentieth Anniversary](https://macpaw.space/en-US/exhibition/exhibits/29) · [G3](https://www.mac27.net/power-mac-g3-blue-white) · [G4 MDD](https://www.mac27.net/power-mac-g4-mdd) · [iMac G5](https://pc.watch.impress.co.jp/docs/2004/0831/apple.htm) · [Duo 230](https://oldcrap.org/2020/04/05/apple-macintosh-powerbook-duo-230/) · [PowerBook G3](https://allaboutstevejobs.com/pics/pics_products/mac_laptop/powerbook_g3)

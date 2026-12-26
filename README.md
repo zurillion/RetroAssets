@@ -105,6 +105,10 @@ I frontali del **1701** e del **1901** sono rappresentati con lo sportello chius
 
 Le scene vettoriali sono interpretazioni di interfacce dell’epoca. Versioni e risoluzioni seguono la [storia di AmigaOS](https://amigaos.net/content/10/history-amigaos), le [modalità video Amiga](https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_Workbench_Monitors) e la [cronologia di TOS](https://www.atarimuseum.de/tos.htm). I pixel rettangolari occupano la superficie visibile del tubo. Le combinazioni sono illustrative. Marchi, comandi, cavi, luminosità, colori delle spie e proporzioni dei monitor sono stimati. Il modello esatto del CRT dell’ATW800 resta incerto. Le spie accese rappresentano un istante di funzionamento, con attività dei lettori solo in alcune scene. Le viste originali conservano le tinte iniziali delle lenti.
 
+### Apple · Viste e varianti
+
+[Stato della serie e lavoro da riprendere](APPLE-ROADMAP.md). Con **Mostra fianco** puoi affiancare il profilo a 52 configurazioni, dal [Lisa](https://zurillion.github.io/RetroAssets/?side=1&power=1#Lisa_1) al [Power Mac G5 con monitor](https://zurillion.github.io/RetroAssets/?monitor=1&power=1&side=1#Power_Macintosh_G5). Per i 55 portatili apri **Pannello superiore** per il coperchio chiuso, ad esempio sul [170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170/pannello). Profondità, raggi e particolari dei gusci sono stimati dalle fotografie.
+
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
 **Accendi** si applica a 169 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
@@ -164,8 +168,8 @@ Gli abbinamenti sono scelte illustrative fra monitor Apple dell’epoca. Le conf
 | [Macintosh Portrait Display](https://support.apple.com/en-us/112401) | IIci, Quadra 700 |
 | [Macintosh Two-Page Monochrome Display](https://support.apple.com/en-am/112405) | IIfx |
 | [Macintosh 12″ RGB Display](https://support.apple.com/en-us/112397) | LC, LC II |
-| [Macintosh Color Display 14″](https://support.apple.com/en-us/112398) | IIvi, IIvx, LC III, LC III+, LC 475, Quadra 605 e 610, Centris 610, Quadra 630, Performa 400, 450, 460, 475 e 600, Power Macintosh 6100 |
-| [Macintosh 16″ Color Display](https://support.apple.com/en-us/112042) | Quadra 650, 800, 900 e 950, Centris 650 |
+| [Macintosh Color Display 14″](https://support.apple.com/en-us/112398) | IIvi, IIvx, LC III, LC III+, LC 475, Quadra 605 e 610, Centris 610, Quadra 630, Performa 400, 450, 460, 475 e 600, Power Macintosh 6100, Duo Dock |
+| [Macintosh 16″ Color Display](https://support.apple.com/en-us/112042) | Quadra 650, 800, 900 e 950, Centris 650, Duo Dock II |
 | [AudioVision 14 Display](https://support.apple.com/en-qa/112392) | Quadra 660AV e 840AV, Centris 660AV, Power Macintosh 7100 e 8100 |
 | Multiple Scan 15 Display | Performa 630, 6200, 6300, 6360 e 6400, Power Macintosh 4400, 6500 e 7200 |
 | Multiple Scan 17 Display | Power Macintosh 7300, 7500, 7600, 8500, 8600, 9500, 9600 e G3 beige |
