@@ -1,3 +1,4 @@
+import { beside } from './side.mjs';
 import { keyboardMeasurements } from './keyboards.mjs';
 import { withoutMouse, mice, mouseNames, mouseSizes, mouseDetail, mouseFile, refreshMouse } from './mouse.mjs';
 // Eseguire dalla radice con Node. L'opzione --thumbs richiede ImageMagick.
@@ -55,16 +56,25 @@ async function version(path) {
   const bytes = await readFile(new URL(path, root));
   return createHash('sha256').update(bytes).digest('hex').slice(0, 12);
 }
-// Una risorsa compressa per macchina, caricata solo se si nasconde il mouse.
+// Carica la risorsa compressa solo per il fianco o la vista senza mouse.
 // Anche da file:// il browser può leggere lo script locale senza richieste fetch.
 const bareVersions = {};
 const {gzipSync} = await import('node:zlib');
 await mkdir(new URL('gallery/bare/',root),{recursive:true});
-for (const id of mice) {
+const sideIds = assets.filter(f=>f.endsWith('_fianco.svg')).map(f=>f.slice(9,-11));
+for (const id of new Set([...mice,...sideIds])) {
+  const side = sideIds.includes(id) && await readFile(new URL('SVG/More/'+id+'_fianco.svg',root),'utf8');
+  const unitPath = 'SVG/More/'+id+'_unita.svg';
+  const unit = side && assets.includes(unitPath) && await readFile(new URL(unitPath,root),'utf8');
   const bundle = {};
   for (const source of ['SVG/'+id+'.svg',monitorViews[id]?.path].filter(Boolean)) {
     for (const path of [source,powerViews[source]?.path].filter(Boolean)) {
-      const drawing = withoutMouse(await readFile(new URL(path,root),'utf8'));
+      const original = await readFile(new URL(path,root),'utf8');
+      const drawing = mice.includes(id) ? withoutMouse(original) : original;
+      if (side) {
+        bundle['side:'+path] = gzipSync(beside(original,side,unit),{level:9}).toString('base64');
+        if (mice.includes(id)) bundle['bare-side:'+path] = gzipSync(beside(drawing,side,unit),{level:9}).toString('base64');
+      }
       bundle[path] = gzipSync(drawing,{level:9}).toString('base64');
     }
   }

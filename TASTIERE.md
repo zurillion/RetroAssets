@@ -19,6 +19,8 @@ Le dimensioni sono in millimetri, nell’ordine larghezza × profondità. La per
 
 La stessa periferica può accompagnare chassis diversi. Le misure usate per le tastiere ADB sono 418 × 142 per la [Standard M0116](https://www.dimensioncupertino.com/producto/index.php?id=apple-standard-keyboard-1987&lang=en), 405 × 151 per la [Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf), 475 × 195 per la [Extended Keyboard II M3501](https://savagetaylor.com/til/TIL05214.pdf#page=2) e 475 × 175 per la [AppleDesign M2980](https://savagetaylor.com/TIL/TIL15984.pdf#page=1). Per il TT030 il riferimento è la tastiera da 498 × 170 rilevata dall’[Atari Museum](https://atarimuseum.de/st_peri.htm). Le dimensioni rilevate su un esemplare possono differire dalle quote arrotondate dei produttori.
 
+Il tasto Command delle M0110 e M0110A riporta il solo ⌘. Sulla [Apple Standard Keyboard M0116](https://deskthority.net/wiki/images/7/75/Apple_M0116_full.jpg) e sulle successive tastiere Apple qui rappresentate compare anche la mela a contorno. La [USB Keyboard M2452](https://www.mercari.com/us/item/m88496138964/) ha il pulsante di accensione incassato nella fascia rigata sopra la separazione fra tastiera e tastierino. Le legende sono tracciati vettoriali. Caratteri, spaziature e dimensioni sono ricostruzioni da fotografie, con varianti per serie e layout.
+
 Per le tastiere USB le larghezze sono stime arrotondate. La M2452 compatta misura circa 390 mm, la Pro Keyboard M7803 circa 460 mm e la [A1048](https://www.karedalga.com/apple-usb-keyboard-a1048) circa 435 mm. Le tavole usano la disposizione statunitense.
 
 ## Varianti e legende

@@ -136,7 +136,7 @@ Il [Mac mini G4](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Mac_
 
 ### [iMac G3](https://zurillion.github.io/RetroAssets/#iMac_G3)
 
-Scegli una finitura e apri **Fianco** per vedere il guscio traslucido. I motivi Flower Power e Blue Dalmatian sono ricostruzioni vettoriali. La selezione distingue il lettore a cassetto da quello a fessura e riporta una configurazione rappresentativa per colore, senza duplicare tutte le frequenze.
+Attiva [**Mostra fianco**](https://zurillion.github.io/RetroAssets/?side=1&power=1#iMac_G3_Flower_Power) per vedere il profilo a destra della vista frontale, anche nei download SVG e PNG. La preferenza è indipendente da **Accendi** e **Mostra mouse**. Scegli una finitura e apri **Fianco** per vedere il guscio traslucido. I motivi Flower Power e Blue Dalmatian sono ricostruzioni vettoriali. La selezione distingue il lettore a cassetto da quello a fessura e riporta una configurazione rappresentativa per colore, senza duplicare tutte le frequenze.
 
 ### Portatili Apple
 

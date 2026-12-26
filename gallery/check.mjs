@@ -1,3 +1,4 @@
+import { beside } from './side.mjs';
 // Verifica offline, in sola lettura. Eseguire su un checkout completo.
 import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -112,6 +113,22 @@ for (const id of mice) {
       const drawing = gunzipSync(Buffer.from(data[path],'base64')).toString();
       check(!drawing.includes('id="mouse"') && drawing === withoutMouse(read(path).toString()),
         'Disegno senza mouse · '+path);
+    }
+  }
+}
+for (const path of assets.filter(p=>p.endsWith('_fianco.svg'))) {
+  const id = path.slice(9,-11);
+  const data = JSON.parse(read('gallery/bare/'+id+'.js').toString().slice('registerDrawings('.length,-3));
+  const main = 'SVG/'+id+'.svg';
+  const unitPath = 'SVG/More/'+id+'_unita.svg';
+  const unit = paths.has(unitPath) && read(unitPath).toString();
+  for (const source of [main,powered[main]?.path].filter(Boolean)) {
+    for (const bare of mice.includes(id) ? [true,false] : [false]) {
+      const expected = read(source).toString();
+      const svg = gunzipSync(Buffer.from(data[(bare?'bare-side:':'side:')+source],'base64')).toString();
+      check(svg===beside(bare ? withoutMouse(expected) : expected,read(path).toString(),unit),'Fianco non aggiornato · '+source);
+      const ids = [...svg.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
+      check(new Set(ids).size===ids.length && ids.includes('fianco'),'Gruppi del fianco · '+source);
     }
   }
 }

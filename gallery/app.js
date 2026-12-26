@@ -161,6 +161,11 @@ function showDate(time,item) {
   else time.removeAttribute('datetime');
 }
 
+const sideSwitch = $('show-side'), viewerSide = $('viewer-side');
+const hasSide = item => item.views.some(v=>v.key==='fianco');
+function drawingKey(path, bare, side) {
+  return side ? (bare ? 'bare-side:' : 'side:')+path : path;
+}
 const mouseSwitch = $('show-mouse'), viewerMouse = $('viewer-mouse');
 const bundles = new Map(), packed = new Map(), plain = new Map();
 function registerDrawings(data) {
@@ -184,7 +189,7 @@ async function bareDrawing(id,path) {
   return plain.get(path);
 }
 
-function showBare(id) { return !mouseSwitch.checked && !!bareVersions[id]; }
+function showBare(id) { return !mouseSwitch.checked && !!mouseNames[id]; }
 let viewerRequest = 0;
 const pngButton = $('png-file'), pngSize = $('png-size'), pngStatus = $('png-status');
 const svgFolder = $('svg-folder');
@@ -307,14 +312,16 @@ function setPreview(item) {
   const monitor = activeMonitor(preview);
   const alt = activePower(monitor?.path || item.views[0].path) || monitor;
   const badge = item.tile.querySelector('.badge-preview');
+  const side = sideSwitch.checked && hasSide(preview);
   if (badge) {
+    badge.hidden = side;
     const comparison = item.views.find(v=>v.key===item.comparison);
     badge.src = assetURL(activePower(comparison.path)?.path || comparison.path);
   }
-  if (showBare(preview.id)) {
+  if (side || showBare(preview.id)) {
     img.onerror = null;
     img.removeAttribute('src');
-    img.loadBare = () => bareDrawing(preview.id,alt?.path || item.views[0].path).then(url=>{
+    img.loadBare = () => bareDrawing(preview.id,drawingKey(alt?.path || item.views[0].path,showBare(preview.id),side)).then(url=>{
       if (request === img.request) img.src = url;
     }).catch(()=>{ if (request === img.request) img.alt = 'Anteprima non disponibile'; });
     waiting.observe(img);
@@ -383,6 +390,7 @@ function makeTile(item, inFamily = false) {
     if (comparison) {
       const badge = document.createElement('img');
       badge.className = 'badge-preview';
+      badge.hidden = sideSwitch.checked && comparison.key==='fianco';
       badge.src = assetURL(activePower(comparison.path)?.path || comparison.path);
       badge.alt = '';
       tile.querySelector('.caption').before(badge);
@@ -475,6 +483,10 @@ function setFamily(group) {
   const tools = $('preview-tools');
   if (group) $('family').querySelector('.intro').append(tools);
   else $('collection').querySelector('.layout').before(tools);
+  const lateral = group?.variants.some(hasSide);
+  if (lateral) tools.before(sideSwitch.parentElement);
+  else powerSwitch.parentElement.before(sideSwitch.parentElement);
+  sideSwitch.setAttribute('aria-controls', lateral ? 'variants' : 'grid');
   tools.hidden = group ? group.variants.length < 2 : grid.classList.contains('list');
   previewSize.setAttribute('aria-controls', group ? 'variants' : 'grid');
   resizePreviews();
@@ -506,12 +518,16 @@ function show(item, part = item.views[0]) {
   const svgPath = powered?.path || source;
   const modular = !part.key && !!monitorViews[item.id];
   viewerSwitch.parentElement.hidden = !modular;
-  const hasMouse = !part.key && !!bareVersions[item.id];
+  const hasMouse = !part.key && !!mouseNames[item.id];
+  const supportsSide = !part.key && hasSide(item);
+  const side = supportsSide && sideSwitch.checked;
+  viewerSide.parentElement.hidden = !supportsSide;
+  viewerSide.checked = sideSwitch.checked;
   const bare = hasMouse && !mouseSwitch.checked;
   const request = ++viewerRequest;
   viewerMouse.parentElement.hidden = !hasMouse;
   viewerMouse.checked = mouseSwitch.checked;
-  $('monitor-control').hidden = !hasMouse && !modular && !powerViews[powerSource];
+  $('monitor-control').hidden = !hasMouse && !supportsSide && !modular && !powerViews[powerSource];
   viewerSwitch.checked = monitorSwitch.checked;
   viewerPower.checked = powerSwitch.checked;
   const hint = modular && !monitor && powerSwitch.checked && !powered
@@ -533,8 +549,8 @@ function show(item, part = item.views[0]) {
   viewer.style.setProperty('--hue',item.hue);
   document.title = [titleOf(item),part.key && viewLabel(item,part),'RetroAssets'].filter(Boolean).join(' · ');
   const svgLink = $('svg-file');
-  svgLink.hidden = bare;
-  svgLink.download = svgPath.split('/').pop().replace('.svg', bare ? '_senza_mouse.svg' : '.svg');
+  svgLink.hidden = bare || side;
+  svgLink.download = svgPath.split('/').pop().replace('.svg', (side ? '_con_fianco' : '')+(bare ? '_senza_mouse.svg' : '.svg'));
   svgLink.href = assetURL(svgPath);
   svgLink.title = 'Scarica '+svgLink.download;
   pngButton.disabled = true;
@@ -546,7 +562,7 @@ function show(item, part = item.views[0]) {
   $('raw-link').href = 'https://github.com/'+repo+'/blob/main/'+svgPath.split('/').map(encodeURIComponent).join('/');
   if (!viewer.open) viewer.showModal();
   fit();
-  image.alt = titleOf(item) + (monitor ? ' con '+monitor.name : part.key ? ', ' + viewLabel(item,part) : '')
+  image.alt = titleOf(item) + (side ? ', con fianco a destra' : '') + (monitor ? ' con '+monitor.name : part.key ? ', ' + viewLabel(item,part) : '')
     + (powered ? ', ' + (powered.label || 'spia accesa') : '');
   const panel = !part.key && !monitor && !powered && separateFronts.has(item.group || item.id) && item.views.find(v => v.key === 'frontale');
   front.hidden = !panel;
@@ -569,13 +585,13 @@ function show(item, part = item.views[0]) {
     front.onload = front.onerror = null;
     front.removeAttribute('src');
   }
-  if (!bare) {
+  if (!bare && !side) {
     image.src = assetURL(svgPath);
     ready();
     return;
   }
   image.removeAttribute('src');
-  bareDrawing(item.id,svgPath).then(url=>{
+  bareDrawing(item.id,drawingKey(svgPath,bare,side)).then(url=>{
     if (request !== viewerRequest || !viewer.open) return;
     image.onload = () => {
       if (request !== viewerRequest) return;
@@ -794,6 +810,7 @@ theme(prefs.read('theme')==='night');
 layout(prefs.read('view')==='list');
 const savedSort = prefs.read('sort');
 if ([...sort.options].some(option=>option.value===savedSort)) sort.value = savedSort;
+bindSwitch('side',sideSwitch,viewerSide);
 bindSwitch('mouse',mouseSwitch,viewerMouse);
 bindSwitch('monitor',monitorSwitch,viewerSwitch);
 bindSwitch('power',powerSwitch,viewerPower);

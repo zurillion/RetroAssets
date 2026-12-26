@@ -809,6 +809,7 @@ function deviceKey(item,view) {
 }
 
 function viewLabel(item,view) {
+  if (view.key==='targhetta' && /^Power_Macintosh_(G3_Blue_and_White|G4_Graphite|G4_Quicksilver)$/.test(item.id)) return 'Altoparlante';
   return controllerLabels[deviceKey(item,view)] || view.label;
 }
 
