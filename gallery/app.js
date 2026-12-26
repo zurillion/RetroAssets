@@ -15,7 +15,7 @@ function assetURL(path) {
   return './' + encoded + (version ? '?v=' + version : '');
 }
 const serial = n => String(n).padStart(2, '0');
-const normalize = str => str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g, '');
+const normalize = str => str.toLowerCase().replace(/\+(?=\s|$)/g,'plus').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g, '');
 const titleOf = item => [item.name, item.variation].filter(Boolean).join(' · ');
 const prefs = {
   read(key) { try { return localStorage.getItem('retro.'+key); } catch { return ''; } },
