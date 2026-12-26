@@ -1,6 +1,17 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  PowerBook_550c: ["7.5.1", 640, 480, "movie", "Fuji", {"width": 634, "control": "trackpad", "label": "LCD 10,4″ colore attivo", "levels": 0}],
+  PowerBook_540c: ["7.1.1", 640, 480, "paint", "Sunset", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ colore attivo", "levels": 0}],
+  PowerBook_540: ["7.1.1", 640, 480, "notes", "Project", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ 16 grigi attivo", "levels": 16, "tone": [[21, 23, 30], [223, 230, 237]]}],
+  PowerBook_520c: ["7.1.1", 640, 480, "chart", "Sales", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ colore passivo", "levels": 0}],
+  PowerBook_520: ["7.1.1", 640, 480, "finder", "HD", {"width": 579, "control": "trackpad", "label": "LCD 9,5″ 16 grigi passivo", "levels": 16, "tone": [[27, 33, 49], [192, 205, 214]]}],
+  PowerBook_Duo_280c: ["7.1", 640, 480, "movie", "Preview", {"width": 512, "control": "trackball", "label": "LCD 8,4″ colore attivo", "levels": 0}],
+  PowerBook_Duo_280: ["7.1", 640, 400, "spread", "Invoices", {"width": 588, "control": "trackball", "label": "LCD 9,1″ 16 grigi attivo", "levels": 16, "tone": [[21, 23, 30], [223, 230, 237]]}],
+  PowerBook_Duo_270c: ["7.1", 640, 480, "paint", "Lagoon", {"width": 512, "control": "trackball", "label": "LCD 8,4″ colore attivo", "levels": 0}],
+  PowerBook_Duo_250: ["7.1", 640, 400, "notes", "Memo", {"width": 588, "control": "trackball", "label": "LCD 9,1″ 16 grigi attivo", "levels": 16, "tone": [[21, 23, 30], [223, 230, 237]]}],
+  PowerBook_Duo_230: ["7.1", 640, 400, "calc", "Desk", {"width": 588, "control": "trackball", "label": "LCD 9,1″ 16 grigi passivo", "levels": 16, "tone": [[27, 33, 49], [192, 205, 214]]}],
+  PowerBook_Duo_210: ["7.1", 640, 400, "write", "Outline", {"width": 588, "control": "trackball", "label": "LCD 9,1″ 16 grigi passivo", "levels": 16, "tone": [[27, 33, 49], [192, 205, 214]]}],
   PowerBook_180c: ["7.1", 640, 480, "movie", "Sailing", {"width": 512, "control": "trackball", "label": "LCD 8,4″ colore attivo", "levels": 0}],
   PowerBook_180: ["7.1", 640, 400, "calc", "Accounts", {"width": 633, "control": "trackball", "label": "LCD 9,8″ 16 grigi attivo", "levels": 16, "tone": [[21, 23, 30], [223, 230, 237]]}],
   PowerBook_165c: ["7.1", 640, 400, "paint", "Marina", {"width": 575, "control": "trackball", "label": "LCD 8,9″ colore passivo", "levels": 0}],

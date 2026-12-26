@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 106 computer con tastiera separata e 103 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 106 computer con tastiera separata e 114 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -127,6 +127,17 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [PowerBook 165c](https://zurillion.github.io/RetroAssets/#PowerBook_165c/tastiera) | 785 | 871 | 90,1% |
 | [PowerBook 180](https://zurillion.github.io/RetroAssets/#PowerBook_180/tastiera) | 785 | 871 | 90,1% |
 | [PowerBook 180c](https://zurillion.github.io/RetroAssets/#PowerBook_180c/tastiera) | 785 | 871 | 90,1% |
+| [PowerBook Duo 210](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_210/tastiera) | 766 | 831 | 92,2% |
+| [PowerBook Duo 230](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_230/tastiera) | 766 | 831 | 92,2% |
+| [PowerBook Duo 250](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_250/tastiera) | 766 | 831 | 92,2% |
+| [PowerBook Duo 270c](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_270c/tastiera) | 766 | 831 | 92,2% |
+| [PowerBook Duo 280](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_280/tastiera) | 766 | 831 | 92,2% |
+| [PowerBook Duo 280c](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_280c/tastiera) | 766 | 831 | 92,2% |
+| [PowerBook 520](https://zurillion.github.io/RetroAssets/#PowerBook_520/tastiera) | 804 | 889 | 90,4% |
+| [PowerBook 520c](https://zurillion.github.io/RetroAssets/#PowerBook_520c/tastiera) | 804 | 889 | 90,4% |
+| [PowerBook 540](https://zurillion.github.io/RetroAssets/#PowerBook_540/tastiera) | 804 | 889 | 90,4% |
+| [PowerBook 540c](https://zurillion.github.io/RetroAssets/#PowerBook_540c/tastiera) | 804 | 889 | 90,4% |
+| [PowerBook 550c](https://zurillion.github.io/RetroAssets/#PowerBook_550c/tastiera) | 804 | 889 | 90,4% |
 | [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |

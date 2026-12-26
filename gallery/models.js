@@ -1,5 +1,16 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["PowerBook_550c", "Apple", "PowerBook 550c", "#c1d9d4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_550c LCD 10,4″ colore attivo trackpad 550c", "Tastiera integrata JIS · trackpad"],
+  ["PowerBook_540c", "Apple", "PowerBook 540c", "#c1d9d4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_540c LCD 9,5″ colore attivo trackpad 540c", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_540", "Apple", "PowerBook 540", "#c1d9d4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_540 LCD 9,5″ 16 grigi attivo trackpad 540", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_520c", "Apple", "PowerBook 520c", "#c1d9d4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_520c LCD 9,5″ colore passivo trackpad 520c", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_520", "Apple", "PowerBook 520", "#c1d9d4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_520 LCD 9,5″ 16 grigi passivo trackpad 520", "Tastiera integrata USA · trackpad"],
+  ["PowerBook_Duo_280c", "Apple", "PowerBook Duo 280c", "#d3cce4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_Duo_280c LCD 8,4″ colore attivo trackball Duo 280c", "Tastiera integrata USA · trackball"],
+  ["PowerBook_Duo_280", "Apple", "PowerBook Duo 280", "#d3cce4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_Duo_280 LCD 9,1″ 16 grigi attivo trackball Duo 280", "Tastiera integrata USA · trackball"],
+  ["PowerBook_Duo_270c", "Apple", "PowerBook Duo 270c", "#d3cce4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_Duo_270c LCD 8,4″ colore attivo trackball Duo 270c", "Tastiera integrata USA · trackball"],
+  ["PowerBook_Duo_250", "Apple", "PowerBook Duo 250", "#d3cce4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_Duo_250 LCD 9,1″ 16 grigi attivo trackball Duo 250", "Tastiera integrata USA · trackball"],
+  ["PowerBook_Duo_230", "Apple", "PowerBook Duo 230", "#d3cce4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_Duo_230 LCD 9,1″ 16 grigi passivo trackball Duo 230", "Tastiera integrata USA · trackball"],
+  ["PowerBook_Duo_210", "Apple", "PowerBook Duo 210", "#d3cce4", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_Duo_210 LCD 9,1″ 16 grigi passivo trackball Duo 210", "Tastiera integrata USA · trackball"],
   ["PowerBook_180c", "Apple", "PowerBook 180c", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_180c LCD 8,4″ colore attivo trackball 180c", "Tastiera integrata USA · trackball"],
   ["PowerBook_180", "Apple", "PowerBook 180", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_180 LCD 9,8″ 16 grigi attivo trackball 180", "Tastiera integrata USA · trackball"],
   ["PowerBook_165c", "Apple", "PowerBook 165c", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_165c LCD 8,9″ colore passivo trackball 165c", "Tastiera integrata USA · trackball"],
@@ -391,6 +402,17 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  PowerBook_550c: '1995-05',
+  PowerBook_540c: '1994-05',
+  PowerBook_540: '1994-05',
+  PowerBook_520c: '1994-05',
+  PowerBook_520: '1994-05',
+  PowerBook_Duo_280c: '1994-05',
+  PowerBook_Duo_280: '1994-05',
+  PowerBook_Duo_270c: '1993-10',
+  PowerBook_Duo_250: '1993-10',
+  PowerBook_Duo_230: '1992-10',
+  PowerBook_Duo_210: '1992-10',
   PowerBook_180c: '1993-06',
   PowerBook_180: '1992-10',
   PowerBook_165c: '1993-02',
