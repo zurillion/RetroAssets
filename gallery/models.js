@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ['Macintosh_IIvx', 'Apple', 'Macintosh IIvx', '#b9daca', '', '', 'Mac IIvx Mac 2vx 68030 32 MHz M0487 ADB CD-ROM', 'Apple Keyboard II M0487 · Layout USA'],
+  ['Macintosh_IIvi', 'Apple', 'Macintosh IIvi', '#c4d5e6', '', '', 'Mac IIvi Mac 2vi 68030 16 MHz M0487 ADB', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_IIsi', 'Apple', 'Macintosh IIsi', '#bfcfda', '', '', 'Mac IIsi Mac 2si 68030 M0487 ADB', 'Apple Keyboard II M0487 · Layout USA'],
   ['Macintosh_IIfx', 'Apple', 'Macintosh IIfx', '#d2b2c8', '', '', 'Mac IIfx Mac 2fx 68030 M0116 ADB', 'Apple M0116 · Layout USA'],
   ['Macintosh_IIci', 'Apple', 'Macintosh IIci', '#c4b8df', '', '', 'Mac IIci Mac 2ci 68030 M0116 ADB', 'Apple M0116 · Layout USA'],
@@ -328,6 +330,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Macintosh_IIvi: '1992-10',
+  Macintosh_IIvx: '1992-10',
   Macintosh_II: '1987-03',
   Macintosh_IIx: '1988-09',
   Macintosh_IIcx: '1989-03',
