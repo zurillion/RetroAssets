@@ -18,34 +18,35 @@ if (process.argv.includes('--mice')) {
     await writeFile(new URL(mouseFile(id),root),mouseDetail(id));
   }
 }
+function preview(path,thumb) {
+  execFileSync('magick',['-background','none','-density','144',path,
+    '-resize','960x780>','-quality','91','-strip',thumb],{cwd:root});
+}
 const rebuild = process.argv.includes('--monitors');
 if (rebuild) {
-  for (const dir of ['SVG/Monitor','PNG/Monitor','gallery/thumbs/Monitor'])
+  for (const dir of ['SVG/Monitor','gallery/thumbs/Monitor'])
     await mkdir(new URL(dir+'/',root),{recursive:true});
   for (const [id,view] of Object.entries(monitorViews)) {
     await writeFile(new URL(view.path,root),compose(id));
-    execFileSync('magick',['-background','none','-density','144',view.path,view.png],{cwd:root});
   }
 }
 if (rebuild || process.argv.includes('--thumbs')) {
-  for (const {png,thumb} of Object.values(monitorViews))
-    execFileSync('magick',[png,'-resize','960x780>','-quality','91','-strip',thumb],{cwd:root});
+  for (const {path,thumb} of Object.values(monitorViews))
+    preview(path,thumb);
 }
 const powerViews = powerIndex();
-for (const dir of ['SVG', 'SVG/More', 'PNG']) {
+for (const dir of ['SVG', 'SVG/More']) {
   for (const f of (await readdir(new URL(dir + '/', root))).sort()) {
-    if (!f.startsWith('.') && f.endsWith(dir === 'PNG' ? '.png' : '.svg')) assets.push(dir + '/' + f);
+    if (!f.startsWith('.') && f.endsWith('.svg')) assets.push(dir + '/' + f);
   }
 }
 const thumbDir = new URL('gallery/thumbs/',root);
 await mkdir(thumbDir,{recursive:true});
 if (process.argv.includes('--thumbs')) {
-  for (const path of assets.filter(path => path.startsWith('PNG/'))) {
-    const id = path.slice(4, -4);
-    if (!assets.includes('SVG/' + id + '.svg')) continue;
-    execFileSync('magick',[path, '-resize', '960x780>', '-quality', '91', '-strip',
-      'gallery/thumbs/' + id + '.webp'], { cwd: root });
-  }
+  for (const path of assets.filter(path => !path.startsWith('SVG/More/')))
+    preview(path,'gallery/thumbs/'+path.slice(4,-4)+'.webp');
+  for (const {path,thumb} of Object.values(powerViews))
+    if (thumb) preview(path,thumb);
 }
 const thumbs = (await readdir(thumbDir)).filter(f=>f.endsWith('.webp'))
   .map(f=>f.slice(0,-5)).filter(id=>assets.includes('SVG/'+id+'.svg')).sort();

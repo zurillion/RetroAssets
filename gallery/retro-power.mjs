@@ -109,7 +109,6 @@ export function* retroPowered() {
       const view={path:'SVG/'+base+'.svg'};
       if(result.visible) view.label=sceneInfo(id).label;
       if(!path.startsWith('SVG/More/')) {
-        view.png='PNG/'+base+'.png';
         view.thumb='gallery/thumbs/'+base+'.webp';
       }
       yield {source,view,svg:result.svg};

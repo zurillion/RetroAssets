@@ -9,8 +9,8 @@
 ### Stato alla chiusura della chat
 
 - **Mostra mouse** · Il comando è indipendente da Accendi e Mostra monitor. `node gallery/update.mjs` genera i pacchetti compressi `gallery/bare/` per browser e consultazione offline. Verifica anche `?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV` e i download ricavati dalla tavola senza mouse.
-- **Mouse** · 120 configurazioni con mouse esterno e 94 dettagli, alcuni condivisi. Vedi [MOUSE.md](MOUSE.md) e `gallery/mouse.mjs`. Nel gruppo SVG `mouse`, `data-keyboard` registra l’angolo inferiore destro di tastiera o computer integrato e `data-frame` la larghezza e il viewBox precedenti. Per una nuova macchina usa `withMouse(svg,id,right,bottom)` sulla tavola originale. Per aggiornare le esistenti usa `node gallery/update.mjs --mice`, rigenera anche monitor, accensioni, PNG e anteprime interessati, poi aggiorna di nuovo l’inventario. I frontali separati Atari mantengono la scala dell’unità anche con il mouse a lato.
-- **Tastiere** · Mantieni allineati il disegno completo, il dettaglio anche se condiviso e [le proporzioni](TASTIERE.md). Controlla i bordi dei cursori e le legende secondarie nello zoom. Il CD32 ha solo il gamepad. Per 128D e 128DCR applica lo stesso fattore di scala a tastiera e frontale nella vista monitor. Conserva la striscia rimovibile del TI-99/4A, le funzioni specifiche del 2068 e la variante artistica 128K nei colori del 48K. Rigenera anche le viste con monitor e accese interessate e i relativi PNG e WebP.
+- **Mouse** · 120 configurazioni con mouse esterno e 94 dettagli, alcuni condivisi. Vedi [MOUSE.md](MOUSE.md) e `gallery/mouse.mjs`. Nel gruppo SVG `mouse`, `data-keyboard` registra l’angolo inferiore destro di tastiera o computer integrato e `data-frame` la larghezza e il viewBox precedenti. Per una nuova macchina usa `withMouse(svg,id,right,bottom)` sulla tavola originale. Per aggiornare le esistenti usa `node gallery/update.mjs --mice`, rigenera anche monitor, accensioni e anteprime interessati, poi aggiorna di nuovo l’inventario. I frontali separati Atari mantengono la scala dell’unità anche con il mouse a lato.
+- **Tastiere** · Mantieni allineati il disegno completo, il dettaglio anche se condiviso e [le proporzioni](TASTIERE.md). Controlla i bordi dei cursori e le legende secondarie nello zoom. Il CD32 ha solo il gamepad. Per 128D e 128DCR applica lo stesso fattore di scala a tastiera e frontale nella vista monitor. Conserva la striscia rimovibile del TI-99/4A, le funzioni specifiche del 2068 e la variante artistica 128K nei colori del 48K. Rigenera anche le viste con monitor e accese interessate e i relativi WebP.
 - **Schermate accese** · In `gallery/`, `screen-type.mjs` contiene le matrici dei caratteri a passo fisso e `mac-type.mjs` i caratteri proporzionali. Conserva la griglia logica di ogni scena e adatta i pixel al display solo in composizione. Dopo modifiche ai caratteri comuni rigenera con `node gallery/render-home.mjs`, `node gallery/render-retro.mjs` e `node gallery/render-power.mjs` con Sharp disponibile. Verifica sia la scena isolata sia l’esportazione sul monitor. `gallery/check.mjs` controlla anche le dimensioni interne e la descrizione della modalità video.
 - **Monitor e TV** · 42 master SVG in `gallery/monitors/` per 162 abbinamenti. Riusa i marchi a tracciati dei disegni hardware. Non usare `pixel.mjs` per etichette, numeri o serigrafie della scocca. Controlla foto frontali, standard video e ingressi. I 17 schermi del gruppo home includono il CM 8500 per VG-8020, il Vision QL e l’AppleColor Composite Monitor IIc per il Plus. Oric-1 e Atmos sono mostrati con un TV PAL. Amiga 1000 USA usa il 1080 e Amiga 500 prima serie il 1081 per la scena PAL.
 - **Commodore 1701 e 1901** · I due master SVG adottano il marchio a tracciati della targhetta del C64. Mantieni i glifi a pixel sullo schermo. Su entrambi la spia rettangolare verde usa l’ID `lamp`. Il 1701 serve sei VIC-20, il 1901 i tre C128.
@@ -19,13 +19,13 @@
 - **Aggiornamento Amiga e Atari** · Mostra monitor e Accendi coprono anche 20 disegni della famiglia Amiga (compresi CDTV e CD32) e 24 Atari a 16 e 32 bit. Sono 39 composizioni con CRT e 5 LCD. I 9 Atari a 8 bit restano invariati. In totale 61 viste con monitor e 92 computer accendibili. Il catalogo resta a 108 schede, 162 disegni e 1059 dettagli.
 - **Sorgenti Amiga e Atari** · I profili per disegno sono in `gallery/retro-systems.mjs`, gli undici CRT in `gallery/monitors/`, le composizioni in `retro-compose.mjs`, le scene in `retro-desktop.mjs` e spie e dettagli in `retro-power.mjs`. Dopo modifiche esegui `node gallery/render-retro.mjs` con Sharp, quindi `node gallery/update.mjs` e `node gallery/check.mjs`. Per rigenerare tutti i raster Amiga e Atari usa `--all` su render-retro. Le STacy condividono il dettaglio spento e hanno un LCD acceso per variante. I Mega ST, Mega STE e TT030 includono il frontale nei file accesi. Mostralo separatamente solo nella vista originale spenta.
 - **Accendi sui Macintosh** · 83 disegni Macintosh, di cui 26 all-in-one e 57 modulari. La preferenza `retro.power` è indipendente da `retro.monitor`. Prova `?power=1&monitor=1#Macintosh_II` e `?power=1#Macintosh_128K/unita`. I dettagli con schermo o spie seguono Accendi. Per Performa 460 e 475, LC III+, LC 475 e Quadra 605 lo chassis senza monitor resta identico.
-- **Sorgenti** · Per ciascun nuovo Macintosh aggiungi versione, risoluzione e scena in `gallery/systems.mjs`, verifica area visibile e lenti in `gallery/power.mjs`. Disegni e glifi interni sono in `gallery/desktop.mjs` e `gallery/pixel.mjs`. Dopo modifiche ai disegni di base o ai monitor, rigenera prima le viste con monitor, quindi esegui `node gallery/render-power.mjs` con Sharp disponibile (anche tramite NODE_PATH), `node gallery/update.mjs` e `node gallery/check.mjs`. L’opzione `--all` di render-power rigenera anche i raster invariati. Includi le sottocartelle `Accesi` di SVG, PNG e gallery/thumbs.
+- **Sorgenti** · Per ciascun nuovo Macintosh aggiungi versione, risoluzione e scena in `gallery/systems.mjs`, verifica area visibile e lenti in `gallery/power.mjs`. Disegni e glifi interni sono in `gallery/desktop.mjs` e `gallery/pixel.mjs`. Dopo modifiche ai disegni di base o ai monitor, rigenera prima le viste con monitor, quindi esegui `node gallery/render-power.mjs` con Sharp disponibile (anche tramite NODE_PATH), `node gallery/update.mjs` e `node gallery/check.mjs`. L’opzione `--all` di render-power rigenera anche i raster invariati. Includi le sottocartelle `Accesi` di SVG e gallery/thumbs.
 - **Mostra monitor** · 57 viste alternative dei Macintosh modulari, desktop con monitor sopra e torri con monitor a sinistra. Il selettore generale e quello nel visualizzatore condividono la preferenza `retro.monitor`, disattivata all’inizio. Verificare anche `?monitor=1#Macintosh_II`. Mostra monitor non interviene sui dettagli o sugli all-in-one.
-- **Manutenzione** · I monitor Apple sono in `gallery/monitors/`. Aggiungi i nuovi abbinamenti a `gallery/monitors.json`, controlla i criteri di copertura in `gallery/check.mjs` e la disposizione in `gallery/monitors.mjs`. Il compositore riusa i dettagli frontale o unita e tastiera. Con ImageMagick esegui `node gallery/update.mjs --monitors` per ricostruire SVG, PNG e anteprime nelle sottocartelle `Monitor` dei rispettivi percorsi. Per questa pubblicazione le rasterizzazioni sono state prodotte con Sharp a 108 dpi e WebP entro 960 × 780, qualità 91. Esegui `node gallery/update.mjs` dopo ogni modifica ai file generati. Il controllo confronta anche le composizioni con le sorgenti.
+- **Manutenzione** · I monitor Apple sono in `gallery/monitors/`. Aggiungi i nuovi abbinamenti a `gallery/monitors.json`, controlla i criteri di copertura in `gallery/check.mjs` e la disposizione in `gallery/monitors.mjs`. Il compositore riusa i dettagli frontale o unita e tastiera. Con ImageMagick esegui `node gallery/update.mjs --monitors` per ricostruire SVG e anteprime nelle sottocartelle `Monitor` dei rispettivi percorsi. Per questa pubblicazione le rasterizzazioni sono state prodotte con Sharp a 108 dpi e WebP entro 960 × 780, qualità 91. Esegui `node gallery/update.mjs` dopo ogni modifica ai file generati. Il controllo confronta anche le composizioni con le sorgenti.
 - **Power Macintosh** · Le periferiche USB iniziano con il G3 Blue & White. Controlla la M2452, la M7803 e la A1048 in modalità tastiera e i mouse USB in Controller. Le due scene di Jaguar sono in `gallery/aqua.mjs`. Il Cube ha anche il dettaglio del pannello superiore.
-- **Spazio su Pages** · Circa 1.065 GB di file. Prima di aggiungere altri modelli controlla la dimensione totale e il rilascio Pages. La ricompressione di 65 PNG ha mantenuto inalterati i pixel RGBA.
+- **Esportazione** · Dopo il commit 088ab5c i PNG sono generati nel visualizzatore da `gallery/app.js`. Mantieni SVG e WebP e non reintrodurre la cartella PNG. Le quattro dimensioni sono 1024, 2048, 4096 e 8192 px sul lato lungo. Per l’esportazione da file locali seleziona la cartella SVG quando richiesto. Verifica che il PNG rispetti trasparenza, monitor, accensione e mouse.
 - **Ultimo aggiornamento del catalogo** · Power Macintosh fino al Power Mac G5.
-- **Controllo eseguito** · 143 schede raggruppate, 197 disegni completi, 1059 dettagli, 197 PNG e 197 anteprime WebP. Ricalcola i totali con `node gallery/check.mjs`.
+- **Controllo eseguito** · 143 schede raggruppate, 197 disegni completi, 1059 dettagli, 689 anteprime WebP incluse le viste alternative. Ricalcola i totali con `node gallery/check.mjs`.
 - **Prossima attività** · Fermarsi prima dei portatili. Gli iMac G3 restano in pausa.
 - **Serie LC** · La targhetta del modello a 33 MHz riporta LC III senza il segno più. In galleria cerca LC III+ o LC III Plus. Conserva gli ID `Macintosh_LC_IIIPlus` e `Macintosh_LC_originale` per evitare sovrapposizioni fra i dettagli degli LC. I frontali dei Macintosh modulari sono già inclusi nella vista completa, quindi non aggiungerli in `separateFronts`.
 - **Segnalibro all-in-one** · Quando si tornerà agli all-in-one, iniziare dagli **iMac G3**, ancora da disegnare. Il Power Macintosh G3 All-in-One è già in catalogo.
@@ -34,7 +34,7 @@
 
 ### Come riprendere
 
-Quando arriva «Adesso il …» con le foto, l’obiettivo è la **scheda pubblicata**, completa di disegno vettoriale, PNG, dettagli e anteprima. Salvo diverse indicazioni dell’utente, esegui l’intero ciclo dopo le verifiche. Per una domanda o un’analisi senza richiesta di modifica, rispondi alla domanda. Chiedi chiarimenti solo se rimane una scelta sostanziale che le fonti e il progetto non risolvono.
+Quando arriva «Adesso il …» con le foto, l’obiettivo è la **scheda pubblicata**, completa di disegno vettoriale, dettagli e anteprima. Salvo diverse indicazioni dell’utente, esegui l’intero ciclo dopo le verifiche. Per una domanda o un’analisi senza richiesta di modifica, rispondi alla domanda. Chiedi chiarimenti solo se rimane una scelta sostanziale che le fonti e il progetto non risolvono.
 
 1. Controlla il repository, le punte di `main` e `gh-pages` e le eventuali modifiche locali. Con il connettore GitHub leggi prima `branches`, il commit di `main` e il suo albero ricorsivo. Cerca eventuali istruzioni aggiornate.
 2. Leggi [models.js](gallery/models.js), [update.mjs](gallery/update.mjs) e il modello più affine. Consulta [app.js](gallery/app.js), [style.css](gallery/style.css) e [index.html](index.html) per il comportamento dell’interfaccia. Verifica quali file sono davvero disponibili.
@@ -57,16 +57,15 @@ Usa un identificatore stabile e sicuro per gli URL, rispettando esattamente maiu
 | Percorso | Contenuto |
 |---|---|
 | `SVG/<id>.svg` | Computer completo in vettoriale |
-| `PNG/<id>.png` | Esportazione ad alta risoluzione dello stesso SVG, trasparente |
 | `SVG/More/<id>_<parte>.svg` | Dettagli adatti al modello, per esempio `tastiera`, `logo`, `targhetta`, `cursori`, `pannello` o `tastierino` |
 | `gallery/models.js` | Anagrafica, date, gruppi, copertine, ordine e nomi dei dettagli |
-| `gallery/thumbs/<id>.webp` | Anteprima generata dal PNG |
+| `gallery/thumbs/<id>.webp` | Anteprima generata dallo SVG |
 | `gallery/inventory.js` | Elenco generato, anteprime disponibili e versioni dei file |
 | `index.html` | Riferimenti versionati agli script e al CSS |
 
 In `models` segui lo schema `[id, marchio, nome, colore, variante, modelloBase, alias, tastiera]`. Usa stringhe vuote nei campi facoltativi intermedi. Il colore è l’accento della scheda. In `releases` inserisci la data documentata `AAAA-MM`. Una variante eredita la data di base se manca una voce specifica. Per un debutto diverso usa l’ID completo in `releases`. Se è noto solo l’anno, documenta la scelta nel README e includi gli ID interessati in `yearOnly` di [check.mjs](gallery/check.mjs). Usa `releasePeriods` per eventuali diciture di periodo. Mantieni i filtri per anno e marchio, gli alias di ricerca, l’ordine di aggiunta e l’ordinamento iniziale per data crescente.
 
-Per una famiglia usa `groups` con `variants` nell’ordine desiderato, `cover` uguale al suffisso scelto e, se serve, `pageId` distinto dall’ID del modello. Ogni riga di `variants` segue lo schema `[suffisso, nomeVariante, colore, descrizione, tastiera]`. Ogni variante ha un disegno completo `<id>_<suffisso>`, PNG e anteprima. Il suffisso vuoto conserva il nome originario. Il catalogo cerca prima il dettaglio della variante, poi quello comune alla famiglia. Registra le parti in `partLabels`. Controlla le eccezioni TRS-80 in `catalogue()`. La chiave `confronto` oggi indica espressamente il Plus/4, quindi per altri abbinamenti usa una voce distinta o una dicitura specifica per modello.
+Per una famiglia usa `groups` con `variants` nell’ordine desiderato, `cover` uguale al suffisso scelto e, se serve, `pageId` distinto dall’ID del modello. Ogni riga di `variants` segue lo schema `[suffisso, nomeVariante, colore, descrizione, tastiera]`. Ogni variante ha un disegno completo `<id>_<suffisso>` e anteprima. Il suffisso vuoto conserva il nome originario. Il catalogo cerca prima il dettaglio della variante, poi quello comune alla famiglia. Registra le parti in `partLabels`. Controlla le eccezioni TRS-80 in `catalogue()`. La chiave `confronto` oggi indica espressamente il Plus/4, quindi per altri abbinamenti usa una voce distinta o una dicitura specifica per modello.
 
 | Scelta da preservare | Comportamento |
 |---|---|
@@ -91,31 +90,23 @@ Per una famiglia usa `groups` con `variants` nell’ordine desiderato, `cover` u
 
 ### Checkout completo
 
-Dalla radice, con Node.js, ImageMagick e, per l’esempio PNG, il modulo `sharp` disponibile. Imposta `ID` sul file da elaborare. Ripeti l’esportazione per ogni variante modificata. Nell’esempio la densità 180 produce un PNG a 2,5 volte le dimensioni nominali dell’SVG. Preserva le dimensioni concordate per i modelli precedenti.
+Dalla radice, con Node.js e ImageMagick, dopo aver aggiornato le composizioni e le viste accese interessate.
 
 ```sh
-ID=Commodore_116
-node - "$ID" <<'NODE'
-const sharp = require('sharp')
-const id = process.argv[2]
-sharp('SVG/' + id + '.svg', { density: 180 })
-  .png({ compressionLevel: 9 }).toFile('PNG/' + id + '.png')
-  .then(console.log).catch(e => { console.error(e); process.exitCode = 1 })
-NODE
 node gallery/update.mjs --thumbs
 git status --short
 git diff --stat
 ```
 
-Il comando con `--thumbs` rigenera tutte le anteprime. Verifica eventuali differenze estranee dovute alla versione di ImageMagick. Se necessario ripristina solo gli output estranei prodotti da questa esecuzione e rigenera l’inventario. Se `magick` manca, puoi generare le sole anteprime interessate dal PNG con `sharp` (entro 960 × 780, proporzioni conservate, WebP qualità 91). Poi esegui `node gallery/update.mjs`. Includi nel commit anche `gallery/inventory.js` e `index.html` quando cambiano. Per i modelli senza WebP la griglia usa l’SVG. Evita che una vecchia anteprima resti associata a un disegno modificato.
+Il comando con `--thumbs` rigenera tutte le anteprime. Verifica eventuali differenze estranee dovute alla versione di ImageMagick. Se necessario ripristina solo gli output estranei prodotti da questa esecuzione e rigenera l’inventario. Se `magick` manca, puoi generare le sole anteprime interessate dallo SVG con `sharp` (entro 960 × 780, proporzioni conservate, WebP qualità 91). Poi esegui `node gallery/update.mjs`. Includi nel commit anche `gallery/inventory.js` e `index.html` quando cambiano. Per i modelli senza WebP la griglia usa l’SVG. Evita che una vecchia anteprima resti associata a un disegno modificato.
 
 ### Connettore GitHub e copia parziale
 
 **Non eseguire il generatore sull’albero incompleto.** Potresti eliminare dal catalogo i modelli assenti dalla copia locale. Se possibile materializza il checkout completo. Altrimenti riproduci [update.mjs](gallery/update.mjs) per l’intero albero remoto più le modifiche previste.
 
 1. Leggi `git/trees/<tree_sha>?recursive=1` sul commit selezionato. Controlla che l’elenco sia completo. Se è troncato, leggi i sottoalberi. Recupera sullo stesso commit inventario, file della galleria e sorgenti necessari.
-2. Per ogni PNG nuovo o aggiornato genera il WebP con `magick "PNG/$ID.png" -resize '960x780>' -quality 91 -strip "gallery/thumbs/$ID.webp"`.
-3. Ricostruisci `inventory` concatenando i file diretti di `SVG`, `SVG/More` e `PNG` in quest’ordine, ordinati per nome come in JavaScript. In `previewIds` inserisci gli ID ordinati delle anteprime WebP che hanno un SVG completo.
+2. Per ogni SVG completo nuovo o aggiornato genera il WebP con `magick -background none -density 144 "SVG/$ID.svg" -resize '960x780>' -quality 91 -strip "gallery/thumbs/$ID.webp"`.
+3. Ricostruisci `inventory` concatenando i file diretti di `SVG` e `SVG/More` in quest’ordine, ordinati per nome come in JavaScript. In `previewIds` inserisci gli ID ordinati delle anteprime WebP che hanno un SVG completo.
 4. Per `assetVersions` usa le prime 12 cifre esadecimali dello SHA-256 dei byte di ogni asset e WebP. Riusa la versione precedente solo per file invariati. Ricalcola anche i file modificati che conservano lo stesso nome. Versiona in `index.html` i quattro riferimenti a `inventory.js`, `models.js`, `app.js` e `style.css` con lo stesso criterio. Gli SHA dei blob Git sono identificatori distinti.
 5. Confronta vecchio e nuovo inventario. Verifica che le sole aggiunte, rimozioni e variazioni di versione siano quelle previste.
 
@@ -127,7 +118,7 @@ Prima di ogni commit e di ogni push esegui dalla radice:
 node gallery/check.mjs
 ```
 
-Il comando funziona offline con Node.js, senza dipendenze aggiuntive. Legge i file senza modificarli. Verifica inventario, versioni, riferimenti in `index.html`, identificatori, copertine, abbinamenti tra varianti e dettagli e percorsi SVG e PNG del catalogo. Cerca anche ID duplicati e riferimenti interni mancanti negli SVG.
+Il comando funziona offline con Node.js, senza dipendenze aggiuntive. Legge i file senza modificarli. Verifica inventario, versioni, riferimenti in `index.html`, identificatori, copertine, abbinamenti tra varianti e dettagli e percorsi SVG del catalogo. Cerca anche ID duplicati e riferimenti interni mancanti negli SVG.
 
 Se termina con codice diverso da zero, correggi gli errori e ripeti il controllo prima di procedere. Per versioni o inventario obsoleti esegui `node gallery/update.mjs` dopo aver verificato i file. Un WebP assente con ripiego su SVG genera un avviso. Verifica che il ripiego sia voluto. Mantieni le prove visive e dei download nel browser quando modifichi disegni o interfaccia.
 
@@ -149,7 +140,6 @@ const {list, versions, previews} = vm.runInContext(
 const all = list.flatMap(m => m.variants || [m])
 const item = all.find(m => m.id === process.argv[2])
 assert(item, 'Scheda assente')
-assert(item.png && versions[item.png], 'PNG mancante o privo di versione')
 assert.equal(new Set(all.map(m => m.id)).size, all.length)
 for (const view of item.views) {
   assert(versions[view.path], view.path)
@@ -164,7 +154,7 @@ NODE
 Prima del commit verifica anche i punti seguenti.
 
 - Renderizza completo e particolari. Guarda il risultato sia ingrandito sia in formato anteprima. Confronta con le foto, controlla i bordi, gli allineamenti, le scritte più piccole e i simboli. Controlla trasparenza, ID univoci e tutti i riferimenti interni degli SVG.
-- Prova la ricerca per nome e alias, marchio, anno, navigazione tramite hash, zoom, trascinamento e ritorno al 100%. Prova ogni voce del menu e i download. Il PNG è disponibile nella vista completa, l’SVG segue la vista selezionata. Controlla ogni variante e il ritorno alla galleria filtrata.
+- Prova la ricerca per nome e alias, marchio, anno, navigazione tramite hash, zoom, trascinamento e ritorno al 100%. Prova ogni voce del menu e i download. PNG e SVG seguono la vista selezionata. Prova anche i dettagli, le tavole senza mouse e il frontale separato di Atari Mega STE. Controlla ogni variante e il ritorno alla galleria filtrata.
 - Esegui i test disponibili e, quando possibile, apri la galleria in un browser. Distingui i controlli automatizzati dalle prove visive. Verifica il diff e includi solo i file voluti, senza foto di lavoro, credenziali, bozze o copie temporanee.
 
 ## Pubblicazione su GitHub e GitHub Pages

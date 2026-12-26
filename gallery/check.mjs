@@ -56,10 +56,10 @@ function version(path) {
 }
 
 const svg = files('SVG', '.svg');
+check(!readdirSync(root).includes('PNG'), 'I PNG si esportano nella galleria. Conserva gli archivi fuori dal progetto.');
 const parts = files('SVG/More', '.svg');
-const png = files('PNG', '.png');
 const thumbs = files('gallery/thumbs', '.webp');
-const assets = [...svg, ...parts, ...png];
+const assets = [...svg, ...parts];
 const paths = new Set(assets);
 const { inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
   runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
@@ -83,7 +83,7 @@ for (const item of [...keyboards,...controllers])
 check(controllers.some(c=>c.id==='Amiga_CD32' && c.deviceType==='Gamepad'), 'Gamepad CD32 assente');
 check(JSON.stringify(mouseNames) === JSON.stringify(expectedNames), 'Nomi mouse da aggiornare');
 check(JSON.stringify(monitorViews) === JSON.stringify(expectedViews), 'Abbinamenti monitor da aggiornare');
-compare([...files('SVG/Monitor','.svg'),...files('PNG/Monitor','.png'),...files('gallery/thumbs/Monitor','.webp')].sort(),
+compare([...files('SVG/Monitor','.svg'),...files('gallery/thumbs/Monitor','.webp')].sort(),
   monitorPaths.slice().sort(), 'Vista con monitor');
 const masters = files('gallery/monitors','.svg');
 const referenced = new Set(Object.values(expectedViews).map(v=>'gallery/monitors/'+v.display+'.svg'));
@@ -116,7 +116,7 @@ for (const id of mice) {
   }
 }
 const onPaths = powerFiles(powered);
-compare([...files('SVG/Accesi','.svg'),...files('PNG/Accesi','.png'),...files('gallery/thumbs/Accesi','.webp')].sort(),
+compare([...files('SVG/Accesi','.svg'),...files('gallery/thumbs/Accesi','.webp')].sort(),
   onPaths.slice().sort(), 'Vista accesa');
 compare(inventory, assets, 'Percorso in inventory');
 compare(previewIds, thumbs.map(p => p.slice('gallery/thumbs/'.length,-5)), 'ID in previewIds');
@@ -208,13 +208,11 @@ for (const [id,,,,,base] of models) {
     drawings.add(name);
     const item = group ? card?.variants?.find(v => v.id === name) : card;
     check(paths.has('SVG/' + name + '.svg'), 'SVG mancante · ' + name);
-    check(paths.has('PNG/' + name + '.png'), 'PNG mancante · ' + name);
     if (!previewIds.includes(name)) warnings.push('Anteprima SVG al posto del WebP · ' + name);
     if (!item) {
       errors.add('Modello assente · ' + name);
       continue;
     }
-    check(item.png === 'PNG/' + name + '.png', 'Download PNG errato · ' + name);
     check(item.views[0]?.path === 'SVG/' + name + '.svg' && item.views[0].key === '',
       'Vista completa errata · ' + name);
     const details = new Map();
@@ -263,7 +261,7 @@ for (const id of macs) {
   const source = expectedViews[id]?.path || 'SVG/'+id+'.svg';
   const p = profile(id);
   checkScreen(source, p);
-  check(powered[source]?.label === p.label && !!powered[source]?.png,'Schermo mancante · '+id);
+  check(powered[source]?.label === p.label && !!powered[source]?.thumb,'Schermo mancante · '+id);
   if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
 }
 const modular = [...drawings].filter(id => /^(Macintosh_(II|Centris_|Quadra_|LC_(originale|II|475)|Performa_(?!5400))|Power_Macintosh_(?!5[2345]00|G3_AIO))/.test(id));
@@ -276,8 +274,8 @@ for (const id of retro) {
   const base='SVG/'+id+'.svg';
   const display=laptop?base:expectedViews[id]?.path;
   checkScreen(display, p);
-  check(!!powered[base]?.png,'Vista accesa senza monitor · '+id);
-  check(powered[display]?.label===p.label && !!powered[display]?.png,'Schermo mancante · '+id);
+  check(!!powered[base]?.thumb,'Vista accesa senza monitor · '+id);
+  check(powered[display]?.label===p.label && !!powered[display]?.thumb,'Schermo mancante · '+id);
   if (laptop) check(powered['SVG/More/'+id+'_schermo.svg']?.label===p.label,'Dettaglio LCD · '+id);
 }
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
@@ -289,11 +287,11 @@ for(const id of others){
   const p=homeScene(id);
   checkScreen(source, p);
   const {label}=p;
-  check(powered[source]?.label===label && !!powered[source]?.png,'Schermo mancante · '+id);
+  check(powered[source]?.label===label && !!powered[source]?.thumb,'Schermo mancante · '+id);
   if(integrated) check(powered['SVG/More/'+id+'_monitor.svg']?.label===label,'Dettaglio monitor · '+id);
 }
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Computer con monitor esterno');
-for (const path of [...svg,...png,...thumbs]) {
+for (const path of [...svg,...thumbs]) {
   const id = path.slice(path.lastIndexOf('/') + 1, path.lastIndexOf('.'));
   check(drawings.has(id), 'File senza modello · ' + path);
 }
@@ -303,4 +301,4 @@ for (const warning of warnings) console.warn('Avviso · ' + warning);
 for (const error of errors) console.error('Errore · ' + error);
 if (errors.size) process.exitCode = 1;
 else console.log('OK ·', list.length, 'schede,', svg.length, 'disegni,', parts.length,
-  'dettagli,', png.length, 'PNG,', thumbs.length, 'anteprime WebP,', monitorPaths.length/3, 'viste con monitor,', drawings.size, 'computer accendibili');
+  'dettagli,', Object.keys(assetVersions).filter(path=>path.endsWith('.webp')).length, 'anteprime WebP,', monitorPaths.length/2, 'viste con monitor,', drawings.size, 'computer accendibili');

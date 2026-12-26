@@ -186,21 +186,94 @@ async function bareDrawing(id,path) {
 
 function showBare(id) { return !mouseSwitch.checked && !!bareVersions[id]; }
 let viewerRequest = 0;
-function downloadPNG(event) {
-  event.preventDefault();
-  const link = document.createElement('a');
-  link.download = event.currentTarget.download;
+const pngButton = $('png-file'), pngSize = $('png-size'), pngStatus = $('png-status');
+const svgFolder = $('svg-folder');
+let exporting = false;
+const localFiles = new Map();
+const savedSize = prefs.read('pngSize');
+if ([...pngSize.options].some(option=>option.value===savedSize)) pngSize.value = savedSize;
+pngSize.onchange = () => prefs.write('pngSize',pngSize.value);
+function frontOffset() { return front.naturalWidth === 1820 ? 350 : 370; }
+
+// Da file:// il canvas non può leggere direttamente le immagini del disco.
+// L'utente può autorizzare la cartella SVG. I file restano sul dispositivo.
+function needsFolder(img) { return img.src.startsWith('file:'); }
+function localPath(img) {
+  return decodeURIComponent(img.src.split('?')[0].split('/SVG/').at(-1));
+}
+svgFolder.onchange = () => {
+  localFiles.clear();
+  for (const file of svgFolder.files) {
+    const path = file.webkitRelativePath;
+    if (path.startsWith('SVG/') && path.endsWith('.svg')) localFiles.set(path.slice(4),file);
+  }
+  svgFolder.value = '';
+  if (svgFolder.dataset.request !== String(viewerRequest) || !viewer.open) return;
+  if ([image,front].some(img=>!img.hidden && needsFolder(img) && !localFiles.has(localPath(img)))) {
+    pngStatus.textContent = 'Scegli la cartella SVG di RetroAssets e riprova.';
+    return;
+  }
+  downloadPNG();
+};
+svgFolder.oncancel = () => { pngStatus.textContent = ''; };
+
+async function downloadPNG() {
+  if (pngButton.disabled || exporting) return;
+  const layers = front.hidden ? [image] : [image,front];
+  if (layers.some(img=>needsFolder(img) && !localFiles.has(localPath(img)))) {
+    pngStatus.textContent = 'Per esportare offline scegli la cartella SVG di RetroAssets. I file restano sul dispositivo.';
+    svgFolder.dataset.request = String(viewerRequest);
+    svgFolder.click();
+    return;
+  }
+  const request = viewerRequest;
+  const size = Number(pngSize.value);
+  const filename = $('svg-file').download.replace(/\.svg$/i,'.png');
   const canvas = document.createElement('canvas');
-  const scale = 4096/Math.max(image.naturalWidth,image.naturalHeight);
-  canvas.width = Math.round(image.naturalWidth*scale);
-  canvas.height = Math.round(image.naturalHeight*scale);
-  canvas.getContext('2d').drawImage(image,0,0,canvas.width,canvas.height);
-  canvas.toBlob(blob=>{
+  const urls = [];
+  exporting = pngButton.disabled = pngSize.disabled = true;
+  pngStatus.textContent = 'Preparazione PNG…';
+  try {
+    const pictures = await Promise.all(layers.map(async img=>{
+      if (!needsFolder(img)) return img;
+      const copy = new Image();
+      copy.src = URL.createObjectURL(localFiles.get(localPath(img)));
+      urls.push(copy.src);
+      await copy.decode();
+      return copy;
+    }));
+    if (request !== viewerRequest || !viewer.open) return;
+    const w = image.naturalWidth, h = image.naturalHeight;
+    const y = h + frontGap*w;
+    const width = front.hidden ? w : Math.max(w,frontOffset()+front.naturalWidth);
+    const height = front.hidden ? h : y + front.naturalHeight;
+    const scale = size/Math.max(width,height);
+    canvas.width = Math.max(1,Math.round(width*scale));
+    canvas.height = Math.max(1,Math.round(height*scale));
+    const ctx = canvas.getContext('2d');
+    ctx.scale(canvas.width/width,canvas.height/height);
+    ctx.drawImage(pictures[0],0,0,w,h);
+    if (!front.hidden) ctx.drawImage(pictures[1],frontOffset(),y,front.naturalWidth,front.naturalHeight);
+    const blob = await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+    if (!blob?.size) throw new Error('PNG non disponibile');
+    const link = document.createElement('a');
+    link.download = filename;
     link.href = URL.createObjectURL(blob);
     link.click();
     setTimeout(()=>URL.revokeObjectURL(link.href),30000);
-  });
+    if (request === viewerRequest) pngStatus.textContent = '';
+  } catch (error) {
+    console.error(error);
+    if (request === viewerRequest) pngStatus.textContent =
+      'Esportazione non riuscita. Prova una dimensione inferiore o scarica lo SVG.';
+  } finally {
+    canvas.width = canvas.height = 0;
+    for (const url of urls) URL.revokeObjectURL(url);
+    exporting = pngSize.disabled = false;
+    pngButton.disabled = !stage.classList.contains('ready');
+  }
 }
+pngButton.onclick = downloadPNG;
 const monitorSwitch = $('show-monitor');
 const viewerSwitch = $('viewer-monitor');
 const powerSwitch = $('power');
@@ -248,7 +321,7 @@ function setPreview(item) {
     return;
   }
   const thumb = previewIds.includes(preview.id) && 'gallery/thumbs/'+preview.id+'.webp';
-  const sources = (alt ? [alt.thumb,alt.path,alt.png] : [thumb,item.views[0].path,preview.png])
+  const sources = (alt ? [alt.thumb,alt.path] : [thumb,item.views[0].path])
     .filter(Boolean).map(assetURL);
   img.onerror = () => { if (sources.length) img.src = sources.shift(); };
   img.src = sources.shift();
@@ -459,16 +532,14 @@ function show(item, part = item.views[0]) {
   select.parentElement.hidden = item.views.length === 1;
   viewer.style.setProperty('--hue',item.hue);
   document.title = [titleOf(item),part.key && viewLabel(item,part),'RetroAssets'].filter(Boolean).join(' · ');
-  for (const [id,path] of [['svg-file',svgPath],['png-file',!part.key && (powered?.png || monitor?.png || item.png)]]) {
-    const link = $(id);
-    link.onclick = null;
-    link.hidden = bare || !path;
-    if (path) {
-      link.href = assetURL(path);
-      link.download = path.split('/').pop();
-      link.title = 'Scarica ' + link.download;
-    } else link.removeAttribute('href');
-  }
+  const svgLink = $('svg-file');
+  svgLink.hidden = bare;
+  svgLink.download = svgPath.split('/').pop().replace('.svg', bare ? '_senza_mouse.svg' : '.svg');
+  svgLink.href = assetURL(svgPath);
+  svgLink.title = 'Scarica '+svgLink.download;
+  pngButton.disabled = true;
+  pngButton.title = 'Scarica '+svgLink.download.replace('.svg','.png');
+  pngStatus.textContent = '';
   pointers.clear();
   stage.classList.remove('moving','ready','zoomed');
   $('error').hidden = true;
@@ -486,6 +557,7 @@ function show(item, part = item.views[0]) {
     if (!viewer.open || detail !== part || stage.classList.contains('ready')) return;
     if (!images.every(img => img.complete && img.naturalWidth)) return;
     stage.classList.add('ready');
+    pngButton.disabled = exporting;
     fit();
   }
   for (const img of images) {
@@ -508,14 +580,8 @@ function show(item, part = item.views[0]) {
     image.onload = () => {
       if (request !== viewerRequest) return;
       ready();
-      for (const ext of ['svg','png']) {
-        const link = $(ext+'-file');
-        link.hidden = false;
-        link.href = url;
-        link.download = svgPath.split('/').pop().replace('.svg','_senza_mouse.'+ext);
-        link.title = 'Scarica '+link.download;
-        if (ext==='png') link.onclick = downloadPNG;
-      }
+      svgLink.hidden = false;
+      svgLink.href = url;
     };
     image.src = url;
   }).catch(()=>{ if (request===viewerRequest) $('error').hidden = false; });
@@ -626,7 +692,7 @@ function fit() {
   const extra = front.hidden ? 0 : frontGap + front.naturalHeight / image.naturalWidth;
   if (!front.hidden && image.naturalWidth) {
     front.style.width = 100 * front.naturalWidth / image.naturalWidth + '%';
-    front.style.marginLeft = 100 * (front.naturalWidth === 1820 ? 350 : 370) / image.naturalWidth + '%';
+    front.style.marginLeft = 100 * frontOffset() / image.naturalWidth + '%';
   }
   const ratio = 1 / (image.naturalHeight / image.naturalWidth + extra) || 1;
   baseW = Math.min(w * (w<700 ? .95 : .87), h*.9*ratio);

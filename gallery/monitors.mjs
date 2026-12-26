@@ -13,10 +13,10 @@ for (const [display, { name, models }] of Object.entries(displays)) {
     if (monitorViews[id]) throw new Error('Doppio monitor per ' + id);
     const base = 'Monitor/' + id + '_monitor';
     monitorViews[id] = { display, name, path:'SVG/' + base + '.svg',
-      png:'PNG/' + base + '.png', thumb:'gallery/thumbs/' + base + '.webp' };
+      thumb:'gallery/thumbs/' + base + '.webp' };
   }
 }
-export const monitorPaths = Object.values(monitorViews).flatMap(v => [v.path,v.png,v.thumb]);
+export const monitorPaths = Object.values(monitorViews).flatMap(v => [v.path,v.thumb]);
 
 // I dettagli hanno un margine di sei unità. Isoliamo i riferimenti di ciascun SVG.
 function component(path, prefix) {

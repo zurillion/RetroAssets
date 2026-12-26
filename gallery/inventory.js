@@ -1255,204 +1255,7 @@ const inventory = [
   "SVG/More/ZX_Spectrum_Plus_tastiera.svg",
   "SVG/More/ZX_Spectrum_Portogallo_logo.svg",
   "SVG/More/ZX_Spectrum_Portogallo_pannello.svg",
-  "SVG/More/ZX_Spectrum_Portogallo_tastiera.svg",
-  "PNG/Acorn_Electron.png",
-  "PNG/Amiga_1000.png",
-  "PNG/Amiga_1200.png",
-  "PNG/Amiga_1200_HD.png",
-  "PNG/Amiga_2000.png",
-  "PNG/Amiga_2000_1500.png",
-  "PNG/Amiga_2000_2500.png",
-  "PNG/Amiga_3000.png",
-  "PNG/Amiga_3000_T.png",
-  "PNG/Amiga_3000_UX.png",
-  "PNG/Amiga_4000.png",
-  "PNG/Amiga_4000_030.png",
-  "PNG/Amiga_4000_T.png",
-  "PNG/Amiga_500.png",
-  "PNG/Amiga_500_A500.png",
-  "PNG/Amiga_500_Plus.png",
-  "PNG/Amiga_500_Prima_serie.png",
-  "PNG/Amiga_600.png",
-  "PNG/Amiga_600_HD.png",
-  "PNG/Amiga_CD32.png",
-  "PNG/Amstrad_CPC_464.png",
-  "PNG/Apple_IIc.png",
-  "PNG/Apple_IIc_Plus.png",
-  "PNG/Apple_IIe.png",
-  "PNG/Atari_1200XL.png",
-  "PNG/Atari_130XE.png",
-  "PNG/Atari_400.png",
-  "PNG/Atari_600XL.png",
-  "PNG/Atari_65XE.png",
-  "PNG/Atari_800.png",
-  "PNG/Atari_800XE.png",
-  "PNG/Atari_800XL.png",
-  "PNG/Atari_ATW800.png",
-  "PNG/Atari_Falcon030.png",
-  "PNG/Atari_Mega_STE.png",
-  "PNG/Atari_Mega_ST_1.png",
-  "PNG/Atari_Mega_ST_2.png",
-  "PNG/Atari_Mega_ST_4.png",
-  "PNG/Atari_Mega_ST_ST2.png",
-  "PNG/Atari_Mega_ST_ST4.png",
-  "PNG/Atari_Portfolio.png",
-  "PNG/Atari_ST_1040STE.png",
-  "PNG/Atari_ST_1040STF.png",
-  "PNG/Atari_ST_1040STFM.png",
-  "PNG/Atari_ST_260ST.png",
-  "PNG/Atari_ST_520ST.png",
-  "PNG/Atari_ST_520STE.png",
-  "PNG/Atari_ST_520STF.png",
-  "PNG/Atari_ST_520STFM.png",
-  "PNG/Atari_ST_520STM.png",
-  "PNG/Atari_ST_520STplus.png",
-  "PNG/Atari_ST_Book.png",
-  "PNG/Atari_STacy_1.png",
-  "PNG/Atari_STacy_2.png",
-  "PNG/Atari_STacy_4.png",
-  "PNG/Atari_TT030.png",
-  "PNG/Atari_XEGS.png",
-  "PNG/BBC_Micro.png",
-  "PNG/Commodore_116.png",
-  "PNG/Commodore_128.png",
-  "PNG/Commodore_128_D.png",
-  "PNG/Commodore_128_DCR.png",
-  "PNG/Commodore_16.png",
-  "PNG/Commodore_64.png",
-  "PNG/Commodore_64_Aldi.png",
-  "PNG/Commodore_64_C.png",
-  "PNG/Commodore_64_C_seconda_serie.png",
-  "PNG/Commodore_64_G.png",
-  "PNG/Commodore_64_Silver_Label.png",
-  "PNG/Commodore_CDTV.png",
-  "PNG/Commodore_Educator_64.png",
-  "PNG/Commodore_Educator_64_4064.png",
-  "PNG/Commodore_Educator_64_PET.png",
-  "PNG/Commodore_MAX_Machine.png",
-  "PNG/Commodore_Plus_4.png",
-  "PNG/Commodore_SX-64.png",
-  "PNG/Commodore_VIC-20_1001.png",
-  "PNG/Commodore_VIC-20_Computer.png",
-  "PNG/Commodore_VIC-20_Eurostile.png",
-  "PNG/Commodore_VIC-20_PET.png",
-  "PNG/Commodore_VIC-20_Strisce.png",
-  "PNG/Commodore_VIC-20_VC_Color.png",
-  "PNG/Commodore_VIC-20_VC_Strisce.png",
-  "PNG/Commodore_VIC-20_VIC_Color.png",
-  "PNG/DK_Tronics.png",
-  "PNG/Dragon_32.png",
-  "PNG/Macintosh_128K.png",
-  "PNG/Macintosh_512Ke.png",
-  "PNG/Macintosh_Centris_610.png",
-  "PNG/Macintosh_Centris_650.png",
-  "PNG/Macintosh_Centris_660AV.png",
-  "PNG/Macintosh_Classic.png",
-  "PNG/Macintosh_ClassicII.png",
-  "PNG/Macintosh_Color_Classic.png",
-  "PNG/Macintosh_Color_ClassicII.png",
-  "PNG/Macintosh_II.png",
-  "PNG/Macintosh_IIci.png",
-  "PNG/Macintosh_IIcx.png",
-  "PNG/Macintosh_IIfx.png",
-  "PNG/Macintosh_IIsi.png",
-  "PNG/Macintosh_IIvi.png",
-  "PNG/Macintosh_IIvx.png",
-  "PNG/Macintosh_IIx.png",
-  "PNG/Macintosh_LC_475.png",
-  "PNG/Macintosh_LC_520.png",
-  "PNG/Macintosh_LC_550.png",
-  "PNG/Macintosh_LC_575.png",
-  "PNG/Macintosh_LC_580.png",
-  "PNG/Macintosh_LC_II.png",
-  "PNG/Macintosh_LC_III.png",
-  "PNG/Macintosh_LC_IIIPlus.png",
-  "PNG/Macintosh_LC_originale.png",
-  "PNG/Macintosh_Performa_400.png",
-  "PNG/Macintosh_Performa_450.png",
-  "PNG/Macintosh_Performa_460.png",
-  "PNG/Macintosh_Performa_475.png",
-  "PNG/Macintosh_Performa_5400_180.png",
-  "PNG/Macintosh_Performa_600.png",
-  "PNG/Macintosh_Performa_6200.png",
-  "PNG/Macintosh_Performa_630.png",
-  "PNG/Macintosh_Performa_6300.png",
-  "PNG/Macintosh_Performa_6360.png",
-  "PNG/Macintosh_Performa_6400.png",
-  "PNG/Macintosh_Plus_Beige.png",
-  "PNG/Macintosh_Plus_Platino.png",
-  "PNG/Macintosh_Quadra_605.png",
-  "PNG/Macintosh_Quadra_610.png",
-  "PNG/Macintosh_Quadra_630.png",
-  "PNG/Macintosh_Quadra_650.png",
-  "PNG/Macintosh_Quadra_660AV.png",
-  "PNG/Macintosh_Quadra_700.png",
-  "PNG/Macintosh_Quadra_800.png",
-  "PNG/Macintosh_Quadra_840AV.png",
-  "PNG/Macintosh_Quadra_900.png",
-  "PNG/Macintosh_Quadra_950.png",
-  "PNG/Macintosh_SE30.png",
-  "PNG/Macintosh_SE_Dual.png",
-  "PNG/Macintosh_SE_FDHD.png",
-  "PNG/Macintosh_SE_HD.png",
-  "PNG/Macintosh_TV.png",
-  "PNG/Oric-1.png",
-  "PNG/Oric_Atmos.png",
-  "PNG/Philips_VG-8020.png",
-  "PNG/Power_Macintosh_4400.png",
-  "PNG/Power_Macintosh_5200.png",
-  "PNG/Power_Macintosh_5300.png",
-  "PNG/Power_Macintosh_5400_120.png",
-  "PNG/Power_Macintosh_5400_180.png",
-  "PNG/Power_Macintosh_5500_225.png",
-  "PNG/Power_Macintosh_5500_275.png",
-  "PNG/Power_Macintosh_6100.png",
-  "PNG/Power_Macintosh_6500.png",
-  "PNG/Power_Macintosh_7100.png",
-  "PNG/Power_Macintosh_7200.png",
-  "PNG/Power_Macintosh_7300.png",
-  "PNG/Power_Macintosh_7500.png",
-  "PNG/Power_Macintosh_7600.png",
-  "PNG/Power_Macintosh_8100.png",
-  "PNG/Power_Macintosh_8500.png",
-  "PNG/Power_Macintosh_8600.png",
-  "PNG/Power_Macintosh_9500.png",
-  "PNG/Power_Macintosh_9600.png",
-  "PNG/Power_Macintosh_G3_AIO.png",
-  "PNG/Power_Macintosh_G3_Blue_and_White.png",
-  "PNG/Power_Macintosh_G3_Desktop.png",
-  "PNG/Power_Macintosh_G3_Minitower.png",
-  "PNG/Power_Macintosh_G4_Cube.png",
-  "PNG/Power_Macintosh_G4_Graphite.png",
-  "PNG/Power_Macintosh_G4_Mirrored_Drive_Doors.png",
-  "PNG/Power_Macintosh_G4_Quicksilver.png",
-  "PNG/Power_Macintosh_G5.png",
-  "PNG/Sinclair_QL.png",
-  "PNG/TI-99_4A.png",
-  "PNG/TRS-80_Color_Computer_1.png",
-  "PNG/TRS-80_Color_Computer_1_Logo_SX.png",
-  "PNG/TRS-80_Color_Computer_2.png",
-  "PNG/TRS-80_Color_Computer_2_64K.png",
-  "PNG/TRS-80_Model_I.png",
-  "PNG/TRS-80_Model_I_Keypad.png",
-  "PNG/Timex_Computer_2048.png",
-  "PNG/Timex_Computer_2068_Black.png",
-  "PNG/Timex_Computer_2068_Silver.png",
-  "PNG/Timex_Sinclair_1000.png",
-  "PNG/Timex_Sinclair_1500.png",
-  "PNG/Timex_Sinclair_2068.png",
-  "PNG/Twentieth_Anniversary_Macintosh.png",
-  "PNG/ZX80.png",
-  "PNG/ZX81.png",
-  "PNG/ZX_Spectrum_128K.png",
-  "PNG/ZX_Spectrum_128K_Colori_48K.png",
-  "PNG/ZX_Spectrum_48K.png",
-  "PNG/ZX_Spectrum_Issue_1.png",
-  "PNG/ZX_Spectrum_Plus.png",
-  "PNG/ZX_Spectrum_Plus2.png",
-  "PNG/ZX_Spectrum_Plus2_AB.png",
-  "PNG/ZX_Spectrum_Plus3.png",
-  "PNG/ZX_Spectrum_Portogallo.png"
+  "SVG/More/ZX_Spectrum_Portogallo_tastiera.svg"
 ];
 const previewIds = [
   "Acorn_Electron",
@@ -1783,1147 +1586,983 @@ const monitorViews = {
     "display": "AppleColor_13",
     "name": "AppleColor High-Resolution RGB Monitor 13″",
     "path": "SVG/Monitor/Macintosh_II_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_II_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_II_monitor.webp"
   },
   "Macintosh_IIx": {
     "display": "AppleColor_13",
     "name": "AppleColor High-Resolution RGB Monitor 13″",
     "path": "SVG/Monitor/Macintosh_IIx_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_IIx_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_IIx_monitor.webp"
   },
   "Macintosh_IIcx": {
     "display": "AppleColor_13",
     "name": "AppleColor High-Resolution RGB Monitor 13″",
     "path": "SVG/Monitor/Macintosh_IIcx_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_IIcx_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_IIcx_monitor.webp"
   },
   "Macintosh_IIsi": {
     "display": "AppleColor_13",
     "name": "AppleColor High-Resolution RGB Monitor 13″",
     "path": "SVG/Monitor/Macintosh_IIsi_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_IIsi_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_IIsi_monitor.webp"
   },
   "Macintosh_IIci": {
     "display": "Portrait",
     "name": "Apple Macintosh Portrait Display",
     "path": "SVG/Monitor/Macintosh_IIci_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_IIci_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_IIci_monitor.webp"
   },
   "Macintosh_Quadra_700": {
     "display": "Portrait",
     "name": "Apple Macintosh Portrait Display",
     "path": "SVG/Monitor/Macintosh_Quadra_700_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_700_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_700_monitor.webp"
   },
   "Macintosh_IIfx": {
     "display": "Two_Page",
     "name": "Apple Macintosh Two-Page Monochrome Display",
     "path": "SVG/Monitor/Macintosh_IIfx_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_IIfx_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_IIfx_monitor.webp"
   },
   "Macintosh_LC_originale": {
     "display": "RGB_12",
     "name": "Apple Macintosh 12″ RGB Display",
     "path": "SVG/Monitor/Macintosh_LC_originale_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_LC_originale_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_LC_originale_monitor.webp"
   },
   "Macintosh_LC_II": {
     "display": "RGB_12",
     "name": "Apple Macintosh 12″ RGB Display",
     "path": "SVG/Monitor/Macintosh_LC_II_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_LC_II_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_LC_II_monitor.webp"
   },
   "Macintosh_IIvi": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_IIvi_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_IIvi_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_IIvi_monitor.webp"
   },
   "Macintosh_IIvx": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_IIvx_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_IIvx_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_IIvx_monitor.webp"
   },
   "Macintosh_LC_III": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_LC_III_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_LC_III_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_LC_III_monitor.webp"
   },
   "Macintosh_LC_IIIPlus": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_LC_IIIPlus_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_LC_IIIPlus_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_LC_IIIPlus_monitor.webp"
   },
   "Macintosh_LC_475": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_LC_475_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_LC_475_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_LC_475_monitor.webp"
   },
   "Macintosh_Quadra_605": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Quadra_605_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_605_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_605_monitor.webp"
   },
   "Macintosh_Quadra_610": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Quadra_610_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_610_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_610_monitor.webp"
   },
   "Macintosh_Centris_610": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Centris_610_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Centris_610_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Centris_610_monitor.webp"
   },
   "Macintosh_Quadra_630": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Quadra_630_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_630_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_630_monitor.webp"
   },
   "Macintosh_Performa_400": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Performa_400_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_400_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_400_monitor.webp"
   },
   "Macintosh_Performa_450": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Performa_450_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_450_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_450_monitor.webp"
   },
   "Macintosh_Performa_460": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Performa_460_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_460_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_460_monitor.webp"
   },
   "Macintosh_Performa_475": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Performa_475_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_475_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_475_monitor.webp"
   },
   "Macintosh_Performa_600": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Macintosh_Performa_600_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_600_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_600_monitor.webp"
   },
   "Power_Macintosh_6100": {
     "display": "Color_14",
     "name": "Apple Macintosh Color Display 14″",
     "path": "SVG/Monitor/Power_Macintosh_6100_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_6100_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_6100_monitor.webp"
   },
   "Macintosh_Quadra_800": {
     "display": "Color_16",
     "name": "Apple Macintosh 16″ Color Display",
     "path": "SVG/Monitor/Macintosh_Quadra_800_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_800_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_800_monitor.webp"
   },
   "Macintosh_Quadra_900": {
     "display": "Color_16",
     "name": "Apple Macintosh 16″ Color Display",
     "path": "SVG/Monitor/Macintosh_Quadra_900_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_900_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_900_monitor.webp"
   },
   "Macintosh_Quadra_950": {
     "display": "Color_16",
     "name": "Apple Macintosh 16″ Color Display",
     "path": "SVG/Monitor/Macintosh_Quadra_950_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_950_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_950_monitor.webp"
   },
   "Macintosh_Quadra_650": {
     "display": "Color_16",
     "name": "Apple Macintosh 16″ Color Display",
     "path": "SVG/Monitor/Macintosh_Quadra_650_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_650_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_650_monitor.webp"
   },
   "Macintosh_Centris_650": {
     "display": "Color_16",
     "name": "Apple Macintosh 16″ Color Display",
     "path": "SVG/Monitor/Macintosh_Centris_650_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Centris_650_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Centris_650_monitor.webp"
   },
   "Macintosh_Quadra_660AV": {
     "display": "AudioVision_14",
     "name": "Apple AudioVision 14 Display",
     "path": "SVG/Monitor/Macintosh_Quadra_660AV_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_660AV_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_660AV_monitor.webp"
   },
   "Macintosh_Quadra_840AV": {
     "display": "AudioVision_14",
     "name": "Apple AudioVision 14 Display",
     "path": "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp"
   },
   "Macintosh_Centris_660AV": {
     "display": "AudioVision_14",
     "name": "Apple AudioVision 14 Display",
     "path": "SVG/Monitor/Macintosh_Centris_660AV_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Centris_660AV_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Centris_660AV_monitor.webp"
   },
   "Power_Macintosh_7100": {
     "display": "AudioVision_14",
     "name": "Apple AudioVision 14 Display",
     "path": "SVG/Monitor/Power_Macintosh_7100_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_7100_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_7100_monitor.webp"
   },
   "Power_Macintosh_8100": {
     "display": "AudioVision_14",
     "name": "Apple AudioVision 14 Display",
     "path": "SVG/Monitor/Power_Macintosh_8100_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_8100_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_8100_monitor.webp"
   },
   "Macintosh_Performa_630": {
     "display": "Scan15",
     "name": "Apple Multiple Scan 15 Display",
     "path": "SVG/Monitor/Macintosh_Performa_630_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_630_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_630_monitor.webp"
   },
   "Macintosh_Performa_6200": {
     "display": "Scan15",
     "name": "Apple Multiple Scan 15 Display",
     "path": "SVG/Monitor/Macintosh_Performa_6200_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_6200_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_6200_monitor.webp"
   },
   "Macintosh_Performa_6300": {
     "display": "Scan15",
     "name": "Apple Multiple Scan 15 Display",
     "path": "SVG/Monitor/Macintosh_Performa_6300_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_6300_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_6300_monitor.webp"
   },
   "Macintosh_Performa_6360": {
     "display": "Scan15",
     "name": "Apple Multiple Scan 15 Display",
     "path": "SVG/Monitor/Macintosh_Performa_6360_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_6360_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_6360_monitor.webp"
   },
   "Macintosh_Performa_6400": {
     "display": "Scan15",
     "name": "Apple Multiple Scan 15 Display",
     "path": "SVG/Monitor/Macintosh_Performa_6400_monitor.svg",
-    "png": "PNG/Monitor/Macintosh_Performa_6400_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Macintosh_Performa_6400_monitor.webp"
   },
   "Power_Macintosh_7200": {
     "display": "Scan15",
     "name": "Apple Multiple Scan 15 Display",
     "path": "SVG/Monitor/Power_Macintosh_7200_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_7200_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_7200_monitor.webp"
   },
   "Power_Macintosh_4400": {
     "display": "Scan15",
     "name": "Apple Multiple Scan 15 Display",
     "path": "SVG/Monitor/Power_Macintosh_4400_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_4400_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_4400_monitor.webp"
   },
   "Power_Macintosh_6500": {
     "display": "Scan15",
     "name": "Apple Multiple Scan 15 Display",
     "path": "SVG/Monitor/Power_Macintosh_6500_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_6500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_6500_monitor.webp"
   },
   "Power_Macintosh_7500": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_7500_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_7500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_7500_monitor.webp"
   },
   "Power_Macintosh_7600": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_7600_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_7600_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_7600_monitor.webp"
   },
   "Power_Macintosh_7300": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_7300_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_7300_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_7300_monitor.webp"
   },
   "Power_Macintosh_8500": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_8500_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_8500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_8500_monitor.webp"
   },
   "Power_Macintosh_9500": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_9500_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_9500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_9500_monitor.webp"
   },
   "Power_Macintosh_8600": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_8600_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_8600_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_8600_monitor.webp"
   },
   "Power_Macintosh_9600": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_9600_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_9600_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_9600_monitor.webp"
   },
   "Power_Macintosh_G3_Desktop": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_G3_Desktop_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_G3_Desktop_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_G3_Desktop_monitor.webp"
   },
   "Power_Macintosh_G3_Minitower": {
     "display": "Scan17",
     "name": "Apple Multiple Scan 17 Display",
     "path": "SVG/Monitor/Power_Macintosh_G3_Minitower_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_G3_Minitower_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_G3_Minitower_monitor.webp"
   },
   "Power_Macintosh_G3_Blue_and_White": {
     "display": "StudioBlue",
     "name": "Apple Studio Display 17″ CRT · Blueberry",
     "path": "SVG/Monitor/Power_Macintosh_G3_Blue_and_White_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_G3_Blue_and_White_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_G3_Blue_and_White_monitor.webp"
   },
   "Power_Macintosh_G4_Graphite": {
     "display": "StudioGrey",
     "name": "Apple Studio Display 17″ CRT · Graphite",
     "path": "SVG/Monitor/Power_Macintosh_G4_Graphite_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_G4_Graphite_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_G4_Graphite_monitor.webp"
   },
   "Power_Macintosh_G4_Cube": {
     "display": "StudioLCD",
     "name": "Apple Studio Display 15″ ADC",
     "path": "SVG/Monitor/Power_Macintosh_G4_Cube_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_G4_Cube_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_G4_Cube_monitor.webp"
   },
   "Power_Macintosh_G4_Quicksilver": {
     "display": "Cinema22",
     "name": "Apple Cinema Display 22″ ADC",
     "path": "SVG/Monitor/Power_Macintosh_G4_Quicksilver_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_G4_Quicksilver_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_G4_Quicksilver_monitor.webp"
   },
   "Power_Macintosh_G4_Mirrored_Drive_Doors": {
     "display": "Cinema22",
     "name": "Apple Cinema Display 22″ ADC",
     "path": "SVG/Monitor/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor.webp"
   },
   "Power_Macintosh_G5": {
     "display": "Cinema20",
     "name": "Apple Cinema Display 20″ ADC",
     "path": "SVG/Monitor/Power_Macintosh_G5_monitor.svg",
-    "png": "PNG/Monitor/Power_Macintosh_G5_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Power_Macintosh_G5_monitor.webp"
   },
   "Amiga_1000": {
     "display": "C1080",
     "name": "Commodore Amiga 1080",
     "path": "SVG/Monitor/Amiga_1000_monitor.svg",
-    "png": "PNG/Monitor/Amiga_1000_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_1000_monitor.webp"
   },
   "Amiga_500_Prima_serie": {
     "display": "C1081",
     "name": "Commodore Amiga 1081",
     "path": "SVG/Monitor/Amiga_500_Prima_serie_monitor.svg",
-    "png": "PNG/Monitor/Amiga_500_Prima_serie_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_500_Prima_serie_monitor.webp"
   },
   "Amiga_500": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_500_monitor.svg",
-    "png": "PNG/Monitor/Amiga_500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_500_monitor.webp"
   },
   "Amiga_500_A500": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_500_A500_monitor.svg",
-    "png": "PNG/Monitor/Amiga_500_A500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_500_A500_monitor.webp"
   },
   "Amiga_500_Plus": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_500_Plus_monitor.svg",
-    "png": "PNG/Monitor/Amiga_500_Plus_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_500_Plus_monitor.webp"
   },
   "Amiga_2000": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_2000_monitor.svg",
-    "png": "PNG/Monitor/Amiga_2000_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_2000_monitor.webp"
   },
   "Amiga_2000_1500": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_2000_1500_monitor.svg",
-    "png": "PNG/Monitor/Amiga_2000_1500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_2000_1500_monitor.webp"
   },
   "Amiga_2000_2500": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_2000_2500_monitor.svg",
-    "png": "PNG/Monitor/Amiga_2000_2500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_2000_2500_monitor.webp"
   },
   "Amiga_600": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_600_monitor.svg",
-    "png": "PNG/Monitor/Amiga_600_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_600_monitor.webp"
   },
   "Amiga_600_HD": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_600_HD_monitor.svg",
-    "png": "PNG/Monitor/Amiga_600_HD_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_600_HD_monitor.webp"
   },
   "Amiga_1200": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_1200_monitor.svg",
-    "png": "PNG/Monitor/Amiga_1200_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_1200_monitor.webp"
   },
   "Amiga_1200_HD": {
     "display": "C1084",
     "name": "Commodore 1084S",
     "path": "SVG/Monitor/Amiga_1200_HD_monitor.svg",
-    "png": "PNG/Monitor/Amiga_1200_HD_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_1200_HD_monitor.webp"
   },
   "Amiga_3000": {
     "display": "C1950",
     "name": "Commodore 1950",
     "path": "SVG/Monitor/Amiga_3000_monitor.svg",
-    "png": "PNG/Monitor/Amiga_3000_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_3000_monitor.webp"
   },
   "Amiga_3000_T": {
     "display": "C1950",
     "name": "Commodore 1950",
     "path": "SVG/Monitor/Amiga_3000_T_monitor.svg",
-    "png": "PNG/Monitor/Amiga_3000_T_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_3000_T_monitor.webp"
   },
   "Amiga_3000_UX": {
     "display": "C1950",
     "name": "Commodore 1950",
     "path": "SVG/Monitor/Amiga_3000_UX_monitor.svg",
-    "png": "PNG/Monitor/Amiga_3000_UX_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_3000_UX_monitor.webp"
   },
   "Amiga_4000": {
     "display": "C1960",
     "name": "Commodore 1960",
     "path": "SVG/Monitor/Amiga_4000_monitor.svg",
-    "png": "PNG/Monitor/Amiga_4000_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_4000_monitor.webp"
   },
   "Amiga_4000_030": {
     "display": "C1960",
     "name": "Commodore 1960",
     "path": "SVG/Monitor/Amiga_4000_030_monitor.svg",
-    "png": "PNG/Monitor/Amiga_4000_030_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_4000_030_monitor.webp"
   },
   "Amiga_4000_T": {
     "display": "C1960",
     "name": "Commodore 1960",
     "path": "SVG/Monitor/Amiga_4000_T_monitor.svg",
-    "png": "PNG/Monitor/Amiga_4000_T_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_4000_T_monitor.webp"
   },
   "Commodore_CDTV": {
     "display": "CBlack",
     "name": "Commodore 1084S-D2 nero",
     "path": "SVG/Monitor/Commodore_CDTV_monitor.svg",
-    "png": "PNG/Monitor/Commodore_CDTV_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_CDTV_monitor.webp"
   },
   "Amiga_CD32": {
     "display": "CBlack",
     "name": "Commodore 1084S-D2 nero",
     "path": "SVG/Monitor/Amiga_CD32_monitor.svg",
-    "png": "PNG/Monitor/Amiga_CD32_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amiga_CD32_monitor.webp"
   },
   "Atari_ST_520ST": {
     "display": "SC1224",
     "name": "Atari SC1224",
     "path": "SVG/Monitor/Atari_ST_520ST_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_520ST_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_520ST_monitor.webp"
   },
   "Atari_ST_260ST": {
     "display": "SC1224",
     "name": "Atari SC1224",
     "path": "SVG/Monitor/Atari_ST_260ST_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_260ST_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_260ST_monitor.webp"
   },
   "Atari_ST_520STM": {
     "display": "SC1224",
     "name": "Atari SC1224",
     "path": "SVG/Monitor/Atari_ST_520STM_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_520STM_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_520STM_monitor.webp"
   },
   "Atari_ST_520STF": {
     "display": "SC1224",
     "name": "Atari SC1224",
     "path": "SVG/Monitor/Atari_ST_520STF_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_520STF_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_520STF_monitor.webp"
   },
   "Atari_ST_520STFM": {
     "display": "SC1224",
     "name": "Atari SC1224",
     "path": "SVG/Monitor/Atari_ST_520STFM_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_520STFM_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_520STFM_monitor.webp"
   },
   "Atari_ST_1040STFM": {
     "display": "SC1224",
     "name": "Atari SC1224",
     "path": "SVG/Monitor/Atari_ST_1040STFM_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_1040STFM_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_1040STFM_monitor.webp"
   },
   "Atari_ST_520STplus": {
     "display": "SM124",
     "name": "Atari SM124",
     "path": "SVG/Monitor/Atari_ST_520STplus_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_520STplus_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_520STplus_monitor.webp"
   },
   "Atari_ST_1040STF": {
     "display": "SM124",
     "name": "Atari SM124",
     "path": "SVG/Monitor/Atari_ST_1040STF_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_1040STF_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_1040STF_monitor.webp"
   },
   "Atari_Mega_ST_ST2": {
     "display": "SM124",
     "name": "Atari SM124",
     "path": "SVG/Monitor/Atari_Mega_ST_ST2_monitor.svg",
-    "png": "PNG/Monitor/Atari_Mega_ST_ST2_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_ST2_monitor.webp"
   },
   "Atari_Mega_ST_ST4": {
     "display": "SM124",
     "name": "Atari SM124",
     "path": "SVG/Monitor/Atari_Mega_ST_ST4_monitor.svg",
-    "png": "PNG/Monitor/Atari_Mega_ST_ST4_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_ST4_monitor.webp"
   },
   "Atari_Mega_ST_1": {
     "display": "SM124",
     "name": "Atari SM124",
     "path": "SVG/Monitor/Atari_Mega_ST_1_monitor.svg",
-    "png": "PNG/Monitor/Atari_Mega_ST_1_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_1_monitor.webp"
   },
   "Atari_Mega_ST_2": {
     "display": "SM124",
     "name": "Atari SM124",
     "path": "SVG/Monitor/Atari_Mega_ST_2_monitor.svg",
-    "png": "PNG/Monitor/Atari_Mega_ST_2_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_2_monitor.webp"
   },
   "Atari_Mega_ST_4": {
     "display": "SM124",
     "name": "Atari SM124",
     "path": "SVG/Monitor/Atari_Mega_ST_4_monitor.svg",
-    "png": "PNG/Monitor/Atari_Mega_ST_4_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_Mega_ST_4_monitor.webp"
   },
   "Atari_ST_520STE": {
     "display": "SC1435",
     "name": "Atari SC1435",
     "path": "SVG/Monitor/Atari_ST_520STE_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_520STE_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_520STE_monitor.webp"
   },
   "Atari_ST_1040STE": {
     "display": "SC1435",
     "name": "Atari SC1435",
     "path": "SVG/Monitor/Atari_ST_1040STE_monitor.svg",
-    "png": "PNG/Monitor/Atari_ST_1040STE_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ST_1040STE_monitor.webp"
   },
   "Atari_Mega_STE": {
     "display": "SC1435",
     "name": "Atari SC1435",
     "path": "SVG/Monitor/Atari_Mega_STE_monitor.svg",
-    "png": "PNG/Monitor/Atari_Mega_STE_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_Mega_STE_monitor.webp"
   },
   "Atari_TT030": {
     "display": "PTC1426",
     "name": "Atari PTC1426",
     "path": "SVG/Monitor/Atari_TT030_monitor.svg",
-    "png": "PNG/Monitor/Atari_TT030_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_TT030_monitor.webp"
   },
   "Atari_Falcon030": {
     "display": "PTC1426",
     "name": "Atari PTC1426",
     "path": "SVG/Monitor/Atari_Falcon030_monitor.svg",
-    "png": "PNG/Monitor/Atari_Falcon030_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_Falcon030_monitor.webp"
   },
   "Atari_ATW800": {
     "display": "ATW",
     "name": "CRT RGB per ATW800",
     "path": "SVG/Monitor/Atari_ATW800_monitor.svg",
-    "png": "PNG/Monitor/Atari_ATW800_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_ATW800_monitor.webp"
   },
   "Commodore_64": {
     "display": "CBM1702",
     "name": "Commodore 1702",
     "path": "SVG/Monitor/Commodore_64_monitor.svg",
-    "png": "PNG/Monitor/Commodore_64_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_64_monitor.webp"
   },
   "Commodore_64_Silver_Label": {
     "display": "CBM1702",
     "name": "Commodore 1702",
     "path": "SVG/Monitor/Commodore_64_Silver_Label_monitor.svg",
-    "png": "PNG/Monitor/Commodore_64_Silver_Label_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_64_Silver_Label_monitor.webp"
   },
   "Commodore_64_Aldi": {
     "display": "CBM1702",
     "name": "Commodore 1702",
     "path": "SVG/Monitor/Commodore_64_Aldi_monitor.svg",
-    "png": "PNG/Monitor/Commodore_64_Aldi_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_64_Aldi_monitor.webp"
   },
   "Atari_800": {
     "display": "CBM1702",
     "name": "Commodore 1702",
     "path": "SVG/Monitor/Atari_800_monitor.svg",
-    "png": "PNG/Monitor/Atari_800_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_800_monitor.webp"
   },
   "Atari_800XL": {
     "display": "CBM1702",
     "name": "Commodore 1702",
     "path": "SVG/Monitor/Atari_800XL_monitor.svg",
-    "png": "PNG/Monitor/Atari_800XL_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_800XL_monitor.webp"
   },
   "Atari_1200XL": {
     "display": "CBM1702",
     "name": "Commodore 1702",
     "path": "SVG/Monitor/Atari_1200XL_monitor.svg",
-    "png": "PNG/Monitor/Atari_1200XL_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_1200XL_monitor.webp"
   },
   "Commodore_VIC-20_Computer": {
     "display": "CBM1701",
     "name": "Commodore 1701",
     "path": "SVG/Monitor/Commodore_VIC-20_Computer_monitor.svg",
-    "png": "PNG/Monitor/Commodore_VIC-20_Computer_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_VIC-20_Computer_monitor.webp"
   },
   "Commodore_VIC-20_Eurostile": {
     "display": "CBM1701",
     "name": "Commodore 1701",
     "path": "SVG/Monitor/Commodore_VIC-20_Eurostile_monitor.svg",
-    "png": "PNG/Monitor/Commodore_VIC-20_Eurostile_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_VIC-20_Eurostile_monitor.webp"
   },
   "Commodore_VIC-20_Strisce": {
     "display": "CBM1701",
     "name": "Commodore 1701",
     "path": "SVG/Monitor/Commodore_VIC-20_Strisce_monitor.svg",
-    "png": "PNG/Monitor/Commodore_VIC-20_Strisce_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_VIC-20_Strisce_monitor.webp"
   },
   "Commodore_VIC-20_VC_Color": {
     "display": "CBM1701",
     "name": "Commodore 1701",
     "path": "SVG/Monitor/Commodore_VIC-20_VC_Color_monitor.svg",
-    "png": "PNG/Monitor/Commodore_VIC-20_VC_Color_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_VIC-20_VC_Color_monitor.webp"
   },
   "Commodore_VIC-20_VC_Strisce": {
     "display": "CBM1701",
     "name": "Commodore 1701",
     "path": "SVG/Monitor/Commodore_VIC-20_VC_Strisce_monitor.svg",
-    "png": "PNG/Monitor/Commodore_VIC-20_VC_Strisce_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_VIC-20_VC_Strisce_monitor.webp"
   },
   "Commodore_VIC-20_VIC_Color": {
     "display": "CBM1701",
     "name": "Commodore 1701",
     "path": "SVG/Monitor/Commodore_VIC-20_VIC_Color_monitor.svg",
-    "png": "PNG/Monitor/Commodore_VIC-20_VIC_Color_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_VIC-20_VIC_Color_monitor.webp"
   },
   "Commodore_16": {
     "display": "CBM1802",
     "name": "Commodore 1802",
     "path": "SVG/Monitor/Commodore_16_monitor.svg",
-    "png": "PNG/Monitor/Commodore_16_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_16_monitor.webp"
   },
   "Commodore_116": {
     "display": "CBM1802",
     "name": "Commodore 1802",
     "path": "SVG/Monitor/Commodore_116_monitor.svg",
-    "png": "PNG/Monitor/Commodore_116_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_116_monitor.webp"
   },
   "Commodore_Plus_4": {
     "display": "CBM1802",
     "name": "Commodore 1802",
     "path": "SVG/Monitor/Commodore_Plus_4_monitor.svg",
-    "png": "PNG/Monitor/Commodore_Plus_4_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_Plus_4_monitor.webp"
   },
   "Commodore_64_C": {
     "display": "CBM1802",
     "name": "Commodore 1802",
     "path": "SVG/Monitor/Commodore_64_C_monitor.svg",
-    "png": "PNG/Monitor/Commodore_64_C_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_64_C_monitor.webp"
   },
   "Commodore_64_C_seconda_serie": {
     "display": "CBM1802",
     "name": "Commodore 1802",
     "path": "SVG/Monitor/Commodore_64_C_seconda_serie_monitor.svg",
-    "png": "PNG/Monitor/Commodore_64_C_seconda_serie_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_64_C_seconda_serie_monitor.webp"
   },
   "Commodore_64_G": {
     "display": "CBM1802",
     "name": "Commodore 1802",
     "path": "SVG/Monitor/Commodore_64_G_monitor.svg",
-    "png": "PNG/Monitor/Commodore_64_G_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_64_G_monitor.webp"
   },
   "Commodore_128": {
     "display": "CBM1901",
     "name": "Commodore 1901",
     "path": "SVG/Monitor/Commodore_128_monitor.svg",
-    "png": "PNG/Monitor/Commodore_128_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_128_monitor.webp"
   },
   "Commodore_128_D": {
     "display": "CBM1901",
     "name": "Commodore 1901",
     "path": "SVG/Monitor/Commodore_128_D_monitor.svg",
-    "png": "PNG/Monitor/Commodore_128_D_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_128_D_monitor.webp"
   },
   "Commodore_128_DCR": {
     "display": "CBM1901",
     "name": "Commodore 1901",
     "path": "SVG/Monitor/Commodore_128_DCR_monitor.svg",
-    "png": "PNG/Monitor/Commodore_128_DCR_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_128_DCR_monitor.webp"
   },
   "Apple_IIe": {
     "display": "AppleII",
     "name": "Apple Monitor II",
     "path": "SVG/Monitor/Apple_IIe_monitor.svg",
-    "png": "PNG/Monitor/Apple_IIe_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Apple_IIe_monitor.webp"
   },
   "Apple_IIc": {
     "display": "AppleIIc",
     "name": "Apple Monitor IIc",
     "path": "SVG/Monitor/Apple_IIc_monitor.svg",
-    "png": "PNG/Monitor/Apple_IIc_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Apple_IIc_monitor.webp"
   },
   "Apple_IIc_Plus": {
     "display": "AppleColorIIc",
     "name": "AppleColor Composite Monitor IIc",
     "path": "SVG/Monitor/Apple_IIc_Plus_monitor.svg",
-    "png": "PNG/Monitor/Apple_IIc_Plus_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Apple_IIc_Plus_monitor.webp"
   },
   "Amstrad_CPC_464": {
     "display": "CTM640",
     "name": "Amstrad CTM 640",
     "path": "SVG/Monitor/Amstrad_CPC_464_monitor.svg",
-    "png": "PNG/Monitor/Amstrad_CPC_464_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Amstrad_CPC_464_monitor.webp"
   },
   "BBC_Micro": {
     "display": "Cub",
     "name": "Microvitec Cub",
     "path": "SVG/Monitor/BBC_Micro_monitor.svg",
-    "png": "PNG/Monitor/BBC_Micro_monitor.png",
     "thumb": "gallery/thumbs/Monitor/BBC_Micro_monitor.webp"
   },
   "Acorn_Electron": {
     "display": "Cub",
     "name": "Microvitec Cub",
     "path": "SVG/Monitor/Acorn_Electron_monitor.svg",
-    "png": "PNG/Monitor/Acorn_Electron_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Acorn_Electron_monitor.webp"
   },
   "Philips_VG-8020": {
     "display": "CM8500",
     "name": "Philips CM 8500",
     "path": "SVG/Monitor/Philips_VG-8020_monitor.svg",
-    "png": "PNG/Monitor/Philips_VG-8020_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Philips_VG-8020_monitor.webp"
   },
   "ZX_Spectrum_Plus2_AB": {
     "display": "CM8833",
     "name": "Philips CM8833",
     "path": "SVG/Monitor/ZX_Spectrum_Plus2_AB_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_Plus2_AB_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_Plus2_AB_monitor.webp"
   },
   "ZX_Spectrum_Plus3": {
     "display": "CM8833",
     "name": "Philips CM8833",
     "path": "SVG/Monitor/ZX_Spectrum_Plus3_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_Plus3_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_Plus3_monitor.webp"
   },
   "Atari_65XE": {
     "display": "CM8833",
     "name": "Philips CM8833",
     "path": "SVG/Monitor/Atari_65XE_monitor.svg",
-    "png": "PNG/Monitor/Atari_65XE_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_65XE_monitor.webp"
   },
   "Atari_130XE": {
     "display": "CM8833",
     "name": "Philips CM8833",
     "path": "SVG/Monitor/Atari_130XE_monitor.svg",
-    "png": "PNG/Monitor/Atari_130XE_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_130XE_monitor.webp"
   },
   "Atari_800XE": {
     "display": "CM8833",
     "name": "Philips CM8833",
     "path": "SVG/Monitor/Atari_800XE_monitor.svg",
-    "png": "PNG/Monitor/Atari_800XE_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_800XE_monitor.webp"
   },
   "Sinclair_QL": {
     "display": "Vision",
     "name": "Sinclair Vision QL",
     "path": "SVG/Monitor/Sinclair_QL_monitor.svg",
-    "png": "PNG/Monitor/Sinclair_QL_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Sinclair_QL_monitor.webp"
   },
   "Oric-1": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/Oric-1_monitor.svg",
-    "png": "PNG/Monitor/Oric-1_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Oric-1_monitor.webp"
   },
   "Oric_Atmos": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/Oric_Atmos_monitor.svg",
-    "png": "PNG/Monitor/Oric_Atmos_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Oric_Atmos_monitor.webp"
   },
   "Dragon_32": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/Dragon_32_monitor.svg",
-    "png": "PNG/Monitor/Dragon_32_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Dragon_32_monitor.webp"
   },
   "ZX_Spectrum_48K": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/ZX_Spectrum_48K_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_48K_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_48K_monitor.webp"
   },
   "ZX_Spectrum_Issue_1": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/ZX_Spectrum_Issue_1_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_Issue_1_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_Issue_1_monitor.webp"
   },
   "ZX_Spectrum_Plus": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/ZX_Spectrum_Plus_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_Plus_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_Plus_monitor.webp"
   },
   "ZX_Spectrum_Portogallo": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/ZX_Spectrum_Portogallo_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_Portogallo_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_Portogallo_monitor.webp"
   },
   "DK_Tronics": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/DK_Tronics_monitor.svg",
-    "png": "PNG/Monitor/DK_Tronics_monitor.png",
     "thumb": "gallery/thumbs/Monitor/DK_Tronics_monitor.webp"
   },
   "Timex_Computer_2048": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/Timex_Computer_2048_monitor.svg",
-    "png": "PNG/Monitor/Timex_Computer_2048_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Timex_Computer_2048_monitor.webp"
   },
   "ZX_Spectrum_128K": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/ZX_Spectrum_128K_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_128K_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_128K_monitor.webp"
   },
   "ZX_Spectrum_128K_Colori_48K": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/ZX_Spectrum_128K_Colori_48K_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_128K_Colori_48K_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_128K_Colori_48K_monitor.webp"
   },
   "ZX_Spectrum_Plus2": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/ZX_Spectrum_Plus2_monitor.svg",
-    "png": "PNG/Monitor/ZX_Spectrum_Plus2_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX_Spectrum_Plus2_monitor.webp"
   },
   "Timex_Computer_2068_Black": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/Timex_Computer_2068_Black_monitor.svg",
-    "png": "PNG/Monitor/Timex_Computer_2068_Black_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Timex_Computer_2068_Black_monitor.webp"
   },
   "Timex_Computer_2068_Silver": {
     "display": "Ferguson",
     "name": "Ferguson TX",
     "path": "SVG/Monitor/Timex_Computer_2068_Silver_monitor.svg",
-    "png": "PNG/Monitor/Timex_Computer_2068_Silver_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Timex_Computer_2068_Silver_monitor.webp"
   },
   "TRS-80_Model_I": {
     "display": "RadioShack",
     "name": "Radio Shack TRS-80 Video Display",
     "path": "SVG/Monitor/TRS-80_Model_I_monitor.svg",
-    "png": "PNG/Monitor/TRS-80_Model_I_monitor.png",
     "thumb": "gallery/thumbs/Monitor/TRS-80_Model_I_monitor.webp"
   },
   "TRS-80_Model_I_Keypad": {
     "display": "RadioShack",
     "name": "Radio Shack TRS-80 Video Display",
     "path": "SVG/Monitor/TRS-80_Model_I_Keypad_monitor.svg",
-    "png": "PNG/Monitor/TRS-80_Model_I_Keypad_monitor.png",
     "thumb": "gallery/thumbs/Monitor/TRS-80_Model_I_Keypad_monitor.webp"
   },
   "TI-99_4A": {
     "display": "TIColor",
     "name": "Texas Instruments PHA4100A",
     "path": "SVG/Monitor/TI-99_4A_monitor.svg",
-    "png": "PNG/Monitor/TI-99_4A_monitor.png",
     "thumb": "gallery/thumbs/Monitor/TI-99_4A_monitor.webp"
   },
   "Commodore_VIC-20_1001": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/Commodore_VIC-20_1001_monitor.svg",
-    "png": "PNG/Monitor/Commodore_VIC-20_1001_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_VIC-20_1001_monitor.webp"
   },
   "Commodore_VIC-20_PET": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/Commodore_VIC-20_PET_monitor.svg",
-    "png": "PNG/Monitor/Commodore_VIC-20_PET_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_VIC-20_PET_monitor.webp"
   },
   "Commodore_MAX_Machine": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/Commodore_MAX_Machine_monitor.svg",
-    "png": "PNG/Monitor/Commodore_MAX_Machine_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Commodore_MAX_Machine_monitor.webp"
   },
   "Atari_400": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/Atari_400_monitor.svg",
-    "png": "PNG/Monitor/Atari_400_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_400_monitor.webp"
   },
   "Atari_600XL": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/Atari_600XL_monitor.svg",
-    "png": "PNG/Monitor/Atari_600XL_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_600XL_monitor.webp"
   },
   "Atari_XEGS": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/Atari_XEGS_monitor.svg",
-    "png": "PNG/Monitor/Atari_XEGS_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Atari_XEGS_monitor.webp"
   },
   "TRS-80_Color_Computer_1": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/TRS-80_Color_Computer_1_monitor.svg",
-    "png": "PNG/Monitor/TRS-80_Color_Computer_1_monitor.png",
     "thumb": "gallery/thumbs/Monitor/TRS-80_Color_Computer_1_monitor.webp"
   },
   "TRS-80_Color_Computer_1_Logo_SX": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/TRS-80_Color_Computer_1_Logo_SX_monitor.svg",
-    "png": "PNG/Monitor/TRS-80_Color_Computer_1_Logo_SX_monitor.png",
     "thumb": "gallery/thumbs/Monitor/TRS-80_Color_Computer_1_Logo_SX_monitor.webp"
   },
   "TRS-80_Color_Computer_2": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/TRS-80_Color_Computer_2_monitor.svg",
-    "png": "PNG/Monitor/TRS-80_Color_Computer_2_monitor.png",
     "thumb": "gallery/thumbs/Monitor/TRS-80_Color_Computer_2_monitor.webp"
   },
   "TRS-80_Color_Computer_2_64K": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/TRS-80_Color_Computer_2_64K_monitor.svg",
-    "png": "PNG/Monitor/TRS-80_Color_Computer_2_64K_monitor.png",
     "thumb": "gallery/thumbs/Monitor/TRS-80_Color_Computer_2_64K_monitor.webp"
   },
   "Timex_Sinclair_2068": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/Timex_Sinclair_2068_monitor.svg",
-    "png": "PNG/Monitor/Timex_Sinclair_2068_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Timex_Sinclair_2068_monitor.webp"
   },
   "ZX80": {
     "display": "Portable",
     "name": "TV portatile B/N da 12 pollici",
     "path": "SVG/Monitor/ZX80_monitor.svg",
-    "png": "PNG/Monitor/ZX80_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX80_monitor.webp"
   },
   "ZX81": {
     "display": "Portable",
     "name": "TV portatile B/N da 12 pollici",
     "path": "SVG/Monitor/ZX81_monitor.svg",
-    "png": "PNG/Monitor/ZX81_monitor.png",
     "thumb": "gallery/thumbs/Monitor/ZX81_monitor.webp"
   },
   "Timex_Sinclair_1000": {
     "display": "Portable",
     "name": "TV portatile B/N da 12 pollici",
     "path": "SVG/Monitor/Timex_Sinclair_1000_monitor.svg",
-    "png": "PNG/Monitor/Timex_Sinclair_1000_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Timex_Sinclair_1000_monitor.webp"
   },
   "Timex_Sinclair_1500": {
     "display": "Portable",
     "name": "TV portatile B/N da 12 pollici",
     "path": "SVG/Monitor/Timex_Sinclair_1500_monitor.svg",
-    "png": "PNG/Monitor/Timex_Sinclair_1500_monitor.png",
     "thumb": "gallery/thumbs/Monitor/Timex_Sinclair_1500_monitor.webp"
   }
 };
 const powerViews = {
   "SVG/Power_Macintosh_G5.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G5_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_G5_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G5_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_G5_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G5_monitor_acceso.svg",
     "label": "Mac OS X 10.2.7 · 1680 × 1050 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G5_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G5_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G5_comandi.svg": {
@@ -2934,13 +2573,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_G4_Mirrored_Drive_Doors.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor_acceso.svg",
     "label": "Mac OS X 10.2 · 1600 × 1024 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G4_Mirrored_Drive_Doors_comandi.svg": {
@@ -2951,13 +2588,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_G4_Quicksilver.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G4_Quicksilver_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_G4_Quicksilver_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G4_Quicksilver_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_G4_Quicksilver_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G4_Quicksilver_monitor_acceso.svg",
     "label": "Mac OS 9.2 · 1600 × 1024 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G4_Quicksilver_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G4_Quicksilver_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G4_Quicksilver_comandi.svg": {
@@ -2968,13 +2603,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_G4_Cube.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G4_Cube_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_G4_Cube_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G4_Cube_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_G4_Cube_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G4_Cube_monitor_acceso.svg",
     "label": "Mac OS 9.0.4 · 1024 × 768 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G4_Cube_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G4_Cube_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G4_Cube_comandi.svg": {
@@ -2985,13 +2618,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_G4_Graphite.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G4_Graphite_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_G4_Graphite_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G4_Graphite_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_G4_Graphite_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G4_Graphite_monitor_acceso.svg",
     "label": "Mac OS 8.6 · 1024 × 768 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G4_Graphite_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G4_Graphite_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G4_Graphite_comandi.svg": {
@@ -3002,13 +2633,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_G3_Blue_and_White.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G3_Blue_and_White_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_G3_Blue_and_White_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G3_Blue_and_White_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_G3_Blue_and_White_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G3_Blue_and_White_monitor_acceso.svg",
     "label": "Mac OS 8.5.1 · 1024 × 768 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G3_Blue_and_White_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G3_Blue_and_White_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G3_Blue_and_White_comandi.svg": {
@@ -3019,13 +2648,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_G3_Minitower.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G3_Minitower_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_G3_Minitower_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G3_Minitower_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_G3_Minitower_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G3_Minitower_monitor_acceso.svg",
     "label": "Mac OS 8.0 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G3_Minitower_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G3_Minitower_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G3_Minitower_comandi.svg": {
@@ -3036,13 +2663,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_G3_Desktop.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G3_Desktop_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_G3_Desktop_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G3_Desktop_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_G3_Desktop_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G3_Desktop_monitor_acceso.svg",
     "label": "Mac OS 8.0 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G3_Desktop_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G3_Desktop_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G3_Desktop_comandi.svg": {
@@ -3053,13 +2678,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_6500.svg": {
     "path": "SVG/Accesi/Power_Macintosh_6500_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_6500_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_6500_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_6500_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_6500_monitor_acceso.svg",
     "label": "System 7.5.5 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_6500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_6500_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_6500_comandi.svg": {
@@ -3070,13 +2693,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_4400.svg": {
     "path": "SVG/Accesi/Power_Macintosh_4400_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_4400_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_4400_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_4400_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_4400_monitor_acceso.svg",
     "label": "System 7.5.3 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_4400_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_4400_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_4400_comandi.svg": {
@@ -3087,13 +2708,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_9600.svg": {
     "path": "SVG/Accesi/Power_Macintosh_9600_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_9600_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_9600_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_9600_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_9600_monitor_acceso.svg",
     "label": "System 7.5.5 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_9600_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_9600_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_9600_comandi.svg": {
@@ -3104,13 +2723,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_8600.svg": {
     "path": "SVG/Accesi/Power_Macintosh_8600_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_8600_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_8600_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_8600_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_8600_monitor_acceso.svg",
     "label": "System 7.5.5 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_8600_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_8600_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_8600_comandi.svg": {
@@ -3121,13 +2738,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_9500.svg": {
     "path": "SVG/Accesi/Power_Macintosh_9500_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_9500_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_9500_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_9500_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_9500_monitor_acceso.svg",
     "label": "System 7.5.2 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_9500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_9500_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_9500_comandi.svg": {
@@ -3138,13 +2753,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_8500.svg": {
     "path": "SVG/Accesi/Power_Macintosh_8500_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_8500_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_8500_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_8500_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_8500_monitor_acceso.svg",
     "label": "System 7.5.2 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_8500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_8500_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_8500_comandi.svg": {
@@ -3155,13 +2768,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_7300.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7300_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_7300_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7300_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_7300_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7300_monitor_acceso.svg",
     "label": "System 7.5.5 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_7300_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7300_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_7300_comandi.svg": {
@@ -3172,13 +2783,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_7600.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7600_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_7600_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7600_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_7600_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7600_monitor_acceso.svg",
     "label": "System 7.5.3 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_7600_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7600_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_7600_comandi.svg": {
@@ -3189,13 +2798,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_7500.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7500_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_7500_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7500_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_7500_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7500_monitor_acceso.svg",
     "label": "System 7.5.2 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_7500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7500_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_7500_comandi.svg": {
@@ -3206,13 +2813,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_7200.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7200_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_7200_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7200_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_7200_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7200_monitor_acceso.svg",
     "label": "System 7.5.2 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_7200_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7200_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_7200_comandi.svg": {
@@ -3223,13 +2828,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_8100.svg": {
     "path": "SVG/Accesi/Power_Macintosh_8100_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_8100_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_8100_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_8100_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_8100_monitor_acceso.svg",
     "label": "System 7.1.2 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_8100_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_8100_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_8100_comandi.svg": {
@@ -3240,13 +2843,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_7100.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7100_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_7100_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7100_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_7100_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_7100_monitor_acceso.svg",
     "label": "System 7.1.2 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_7100_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_7100_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_7100_frontale.svg": {
@@ -3254,13 +2855,11 @@ const powerViews = {
   },
   "SVG/Power_Macintosh_6100.svg": {
     "path": "SVG/Accesi/Power_Macintosh_6100_acceso.svg",
-    "png": "PNG/Accesi/Power_Macintosh_6100_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_6100_acceso.webp"
   },
   "SVG/Monitor/Power_Macintosh_6100_monitor.svg": {
     "path": "SVG/Accesi/Power_Macintosh_6100_monitor_acceso.svg",
     "label": "System 7.1.2 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_6100_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_6100_monitor_acceso.webp"
   },
   "SVG/More/Power_Macintosh_6100_frontale.svg": {
@@ -3268,13 +2867,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Performa_6400.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_6400_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Performa_6400_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_6400_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_6400_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_6400_monitor_acceso.svg",
     "label": "System 7.5.3 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_6400_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_6400_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_6400_comandi.svg": {
@@ -3285,13 +2882,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Performa_6360.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_6360_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Performa_6360_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_6360_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_6360_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_6360_monitor_acceso.svg",
     "label": "System 7.5.3 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_6360_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_6360_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_6360_comandi.svg": {
@@ -3302,13 +2897,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Performa_6300.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_6300_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Performa_6300_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_6300_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_6300_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_6300_monitor_acceso.svg",
     "label": "System 7.5.1 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_6300_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_6300_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_6300_comandi.svg": {
@@ -3319,13 +2912,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Performa_6200.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_6200_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Performa_6200_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_6200_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_6200_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_6200_monitor_acceso.svg",
     "label": "System 7.5.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_6200_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_6200_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_6200_comandi.svg": {
@@ -3336,13 +2927,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Performa_630.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_630_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Performa_630_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_630_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_630_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_630_monitor_acceso.svg",
     "label": "System 7.1.2P · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_630_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_630_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_630_comandi.svg": {
@@ -3353,13 +2942,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Performa_600.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_600_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Performa_600_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_600_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_600_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_600_monitor_acceso.svg",
     "label": "System 7.0.1P · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_600_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_600_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_600_frontale.svg": {
@@ -3368,24 +2955,20 @@ const powerViews = {
   "SVG/Monitor/Macintosh_Performa_475_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_475_monitor_acceso.svg",
     "label": "System 7.1P · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_475_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_475_monitor_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_460_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_460_monitor_acceso.svg",
     "label": "System 7.1P · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_460_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_460_monitor_acceso.webp"
   },
   "SVG/Macintosh_Performa_450.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_450_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Performa_450_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_450_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_450_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_450_monitor_acceso.svg",
     "label": "System 7.1P · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_450_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_450_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_450_frontale.svg": {
@@ -3396,13 +2979,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Performa_400.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_400_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Performa_400_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_400_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Performa_400_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_400_monitor_acceso.svg",
     "label": "System 7.0.1P · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_400_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_400_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_400_frontale.svg": {
@@ -3413,13 +2994,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Quadra_630.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_630_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_630_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_630_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_630_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_630_monitor_acceso.svg",
     "label": "System 7.1.2P · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_630_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_630_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_630_comandi.svg": {
@@ -3430,13 +3009,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Centris_660AV.svg": {
     "path": "SVG/Accesi/Macintosh_Centris_660AV_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Centris_660AV_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_660AV_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Centris_660AV_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Centris_660AV_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Centris_660AV_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_660AV_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Centris_660AV_frontale.svg": {
@@ -3444,13 +3021,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Centris_650.svg": {
     "path": "SVG/Accesi/Macintosh_Centris_650_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Centris_650_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_650_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Centris_650_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Centris_650_monitor_acceso.svg",
     "label": "System 7.1 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Macintosh_Centris_650_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_650_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Centris_650_frontale.svg": {
@@ -3458,13 +3033,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Centris_610.svg": {
     "path": "SVG/Accesi/Macintosh_Centris_610_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Centris_610_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_610_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Centris_610_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Centris_610_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Centris_610_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Centris_610_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Centris_610_frontale.svg": {
@@ -3473,7 +3046,6 @@ const powerViews = {
   "SVG/Macintosh_128K.svg": {
     "path": "SVG/Accesi/Macintosh_128K_acceso.svg",
     "label": "System 1.0 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_128K_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_128K_acceso.webp"
   },
   "SVG/More/Macintosh_128K_unita.svg": {
@@ -3483,7 +3055,6 @@ const powerViews = {
   "SVG/Macintosh_Plus_Beige.svg": {
     "path": "SVG/Accesi/Macintosh_Plus_Beige_acceso.svg",
     "label": "System 3.0 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_Plus_Beige_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Plus_Beige_acceso.webp"
   },
   "SVG/More/Macintosh_Plus_Beige_unita.svg": {
@@ -3493,7 +3064,6 @@ const powerViews = {
   "SVG/Macintosh_512Ke.svg": {
     "path": "SVG/Accesi/Macintosh_512Ke_acceso.svg",
     "label": "System 3.2 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_512Ke_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_512Ke_acceso.webp"
   },
   "SVG/More/Macintosh_512Ke_unita.svg": {
@@ -3503,7 +3073,6 @@ const powerViews = {
   "SVG/Macintosh_Plus_Platino.svg": {
     "path": "SVG/Accesi/Macintosh_Plus_Platino_acceso.svg",
     "label": "System 4.0 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_Plus_Platino_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Plus_Platino_acceso.webp"
   },
   "SVG/More/Macintosh_Plus_Platino_unita.svg": {
@@ -3513,7 +3082,6 @@ const powerViews = {
   "SVG/Macintosh_SE_Dual.svg": {
     "path": "SVG/Accesi/Macintosh_SE_Dual_acceso.svg",
     "label": "System 4.0 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_SE_Dual_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_SE_Dual_acceso.webp"
   },
   "SVG/More/Macintosh_SE_Dual_unita.svg": {
@@ -3523,7 +3091,6 @@ const powerViews = {
   "SVG/Macintosh_SE_HD.svg": {
     "path": "SVG/Accesi/Macintosh_SE_HD_acceso.svg",
     "label": "System 4.0 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_SE_HD_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_SE_HD_acceso.webp"
   },
   "SVG/More/Macintosh_SE_HD_lettore.svg": {
@@ -3536,7 +3103,6 @@ const powerViews = {
   "SVG/Macintosh_SE30.svg": {
     "path": "SVG/Accesi/Macintosh_SE30_acceso.svg",
     "label": "System 6.0.3 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_SE30_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_SE30_acceso.webp"
   },
   "SVG/More/Macintosh_SE30_lettore.svg": {
@@ -3549,7 +3115,6 @@ const powerViews = {
   "SVG/Macintosh_SE_FDHD.svg": {
     "path": "SVG/Accesi/Macintosh_SE_FDHD_acceso.svg",
     "label": "System 6.0.3 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_SE_FDHD_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_SE_FDHD_acceso.webp"
   },
   "SVG/More/Macintosh_SE_FDHD_lettore.svg": {
@@ -3562,7 +3127,6 @@ const powerViews = {
   "SVG/Macintosh_Classic.svg": {
     "path": "SVG/Accesi/Macintosh_Classic_acceso.svg",
     "label": "System 6.0.7 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_Classic_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Classic_acceso.webp"
   },
   "SVG/More/Macintosh_Classic_unita.svg": {
@@ -3572,7 +3136,6 @@ const powerViews = {
   "SVG/Macintosh_ClassicII.svg": {
     "path": "SVG/Accesi/Macintosh_ClassicII_acceso.svg",
     "label": "System 7.0.1 · 512 × 342 · B/N",
-    "png": "PNG/Accesi/Macintosh_ClassicII_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_ClassicII_acceso.webp"
   },
   "SVG/More/Macintosh_ClassicII_unita.svg": {
@@ -3581,13 +3144,11 @@ const powerViews = {
   },
   "SVG/Macintosh_II.svg": {
     "path": "SVG/Accesi/Macintosh_II_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_II_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_II_acceso.webp"
   },
   "SVG/Monitor/Macintosh_II_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_II_monitor_acceso.svg",
     "label": "System 4.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_II_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_II_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_II_frontale.svg": {
@@ -3595,13 +3156,11 @@ const powerViews = {
   },
   "SVG/Macintosh_IIx.svg": {
     "path": "SVG/Accesi/Macintosh_IIx_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_IIx_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIx_acceso.webp"
   },
   "SVG/Monitor/Macintosh_IIx_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_IIx_monitor_acceso.svg",
     "label": "System 6.0.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_IIx_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIx_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_IIx_frontale.svg": {
@@ -3609,13 +3168,11 @@ const powerViews = {
   },
   "SVG/Macintosh_IIcx.svg": {
     "path": "SVG/Accesi/Macintosh_IIcx_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_IIcx_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIcx_acceso.webp"
   },
   "SVG/Monitor/Macintosh_IIcx_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_IIcx_monitor_acceso.svg",
     "label": "System 6.0.3 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_IIcx_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIcx_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_IIcx_frontale.svg": {
@@ -3623,13 +3180,11 @@ const powerViews = {
   },
   "SVG/Macintosh_IIci.svg": {
     "path": "SVG/Accesi/Macintosh_IIci_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_IIci_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIci_acceso.webp"
   },
   "SVG/Monitor/Macintosh_IIci_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_IIci_monitor_acceso.svg",
     "label": "System 6.0.4 · 640 × 870 · B/N",
-    "png": "PNG/Accesi/Macintosh_IIci_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIci_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_IIci_frontale.svg": {
@@ -3637,13 +3192,11 @@ const powerViews = {
   },
   "SVG/Macintosh_IIfx.svg": {
     "path": "SVG/Accesi/Macintosh_IIfx_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_IIfx_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIfx_acceso.webp"
   },
   "SVG/Monitor/Macintosh_IIfx_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_IIfx_monitor_acceso.svg",
     "label": "System 6.0.5 · 1152 × 870 · B/N",
-    "png": "PNG/Accesi/Macintosh_IIfx_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIfx_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_IIfx_frontale.svg": {
@@ -3651,13 +3204,11 @@ const powerViews = {
   },
   "SVG/Macintosh_IIsi.svg": {
     "path": "SVG/Accesi/Macintosh_IIsi_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_IIsi_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIsi_acceso.webp"
   },
   "SVG/Monitor/Macintosh_IIsi_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_IIsi_monitor_acceso.svg",
     "label": "System 6.0.7 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_IIsi_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIsi_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_IIsi_frontale.svg": {
@@ -3665,13 +3216,11 @@ const powerViews = {
   },
   "SVG/Macintosh_LC_originale.svg": {
     "path": "SVG/Accesi/Macintosh_LC_originale_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_LC_originale_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_originale_acceso.webp"
   },
   "SVG/Monitor/Macintosh_LC_originale_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_LC_originale_monitor_acceso.svg",
     "label": "System 6.0.7 · 512 × 384 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_originale_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_originale_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_LC_originale_frontale.svg": {
@@ -3682,13 +3231,11 @@ const powerViews = {
   },
   "SVG/Macintosh_LC_II.svg": {
     "path": "SVG/Accesi/Macintosh_LC_II_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_LC_II_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_II_acceso.webp"
   },
   "SVG/Monitor/Macintosh_LC_II_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_LC_II_monitor_acceso.svg",
     "label": "System 7.0.1 · 512 × 384 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_II_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_II_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_LC_II_frontale.svg": {
@@ -3699,13 +3246,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Quadra_700.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_700_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_700_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_700_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_700_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_700_monitor_acceso.svg",
     "label": "System 7.0.1 · 640 × 870 · B/N",
-    "png": "PNG/Accesi/Macintosh_Quadra_700_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_700_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_700_unita.svg": {
@@ -3713,13 +3258,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Quadra_900.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_900_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_900_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_900_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_900_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_900_monitor_acceso.svg",
     "label": "System 7.0.1 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_900_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_900_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_900_unita.svg": {
@@ -3727,13 +3270,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Quadra_950.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_950_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_950_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_950_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_950_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_950_monitor_acceso.svg",
     "label": "System 7.0.1 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_950_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_950_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_950_cdrom.svg": {
@@ -3744,13 +3285,11 @@ const powerViews = {
   },
   "SVG/Macintosh_IIvi.svg": {
     "path": "SVG/Accesi/Macintosh_IIvi_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_IIvi_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIvi_acceso.webp"
   },
   "SVG/Monitor/Macintosh_IIvi_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_IIvi_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_IIvi_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIvi_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_IIvi_frontale.svg": {
@@ -3758,13 +3297,11 @@ const powerViews = {
   },
   "SVG/Macintosh_IIvx.svg": {
     "path": "SVG/Accesi/Macintosh_IIvx_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_IIvx_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIvx_acceso.webp"
   },
   "SVG/Monitor/Macintosh_IIvx_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_IIvx_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_IIvx_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_IIvx_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_IIvx_frontale.svg": {
@@ -3772,13 +3309,11 @@ const powerViews = {
   },
   "SVG/Macintosh_LC_III.svg": {
     "path": "SVG/Accesi/Macintosh_LC_III_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_LC_III_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_III_acceso.webp"
   },
   "SVG/Monitor/Macintosh_LC_III_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_LC_III_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_III_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_III_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_LC_III_frontale.svg": {
@@ -3789,13 +3324,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Quadra_800.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_800_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_800_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_800_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_800_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_800_monitor_acceso.svg",
     "label": "System 7.1 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_800_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_800_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_800_unita.svg": {
@@ -3804,7 +3337,6 @@ const powerViews = {
   "SVG/Macintosh_Color_Classic.svg": {
     "path": "SVG/Accesi/Macintosh_Color_Classic_acceso.svg",
     "label": "System 7.1 · 512 × 384 · Colore",
-    "png": "PNG/Accesi/Macintosh_Color_Classic_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Color_Classic_acceso.webp"
   },
   "SVG/More/Macintosh_Color_Classic_comandi.svg": {
@@ -3817,7 +3349,6 @@ const powerViews = {
   "SVG/Macintosh_LC_520.svg": {
     "path": "SVG/Accesi/Macintosh_LC_520_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_520_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_520_acceso.webp"
   },
   "SVG/More/Macintosh_LC_520_comandi.svg": {
@@ -3829,13 +3360,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Quadra_840AV.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_840AV_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_840AV_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_840AV_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_840AV_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_840AV_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_840AV_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_840AV_comandi.svg": {
@@ -3846,13 +3375,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Quadra_660AV.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_660AV_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_660AV_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_660AV_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_660AV_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_660AV_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_660AV_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_660AV_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_660AV_frontale.svg": {
@@ -3861,30 +3388,25 @@ const powerViews = {
   "SVG/Monitor/Macintosh_LC_IIIPlus_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.webp"
   },
   "SVG/Monitor/Macintosh_LC_475_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_LC_475_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_475_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_475_monitor_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_605_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_605_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_605_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_605_monitor_acceso.webp"
   },
   "SVG/Macintosh_Quadra_610.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_610_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_610_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_610_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_610_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_610_monitor_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_610_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_610_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_610_frontale.svg": {
@@ -3892,13 +3414,11 @@ const powerViews = {
   },
   "SVG/Macintosh_Quadra_650.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_650_acceso.svg",
-    "png": "PNG/Accesi/Macintosh_Quadra_650_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_650_acceso.webp"
   },
   "SVG/Monitor/Macintosh_Quadra_650_monitor.svg": {
     "path": "SVG/Accesi/Macintosh_Quadra_650_monitor_acceso.svg",
     "label": "System 7.1 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Macintosh_Quadra_650_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Quadra_650_monitor_acceso.webp"
   },
   "SVG/More/Macintosh_Quadra_650_frontale.svg": {
@@ -3907,7 +3427,6 @@ const powerViews = {
   "SVG/Macintosh_Color_ClassicII.svg": {
     "path": "SVG/Accesi/Macintosh_Color_ClassicII_acceso.svg",
     "label": "System 7.1 · 512 × 384 · Colore",
-    "png": "PNG/Accesi/Macintosh_Color_ClassicII_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Color_ClassicII_acceso.webp"
   },
   "SVG/More/Macintosh_Color_ClassicII_comandi.svg": {
@@ -3920,7 +3439,6 @@ const powerViews = {
   "SVG/Macintosh_TV.svg": {
     "path": "SVG/Accesi/Macintosh_TV_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_TV_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_TV_acceso.webp"
   },
   "SVG/More/Macintosh_TV_comandi.svg": {
@@ -3933,7 +3451,6 @@ const powerViews = {
   "SVG/Macintosh_LC_550.svg": {
     "path": "SVG/Accesi/Macintosh_LC_550_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_550_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_550_acceso.webp"
   },
   "SVG/More/Macintosh_LC_550_comandi.svg": {
@@ -3946,7 +3463,6 @@ const powerViews = {
   "SVG/Macintosh_LC_575.svg": {
     "path": "SVG/Accesi/Macintosh_LC_575_acceso.svg",
     "label": "System 7.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_575_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_575_acceso.webp"
   },
   "SVG/More/Macintosh_LC_575_comandi.svg": {
@@ -3959,7 +3475,6 @@ const powerViews = {
   "SVG/Macintosh_LC_580.svg": {
     "path": "SVG/Accesi/Macintosh_LC_580_acceso.svg",
     "label": "System 7.5 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Macintosh_LC_580_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_LC_580_acceso.webp"
   },
   "SVG/More/Macintosh_LC_580_comandi.svg": {
@@ -3972,7 +3487,6 @@ const powerViews = {
   "SVG/Power_Macintosh_5200.svg": {
     "path": "SVG/Accesi/Power_Macintosh_5200_acceso.svg",
     "label": "System 7.5.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_5200_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5200_acceso.webp"
   },
   "SVG/More/Power_Macintosh_5200_comandi.svg": {
@@ -3985,7 +3499,6 @@ const powerViews = {
   "SVG/Power_Macintosh_5300.svg": {
     "path": "SVG/Accesi/Power_Macintosh_5300_acceso.svg",
     "label": "System 7.5.1 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_5300_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5300_acceso.webp"
   },
   "SVG/More/Power_Macintosh_5300_comandi.svg": {
@@ -3998,7 +3511,6 @@ const powerViews = {
   "SVG/Power_Macintosh_5400_120.svg": {
     "path": "SVG/Accesi/Power_Macintosh_5400_120_acceso.svg",
     "label": "System 7.5.3 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_5400_120_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5400_120_acceso.webp"
   },
   "SVG/More/Power_Macintosh_5400_120_comandi.svg": {
@@ -4011,7 +3523,6 @@ const powerViews = {
   "SVG/Macintosh_Performa_5400_180.svg": {
     "path": "SVG/Accesi/Macintosh_Performa_5400_180_acceso.svg",
     "label": "System 7.5.3 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Macintosh_Performa_5400_180_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Macintosh_Performa_5400_180_acceso.webp"
   },
   "SVG/More/Macintosh_Performa_5400_180_comandi.svg": {
@@ -4024,7 +3535,6 @@ const powerViews = {
   "SVG/Power_Macintosh_5400_180.svg": {
     "path": "SVG/Accesi/Power_Macintosh_5400_180_acceso.svg",
     "label": "System 7.5.3 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_5400_180_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5400_180_acceso.webp"
   },
   "SVG/More/Power_Macintosh_5400_180_comandi.svg": {
@@ -4037,7 +3547,6 @@ const powerViews = {
   "SVG/Power_Macintosh_5500_225.svg": {
     "path": "SVG/Accesi/Power_Macintosh_5500_225_acceso.svg",
     "label": "System 7.5.5 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_5500_225_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5500_225_acceso.webp"
   },
   "SVG/More/Power_Macintosh_5500_225_comandi.svg": {
@@ -4050,7 +3559,6 @@ const powerViews = {
   "SVG/Power_Macintosh_5500_275.svg": {
     "path": "SVG/Accesi/Power_Macintosh_5500_275_acceso.svg",
     "label": "System 7.5.5 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_5500_275_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_5500_275_acceso.webp"
   },
   "SVG/More/Power_Macintosh_5500_275_comandi.svg": {
@@ -4063,7 +3571,6 @@ const powerViews = {
   "SVG/Twentieth_Anniversary_Macintosh.svg": {
     "path": "SVG/Accesi/Twentieth_Anniversary_Macintosh_acceso.svg",
     "label": "Mac OS 7.6.1 · 800 × 600 · Colore",
-    "png": "PNG/Accesi/Twentieth_Anniversary_Macintosh_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Twentieth_Anniversary_Macintosh_acceso.webp"
   },
   "SVG/More/Twentieth_Anniversary_Macintosh_comandi.svg": {
@@ -4076,7 +3583,6 @@ const powerViews = {
   "SVG/Power_Macintosh_G3_AIO.svg": {
     "path": "SVG/Accesi/Power_Macintosh_G3_AIO_acceso.svg",
     "label": "Mac OS 8.1 · 832 × 624 · Colore",
-    "png": "PNG/Accesi/Power_Macintosh_G3_AIO_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Power_Macintosh_G3_AIO_acceso.webp"
   },
   "SVG/More/Power_Macintosh_G3_AIO_comandi.svg": {
@@ -4088,13 +3594,11 @@ const powerViews = {
   },
   "SVG/Amiga_1000.svg": {
     "path": "SVG/Accesi/Amiga_1000_acceso.svg",
-    "png": "PNG/Accesi/Amiga_1000_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_1000_acceso.webp"
   },
   "SVG/Monitor/Amiga_1000_monitor.svg": {
     "path": "SVG/Accesi/Amiga_1000_monitor_acceso.svg",
     "label": "Workbench 1.0 · 640 × 200 · Colore",
-    "png": "PNG/Accesi/Amiga_1000_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_1000_monitor_acceso.webp"
   },
   "SVG/More/Amiga_1000_frontale.svg": {
@@ -4102,13 +3606,11 @@ const powerViews = {
   },
   "SVG/Amiga_500_Prima_serie.svg": {
     "path": "SVG/Accesi/Amiga_500_Prima_serie_acceso.svg",
-    "png": "PNG/Accesi/Amiga_500_Prima_serie_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_500_Prima_serie_acceso.webp"
   },
   "SVG/Monitor/Amiga_500_Prima_serie_monitor.svg": {
     "path": "SVG/Accesi/Amiga_500_Prima_serie_monitor_acceso.svg",
     "label": "Workbench 1.2 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_500_Prima_serie_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_500_Prima_serie_monitor_acceso.webp"
   },
   "SVG/More/Amiga_500_Prima_serie_spie.svg": {
@@ -4116,13 +3618,11 @@ const powerViews = {
   },
   "SVG/Amiga_500.svg": {
     "path": "SVG/Accesi/Amiga_500_acceso.svg",
-    "png": "PNG/Accesi/Amiga_500_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_500_acceso.webp"
   },
   "SVG/Monitor/Amiga_500_monitor.svg": {
     "path": "SVG/Accesi/Amiga_500_monitor_acceso.svg",
     "label": "Workbench 1.3 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_500_monitor_acceso.webp"
   },
   "SVG/More/Amiga_500_A500_spie.svg": {
@@ -4136,35 +3636,29 @@ const powerViews = {
   },
   "SVG/Amiga_500_A500.svg": {
     "path": "SVG/Accesi/Amiga_500_A500_acceso.svg",
-    "png": "PNG/Accesi/Amiga_500_A500_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_500_A500_acceso.webp"
   },
   "SVG/Monitor/Amiga_500_A500_monitor.svg": {
     "path": "SVG/Accesi/Amiga_500_A500_monitor_acceso.svg",
     "label": "Workbench 1.3 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_500_A500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_500_A500_monitor_acceso.webp"
   },
   "SVG/Amiga_500_Plus.svg": {
     "path": "SVG/Accesi/Amiga_500_Plus_acceso.svg",
-    "png": "PNG/Accesi/Amiga_500_Plus_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_500_Plus_acceso.webp"
   },
   "SVG/Monitor/Amiga_500_Plus_monitor.svg": {
     "path": "SVG/Accesi/Amiga_500_Plus_monitor_acceso.svg",
     "label": "Workbench 2.04 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_500_Plus_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_500_Plus_monitor_acceso.webp"
   },
   "SVG/Amiga_2000.svg": {
     "path": "SVG/Accesi/Amiga_2000_acceso.svg",
-    "png": "PNG/Accesi/Amiga_2000_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_2000_acceso.webp"
   },
   "SVG/Monitor/Amiga_2000_monitor.svg": {
     "path": "SVG/Accesi/Amiga_2000_monitor_acceso.svg",
     "label": "Workbench 1.2 · 640 × 200 · Colore",
-    "png": "PNG/Accesi/Amiga_2000_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_2000_monitor_acceso.webp"
   },
   "SVG/More/Amiga_2000_1500_frontale.svg": {
@@ -4178,35 +3672,29 @@ const powerViews = {
   },
   "SVG/Amiga_2000_1500.svg": {
     "path": "SVG/Accesi/Amiga_2000_1500_acceso.svg",
-    "png": "PNG/Accesi/Amiga_2000_1500_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_2000_1500_acceso.webp"
   },
   "SVG/Monitor/Amiga_2000_1500_monitor.svg": {
     "path": "SVG/Accesi/Amiga_2000_1500_monitor_acceso.svg",
     "label": "Workbench 1.3 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_2000_1500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_2000_1500_monitor_acceso.webp"
   },
   "SVG/Amiga_2000_2500.svg": {
     "path": "SVG/Accesi/Amiga_2000_2500_acceso.svg",
-    "png": "PNG/Accesi/Amiga_2000_2500_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_2000_2500_acceso.webp"
   },
   "SVG/Monitor/Amiga_2000_2500_monitor.svg": {
     "path": "SVG/Accesi/Amiga_2000_2500_monitor_acceso.svg",
     "label": "Workbench 1.3 · 640 × 200 · Colore",
-    "png": "PNG/Accesi/Amiga_2000_2500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_2000_2500_monitor_acceso.webp"
   },
   "SVG/Amiga_3000.svg": {
     "path": "SVG/Accesi/Amiga_3000_acceso.svg",
-    "png": "PNG/Accesi/Amiga_3000_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_3000_acceso.webp"
   },
   "SVG/Monitor/Amiga_3000_monitor.svg": {
     "path": "SVG/Accesi/Amiga_3000_monitor_acceso.svg",
     "label": "Workbench 2.0 · 640 × 400 · Colore",
-    "png": "PNG/Accesi/Amiga_3000_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_3000_monitor_acceso.webp"
   },
   "SVG/More/Amiga_3000_UX_frontale.svg": {
@@ -4217,35 +3705,29 @@ const powerViews = {
   },
   "SVG/Amiga_3000_T.svg": {
     "path": "SVG/Accesi/Amiga_3000_T_acceso.svg",
-    "png": "PNG/Accesi/Amiga_3000_T_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_3000_T_acceso.webp"
   },
   "SVG/Monitor/Amiga_3000_T_monitor.svg": {
     "path": "SVG/Accesi/Amiga_3000_T_monitor_acceso.svg",
     "label": "Workbench 2.04 · 640 × 400 · Colore",
-    "png": "PNG/Accesi/Amiga_3000_T_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_3000_T_monitor_acceso.webp"
   },
   "SVG/Amiga_3000_UX.svg": {
     "path": "SVG/Accesi/Amiga_3000_UX_acceso.svg",
-    "png": "PNG/Accesi/Amiga_3000_UX_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_3000_UX_acceso.webp"
   },
   "SVG/Monitor/Amiga_3000_UX_monitor.svg": {
     "path": "SVG/Accesi/Amiga_3000_UX_monitor_acceso.svg",
     "label": "Amiga UNIX · X11 · 640 × 400 · Colore",
-    "png": "PNG/Accesi/Amiga_3000_UX_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_3000_UX_monitor_acceso.webp"
   },
   "SVG/Amiga_600.svg": {
     "path": "SVG/Accesi/Amiga_600_acceso.svg",
-    "png": "PNG/Accesi/Amiga_600_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_600_acceso.webp"
   },
   "SVG/Monitor/Amiga_600_monitor.svg": {
     "path": "SVG/Accesi/Amiga_600_monitor_acceso.svg",
     "label": "Workbench 2.05 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_600_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_600_monitor_acceso.webp"
   },
   "SVG/More/Amiga_600_HD_spie.svg": {
@@ -4256,24 +3738,20 @@ const powerViews = {
   },
   "SVG/Amiga_600_HD.svg": {
     "path": "SVG/Accesi/Amiga_600_HD_acceso.svg",
-    "png": "PNG/Accesi/Amiga_600_HD_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_600_HD_acceso.webp"
   },
   "SVG/Monitor/Amiga_600_HD_monitor.svg": {
     "path": "SVG/Accesi/Amiga_600_HD_monitor_acceso.svg",
     "label": "Workbench 2.05 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_600_HD_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_600_HD_monitor_acceso.webp"
   },
   "SVG/Amiga_1200.svg": {
     "path": "SVG/Accesi/Amiga_1200_acceso.svg",
-    "png": "PNG/Accesi/Amiga_1200_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_1200_acceso.webp"
   },
   "SVG/Monitor/Amiga_1200_monitor.svg": {
     "path": "SVG/Accesi/Amiga_1200_monitor_acceso.svg",
     "label": "Workbench 3.0 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_1200_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_1200_monitor_acceso.webp"
   },
   "SVG/More/Amiga_1200_HD_spie.svg": {
@@ -4284,24 +3762,20 @@ const powerViews = {
   },
   "SVG/Amiga_1200_HD.svg": {
     "path": "SVG/Accesi/Amiga_1200_HD_acceso.svg",
-    "png": "PNG/Accesi/Amiga_1200_HD_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_1200_HD_acceso.webp"
   },
   "SVG/Monitor/Amiga_1200_HD_monitor.svg": {
     "path": "SVG/Accesi/Amiga_1200_HD_monitor_acceso.svg",
     "label": "Workbench 3.0 · 640 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_1200_HD_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_1200_HD_monitor_acceso.webp"
   },
   "SVG/Amiga_4000.svg": {
     "path": "SVG/Accesi/Amiga_4000_acceso.svg",
-    "png": "PNG/Accesi/Amiga_4000_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_4000_acceso.webp"
   },
   "SVG/Monitor/Amiga_4000_monitor.svg": {
     "path": "SVG/Accesi/Amiga_4000_monitor_acceso.svg",
     "label": "Workbench 3.0 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Amiga_4000_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_4000_monitor_acceso.webp"
   },
   "SVG/More/Amiga_4000_030_frontale.svg": {
@@ -4312,35 +3786,29 @@ const powerViews = {
   },
   "SVG/Amiga_4000_030.svg": {
     "path": "SVG/Accesi/Amiga_4000_030_acceso.svg",
-    "png": "PNG/Accesi/Amiga_4000_030_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_4000_030_acceso.webp"
   },
   "SVG/Monitor/Amiga_4000_030_monitor.svg": {
     "path": "SVG/Accesi/Amiga_4000_030_monitor_acceso.svg",
     "label": "Workbench 3.0 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Amiga_4000_030_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_4000_030_monitor_acceso.webp"
   },
   "SVG/Amiga_4000_T.svg": {
     "path": "SVG/Accesi/Amiga_4000_T_acceso.svg",
-    "png": "PNG/Accesi/Amiga_4000_T_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_4000_T_acceso.webp"
   },
   "SVG/Monitor/Amiga_4000_T_monitor.svg": {
     "path": "SVG/Accesi/Amiga_4000_T_monitor_acceso.svg",
     "label": "Workbench 3.1 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Amiga_4000_T_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_4000_T_monitor_acceso.webp"
   },
   "SVG/Commodore_CDTV.svg": {
     "path": "SVG/Accesi/Commodore_CDTV_acceso.svg",
-    "png": "PNG/Accesi/Commodore_CDTV_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_CDTV_acceso.webp"
   },
   "SVG/Monitor/Commodore_CDTV_monitor.svg": {
     "path": "SVG/Accesi/Commodore_CDTV_monitor_acceso.svg",
     "label": "CDTV · CD Player · 320 × 256 · Colore",
-    "png": "PNG/Accesi/Commodore_CDTV_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_CDTV_monitor_acceso.webp"
   },
   "SVG/More/Commodore_CDTV_frontale.svg": {
@@ -4348,13 +3816,11 @@ const powerViews = {
   },
   "SVG/Amiga_CD32.svg": {
     "path": "SVG/Accesi/Amiga_CD32_acceso.svg",
-    "png": "PNG/Accesi/Amiga_CD32_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_CD32_acceso.webp"
   },
   "SVG/Monitor/Amiga_CD32_monitor.svg": {
     "path": "SVG/Accesi/Amiga_CD32_monitor_acceso.svg",
     "label": "CD32 · CD Player · 320 × 256 · Colore",
-    "png": "PNG/Accesi/Amiga_CD32_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amiga_CD32_monitor_acceso.webp"
   },
   "SVG/More/Amiga_CD32_console.svg": {
@@ -4365,123 +3831,101 @@ const powerViews = {
   },
   "SVG/Atari_ST_520ST.svg": {
     "path": "SVG/Accesi/Atari_ST_520ST_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_520ST_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520ST_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_520ST_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_520ST_monitor_acceso.svg",
     "label": "TOS 1.00 · 320 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_ST_520ST_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520ST_monitor_acceso.webp"
   },
   "SVG/Atari_ST_260ST.svg": {
     "path": "SVG/Accesi/Atari_ST_260ST_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_260ST_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_260ST_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_260ST_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_260ST_monitor_acceso.svg",
     "label": "TOS 1.00 · 640 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_ST_260ST_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_260ST_monitor_acceso.webp"
   },
   "SVG/Atari_ST_520STplus.svg": {
     "path": "SVG/Accesi/Atari_ST_520STplus_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_520STplus_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STplus_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_520STplus_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_520STplus_monitor_acceso.svg",
     "label": "TOS 1.00 · 640 × 400 · B/N",
-    "png": "PNG/Accesi/Atari_ST_520STplus_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STplus_monitor_acceso.webp"
   },
   "SVG/Atari_ST_520STM.svg": {
     "path": "SVG/Accesi/Atari_ST_520STM_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_520STM_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STM_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_520STM_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_520STM_monitor_acceso.svg",
     "label": "TOS 1.00 · 320 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_ST_520STM_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STM_monitor_acceso.webp"
   },
   "SVG/Atari_ST_520STF.svg": {
     "path": "SVG/Accesi/Atari_ST_520STF_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_520STF_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STF_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_520STF_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_520STF_monitor_acceso.svg",
     "label": "TOS 1.00 · 640 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_ST_520STF_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STF_monitor_acceso.webp"
   },
   "SVG/Atari_ST_1040STF.svg": {
     "path": "SVG/Accesi/Atari_ST_1040STF_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_1040STF_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STF_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_1040STF_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_1040STF_monitor_acceso.svg",
     "label": "TOS 1.00 · 640 × 400 · B/N",
-    "png": "PNG/Accesi/Atari_ST_1040STF_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STF_monitor_acceso.webp"
   },
   "SVG/Atari_ST_520STFM.svg": {
     "path": "SVG/Accesi/Atari_ST_520STFM_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_520STFM_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STFM_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_520STFM_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_520STFM_monitor_acceso.svg",
     "label": "TOS 1.02 · 320 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_ST_520STFM_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STFM_monitor_acceso.webp"
   },
   "SVG/Atari_ST_1040STFM.svg": {
     "path": "SVG/Accesi/Atari_ST_1040STFM_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_1040STFM_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STFM_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_1040STFM_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_1040STFM_monitor_acceso.svg",
     "label": "TOS 1.02 · 640 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_ST_1040STFM_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STFM_monitor_acceso.webp"
   },
   "SVG/Atari_ST_520STE.svg": {
     "path": "SVG/Accesi/Atari_ST_520STE_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_520STE_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STE_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_520STE_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_520STE_monitor_acceso.svg",
     "label": "TOS 1.06 · 320 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_ST_520STE_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_520STE_monitor_acceso.webp"
   },
   "SVG/Atari_ST_1040STE.svg": {
     "path": "SVG/Accesi/Atari_ST_1040STE_acceso.svg",
-    "png": "PNG/Accesi/Atari_ST_1040STE_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STE_acceso.webp"
   },
   "SVG/Monitor/Atari_ST_1040STE_monitor.svg": {
     "path": "SVG/Accesi/Atari_ST_1040STE_monitor_acceso.svg",
     "label": "TOS 1.06 · 640 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_ST_1040STE_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_1040STE_monitor_acceso.webp"
   },
   "SVG/Atari_Mega_ST_ST2.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_ST2_acceso.svg",
-    "png": "PNG/Accesi/Atari_Mega_ST_ST2_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_ST2_acceso.webp"
   },
   "SVG/Monitor/Atari_Mega_ST_ST2_monitor.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_ST2_monitor_acceso.svg",
     "label": "TOS 1.02 · 640 × 400 · B/N",
-    "png": "PNG/Accesi/Atari_Mega_ST_ST2_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_ST2_monitor_acceso.webp"
   },
   "SVG/More/Atari_Mega_ST_tastiera.svg": {
@@ -4489,24 +3933,20 @@ const powerViews = {
   },
   "SVG/Atari_Mega_ST_ST4.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_ST4_acceso.svg",
-    "png": "PNG/Accesi/Atari_Mega_ST_ST4_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_ST4_acceso.webp"
   },
   "SVG/Monitor/Atari_Mega_ST_ST4_monitor.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_ST4_monitor_acceso.svg",
     "label": "TOS 1.02 · 640 × 400 · B/N",
-    "png": "PNG/Accesi/Atari_Mega_ST_ST4_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_ST4_monitor_acceso.webp"
   },
   "SVG/Atari_Mega_ST_1.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_1_acceso.svg",
-    "png": "PNG/Accesi/Atari_Mega_ST_1_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_1_acceso.webp"
   },
   "SVG/Monitor/Atari_Mega_ST_1_monitor.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_1_monitor_acceso.svg",
     "label": "TOS 1.04 · 640 × 400 · B/N",
-    "png": "PNG/Accesi/Atari_Mega_ST_1_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_1_monitor_acceso.webp"
   },
   "SVG/More/Atari_Mega_ST_1_frontale.svg": {
@@ -4514,13 +3954,11 @@ const powerViews = {
   },
   "SVG/Atari_Mega_ST_2.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_2_acceso.svg",
-    "png": "PNG/Accesi/Atari_Mega_ST_2_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_2_acceso.webp"
   },
   "SVG/Monitor/Atari_Mega_ST_2_monitor.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_2_monitor_acceso.svg",
     "label": "TOS 1.04 · 640 × 400 · B/N",
-    "png": "PNG/Accesi/Atari_Mega_ST_2_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_2_monitor_acceso.webp"
   },
   "SVG/More/Atari_Mega_ST_2_frontale.svg": {
@@ -4528,13 +3966,11 @@ const powerViews = {
   },
   "SVG/Atari_Mega_ST_4.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_4_acceso.svg",
-    "png": "PNG/Accesi/Atari_Mega_ST_4_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_4_acceso.webp"
   },
   "SVG/Monitor/Atari_Mega_ST_4_monitor.svg": {
     "path": "SVG/Accesi/Atari_Mega_ST_4_monitor_acceso.svg",
     "label": "TOS 1.04 · 640 × 400 · B/N",
-    "png": "PNG/Accesi/Atari_Mega_ST_4_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_ST_4_monitor_acceso.webp"
   },
   "SVG/More/Atari_Mega_ST_4_frontale.svg": {
@@ -4542,13 +3978,11 @@ const powerViews = {
   },
   "SVG/Atari_Mega_STE.svg": {
     "path": "SVG/Accesi/Atari_Mega_STE_acceso.svg",
-    "png": "PNG/Accesi/Atari_Mega_STE_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_STE_acceso.webp"
   },
   "SVG/Monitor/Atari_Mega_STE_monitor.svg": {
     "path": "SVG/Accesi/Atari_Mega_STE_monitor_acceso.svg",
     "label": "TOS 2.05 · 640 × 200 · Colore",
-    "png": "PNG/Accesi/Atari_Mega_STE_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Mega_STE_monitor_acceso.webp"
   },
   "SVG/More/Atari_Mega_STE_frontale.svg": {
@@ -4556,13 +3990,11 @@ const powerViews = {
   },
   "SVG/Atari_TT030.svg": {
     "path": "SVG/Accesi/Atari_TT030_acceso.svg",
-    "png": "PNG/Accesi/Atari_TT030_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_TT030_acceso.webp"
   },
   "SVG/Monitor/Atari_TT030_monitor.svg": {
     "path": "SVG/Accesi/Atari_TT030_monitor_acceso.svg",
     "label": "TOS 3.01 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Atari_TT030_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_TT030_monitor_acceso.webp"
   },
   "SVG/More/Atari_TT030_frontale.svg": {
@@ -4570,24 +4002,20 @@ const powerViews = {
   },
   "SVG/Atari_Falcon030.svg": {
     "path": "SVG/Accesi/Atari_Falcon030_acceso.svg",
-    "png": "PNG/Accesi/Atari_Falcon030_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Falcon030_acceso.webp"
   },
   "SVG/Monitor/Atari_Falcon030_monitor.svg": {
     "path": "SVG/Accesi/Atari_Falcon030_monitor_acceso.svg",
     "label": "TOS 4.02 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Atari_Falcon030_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Falcon030_monitor_acceso.webp"
   },
   "SVG/Atari_ATW800.svg": {
     "path": "SVG/Accesi/Atari_ATW800_acceso.svg",
-    "png": "PNG/Accesi/Atari_ATW800_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ATW800_acceso.webp"
   },
   "SVG/Monitor/Atari_ATW800_monitor.svg": {
     "path": "SVG/Accesi/Atari_ATW800_monitor_acceso.svg",
     "label": "Helios · X11 · 640 × 480 · Colore",
-    "png": "PNG/Accesi/Atari_ATW800_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ATW800_monitor_acceso.webp"
   },
   "SVG/More/Atari_ATW800_comandi.svg": {
@@ -4602,7 +4030,6 @@ const powerViews = {
   "SVG/Atari_STacy_1.svg": {
     "path": "SVG/Accesi/Atari_STacy_1_acceso.svg",
     "label": "TOS 1.04 · 640 × 400 · LCD monocromatico",
-    "png": "PNG/Accesi/Atari_STacy_1_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_STacy_1_acceso.webp"
   },
   "SVG/More/Atari_STacy_1_schermo.svg": {
@@ -4615,7 +4042,6 @@ const powerViews = {
   "SVG/Atari_STacy_2.svg": {
     "path": "SVG/Accesi/Atari_STacy_2_acceso.svg",
     "label": "TOS 1.04 · 640 × 400 · LCD monocromatico",
-    "png": "PNG/Accesi/Atari_STacy_2_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_STacy_2_acceso.webp"
   },
   "SVG/More/Atari_STacy_2_schermo.svg": {
@@ -4625,7 +4051,6 @@ const powerViews = {
   "SVG/Atari_STacy_4.svg": {
     "path": "SVG/Accesi/Atari_STacy_4_acceso.svg",
     "label": "TOS 1.04 · 640 × 400 · LCD monocromatico",
-    "png": "PNG/Accesi/Atari_STacy_4_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_STacy_4_acceso.webp"
   },
   "SVG/More/Atari_STacy_4_schermo.svg": {
@@ -4635,7 +4060,6 @@ const powerViews = {
   "SVG/Atari_ST_Book.svg": {
     "path": "SVG/Accesi/Atari_ST_Book_acceso.svg",
     "label": "TOS 2.06 · 640 × 400 · LCD monocromatico",
-    "png": "PNG/Accesi/Atari_ST_Book_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_ST_Book_acceso.webp"
   },
   "SVG/More/Atari_ST_Book_schermo.svg": {
@@ -4645,7 +4069,6 @@ const powerViews = {
   "SVG/Atari_Portfolio.svg": {
     "path": "SVG/Accesi/Atari_Portfolio_acceso.svg",
     "label": "DIP DOS 2.11 · 240 × 64 · LCD monocromatico",
-    "png": "PNG/Accesi/Atari_Portfolio_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_Portfolio_acceso.webp"
   },
   "SVG/More/Atari_Portfolio_schermo.svg": {
@@ -4655,7 +4078,6 @@ const powerViews = {
   "SVG/Commodore_Educator_64.svg": {
     "path": "SVG/Accesi/Commodore_Educator_64_acceso.svg",
     "label": "Commodore BASIC V2 · fosfori verdi · 320 × 200",
-    "png": "PNG/Accesi/Commodore_Educator_64_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_Educator_64_acceso.webp"
   },
   "SVG/More/Commodore_Educator_64_monitor.svg": {
@@ -4665,7 +4087,6 @@ const powerViews = {
   "SVG/Commodore_Educator_64_4064.svg": {
     "path": "SVG/Accesi/Commodore_Educator_64_4064_acceso.svg",
     "label": "Commodore BASIC V2 · verde su nero · 320 × 200",
-    "png": "PNG/Accesi/Commodore_Educator_64_4064_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_Educator_64_4064_acceso.webp"
   },
   "SVG/More/Commodore_Educator_64_4064_monitor.svg": {
@@ -4675,7 +4096,6 @@ const powerViews = {
   "SVG/Commodore_Educator_64_PET.svg": {
     "path": "SVG/Accesi/Commodore_Educator_64_PET_acceso.svg",
     "label": "Commodore BASIC V2 · verde su nero · 320 × 200",
-    "png": "PNG/Accesi/Commodore_Educator_64_PET_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_Educator_64_PET_acceso.webp"
   },
   "SVG/More/Commodore_Educator_64_PET_monitor.svg": {
@@ -4688,7 +4108,6 @@ const powerViews = {
   "SVG/Commodore_SX-64.svg": {
     "path": "SVG/Accesi/Commodore_SX-64_acceso.svg",
     "label": "SX-64 BASIC V2.0 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_SX-64_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_SX-64_acceso.webp"
   },
   "SVG/More/Commodore_SX-64_monitor.svg": {
@@ -4701,13 +4120,11 @@ const powerViews = {
   },
   "SVG/Commodore_64.svg": {
     "path": "SVG/Accesi/Commodore_64_acceso.svg",
-    "png": "PNG/Accesi/Commodore_64_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_acceso.webp"
   },
   "SVG/Monitor/Commodore_64_monitor.svg": {
     "path": "SVG/Accesi/Commodore_64_monitor_acceso.svg",
     "label": "Commodore 64 BASIC V2 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_64_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_monitor_acceso.webp"
   },
   "SVG/More/Commodore_64_targhetta.svg": {
@@ -4715,13 +4132,11 @@ const powerViews = {
   },
   "SVG/Commodore_64_Silver_Label.svg": {
     "path": "SVG/Accesi/Commodore_64_Silver_Label_acceso.svg",
-    "png": "PNG/Accesi/Commodore_64_Silver_Label_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_Silver_Label_acceso.webp"
   },
   "SVG/Monitor/Commodore_64_Silver_Label_monitor.svg": {
     "path": "SVG/Accesi/Commodore_64_Silver_Label_monitor_acceso.svg",
     "label": "Commodore 64 BASIC V2 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_64_Silver_Label_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_Silver_Label_monitor_acceso.webp"
   },
   "SVG/More/Commodore_64_Silver_Label_targhetta.svg": {
@@ -4729,13 +4144,11 @@ const powerViews = {
   },
   "SVG/Commodore_64_Aldi.svg": {
     "path": "SVG/Accesi/Commodore_64_Aldi_acceso.svg",
-    "png": "PNG/Accesi/Commodore_64_Aldi_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_Aldi_acceso.webp"
   },
   "SVG/Monitor/Commodore_64_Aldi_monitor.svg": {
     "path": "SVG/Accesi/Commodore_64_Aldi_monitor_acceso.svg",
     "label": "Commodore 64 BASIC V2 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_64_Aldi_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_Aldi_monitor_acceso.webp"
   },
   "SVG/More/Commodore_64_Aldi_targhetta.svg": {
@@ -4743,13 +4156,11 @@ const powerViews = {
   },
   "SVG/Atari_800.svg": {
     "path": "SVG/Accesi/Atari_800_acceso.svg",
-    "png": "PNG/Accesi/Atari_800_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_800_acceso.webp"
   },
   "SVG/Monitor/Atari_800_monitor.svg": {
     "path": "SVG/Accesi/Atari_800_monitor_acceso.svg",
     "label": "Atari BASIC · cartuccia · 320 × 192",
-    "png": "PNG/Accesi/Atari_800_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_800_monitor_acceso.webp"
   },
   "SVG/More/Atari_800_comandi.svg": {
@@ -4760,13 +4171,11 @@ const powerViews = {
   },
   "SVG/Atari_800XL.svg": {
     "path": "SVG/Accesi/Atari_800XL_acceso.svg",
-    "png": "PNG/Accesi/Atari_800XL_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_800XL_acceso.webp"
   },
   "SVG/Monitor/Atari_800XL_monitor.svg": {
     "path": "SVG/Accesi/Atari_800XL_monitor_acceso.svg",
     "label": "Atari BASIC · 320 × 192",
-    "png": "PNG/Accesi/Atari_800XL_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_800XL_monitor_acceso.webp"
   },
   "SVG/More/Atari_800XL_comandi.svg": {
@@ -4774,13 +4183,11 @@ const powerViews = {
   },
   "SVG/Atari_1200XL.svg": {
     "path": "SVG/Accesi/Atari_1200XL_acceso.svg",
-    "png": "PNG/Accesi/Atari_1200XL_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_1200XL_acceso.webp"
   },
   "SVG/Monitor/Atari_1200XL_monitor.svg": {
     "path": "SVG/Accesi/Atari_1200XL_monitor_acceso.svg",
     "label": "Atari Self Test · 320 × 192",
-    "png": "PNG/Accesi/Atari_1200XL_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_1200XL_monitor_acceso.webp"
   },
   "SVG/More/Atari_1200XL_comandi.svg": {
@@ -4788,79 +4195,65 @@ const powerViews = {
   },
   "SVG/Commodore_VIC-20_Computer.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_Computer_acceso.svg",
-    "png": "PNG/Accesi/Commodore_VIC-20_Computer_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_Computer_acceso.webp"
   },
   "SVG/Monitor/Commodore_VIC-20_Computer_monitor.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_Computer_monitor_acceso.svg",
     "label": "CBM BASIC V2 · 176 × 184",
-    "png": "PNG/Accesi/Commodore_VIC-20_Computer_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_Computer_monitor_acceso.webp"
   },
   "SVG/Commodore_VIC-20_Eurostile.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_Eurostile_acceso.svg",
-    "png": "PNG/Accesi/Commodore_VIC-20_Eurostile_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_Eurostile_acceso.webp"
   },
   "SVG/Monitor/Commodore_VIC-20_Eurostile_monitor.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_Eurostile_monitor_acceso.svg",
     "label": "CBM BASIC V2 · 176 × 184",
-    "png": "PNG/Accesi/Commodore_VIC-20_Eurostile_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_Eurostile_monitor_acceso.webp"
   },
   "SVG/Commodore_VIC-20_Strisce.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_Strisce_acceso.svg",
-    "png": "PNG/Accesi/Commodore_VIC-20_Strisce_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_Strisce_acceso.webp"
   },
   "SVG/Monitor/Commodore_VIC-20_Strisce_monitor.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_Strisce_monitor_acceso.svg",
     "label": "CBM BASIC V2 · 176 × 184",
-    "png": "PNG/Accesi/Commodore_VIC-20_Strisce_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_Strisce_monitor_acceso.webp"
   },
   "SVG/Commodore_VIC-20_VC_Color.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_VC_Color_acceso.svg",
-    "png": "PNG/Accesi/Commodore_VIC-20_VC_Color_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_VC_Color_acceso.webp"
   },
   "SVG/Monitor/Commodore_VIC-20_VC_Color_monitor.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_VC_Color_monitor_acceso.svg",
     "label": "CBM BASIC V2 · 176 × 184",
-    "png": "PNG/Accesi/Commodore_VIC-20_VC_Color_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_VC_Color_monitor_acceso.webp"
   },
   "SVG/Commodore_VIC-20_VC_Strisce.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_VC_Strisce_acceso.svg",
-    "png": "PNG/Accesi/Commodore_VIC-20_VC_Strisce_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_VC_Strisce_acceso.webp"
   },
   "SVG/Monitor/Commodore_VIC-20_VC_Strisce_monitor.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_VC_Strisce_monitor_acceso.svg",
     "label": "CBM BASIC V2 · 176 × 184",
-    "png": "PNG/Accesi/Commodore_VIC-20_VC_Strisce_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_VC_Strisce_monitor_acceso.webp"
   },
   "SVG/Commodore_VIC-20_VIC_Color.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_VIC_Color_acceso.svg",
-    "png": "PNG/Accesi/Commodore_VIC-20_VIC_Color_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_VIC_Color_acceso.webp"
   },
   "SVG/Monitor/Commodore_VIC-20_VIC_Color_monitor.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_VIC_Color_monitor_acceso.svg",
     "label": "CBM BASIC V2 · 176 × 184",
-    "png": "PNG/Accesi/Commodore_VIC-20_VIC_Color_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_VIC_Color_monitor_acceso.webp"
   },
   "SVG/Commodore_16.svg": {
     "path": "SVG/Accesi/Commodore_16_acceso.svg",
-    "png": "PNG/Accesi/Commodore_16_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_16_acceso.webp"
   },
   "SVG/Monitor/Commodore_16_monitor.svg": {
     "path": "SVG/Accesi/Commodore_16_monitor_acceso.svg",
     "label": "Commodore BASIC V3.5 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_16_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_16_monitor_acceso.webp"
   },
   "SVG/More/Commodore_16_pannello.svg": {
@@ -4868,13 +4261,11 @@ const powerViews = {
   },
   "SVG/Commodore_116.svg": {
     "path": "SVG/Accesi/Commodore_116_acceso.svg",
-    "png": "PNG/Accesi/Commodore_116_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_116_acceso.webp"
   },
   "SVG/Monitor/Commodore_116_monitor.svg": {
     "path": "SVG/Accesi/Commodore_116_monitor_acceso.svg",
     "label": "Commodore BASIC V3.5 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_116_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_116_monitor_acceso.webp"
   },
   "SVG/More/Commodore_116_confronto.svg": {
@@ -4885,46 +4276,38 @@ const powerViews = {
   },
   "SVG/Commodore_Plus_4.svg": {
     "path": "SVG/Accesi/Commodore_Plus_4_acceso.svg",
-    "png": "PNG/Accesi/Commodore_Plus_4_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_Plus_4_acceso.webp"
   },
   "SVG/Monitor/Commodore_Plus_4_monitor.svg": {
     "path": "SVG/Accesi/Commodore_Plus_4_monitor_acceso.svg",
     "label": "Commodore BASIC V3.5 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_Plus_4_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_Plus_4_monitor_acceso.webp"
   },
   "SVG/Commodore_64_C.svg": {
     "path": "SVG/Accesi/Commodore_64_C_acceso.svg",
-    "png": "PNG/Accesi/Commodore_64_C_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_C_acceso.webp"
   },
   "SVG/Monitor/Commodore_64_C_monitor.svg": {
     "path": "SVG/Accesi/Commodore_64_C_monitor_acceso.svg",
     "label": "Commodore 64 BASIC V2 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_64_C_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_C_monitor_acceso.webp"
   },
   "SVG/Commodore_64_C_seconda_serie.svg": {
     "path": "SVG/Accesi/Commodore_64_C_seconda_serie_acceso.svg",
-    "png": "PNG/Accesi/Commodore_64_C_seconda_serie_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_C_seconda_serie_acceso.webp"
   },
   "SVG/Monitor/Commodore_64_C_seconda_serie_monitor.svg": {
     "path": "SVG/Accesi/Commodore_64_C_seconda_serie_monitor_acceso.svg",
     "label": "Commodore 64 BASIC V2 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_64_C_seconda_serie_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_C_seconda_serie_monitor_acceso.webp"
   },
   "SVG/Commodore_64_G.svg": {
     "path": "SVG/Accesi/Commodore_64_G_acceso.svg",
-    "png": "PNG/Accesi/Commodore_64_G_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_G_acceso.webp"
   },
   "SVG/Monitor/Commodore_64_G_monitor.svg": {
     "path": "SVG/Accesi/Commodore_64_G_monitor_acceso.svg",
     "label": "Commodore 64 BASIC V2 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_64_G_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_64_G_monitor_acceso.webp"
   },
   "SVG/More/Commodore_64_G_targhetta.svg": {
@@ -4932,24 +4315,20 @@ const powerViews = {
   },
   "SVG/Commodore_128.svg": {
     "path": "SVG/Accesi/Commodore_128_acceso.svg",
-    "png": "PNG/Accesi/Commodore_128_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_128_acceso.webp"
   },
   "SVG/Monitor/Commodore_128_monitor.svg": {
     "path": "SVG/Accesi/Commodore_128_monitor_acceso.svg",
     "label": "Commodore BASIC V7.0 · 320 × 200",
-    "png": "PNG/Accesi/Commodore_128_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_128_monitor_acceso.webp"
   },
   "SVG/Commodore_128_D.svg": {
     "path": "SVG/Accesi/Commodore_128_D_acceso.svg",
-    "png": "PNG/Accesi/Commodore_128_D_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_128_D_acceso.webp"
   },
   "SVG/Monitor/Commodore_128_D_monitor.svg": {
     "path": "SVG/Accesi/Commodore_128_D_monitor_acceso.svg",
     "label": "BASIC V7.0 · VDC RGBI · 640 × 200",
-    "png": "PNG/Accesi/Commodore_128_D_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_128_D_monitor_acceso.webp"
   },
   "SVG/More/Commodore_128_D_frontale.svg": {
@@ -4957,13 +4336,11 @@ const powerViews = {
   },
   "SVG/Commodore_128_DCR.svg": {
     "path": "SVG/Accesi/Commodore_128_DCR_acceso.svg",
-    "png": "PNG/Accesi/Commodore_128_DCR_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_128_DCR_acceso.webp"
   },
   "SVG/Monitor/Commodore_128_DCR_monitor.svg": {
     "path": "SVG/Accesi/Commodore_128_DCR_monitor_acceso.svg",
     "label": "BASIC V7.0 · VDC RGBI · 640 × 200",
-    "png": "PNG/Accesi/Commodore_128_DCR_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_128_DCR_monitor_acceso.webp"
   },
   "SVG/More/Commodore_128_DCR_frontale.svg": {
@@ -4971,13 +4348,11 @@ const powerViews = {
   },
   "SVG/Apple_IIe.svg": {
     "path": "SVG/Accesi/Apple_IIe_acceso.svg",
-    "png": "PNG/Accesi/Apple_IIe_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Apple_IIe_acceso.webp"
   },
   "SVG/Monitor/Apple_IIe_monitor.svg": {
     "path": "SVG/Accesi/Apple_IIe_monitor_acceso.svg",
     "label": "Applesoft BASIC · fosfori verdi · 280 × 192",
-    "png": "PNG/Accesi/Apple_IIe_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Apple_IIe_monitor_acceso.webp"
   },
   "SVG/More/Apple_IIe_tastiera.svg": {
@@ -4985,13 +4360,11 @@ const powerViews = {
   },
   "SVG/Apple_IIc.svg": {
     "path": "SVG/Accesi/Apple_IIc_acceso.svg",
-    "png": "PNG/Accesi/Apple_IIc_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Apple_IIc_acceso.webp"
   },
   "SVG/Monitor/Apple_IIc_monitor.svg": {
     "path": "SVG/Accesi/Apple_IIc_monitor_acceso.svg",
     "label": "Applesoft BASIC · fosfori verdi · 280 × 192",
-    "png": "PNG/Accesi/Apple_IIc_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Apple_IIc_monitor_acceso.webp"
   },
   "SVG/More/Apple_IIc_comandi.svg": {
@@ -5002,13 +4375,11 @@ const powerViews = {
   },
   "SVG/Apple_IIc_Plus.svg": {
     "path": "SVG/Accesi/Apple_IIc_Plus_acceso.svg",
-    "png": "PNG/Accesi/Apple_IIc_Plus_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Apple_IIc_Plus_acceso.webp"
   },
   "SVG/Monitor/Apple_IIc_Plus_monitor.svg": {
     "path": "SVG/Accesi/Apple_IIc_Plus_monitor_acceso.svg",
     "label": "Applesoft BASIC · 280 × 192",
-    "png": "PNG/Accesi/Apple_IIc_Plus_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Apple_IIc_Plus_monitor_acceso.webp"
   },
   "SVG/More/Apple_IIc_Plus_comandi.svg": {
@@ -5019,13 +4390,11 @@ const powerViews = {
   },
   "SVG/Amstrad_CPC_464.svg": {
     "path": "SVG/Accesi/Amstrad_CPC_464_acceso.svg",
-    "png": "PNG/Accesi/Amstrad_CPC_464_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amstrad_CPC_464_acceso.webp"
   },
   "SVG/Monitor/Amstrad_CPC_464_monitor.svg": {
     "path": "SVG/Accesi/Amstrad_CPC_464_monitor_acceso.svg",
     "label": "Locomotive BASIC 1.0 · 320 × 200",
-    "png": "PNG/Accesi/Amstrad_CPC_464_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Amstrad_CPC_464_monitor_acceso.webp"
   },
   "SVG/More/Amstrad_CPC_464_targhetta.svg": {
@@ -5033,13 +4402,11 @@ const powerViews = {
   },
   "SVG/BBC_Micro.svg": {
     "path": "SVG/Accesi/BBC_Micro_acceso.svg",
-    "png": "PNG/Accesi/BBC_Micro_acceso.png",
     "thumb": "gallery/thumbs/Accesi/BBC_Micro_acceso.webp"
   },
   "SVG/Monitor/BBC_Micro_monitor.svg": {
     "path": "SVG/Accesi/BBC_Micro_monitor_acceso.svg",
     "label": "BBC BASIC · MODE 7 · 40 × 25 caratteri",
-    "png": "PNG/Accesi/BBC_Micro_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/BBC_Micro_monitor_acceso.webp"
   },
   "SVG/More/BBC_Micro_spie.svg": {
@@ -5048,18 +4415,15 @@ const powerViews = {
   "SVG/Monitor/Acorn_Electron_monitor.svg": {
     "path": "SVG/Accesi/Acorn_Electron_monitor_acceso.svg",
     "label": "BBC BASIC · MODE 6 · 320 × 200 · 25 righe",
-    "png": "PNG/Accesi/Acorn_Electron_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Acorn_Electron_monitor_acceso.webp"
   },
   "SVG/Philips_VG-8020.svg": {
     "path": "SVG/Accesi/Philips_VG-8020_acceso.svg",
-    "png": "PNG/Accesi/Philips_VG-8020_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Philips_VG-8020_acceso.webp"
   },
   "SVG/Monitor/Philips_VG-8020_monitor.svg": {
     "path": "SVG/Accesi/Philips_VG-8020_monitor_acceso.svg",
     "label": "MSX BASIC 1.0 · 240 × 192",
-    "png": "PNG/Accesi/Philips_VG-8020_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Philips_VG-8020_monitor_acceso.webp"
   },
   "SVG/More/Philips_VG-8020_pannello.svg": {
@@ -5067,190 +4431,157 @@ const powerViews = {
   },
   "SVG/ZX_Spectrum_Plus2_AB.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Plus2_AB_acceso.svg",
-    "png": "PNG/Accesi/ZX_Spectrum_Plus2_AB_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_AB_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_Plus2_AB_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Plus2_AB_monitor_acceso.svg",
     "label": "Menu Spectrum +2A/B · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_Plus2_AB_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_AB_monitor_acceso.webp"
   },
   "SVG/ZX_Spectrum_Plus3.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Plus3_acceso.svg",
-    "png": "PNG/Accesi/ZX_Spectrum_Plus3_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Plus3_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_Plus3_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Plus3_monitor_acceso.svg",
     "label": "Menu Spectrum +3 · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_Plus3_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Plus3_monitor_acceso.webp"
   },
   "SVG/Atari_65XE.svg": {
     "path": "SVG/Accesi/Atari_65XE_acceso.svg",
-    "png": "PNG/Accesi/Atari_65XE_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_65XE_acceso.webp"
   },
   "SVG/Monitor/Atari_65XE_monitor.svg": {
     "path": "SVG/Accesi/Atari_65XE_monitor_acceso.svg",
     "label": "Atari BASIC · 320 × 192",
-    "png": "PNG/Accesi/Atari_65XE_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_65XE_monitor_acceso.webp"
   },
   "SVG/Atari_130XE.svg": {
     "path": "SVG/Accesi/Atari_130XE_acceso.svg",
-    "png": "PNG/Accesi/Atari_130XE_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_130XE_acceso.webp"
   },
   "SVG/Monitor/Atari_130XE_monitor.svg": {
     "path": "SVG/Accesi/Atari_130XE_monitor_acceso.svg",
     "label": "Atari BASIC · 320 × 192",
-    "png": "PNG/Accesi/Atari_130XE_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_130XE_monitor_acceso.webp"
   },
   "SVG/Atari_800XE.svg": {
     "path": "SVG/Accesi/Atari_800XE_acceso.svg",
-    "png": "PNG/Accesi/Atari_800XE_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_800XE_acceso.webp"
   },
   "SVG/Monitor/Atari_800XE_monitor.svg": {
     "path": "SVG/Accesi/Atari_800XE_monitor_acceso.svg",
     "label": "Atari BASIC · 320 × 192",
-    "png": "PNG/Accesi/Atari_800XE_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_800XE_monitor_acceso.webp"
   },
   "SVG/Sinclair_QL.svg": {
     "path": "SVG/Accesi/Sinclair_QL_acceso.svg",
-    "png": "PNG/Accesi/Sinclair_QL_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Sinclair_QL_acceso.webp"
   },
   "SVG/Monitor/Sinclair_QL_monitor.svg": {
     "path": "SVG/Accesi/Sinclair_QL_monitor_acceso.svg",
     "label": "Sinclair QDOS · 512 × 256",
-    "png": "PNG/Accesi/Sinclair_QL_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Sinclair_QL_monitor_acceso.webp"
   },
   "SVG/Monitor/Oric-1_monitor.svg": {
     "path": "SVG/Accesi/Oric-1_monitor_acceso.svg",
     "label": "Oric BASIC 1.0 · 240 × 224",
-    "png": "PNG/Accesi/Oric-1_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Oric-1_monitor_acceso.webp"
   },
   "SVG/Monitor/Oric_Atmos_monitor.svg": {
     "path": "SVG/Accesi/Oric_Atmos_monitor_acceso.svg",
     "label": "Oric BASIC 1.1 · 240 × 224",
-    "png": "PNG/Accesi/Oric_Atmos_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Oric_Atmos_monitor_acceso.webp"
   },
   "SVG/Monitor/Dragon_32_monitor.svg": {
     "path": "SVG/Accesi/Dragon_32_monitor_acceso.svg",
     "label": "Dragon BASIC · 256 × 192",
-    "png": "PNG/Accesi/Dragon_32_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Dragon_32_monitor_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_48K_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_48K_monitor_acceso.svg",
     "label": "Sinclair BASIC 48K · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_48K_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_48K_monitor_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_Issue_1_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Issue_1_monitor_acceso.svg",
     "label": "Sinclair BASIC 48K · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_Issue_1_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Issue_1_monitor_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_Plus_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Plus_monitor_acceso.svg",
     "label": "Sinclair BASIC 48K · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_Plus_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Plus_monitor_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_Portogallo_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Portogallo_monitor_acceso.svg",
     "label": "Sinclair BASIC 48K · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_Portogallo_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Portogallo_monitor_acceso.webp"
   },
   "SVG/Monitor/DK_Tronics_monitor.svg": {
     "path": "SVG/Accesi/DK_Tronics_monitor_acceso.svg",
     "label": "Sinclair BASIC 48K · 256 × 192",
-    "png": "PNG/Accesi/DK_Tronics_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/DK_Tronics_monitor_acceso.webp"
   },
   "SVG/Monitor/Timex_Computer_2048_monitor.svg": {
     "path": "SVG/Accesi/Timex_Computer_2048_monitor_acceso.svg",
     "label": "Sinclair BASIC 48K · 256 × 192",
-    "png": "PNG/Accesi/Timex_Computer_2048_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Timex_Computer_2048_monitor_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_128K_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_128K_monitor_acceso.svg",
     "label": "Menu Spectrum 128K · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_128K_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_128K_monitor_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_128K_Colori_48K_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_128K_Colori_48K_monitor_acceso.svg",
     "label": "Menu Spectrum 128K · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_128K_Colori_48K_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_128K_Colori_48K_monitor_acceso.webp"
   },
   "SVG/ZX_Spectrum_Plus2.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Plus2_acceso.svg",
-    "png": "PNG/Accesi/ZX_Spectrum_Plus2_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_acceso.webp"
   },
   "SVG/Monitor/ZX_Spectrum_Plus2_monitor.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Plus2_monitor_acceso.svg",
     "label": "Menu Spectrum +2 · 256 × 192",
-    "png": "PNG/Accesi/ZX_Spectrum_Plus2_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_monitor_acceso.webp"
   },
   "SVG/Monitor/Timex_Computer_2068_Black_monitor.svg": {
     "path": "SVG/Accesi/Timex_Computer_2068_Black_monitor_acceso.svg",
     "label": "Timex BASIC · 256 × 192",
-    "png": "PNG/Accesi/Timex_Computer_2068_Black_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Timex_Computer_2068_Black_monitor_acceso.webp"
   },
   "SVG/Monitor/Timex_Computer_2068_Silver_monitor.svg": {
     "path": "SVG/Accesi/Timex_Computer_2068_Silver_monitor_acceso.svg",
     "label": "Timex BASIC · 256 × 192",
-    "png": "PNG/Accesi/Timex_Computer_2068_Silver_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Timex_Computer_2068_Silver_monitor_acceso.webp"
   },
   "SVG/TRS-80_Model_I.svg": {
     "path": "SVG/Accesi/TRS-80_Model_I_acceso.svg",
-    "png": "PNG/Accesi/TRS-80_Model_I_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TRS-80_Model_I_acceso.webp"
   },
   "SVG/Monitor/TRS-80_Model_I_monitor.svg": {
     "path": "SVG/Accesi/TRS-80_Model_I_monitor_acceso.svg",
     "label": "Level I BASIC · 384 × 192",
-    "png": "PNG/Accesi/TRS-80_Model_I_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TRS-80_Model_I_monitor_acceso.webp"
   },
   "SVG/TRS-80_Model_I_Keypad.svg": {
     "path": "SVG/Accesi/TRS-80_Model_I_Keypad_acceso.svg",
-    "png": "PNG/Accesi/TRS-80_Model_I_Keypad_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TRS-80_Model_I_Keypad_acceso.webp"
   },
   "SVG/Monitor/TRS-80_Model_I_Keypad_monitor.svg": {
     "path": "SVG/Accesi/TRS-80_Model_I_Keypad_monitor_acceso.svg",
     "label": "Level II BASIC · 384 × 192",
-    "png": "PNG/Accesi/TRS-80_Model_I_Keypad_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TRS-80_Model_I_Keypad_monitor_acceso.webp"
   },
   "SVG/TI-99_4A.svg": {
     "path": "SVG/Accesi/TI-99_4A_acceso.svg",
-    "png": "PNG/Accesi/TI-99_4A_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TI-99_4A_acceso.webp"
   },
   "SVG/Monitor/TI-99_4A_monitor.svg": {
     "path": "SVG/Accesi/TI-99_4A_monitor_acceso.svg",
     "label": "TI Home Computer · 256 × 192",
-    "png": "PNG/Accesi/TI-99_4A_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TI-99_4A_monitor_acceso.webp"
   },
   "SVG/More/TI-99_4A_tastiera.svg": {
@@ -5258,41 +4589,34 @@ const powerViews = {
   },
   "SVG/Commodore_VIC-20_1001.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_1001_acceso.svg",
-    "png": "PNG/Accesi/Commodore_VIC-20_1001_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_1001_acceso.webp"
   },
   "SVG/Monitor/Commodore_VIC-20_1001_monitor.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_1001_monitor_acceso.svg",
     "label": "CBM BASIC V2 · 176 × 184",
-    "png": "PNG/Accesi/Commodore_VIC-20_1001_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_1001_monitor_acceso.webp"
   },
   "SVG/Commodore_VIC-20_PET.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_PET_acceso.svg",
-    "png": "PNG/Accesi/Commodore_VIC-20_PET_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_PET_acceso.webp"
   },
   "SVG/Monitor/Commodore_VIC-20_PET_monitor.svg": {
     "path": "SVG/Accesi/Commodore_VIC-20_PET_monitor_acceso.svg",
     "label": "CBM BASIC V2 · 176 × 184",
-    "png": "PNG/Accesi/Commodore_VIC-20_PET_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_VIC-20_PET_monitor_acceso.webp"
   },
   "SVG/Monitor/Commodore_MAX_Machine_monitor.svg": {
     "path": "SVG/Accesi/Commodore_MAX_Machine_monitor_acceso.svg",
     "label": "MAX BASIC · cartuccia · 320 × 200",
-    "png": "PNG/Accesi/Commodore_MAX_Machine_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Commodore_MAX_Machine_monitor_acceso.webp"
   },
   "SVG/Atari_400.svg": {
     "path": "SVG/Accesi/Atari_400_acceso.svg",
-    "png": "PNG/Accesi/Atari_400_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_400_acceso.webp"
   },
   "SVG/Monitor/Atari_400_monitor.svg": {
     "path": "SVG/Accesi/Atari_400_monitor_acceso.svg",
     "label": "Atari Memo Pad · 320 × 192",
-    "png": "PNG/Accesi/Atari_400_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_400_monitor_acceso.webp"
   },
   "SVG/More/Atari_400_comandi.svg": {
@@ -5300,13 +4624,11 @@ const powerViews = {
   },
   "SVG/Atari_600XL.svg": {
     "path": "SVG/Accesi/Atari_600XL_acceso.svg",
-    "png": "PNG/Accesi/Atari_600XL_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_600XL_acceso.webp"
   },
   "SVG/Monitor/Atari_600XL_monitor.svg": {
     "path": "SVG/Accesi/Atari_600XL_monitor_acceso.svg",
     "label": "Atari BASIC · 320 × 192",
-    "png": "PNG/Accesi/Atari_600XL_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_600XL_monitor_acceso.webp"
   },
   "SVG/More/Atari_600XL_comandi.svg": {
@@ -5314,13 +4636,11 @@ const powerViews = {
   },
   "SVG/Atari_XEGS.svg": {
     "path": "SVG/Accesi/Atari_XEGS_acceso.svg",
-    "png": "PNG/Accesi/Atari_XEGS_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_XEGS_acceso.webp"
   },
   "SVG/Monitor/Atari_XEGS_monitor.svg": {
     "path": "SVG/Accesi/Atari_XEGS_monitor_acceso.svg",
     "label": "Atari BASIC · 320 × 192",
-    "png": "PNG/Accesi/Atari_XEGS_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Atari_XEGS_monitor_acceso.webp"
   },
   "SVG/More/Atari_XEGS_comandi.svg": {
@@ -5332,55 +4652,46 @@ const powerViews = {
   "SVG/Monitor/TRS-80_Color_Computer_1_monitor.svg": {
     "path": "SVG/Accesi/TRS-80_Color_Computer_1_monitor_acceso.svg",
     "label": "Color BASIC · 256 × 192",
-    "png": "PNG/Accesi/TRS-80_Color_Computer_1_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TRS-80_Color_Computer_1_monitor_acceso.webp"
   },
   "SVG/Monitor/TRS-80_Color_Computer_1_Logo_SX_monitor.svg": {
     "path": "SVG/Accesi/TRS-80_Color_Computer_1_Logo_SX_monitor_acceso.svg",
     "label": "Color BASIC · 256 × 192",
-    "png": "PNG/Accesi/TRS-80_Color_Computer_1_Logo_SX_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TRS-80_Color_Computer_1_Logo_SX_monitor_acceso.webp"
   },
   "SVG/Monitor/TRS-80_Color_Computer_2_monitor.svg": {
     "path": "SVG/Accesi/TRS-80_Color_Computer_2_monitor_acceso.svg",
     "label": "Extended Color BASIC · 256 × 192",
-    "png": "PNG/Accesi/TRS-80_Color_Computer_2_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TRS-80_Color_Computer_2_monitor_acceso.webp"
   },
   "SVG/Monitor/TRS-80_Color_Computer_2_64K_monitor.svg": {
     "path": "SVG/Accesi/TRS-80_Color_Computer_2_64K_monitor_acceso.svg",
     "label": "Extended Color BASIC · 256 × 192",
-    "png": "PNG/Accesi/TRS-80_Color_Computer_2_64K_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/TRS-80_Color_Computer_2_64K_monitor_acceso.webp"
   },
   "SVG/Monitor/Timex_Sinclair_2068_monitor.svg": {
     "path": "SVG/Accesi/Timex_Sinclair_2068_monitor_acceso.svg",
     "label": "Timex BASIC · 256 × 192",
-    "png": "PNG/Accesi/Timex_Sinclair_2068_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Timex_Sinclair_2068_monitor_acceso.webp"
   },
   "SVG/Monitor/ZX80_monitor.svg": {
     "path": "SVG/Accesi/ZX80_monitor_acceso.svg",
     "label": "Sinclair BASIC 4K · B/N · 256 × 192",
-    "png": "PNG/Accesi/ZX80_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX80_monitor_acceso.webp"
   },
   "SVG/Monitor/ZX81_monitor.svg": {
     "path": "SVG/Accesi/ZX81_monitor_acceso.svg",
     "label": "Sinclair BASIC 8K · B/N · 256 × 192",
-    "png": "PNG/Accesi/ZX81_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/ZX81_monitor_acceso.webp"
   },
   "SVG/Monitor/Timex_Sinclair_1000_monitor.svg": {
     "path": "SVG/Accesi/Timex_Sinclair_1000_monitor_acceso.svg",
     "label": "Sinclair BASIC 8K · B/N · 256 × 192",
-    "png": "PNG/Accesi/Timex_Sinclair_1000_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Timex_Sinclair_1000_monitor_acceso.webp"
   },
   "SVG/Monitor/Timex_Sinclair_1500_monitor.svg": {
     "path": "SVG/Accesi/Timex_Sinclair_1500_monitor_acceso.svg",
     "label": "Sinclair BASIC 8K · B/N · 256 × 192",
-    "png": "PNG/Accesi/Timex_Sinclair_1500_monitor_acceso.png",
     "thumb": "gallery/thumbs/Accesi/Timex_Sinclair_1500_monitor_acceso.webp"
   }
 };
@@ -6641,1873 +5952,1184 @@ const assetVersions = {
   "SVG/More/ZX_Spectrum_Portogallo_logo.svg": "cc282af30548",
   "SVG/More/ZX_Spectrum_Portogallo_pannello.svg": "17bb2440e024",
   "SVG/More/ZX_Spectrum_Portogallo_tastiera.svg": "3d6835c3ea30",
-  "PNG/Acorn_Electron.png": "d72c3ef0abf2",
-  "PNG/Amiga_1000.png": "725f21e24103",
-  "PNG/Amiga_1200.png": "2cd623557bee",
-  "PNG/Amiga_1200_HD.png": "12495cc914ba",
-  "PNG/Amiga_2000.png": "2b96a4626639",
-  "PNG/Amiga_2000_1500.png": "a8835ca086a6",
-  "PNG/Amiga_2000_2500.png": "b57d45464984",
-  "PNG/Amiga_3000.png": "8e5db32d9cd8",
-  "PNG/Amiga_3000_T.png": "9ff0b408e09a",
-  "PNG/Amiga_3000_UX.png": "99817839cf7e",
-  "PNG/Amiga_4000.png": "e2256414a27c",
-  "PNG/Amiga_4000_030.png": "36ea53a014a0",
-  "PNG/Amiga_4000_T.png": "6a0178142dee",
-  "PNG/Amiga_500.png": "1ef3fee6b407",
-  "PNG/Amiga_500_A500.png": "a17f224b167b",
-  "PNG/Amiga_500_Plus.png": "ea5150d3b564",
-  "PNG/Amiga_500_Prima_serie.png": "4dfb4eb0bcf3",
-  "PNG/Amiga_600.png": "310bd1444245",
-  "PNG/Amiga_600_HD.png": "ade9968ad864",
-  "PNG/Amiga_CD32.png": "98f11391ff05",
-  "PNG/Amstrad_CPC_464.png": "a3b63fc42996",
-  "PNG/Apple_IIc.png": "b3e6a294b3b4",
-  "PNG/Apple_IIc_Plus.png": "bd022941712b",
-  "PNG/Apple_IIe.png": "7a9f3fec8a4f",
-  "PNG/Atari_1200XL.png": "68cf3bec3dbc",
-  "PNG/Atari_130XE.png": "8437ae067582",
-  "PNG/Atari_400.png": "b6295e9bab1f",
-  "PNG/Atari_600XL.png": "93f8d3e727f2",
-  "PNG/Atari_65XE.png": "03419a267b3b",
-  "PNG/Atari_800.png": "13396129bd8e",
-  "PNG/Atari_800XE.png": "e4992e19cd4b",
-  "PNG/Atari_800XL.png": "ae196f206d27",
-  "PNG/Atari_ATW800.png": "fff86448bcfc",
-  "PNG/Atari_Falcon030.png": "d5213ab8e6c4",
-  "PNG/Atari_Mega_STE.png": "5bb7687417ce",
-  "PNG/Atari_Mega_ST_1.png": "183017dd12c6",
-  "PNG/Atari_Mega_ST_2.png": "183017dd12c6",
-  "PNG/Atari_Mega_ST_4.png": "183017dd12c6",
-  "PNG/Atari_Mega_ST_ST2.png": "183017dd12c6",
-  "PNG/Atari_Mega_ST_ST4.png": "183017dd12c6",
-  "PNG/Atari_Portfolio.png": "42815c22ad07",
-  "PNG/Atari_ST_1040STE.png": "0251697a2bf0",
-  "PNG/Atari_ST_1040STF.png": "31ba0cb254ad",
-  "PNG/Atari_ST_1040STFM.png": "7df95b84a71a",
-  "PNG/Atari_ST_260ST.png": "3471b44b0cf0",
-  "PNG/Atari_ST_520ST.png": "69db7bbd06e3",
-  "PNG/Atari_ST_520STE.png": "0ffb12bb4c9b",
-  "PNG/Atari_ST_520STF.png": "2d400bd6f5a3",
-  "PNG/Atari_ST_520STFM.png": "def87df3157f",
-  "PNG/Atari_ST_520STM.png": "0c2bfa1bc4c9",
-  "PNG/Atari_ST_520STplus.png": "7c2d16a16c9b",
-  "PNG/Atari_ST_Book.png": "0e845f7c5747",
-  "PNG/Atari_STacy_1.png": "aa6634c31649",
-  "PNG/Atari_STacy_2.png": "f485fec50249",
-  "PNG/Atari_STacy_4.png": "81098a44f658",
-  "PNG/Atari_TT030.png": "a52dc6438018",
-  "PNG/Atari_XEGS.png": "d6b8fc3b99d5",
-  "PNG/BBC_Micro.png": "4e61e1c26c73",
-  "PNG/Commodore_116.png": "559faf73b964",
-  "PNG/Commodore_128.png": "e52e9c6c61e9",
-  "PNG/Commodore_128_D.png": "40394f7c80f4",
-  "PNG/Commodore_128_DCR.png": "a4b31818e672",
-  "PNG/Commodore_16.png": "d2ab90abfd51",
-  "PNG/Commodore_64.png": "b512b1014319",
-  "PNG/Commodore_64_Aldi.png": "39eb31b3b0d0",
-  "PNG/Commodore_64_C.png": "bb47abd2c694",
-  "PNG/Commodore_64_C_seconda_serie.png": "7855993a1436",
-  "PNG/Commodore_64_G.png": "586480e72991",
-  "PNG/Commodore_64_Silver_Label.png": "a22e277eeede",
-  "PNG/Commodore_CDTV.png": "59f759b58f19",
-  "PNG/Commodore_Educator_64.png": "da99f3b3df6b",
-  "PNG/Commodore_Educator_64_4064.png": "aba8f7abc79f",
-  "PNG/Commodore_Educator_64_PET.png": "9b1e127ff736",
-  "PNG/Commodore_MAX_Machine.png": "4f46043de473",
-  "PNG/Commodore_Plus_4.png": "be4bc3e8f29a",
-  "PNG/Commodore_SX-64.png": "95c5d0517778",
-  "PNG/Commodore_VIC-20_1001.png": "ede56e48f3ba",
-  "PNG/Commodore_VIC-20_Computer.png": "83e3e09bf0f1",
-  "PNG/Commodore_VIC-20_Eurostile.png": "e43916d5f89e",
-  "PNG/Commodore_VIC-20_PET.png": "941a1a8d7d41",
-  "PNG/Commodore_VIC-20_Strisce.png": "ff88048ee649",
-  "PNG/Commodore_VIC-20_VC_Color.png": "2bd61bf234f5",
-  "PNG/Commodore_VIC-20_VC_Strisce.png": "68d6c472b638",
-  "PNG/Commodore_VIC-20_VIC_Color.png": "5d6104b95462",
-  "PNG/DK_Tronics.png": "88f96b9d03e0",
-  "PNG/Dragon_32.png": "dffac28c572c",
-  "PNG/Macintosh_128K.png": "437f22b3938a",
-  "PNG/Macintosh_512Ke.png": "a6bbf6203f05",
-  "PNG/Macintosh_Centris_610.png": "a3c8ca822356",
-  "PNG/Macintosh_Centris_650.png": "749a54e91773",
-  "PNG/Macintosh_Centris_660AV.png": "427af8bd21bf",
-  "PNG/Macintosh_Classic.png": "8bb61de84141",
-  "PNG/Macintosh_ClassicII.png": "69aa0edc55b0",
-  "PNG/Macintosh_Color_Classic.png": "21bed1d68832",
-  "PNG/Macintosh_Color_ClassicII.png": "b2f9bde616a9",
-  "PNG/Macintosh_II.png": "49a818b8a29f",
-  "PNG/Macintosh_IIci.png": "aa8c7987203c",
-  "PNG/Macintosh_IIcx.png": "2ec8371b90b7",
-  "PNG/Macintosh_IIfx.png": "c1838bda01cd",
-  "PNG/Macintosh_IIsi.png": "19a076220b0d",
-  "PNG/Macintosh_IIvi.png": "4fe7d8ffc280",
-  "PNG/Macintosh_IIvx.png": "8239b3a6faa4",
-  "PNG/Macintosh_IIx.png": "b3a781b83905",
-  "PNG/Macintosh_LC_475.png": "2243767b9ae6",
-  "PNG/Macintosh_LC_520.png": "119838bfa0f8",
-  "PNG/Macintosh_LC_550.png": "3ee8b974086a",
-  "PNG/Macintosh_LC_575.png": "061664b8a115",
-  "PNG/Macintosh_LC_580.png": "f625725b2066",
-  "PNG/Macintosh_LC_II.png": "5815d72aac10",
-  "PNG/Macintosh_LC_III.png": "c5c05a025eb9",
-  "PNG/Macintosh_LC_IIIPlus.png": "806ba4c9da0b",
-  "PNG/Macintosh_LC_originale.png": "16dbc1be54e5",
-  "PNG/Macintosh_Performa_400.png": "3baf8efc3eb8",
-  "PNG/Macintosh_Performa_450.png": "4c574e48dd24",
-  "PNG/Macintosh_Performa_460.png": "b594c6968bcf",
-  "PNG/Macintosh_Performa_475.png": "8424b3b0ceff",
-  "PNG/Macintosh_Performa_5400_180.png": "59bee2f07ccd",
-  "PNG/Macintosh_Performa_600.png": "3ffacbc162ec",
-  "PNG/Macintosh_Performa_6200.png": "ca028818a28d",
-  "PNG/Macintosh_Performa_630.png": "005956821241",
-  "PNG/Macintosh_Performa_6300.png": "82b01281ddfe",
-  "PNG/Macintosh_Performa_6360.png": "68af8a5f5840",
-  "PNG/Macintosh_Performa_6400.png": "4f135f73dbde",
-  "PNG/Macintosh_Plus_Beige.png": "928f17f5252c",
-  "PNG/Macintosh_Plus_Platino.png": "e41913c2fc50",
-  "PNG/Macintosh_Quadra_605.png": "b57971991ad5",
-  "PNG/Macintosh_Quadra_610.png": "f61c7bee479e",
-  "PNG/Macintosh_Quadra_630.png": "0f3c7a46d139",
-  "PNG/Macintosh_Quadra_650.png": "b44af9296eb6",
-  "PNG/Macintosh_Quadra_660AV.png": "28605a21d2fd",
-  "PNG/Macintosh_Quadra_700.png": "090ee5693ba0",
-  "PNG/Macintosh_Quadra_800.png": "3078a1fad169",
-  "PNG/Macintosh_Quadra_840AV.png": "3694fd55feb6",
-  "PNG/Macintosh_Quadra_900.png": "5ef87f8e37c9",
-  "PNG/Macintosh_Quadra_950.png": "7f5e4ba64efd",
-  "PNG/Macintosh_SE30.png": "804b59cf1d42",
-  "PNG/Macintosh_SE_Dual.png": "b191da5a9dff",
-  "PNG/Macintosh_SE_FDHD.png": "7b4cfadefa90",
-  "PNG/Macintosh_SE_HD.png": "b600459137bd",
-  "PNG/Macintosh_TV.png": "1b605ae5163b",
-  "PNG/Oric-1.png": "dd1ceb575cf6",
-  "PNG/Oric_Atmos.png": "09e879f1e7ce",
-  "PNG/Philips_VG-8020.png": "468930f9b304",
-  "PNG/Power_Macintosh_4400.png": "ac749bb753dd",
-  "PNG/Power_Macintosh_5200.png": "b76947ac9ac6",
-  "PNG/Power_Macintosh_5300.png": "7cdda6e613ea",
-  "PNG/Power_Macintosh_5400_120.png": "2812d5bfa611",
-  "PNG/Power_Macintosh_5400_180.png": "2141fa34249a",
-  "PNG/Power_Macintosh_5500_225.png": "f185341df895",
-  "PNG/Power_Macintosh_5500_275.png": "0efef81ccb00",
-  "PNG/Power_Macintosh_6100.png": "36717d26a884",
-  "PNG/Power_Macintosh_6500.png": "d757ea54fed3",
-  "PNG/Power_Macintosh_7100.png": "0fc535c9983f",
-  "PNG/Power_Macintosh_7200.png": "e93706578d65",
-  "PNG/Power_Macintosh_7300.png": "d1a61e8b6ef3",
-  "PNG/Power_Macintosh_7500.png": "90c84100f267",
-  "PNG/Power_Macintosh_7600.png": "cae186372e78",
-  "PNG/Power_Macintosh_8100.png": "f012e3ab74f9",
-  "PNG/Power_Macintosh_8500.png": "cdbbc1dc0100",
-  "PNG/Power_Macintosh_8600.png": "1548cef4c015",
-  "PNG/Power_Macintosh_9500.png": "0358ea91d2bd",
-  "PNG/Power_Macintosh_9600.png": "8c2e4865d036",
-  "PNG/Power_Macintosh_G3_AIO.png": "a0387e120723",
-  "PNG/Power_Macintosh_G3_Blue_and_White.png": "be61bd4d01ab",
-  "PNG/Power_Macintosh_G3_Desktop.png": "fe7eded08e17",
-  "PNG/Power_Macintosh_G3_Minitower.png": "0a3ac3ae9140",
-  "PNG/Power_Macintosh_G4_Cube.png": "2df1cb5373fd",
-  "PNG/Power_Macintosh_G4_Graphite.png": "04535636a7bb",
-  "PNG/Power_Macintosh_G4_Mirrored_Drive_Doors.png": "cb62bad721ad",
-  "PNG/Power_Macintosh_G4_Quicksilver.png": "749f742745e9",
-  "PNG/Power_Macintosh_G5.png": "261e72eea336",
-  "PNG/Sinclair_QL.png": "062b66d54080",
-  "PNG/TI-99_4A.png": "eb825be9a44d",
-  "PNG/TRS-80_Color_Computer_1.png": "614644229d80",
-  "PNG/TRS-80_Color_Computer_1_Logo_SX.png": "c26f742f290c",
-  "PNG/TRS-80_Color_Computer_2.png": "7453c6f9e571",
-  "PNG/TRS-80_Color_Computer_2_64K.png": "2690158c87ab",
-  "PNG/TRS-80_Model_I.png": "c1f25a3ca332",
-  "PNG/TRS-80_Model_I_Keypad.png": "1c0a93fce02b",
-  "PNG/Timex_Computer_2048.png": "2d360f10648f",
-  "PNG/Timex_Computer_2068_Black.png": "632e90150abd",
-  "PNG/Timex_Computer_2068_Silver.png": "44bd4aa859d9",
-  "PNG/Timex_Sinclair_1000.png": "93bda01ec538",
-  "PNG/Timex_Sinclair_1500.png": "724c19268109",
-  "PNG/Timex_Sinclair_2068.png": "72db9e4e2514",
-  "PNG/Twentieth_Anniversary_Macintosh.png": "30921fa909f6",
-  "PNG/ZX80.png": "0bb66dcd1f84",
-  "PNG/ZX81.png": "e4cf074cb37b",
-  "PNG/ZX_Spectrum_128K.png": "27ed46424477",
-  "PNG/ZX_Spectrum_128K_Colori_48K.png": "013a05808f9b",
-  "PNG/ZX_Spectrum_48K.png": "e4ee401002f9",
-  "PNG/ZX_Spectrum_Issue_1.png": "2476894cc445",
-  "PNG/ZX_Spectrum_Plus.png": "1f4be18f5581",
-  "PNG/ZX_Spectrum_Plus2.png": "c2f45d76aa2c",
-  "PNG/ZX_Spectrum_Plus2_AB.png": "86abb641b092",
-  "PNG/ZX_Spectrum_Plus3.png": "e5f8819aeaf7",
-  "PNG/ZX_Spectrum_Portogallo.png": "0e26633dfa4a",
   "SVG/Monitor/Macintosh_II_monitor.svg": "a307abba0e8d",
-  "PNG/Monitor/Macintosh_II_monitor.png": "7ff3bb1f032c",
   "gallery/thumbs/Monitor/Macintosh_II_monitor.webp": "9f4f309693b6",
   "SVG/Monitor/Macintosh_IIx_monitor.svg": "8e33c873dac7",
-  "PNG/Monitor/Macintosh_IIx_monitor.png": "eb4b2a1d1557",
   "gallery/thumbs/Monitor/Macintosh_IIx_monitor.webp": "7ab0e11fbc7a",
   "SVG/Monitor/Macintosh_IIcx_monitor.svg": "309a058d1a02",
-  "PNG/Monitor/Macintosh_IIcx_monitor.png": "03756abe4fa1",
   "gallery/thumbs/Monitor/Macintosh_IIcx_monitor.webp": "3940beb4fa2d",
   "SVG/Monitor/Macintosh_IIsi_monitor.svg": "44d642174757",
-  "PNG/Monitor/Macintosh_IIsi_monitor.png": "4cfeaf1e407b",
   "gallery/thumbs/Monitor/Macintosh_IIsi_monitor.webp": "1be7efaaf738",
   "SVG/Monitor/Macintosh_IIci_monitor.svg": "7a3c6fda44ab",
-  "PNG/Monitor/Macintosh_IIci_monitor.png": "1d1511bf9fef",
   "gallery/thumbs/Monitor/Macintosh_IIci_monitor.webp": "5af701b768ea",
   "SVG/Monitor/Macintosh_Quadra_700_monitor.svg": "7e5d3c651704",
-  "PNG/Monitor/Macintosh_Quadra_700_monitor.png": "560dbc3488d0",
   "gallery/thumbs/Monitor/Macintosh_Quadra_700_monitor.webp": "e39a53a77f89",
   "SVG/Monitor/Macintosh_IIfx_monitor.svg": "f8ae84697725",
-  "PNG/Monitor/Macintosh_IIfx_monitor.png": "e17dcec36450",
   "gallery/thumbs/Monitor/Macintosh_IIfx_monitor.webp": "6df28317cced",
   "SVG/Monitor/Macintosh_LC_originale_monitor.svg": "28e28fafa40c",
-  "PNG/Monitor/Macintosh_LC_originale_monitor.png": "3b7f4bdd0a75",
   "gallery/thumbs/Monitor/Macintosh_LC_originale_monitor.webp": "8cced4178de5",
   "SVG/Monitor/Macintosh_LC_II_monitor.svg": "81fb010f4696",
-  "PNG/Monitor/Macintosh_LC_II_monitor.png": "1c528b03097f",
   "gallery/thumbs/Monitor/Macintosh_LC_II_monitor.webp": "580425c90187",
   "SVG/Monitor/Macintosh_IIvi_monitor.svg": "1f57781a51ae",
-  "PNG/Monitor/Macintosh_IIvi_monitor.png": "f9b59faac407",
   "gallery/thumbs/Monitor/Macintosh_IIvi_monitor.webp": "6e54ac8543eb",
   "SVG/Monitor/Macintosh_IIvx_monitor.svg": "0b5432b12d86",
-  "PNG/Monitor/Macintosh_IIvx_monitor.png": "ebde6df1e0b6",
   "gallery/thumbs/Monitor/Macintosh_IIvx_monitor.webp": "1842de63cba2",
   "SVG/Monitor/Macintosh_LC_III_monitor.svg": "43a86eeb4359",
-  "PNG/Monitor/Macintosh_LC_III_monitor.png": "7348be6ccc39",
   "gallery/thumbs/Monitor/Macintosh_LC_III_monitor.webp": "22fc14f15b36",
   "SVG/Monitor/Macintosh_LC_IIIPlus_monitor.svg": "df4bcc94bbec",
-  "PNG/Monitor/Macintosh_LC_IIIPlus_monitor.png": "06b869c86587",
   "gallery/thumbs/Monitor/Macintosh_LC_IIIPlus_monitor.webp": "82e91944030f",
   "SVG/Monitor/Macintosh_LC_475_monitor.svg": "6f2faf7450a9",
-  "PNG/Monitor/Macintosh_LC_475_monitor.png": "839f29e3038e",
   "gallery/thumbs/Monitor/Macintosh_LC_475_monitor.webp": "bddb60fe3f08",
   "SVG/Monitor/Macintosh_Quadra_605_monitor.svg": "7dc9f426db09",
-  "PNG/Monitor/Macintosh_Quadra_605_monitor.png": "3ba84e330705",
   "gallery/thumbs/Monitor/Macintosh_Quadra_605_monitor.webp": "14cf318f7791",
   "SVG/Monitor/Macintosh_Quadra_610_monitor.svg": "f41a0a4963a0",
-  "PNG/Monitor/Macintosh_Quadra_610_monitor.png": "9846f58770cb",
   "gallery/thumbs/Monitor/Macintosh_Quadra_610_monitor.webp": "258167f4ea4b",
   "SVG/Monitor/Macintosh_Centris_610_monitor.svg": "bac3ed01ea77",
-  "PNG/Monitor/Macintosh_Centris_610_monitor.png": "e3d91b294f87",
   "gallery/thumbs/Monitor/Macintosh_Centris_610_monitor.webp": "8c7f2384441a",
   "SVG/Monitor/Macintosh_Quadra_630_monitor.svg": "b1d23be5efd7",
-  "PNG/Monitor/Macintosh_Quadra_630_monitor.png": "a4ed5cbf95e1",
   "gallery/thumbs/Monitor/Macintosh_Quadra_630_monitor.webp": "359fa25cbaaf",
   "SVG/Monitor/Macintosh_Performa_400_monitor.svg": "cd2033c8aa9e",
-  "PNG/Monitor/Macintosh_Performa_400_monitor.png": "9ba032e8e24a",
   "gallery/thumbs/Monitor/Macintosh_Performa_400_monitor.webp": "2b9b5c6a8faa",
   "SVG/Monitor/Macintosh_Performa_450_monitor.svg": "42258e647a21",
-  "PNG/Monitor/Macintosh_Performa_450_monitor.png": "a371be15acd3",
   "gallery/thumbs/Monitor/Macintosh_Performa_450_monitor.webp": "a2d6912be85b",
   "SVG/Monitor/Macintosh_Performa_460_monitor.svg": "1c826aebd318",
-  "PNG/Monitor/Macintosh_Performa_460_monitor.png": "6f717b1b2aaa",
   "gallery/thumbs/Monitor/Macintosh_Performa_460_monitor.webp": "d8518a9c1b0b",
   "SVG/Monitor/Macintosh_Performa_475_monitor.svg": "4c8cddca9872",
-  "PNG/Monitor/Macintosh_Performa_475_monitor.png": "5745e830ff90",
   "gallery/thumbs/Monitor/Macintosh_Performa_475_monitor.webp": "3a8fa3fefa30",
   "SVG/Monitor/Macintosh_Performa_600_monitor.svg": "6badea8ae108",
-  "PNG/Monitor/Macintosh_Performa_600_monitor.png": "2c1d60f3bd8f",
   "gallery/thumbs/Monitor/Macintosh_Performa_600_monitor.webp": "2468fa7ab3bc",
   "SVG/Monitor/Power_Macintosh_6100_monitor.svg": "a2a65c0b60b7",
-  "PNG/Monitor/Power_Macintosh_6100_monitor.png": "7895a1f87d43",
   "gallery/thumbs/Monitor/Power_Macintosh_6100_monitor.webp": "383a3da11832",
   "SVG/Monitor/Macintosh_Quadra_800_monitor.svg": "bcb3583a217d",
-  "PNG/Monitor/Macintosh_Quadra_800_monitor.png": "c4de694c089a",
   "gallery/thumbs/Monitor/Macintosh_Quadra_800_monitor.webp": "2df06d20cf15",
   "SVG/Monitor/Macintosh_Quadra_900_monitor.svg": "2f7d922bb8e3",
-  "PNG/Monitor/Macintosh_Quadra_900_monitor.png": "3f1f7ac2c05f",
   "gallery/thumbs/Monitor/Macintosh_Quadra_900_monitor.webp": "801327c3be2e",
   "SVG/Monitor/Macintosh_Quadra_950_monitor.svg": "bc6a6696e5bc",
-  "PNG/Monitor/Macintosh_Quadra_950_monitor.png": "856ed9b0c819",
   "gallery/thumbs/Monitor/Macintosh_Quadra_950_monitor.webp": "08ef11b7d954",
   "SVG/Monitor/Macintosh_Quadra_650_monitor.svg": "9476ba2f494f",
-  "PNG/Monitor/Macintosh_Quadra_650_monitor.png": "da8877161158",
   "gallery/thumbs/Monitor/Macintosh_Quadra_650_monitor.webp": "50ed14c1808a",
   "SVG/Monitor/Macintosh_Centris_650_monitor.svg": "d7b1cd756a6a",
-  "PNG/Monitor/Macintosh_Centris_650_monitor.png": "7553c63eb8af",
   "gallery/thumbs/Monitor/Macintosh_Centris_650_monitor.webp": "56841000cafa",
   "SVG/Monitor/Macintosh_Quadra_660AV_monitor.svg": "d9c555d68fc2",
-  "PNG/Monitor/Macintosh_Quadra_660AV_monitor.png": "c00ea887fee3",
   "gallery/thumbs/Monitor/Macintosh_Quadra_660AV_monitor.webp": "18653fc403a5",
   "SVG/Monitor/Macintosh_Quadra_840AV_monitor.svg": "aa85fa33f051",
-  "PNG/Monitor/Macintosh_Quadra_840AV_monitor.png": "83b89101e08b",
   "gallery/thumbs/Monitor/Macintosh_Quadra_840AV_monitor.webp": "38b509577fd2",
   "SVG/Monitor/Macintosh_Centris_660AV_monitor.svg": "e04ed49b7d13",
-  "PNG/Monitor/Macintosh_Centris_660AV_monitor.png": "61fc1e61aa17",
   "gallery/thumbs/Monitor/Macintosh_Centris_660AV_monitor.webp": "f8221aa51896",
   "SVG/Monitor/Power_Macintosh_7100_monitor.svg": "cd6082b31da2",
-  "PNG/Monitor/Power_Macintosh_7100_monitor.png": "828b6880628a",
   "gallery/thumbs/Monitor/Power_Macintosh_7100_monitor.webp": "c9348d0a5dfd",
   "SVG/Monitor/Power_Macintosh_8100_monitor.svg": "9874779d50f5",
-  "PNG/Monitor/Power_Macintosh_8100_monitor.png": "6e93e2a26d1b",
   "gallery/thumbs/Monitor/Power_Macintosh_8100_monitor.webp": "aea4c3ec036b",
   "SVG/Monitor/Macintosh_Performa_630_monitor.svg": "02ab34112711",
-  "PNG/Monitor/Macintosh_Performa_630_monitor.png": "a68c16b87de6",
   "gallery/thumbs/Monitor/Macintosh_Performa_630_monitor.webp": "f3b3cf3c844f",
   "SVG/Monitor/Macintosh_Performa_6200_monitor.svg": "d8734e0cd454",
-  "PNG/Monitor/Macintosh_Performa_6200_monitor.png": "9bb57747a3be",
   "gallery/thumbs/Monitor/Macintosh_Performa_6200_monitor.webp": "214a1840429b",
   "SVG/Monitor/Macintosh_Performa_6300_monitor.svg": "0d1194c1a16e",
-  "PNG/Monitor/Macintosh_Performa_6300_monitor.png": "e1f4502176c1",
   "gallery/thumbs/Monitor/Macintosh_Performa_6300_monitor.webp": "d8ad778bb5a0",
   "SVG/Monitor/Macintosh_Performa_6360_monitor.svg": "6a21a67e1576",
-  "PNG/Monitor/Macintosh_Performa_6360_monitor.png": "b45136adf625",
   "gallery/thumbs/Monitor/Macintosh_Performa_6360_monitor.webp": "dbf0cf796a53",
   "SVG/Monitor/Macintosh_Performa_6400_monitor.svg": "9c5ef6186c0b",
-  "PNG/Monitor/Macintosh_Performa_6400_monitor.png": "b2ac9b89fadc",
   "gallery/thumbs/Monitor/Macintosh_Performa_6400_monitor.webp": "baac358f096d",
   "SVG/Monitor/Power_Macintosh_7200_monitor.svg": "10999a359fa0",
-  "PNG/Monitor/Power_Macintosh_7200_monitor.png": "bcb031ff466e",
   "gallery/thumbs/Monitor/Power_Macintosh_7200_monitor.webp": "95ab578c8273",
   "SVG/Monitor/Power_Macintosh_4400_monitor.svg": "b5f1b038fc96",
-  "PNG/Monitor/Power_Macintosh_4400_monitor.png": "f2a0fed5f1c9",
   "gallery/thumbs/Monitor/Power_Macintosh_4400_monitor.webp": "60259cb8e641",
   "SVG/Monitor/Power_Macintosh_6500_monitor.svg": "cf610c5fcd6f",
-  "PNG/Monitor/Power_Macintosh_6500_monitor.png": "650c4dd8b186",
   "gallery/thumbs/Monitor/Power_Macintosh_6500_monitor.webp": "1a1a43aad00f",
   "SVG/Monitor/Power_Macintosh_7500_monitor.svg": "4571978227a0",
-  "PNG/Monitor/Power_Macintosh_7500_monitor.png": "8c319d84ab6a",
   "gallery/thumbs/Monitor/Power_Macintosh_7500_monitor.webp": "cdc23ce402ee",
   "SVG/Monitor/Power_Macintosh_7600_monitor.svg": "0759fc9e606d",
-  "PNG/Monitor/Power_Macintosh_7600_monitor.png": "f836b71c5aba",
   "gallery/thumbs/Monitor/Power_Macintosh_7600_monitor.webp": "7b56196435c3",
   "SVG/Monitor/Power_Macintosh_7300_monitor.svg": "8ca76dbd2df7",
-  "PNG/Monitor/Power_Macintosh_7300_monitor.png": "4ad8a5fe4da3",
   "gallery/thumbs/Monitor/Power_Macintosh_7300_monitor.webp": "4e0380a0eb56",
   "SVG/Monitor/Power_Macintosh_8500_monitor.svg": "f301c52e658b",
-  "PNG/Monitor/Power_Macintosh_8500_monitor.png": "84a085b9240a",
   "gallery/thumbs/Monitor/Power_Macintosh_8500_monitor.webp": "71b33bd4d508",
   "SVG/Monitor/Power_Macintosh_9500_monitor.svg": "9afe0c140459",
-  "PNG/Monitor/Power_Macintosh_9500_monitor.png": "e4a8a06bf70b",
   "gallery/thumbs/Monitor/Power_Macintosh_9500_monitor.webp": "dff2455c8478",
   "SVG/Monitor/Power_Macintosh_8600_monitor.svg": "a9104fb3d7c9",
-  "PNG/Monitor/Power_Macintosh_8600_monitor.png": "b3edc10bac9b",
   "gallery/thumbs/Monitor/Power_Macintosh_8600_monitor.webp": "ed5fc8a9f734",
   "SVG/Monitor/Power_Macintosh_9600_monitor.svg": "a726370f908e",
-  "PNG/Monitor/Power_Macintosh_9600_monitor.png": "a08408ffbb8e",
   "gallery/thumbs/Monitor/Power_Macintosh_9600_monitor.webp": "74df53ec9dd0",
   "SVG/Monitor/Power_Macintosh_G3_Desktop_monitor.svg": "acef8574ccc5",
-  "PNG/Monitor/Power_Macintosh_G3_Desktop_monitor.png": "13f061ee3138",
   "gallery/thumbs/Monitor/Power_Macintosh_G3_Desktop_monitor.webp": "3fe7848452c9",
   "SVG/Monitor/Power_Macintosh_G3_Minitower_monitor.svg": "88d20e1c6530",
-  "PNG/Monitor/Power_Macintosh_G3_Minitower_monitor.png": "8ee68bbfddae",
   "gallery/thumbs/Monitor/Power_Macintosh_G3_Minitower_monitor.webp": "0494b6e06c2a",
   "SVG/Monitor/Power_Macintosh_G3_Blue_and_White_monitor.svg": "88bbbbe461a8",
-  "PNG/Monitor/Power_Macintosh_G3_Blue_and_White_monitor.png": "1054cc5218c5",
   "gallery/thumbs/Monitor/Power_Macintosh_G3_Blue_and_White_monitor.webp": "f7c7d768f95c",
   "SVG/Monitor/Power_Macintosh_G4_Graphite_monitor.svg": "d5526184271b",
-  "PNG/Monitor/Power_Macintosh_G4_Graphite_monitor.png": "3f3becbdeb77",
   "gallery/thumbs/Monitor/Power_Macintosh_G4_Graphite_monitor.webp": "5007e1cb8d89",
   "SVG/Monitor/Power_Macintosh_G4_Cube_monitor.svg": "d8bdfe7f249a",
-  "PNG/Monitor/Power_Macintosh_G4_Cube_monitor.png": "9a1e755b41c5",
   "gallery/thumbs/Monitor/Power_Macintosh_G4_Cube_monitor.webp": "687d64929366",
   "SVG/Monitor/Power_Macintosh_G4_Quicksilver_monitor.svg": "9a9096de1d0d",
-  "PNG/Monitor/Power_Macintosh_G4_Quicksilver_monitor.png": "7b1f1ca989ff",
   "gallery/thumbs/Monitor/Power_Macintosh_G4_Quicksilver_monitor.webp": "4d6108050994",
   "SVG/Monitor/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor.svg": "59ec1297377f",
-  "PNG/Monitor/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor.png": "a3a70dd1fc9d",
   "gallery/thumbs/Monitor/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor.webp": "50dc5bc80a52",
   "SVG/Monitor/Power_Macintosh_G5_monitor.svg": "742487d66ce4",
-  "PNG/Monitor/Power_Macintosh_G5_monitor.png": "a55e8d553d83",
   "gallery/thumbs/Monitor/Power_Macintosh_G5_monitor.webp": "42514cfe913e",
   "SVG/Monitor/Amiga_1000_monitor.svg": "536cc5be0bfb",
-  "PNG/Monitor/Amiga_1000_monitor.png": "c07a3a00e5f6",
   "gallery/thumbs/Monitor/Amiga_1000_monitor.webp": "9535491eea35",
   "SVG/Monitor/Amiga_500_Prima_serie_monitor.svg": "1f5576b9c472",
-  "PNG/Monitor/Amiga_500_Prima_serie_monitor.png": "158fb56ae357",
   "gallery/thumbs/Monitor/Amiga_500_Prima_serie_monitor.webp": "6de5a024dbb2",
   "SVG/Monitor/Amiga_500_monitor.svg": "dbf15267fe6f",
-  "PNG/Monitor/Amiga_500_monitor.png": "99baf869fb9b",
   "gallery/thumbs/Monitor/Amiga_500_monitor.webp": "dc37afbc6b4c",
   "SVG/Monitor/Amiga_500_A500_monitor.svg": "d88d52547ae4",
-  "PNG/Monitor/Amiga_500_A500_monitor.png": "b30841017475",
   "gallery/thumbs/Monitor/Amiga_500_A500_monitor.webp": "3d05ae82b27b",
   "SVG/Monitor/Amiga_500_Plus_monitor.svg": "b92993b52616",
-  "PNG/Monitor/Amiga_500_Plus_monitor.png": "008ce7ca006a",
   "gallery/thumbs/Monitor/Amiga_500_Plus_monitor.webp": "1ad904b1c8b9",
   "SVG/Monitor/Amiga_2000_monitor.svg": "fd8e569411a6",
-  "PNG/Monitor/Amiga_2000_monitor.png": "e8338fc13dc7",
   "gallery/thumbs/Monitor/Amiga_2000_monitor.webp": "9e8d76c87df9",
   "SVG/Monitor/Amiga_2000_1500_monitor.svg": "1aaaf80b3b0f",
-  "PNG/Monitor/Amiga_2000_1500_monitor.png": "e17030d13c29",
   "gallery/thumbs/Monitor/Amiga_2000_1500_monitor.webp": "1a2fc1c7c032",
   "SVG/Monitor/Amiga_2000_2500_monitor.svg": "2be0d2253f39",
-  "PNG/Monitor/Amiga_2000_2500_monitor.png": "e98f3f27bbd5",
   "gallery/thumbs/Monitor/Amiga_2000_2500_monitor.webp": "32121e1b70e0",
   "SVG/Monitor/Amiga_600_monitor.svg": "42e2baf7158c",
-  "PNG/Monitor/Amiga_600_monitor.png": "072ced407939",
   "gallery/thumbs/Monitor/Amiga_600_monitor.webp": "9a5b8b667cc7",
   "SVG/Monitor/Amiga_600_HD_monitor.svg": "afd89258d520",
-  "PNG/Monitor/Amiga_600_HD_monitor.png": "c7bf8e95bc2c",
   "gallery/thumbs/Monitor/Amiga_600_HD_monitor.webp": "3179596da7d5",
   "SVG/Monitor/Amiga_1200_monitor.svg": "8f83f3bc0d04",
-  "PNG/Monitor/Amiga_1200_monitor.png": "7130796ceef9",
   "gallery/thumbs/Monitor/Amiga_1200_monitor.webp": "f9bcf8bc33e3",
   "SVG/Monitor/Amiga_1200_HD_monitor.svg": "1e40745bca57",
-  "PNG/Monitor/Amiga_1200_HD_monitor.png": "dee6aab74638",
   "gallery/thumbs/Monitor/Amiga_1200_HD_monitor.webp": "17c1bd45f83c",
   "SVG/Monitor/Amiga_3000_monitor.svg": "bcd9412698e6",
-  "PNG/Monitor/Amiga_3000_monitor.png": "3c41ebde0425",
   "gallery/thumbs/Monitor/Amiga_3000_monitor.webp": "54808b5eb778",
   "SVG/Monitor/Amiga_3000_T_monitor.svg": "f6d774ca7b95",
-  "PNG/Monitor/Amiga_3000_T_monitor.png": "7312fd47d587",
   "gallery/thumbs/Monitor/Amiga_3000_T_monitor.webp": "5083040d175a",
   "SVG/Monitor/Amiga_3000_UX_monitor.svg": "f6a52b57ff1a",
-  "PNG/Monitor/Amiga_3000_UX_monitor.png": "84de87f2a850",
   "gallery/thumbs/Monitor/Amiga_3000_UX_monitor.webp": "6bb7d2446db6",
   "SVG/Monitor/Amiga_4000_monitor.svg": "0b70463a31dd",
-  "PNG/Monitor/Amiga_4000_monitor.png": "2d6f75e0b224",
   "gallery/thumbs/Monitor/Amiga_4000_monitor.webp": "43abf5becb78",
   "SVG/Monitor/Amiga_4000_030_monitor.svg": "c44e8953abe4",
-  "PNG/Monitor/Amiga_4000_030_monitor.png": "bd3ac97e56db",
   "gallery/thumbs/Monitor/Amiga_4000_030_monitor.webp": "393bbf77485b",
   "SVG/Monitor/Amiga_4000_T_monitor.svg": "6dec302f066d",
-  "PNG/Monitor/Amiga_4000_T_monitor.png": "9335c2ca6b8a",
   "gallery/thumbs/Monitor/Amiga_4000_T_monitor.webp": "135574357da0",
   "SVG/Monitor/Commodore_CDTV_monitor.svg": "382e76758ae6",
-  "PNG/Monitor/Commodore_CDTV_monitor.png": "dc8f9e6b1ff8",
   "gallery/thumbs/Monitor/Commodore_CDTV_monitor.webp": "3628436b9fb7",
   "SVG/Monitor/Amiga_CD32_monitor.svg": "a66bb0cdb3a4",
-  "PNG/Monitor/Amiga_CD32_monitor.png": "8a0f79255697",
   "gallery/thumbs/Monitor/Amiga_CD32_monitor.webp": "86711ca6b4ea",
   "SVG/Monitor/Atari_ST_520ST_monitor.svg": "8ccc79c3dfa2",
-  "PNG/Monitor/Atari_ST_520ST_monitor.png": "1e04b696e320",
   "gallery/thumbs/Monitor/Atari_ST_520ST_monitor.webp": "e2b960181dc7",
   "SVG/Monitor/Atari_ST_260ST_monitor.svg": "bfa8fd4deb51",
-  "PNG/Monitor/Atari_ST_260ST_monitor.png": "87f83969a4f4",
   "gallery/thumbs/Monitor/Atari_ST_260ST_monitor.webp": "a1a5a175d030",
   "SVG/Monitor/Atari_ST_520STM_monitor.svg": "a13c9fb18be6",
-  "PNG/Monitor/Atari_ST_520STM_monitor.png": "69f11fff390e",
   "gallery/thumbs/Monitor/Atari_ST_520STM_monitor.webp": "4bdb266ea010",
   "SVG/Monitor/Atari_ST_520STF_monitor.svg": "ff7b89900141",
-  "PNG/Monitor/Atari_ST_520STF_monitor.png": "efe939d0bb5e",
   "gallery/thumbs/Monitor/Atari_ST_520STF_monitor.webp": "96c068b06f78",
   "SVG/Monitor/Atari_ST_520STFM_monitor.svg": "d6fa34f24093",
-  "PNG/Monitor/Atari_ST_520STFM_monitor.png": "5e51b53b216f",
   "gallery/thumbs/Monitor/Atari_ST_520STFM_monitor.webp": "d0104f96a528",
   "SVG/Monitor/Atari_ST_1040STFM_monitor.svg": "d7a7cdbba290",
-  "PNG/Monitor/Atari_ST_1040STFM_monitor.png": "8a77f897eb47",
   "gallery/thumbs/Monitor/Atari_ST_1040STFM_monitor.webp": "d536c9d37b25",
   "SVG/Monitor/Atari_ST_520STplus_monitor.svg": "39bcaf675fe5",
-  "PNG/Monitor/Atari_ST_520STplus_monitor.png": "75a9b7aa62f7",
   "gallery/thumbs/Monitor/Atari_ST_520STplus_monitor.webp": "c8d9b05bcb19",
   "SVG/Monitor/Atari_ST_1040STF_monitor.svg": "84f4eb357e44",
-  "PNG/Monitor/Atari_ST_1040STF_monitor.png": "0195cefc0291",
   "gallery/thumbs/Monitor/Atari_ST_1040STF_monitor.webp": "93febeb75ff0",
   "SVG/Monitor/Atari_Mega_ST_ST2_monitor.svg": "030c84653710",
-  "PNG/Monitor/Atari_Mega_ST_ST2_monitor.png": "13355669e13a",
   "gallery/thumbs/Monitor/Atari_Mega_ST_ST2_monitor.webp": "7ea07ef4d68e",
   "SVG/Monitor/Atari_Mega_ST_ST4_monitor.svg": "06ba59eb54d6",
-  "PNG/Monitor/Atari_Mega_ST_ST4_monitor.png": "67e5c6d1e438",
   "gallery/thumbs/Monitor/Atari_Mega_ST_ST4_monitor.webp": "4c4611201ff6",
   "SVG/Monitor/Atari_Mega_ST_1_monitor.svg": "fcd0226e09da",
-  "PNG/Monitor/Atari_Mega_ST_1_monitor.png": "a99fd89e3d45",
   "gallery/thumbs/Monitor/Atari_Mega_ST_1_monitor.webp": "ff5f5673dd73",
   "SVG/Monitor/Atari_Mega_ST_2_monitor.svg": "eb87fea8fdee",
-  "PNG/Monitor/Atari_Mega_ST_2_monitor.png": "040922c6b1d8",
   "gallery/thumbs/Monitor/Atari_Mega_ST_2_monitor.webp": "2ac71402bc0b",
   "SVG/Monitor/Atari_Mega_ST_4_monitor.svg": "37c68a691d3e",
-  "PNG/Monitor/Atari_Mega_ST_4_monitor.png": "99d4dfa9111c",
   "gallery/thumbs/Monitor/Atari_Mega_ST_4_monitor.webp": "4627e901bc87",
   "SVG/Monitor/Atari_ST_520STE_monitor.svg": "50d7ab794f9b",
-  "PNG/Monitor/Atari_ST_520STE_monitor.png": "9884fee1dc81",
   "gallery/thumbs/Monitor/Atari_ST_520STE_monitor.webp": "079456b22e32",
   "SVG/Monitor/Atari_ST_1040STE_monitor.svg": "fdfd33628d1c",
-  "PNG/Monitor/Atari_ST_1040STE_monitor.png": "1c8b8c9e11b4",
   "gallery/thumbs/Monitor/Atari_ST_1040STE_monitor.webp": "e33e78ee71f2",
   "SVG/Monitor/Atari_Mega_STE_monitor.svg": "671163dc5796",
-  "PNG/Monitor/Atari_Mega_STE_monitor.png": "ae471158e335",
   "gallery/thumbs/Monitor/Atari_Mega_STE_monitor.webp": "faf1264ee336",
   "SVG/Monitor/Atari_TT030_monitor.svg": "a5c03a2c0448",
-  "PNG/Monitor/Atari_TT030_monitor.png": "06f580be8c50",
   "gallery/thumbs/Monitor/Atari_TT030_monitor.webp": "2def578a2e1b",
   "SVG/Monitor/Atari_Falcon030_monitor.svg": "633b6e50006f",
-  "PNG/Monitor/Atari_Falcon030_monitor.png": "bfa41836ddb3",
   "gallery/thumbs/Monitor/Atari_Falcon030_monitor.webp": "cd1b7acc882b",
   "SVG/Monitor/Atari_ATW800_monitor.svg": "300b9fba6a55",
-  "PNG/Monitor/Atari_ATW800_monitor.png": "8782e74f839f",
   "gallery/thumbs/Monitor/Atari_ATW800_monitor.webp": "bb1682d565af",
   "SVG/Monitor/Commodore_64_monitor.svg": "5b419297e406",
-  "PNG/Monitor/Commodore_64_monitor.png": "197c74eaac39",
   "gallery/thumbs/Monitor/Commodore_64_monitor.webp": "232eecaa42b9",
   "SVG/Monitor/Commodore_64_Silver_Label_monitor.svg": "11b134b21795",
-  "PNG/Monitor/Commodore_64_Silver_Label_monitor.png": "13677fd58dbf",
   "gallery/thumbs/Monitor/Commodore_64_Silver_Label_monitor.webp": "5da99cc1918f",
   "SVG/Monitor/Commodore_64_Aldi_monitor.svg": "fe553cc3635a",
-  "PNG/Monitor/Commodore_64_Aldi_monitor.png": "85a86fc4eabb",
   "gallery/thumbs/Monitor/Commodore_64_Aldi_monitor.webp": "a0ca2f157a03",
   "SVG/Monitor/Atari_800_monitor.svg": "f76755725610",
-  "PNG/Monitor/Atari_800_monitor.png": "289db3098214",
   "gallery/thumbs/Monitor/Atari_800_monitor.webp": "0765d9cd1070",
   "SVG/Monitor/Atari_800XL_monitor.svg": "cf6c6cabbd4c",
-  "PNG/Monitor/Atari_800XL_monitor.png": "ac8a37e6461a",
   "gallery/thumbs/Monitor/Atari_800XL_monitor.webp": "364f4e6dc75d",
   "SVG/Monitor/Atari_1200XL_monitor.svg": "64c800c660de",
-  "PNG/Monitor/Atari_1200XL_monitor.png": "cb7bfa212160",
   "gallery/thumbs/Monitor/Atari_1200XL_monitor.webp": "5ca30e0f45d1",
   "SVG/Monitor/Commodore_VIC-20_Computer_monitor.svg": "bf1008b180d8",
-  "PNG/Monitor/Commodore_VIC-20_Computer_monitor.png": "226c859a4a6d",
   "gallery/thumbs/Monitor/Commodore_VIC-20_Computer_monitor.webp": "33f393a05551",
   "SVG/Monitor/Commodore_VIC-20_Eurostile_monitor.svg": "0ab8efda90d8",
-  "PNG/Monitor/Commodore_VIC-20_Eurostile_monitor.png": "78b04097f4a8",
   "gallery/thumbs/Monitor/Commodore_VIC-20_Eurostile_monitor.webp": "981fab139694",
   "SVG/Monitor/Commodore_VIC-20_Strisce_monitor.svg": "fc9d1a314eb9",
-  "PNG/Monitor/Commodore_VIC-20_Strisce_monitor.png": "3a7ff31f020a",
   "gallery/thumbs/Monitor/Commodore_VIC-20_Strisce_monitor.webp": "3a95459034d9",
   "SVG/Monitor/Commodore_VIC-20_VC_Color_monitor.svg": "42c2b3839f1c",
-  "PNG/Monitor/Commodore_VIC-20_VC_Color_monitor.png": "245233652223",
   "gallery/thumbs/Monitor/Commodore_VIC-20_VC_Color_monitor.webp": "7eda417404d1",
   "SVG/Monitor/Commodore_VIC-20_VC_Strisce_monitor.svg": "c60e1d4e3137",
-  "PNG/Monitor/Commodore_VIC-20_VC_Strisce_monitor.png": "4654d2e9965d",
   "gallery/thumbs/Monitor/Commodore_VIC-20_VC_Strisce_monitor.webp": "949885df4dcc",
   "SVG/Monitor/Commodore_VIC-20_VIC_Color_monitor.svg": "005c4afacb6b",
-  "PNG/Monitor/Commodore_VIC-20_VIC_Color_monitor.png": "a48b85a36637",
   "gallery/thumbs/Monitor/Commodore_VIC-20_VIC_Color_monitor.webp": "d4571938fb24",
   "SVG/Monitor/Commodore_16_monitor.svg": "f8595eeeb7ba",
-  "PNG/Monitor/Commodore_16_monitor.png": "1dbd9c6fc04f",
   "gallery/thumbs/Monitor/Commodore_16_monitor.webp": "3a3f1a685529",
   "SVG/Monitor/Commodore_116_monitor.svg": "39f115adb750",
-  "PNG/Monitor/Commodore_116_monitor.png": "a03996a3e308",
   "gallery/thumbs/Monitor/Commodore_116_monitor.webp": "8cd009c08fbd",
   "SVG/Monitor/Commodore_Plus_4_monitor.svg": "96c9f4792686",
-  "PNG/Monitor/Commodore_Plus_4_monitor.png": "f33736dc6fee",
   "gallery/thumbs/Monitor/Commodore_Plus_4_monitor.webp": "a4b7b831ec2f",
   "SVG/Monitor/Commodore_64_C_monitor.svg": "c1a7459f682a",
-  "PNG/Monitor/Commodore_64_C_monitor.png": "7820d45d9874",
   "gallery/thumbs/Monitor/Commodore_64_C_monitor.webp": "499c1dcebecb",
   "SVG/Monitor/Commodore_64_C_seconda_serie_monitor.svg": "18b764f56b6f",
-  "PNG/Monitor/Commodore_64_C_seconda_serie_monitor.png": "8654ac4df1d2",
   "gallery/thumbs/Monitor/Commodore_64_C_seconda_serie_monitor.webp": "a37397b6c949",
   "SVG/Monitor/Commodore_64_G_monitor.svg": "bd2ba6161330",
-  "PNG/Monitor/Commodore_64_G_monitor.png": "104e2edaa0ad",
   "gallery/thumbs/Monitor/Commodore_64_G_monitor.webp": "e4dd96902f21",
   "SVG/Monitor/Commodore_128_monitor.svg": "408baf9820e6",
-  "PNG/Monitor/Commodore_128_monitor.png": "02e3e3f725af",
   "gallery/thumbs/Monitor/Commodore_128_monitor.webp": "a920d1ad1f89",
   "SVG/Monitor/Commodore_128_D_monitor.svg": "677294bc471b",
-  "PNG/Monitor/Commodore_128_D_monitor.png": "ea7b6a9f8e6b",
   "gallery/thumbs/Monitor/Commodore_128_D_monitor.webp": "17426ab2182f",
   "SVG/Monitor/Commodore_128_DCR_monitor.svg": "8393f2157f3f",
-  "PNG/Monitor/Commodore_128_DCR_monitor.png": "568ddc4d5542",
   "gallery/thumbs/Monitor/Commodore_128_DCR_monitor.webp": "c5bd3040c0af",
   "SVG/Monitor/Apple_IIe_monitor.svg": "532373517bfa",
-  "PNG/Monitor/Apple_IIe_monitor.png": "86603e93eaea",
   "gallery/thumbs/Monitor/Apple_IIe_monitor.webp": "54a2bbc247e0",
   "SVG/Monitor/Apple_IIc_monitor.svg": "d21daa1f3b2c",
-  "PNG/Monitor/Apple_IIc_monitor.png": "5767f2f207c9",
   "gallery/thumbs/Monitor/Apple_IIc_monitor.webp": "976929a17957",
   "SVG/Monitor/Apple_IIc_Plus_monitor.svg": "08a1a2827c55",
-  "PNG/Monitor/Apple_IIc_Plus_monitor.png": "88752bd7b879",
   "gallery/thumbs/Monitor/Apple_IIc_Plus_monitor.webp": "61b803e9a21a",
   "SVG/Monitor/Amstrad_CPC_464_monitor.svg": "9b0a586e1035",
-  "PNG/Monitor/Amstrad_CPC_464_monitor.png": "d7896d3bed8e",
   "gallery/thumbs/Monitor/Amstrad_CPC_464_monitor.webp": "52b23ecb9a55",
   "SVG/Monitor/BBC_Micro_monitor.svg": "fe32024968bf",
-  "PNG/Monitor/BBC_Micro_monitor.png": "6c28624454a2",
   "gallery/thumbs/Monitor/BBC_Micro_monitor.webp": "cb8c017cd542",
   "SVG/Monitor/Acorn_Electron_monitor.svg": "fda6e9217e35",
-  "PNG/Monitor/Acorn_Electron_monitor.png": "643fb3eed312",
   "gallery/thumbs/Monitor/Acorn_Electron_monitor.webp": "d4a5e34dc7d0",
   "SVG/Monitor/Philips_VG-8020_monitor.svg": "a24b666e0d64",
-  "PNG/Monitor/Philips_VG-8020_monitor.png": "b9fcdaba1315",
   "gallery/thumbs/Monitor/Philips_VG-8020_monitor.webp": "e9580ae272ed",
   "SVG/Monitor/ZX_Spectrum_Plus2_AB_monitor.svg": "1c1b50ad42f7",
-  "PNG/Monitor/ZX_Spectrum_Plus2_AB_monitor.png": "161bdee4af82",
   "gallery/thumbs/Monitor/ZX_Spectrum_Plus2_AB_monitor.webp": "725077b2e934",
   "SVG/Monitor/ZX_Spectrum_Plus3_monitor.svg": "4fe9b2d5bbc6",
-  "PNG/Monitor/ZX_Spectrum_Plus3_monitor.png": "fe577331b80d",
   "gallery/thumbs/Monitor/ZX_Spectrum_Plus3_monitor.webp": "e35123b52ea5",
   "SVG/Monitor/Atari_65XE_monitor.svg": "9af633274570",
-  "PNG/Monitor/Atari_65XE_monitor.png": "26c75288dcc6",
   "gallery/thumbs/Monitor/Atari_65XE_monitor.webp": "c7320c6525dd",
   "SVG/Monitor/Atari_130XE_monitor.svg": "76441c9c571c",
-  "PNG/Monitor/Atari_130XE_monitor.png": "5b6bd25c989a",
   "gallery/thumbs/Monitor/Atari_130XE_monitor.webp": "fcb0f2a2c9a4",
   "SVG/Monitor/Atari_800XE_monitor.svg": "4db0150e7663",
-  "PNG/Monitor/Atari_800XE_monitor.png": "2be1df768318",
   "gallery/thumbs/Monitor/Atari_800XE_monitor.webp": "ead45526c890",
   "SVG/Monitor/Sinclair_QL_monitor.svg": "6b4d35c55305",
-  "PNG/Monitor/Sinclair_QL_monitor.png": "121d19f2419f",
   "gallery/thumbs/Monitor/Sinclair_QL_monitor.webp": "57e874a036a1",
   "SVG/Monitor/Oric-1_monitor.svg": "88eace695b51",
-  "PNG/Monitor/Oric-1_monitor.png": "6e3e0b365978",
   "gallery/thumbs/Monitor/Oric-1_monitor.webp": "f76e412cf2bc",
   "SVG/Monitor/Oric_Atmos_monitor.svg": "4f19006f4587",
-  "PNG/Monitor/Oric_Atmos_monitor.png": "e102d5a8c733",
   "gallery/thumbs/Monitor/Oric_Atmos_monitor.webp": "a2c97b2d13d2",
   "SVG/Monitor/Dragon_32_monitor.svg": "4c0d1b31c78f",
-  "PNG/Monitor/Dragon_32_monitor.png": "baa49df7c411",
   "gallery/thumbs/Monitor/Dragon_32_monitor.webp": "c01727bd0e15",
   "SVG/Monitor/ZX_Spectrum_48K_monitor.svg": "9d5325deaae8",
-  "PNG/Monitor/ZX_Spectrum_48K_monitor.png": "672b981e029a",
   "gallery/thumbs/Monitor/ZX_Spectrum_48K_monitor.webp": "6ce6ba1ed7da",
   "SVG/Monitor/ZX_Spectrum_Issue_1_monitor.svg": "e1ab761bcf16",
-  "PNG/Monitor/ZX_Spectrum_Issue_1_monitor.png": "41ee8a3effa2",
   "gallery/thumbs/Monitor/ZX_Spectrum_Issue_1_monitor.webp": "f2806d02f505",
   "SVG/Monitor/ZX_Spectrum_Plus_monitor.svg": "bfc3284cceb6",
-  "PNG/Monitor/ZX_Spectrum_Plus_monitor.png": "b9710956fadd",
   "gallery/thumbs/Monitor/ZX_Spectrum_Plus_monitor.webp": "4d22bea21a41",
   "SVG/Monitor/ZX_Spectrum_Portogallo_monitor.svg": "dd23180fdd22",
-  "PNG/Monitor/ZX_Spectrum_Portogallo_monitor.png": "36ee0ff9d1f3",
   "gallery/thumbs/Monitor/ZX_Spectrum_Portogallo_monitor.webp": "5b4b56a5f6d8",
   "SVG/Monitor/DK_Tronics_monitor.svg": "9bb8266a2ee3",
-  "PNG/Monitor/DK_Tronics_monitor.png": "5a87e685b4bb",
   "gallery/thumbs/Monitor/DK_Tronics_monitor.webp": "b0825ef31d2d",
   "SVG/Monitor/Timex_Computer_2048_monitor.svg": "b73f783f96e3",
-  "PNG/Monitor/Timex_Computer_2048_monitor.png": "e1bd15cd7ed9",
   "gallery/thumbs/Monitor/Timex_Computer_2048_monitor.webp": "28b7fcdd88c5",
   "SVG/Monitor/ZX_Spectrum_128K_monitor.svg": "3ebb9212ea35",
-  "PNG/Monitor/ZX_Spectrum_128K_monitor.png": "59e2d9716067",
   "gallery/thumbs/Monitor/ZX_Spectrum_128K_monitor.webp": "9e83671c7b05",
   "SVG/Monitor/ZX_Spectrum_128K_Colori_48K_monitor.svg": "80b6abded577",
-  "PNG/Monitor/ZX_Spectrum_128K_Colori_48K_monitor.png": "b1fdb0cebcf2",
   "gallery/thumbs/Monitor/ZX_Spectrum_128K_Colori_48K_monitor.webp": "7c54bf5fb172",
   "SVG/Monitor/ZX_Spectrum_Plus2_monitor.svg": "89ab82dbc8cf",
-  "PNG/Monitor/ZX_Spectrum_Plus2_monitor.png": "0dae82daa149",
   "gallery/thumbs/Monitor/ZX_Spectrum_Plus2_monitor.webp": "f87ed3be1cef",
   "SVG/Monitor/Timex_Computer_2068_Black_monitor.svg": "2076c2bcc766",
-  "PNG/Monitor/Timex_Computer_2068_Black_monitor.png": "ed9bc9cd8725",
   "gallery/thumbs/Monitor/Timex_Computer_2068_Black_monitor.webp": "f94e989e0a58",
   "SVG/Monitor/Timex_Computer_2068_Silver_monitor.svg": "4e4c7caef9f7",
-  "PNG/Monitor/Timex_Computer_2068_Silver_monitor.png": "efa7f9e5d269",
   "gallery/thumbs/Monitor/Timex_Computer_2068_Silver_monitor.webp": "99eca330080b",
   "SVG/Monitor/TRS-80_Model_I_monitor.svg": "7912bc447c6a",
-  "PNG/Monitor/TRS-80_Model_I_monitor.png": "ec4f4e219c86",
   "gallery/thumbs/Monitor/TRS-80_Model_I_monitor.webp": "ef77b605b0e9",
   "SVG/Monitor/TRS-80_Model_I_Keypad_monitor.svg": "71c0175ec068",
-  "PNG/Monitor/TRS-80_Model_I_Keypad_monitor.png": "5615c293dce6",
   "gallery/thumbs/Monitor/TRS-80_Model_I_Keypad_monitor.webp": "be4fe640372d",
   "SVG/Monitor/TI-99_4A_monitor.svg": "d867a4c979ae",
-  "PNG/Monitor/TI-99_4A_monitor.png": "15623c1528b6",
   "gallery/thumbs/Monitor/TI-99_4A_monitor.webp": "4931269c0c00",
   "SVG/Monitor/Commodore_VIC-20_1001_monitor.svg": "a3b129d412af",
-  "PNG/Monitor/Commodore_VIC-20_1001_monitor.png": "3882629f2892",
   "gallery/thumbs/Monitor/Commodore_VIC-20_1001_monitor.webp": "7aba6fa0a9da",
   "SVG/Monitor/Commodore_VIC-20_PET_monitor.svg": "201f7a3f1577",
-  "PNG/Monitor/Commodore_VIC-20_PET_monitor.png": "f3e541a4d08d",
   "gallery/thumbs/Monitor/Commodore_VIC-20_PET_monitor.webp": "dde8d270d034",
   "SVG/Monitor/Commodore_MAX_Machine_monitor.svg": "d5f5fb890275",
-  "PNG/Monitor/Commodore_MAX_Machine_monitor.png": "0753e0f7c86d",
   "gallery/thumbs/Monitor/Commodore_MAX_Machine_monitor.webp": "c5e032e78367",
   "SVG/Monitor/Atari_400_monitor.svg": "7ee8dfb7d666",
-  "PNG/Monitor/Atari_400_monitor.png": "dc6266d6ab6d",
   "gallery/thumbs/Monitor/Atari_400_monitor.webp": "76075a23e3ef",
   "SVG/Monitor/Atari_600XL_monitor.svg": "69728a4875a6",
-  "PNG/Monitor/Atari_600XL_monitor.png": "7c7145809e2e",
   "gallery/thumbs/Monitor/Atari_600XL_monitor.webp": "229496893184",
   "SVG/Monitor/Atari_XEGS_monitor.svg": "0c4e6575744f",
-  "PNG/Monitor/Atari_XEGS_monitor.png": "65176361a437",
   "gallery/thumbs/Monitor/Atari_XEGS_monitor.webp": "548221b3a391",
   "SVG/Monitor/TRS-80_Color_Computer_1_monitor.svg": "bcc8215b3965",
-  "PNG/Monitor/TRS-80_Color_Computer_1_monitor.png": "84cdcaeb7b3c",
   "gallery/thumbs/Monitor/TRS-80_Color_Computer_1_monitor.webp": "192ad5ad816c",
   "SVG/Monitor/TRS-80_Color_Computer_1_Logo_SX_monitor.svg": "fec0bc182744",
-  "PNG/Monitor/TRS-80_Color_Computer_1_Logo_SX_monitor.png": "71509a623844",
   "gallery/thumbs/Monitor/TRS-80_Color_Computer_1_Logo_SX_monitor.webp": "21fdc415188d",
   "SVG/Monitor/TRS-80_Color_Computer_2_monitor.svg": "96bde27e12c2",
-  "PNG/Monitor/TRS-80_Color_Computer_2_monitor.png": "0e173b647a57",
   "gallery/thumbs/Monitor/TRS-80_Color_Computer_2_monitor.webp": "cfc781dd0aa5",
   "SVG/Monitor/TRS-80_Color_Computer_2_64K_monitor.svg": "496a6588f3bd",
-  "PNG/Monitor/TRS-80_Color_Computer_2_64K_monitor.png": "7b675230c898",
   "gallery/thumbs/Monitor/TRS-80_Color_Computer_2_64K_monitor.webp": "b0288dedbb29",
   "SVG/Monitor/Timex_Sinclair_2068_monitor.svg": "ac0b586dc35b",
-  "PNG/Monitor/Timex_Sinclair_2068_monitor.png": "75bc189d8b65",
   "gallery/thumbs/Monitor/Timex_Sinclair_2068_monitor.webp": "22d2f72a7b09",
   "SVG/Monitor/ZX80_monitor.svg": "7d1727a5996a",
-  "PNG/Monitor/ZX80_monitor.png": "24a0d03841d9",
   "gallery/thumbs/Monitor/ZX80_monitor.webp": "33c4ccad37e4",
   "SVG/Monitor/ZX81_monitor.svg": "7c6a1bdc658d",
-  "PNG/Monitor/ZX81_monitor.png": "23c05d5f274b",
   "gallery/thumbs/Monitor/ZX81_monitor.webp": "0aae04f16174",
   "SVG/Monitor/Timex_Sinclair_1000_monitor.svg": "2846f7950adb",
-  "PNG/Monitor/Timex_Sinclair_1000_monitor.png": "66ba38b9c6bf",
   "gallery/thumbs/Monitor/Timex_Sinclair_1000_monitor.webp": "59eac5d1ddd2",
   "SVG/Monitor/Timex_Sinclair_1500_monitor.svg": "7e025e6c06f8",
-  "PNG/Monitor/Timex_Sinclair_1500_monitor.png": "7790760a1c12",
   "gallery/thumbs/Monitor/Timex_Sinclair_1500_monitor.webp": "539ef96029b8",
   "SVG/Accesi/Power_Macintosh_G5_acceso.svg": "566fe3405731",
-  "PNG/Accesi/Power_Macintosh_G5_acceso.png": "99711e307b1e",
   "gallery/thumbs/Accesi/Power_Macintosh_G5_acceso.webp": "a9655faaadfd",
   "SVG/Accesi/Power_Macintosh_G5_monitor_acceso.svg": "f8676ebb60e8",
-  "PNG/Accesi/Power_Macintosh_G5_monitor_acceso.png": "b700666f7ffd",
   "gallery/thumbs/Accesi/Power_Macintosh_G5_monitor_acceso.webp": "3a10bba8c24e",
   "SVG/Accesi/Power_Macintosh_G5_comandi_acceso.svg": "1ae61783fc70",
   "SVG/Accesi/Power_Macintosh_G5_unita_acceso.svg": "77892863a010",
   "SVG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_acceso.svg": "61fc2cdd5883",
-  "PNG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_acceso.png": "16127867e17f",
   "gallery/thumbs/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_acceso.webp": "2cdaaf9e1ba5",
   "SVG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor_acceso.svg": "e5b904cb6952",
-  "PNG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor_acceso.png": "bf7b66551291",
   "gallery/thumbs/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_monitor_acceso.webp": "aad2badaba5c",
   "SVG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_comandi_acceso.svg": "c396a1ea2b2c",
   "SVG/Accesi/Power_Macintosh_G4_Mirrored_Drive_Doors_unita_acceso.svg": "9ccc730f1090",
   "SVG/Accesi/Power_Macintosh_G4_Quicksilver_acceso.svg": "8f582a884154",
-  "PNG/Accesi/Power_Macintosh_G4_Quicksilver_acceso.png": "42fe8337918e",
   "gallery/thumbs/Accesi/Power_Macintosh_G4_Quicksilver_acceso.webp": "5b8b24c68a37",
   "SVG/Accesi/Power_Macintosh_G4_Quicksilver_monitor_acceso.svg": "f8c469d755c2",
-  "PNG/Accesi/Power_Macintosh_G4_Quicksilver_monitor_acceso.png": "3c4e6b2a018d",
   "gallery/thumbs/Accesi/Power_Macintosh_G4_Quicksilver_monitor_acceso.webp": "9d6c975b2811",
   "SVG/Accesi/Power_Macintosh_G4_Quicksilver_comandi_acceso.svg": "83cfda222423",
   "SVG/Accesi/Power_Macintosh_G4_Quicksilver_unita_acceso.svg": "9805934512a4",
   "SVG/Accesi/Power_Macintosh_G4_Cube_acceso.svg": "5dbd6e8a66c2",
-  "PNG/Accesi/Power_Macintosh_G4_Cube_acceso.png": "9d1a02b3543f",
   "gallery/thumbs/Accesi/Power_Macintosh_G4_Cube_acceso.webp": "fb5549538f86",
   "SVG/Accesi/Power_Macintosh_G4_Cube_monitor_acceso.svg": "84a25debe1da",
-  "PNG/Accesi/Power_Macintosh_G4_Cube_monitor_acceso.png": "590de34e05a6",
   "gallery/thumbs/Accesi/Power_Macintosh_G4_Cube_monitor_acceso.webp": "d190f2fd4968",
   "SVG/Accesi/Power_Macintosh_G4_Cube_comandi_acceso.svg": "aa8c914c3801",
   "SVG/Accesi/Power_Macintosh_G4_Cube_unita_acceso.svg": "499f9f2788e1",
   "SVG/Accesi/Power_Macintosh_G4_Graphite_acceso.svg": "5707209225ff",
-  "PNG/Accesi/Power_Macintosh_G4_Graphite_acceso.png": "d3b3eccea1ee",
   "gallery/thumbs/Accesi/Power_Macintosh_G4_Graphite_acceso.webp": "5b3b222ee5ba",
   "SVG/Accesi/Power_Macintosh_G4_Graphite_monitor_acceso.svg": "aab4c3bf1e9e",
-  "PNG/Accesi/Power_Macintosh_G4_Graphite_monitor_acceso.png": "4109e07149c1",
   "gallery/thumbs/Accesi/Power_Macintosh_G4_Graphite_monitor_acceso.webp": "cf045ce3baf8",
   "SVG/Accesi/Power_Macintosh_G4_Graphite_comandi_acceso.svg": "92cbca206e0b",
   "SVG/Accesi/Power_Macintosh_G4_Graphite_unita_acceso.svg": "48cb1ae542c5",
   "SVG/Accesi/Power_Macintosh_G3_Blue_and_White_acceso.svg": "6144bab01517",
-  "PNG/Accesi/Power_Macintosh_G3_Blue_and_White_acceso.png": "8cf6f643e95c",
   "gallery/thumbs/Accesi/Power_Macintosh_G3_Blue_and_White_acceso.webp": "130f638440e1",
   "SVG/Accesi/Power_Macintosh_G3_Blue_and_White_monitor_acceso.svg": "872f84f8332c",
-  "PNG/Accesi/Power_Macintosh_G3_Blue_and_White_monitor_acceso.png": "d833a5762c6f",
   "gallery/thumbs/Accesi/Power_Macintosh_G3_Blue_and_White_monitor_acceso.webp": "bb4cbaf2f6e2",
   "SVG/Accesi/Power_Macintosh_G3_Blue_and_White_comandi_acceso.svg": "21d4b1a5e474",
   "SVG/Accesi/Power_Macintosh_G3_Blue_and_White_unita_acceso.svg": "4047571b3de4",
   "SVG/Accesi/Power_Macintosh_G3_Minitower_acceso.svg": "3cdb02cb730a",
-  "PNG/Accesi/Power_Macintosh_G3_Minitower_acceso.png": "440f80e3c722",
   "gallery/thumbs/Accesi/Power_Macintosh_G3_Minitower_acceso.webp": "65e0260da8e2",
   "SVG/Accesi/Power_Macintosh_G3_Minitower_monitor_acceso.svg": "885a69e26d34",
-  "PNG/Accesi/Power_Macintosh_G3_Minitower_monitor_acceso.png": "1c561799c8f4",
   "gallery/thumbs/Accesi/Power_Macintosh_G3_Minitower_monitor_acceso.webp": "c4214ff72416",
   "SVG/Accesi/Power_Macintosh_G3_Minitower_comandi_acceso.svg": "1c31ae687bee",
   "SVG/Accesi/Power_Macintosh_G3_Minitower_unita_acceso.svg": "9c4193afb88d",
   "SVG/Accesi/Power_Macintosh_G3_Desktop_acceso.svg": "f5920c9e0f02",
-  "PNG/Accesi/Power_Macintosh_G3_Desktop_acceso.png": "e8b2ec0494fd",
   "gallery/thumbs/Accesi/Power_Macintosh_G3_Desktop_acceso.webp": "59957d0a85f2",
   "SVG/Accesi/Power_Macintosh_G3_Desktop_monitor_acceso.svg": "ba2d03e4193f",
-  "PNG/Accesi/Power_Macintosh_G3_Desktop_monitor_acceso.png": "8bcb9be5e1ef",
   "gallery/thumbs/Accesi/Power_Macintosh_G3_Desktop_monitor_acceso.webp": "2606a206fa1e",
   "SVG/Accesi/Power_Macintosh_G3_Desktop_comandi_acceso.svg": "037672a05dd6",
   "SVG/Accesi/Power_Macintosh_G3_Desktop_frontale_acceso.svg": "bbe4a5bc4c1e",
   "SVG/Accesi/Power_Macintosh_6500_acceso.svg": "8e5b24296e24",
-  "PNG/Accesi/Power_Macintosh_6500_acceso.png": "fab1783b7c6a",
   "gallery/thumbs/Accesi/Power_Macintosh_6500_acceso.webp": "95674550c9f0",
   "SVG/Accesi/Power_Macintosh_6500_monitor_acceso.svg": "64ac949de57c",
-  "PNG/Accesi/Power_Macintosh_6500_monitor_acceso.png": "f9a396292db9",
   "gallery/thumbs/Accesi/Power_Macintosh_6500_monitor_acceso.webp": "7c52ea7c367c",
   "SVG/Accesi/Power_Macintosh_6500_comandi_acceso.svg": "c4a9c6ce5bd9",
   "SVG/Accesi/Power_Macintosh_6500_unita_acceso.svg": "0490f85cd714",
   "SVG/Accesi/Power_Macintosh_4400_acceso.svg": "bd5016098026",
-  "PNG/Accesi/Power_Macintosh_4400_acceso.png": "750a3b07d682",
   "gallery/thumbs/Accesi/Power_Macintosh_4400_acceso.webp": "723d7f050e4d",
   "SVG/Accesi/Power_Macintosh_4400_monitor_acceso.svg": "7f6370d3e95e",
-  "PNG/Accesi/Power_Macintosh_4400_monitor_acceso.png": "e7a9d257a123",
   "gallery/thumbs/Accesi/Power_Macintosh_4400_monitor_acceso.webp": "3b59b7dd7c25",
   "SVG/Accesi/Power_Macintosh_4400_comandi_acceso.svg": "3b4728db4db8",
   "SVG/Accesi/Power_Macintosh_4400_frontale_acceso.svg": "a5d0800dbc1b",
   "SVG/Accesi/Power_Macintosh_9600_acceso.svg": "657a00ce27dd",
-  "PNG/Accesi/Power_Macintosh_9600_acceso.png": "e4b516cbdbc8",
   "gallery/thumbs/Accesi/Power_Macintosh_9600_acceso.webp": "b4d7bae21a1c",
   "SVG/Accesi/Power_Macintosh_9600_monitor_acceso.svg": "4fe7df2d8193",
-  "PNG/Accesi/Power_Macintosh_9600_monitor_acceso.png": "4c977d99fd18",
   "gallery/thumbs/Accesi/Power_Macintosh_9600_monitor_acceso.webp": "0d473042b41a",
   "SVG/Accesi/Power_Macintosh_9600_comandi_acceso.svg": "e94644d089e6",
   "SVG/Accesi/Power_Macintosh_9600_unita_acceso.svg": "d208d66d3fab",
   "SVG/Accesi/Power_Macintosh_8600_acceso.svg": "a2b4bff59a62",
-  "PNG/Accesi/Power_Macintosh_8600_acceso.png": "5ad0e0d7edd4",
   "gallery/thumbs/Accesi/Power_Macintosh_8600_acceso.webp": "929ff0754e5c",
   "SVG/Accesi/Power_Macintosh_8600_monitor_acceso.svg": "e5874356790b",
-  "PNG/Accesi/Power_Macintosh_8600_monitor_acceso.png": "623745293422",
   "gallery/thumbs/Accesi/Power_Macintosh_8600_monitor_acceso.webp": "405ab9293c8e",
   "SVG/Accesi/Power_Macintosh_8600_comandi_acceso.svg": "4c932695dfa3",
   "SVG/Accesi/Power_Macintosh_8600_unita_acceso.svg": "6d5b2f1268c4",
   "SVG/Accesi/Power_Macintosh_9500_acceso.svg": "7af3bd9de1e4",
-  "PNG/Accesi/Power_Macintosh_9500_acceso.png": "77ad11d6781a",
   "gallery/thumbs/Accesi/Power_Macintosh_9500_acceso.webp": "997ac738188a",
   "SVG/Accesi/Power_Macintosh_9500_monitor_acceso.svg": "663c8634a5ba",
-  "PNG/Accesi/Power_Macintosh_9500_monitor_acceso.png": "5da563e08d85",
   "gallery/thumbs/Accesi/Power_Macintosh_9500_monitor_acceso.webp": "da20848199a4",
   "SVG/Accesi/Power_Macintosh_9500_comandi_acceso.svg": "11851a5d0491",
   "SVG/Accesi/Power_Macintosh_9500_unita_acceso.svg": "64e72ec7829b",
   "SVG/Accesi/Power_Macintosh_8500_acceso.svg": "d2ccf2242c41",
-  "PNG/Accesi/Power_Macintosh_8500_acceso.png": "e97d8c0ffdab",
   "gallery/thumbs/Accesi/Power_Macintosh_8500_acceso.webp": "d581da0e0bcc",
   "SVG/Accesi/Power_Macintosh_8500_monitor_acceso.svg": "cfd29949a756",
-  "PNG/Accesi/Power_Macintosh_8500_monitor_acceso.png": "13e8893844e7",
   "gallery/thumbs/Accesi/Power_Macintosh_8500_monitor_acceso.webp": "96a56ad60e6c",
   "SVG/Accesi/Power_Macintosh_8500_comandi_acceso.svg": "79536ceba4ff",
   "SVG/Accesi/Power_Macintosh_8500_unita_acceso.svg": "ad9d729652da",
   "SVG/Accesi/Power_Macintosh_7300_acceso.svg": "2d06bb0bbf81",
-  "PNG/Accesi/Power_Macintosh_7300_acceso.png": "0618cf48567d",
   "gallery/thumbs/Accesi/Power_Macintosh_7300_acceso.webp": "2fb22d83d134",
   "SVG/Accesi/Power_Macintosh_7300_monitor_acceso.svg": "a1ab46322129",
-  "PNG/Accesi/Power_Macintosh_7300_monitor_acceso.png": "d69ead8fbc86",
   "gallery/thumbs/Accesi/Power_Macintosh_7300_monitor_acceso.webp": "9b37cc681960",
   "SVG/Accesi/Power_Macintosh_7300_comandi_acceso.svg": "4a0f5bd3db1f",
   "SVG/Accesi/Power_Macintosh_7300_frontale_acceso.svg": "3f246bdd40a9",
   "SVG/Accesi/Power_Macintosh_7600_acceso.svg": "9d06485435de",
-  "PNG/Accesi/Power_Macintosh_7600_acceso.png": "de2cd58d844b",
   "gallery/thumbs/Accesi/Power_Macintosh_7600_acceso.webp": "cc6af7d7f5a2",
   "SVG/Accesi/Power_Macintosh_7600_monitor_acceso.svg": "e70376a553fe",
-  "PNG/Accesi/Power_Macintosh_7600_monitor_acceso.png": "68988bc0daab",
   "gallery/thumbs/Accesi/Power_Macintosh_7600_monitor_acceso.webp": "4471f5806444",
   "SVG/Accesi/Power_Macintosh_7600_comandi_acceso.svg": "62638da60cb2",
   "SVG/Accesi/Power_Macintosh_7600_frontale_acceso.svg": "89b73242e833",
   "SVG/Accesi/Power_Macintosh_7500_acceso.svg": "4c8dccfbc4eb",
-  "PNG/Accesi/Power_Macintosh_7500_acceso.png": "bb92ed69f13b",
   "gallery/thumbs/Accesi/Power_Macintosh_7500_acceso.webp": "5fe7fa427209",
   "SVG/Accesi/Power_Macintosh_7500_monitor_acceso.svg": "be50c7ab6783",
-  "PNG/Accesi/Power_Macintosh_7500_monitor_acceso.png": "a5d7d7a64cf8",
   "gallery/thumbs/Accesi/Power_Macintosh_7500_monitor_acceso.webp": "73a46e239554",
   "SVG/Accesi/Power_Macintosh_7500_comandi_acceso.svg": "bae0681f3460",
   "SVG/Accesi/Power_Macintosh_7500_frontale_acceso.svg": "82b20688e03b",
   "SVG/Accesi/Power_Macintosh_7200_acceso.svg": "ccb5e7058b5e",
-  "PNG/Accesi/Power_Macintosh_7200_acceso.png": "eae9b706a8c9",
   "gallery/thumbs/Accesi/Power_Macintosh_7200_acceso.webp": "a59e89af5376",
   "SVG/Accesi/Power_Macintosh_7200_monitor_acceso.svg": "ac573e84f1f4",
-  "PNG/Accesi/Power_Macintosh_7200_monitor_acceso.png": "135f3ee6ec0c",
   "gallery/thumbs/Accesi/Power_Macintosh_7200_monitor_acceso.webp": "5ff33973cf2b",
   "SVG/Accesi/Power_Macintosh_7200_comandi_acceso.svg": "7ace1a208b3e",
   "SVG/Accesi/Power_Macintosh_7200_frontale_acceso.svg": "edeb5c3a1ac4",
   "SVG/Accesi/Power_Macintosh_8100_acceso.svg": "64835ef9f455",
-  "PNG/Accesi/Power_Macintosh_8100_acceso.png": "020071839304",
   "gallery/thumbs/Accesi/Power_Macintosh_8100_acceso.webp": "754e6a72bbd4",
   "SVG/Accesi/Power_Macintosh_8100_monitor_acceso.svg": "29764d28ff61",
-  "PNG/Accesi/Power_Macintosh_8100_monitor_acceso.png": "2ef00b174de8",
   "gallery/thumbs/Accesi/Power_Macintosh_8100_monitor_acceso.webp": "edeb611970ba",
   "SVG/Accesi/Power_Macintosh_8100_comandi_acceso.svg": "b92dd41ecac2",
   "SVG/Accesi/Power_Macintosh_8100_unita_acceso.svg": "3f0a6cc1fa9f",
   "SVG/Accesi/Power_Macintosh_7100_acceso.svg": "ff8a22a2f269",
-  "PNG/Accesi/Power_Macintosh_7100_acceso.png": "e6390e46fa25",
   "gallery/thumbs/Accesi/Power_Macintosh_7100_acceso.webp": "c29ad38157e1",
   "SVG/Accesi/Power_Macintosh_7100_monitor_acceso.svg": "c778213281e4",
-  "PNG/Accesi/Power_Macintosh_7100_monitor_acceso.png": "54f92a2e4b9c",
   "gallery/thumbs/Accesi/Power_Macintosh_7100_monitor_acceso.webp": "236c2ff2be01",
   "SVG/Accesi/Power_Macintosh_7100_frontale_acceso.svg": "43b5d8e19c07",
   "SVG/Accesi/Power_Macintosh_6100_acceso.svg": "0ee4d8416ca9",
-  "PNG/Accesi/Power_Macintosh_6100_acceso.png": "958d61aecbac",
   "gallery/thumbs/Accesi/Power_Macintosh_6100_acceso.webp": "8e8dcdffd434",
   "SVG/Accesi/Power_Macintosh_6100_monitor_acceso.svg": "e7cb2271c0c4",
-  "PNG/Accesi/Power_Macintosh_6100_monitor_acceso.png": "15ce6e680a8b",
   "gallery/thumbs/Accesi/Power_Macintosh_6100_monitor_acceso.webp": "c11941b91ec1",
   "SVG/Accesi/Power_Macintosh_6100_frontale_acceso.svg": "d853f628d8a3",
   "SVG/Accesi/Macintosh_Performa_6400_acceso.svg": "774d96ee563b",
-  "PNG/Accesi/Macintosh_Performa_6400_acceso.png": "4ab63ba771b4",
   "gallery/thumbs/Accesi/Macintosh_Performa_6400_acceso.webp": "4432f52f0943",
   "SVG/Accesi/Macintosh_Performa_6400_monitor_acceso.svg": "96413d03429b",
-  "PNG/Accesi/Macintosh_Performa_6400_monitor_acceso.png": "73a373d87bb2",
   "gallery/thumbs/Accesi/Macintosh_Performa_6400_monitor_acceso.webp": "edecaa92eda0",
   "SVG/Accesi/Macintosh_Performa_6400_comandi_acceso.svg": "2b3ac2400f7e",
   "SVG/Accesi/Macintosh_Performa_6400_unita_acceso.svg": "2b6627736bf4",
   "SVG/Accesi/Macintosh_Performa_6360_acceso.svg": "ed1e4b6e9933",
-  "PNG/Accesi/Macintosh_Performa_6360_acceso.png": "93dae4f78edf",
   "gallery/thumbs/Accesi/Macintosh_Performa_6360_acceso.webp": "cc7586fa7581",
   "SVG/Accesi/Macintosh_Performa_6360_monitor_acceso.svg": "c894b203fc46",
-  "PNG/Accesi/Macintosh_Performa_6360_monitor_acceso.png": "679ccb0d4826",
   "gallery/thumbs/Accesi/Macintosh_Performa_6360_monitor_acceso.webp": "9a72a015fedf",
   "SVG/Accesi/Macintosh_Performa_6360_comandi_acceso.svg": "a56e411c5d86",
   "SVG/Accesi/Macintosh_Performa_6360_frontale_acceso.svg": "9179f2feb841",
   "SVG/Accesi/Macintosh_Performa_6300_acceso.svg": "b5b6056e4c4b",
-  "PNG/Accesi/Macintosh_Performa_6300_acceso.png": "b4a37920ad4f",
   "gallery/thumbs/Accesi/Macintosh_Performa_6300_acceso.webp": "724d0465c018",
   "SVG/Accesi/Macintosh_Performa_6300_monitor_acceso.svg": "c784200f5936",
-  "PNG/Accesi/Macintosh_Performa_6300_monitor_acceso.png": "5214974c6b58",
   "gallery/thumbs/Accesi/Macintosh_Performa_6300_monitor_acceso.webp": "74095e13a38b",
   "SVG/Accesi/Macintosh_Performa_6300_comandi_acceso.svg": "29454fa961fb",
   "SVG/Accesi/Macintosh_Performa_6300_frontale_acceso.svg": "83cc7cb4197a",
   "SVG/Accesi/Macintosh_Performa_6200_acceso.svg": "753ab3d948b3",
-  "PNG/Accesi/Macintosh_Performa_6200_acceso.png": "b8dedd64b461",
   "gallery/thumbs/Accesi/Macintosh_Performa_6200_acceso.webp": "9e9de853058f",
   "SVG/Accesi/Macintosh_Performa_6200_monitor_acceso.svg": "622f847dbae1",
-  "PNG/Accesi/Macintosh_Performa_6200_monitor_acceso.png": "e6164237fa9c",
   "gallery/thumbs/Accesi/Macintosh_Performa_6200_monitor_acceso.webp": "6dd610037c73",
   "SVG/Accesi/Macintosh_Performa_6200_comandi_acceso.svg": "501aad902b11",
   "SVG/Accesi/Macintosh_Performa_6200_frontale_acceso.svg": "04e2e7add443",
   "SVG/Accesi/Macintosh_Performa_630_acceso.svg": "11e60400bb41",
-  "PNG/Accesi/Macintosh_Performa_630_acceso.png": "65f09fd9f9d7",
   "gallery/thumbs/Accesi/Macintosh_Performa_630_acceso.webp": "6231216ff227",
   "SVG/Accesi/Macintosh_Performa_630_monitor_acceso.svg": "41ba8039235e",
-  "PNG/Accesi/Macintosh_Performa_630_monitor_acceso.png": "a67867f0bdd9",
   "gallery/thumbs/Accesi/Macintosh_Performa_630_monitor_acceso.webp": "ae6e8ce4e505",
   "SVG/Accesi/Macintosh_Performa_630_comandi_acceso.svg": "42764e959d2b",
   "SVG/Accesi/Macintosh_Performa_630_frontale_acceso.svg": "36354f849bd4",
   "SVG/Accesi/Macintosh_Performa_600_acceso.svg": "edd0f5a8eb6e",
-  "PNG/Accesi/Macintosh_Performa_600_acceso.png": "987342b8919a",
   "gallery/thumbs/Accesi/Macintosh_Performa_600_acceso.webp": "b6509c6cb918",
   "SVG/Accesi/Macintosh_Performa_600_monitor_acceso.svg": "082fa24dcefb",
-  "PNG/Accesi/Macintosh_Performa_600_monitor_acceso.png": "fb9df29ce2af",
   "gallery/thumbs/Accesi/Macintosh_Performa_600_monitor_acceso.webp": "25bcaa35166f",
   "SVG/Accesi/Macintosh_Performa_600_frontale_acceso.svg": "16831b7caf22",
   "SVG/Accesi/Macintosh_Performa_475_monitor_acceso.svg": "59ca0a82031f",
-  "PNG/Accesi/Macintosh_Performa_475_monitor_acceso.png": "e2c1b030e115",
   "gallery/thumbs/Accesi/Macintosh_Performa_475_monitor_acceso.webp": "fbdb9b867e30",
   "SVG/Accesi/Macintosh_Performa_460_monitor_acceso.svg": "8887d2c2be72",
-  "PNG/Accesi/Macintosh_Performa_460_monitor_acceso.png": "01174e90fcd4",
   "gallery/thumbs/Accesi/Macintosh_Performa_460_monitor_acceso.webp": "90cd6f97b96e",
   "SVG/Accesi/Macintosh_Performa_450_acceso.svg": "75c679d80e41",
-  "PNG/Accesi/Macintosh_Performa_450_acceso.png": "5eb524ce6d43",
   "gallery/thumbs/Accesi/Macintosh_Performa_450_acceso.webp": "d90cab9fa8e2",
   "SVG/Accesi/Macintosh_Performa_450_monitor_acceso.svg": "a9cde7f15fb1",
-  "PNG/Accesi/Macintosh_Performa_450_monitor_acceso.png": "66e02105c422",
   "gallery/thumbs/Accesi/Macintosh_Performa_450_monitor_acceso.webp": "bcc3b14a5bc8",
   "SVG/Accesi/Macintosh_Performa_450_frontale_acceso.svg": "9fe7f8f913db",
   "SVG/Accesi/Macintosh_Performa_450_lettore_acceso.svg": "3feca7e392f6",
   "SVG/Accesi/Macintosh_Performa_400_acceso.svg": "4ddf658cc15c",
-  "PNG/Accesi/Macintosh_Performa_400_acceso.png": "2bb38ed93d7c",
   "gallery/thumbs/Accesi/Macintosh_Performa_400_acceso.webp": "a9871e7e25b5",
   "SVG/Accesi/Macintosh_Performa_400_monitor_acceso.svg": "f76beaaff8ed",
-  "PNG/Accesi/Macintosh_Performa_400_monitor_acceso.png": "9f642fe4b0fe",
   "gallery/thumbs/Accesi/Macintosh_Performa_400_monitor_acceso.webp": "1817a286eceb",
   "SVG/Accesi/Macintosh_Performa_400_frontale_acceso.svg": "32eadf9e6592",
   "SVG/Accesi/Macintosh_Performa_400_lettore_acceso.svg": "b8687e12d221",
   "SVG/Accesi/Macintosh_Quadra_630_acceso.svg": "5ce06b54feaf",
-  "PNG/Accesi/Macintosh_Quadra_630_acceso.png": "41c9db568ef5",
   "gallery/thumbs/Accesi/Macintosh_Quadra_630_acceso.webp": "cbc9791b0328",
   "SVG/Accesi/Macintosh_Quadra_630_monitor_acceso.svg": "3aebe1b9e16f",
-  "PNG/Accesi/Macintosh_Quadra_630_monitor_acceso.png": "579ac305b3e3",
   "gallery/thumbs/Accesi/Macintosh_Quadra_630_monitor_acceso.webp": "4e0a11f17b95",
   "SVG/Accesi/Macintosh_Quadra_630_comandi_acceso.svg": "5943fc2cc03d",
   "SVG/Accesi/Macintosh_Quadra_630_frontale_acceso.svg": "17ade3ef3f6e",
   "SVG/Accesi/Macintosh_Centris_660AV_acceso.svg": "f5fe53fd39fa",
-  "PNG/Accesi/Macintosh_Centris_660AV_acceso.png": "a5e6e02bef08",
   "gallery/thumbs/Accesi/Macintosh_Centris_660AV_acceso.webp": "3feb4cf4956e",
   "SVG/Accesi/Macintosh_Centris_660AV_monitor_acceso.svg": "0d859f2d592c",
-  "PNG/Accesi/Macintosh_Centris_660AV_monitor_acceso.png": "48efa0bb0186",
   "gallery/thumbs/Accesi/Macintosh_Centris_660AV_monitor_acceso.webp": "e8be5cf43e30",
   "SVG/Accesi/Macintosh_Centris_660AV_frontale_acceso.svg": "7181e5803624",
   "SVG/Accesi/Macintosh_Centris_650_acceso.svg": "73ee33c8e531",
-  "PNG/Accesi/Macintosh_Centris_650_acceso.png": "4cbe55263f82",
   "gallery/thumbs/Accesi/Macintosh_Centris_650_acceso.webp": "b7c5f6b29ee6",
   "SVG/Accesi/Macintosh_Centris_650_monitor_acceso.svg": "5661640e94b0",
-  "PNG/Accesi/Macintosh_Centris_650_monitor_acceso.png": "bb61c67e4585",
   "gallery/thumbs/Accesi/Macintosh_Centris_650_monitor_acceso.webp": "2f6d3ee69784",
   "SVG/Accesi/Macintosh_Centris_650_frontale_acceso.svg": "d5c9150ac1d1",
   "SVG/Accesi/Macintosh_Centris_610_acceso.svg": "d3d54c7fedf0",
-  "PNG/Accesi/Macintosh_Centris_610_acceso.png": "37ccf7a44ff3",
   "gallery/thumbs/Accesi/Macintosh_Centris_610_acceso.webp": "3e6ca82d677f",
   "SVG/Accesi/Macintosh_Centris_610_monitor_acceso.svg": "d34b28f97b8f",
-  "PNG/Accesi/Macintosh_Centris_610_monitor_acceso.png": "bd7a80f91800",
   "gallery/thumbs/Accesi/Macintosh_Centris_610_monitor_acceso.webp": "258f862b2317",
   "SVG/Accesi/Macintosh_Centris_610_frontale_acceso.svg": "dda2c22be1fa",
   "SVG/Accesi/Macintosh_128K_acceso.svg": "e7dbbaea9880",
-  "PNG/Accesi/Macintosh_128K_acceso.png": "227e9b579cd2",
   "gallery/thumbs/Accesi/Macintosh_128K_acceso.webp": "5aaa33c95193",
   "SVG/Accesi/Macintosh_128K_unita_acceso.svg": "be0a2101dac3",
   "SVG/Accesi/Macintosh_Plus_Beige_acceso.svg": "13a83d32ed44",
-  "PNG/Accesi/Macintosh_Plus_Beige_acceso.png": "797c7a07e485",
   "gallery/thumbs/Accesi/Macintosh_Plus_Beige_acceso.webp": "d3cd60fa818e",
   "SVG/Accesi/Macintosh_Plus_Beige_unita_acceso.svg": "750421b2fba5",
   "SVG/Accesi/Macintosh_512Ke_acceso.svg": "7f8e04641841",
-  "PNG/Accesi/Macintosh_512Ke_acceso.png": "8d1b4b2498be",
   "gallery/thumbs/Accesi/Macintosh_512Ke_acceso.webp": "b07bb5e93daf",
   "SVG/Accesi/Macintosh_512Ke_unita_acceso.svg": "7fa8782a97ef",
   "SVG/Accesi/Macintosh_Plus_Platino_acceso.svg": "e9a37bebfac6",
-  "PNG/Accesi/Macintosh_Plus_Platino_acceso.png": "9c2a96e12f25",
   "gallery/thumbs/Accesi/Macintosh_Plus_Platino_acceso.webp": "973d652911c6",
   "SVG/Accesi/Macintosh_Plus_Platino_unita_acceso.svg": "bed0404d2d80",
   "SVG/Accesi/Macintosh_SE_Dual_acceso.svg": "a6c1649f62ea",
-  "PNG/Accesi/Macintosh_SE_Dual_acceso.png": "318865699404",
   "gallery/thumbs/Accesi/Macintosh_SE_Dual_acceso.webp": "4315c9d23c0a",
   "SVG/Accesi/Macintosh_SE_Dual_unita_acceso.svg": "83f14b26044c",
   "SVG/Accesi/Macintosh_SE_HD_acceso.svg": "b6ecabc56452",
-  "PNG/Accesi/Macintosh_SE_HD_acceso.png": "1c0e4a752f2f",
   "gallery/thumbs/Accesi/Macintosh_SE_HD_acceso.webp": "79ed2ce71af4",
   "SVG/Accesi/Macintosh_SE_HD_lettore_acceso.svg": "6932fe13dbc4",
   "SVG/Accesi/Macintosh_SE_HD_unita_acceso.svg": "26f0db275b8e",
   "SVG/Accesi/Macintosh_SE30_acceso.svg": "c7358ff77b9a",
-  "PNG/Accesi/Macintosh_SE30_acceso.png": "3ccf69a414b6",
   "gallery/thumbs/Accesi/Macintosh_SE30_acceso.webp": "66180f33282b",
   "SVG/Accesi/Macintosh_SE30_lettore_acceso.svg": "2f9083df3ddc",
   "SVG/Accesi/Macintosh_SE30_unita_acceso.svg": "910037ced3de",
   "SVG/Accesi/Macintosh_SE_FDHD_acceso.svg": "eff84089b076",
-  "PNG/Accesi/Macintosh_SE_FDHD_acceso.png": "322d8652bc64",
   "gallery/thumbs/Accesi/Macintosh_SE_FDHD_acceso.webp": "982bd4e9314a",
   "SVG/Accesi/Macintosh_SE_FDHD_lettore_acceso.svg": "6b7af9289cc5",
   "SVG/Accesi/Macintosh_SE_FDHD_unita_acceso.svg": "6c02c208fb21",
   "SVG/Accesi/Macintosh_Classic_acceso.svg": "3f4522c53866",
-  "PNG/Accesi/Macintosh_Classic_acceso.png": "f05a315172e2",
   "gallery/thumbs/Accesi/Macintosh_Classic_acceso.webp": "f64debe3a75b",
   "SVG/Accesi/Macintosh_Classic_unita_acceso.svg": "e0050725a888",
   "SVG/Accesi/Macintosh_ClassicII_acceso.svg": "16c9714c54c6",
-  "PNG/Accesi/Macintosh_ClassicII_acceso.png": "eabbb9bf86ab",
   "gallery/thumbs/Accesi/Macintosh_ClassicII_acceso.webp": "5ec93f28ef85",
   "SVG/Accesi/Macintosh_ClassicII_unita_acceso.svg": "7dba7b15ff94",
   "SVG/Accesi/Macintosh_II_acceso.svg": "c959348a9a4e",
-  "PNG/Accesi/Macintosh_II_acceso.png": "ee04280ddb97",
   "gallery/thumbs/Accesi/Macintosh_II_acceso.webp": "727f1b8a2a22",
   "SVG/Accesi/Macintosh_II_monitor_acceso.svg": "9faef6a0e374",
-  "PNG/Accesi/Macintosh_II_monitor_acceso.png": "ea0de6cec26d",
   "gallery/thumbs/Accesi/Macintosh_II_monitor_acceso.webp": "7d8f03a5bcbb",
   "SVG/Accesi/Macintosh_II_frontale_acceso.svg": "5afd6aed1f58",
   "SVG/Accesi/Macintosh_IIx_acceso.svg": "5a0bf64074b1",
-  "PNG/Accesi/Macintosh_IIx_acceso.png": "dcac41e90a86",
   "gallery/thumbs/Accesi/Macintosh_IIx_acceso.webp": "c93200822d7f",
   "SVG/Accesi/Macintosh_IIx_monitor_acceso.svg": "f697563aa468",
-  "PNG/Accesi/Macintosh_IIx_monitor_acceso.png": "7f10e09e94f8",
   "gallery/thumbs/Accesi/Macintosh_IIx_monitor_acceso.webp": "36c35266c9a1",
   "SVG/Accesi/Macintosh_IIx_frontale_acceso.svg": "22ceeb1d293e",
   "SVG/Accesi/Macintosh_IIcx_acceso.svg": "4af1bfb0e2cd",
-  "PNG/Accesi/Macintosh_IIcx_acceso.png": "f691b2db8abe",
   "gallery/thumbs/Accesi/Macintosh_IIcx_acceso.webp": "822366855e4f",
   "SVG/Accesi/Macintosh_IIcx_monitor_acceso.svg": "5790ecf0f45d",
-  "PNG/Accesi/Macintosh_IIcx_monitor_acceso.png": "65269219dd6a",
   "gallery/thumbs/Accesi/Macintosh_IIcx_monitor_acceso.webp": "04196c1bc4f8",
   "SVG/Accesi/Macintosh_IIcx_frontale_acceso.svg": "d549d6d2c73e",
   "SVG/Accesi/Macintosh_IIci_acceso.svg": "b408f8fbcf9a",
-  "PNG/Accesi/Macintosh_IIci_acceso.png": "c11699dbf9ec",
   "gallery/thumbs/Accesi/Macintosh_IIci_acceso.webp": "33b0f8eb1dee",
   "SVG/Accesi/Macintosh_IIci_monitor_acceso.svg": "dc918787c05d",
-  "PNG/Accesi/Macintosh_IIci_monitor_acceso.png": "8d7f310505db",
   "gallery/thumbs/Accesi/Macintosh_IIci_monitor_acceso.webp": "d645d6122578",
   "SVG/Accesi/Macintosh_IIci_frontale_acceso.svg": "e2ca88b787ff",
   "SVG/Accesi/Macintosh_IIfx_acceso.svg": "4b7ebb487ff5",
-  "PNG/Accesi/Macintosh_IIfx_acceso.png": "35304f00064d",
   "gallery/thumbs/Accesi/Macintosh_IIfx_acceso.webp": "abd33e7007c7",
   "SVG/Accesi/Macintosh_IIfx_monitor_acceso.svg": "d09da9791ac5",
-  "PNG/Accesi/Macintosh_IIfx_monitor_acceso.png": "05b4b23bb225",
   "gallery/thumbs/Accesi/Macintosh_IIfx_monitor_acceso.webp": "2e4e7c0b30a2",
   "SVG/Accesi/Macintosh_IIfx_frontale_acceso.svg": "b36c2f10ab03",
   "SVG/Accesi/Macintosh_IIsi_acceso.svg": "00be63ef3928",
-  "PNG/Accesi/Macintosh_IIsi_acceso.png": "abcc2499b656",
   "gallery/thumbs/Accesi/Macintosh_IIsi_acceso.webp": "284ff6fcc7c7",
   "SVG/Accesi/Macintosh_IIsi_monitor_acceso.svg": "0c0ff4dbd7cd",
-  "PNG/Accesi/Macintosh_IIsi_monitor_acceso.png": "191cc2c697f7",
   "gallery/thumbs/Accesi/Macintosh_IIsi_monitor_acceso.webp": "bcafc5765663",
   "SVG/Accesi/Macintosh_IIsi_frontale_acceso.svg": "bae318ed6062",
   "SVG/Accesi/Macintosh_LC_originale_acceso.svg": "de4b99048d2c",
-  "PNG/Accesi/Macintosh_LC_originale_acceso.png": "eb4524c104f8",
   "gallery/thumbs/Accesi/Macintosh_LC_originale_acceso.webp": "fbbb2d1296ff",
   "SVG/Accesi/Macintosh_LC_originale_monitor_acceso.svg": "7ce5fa20081f",
-  "PNG/Accesi/Macintosh_LC_originale_monitor_acceso.png": "77707729c2c0",
   "gallery/thumbs/Accesi/Macintosh_LC_originale_monitor_acceso.webp": "964d4890b96a",
   "SVG/Accesi/Macintosh_LC_originale_frontale_acceso.svg": "1daa33dc1a75",
   "SVG/Accesi/Macintosh_LC_originale_lettore_acceso.svg": "2e8b6c7d102b",
   "SVG/Accesi/Macintosh_LC_II_acceso.svg": "3d8d2ec0317d",
-  "PNG/Accesi/Macintosh_LC_II_acceso.png": "7331ab363499",
   "gallery/thumbs/Accesi/Macintosh_LC_II_acceso.webp": "1981208f6ffa",
   "SVG/Accesi/Macintosh_LC_II_monitor_acceso.svg": "52c3abf83307",
-  "PNG/Accesi/Macintosh_LC_II_monitor_acceso.png": "ee3f39523af1",
   "gallery/thumbs/Accesi/Macintosh_LC_II_monitor_acceso.webp": "b04de5cc1c73",
   "SVG/Accesi/Macintosh_LC_II_frontale_acceso.svg": "eeb9f29b2729",
   "SVG/Accesi/Macintosh_LC_II_lettore_acceso.svg": "6fcf78e8c579",
   "SVG/Accesi/Macintosh_Quadra_700_acceso.svg": "309f8e89bf23",
-  "PNG/Accesi/Macintosh_Quadra_700_acceso.png": "146d18bcd540",
   "gallery/thumbs/Accesi/Macintosh_Quadra_700_acceso.webp": "b2bcb2ab4fff",
   "SVG/Accesi/Macintosh_Quadra_700_monitor_acceso.svg": "64dd3ccb4b81",
-  "PNG/Accesi/Macintosh_Quadra_700_monitor_acceso.png": "33f3d03c8ea7",
   "gallery/thumbs/Accesi/Macintosh_Quadra_700_monitor_acceso.webp": "3920e8489321",
   "SVG/Accesi/Macintosh_Quadra_700_unita_acceso.svg": "147e6b066e9b",
   "SVG/Accesi/Macintosh_Quadra_900_acceso.svg": "f638c6210105",
-  "PNG/Accesi/Macintosh_Quadra_900_acceso.png": "94b41f30e100",
   "gallery/thumbs/Accesi/Macintosh_Quadra_900_acceso.webp": "c8ece5e076aa",
   "SVG/Accesi/Macintosh_Quadra_900_monitor_acceso.svg": "eb8d888587ed",
-  "PNG/Accesi/Macintosh_Quadra_900_monitor_acceso.png": "4ba449975d50",
   "gallery/thumbs/Accesi/Macintosh_Quadra_900_monitor_acceso.webp": "fb71c11acd2a",
   "SVG/Accesi/Macintosh_Quadra_900_unita_acceso.svg": "6ea49b24eac7",
   "SVG/Accesi/Macintosh_Quadra_950_acceso.svg": "af83c99c9dfc",
-  "PNG/Accesi/Macintosh_Quadra_950_acceso.png": "04625bda599b",
   "gallery/thumbs/Accesi/Macintosh_Quadra_950_acceso.webp": "12d20528de35",
   "SVG/Accesi/Macintosh_Quadra_950_monitor_acceso.svg": "6e19d7fa1490",
-  "PNG/Accesi/Macintosh_Quadra_950_monitor_acceso.png": "502db67a3a5c",
   "gallery/thumbs/Accesi/Macintosh_Quadra_950_monitor_acceso.webp": "692ce23d2f12",
   "SVG/Accesi/Macintosh_Quadra_950_cdrom_acceso.svg": "26ae73a49be4",
   "SVG/Accesi/Macintosh_Quadra_950_unita_acceso.svg": "547bb1181eba",
   "SVG/Accesi/Macintosh_IIvi_acceso.svg": "0ff745221e70",
-  "PNG/Accesi/Macintosh_IIvi_acceso.png": "42a0b23a3772",
   "gallery/thumbs/Accesi/Macintosh_IIvi_acceso.webp": "0a941c705d95",
   "SVG/Accesi/Macintosh_IIvi_monitor_acceso.svg": "b1cdf325d2b5",
-  "PNG/Accesi/Macintosh_IIvi_monitor_acceso.png": "79245ee39c5c",
   "gallery/thumbs/Accesi/Macintosh_IIvi_monitor_acceso.webp": "382c0f557139",
   "SVG/Accesi/Macintosh_IIvi_frontale_acceso.svg": "4296bff150cb",
   "SVG/Accesi/Macintosh_IIvx_acceso.svg": "2ab08615990c",
-  "PNG/Accesi/Macintosh_IIvx_acceso.png": "b840cc7fa942",
   "gallery/thumbs/Accesi/Macintosh_IIvx_acceso.webp": "c4a264e23a73",
   "SVG/Accesi/Macintosh_IIvx_monitor_acceso.svg": "9002f73ffd31",
-  "PNG/Accesi/Macintosh_IIvx_monitor_acceso.png": "394f650d8768",
   "gallery/thumbs/Accesi/Macintosh_IIvx_monitor_acceso.webp": "7cbf944fdfdb",
   "SVG/Accesi/Macintosh_IIvx_frontale_acceso.svg": "502545ba313c",
   "SVG/Accesi/Macintosh_LC_III_acceso.svg": "73692e0a7aab",
-  "PNG/Accesi/Macintosh_LC_III_acceso.png": "e56991c84518",
   "gallery/thumbs/Accesi/Macintosh_LC_III_acceso.webp": "cfd5d452e7d7",
   "SVG/Accesi/Macintosh_LC_III_monitor_acceso.svg": "b95cae296d89",
-  "PNG/Accesi/Macintosh_LC_III_monitor_acceso.png": "8cd4c5df3320",
   "gallery/thumbs/Accesi/Macintosh_LC_III_monitor_acceso.webp": "d6e41cc9b5bc",
   "SVG/Accesi/Macintosh_LC_III_frontale_acceso.svg": "f21968ddde46",
   "SVG/Accesi/Macintosh_LC_III_lettore_acceso.svg": "c6d8455070c2",
   "SVG/Accesi/Macintosh_Quadra_800_acceso.svg": "2ffc3730809c",
-  "PNG/Accesi/Macintosh_Quadra_800_acceso.png": "85fd1d527050",
   "gallery/thumbs/Accesi/Macintosh_Quadra_800_acceso.webp": "2d3732c373a1",
   "SVG/Accesi/Macintosh_Quadra_800_monitor_acceso.svg": "dd9bf245df00",
-  "PNG/Accesi/Macintosh_Quadra_800_monitor_acceso.png": "297668c1f6e3",
   "gallery/thumbs/Accesi/Macintosh_Quadra_800_monitor_acceso.webp": "36cd8115a5a1",
   "SVG/Accesi/Macintosh_Quadra_800_unita_acceso.svg": "c70d4a8109a4",
   "SVG/Accesi/Macintosh_Color_Classic_acceso.svg": "430330d8c027",
-  "PNG/Accesi/Macintosh_Color_Classic_acceso.png": "c13068b35274",
   "gallery/thumbs/Accesi/Macintosh_Color_Classic_acceso.webp": "d2adf93a228f",
   "SVG/Accesi/Macintosh_Color_Classic_comandi_acceso.svg": "50d7e8b6a9ba",
   "SVG/Accesi/Macintosh_Color_Classic_unita_acceso.svg": "6d6ae46cafb5",
   "SVG/Accesi/Macintosh_LC_520_acceso.svg": "c904d9d5b901",
-  "PNG/Accesi/Macintosh_LC_520_acceso.png": "636b938f6b5e",
   "gallery/thumbs/Accesi/Macintosh_LC_520_acceso.webp": "adfc94a49f60",
   "SVG/Accesi/Macintosh_LC_520_comandi_acceso.svg": "abc56231b3af",
   "SVG/Accesi/Macintosh_LC_520_unita_acceso.svg": "b4196ef4c0c1",
   "SVG/Accesi/Macintosh_Quadra_840AV_acceso.svg": "d965ac409f1b",
-  "PNG/Accesi/Macintosh_Quadra_840AV_acceso.png": "d7733d3b14e3",
   "gallery/thumbs/Accesi/Macintosh_Quadra_840AV_acceso.webp": "111212e28a54",
   "SVG/Accesi/Macintosh_Quadra_840AV_monitor_acceso.svg": "966c47dc0f0b",
-  "PNG/Accesi/Macintosh_Quadra_840AV_monitor_acceso.png": "d70cee47d6a9",
   "gallery/thumbs/Accesi/Macintosh_Quadra_840AV_monitor_acceso.webp": "6da0b3c00f74",
   "SVG/Accesi/Macintosh_Quadra_840AV_comandi_acceso.svg": "39645b03ca98",
   "SVG/Accesi/Macintosh_Quadra_840AV_unita_acceso.svg": "8647314daeaa",
   "SVG/Accesi/Macintosh_Quadra_660AV_acceso.svg": "be76bde6f423",
-  "PNG/Accesi/Macintosh_Quadra_660AV_acceso.png": "e41a66e38f60",
   "gallery/thumbs/Accesi/Macintosh_Quadra_660AV_acceso.webp": "332d689ffb24",
   "SVG/Accesi/Macintosh_Quadra_660AV_monitor_acceso.svg": "9220eb975079",
-  "PNG/Accesi/Macintosh_Quadra_660AV_monitor_acceso.png": "96fdbbc5ea5e",
   "gallery/thumbs/Accesi/Macintosh_Quadra_660AV_monitor_acceso.webp": "d1abf3e27a27",
   "SVG/Accesi/Macintosh_Quadra_660AV_frontale_acceso.svg": "a985318c66b0",
   "SVG/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.svg": "1412dad182ee",
-  "PNG/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.png": "402992afe6be",
   "gallery/thumbs/Accesi/Macintosh_LC_IIIPlus_monitor_acceso.webp": "345725bb41f6",
   "SVG/Accesi/Macintosh_LC_475_monitor_acceso.svg": "af9c183b3eb3",
-  "PNG/Accesi/Macintosh_LC_475_monitor_acceso.png": "fb2d9dea2049",
   "gallery/thumbs/Accesi/Macintosh_LC_475_monitor_acceso.webp": "118d134f657f",
   "SVG/Accesi/Macintosh_Quadra_605_monitor_acceso.svg": "fb9f29282f37",
-  "PNG/Accesi/Macintosh_Quadra_605_monitor_acceso.png": "6a87c0390764",
   "gallery/thumbs/Accesi/Macintosh_Quadra_605_monitor_acceso.webp": "2251bdb9851f",
   "SVG/Accesi/Macintosh_Quadra_610_acceso.svg": "f87f07fd0fc7",
-  "PNG/Accesi/Macintosh_Quadra_610_acceso.png": "979c801e4e77",
   "gallery/thumbs/Accesi/Macintosh_Quadra_610_acceso.webp": "a726416eb98b",
   "SVG/Accesi/Macintosh_Quadra_610_monitor_acceso.svg": "2836d0757527",
-  "PNG/Accesi/Macintosh_Quadra_610_monitor_acceso.png": "a1a357bc9198",
   "gallery/thumbs/Accesi/Macintosh_Quadra_610_monitor_acceso.webp": "362760e3b147",
   "SVG/Accesi/Macintosh_Quadra_610_frontale_acceso.svg": "88967b29f65d",
   "SVG/Accesi/Macintosh_Quadra_650_acceso.svg": "4c06a2d9889c",
-  "PNG/Accesi/Macintosh_Quadra_650_acceso.png": "f25c35bb1440",
   "gallery/thumbs/Accesi/Macintosh_Quadra_650_acceso.webp": "caec044ed15e",
   "SVG/Accesi/Macintosh_Quadra_650_monitor_acceso.svg": "29e506890c7e",
-  "PNG/Accesi/Macintosh_Quadra_650_monitor_acceso.png": "f954b227f826",
   "gallery/thumbs/Accesi/Macintosh_Quadra_650_monitor_acceso.webp": "0597adfb4067",
   "SVG/Accesi/Macintosh_Quadra_650_frontale_acceso.svg": "71ba9f2bf9d1",
   "SVG/Accesi/Macintosh_Color_ClassicII_acceso.svg": "26f45ac750ac",
-  "PNG/Accesi/Macintosh_Color_ClassicII_acceso.png": "73b966b25fef",
   "gallery/thumbs/Accesi/Macintosh_Color_ClassicII_acceso.webp": "d9854b2c4ce6",
   "SVG/Accesi/Macintosh_Color_ClassicII_comandi_acceso.svg": "6239b35fb57f",
   "SVG/Accesi/Macintosh_Color_ClassicII_unita_acceso.svg": "d612093ece5b",
   "SVG/Accesi/Macintosh_TV_acceso.svg": "b331a584d75d",
-  "PNG/Accesi/Macintosh_TV_acceso.png": "af9252d76619",
   "gallery/thumbs/Accesi/Macintosh_TV_acceso.webp": "0770b0ec588d",
   "SVG/Accesi/Macintosh_TV_comandi_acceso.svg": "39745184553e",
   "SVG/Accesi/Macintosh_TV_unita_acceso.svg": "cce8a9a0bcc9",
   "SVG/Accesi/Macintosh_LC_550_acceso.svg": "4076c4019257",
-  "PNG/Accesi/Macintosh_LC_550_acceso.png": "ad5e5303fd20",
   "gallery/thumbs/Accesi/Macintosh_LC_550_acceso.webp": "57bac7e73c3d",
   "SVG/Accesi/Macintosh_LC_550_comandi_acceso.svg": "d7458389e4a4",
   "SVG/Accesi/Macintosh_LC_550_unita_acceso.svg": "9019821f1052",
   "SVG/Accesi/Macintosh_LC_575_acceso.svg": "a75b92ff27ea",
-  "PNG/Accesi/Macintosh_LC_575_acceso.png": "4fa5a510ac48",
   "gallery/thumbs/Accesi/Macintosh_LC_575_acceso.webp": "d74f63845406",
   "SVG/Accesi/Macintosh_LC_575_comandi_acceso.svg": "f593518afa40",
   "SVG/Accesi/Macintosh_LC_575_unita_acceso.svg": "c11da1b63388",
   "SVG/Accesi/Macintosh_LC_580_acceso.svg": "6050efec6ca5",
-  "PNG/Accesi/Macintosh_LC_580_acceso.png": "6a30faae9c97",
   "gallery/thumbs/Accesi/Macintosh_LC_580_acceso.webp": "1896341d5662",
   "SVG/Accesi/Macintosh_LC_580_comandi_acceso.svg": "d5ffbdf8c3ba",
   "SVG/Accesi/Macintosh_LC_580_unita_acceso.svg": "f91cca9ba101",
   "SVG/Accesi/Power_Macintosh_5200_acceso.svg": "6986bb361ea2",
-  "PNG/Accesi/Power_Macintosh_5200_acceso.png": "5473ae7a00e8",
   "gallery/thumbs/Accesi/Power_Macintosh_5200_acceso.webp": "fcb53745e394",
   "SVG/Accesi/Power_Macintosh_5200_comandi_acceso.svg": "0a70b1a96b4d",
   "SVG/Accesi/Power_Macintosh_5200_unita_acceso.svg": "2460034ac7eb",
   "SVG/Accesi/Power_Macintosh_5300_acceso.svg": "33da96d4d8fa",
-  "PNG/Accesi/Power_Macintosh_5300_acceso.png": "8d5915ee09e7",
   "gallery/thumbs/Accesi/Power_Macintosh_5300_acceso.webp": "195216b89008",
   "SVG/Accesi/Power_Macintosh_5300_comandi_acceso.svg": "12966942d50f",
   "SVG/Accesi/Power_Macintosh_5300_unita_acceso.svg": "f088b3012b96",
   "SVG/Accesi/Power_Macintosh_5400_120_acceso.svg": "5638a30ece88",
-  "PNG/Accesi/Power_Macintosh_5400_120_acceso.png": "702c3dca8b34",
   "gallery/thumbs/Accesi/Power_Macintosh_5400_120_acceso.webp": "1d8f13b65d19",
   "SVG/Accesi/Power_Macintosh_5400_120_comandi_acceso.svg": "d8a8680b7a8e",
   "SVG/Accesi/Power_Macintosh_5400_120_unita_acceso.svg": "a77400334c1c",
   "SVG/Accesi/Macintosh_Performa_5400_180_acceso.svg": "982539423e19",
-  "PNG/Accesi/Macintosh_Performa_5400_180_acceso.png": "5dae7da5e78f",
   "gallery/thumbs/Accesi/Macintosh_Performa_5400_180_acceso.webp": "7f045cef2075",
   "SVG/Accesi/Macintosh_Performa_5400_180_comandi_acceso.svg": "a679e1827b5a",
   "SVG/Accesi/Macintosh_Performa_5400_180_unita_acceso.svg": "92c0fee55812",
   "SVG/Accesi/Power_Macintosh_5400_180_acceso.svg": "07f6f60a12d6",
-  "PNG/Accesi/Power_Macintosh_5400_180_acceso.png": "a0290adfc442",
   "gallery/thumbs/Accesi/Power_Macintosh_5400_180_acceso.webp": "302e5058ade4",
   "SVG/Accesi/Power_Macintosh_5400_180_comandi_acceso.svg": "a220a35e46a2",
   "SVG/Accesi/Power_Macintosh_5400_180_unita_acceso.svg": "903cee1df0c4",
   "SVG/Accesi/Power_Macintosh_5500_225_acceso.svg": "1f371b309f99",
-  "PNG/Accesi/Power_Macintosh_5500_225_acceso.png": "82c633645e20",
   "gallery/thumbs/Accesi/Power_Macintosh_5500_225_acceso.webp": "af3dfdd13c97",
   "SVG/Accesi/Power_Macintosh_5500_225_comandi_acceso.svg": "05a3d6db6a09",
   "SVG/Accesi/Power_Macintosh_5500_225_unita_acceso.svg": "75d26e255aae",
   "SVG/Accesi/Power_Macintosh_5500_275_acceso.svg": "6d4db31625db",
-  "PNG/Accesi/Power_Macintosh_5500_275_acceso.png": "3ef385fd0ba8",
   "gallery/thumbs/Accesi/Power_Macintosh_5500_275_acceso.webp": "5fa11eed764a",
   "SVG/Accesi/Power_Macintosh_5500_275_comandi_acceso.svg": "79fb2235cdd6",
   "SVG/Accesi/Power_Macintosh_5500_275_unita_acceso.svg": "ffbcf8e19487",
   "SVG/Accesi/Twentieth_Anniversary_Macintosh_acceso.svg": "f5144ec8c676",
-  "PNG/Accesi/Twentieth_Anniversary_Macintosh_acceso.png": "45470908fa69",
   "gallery/thumbs/Accesi/Twentieth_Anniversary_Macintosh_acceso.webp": "590a0c161d31",
   "SVG/Accesi/Twentieth_Anniversary_Macintosh_comandi_acceso.svg": "070671f3b7ce",
   "SVG/Accesi/Twentieth_Anniversary_Macintosh_unita_acceso.svg": "95ce1bd6e6b8",
   "SVG/Accesi/Power_Macintosh_G3_AIO_acceso.svg": "6df2dc79ec71",
-  "PNG/Accesi/Power_Macintosh_G3_AIO_acceso.png": "602779f95989",
   "gallery/thumbs/Accesi/Power_Macintosh_G3_AIO_acceso.webp": "e685a1d09531",
   "SVG/Accesi/Power_Macintosh_G3_AIO_comandi_acceso.svg": "0a76f6ff08e2",
   "SVG/Accesi/Power_Macintosh_G3_AIO_unita_acceso.svg": "634736fedcac",
   "SVG/Accesi/Amiga_1000_acceso.svg": "406db7795fe3",
-  "PNG/Accesi/Amiga_1000_acceso.png": "d7d099b6c90f",
   "gallery/thumbs/Accesi/Amiga_1000_acceso.webp": "753253dbe799",
   "SVG/Accesi/Amiga_1000_monitor_acceso.svg": "31f1b0fdca98",
-  "PNG/Accesi/Amiga_1000_monitor_acceso.png": "7260be6a71f9",
   "gallery/thumbs/Accesi/Amiga_1000_monitor_acceso.webp": "0e857256428d",
   "SVG/Accesi/Amiga_1000_frontale_acceso.svg": "60c2096dd02e",
   "SVG/Accesi/Amiga_500_Prima_serie_acceso.svg": "76f9dfb14961",
-  "PNG/Accesi/Amiga_500_Prima_serie_acceso.png": "ef0b78994c17",
   "gallery/thumbs/Accesi/Amiga_500_Prima_serie_acceso.webp": "bffbb560b00a",
   "SVG/Accesi/Amiga_500_Prima_serie_monitor_acceso.svg": "3c7d64a7d086",
-  "PNG/Accesi/Amiga_500_Prima_serie_monitor_acceso.png": "765536de2439",
   "gallery/thumbs/Accesi/Amiga_500_Prima_serie_monitor_acceso.webp": "3dda4969023d",
   "SVG/Accesi/Amiga_500_Prima_serie_spie_acceso.svg": "31cecc71bf83",
   "SVG/Accesi/Amiga_500_acceso.svg": "5bfc8e7365f7",
-  "PNG/Accesi/Amiga_500_acceso.png": "274c10546c2a",
   "gallery/thumbs/Accesi/Amiga_500_acceso.webp": "7fe6f4247d2a",
   "SVG/Accesi/Amiga_500_monitor_acceso.svg": "bdb9642381d1",
-  "PNG/Accesi/Amiga_500_monitor_acceso.png": "affab98d84ef",
   "gallery/thumbs/Accesi/Amiga_500_monitor_acceso.webp": "51b43a0db99c",
   "SVG/Accesi/Amiga_500_A500_spie_acceso.svg": "7998188a5d03",
   "SVG/Accesi/Amiga_500_Plus_spie_acceso.svg": "469059c01b68",
   "SVG/Accesi/Amiga_500_spie_acceso.svg": "3cc7e992091b",
   "SVG/Accesi/Amiga_500_A500_acceso.svg": "b8b545064266",
-  "PNG/Accesi/Amiga_500_A500_acceso.png": "afe82b04659e",
   "gallery/thumbs/Accesi/Amiga_500_A500_acceso.webp": "3c5684da941d",
   "SVG/Accesi/Amiga_500_A500_monitor_acceso.svg": "327d917c31fb",
-  "PNG/Accesi/Amiga_500_A500_monitor_acceso.png": "ca79aa8a4c81",
   "gallery/thumbs/Accesi/Amiga_500_A500_monitor_acceso.webp": "1f38f4b083b3",
   "SVG/Accesi/Amiga_500_Plus_acceso.svg": "cced8b4dce7d",
-  "PNG/Accesi/Amiga_500_Plus_acceso.png": "f69a594121ed",
   "gallery/thumbs/Accesi/Amiga_500_Plus_acceso.webp": "72a1d3949374",
   "SVG/Accesi/Amiga_500_Plus_monitor_acceso.svg": "f176dc687465",
-  "PNG/Accesi/Amiga_500_Plus_monitor_acceso.png": "cd57d68429f6",
   "gallery/thumbs/Accesi/Amiga_500_Plus_monitor_acceso.webp": "0f9a340b3e5a",
   "SVG/Accesi/Amiga_2000_acceso.svg": "b60132d0fa1e",
-  "PNG/Accesi/Amiga_2000_acceso.png": "56c87a79e1cf",
   "gallery/thumbs/Accesi/Amiga_2000_acceso.webp": "f19c1dfc0ef0",
   "SVG/Accesi/Amiga_2000_monitor_acceso.svg": "f14601c1bee4",
-  "PNG/Accesi/Amiga_2000_monitor_acceso.png": "32b810fb8274",
   "gallery/thumbs/Accesi/Amiga_2000_monitor_acceso.webp": "62b96e07be73",
   "SVG/Accesi/Amiga_2000_1500_frontale_acceso.svg": "c1d20108bd42",
   "SVG/Accesi/Amiga_2000_2500_frontale_acceso.svg": "293ba5aab7fa",
   "SVG/Accesi/Amiga_2000_frontale_acceso.svg": "580987a04355",
   "SVG/Accesi/Amiga_2000_1500_acceso.svg": "0b3314694d0e",
-  "PNG/Accesi/Amiga_2000_1500_acceso.png": "fdf61b659eaf",
   "gallery/thumbs/Accesi/Amiga_2000_1500_acceso.webp": "58255d56dd18",
   "SVG/Accesi/Amiga_2000_1500_monitor_acceso.svg": "200a88cda1d7",
-  "PNG/Accesi/Amiga_2000_1500_monitor_acceso.png": "308f6f85d982",
   "gallery/thumbs/Accesi/Amiga_2000_1500_monitor_acceso.webp": "4bae73f2b882",
   "SVG/Accesi/Amiga_2000_2500_acceso.svg": "22d85e526698",
-  "PNG/Accesi/Amiga_2000_2500_acceso.png": "b36d31540fad",
   "gallery/thumbs/Accesi/Amiga_2000_2500_acceso.webp": "be5b202c162c",
   "SVG/Accesi/Amiga_2000_2500_monitor_acceso.svg": "d3cb526e9f73",
-  "PNG/Accesi/Amiga_2000_2500_monitor_acceso.png": "0c3da2baee27",
   "gallery/thumbs/Accesi/Amiga_2000_2500_monitor_acceso.webp": "0decaf2310e3",
   "SVG/Accesi/Amiga_3000_acceso.svg": "068e2109f47f",
-  "PNG/Accesi/Amiga_3000_acceso.png": "ca42c56a17a8",
   "gallery/thumbs/Accesi/Amiga_3000_acceso.webp": "363a85eefae6",
   "SVG/Accesi/Amiga_3000_monitor_acceso.svg": "8d1079571ff6",
-  "PNG/Accesi/Amiga_3000_monitor_acceso.png": "799e39b69c97",
   "gallery/thumbs/Accesi/Amiga_3000_monitor_acceso.webp": "96a28c6a90a2",
   "SVG/Accesi/Amiga_3000_UX_frontale_acceso.svg": "5d3f60f2708f",
   "SVG/Accesi/Amiga_3000_frontale_acceso.svg": "733f5670ff9c",
   "SVG/Accesi/Amiga_3000_T_acceso.svg": "67edf0a09811",
-  "PNG/Accesi/Amiga_3000_T_acceso.png": "f1a6fca89a05",
   "gallery/thumbs/Accesi/Amiga_3000_T_acceso.webp": "1510f396b3ef",
   "SVG/Accesi/Amiga_3000_T_monitor_acceso.svg": "151ee26f022d",
-  "PNG/Accesi/Amiga_3000_T_monitor_acceso.png": "19f91dce4540",
   "gallery/thumbs/Accesi/Amiga_3000_T_monitor_acceso.webp": "746a4cca11da",
   "SVG/Accesi/Amiga_3000_UX_acceso.svg": "bb6a5c5285df",
-  "PNG/Accesi/Amiga_3000_UX_acceso.png": "2e25b728b40f",
   "gallery/thumbs/Accesi/Amiga_3000_UX_acceso.webp": "282d816cca20",
   "SVG/Accesi/Amiga_3000_UX_monitor_acceso.svg": "cd852b1f24cb",
-  "PNG/Accesi/Amiga_3000_UX_monitor_acceso.png": "1704a6a98e1b",
   "gallery/thumbs/Accesi/Amiga_3000_UX_monitor_acceso.webp": "422476a79e75",
   "SVG/Accesi/Amiga_600_acceso.svg": "c020259c2d39",
-  "PNG/Accesi/Amiga_600_acceso.png": "f5c9738bd84a",
   "gallery/thumbs/Accesi/Amiga_600_acceso.webp": "c7048066b830",
   "SVG/Accesi/Amiga_600_monitor_acceso.svg": "5b34a66d8ec6",
-  "PNG/Accesi/Amiga_600_monitor_acceso.png": "6918fc3b2576",
   "gallery/thumbs/Accesi/Amiga_600_monitor_acceso.webp": "8bec0c60389b",
   "SVG/Accesi/Amiga_600_HD_spie_acceso.svg": "5318e601ab5a",
   "SVG/Accesi/Amiga_600_spie_acceso.svg": "d97584b31b6a",
   "SVG/Accesi/Amiga_600_HD_acceso.svg": "58eba1c12513",
-  "PNG/Accesi/Amiga_600_HD_acceso.png": "b1565b285a4d",
   "gallery/thumbs/Accesi/Amiga_600_HD_acceso.webp": "6c7a7abf465f",
   "SVG/Accesi/Amiga_600_HD_monitor_acceso.svg": "e09ac3f9ec1c",
-  "PNG/Accesi/Amiga_600_HD_monitor_acceso.png": "6375e4f42689",
   "gallery/thumbs/Accesi/Amiga_600_HD_monitor_acceso.webp": "670f35e213f5",
   "SVG/Accesi/Amiga_1200_acceso.svg": "1da066d6877b",
-  "PNG/Accesi/Amiga_1200_acceso.png": "7c443611bddd",
   "gallery/thumbs/Accesi/Amiga_1200_acceso.webp": "a752ca7b6ffe",
   "SVG/Accesi/Amiga_1200_monitor_acceso.svg": "5ae28acafff6",
-  "PNG/Accesi/Amiga_1200_monitor_acceso.png": "8060cb6f5534",
   "gallery/thumbs/Accesi/Amiga_1200_monitor_acceso.webp": "57217be1216d",
   "SVG/Accesi/Amiga_1200_HD_spie_acceso.svg": "c3e37c78a99f",
   "SVG/Accesi/Amiga_1200_spie_acceso.svg": "796485ae7279",
   "SVG/Accesi/Amiga_1200_HD_acceso.svg": "774c4b2e204d",
-  "PNG/Accesi/Amiga_1200_HD_acceso.png": "0e172428da17",
   "gallery/thumbs/Accesi/Amiga_1200_HD_acceso.webp": "66b32c534f06",
   "SVG/Accesi/Amiga_1200_HD_monitor_acceso.svg": "50ce34daff5b",
-  "PNG/Accesi/Amiga_1200_HD_monitor_acceso.png": "f6a9db2c4721",
   "gallery/thumbs/Accesi/Amiga_1200_HD_monitor_acceso.webp": "124af5121df1",
   "SVG/Accesi/Amiga_4000_acceso.svg": "e1a184ec2362",
-  "PNG/Accesi/Amiga_4000_acceso.png": "ac09eb47a2f6",
   "gallery/thumbs/Accesi/Amiga_4000_acceso.webp": "e1de8f9cba7a",
   "SVG/Accesi/Amiga_4000_monitor_acceso.svg": "b9f6f9597065",
-  "PNG/Accesi/Amiga_4000_monitor_acceso.png": "455803bdc0f0",
   "gallery/thumbs/Accesi/Amiga_4000_monitor_acceso.webp": "01b11e561e4f",
   "SVG/Accesi/Amiga_4000_030_frontale_acceso.svg": "ed3640b9b019",
   "SVG/Accesi/Amiga_4000_frontale_acceso.svg": "34e073421976",
   "SVG/Accesi/Amiga_4000_030_acceso.svg": "8056f61c2532",
-  "PNG/Accesi/Amiga_4000_030_acceso.png": "117f85173d41",
   "gallery/thumbs/Accesi/Amiga_4000_030_acceso.webp": "0e531282a7ef",
   "SVG/Accesi/Amiga_4000_030_monitor_acceso.svg": "367dbb5bbc4a",
-  "PNG/Accesi/Amiga_4000_030_monitor_acceso.png": "31be2ee068a5",
   "gallery/thumbs/Accesi/Amiga_4000_030_monitor_acceso.webp": "0db3718229b6",
   "SVG/Accesi/Amiga_4000_T_acceso.svg": "3e956a1da88b",
-  "PNG/Accesi/Amiga_4000_T_acceso.png": "4b7a1b6849ca",
   "gallery/thumbs/Accesi/Amiga_4000_T_acceso.webp": "72b32de809c6",
   "SVG/Accesi/Amiga_4000_T_monitor_acceso.svg": "bd15a793a499",
-  "PNG/Accesi/Amiga_4000_T_monitor_acceso.png": "ba1c3b366aad",
   "gallery/thumbs/Accesi/Amiga_4000_T_monitor_acceso.webp": "c88c88a37be3",
   "SVG/Accesi/Commodore_CDTV_acceso.svg": "1c944a95cbfb",
-  "PNG/Accesi/Commodore_CDTV_acceso.png": "34aade3d0efb",
   "gallery/thumbs/Accesi/Commodore_CDTV_acceso.webp": "9cf98a2f07dd",
   "SVG/Accesi/Commodore_CDTV_monitor_acceso.svg": "74c65a241e97",
-  "PNG/Accesi/Commodore_CDTV_monitor_acceso.png": "8892ee0e6a72",
   "gallery/thumbs/Accesi/Commodore_CDTV_monitor_acceso.webp": "87eab6ec5cd9",
   "SVG/Accesi/Commodore_CDTV_frontale_acceso.svg": "7a4257d028c6",
   "SVG/Accesi/Amiga_CD32_acceso.svg": "1d471a6e3216",
-  "PNG/Accesi/Amiga_CD32_acceso.png": "49518b579a34",
   "gallery/thumbs/Accesi/Amiga_CD32_acceso.webp": "b4f6f254184f",
   "SVG/Accesi/Amiga_CD32_monitor_acceso.svg": "c6add346f15f",
-  "PNG/Accesi/Amiga_CD32_monitor_acceso.png": "8dde89ef5434",
   "gallery/thumbs/Accesi/Amiga_CD32_monitor_acceso.webp": "dd379c4aa07e",
   "SVG/Accesi/Amiga_CD32_console_acceso.svg": "42903c5606a8",
   "SVG/Accesi/Amiga_CD32_spie_acceso.svg": "f722034fae92",
   "SVG/Accesi/Atari_ST_520ST_acceso.svg": "dab03a78ee97",
-  "PNG/Accesi/Atari_ST_520ST_acceso.png": "452f0656adc6",
   "gallery/thumbs/Accesi/Atari_ST_520ST_acceso.webp": "192966a67875",
   "SVG/Accesi/Atari_ST_520ST_monitor_acceso.svg": "efcd02a1d05a",
-  "PNG/Accesi/Atari_ST_520ST_monitor_acceso.png": "9d781e6c1a5a",
   "gallery/thumbs/Accesi/Atari_ST_520ST_monitor_acceso.webp": "ea04bbc515e7",
   "SVG/Accesi/Atari_ST_260ST_acceso.svg": "0ec72acf1467",
-  "PNG/Accesi/Atari_ST_260ST_acceso.png": "ba739be8ba81",
   "gallery/thumbs/Accesi/Atari_ST_260ST_acceso.webp": "7ba8d4c4385c",
   "SVG/Accesi/Atari_ST_260ST_monitor_acceso.svg": "8bea142d40f7",
-  "PNG/Accesi/Atari_ST_260ST_monitor_acceso.png": "e5aa64b0e2b9",
   "gallery/thumbs/Accesi/Atari_ST_260ST_monitor_acceso.webp": "78f56c939da2",
   "SVG/Accesi/Atari_ST_520STplus_acceso.svg": "599cb0e2fa48",
-  "PNG/Accesi/Atari_ST_520STplus_acceso.png": "e4c83412e0bf",
   "gallery/thumbs/Accesi/Atari_ST_520STplus_acceso.webp": "7ac4871aa9c7",
   "SVG/Accesi/Atari_ST_520STplus_monitor_acceso.svg": "0e1cc2011d5c",
-  "PNG/Accesi/Atari_ST_520STplus_monitor_acceso.png": "eecf016bfa0c",
   "gallery/thumbs/Accesi/Atari_ST_520STplus_monitor_acceso.webp": "1b1b5f962126",
   "SVG/Accesi/Atari_ST_520STM_acceso.svg": "50feddfe08f9",
-  "PNG/Accesi/Atari_ST_520STM_acceso.png": "2abd7d301a83",
   "gallery/thumbs/Accesi/Atari_ST_520STM_acceso.webp": "889502902525",
   "SVG/Accesi/Atari_ST_520STM_monitor_acceso.svg": "708138f4b060",
-  "PNG/Accesi/Atari_ST_520STM_monitor_acceso.png": "d8ce608a672b",
   "gallery/thumbs/Accesi/Atari_ST_520STM_monitor_acceso.webp": "ef3fa1605444",
   "SVG/Accesi/Atari_ST_520STF_acceso.svg": "f12fd4d50f62",
-  "PNG/Accesi/Atari_ST_520STF_acceso.png": "fcb4e73609c2",
   "gallery/thumbs/Accesi/Atari_ST_520STF_acceso.webp": "8f4bd16781a6",
   "SVG/Accesi/Atari_ST_520STF_monitor_acceso.svg": "86244421ca14",
-  "PNG/Accesi/Atari_ST_520STF_monitor_acceso.png": "0692d01b41e2",
   "gallery/thumbs/Accesi/Atari_ST_520STF_monitor_acceso.webp": "3a6077f86b59",
   "SVG/Accesi/Atari_ST_1040STF_acceso.svg": "69335c3cd7e1",
-  "PNG/Accesi/Atari_ST_1040STF_acceso.png": "b8bd51a65370",
   "gallery/thumbs/Accesi/Atari_ST_1040STF_acceso.webp": "cd276e22bcb8",
   "SVG/Accesi/Atari_ST_1040STF_monitor_acceso.svg": "accf1421b9b3",
-  "PNG/Accesi/Atari_ST_1040STF_monitor_acceso.png": "25f8b4ebfbfb",
   "gallery/thumbs/Accesi/Atari_ST_1040STF_monitor_acceso.webp": "3269eb3b142c",
   "SVG/Accesi/Atari_ST_520STFM_acceso.svg": "1c424adebb93",
-  "PNG/Accesi/Atari_ST_520STFM_acceso.png": "7e769da9b969",
   "gallery/thumbs/Accesi/Atari_ST_520STFM_acceso.webp": "ffc961f0bf88",
   "SVG/Accesi/Atari_ST_520STFM_monitor_acceso.svg": "85451ef620b5",
-  "PNG/Accesi/Atari_ST_520STFM_monitor_acceso.png": "b0b5494e8db6",
   "gallery/thumbs/Accesi/Atari_ST_520STFM_monitor_acceso.webp": "f9d4c8c5779f",
   "SVG/Accesi/Atari_ST_1040STFM_acceso.svg": "5828702f496d",
-  "PNG/Accesi/Atari_ST_1040STFM_acceso.png": "936e2ca1e3c0",
   "gallery/thumbs/Accesi/Atari_ST_1040STFM_acceso.webp": "f59e9f65f743",
   "SVG/Accesi/Atari_ST_1040STFM_monitor_acceso.svg": "541dfec16e70",
-  "PNG/Accesi/Atari_ST_1040STFM_monitor_acceso.png": "482832ee754a",
   "gallery/thumbs/Accesi/Atari_ST_1040STFM_monitor_acceso.webp": "6c6f714245ef",
   "SVG/Accesi/Atari_ST_520STE_acceso.svg": "833014000444",
-  "PNG/Accesi/Atari_ST_520STE_acceso.png": "965169c9f8c9",
   "gallery/thumbs/Accesi/Atari_ST_520STE_acceso.webp": "860b779d4865",
   "SVG/Accesi/Atari_ST_520STE_monitor_acceso.svg": "aa95dd048fec",
-  "PNG/Accesi/Atari_ST_520STE_monitor_acceso.png": "90343fb63c6e",
   "gallery/thumbs/Accesi/Atari_ST_520STE_monitor_acceso.webp": "99221a137c6c",
   "SVG/Accesi/Atari_ST_1040STE_acceso.svg": "45398ec1df4d",
-  "PNG/Accesi/Atari_ST_1040STE_acceso.png": "24f0e004761e",
   "gallery/thumbs/Accesi/Atari_ST_1040STE_acceso.webp": "e93183b979d1",
   "SVG/Accesi/Atari_ST_1040STE_monitor_acceso.svg": "785403ff7a6f",
-  "PNG/Accesi/Atari_ST_1040STE_monitor_acceso.png": "3979ce0b8d36",
   "gallery/thumbs/Accesi/Atari_ST_1040STE_monitor_acceso.webp": "5dac497bb972",
   "SVG/Accesi/Atari_Mega_ST_ST2_acceso.svg": "a29aa3e4b88f",
-  "PNG/Accesi/Atari_Mega_ST_ST2_acceso.png": "b5fba5cadef5",
   "gallery/thumbs/Accesi/Atari_Mega_ST_ST2_acceso.webp": "5f8353f93bc3",
   "SVG/Accesi/Atari_Mega_ST_ST2_monitor_acceso.svg": "f77687d64055",
-  "PNG/Accesi/Atari_Mega_ST_ST2_monitor_acceso.png": "8e601dfe937c",
   "gallery/thumbs/Accesi/Atari_Mega_ST_ST2_monitor_acceso.webp": "f97fabea5c02",
   "SVG/Accesi/Atari_Mega_ST_tastiera_acceso.svg": "5ce602d49fcd",
   "SVG/Accesi/Atari_Mega_ST_ST4_acceso.svg": "e84d9a9f2e26",
-  "PNG/Accesi/Atari_Mega_ST_ST4_acceso.png": "bef3e9e418a4",
   "gallery/thumbs/Accesi/Atari_Mega_ST_ST4_acceso.webp": "8f299d032a00",
   "SVG/Accesi/Atari_Mega_ST_ST4_monitor_acceso.svg": "a81bdb927109",
-  "PNG/Accesi/Atari_Mega_ST_ST4_monitor_acceso.png": "e155d97131d9",
   "gallery/thumbs/Accesi/Atari_Mega_ST_ST4_monitor_acceso.webp": "78007f26a007",
   "SVG/Accesi/Atari_Mega_ST_1_acceso.svg": "0b1cd2a051f3",
-  "PNG/Accesi/Atari_Mega_ST_1_acceso.png": "fa9dabb94e30",
   "gallery/thumbs/Accesi/Atari_Mega_ST_1_acceso.webp": "6bf3c45e9e74",
   "SVG/Accesi/Atari_Mega_ST_1_monitor_acceso.svg": "56a723bd3573",
-  "PNG/Accesi/Atari_Mega_ST_1_monitor_acceso.png": "149b774c69b6",
   "gallery/thumbs/Accesi/Atari_Mega_ST_1_monitor_acceso.webp": "d9e9d38b8245",
   "SVG/Accesi/Atari_Mega_ST_1_frontale_acceso.svg": "2218cbcb7bee",
   "SVG/Accesi/Atari_Mega_ST_2_acceso.svg": "321e86e73d26",
-  "PNG/Accesi/Atari_Mega_ST_2_acceso.png": "459363ad6dae",
   "gallery/thumbs/Accesi/Atari_Mega_ST_2_acceso.webp": "775b2cec16b6",
   "SVG/Accesi/Atari_Mega_ST_2_monitor_acceso.svg": "bd1e542e7bf8",
-  "PNG/Accesi/Atari_Mega_ST_2_monitor_acceso.png": "5f9b22440ed6",
   "gallery/thumbs/Accesi/Atari_Mega_ST_2_monitor_acceso.webp": "90fab369f68b",
   "SVG/Accesi/Atari_Mega_ST_2_frontale_acceso.svg": "2a5354ed89a5",
   "SVG/Accesi/Atari_Mega_ST_4_acceso.svg": "b73eb4f7ad9e",
-  "PNG/Accesi/Atari_Mega_ST_4_acceso.png": "324abadab926",
   "gallery/thumbs/Accesi/Atari_Mega_ST_4_acceso.webp": "26e3d3d6b896",
   "SVG/Accesi/Atari_Mega_ST_4_monitor_acceso.svg": "10b9be5d5d44",
-  "PNG/Accesi/Atari_Mega_ST_4_monitor_acceso.png": "4e4aa6e68850",
   "gallery/thumbs/Accesi/Atari_Mega_ST_4_monitor_acceso.webp": "1b9130dd8450",
   "SVG/Accesi/Atari_Mega_ST_4_frontale_acceso.svg": "26cfcce4e954",
   "SVG/Accesi/Atari_Mega_STE_acceso.svg": "184f3fb11a47",
-  "PNG/Accesi/Atari_Mega_STE_acceso.png": "ef0c71a49a9a",
   "gallery/thumbs/Accesi/Atari_Mega_STE_acceso.webp": "1f6def102a34",
   "SVG/Accesi/Atari_Mega_STE_monitor_acceso.svg": "d5afb76ba402",
-  "PNG/Accesi/Atari_Mega_STE_monitor_acceso.png": "42e7d91d57b0",
   "gallery/thumbs/Accesi/Atari_Mega_STE_monitor_acceso.webp": "3804c524414a",
   "SVG/Accesi/Atari_Mega_STE_frontale_acceso.svg": "e19a2ce63377",
   "SVG/Accesi/Atari_TT030_acceso.svg": "a125fbede074",
-  "PNG/Accesi/Atari_TT030_acceso.png": "9f1b2ddfb0df",
   "gallery/thumbs/Accesi/Atari_TT030_acceso.webp": "6ebc531ae08c",
   "SVG/Accesi/Atari_TT030_monitor_acceso.svg": "8258c465c8ab",
-  "PNG/Accesi/Atari_TT030_monitor_acceso.png": "d96bc429e021",
   "gallery/thumbs/Accesi/Atari_TT030_monitor_acceso.webp": "140b7476c2bf",
   "SVG/Accesi/Atari_TT030_frontale_acceso.svg": "e626da796e5a",
   "SVG/Accesi/Atari_Falcon030_acceso.svg": "4a31d0f4ef99",
-  "PNG/Accesi/Atari_Falcon030_acceso.png": "3053313ee8ea",
   "gallery/thumbs/Accesi/Atari_Falcon030_acceso.webp": "efa3fc38a212",
   "SVG/Accesi/Atari_Falcon030_monitor_acceso.svg": "384858e91c0d",
-  "PNG/Accesi/Atari_Falcon030_monitor_acceso.png": "ef4d2fcffa16",
   "gallery/thumbs/Accesi/Atari_Falcon030_monitor_acceso.webp": "642f68f7a440",
   "SVG/Accesi/Atari_ATW800_acceso.svg": "e0d20dab1e67",
-  "PNG/Accesi/Atari_ATW800_acceso.png": "d331d454373e",
   "gallery/thumbs/Accesi/Atari_ATW800_acceso.webp": "65b11f95b327",
   "SVG/Accesi/Atari_ATW800_monitor_acceso.svg": "dd737ae5a813",
-  "PNG/Accesi/Atari_ATW800_monitor_acceso.png": "89aceefc8f32",
   "gallery/thumbs/Accesi/Atari_ATW800_monitor_acceso.webp": "f18f8a359af2",
   "SVG/Accesi/Atari_ATW800_comandi_acceso.svg": "2f739a6eae48",
   "SVG/Accesi/Atari_ATW800_tastiera_acceso.svg": "0ab189299803",
   "SVG/Accesi/Atari_ATW800_unita_acceso.svg": "16747829d53c",
   "SVG/Accesi/Atari_STacy_1_acceso.svg": "1a0e997b4d11",
-  "PNG/Accesi/Atari_STacy_1_acceso.png": "3dbeb7a50839",
   "gallery/thumbs/Accesi/Atari_STacy_1_acceso.webp": "f63404f39228",
   "SVG/Accesi/Atari_STacy_1_schermo_acceso.svg": "2187674bfa1d",
   "SVG/Accesi/Atari_STacy_comandi_acceso.svg": "aefed079d972",
   "SVG/Accesi/Atari_STacy_2_acceso.svg": "5df297918957",
-  "PNG/Accesi/Atari_STacy_2_acceso.png": "e32889edb04c",
   "gallery/thumbs/Accesi/Atari_STacy_2_acceso.webp": "1924ac79af69",
   "SVG/Accesi/Atari_STacy_2_schermo_acceso.svg": "8acc0c0fb0ca",
   "SVG/Accesi/Atari_STacy_4_acceso.svg": "931c5d988517",
-  "PNG/Accesi/Atari_STacy_4_acceso.png": "105295d37442",
   "gallery/thumbs/Accesi/Atari_STacy_4_acceso.webp": "fd8eb0540396",
   "SVG/Accesi/Atari_STacy_4_schermo_acceso.svg": "a55c4795c4ef",
   "SVG/Accesi/Atari_ST_Book_acceso.svg": "79da34bd4eb5",
-  "PNG/Accesi/Atari_ST_Book_acceso.png": "b000c696332b",
   "gallery/thumbs/Accesi/Atari_ST_Book_acceso.webp": "a3cfc0eb1d6c",
   "SVG/Accesi/Atari_ST_Book_schermo_acceso.svg": "35f1f87f82d7",
   "SVG/Accesi/Atari_Portfolio_acceso.svg": "e393c9c2c72f",
-  "PNG/Accesi/Atari_Portfolio_acceso.png": "c69e539a229d",
   "gallery/thumbs/Accesi/Atari_Portfolio_acceso.webp": "84cffa6edb06",
   "SVG/Accesi/Atari_Portfolio_schermo_acceso.svg": "34947df9e0b9",
   "SVG/Accesi/Commodore_Educator_64_acceso.svg": "887058c46b3c",
-  "PNG/Accesi/Commodore_Educator_64_acceso.png": "4c9e3dc82c51",
   "gallery/thumbs/Accesi/Commodore_Educator_64_acceso.webp": "58ec7263909d",
   "SVG/Accesi/Commodore_Educator_64_monitor_acceso.svg": "06842f9e64c9",
   "SVG/Accesi/Commodore_Educator_64_4064_acceso.svg": "a745213d3b9d",
-  "PNG/Accesi/Commodore_Educator_64_4064_acceso.png": "12b4d82de28f",
   "gallery/thumbs/Accesi/Commodore_Educator_64_4064_acceso.webp": "1aad936d7280",
   "SVG/Accesi/Commodore_Educator_64_4064_monitor_acceso.svg": "178883c01f45",
   "SVG/Accesi/Commodore_Educator_64_PET_acceso.svg": "efcc5dec6d6c",
-  "PNG/Accesi/Commodore_Educator_64_PET_acceso.png": "e90dfe47582e",
   "gallery/thumbs/Accesi/Commodore_Educator_64_PET_acceso.webp": "5adc7a9895d1",
   "SVG/Accesi/Commodore_Educator_64_PET_monitor_acceso.svg": "94085279de18",
   "SVG/Accesi/Commodore_Educator_64_PET_targhetta_acceso.svg": "4e3e3c841b1f",
   "SVG/Accesi/Commodore_SX-64_acceso.svg": "7cd441bd974a",
-  "PNG/Accesi/Commodore_SX-64_acceso.png": "bf0b12ce83ab",
   "gallery/thumbs/Accesi/Commodore_SX-64_acceso.webp": "b01275f8aa20",
   "SVG/Accesi/Commodore_SX-64_monitor_acceso.svg": "3a216e8137c1",
   "SVG/Accesi/Commodore_SX-64_unita_acceso.svg": "cd328a175cf0",
   "SVG/Accesi/Commodore_64_acceso.svg": "13fcd8b54a46",
-  "PNG/Accesi/Commodore_64_acceso.png": "533e93bc8a5a",
   "gallery/thumbs/Accesi/Commodore_64_acceso.webp": "bc33b37bd099",
   "SVG/Accesi/Commodore_64_monitor_acceso.svg": "4382aef0abc9",
-  "PNG/Accesi/Commodore_64_monitor_acceso.png": "79179b814520",
   "gallery/thumbs/Accesi/Commodore_64_monitor_acceso.webp": "baf350013936",
   "SVG/Accesi/Commodore_64_targhetta_acceso.svg": "bb377b83a47f",
   "SVG/Accesi/Commodore_64_Silver_Label_acceso.svg": "d11b23fd59dc",
-  "PNG/Accesi/Commodore_64_Silver_Label_acceso.png": "aec61037acb1",
   "gallery/thumbs/Accesi/Commodore_64_Silver_Label_acceso.webp": "7c46538de0ed",
   "SVG/Accesi/Commodore_64_Silver_Label_monitor_acceso.svg": "2448b485f8da",
-  "PNG/Accesi/Commodore_64_Silver_Label_monitor_acceso.png": "0dc524eddc5b",
   "gallery/thumbs/Accesi/Commodore_64_Silver_Label_monitor_acceso.webp": "6023921ae8aa",
   "SVG/Accesi/Commodore_64_Silver_Label_targhetta_acceso.svg": "32ae99951e87",
   "SVG/Accesi/Commodore_64_Aldi_acceso.svg": "1adcd4c06eb7",
-  "PNG/Accesi/Commodore_64_Aldi_acceso.png": "8d5dba6d731d",
   "gallery/thumbs/Accesi/Commodore_64_Aldi_acceso.webp": "d8c44b30eaf3",
   "SVG/Accesi/Commodore_64_Aldi_monitor_acceso.svg": "4bb98fe99371",
-  "PNG/Accesi/Commodore_64_Aldi_monitor_acceso.png": "0aea1965ed46",
   "gallery/thumbs/Accesi/Commodore_64_Aldi_monitor_acceso.webp": "d7f143f51366",
   "SVG/Accesi/Commodore_64_Aldi_targhetta_acceso.svg": "eea711243143",
   "SVG/Accesi/Atari_800_acceso.svg": "ebec63e3fcf3",
-  "PNG/Accesi/Atari_800_acceso.png": "3b73311d1ea7",
   "gallery/thumbs/Accesi/Atari_800_acceso.webp": "9af78374d3f5",
   "SVG/Accesi/Atari_800_monitor_acceso.svg": "e3f76ec5ec42",
-  "PNG/Accesi/Atari_800_monitor_acceso.png": "222d499c8173",
   "gallery/thumbs/Accesi/Atari_800_monitor_acceso.webp": "140654e88fd7",
   "SVG/Accesi/Atari_800_comandi_acceso.svg": "8b4ac900aaa6",
   "SVG/Accesi/Atari_800_tastiera_acceso.svg": "6bdcc3e7d727",
   "SVG/Accesi/Atari_800XL_acceso.svg": "9f307611fb6c",
-  "PNG/Accesi/Atari_800XL_acceso.png": "d9254a450212",
   "gallery/thumbs/Accesi/Atari_800XL_acceso.webp": "bda84f5789cf",
   "SVG/Accesi/Atari_800XL_monitor_acceso.svg": "7573339dc8b2",
-  "PNG/Accesi/Atari_800XL_monitor_acceso.png": "e1ed28a5e97a",
   "gallery/thumbs/Accesi/Atari_800XL_monitor_acceso.webp": "74412765a0d7",
   "SVG/Accesi/Atari_800XL_comandi_acceso.svg": "cdcc1b6ce742",
   "SVG/Accesi/Atari_1200XL_acceso.svg": "23d435f3780a",
-  "PNG/Accesi/Atari_1200XL_acceso.png": "26c0a519e578",
   "gallery/thumbs/Accesi/Atari_1200XL_acceso.webp": "4b1c59b5c1e8",
   "SVG/Accesi/Atari_1200XL_monitor_acceso.svg": "cdd7bcfe3e61",
-  "PNG/Accesi/Atari_1200XL_monitor_acceso.png": "805949ceeacd",
   "gallery/thumbs/Accesi/Atari_1200XL_monitor_acceso.webp": "621d729cffd3",
   "SVG/Accesi/Atari_1200XL_comandi_acceso.svg": "991b976a4f29",
   "SVG/Accesi/Commodore_VIC-20_Computer_acceso.svg": "34eebdc8d28a",
-  "PNG/Accesi/Commodore_VIC-20_Computer_acceso.png": "8c067802a9df",
   "gallery/thumbs/Accesi/Commodore_VIC-20_Computer_acceso.webp": "5c70f92f556b",
   "SVG/Accesi/Commodore_VIC-20_Computer_monitor_acceso.svg": "6893ce028331",
-  "PNG/Accesi/Commodore_VIC-20_Computer_monitor_acceso.png": "765410b51a88",
   "gallery/thumbs/Accesi/Commodore_VIC-20_Computer_monitor_acceso.webp": "83f5cdfa8bd1",
   "SVG/Accesi/Commodore_VIC-20_Eurostile_acceso.svg": "8797542bd23b",
-  "PNG/Accesi/Commodore_VIC-20_Eurostile_acceso.png": "97ccf404f5bd",
   "gallery/thumbs/Accesi/Commodore_VIC-20_Eurostile_acceso.webp": "4e88be95e4ca",
   "SVG/Accesi/Commodore_VIC-20_Eurostile_monitor_acceso.svg": "908e1f7fac80",
-  "PNG/Accesi/Commodore_VIC-20_Eurostile_monitor_acceso.png": "4b6cf1831d13",
   "gallery/thumbs/Accesi/Commodore_VIC-20_Eurostile_monitor_acceso.webp": "d1c13f285961",
   "SVG/Accesi/Commodore_VIC-20_Strisce_acceso.svg": "fa82d8eddacd",
-  "PNG/Accesi/Commodore_VIC-20_Strisce_acceso.png": "9e2f54f14f90",
   "gallery/thumbs/Accesi/Commodore_VIC-20_Strisce_acceso.webp": "1853e4dd5fde",
   "SVG/Accesi/Commodore_VIC-20_Strisce_monitor_acceso.svg": "e321da723f95",
-  "PNG/Accesi/Commodore_VIC-20_Strisce_monitor_acceso.png": "a57e820d0116",
   "gallery/thumbs/Accesi/Commodore_VIC-20_Strisce_monitor_acceso.webp": "a3c9511479b2",
   "SVG/Accesi/Commodore_VIC-20_VC_Color_acceso.svg": "9796cc3ab34d",
-  "PNG/Accesi/Commodore_VIC-20_VC_Color_acceso.png": "20dd73723f1a",
   "gallery/thumbs/Accesi/Commodore_VIC-20_VC_Color_acceso.webp": "d06ef7483d21",
   "SVG/Accesi/Commodore_VIC-20_VC_Color_monitor_acceso.svg": "9d56264c4c6f",
-  "PNG/Accesi/Commodore_VIC-20_VC_Color_monitor_acceso.png": "4eddf942a949",
   "gallery/thumbs/Accesi/Commodore_VIC-20_VC_Color_monitor_acceso.webp": "701b9fdc9e11",
   "SVG/Accesi/Commodore_VIC-20_VC_Strisce_acceso.svg": "0879b95d5bb9",
-  "PNG/Accesi/Commodore_VIC-20_VC_Strisce_acceso.png": "4d6ed2d4c000",
   "gallery/thumbs/Accesi/Commodore_VIC-20_VC_Strisce_acceso.webp": "c9e5b3e9dc1e",
   "SVG/Accesi/Commodore_VIC-20_VC_Strisce_monitor_acceso.svg": "c2394a6ca3c5",
-  "PNG/Accesi/Commodore_VIC-20_VC_Strisce_monitor_acceso.png": "c892762fa10f",
   "gallery/thumbs/Accesi/Commodore_VIC-20_VC_Strisce_monitor_acceso.webp": "bd8edf67fcab",
   "SVG/Accesi/Commodore_VIC-20_VIC_Color_acceso.svg": "55e02e89d212",
-  "PNG/Accesi/Commodore_VIC-20_VIC_Color_acceso.png": "8cd77764b7d1",
   "gallery/thumbs/Accesi/Commodore_VIC-20_VIC_Color_acceso.webp": "e3e75f019074",
   "SVG/Accesi/Commodore_VIC-20_VIC_Color_monitor_acceso.svg": "258e96179703",
-  "PNG/Accesi/Commodore_VIC-20_VIC_Color_monitor_acceso.png": "b74cb098f051",
   "gallery/thumbs/Accesi/Commodore_VIC-20_VIC_Color_monitor_acceso.webp": "62ee981b40fc",
   "SVG/Accesi/Commodore_16_acceso.svg": "5b7af8395242",
-  "PNG/Accesi/Commodore_16_acceso.png": "f84a69342967",
   "gallery/thumbs/Accesi/Commodore_16_acceso.webp": "b95b856f66bd",
   "SVG/Accesi/Commodore_16_monitor_acceso.svg": "6af5e2df0bec",
-  "PNG/Accesi/Commodore_16_monitor_acceso.png": "e497c9ef1044",
   "gallery/thumbs/Accesi/Commodore_16_monitor_acceso.webp": "dac83f3b5742",
   "SVG/Accesi/Commodore_16_pannello_acceso.svg": "927a791f0941",
   "SVG/Accesi/Commodore_116_acceso.svg": "0c848d3803c4",
-  "PNG/Accesi/Commodore_116_acceso.png": "ade385b29341",
   "gallery/thumbs/Accesi/Commodore_116_acceso.webp": "b5105b4268cd",
   "SVG/Accesi/Commodore_116_monitor_acceso.svg": "9fce8bbfea71",
-  "PNG/Accesi/Commodore_116_monitor_acceso.png": "1a41ad2bfdeb",
   "gallery/thumbs/Accesi/Commodore_116_monitor_acceso.webp": "753736f75893",
   "SVG/Accesi/Commodore_116_confronto_acceso.svg": "d0e05aaffb01",
   "SVG/Accesi/Commodore_116_tastiera_acceso.svg": "c560a9a9bcf4",
   "SVG/Accesi/Commodore_Plus_4_acceso.svg": "549bf16ad734",
-  "PNG/Accesi/Commodore_Plus_4_acceso.png": "692a23f9ff3a",
   "gallery/thumbs/Accesi/Commodore_Plus_4_acceso.webp": "844816abb9d4",
   "SVG/Accesi/Commodore_Plus_4_monitor_acceso.svg": "c633ce1fa699",
-  "PNG/Accesi/Commodore_Plus_4_monitor_acceso.png": "6ba0e4fe764d",
   "gallery/thumbs/Accesi/Commodore_Plus_4_monitor_acceso.webp": "ed3b7738fb8d",
   "SVG/Accesi/Commodore_64_C_acceso.svg": "22a4142e02e9",
-  "PNG/Accesi/Commodore_64_C_acceso.png": "bc0503b26c85",
   "gallery/thumbs/Accesi/Commodore_64_C_acceso.webp": "7ad406040d9e",
   "SVG/Accesi/Commodore_64_C_monitor_acceso.svg": "ee361db3daeb",
-  "PNG/Accesi/Commodore_64_C_monitor_acceso.png": "6bb4139fe58f",
   "gallery/thumbs/Accesi/Commodore_64_C_monitor_acceso.webp": "879a8f52078d",
   "SVG/Accesi/Commodore_64_C_seconda_serie_acceso.svg": "4d0f18b0c5f8",
-  "PNG/Accesi/Commodore_64_C_seconda_serie_acceso.png": "c6016f331ce2",
   "gallery/thumbs/Accesi/Commodore_64_C_seconda_serie_acceso.webp": "eca9af6839d3",
   "SVG/Accesi/Commodore_64_C_seconda_serie_monitor_acceso.svg": "268a57822d95",
-  "PNG/Accesi/Commodore_64_C_seconda_serie_monitor_acceso.png": "bf28ecd7e0e8",
   "gallery/thumbs/Accesi/Commodore_64_C_seconda_serie_monitor_acceso.webp": "e5f0004abf6e",
   "SVG/Accesi/Commodore_64_G_acceso.svg": "e628c6adbe7a",
-  "PNG/Accesi/Commodore_64_G_acceso.png": "2b2043e5cac3",
   "gallery/thumbs/Accesi/Commodore_64_G_acceso.webp": "39e7e8c94151",
   "SVG/Accesi/Commodore_64_G_monitor_acceso.svg": "e973caa7ced8",
-  "PNG/Accesi/Commodore_64_G_monitor_acceso.png": "9c722137bcdc",
   "gallery/thumbs/Accesi/Commodore_64_G_monitor_acceso.webp": "6ffd38e19a5e",
   "SVG/Accesi/Commodore_64_G_targhetta_acceso.svg": "7976a390f426",
   "SVG/Accesi/Commodore_128_acceso.svg": "e7f3230ef144",
-  "PNG/Accesi/Commodore_128_acceso.png": "28769d1dc6d1",
   "gallery/thumbs/Accesi/Commodore_128_acceso.webp": "1a07ea88a28b",
   "SVG/Accesi/Commodore_128_monitor_acceso.svg": "a38d1f5c62c5",
-  "PNG/Accesi/Commodore_128_monitor_acceso.png": "334860cd9710",
   "gallery/thumbs/Accesi/Commodore_128_monitor_acceso.webp": "1d414b578315",
   "SVG/Accesi/Commodore_128_D_acceso.svg": "db7ac0d01190",
-  "PNG/Accesi/Commodore_128_D_acceso.png": "60094dbea1a4",
   "gallery/thumbs/Accesi/Commodore_128_D_acceso.webp": "4eb6c0c48898",
   "SVG/Accesi/Commodore_128_D_monitor_acceso.svg": "72a7e785f907",
-  "PNG/Accesi/Commodore_128_D_monitor_acceso.png": "65389a21bf42",
   "gallery/thumbs/Accesi/Commodore_128_D_monitor_acceso.webp": "c98a0bb60273",
   "SVG/Accesi/Commodore_128_D_frontale_acceso.svg": "c5d4e77357cd",
   "SVG/Accesi/Commodore_128_DCR_acceso.svg": "9ed85c6e2f83",
-  "PNG/Accesi/Commodore_128_DCR_acceso.png": "60c12c4fc954",
   "gallery/thumbs/Accesi/Commodore_128_DCR_acceso.webp": "42be071be4d3",
   "SVG/Accesi/Commodore_128_DCR_monitor_acceso.svg": "85a969dd32d3",
-  "PNG/Accesi/Commodore_128_DCR_monitor_acceso.png": "57b01cac72ef",
   "gallery/thumbs/Accesi/Commodore_128_DCR_monitor_acceso.webp": "374366ac549f",
   "SVG/Accesi/Commodore_128_DCR_frontale_acceso.svg": "1b67873cfff2",
   "SVG/Accesi/Apple_IIe_acceso.svg": "86ee3c4f5c88",
-  "PNG/Accesi/Apple_IIe_acceso.png": "668a9efd6cd5",
   "gallery/thumbs/Accesi/Apple_IIe_acceso.webp": "17affd73f367",
   "SVG/Accesi/Apple_IIe_monitor_acceso.svg": "832d1ad2390f",
-  "PNG/Accesi/Apple_IIe_monitor_acceso.png": "7f18bebd4e77",
   "gallery/thumbs/Accesi/Apple_IIe_monitor_acceso.webp": "7746d964534b",
   "SVG/Accesi/Apple_IIe_tastiera_acceso.svg": "235674605037",
   "SVG/Accesi/Apple_IIc_acceso.svg": "53a0e7c27ada",
-  "PNG/Accesi/Apple_IIc_acceso.png": "2e29857e22c6",
   "gallery/thumbs/Accesi/Apple_IIc_acceso.webp": "f2a81ee7e97a",
   "SVG/Accesi/Apple_IIc_monitor_acceso.svg": "46867685ee82",
-  "PNG/Accesi/Apple_IIc_monitor_acceso.png": "4388e778709f",
   "gallery/thumbs/Accesi/Apple_IIc_monitor_acceso.webp": "4e3636854aad",
   "SVG/Accesi/Apple_IIc_comandi_acceso.svg": "8a1736e45b44",
   "SVG/Accesi/Apple_IIc_pannello_acceso.svg": "0c196c798aff",
   "SVG/Accesi/Apple_IIc_Plus_acceso.svg": "7207e983c897",
-  "PNG/Accesi/Apple_IIc_Plus_acceso.png": "ae8cadcc269a",
   "gallery/thumbs/Accesi/Apple_IIc_Plus_acceso.webp": "5dff5aa416c4",
   "SVG/Accesi/Apple_IIc_Plus_monitor_acceso.svg": "777b6ddfeb45",
-  "PNG/Accesi/Apple_IIc_Plus_monitor_acceso.png": "b2dfaa8007f0",
   "gallery/thumbs/Accesi/Apple_IIc_Plus_monitor_acceso.webp": "323a7c065b7f",
   "SVG/Accesi/Apple_IIc_Plus_comandi_acceso.svg": "a78b76fd60c9",
   "SVG/Accesi/Apple_IIc_Plus_pannello_acceso.svg": "7771cd7291f1",
   "SVG/Accesi/Amstrad_CPC_464_acceso.svg": "05f40cf8407b",
-  "PNG/Accesi/Amstrad_CPC_464_acceso.png": "36c9691d3e5f",
   "gallery/thumbs/Accesi/Amstrad_CPC_464_acceso.webp": "a992ba4d9ff7",
   "SVG/Accesi/Amstrad_CPC_464_monitor_acceso.svg": "6dc82084d908",
-  "PNG/Accesi/Amstrad_CPC_464_monitor_acceso.png": "2a12963783d0",
   "gallery/thumbs/Accesi/Amstrad_CPC_464_monitor_acceso.webp": "12a01643a534",
   "SVG/Accesi/Amstrad_CPC_464_targhetta_acceso.svg": "92c568a936a7",
   "SVG/Accesi/BBC_Micro_acceso.svg": "3cac22a86246",
-  "PNG/Accesi/BBC_Micro_acceso.png": "77b83483bdc5",
   "gallery/thumbs/Accesi/BBC_Micro_acceso.webp": "462200483952",
   "SVG/Accesi/BBC_Micro_monitor_acceso.svg": "f570b714e8f2",
-  "PNG/Accesi/BBC_Micro_monitor_acceso.png": "c7462d25da42",
   "gallery/thumbs/Accesi/BBC_Micro_monitor_acceso.webp": "994a47ce3bb5",
   "SVG/Accesi/BBC_Micro_spie_acceso.svg": "9f05064e3a71",
   "SVG/Accesi/Acorn_Electron_monitor_acceso.svg": "8b5f2144e1fc",
-  "PNG/Accesi/Acorn_Electron_monitor_acceso.png": "7825ea8df4b6",
   "gallery/thumbs/Accesi/Acorn_Electron_monitor_acceso.webp": "60d38efa5681",
   "SVG/Accesi/Philips_VG-8020_acceso.svg": "66ac7ee52672",
-  "PNG/Accesi/Philips_VG-8020_acceso.png": "14d25cd698ad",
   "gallery/thumbs/Accesi/Philips_VG-8020_acceso.webp": "8fefe271ed74",
   "SVG/Accesi/Philips_VG-8020_monitor_acceso.svg": "f966a4f1aae0",
-  "PNG/Accesi/Philips_VG-8020_monitor_acceso.png": "73a8afc05ba4",
   "gallery/thumbs/Accesi/Philips_VG-8020_monitor_acceso.webp": "fa366f79df82",
   "SVG/Accesi/Philips_VG-8020_pannello_acceso.svg": "924bd9f0f125",
   "SVG/Accesi/ZX_Spectrum_Plus2_AB_acceso.svg": "fe204edbd158",
-  "PNG/Accesi/ZX_Spectrum_Plus2_AB_acceso.png": "af74773e9510",
   "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_AB_acceso.webp": "47d090b18a9c",
   "SVG/Accesi/ZX_Spectrum_Plus2_AB_monitor_acceso.svg": "e42b83a3287c",
-  "PNG/Accesi/ZX_Spectrum_Plus2_AB_monitor_acceso.png": "6b00fc2583ba",
   "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_AB_monitor_acceso.webp": "dda2575885aa",
   "SVG/Accesi/ZX_Spectrum_Plus3_acceso.svg": "8a2aa8bc58ab",
-  "PNG/Accesi/ZX_Spectrum_Plus3_acceso.png": "e43ecb8f5046",
   "gallery/thumbs/Accesi/ZX_Spectrum_Plus3_acceso.webp": "8326eaa73c23",
   "SVG/Accesi/ZX_Spectrum_Plus3_monitor_acceso.svg": "f17da0eb2c97",
-  "PNG/Accesi/ZX_Spectrum_Plus3_monitor_acceso.png": "ec119c56eb88",
   "gallery/thumbs/Accesi/ZX_Spectrum_Plus3_monitor_acceso.webp": "03af66a3b295",
   "SVG/Accesi/Atari_65XE_acceso.svg": "10b3743a8d52",
-  "PNG/Accesi/Atari_65XE_acceso.png": "30570598abce",
   "gallery/thumbs/Accesi/Atari_65XE_acceso.webp": "8ed28e89df1d",
   "SVG/Accesi/Atari_65XE_monitor_acceso.svg": "bf7a98535e10",
-  "PNG/Accesi/Atari_65XE_monitor_acceso.png": "68e55c2e55ff",
   "gallery/thumbs/Accesi/Atari_65XE_monitor_acceso.webp": "488faa426837",
   "SVG/Accesi/Atari_130XE_acceso.svg": "4570bee049a4",
-  "PNG/Accesi/Atari_130XE_acceso.png": "3173e1aba62b",
   "gallery/thumbs/Accesi/Atari_130XE_acceso.webp": "a696109b6601",
   "SVG/Accesi/Atari_130XE_monitor_acceso.svg": "cd009fcf8ec2",
-  "PNG/Accesi/Atari_130XE_monitor_acceso.png": "3e832e60eef3",
   "gallery/thumbs/Accesi/Atari_130XE_monitor_acceso.webp": "422bd230256a",
   "SVG/Accesi/Atari_800XE_acceso.svg": "a71ddb321a8b",
-  "PNG/Accesi/Atari_800XE_acceso.png": "823ccde9fd10",
   "gallery/thumbs/Accesi/Atari_800XE_acceso.webp": "45c0a53d1bf9",
   "SVG/Accesi/Atari_800XE_monitor_acceso.svg": "54593ddf3388",
-  "PNG/Accesi/Atari_800XE_monitor_acceso.png": "9863e310927a",
   "gallery/thumbs/Accesi/Atari_800XE_monitor_acceso.webp": "ebd1ad535709",
   "SVG/Accesi/Sinclair_QL_acceso.svg": "73cba4a8d749",
-  "PNG/Accesi/Sinclair_QL_acceso.png": "d585868b996a",
   "gallery/thumbs/Accesi/Sinclair_QL_acceso.webp": "e1941cb42a8d",
   "SVG/Accesi/Sinclair_QL_monitor_acceso.svg": "6f086190d706",
-  "PNG/Accesi/Sinclair_QL_monitor_acceso.png": "47d47ca651fb",
   "gallery/thumbs/Accesi/Sinclair_QL_monitor_acceso.webp": "2413aa407285",
   "SVG/Accesi/Oric-1_monitor_acceso.svg": "20a63b84c78c",
-  "PNG/Accesi/Oric-1_monitor_acceso.png": "0f9c5d33a0ae",
   "gallery/thumbs/Accesi/Oric-1_monitor_acceso.webp": "6e8d0dce64f0",
   "SVG/Accesi/Oric_Atmos_monitor_acceso.svg": "4f5e146a409b",
-  "PNG/Accesi/Oric_Atmos_monitor_acceso.png": "0457e523196f",
   "gallery/thumbs/Accesi/Oric_Atmos_monitor_acceso.webp": "08078714fe1e",
   "SVG/Accesi/Dragon_32_monitor_acceso.svg": "227178caa40a",
-  "PNG/Accesi/Dragon_32_monitor_acceso.png": "a1170ae21607",
   "gallery/thumbs/Accesi/Dragon_32_monitor_acceso.webp": "71e235f9abde",
   "SVG/Accesi/ZX_Spectrum_48K_monitor_acceso.svg": "1bd953e0f996",
-  "PNG/Accesi/ZX_Spectrum_48K_monitor_acceso.png": "6be94c9e9c8b",
   "gallery/thumbs/Accesi/ZX_Spectrum_48K_monitor_acceso.webp": "3c341ca629ce",
   "SVG/Accesi/ZX_Spectrum_Issue_1_monitor_acceso.svg": "72bf4b55077c",
-  "PNG/Accesi/ZX_Spectrum_Issue_1_monitor_acceso.png": "c0bbcec09fc7",
   "gallery/thumbs/Accesi/ZX_Spectrum_Issue_1_monitor_acceso.webp": "5dd2f05f609f",
   "SVG/Accesi/ZX_Spectrum_Plus_monitor_acceso.svg": "c3f8c95f2967",
-  "PNG/Accesi/ZX_Spectrum_Plus_monitor_acceso.png": "a0f012ed70cb",
   "gallery/thumbs/Accesi/ZX_Spectrum_Plus_monitor_acceso.webp": "c8c5ddf2a648",
   "SVG/Accesi/ZX_Spectrum_Portogallo_monitor_acceso.svg": "ef8456b2f4af",
-  "PNG/Accesi/ZX_Spectrum_Portogallo_monitor_acceso.png": "7cf34dccdb18",
   "gallery/thumbs/Accesi/ZX_Spectrum_Portogallo_monitor_acceso.webp": "4b2a67348f0d",
   "SVG/Accesi/DK_Tronics_monitor_acceso.svg": "6cc777e3f4bb",
-  "PNG/Accesi/DK_Tronics_monitor_acceso.png": "2e4e4d61b7b6",
   "gallery/thumbs/Accesi/DK_Tronics_monitor_acceso.webp": "4e0e5632d459",
   "SVG/Accesi/Timex_Computer_2048_monitor_acceso.svg": "82cd9e71e37f",
-  "PNG/Accesi/Timex_Computer_2048_monitor_acceso.png": "34839afce08d",
   "gallery/thumbs/Accesi/Timex_Computer_2048_monitor_acceso.webp": "6a75d69ed534",
   "SVG/Accesi/ZX_Spectrum_128K_monitor_acceso.svg": "e329b606b1d4",
-  "PNG/Accesi/ZX_Spectrum_128K_monitor_acceso.png": "ea2848261003",
   "gallery/thumbs/Accesi/ZX_Spectrum_128K_monitor_acceso.webp": "cf5379aeb841",
   "SVG/Accesi/ZX_Spectrum_128K_Colori_48K_monitor_acceso.svg": "331c49c969df",
-  "PNG/Accesi/ZX_Spectrum_128K_Colori_48K_monitor_acceso.png": "527a3f3ddd31",
   "gallery/thumbs/Accesi/ZX_Spectrum_128K_Colori_48K_monitor_acceso.webp": "dc4feba06adc",
   "SVG/Accesi/ZX_Spectrum_Plus2_acceso.svg": "a6f6c4c82809",
-  "PNG/Accesi/ZX_Spectrum_Plus2_acceso.png": "70447b69aba7",
   "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_acceso.webp": "42db4feb196b",
   "SVG/Accesi/ZX_Spectrum_Plus2_monitor_acceso.svg": "b17c52369dc1",
-  "PNG/Accesi/ZX_Spectrum_Plus2_monitor_acceso.png": "aae5dc3a644b",
   "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_monitor_acceso.webp": "43b4474be14d",
   "SVG/Accesi/Timex_Computer_2068_Black_monitor_acceso.svg": "597b5cd60c19",
-  "PNG/Accesi/Timex_Computer_2068_Black_monitor_acceso.png": "ff9c173d63df",
   "gallery/thumbs/Accesi/Timex_Computer_2068_Black_monitor_acceso.webp": "f54e0bb60bd3",
   "SVG/Accesi/Timex_Computer_2068_Silver_monitor_acceso.svg": "85440b61b148",
-  "PNG/Accesi/Timex_Computer_2068_Silver_monitor_acceso.png": "3148538d5489",
   "gallery/thumbs/Accesi/Timex_Computer_2068_Silver_monitor_acceso.webp": "c0a0416a6cb7",
   "SVG/Accesi/TRS-80_Model_I_acceso.svg": "c173550a5f90",
-  "PNG/Accesi/TRS-80_Model_I_acceso.png": "be4551f11c80",
   "gallery/thumbs/Accesi/TRS-80_Model_I_acceso.webp": "782272124bb8",
   "SVG/Accesi/TRS-80_Model_I_monitor_acceso.svg": "26a0187e2aad",
-  "PNG/Accesi/TRS-80_Model_I_monitor_acceso.png": "4d1cdc619084",
   "gallery/thumbs/Accesi/TRS-80_Model_I_monitor_acceso.webp": "5fcc54553f0c",
   "SVG/Accesi/TRS-80_Model_I_Keypad_acceso.svg": "99cc4e374ab1",
-  "PNG/Accesi/TRS-80_Model_I_Keypad_acceso.png": "d58882c63a5a",
   "gallery/thumbs/Accesi/TRS-80_Model_I_Keypad_acceso.webp": "b1fe3dd4fdc2",
   "SVG/Accesi/TRS-80_Model_I_Keypad_monitor_acceso.svg": "504eb01f5173",
-  "PNG/Accesi/TRS-80_Model_I_Keypad_monitor_acceso.png": "1436475c417d",
   "gallery/thumbs/Accesi/TRS-80_Model_I_Keypad_monitor_acceso.webp": "5fdbe4a55af4",
   "SVG/Accesi/TI-99_4A_acceso.svg": "5d73276a8eb8",
-  "PNG/Accesi/TI-99_4A_acceso.png": "91f371ecb865",
   "gallery/thumbs/Accesi/TI-99_4A_acceso.webp": "986734045181",
   "SVG/Accesi/TI-99_4A_monitor_acceso.svg": "96226f2a80da",
-  "PNG/Accesi/TI-99_4A_monitor_acceso.png": "9a084e51f910",
   "gallery/thumbs/Accesi/TI-99_4A_monitor_acceso.webp": "e86778c04f65",
   "SVG/Accesi/TI-99_4A_tastiera_acceso.svg": "e2a2d8e487e5",
   "SVG/Accesi/Commodore_VIC-20_1001_acceso.svg": "732a139b74ff",
-  "PNG/Accesi/Commodore_VIC-20_1001_acceso.png": "536c97222e19",
   "gallery/thumbs/Accesi/Commodore_VIC-20_1001_acceso.webp": "b69bb695048f",
   "SVG/Accesi/Commodore_VIC-20_1001_monitor_acceso.svg": "f343e7a61e0f",
-  "PNG/Accesi/Commodore_VIC-20_1001_monitor_acceso.png": "c581fb9bd438",
   "gallery/thumbs/Accesi/Commodore_VIC-20_1001_monitor_acceso.webp": "7ebefbfa0a67",
   "SVG/Accesi/Commodore_VIC-20_PET_acceso.svg": "2e9e6673bfc3",
-  "PNG/Accesi/Commodore_VIC-20_PET_acceso.png": "6aad2c7ff342",
   "gallery/thumbs/Accesi/Commodore_VIC-20_PET_acceso.webp": "0b4673d10c5e",
   "SVG/Accesi/Commodore_VIC-20_PET_monitor_acceso.svg": "70934fc43477",
-  "PNG/Accesi/Commodore_VIC-20_PET_monitor_acceso.png": "a1c45f66ff0b",
   "gallery/thumbs/Accesi/Commodore_VIC-20_PET_monitor_acceso.webp": "2734e5a2b2f4",
   "SVG/Accesi/Commodore_MAX_Machine_monitor_acceso.svg": "dc36eb1fbe63",
-  "PNG/Accesi/Commodore_MAX_Machine_monitor_acceso.png": "e865f93c5de5",
   "gallery/thumbs/Accesi/Commodore_MAX_Machine_monitor_acceso.webp": "187581997929",
   "SVG/Accesi/Atari_400_acceso.svg": "e42e111bbbd5",
-  "PNG/Accesi/Atari_400_acceso.png": "268bd3f0888e",
   "gallery/thumbs/Accesi/Atari_400_acceso.webp": "bae91a7fbfaf",
   "SVG/Accesi/Atari_400_monitor_acceso.svg": "3a9b2144cc91",
-  "PNG/Accesi/Atari_400_monitor_acceso.png": "1c659446c60f",
   "gallery/thumbs/Accesi/Atari_400_monitor_acceso.webp": "5c4394baef3a",
   "SVG/Accesi/Atari_400_comandi_acceso.svg": "03e1f43d858c",
   "SVG/Accesi/Atari_600XL_acceso.svg": "d7cbad4a2d51",
-  "PNG/Accesi/Atari_600XL_acceso.png": "15e49e71c2a2",
   "gallery/thumbs/Accesi/Atari_600XL_acceso.webp": "10ebd8219120",
   "SVG/Accesi/Atari_600XL_monitor_acceso.svg": "ed400cb62168",
-  "PNG/Accesi/Atari_600XL_monitor_acceso.png": "7e1edeae5855",
   "gallery/thumbs/Accesi/Atari_600XL_monitor_acceso.webp": "044bab6375eb",
   "SVG/Accesi/Atari_600XL_comandi_acceso.svg": "0844753a3b2a",
   "SVG/Accesi/Atari_XEGS_acceso.svg": "1d2b2fa405ab",
-  "PNG/Accesi/Atari_XEGS_acceso.png": "d7237c9584c8",
   "gallery/thumbs/Accesi/Atari_XEGS_acceso.webp": "daa699bb841e",
   "SVG/Accesi/Atari_XEGS_monitor_acceso.svg": "30d7affc2e91",
-  "PNG/Accesi/Atari_XEGS_monitor_acceso.png": "671f53939ebd",
   "gallery/thumbs/Accesi/Atari_XEGS_monitor_acceso.webp": "d2f47c135213",
   "SVG/Accesi/Atari_XEGS_comandi_acceso.svg": "2cda44771367",
   "SVG/Accesi/Atari_XEGS_console_acceso.svg": "237b0e77e63e",
   "SVG/Accesi/TRS-80_Color_Computer_1_monitor_acceso.svg": "ff2bb2895a98",
-  "PNG/Accesi/TRS-80_Color_Computer_1_monitor_acceso.png": "8bf7877a377d",
   "gallery/thumbs/Accesi/TRS-80_Color_Computer_1_monitor_acceso.webp": "d3cc6a422089",
   "SVG/Accesi/TRS-80_Color_Computer_1_Logo_SX_monitor_acceso.svg": "8cfe78642583",
-  "PNG/Accesi/TRS-80_Color_Computer_1_Logo_SX_monitor_acceso.png": "7414a00dbaa5",
   "gallery/thumbs/Accesi/TRS-80_Color_Computer_1_Logo_SX_monitor_acceso.webp": "4fbf682e7aaf",
   "SVG/Accesi/TRS-80_Color_Computer_2_monitor_acceso.svg": "780add1eafdc",
-  "PNG/Accesi/TRS-80_Color_Computer_2_monitor_acceso.png": "92a1bc2f6767",
   "gallery/thumbs/Accesi/TRS-80_Color_Computer_2_monitor_acceso.webp": "1c5fbaf775f2",
   "SVG/Accesi/TRS-80_Color_Computer_2_64K_monitor_acceso.svg": "426a8151cacc",
-  "PNG/Accesi/TRS-80_Color_Computer_2_64K_monitor_acceso.png": "e512e9ba16d2",
   "gallery/thumbs/Accesi/TRS-80_Color_Computer_2_64K_monitor_acceso.webp": "2082d53c0feb",
   "SVG/Accesi/Timex_Sinclair_2068_monitor_acceso.svg": "5c8604e2158b",
-  "PNG/Accesi/Timex_Sinclair_2068_monitor_acceso.png": "9c1944ac6d0a",
   "gallery/thumbs/Accesi/Timex_Sinclair_2068_monitor_acceso.webp": "3e07b656862b",
   "SVG/Accesi/ZX80_monitor_acceso.svg": "b7c6d30107c4",
-  "PNG/Accesi/ZX80_monitor_acceso.png": "27b1c02bc189",
   "gallery/thumbs/Accesi/ZX80_monitor_acceso.webp": "fcc1b231aa33",
   "SVG/Accesi/ZX81_monitor_acceso.svg": "40326bcfa628",
-  "PNG/Accesi/ZX81_monitor_acceso.png": "862c2ef0fdc6",
   "gallery/thumbs/Accesi/ZX81_monitor_acceso.webp": "348a939258be",
   "SVG/Accesi/Timex_Sinclair_1000_monitor_acceso.svg": "9fa5615265ff",
-  "PNG/Accesi/Timex_Sinclair_1000_monitor_acceso.png": "965077dec058",
   "gallery/thumbs/Accesi/Timex_Sinclair_1000_monitor_acceso.webp": "63a844a55079",
   "SVG/Accesi/Timex_Sinclair_1500_monitor_acceso.svg": "24ec1a7b45df",
-  "PNG/Accesi/Timex_Sinclair_1500_monitor_acceso.png": "b0a695743eb8",
   "gallery/thumbs/Accesi/Timex_Sinclair_1500_monitor_acceso.webp": "7e20135a8509",
   "gallery/thumbs/Acorn_Electron.webp": "078c72ced7dd",
   "gallery/thumbs/Amiga_1000.webp": "1e34183e9746",

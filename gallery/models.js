@@ -625,10 +625,9 @@ function catalogue(paths) {
           const file = [key+'_'+part, prefix+part].find(f=>parts.includes(f));
           if (file) views.push({label:partLabels[part], path:'SVG/More/'+file+'.svg', key:part});
         }
-        const png = 'PNG/'+key+'.png';
         return {id:key, group:pageId, comparison, brand, name, hue, variation, keyboardLabel, number:j+1,
           description:[description, keyboardLabel].filter(Boolean).join(' · '),
-          release:debut, year:debut.slice(0,4), views, png:paths.includes(png) ? png : null,
+          release:debut, year:debut.slice(0,4), views,
           dateLabel:releasePeriods[key] || (debut === release ? dateLabel :
             debut.length === 4 ? debut : releaseFormat.format(new Date(debut+'-01T00:00:00Z')))};
       });
@@ -649,11 +648,9 @@ function catalogue(paths) {
       })
       .sort((a,b) => order.indexOf(a) - order.indexOf(b))
       .map(s => ({label:partLabels[s] || s.replaceAll('_',' '), path:'SVG/More/' + prefix + s + '.svg', key:s}));
-    const png = 'PNG/' + id + '.png';
     return {
       id, brand, name, hue, variation, aliases, keyboardLabel, number:i+1,
       release, dateLabel, year:release.slice(0,4),
-      png:paths.includes(png) ? png : null,
       views:[{label:'Vista completa', path:'SVG/'+id+'.svg', key:''}, ...details]
     };
   });

@@ -7,7 +7,7 @@ Ricostruzioni vettoriali degli home computer visti dall’alto. Scegli un modell
 [![Amstrad CPC 464](SVG/Amstrad_CPC_464.svg)](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464)
 
 - [SVG](SVG/) contiene i modelli vettoriali completi.
-- [PNG](PNG/) contiene le immagini ad alta risoluzione con sfondo trasparente.
+- Nella galleria puoi scaricare ogni tavola o dettaglio in SVG o PNG, con lo sfondo originale.
 - [SVG/More](SVG/More/) raccoglie tastiere, loghi, targhette e altri particolari.
 
 ## Consultazione
@@ -36,9 +36,17 @@ Per consultare la raccolta offline, scarica il repository, estrai i file e apri 
 
 Nella scheda del [Commodore 116](https://zurillion.github.io/RetroAssets/#Commodore_116), apri [Confronto con il Plus/4](https://zurillion.github.io/RetroAssets/#Commodore_116/confronto) per vedere le due scocche alla stessa scala. La larghezza del 116 è stimata in circa l’80% di quella del Plus/4 dalla fotografia dei due esemplari insieme.
 
+### Scaricare un PNG
+
+Apri la scheda del computer o un dettaglio, scegli il lato lungo accanto a **PNG** e premi il pulsante. Puoi scegliere 1024, 2048, 4096 (valore iniziale) o 8192 pixel. Il browser ricorda la scelta e genera il file localmente dallo SVG, conservando proporzioni e trasparenza. Il download comprende l'intera vista selezionata, anche durante lo zoom. La risoluzione massima dipende dalla memoria e dai limiti del browser.
+
+Se apri `index.html` dal disco, al primo download PNG da un file locale scegli la cartella **SVG** del progetto. Il browser può chiedere conferma per leggere i file della cartella. Rimangono sul dispositivo. In alternativa puoi servire il progetto da un server locale.
+
+I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b91dd7414bf2d33b8d28ddb6/PNG) restano consultabili nella versione precedente.
+
 ### Mouse
 
-**Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Il browser genera il PNG senza mouse a 4096 pixel sul lato lungo. Per i file locali usa un browser recente con supporto alla decompressione gzip.
+**Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
 Per 120 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 

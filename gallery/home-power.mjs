@@ -57,7 +57,6 @@ export function* homePowered(){
       const view={path:'SVG/'+base+'.svg'};
       if(visible) view.label=sceneInfo(id).label;
       if(!source.startsWith('SVG/More/')){
-        view.png='PNG/'+base+'.png';
         view.thumb='gallery/thumbs/'+base+'.webp';
       }
       yield {source,view,svg:svg.replace(/[ \t]+$/gm,'')};

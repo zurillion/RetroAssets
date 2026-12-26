@@ -7,10 +7,10 @@
   <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css?v=55c1fb4d446e">
-  <script defer src="gallery/inventory.js?v=9f84a8381655"></script>
-  <script defer src="gallery/models.js?v=50a50291f7fe"></script>
-  <script defer src="gallery/app.js?v=f58b78f0fb27"></script>
+  <link rel="stylesheet" href="gallery/style.css?v=8c7fe9ac4481">
+  <script defer src="gallery/inventory.js?v=aa45c1ec17ab"></script>
+  <script defer src="gallery/models.js?v=e2f56ef73ac7"></script>
+  <script defer src="gallery/app.js?v=4df82a2e756c"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -177,7 +177,17 @@
         </div>
         <div class="downloads">
           <a id="svg-file" class="pill" download><svg><use href="#i-download"/></svg>SVG</a>
-          <a id="png-file" class="pill" download><svg><use href="#i-download"/></svg>PNG</a>
+          <div class="png-export">
+            <select id="png-size" aria-label="Lato lungo del PNG in pixel" title="Lato lungo del PNG">
+              <option value="1024">1024 px</option>
+              <option value="2048">2048 px</option>
+              <option value="4096" selected>4096 px</option>
+              <option value="8192">8192 px</option>
+            </select>
+            <button type="button" id="png-file" disabled><svg><use href="#i-download"/></svg>PNG</button>
+          </div>
+          <output id="png-status" role="status"></output>
+          <input type="file" id="svg-folder" webkitdirectory multiple hidden>
         </div>
       </div>
     </div>

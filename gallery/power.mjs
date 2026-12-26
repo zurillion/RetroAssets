@@ -70,7 +70,6 @@ function light(id,source) {
   const view = {path:'SVG/'+key+'.svg'};
   if (visible) view.label = p.label;
   if (!source.startsWith('SVG/More/')) {
-    view.png = 'PNG/'+key+'.png';
     view.thumb = 'gallery/thumbs/'+key+'.webp';
   }
   const description = visible ? 'Schermo acceso con '+p.label+', '+p.document+'.' : 'Spia di funzionamento accesa.';
@@ -104,5 +103,5 @@ export function powerIndex() {
   return Object.fromEntries([...poweredAssets()].map(({source,view})=>[source,view]));
 }
 export function powerFiles(views) {
-  return Object.values(views).flatMap(v=>v.png?[v.path,v.png,v.thumb]:[v.path]);
+  return Object.values(views).flatMap(v=>v.thumb?[v.path,v.thumb]:[v.path]);
 }
