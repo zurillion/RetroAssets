@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 157 computer con tastiera separata e 164 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 156 computer con tastiera separata e 164 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -112,7 +112,6 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [PowerBook Duo 280c con Duo Dock II](https://zurillion.github.io/RetroAssets/#PowerBook_DuoDockII_280c/tastiera) | 950 | 625 | 152,0% |
 | [Acorn Archimedes A305](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A305/tastiera) | 838 | 850 | 98,6% |
 | [Acorn Archimedes A310](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A310/tastiera) | 838 | 850 | 98,6% |
-| [Acorn Archimedes A410 · annunciato](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A410/tastiera) | 838 | 850 | 98,6% |
 | [Acorn Archimedes A440](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A440/tastiera) | 838 | 850 | 98,6% |
 | [Acorn Archimedes A410/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A410rev1/tastiera) | 838 | 850 | 98,6% |
 | [Acorn Archimedes A420/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A420rev1/tastiera) | 838 | 850 | 98,6% |

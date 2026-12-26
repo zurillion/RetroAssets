@@ -22,7 +22,7 @@ Tavole vettoriali ricostruite da fotografie. Le larghezze riportate in [TASTIERE
 
 ## Archimedes e BBC A3000
 
-- [A305 e A310](https://chrisacorns.computinghistory.org.uk/Computers/A300.html) con tasti funzione rossi e simbolo BBC. Per [A410 e A440](https://chrisacorns.computinghistory.org.uk/Computers/A400.html) si usa la versione professionale. **L’A410 è una ricostruzione ipotetica dell’annuncio del 1987**. Non è confermata la vendita. L’A410/1 del 1989 appartiene alla [serie successiva](https://chrisacorns.computinghistory.org.uk/Computers/A4001.html).
+- [A305 e A310](https://chrisacorns.computinghistory.org.uk/Computers/A300.html) con tasti funzione rossi e simbolo BBC. Per l’[A440](https://chrisacorns.computinghistory.org.uk/Computers/A400.html) si usa la versione professionale. L’A410/1 del 1989 appartiene alla [serie successiva](https://chrisacorns.computinghistory.org.uk/Computers/A4001.html).
 - Per [A3000](https://chrisacorns.computinghistory.org.uk/docs/Acorn/DN/Acorn_DevNL15.pdf) e [A540](https://chrisacorns.computinghistory.org.uk/docs/Acorn/DN/Acorn_DevNL20.pdf) si seguono i resoconti della fiera nelle newsletter Acorn. Il mouse esterno ha tre pulsanti.
 - [Arthur](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_Archimedes_A310) e [RISC OS 2](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Acorn_A3000) usano il reticolo a 640 × 256 con pixel rettangolari. Le finestre illustrano sessioni d’uso. Il monitor Acorn AKF12 è un abbinamento RGB rappresentativo, anche come accessorio successivo alle prime forniture. Le misure del telaio, le posizioni delle targhette e la forma dei pulsanti variano con la revisione.
 
@@ -39,13 +39,13 @@ Per l’[A4](https://zurillion.github.io/RetroAssets/?power=1#Acorn_A4) si seguo
 
 ## Manutenzione
 
-Le sei tappe aggiungono 35 configurazioni, comprese le varianti e l’Olivetti. Gli indirizzi originari di BBC Micro e Acorn Electron restano validi. I profili video sono associati al computer in `gallery/home-systems.mjs`. Le tavole ARM usano `gallery/acorn-desktop.mjs`. Rigenerare le viste con `node gallery/render-home.mjs`, poi eseguire `node gallery/update.mjs` e `node gallery/check.mjs`. Le tastiere, le sagome dei controller e gli abbinamenti sono descritti anche in [TASTIERE.md](TASTIERE.md) e [MOUSE.md](MOUSE.md).
+Le sei tappe aggiungono 34 configurazioni, comprese le varianti e l’Olivetti. Gli indirizzi originari di BBC Micro e Acorn Electron restano validi. I profili video sono associati al computer in `gallery/home-systems.mjs`. Le tavole ARM usano `gallery/acorn-desktop.mjs`. Rigenerare le viste con `node gallery/render-home.mjs`, poi eseguire `node gallery/update.mjs` e `node gallery/check.mjs`. Le tastiere, le sagome dei controller e gli abbinamenti sono descritti anche in [TASTIERE.md](TASTIERE.md) e [MOUSE.md](MOUSE.md).
 
 ## Confronti fotografici dei frontali ARM
 
 | Tavole | Riferimenti e limiti |
 | --- | --- |
-| A305, A310, A410 e A440 | [A310](https://chrisacorns.computinghistory.org.uk/Pics/A3101A.JPG) e [A440](https://chrisacorns.computinghistory.org.uk/Pics/A440A.JPG) per la fessura asimmetrica. Il frontale [A305 restaurato](https://ctrl-alt-rees.com/2020-08-18-archimedes-restoration-update-video-audio-mods-keyboard-rebuild.html) conferma la fessura. La tastiera di quell’esemplare è diversa. L’A410 resta ipotetico. |
+| A305, A310 e A440 | [A310](https://chrisacorns.computinghistory.org.uk/Pics/A3101A.JPG) e [A440](https://chrisacorns.computinghistory.org.uk/Pics/A440A.JPG) per la fessura asimmetrica. Il frontale [A305 restaurato](https://ctrl-alt-rees.com/2020-08-18-archimedes-restoration-update-video-audio-mods-keyboard-rebuild.html) conferma la fessura. La tastiera di quell’esemplare è diversa. |
 | A410/1, A420/1, A440/1 e A540 | [Lettore A410/1](https://chrisacorns.computinghistory.org.uk/Pics/Acorn_A41012A.jpg), [targhetta 420/1](https://chrisacorns.computinghistory.org.uk/Pics/A4202B.jpg), [440/1](https://www.computinghistory.org.uk/det/6025/Acorn-Archimedes-A440-1/) e [spie del 540](https://chrisacorns.computinghistory.org.uk/Pics/A5401B.jpg). La grafica è ridisegnata. Il colore dei tasti funzione può cambiare con la tastiera abbinata. |
 | A3000, A3010 e A3020 | [Griglie e marchio A3000](https://chrisacorns.computinghistory.org.uk/Pics/A30002A.jpg), [A3010 verde](https://chrisacorns.computinghistory.org.uk/Pics/A30102B.jpg) e [A3020 rosso](https://chrisacorns.computinghistory.org.uk/Pics/A3020C-2.jpg). |
 | A4000 e A5000 | [A4000](https://chrisacorns.computinghistory.org.uk/Pics/A40001-B.jpg) e [A5000](https://chrisacorns.computinghistory.org.uk/Pics/A5000A1.jpg). Sul secondo si distinguono il vano inferiore e le spie sopra il marchio. Posizione delle spie sul primo approssimata. |
