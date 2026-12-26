@@ -52,7 +52,7 @@ Per 156 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 297 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 301 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 298 disegni, varianti comprese. Su 176 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 122 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 302 disegni, varianti comprese. Su 180 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 122 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -281,6 +281,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
 | 1984 | [ZX Spectrum portoghese](https://loadzx.com/timexcomputerworld/zxspectrum/) · Variante con scocca nera ricavata dallo stampo del TS 1500 e targhetta argentata. [Anno di produzione indicativo](https://www.sinclaircollection.site/?page_id=425), mese non documentato. |
 | 1984 | [Timex Computer 2048](https://oldcomputer.info/8bit/timex2048/index.htm) · [Edizione PAL portoghese](https://loadzx.com/timexcomputerworld/tc2048/). |
+| 1984 | [Acorn Electron + Plus 3](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus3) · Lettore da 3½″ sul fianco e ADFS. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_Plus3UG.pdf#page=15). |
+| 1984 | [Acorn BBC Micro Model B · Germania](https://zurillion.github.io/RetroAssets/#BBC_Export_DE) · Anno indicativo. Econet e avvio Acorn OS. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCBDE.html). |
+| 1984 | [Acorn BBC Micro Model B · USA](https://zurillion.github.io/RetroAssets/#BBC_Export_US) · UNB09 con sintesi vocale e BASIC III. [Fonte](https://www.computinghistory.org.uk/det/33658/Acorn-BBC-Micro-%28US-Model-UNB09%29/). |
 | Gennaio 1984 | [Apple Macintosh](https://zurillion.github.io/RetroAssets/#Macintosh_128K) · Il disegno del 128K vale anche per il 512K di settembre 1984 e il 512Ke beige di aprile 1986. I tre modelli USA hanno la stessa vista frontale con mela incassata e tastiera M0110. La data in galleria indica il debutto del primo. [Cronologia e varianti hardware](https://earlymacintosh.org/). |
 | Gennaio 1984 | [Commodore SX-64](https://zurillion.github.io/RetroAssets/#Commodore_SX-64) · [CES con il nome SX-64](https://www.commodore.ca/gallery/magazines/gazette/Compute-Gazette-Issue-79.pdf#page=20). [Unità frontale sul sostegno](https://www.zimmers.net/cbmpics/csx64s.html) con CRT a colori da 5″ spento, vano superiore e floppy da 5¼″. [Tastiera USA](https://commons.wikimedia.org/wiki/File:Commodore_SX-64.jpg) vista dall’alto. Scala e cavo stimati. |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
@@ -290,6 +293,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1984 | [Oric Atmos](https://www.computinghistory.org.uk/det/527/oric-atmos/) · versione da 48 KB, presentata a gennaio al [Which Computer? Show](https://www.defence-force.org/computing/oric/library/lib_magazine/oricowner/files/OricOwner_06.pdf#page=5) |
 | Aprile 1984 | [Apple IIc](https://www.apple2history.org/history/ah08/) · presentato negli Stati Uniti il 24 aprile |
 | Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore 16](https://www.commodore.ca/gallery/magazines/ahoy/Ahoy-issue-09.pdf#page=7), [Commodore 116](https://retronomicon.wordpress.com/2011/06/24/commodore-c-116/) e [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · per i tre Commodore si usa la data di presentazione al CES di giugno. Il Plus/4 era stato annunciato a gennaio come Commodore 264 |
+| Settembre 1984 | [Acorn Electron + Plus 1](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus1) · Espansione posteriore con due vani cartuccia. [Fonte](https://www.acornelectron.co.uk/info/electron/acorn_computers/Acorn-Electron-Plus-1.html). |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | 1985 | [Timex Computer 2068](https://www.zxpress.ru/en/ezines/subliminal-extacy/03/history-of-timex-in-portugal-development-of-tc2068-and-tc2048-computers-tos-operating-system-with) · Anno indicativo della famiglia portoghese per entrambe le [finiture argento e nera](https://loadzx.com/timexcomputerworld/tc2068/). |

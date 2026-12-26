@@ -3,6 +3,7 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  usbasic:['BBC BASIC III · MODE 1 USA',40,25,white,black,black,8,8],
   dosplus:['DOS Plus · testo',80,25,white,black,black,8,10],
   domesday:['BBC Domesday · grafica su videodisco',320,256,white,black,black,1,1],
   atom:['Acorn Atom · testo 32 × 16',32,16,white,black,black,8,12],
@@ -114,10 +115,14 @@ export function raster(id,internal) {
       rect(0,4,320,15,'#99deea');label('Turn left   Forward   Turn right',25,8,'#243455');
       rect(0,236,320,15,'#86d2ec');label('Help  Play  View  Move  Contents',25,240,'#143848');break;
     }
+    case 'usbasic':
+      lines(0,0,'>COLOR 2');line(0,1,'>PRINT "ACORN"','#ffff00');line(0,2,'ACORN','#ffff00');line(0,3,'>','#ffff00');rect(8,31,8,1,'#ffff00');break;
     case 'atom':
       lines(0,0,'ACORN ATOM','','>');block(1,2);break;
     case 'bbc':case 'electron':{
-      const boot=id==='BBC_Master_Turbo'?['Acorn TUBE 65C102 Co-Processor','','Acorn ADFS','','BASIC','','>']:
+      const boot=id==='BBC_Export_DE'?['Acorn OS 32K','','Econet Station 001','','BASIC','','>']:
+        id==='Acorn_Elk_Plus3'?['Acorn Electron','','Acorn ADFS','','BASIC','','>']:
+        id==='BBC_Master_Turbo'?['Acorn TUBE 65C102 Co-Processor','','Acorn ADFS','','BASIC','','>']:
         id==='BBC_Master_ET'?['Acorn MOS','','Econet Station 001','','BASIC','','>']:
         /^(BBC_Master_|Olivetti_)/.test(id)?['Acorn MOS','','Acorn ADFS','','BASIC','','>']:
         id==='BBC_Model_A'?['BBC Computer 16K','','BASIC','','>']:

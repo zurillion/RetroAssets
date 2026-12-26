@@ -155,6 +155,9 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      'BBC_Export_US',
+      'BBC_Export_DE',
+      'Acorn_Elk_Plus3',
       'Olivetti_Prodest_PC_128S',
       'BBC_Master_512',
       'BBC_Master_ET',

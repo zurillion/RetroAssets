@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["BBC_Export_US", "Acorn", "BBC Micro Model B · USA", "#e4b7a9", "", "", "BBC Micro Model B · USA UNB09 con sintesi vocale e BASIC III. usbasic BBC BASIC", "USA"],
+  ["BBC_Export_DE", "Acorn", "BBC Micro Model B · Germania", "#e4b7a9", "", "", "BBC Micro Model B · Germania Anno indicativo. Econet e avvio Acorn OS. bbc BBC BASIC", "Germania"],
+  ["Acorn_Elk_Plus3", "Acorn", "Electron + Plus 3", "#e4b7a9", "", "", "Electron + Plus 3 Lettore da 3½″ sul fianco e ADFS. electron BBC BASIC", "Regno Unito"],
+  ["Acorn_Elk_Plus1", "Acorn", "Electron + Plus 1", "#e4b7a9", "", "", "Electron + Plus 1 Espansione posteriore con due vani cartuccia. electron BBC BASIC", "Regno Unito"],
   ["BBC_Master_AIV", "Acorn", "BBC Master AIV · Domesday", "#e4b7a9", "", "", "BBC Master AIV · Domesday Postazione Domesday, Philips VP415 e trackerball. domesday BBC BASIC", "Regno Unito"],
   ["Olivetti_Prodest_PC_128S", "Olivetti", "Prodest PC 128 S", "#e4b7a9", "", "", "Prodest PC 128 S Variante italiana del Master Compact. bbc BBC BASIC", "Italia"],
   ["BBC_Master_Compact", "Acorn", "BBC Master Compact", "#e4b7a9", "", "", "BBC Master Compact Unità disco da 3½″ separata. bbc BBC BASIC", "Regno Unito"],
@@ -170,7 +174,7 @@ const models = [
   ['TRS-80_Color_Computer_1_Logo_SX', 'Radio Shack', 'TRS-80 Color Computer 1', '#efc3b0', 'Logo a sinistra', 'TRS-80_Color_Computer_1', 'Tandy CoCo 1'],
   ['TRS-80_Color_Computer_2_64K', 'Radio Shack', 'TRS-80 Color Computer 2', '#cfc8e6', '64K', 'TRS-80_Color_Computer_2', 'Tandy CoCo 2 Colour'],
   ['Philips_VG-8020', 'Philips', 'VG-8020', '#acd7d2', '', '', 'MSX MSX1 VG8020 Philips MSX VG 8020'],
-  ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC'],
+  ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC Electron tedesco Germania German GLA01'],
   ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81'],
   ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY'],
   ['Commodore_VIC-20', 'Commodore', 'Commodore VIC-20', '#acd7d2', '', '', 'CBM VC20 VIC20 arcobaleno VIC1001 VIC-1001 Giappone katakana PET Microgramma Eurostile Euro'],
@@ -453,6 +457,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  BBC_Export_US: '1984',
+  BBC_Export_DE: '1984',
+  Acorn_Elk_Plus3: '1984',
+  Acorn_Elk_Plus1: '1984-09',
   BBC_Master_AIV: '1986-11',
   Olivetti_Prodest_PC_128S: '1987',
   BBC_Master_Compact: '1986-09',
@@ -772,7 +780,7 @@ const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  laserdisc: 'Lettore LaserDisc', lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  retro: 'Pannello posteriore', espansione: 'Espansione', laserdisc: 'Lettore LaserDisc', lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };
