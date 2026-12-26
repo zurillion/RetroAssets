@@ -1,3 +1,4 @@
+import { finder } from './finder.mjs';
 import { jaguar } from './aqua.mjs';
 import { macType } from './mac-type.mjs';
 
@@ -10,8 +11,8 @@ const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('');
 
 export function desktop({w,h,mono,scene,version,system,document: title}) {
   if (version.startsWith('10.')) {
-    const scene = jaguar[w+'x'+h];
-    if (!scene) throw new Error('Scena Jaguar mancante per '+w+' × '+h);
+    const scene = finder[version.slice(0,4)+'-'+w+'x'+h] || jaguar[w+'x'+h];
+    if (!scene) throw new Error('Scena Aqua mancante per '+w+' × '+h);
     return scene;
   }
   const {text,measure,defs} = macType();

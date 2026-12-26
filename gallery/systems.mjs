@@ -1,6 +1,17 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  iBook_G4_14: ["10.3", 1024, 768, "finder", "Documents", {"width": 860, "label": "LCD 14,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_G4_12: ["10.3", 1024, 768, "finder", "Documents", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_G3_14: ["9.2.1", 1024, 768, "movie", "QuickTime", {"width": 860, "label": "LCD 14,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_G3_12: ["9.1", 1024, 768, "finder", "Macintosh HD", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_Clamshell_FW_SE_Key_Lime: ["9.0.4", 800, 600, "paint", "Landscape", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_Clamshell_FW_SE_Graphite: ["9.0.4", 800, 600, "chart", "School", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_Clamshell_FW_Key_Lime: ["9.0.4", 800, 600, "movie", "Movie", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_Clamshell_FW_Indigo: ["9.0.4", 800, 600, "wave", "Sound", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_Clamshell_SE_Graphite: ["9.0", 800, 600, "notes", "Notebook", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_Clamshell_Tangerine: ["8.6", 800, 600, "finder", "Macintosh HD", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
+  iBook_Clamshell_Blueberry: ["8.6", 800, 600, "paint", "Sunrise", {"width": 738, "label": "LCD 12,1″ TFT", "levels": 0, "control": "trackpad"}],
   iMac_G3_Blue_Dalmatian: ["9.1", 1024, 768, "chart", "Sales", {"width": 566, "label": "CRT 15″ colore", "levels": 0}],
   iMac_G3_Flower_Power: ["9.1", 1024, 768, "notes", "Welcome", {"width": 566, "label": "CRT 15″ colore", "levels": 0}],
   iMac_G3_Snow: ["9.0.4", 1024, 768, "wave", "Music", {"width": 566, "label": "CRT 15″ colore", "levels": 0}],

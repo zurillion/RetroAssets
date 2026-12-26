@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["iBook_G4", "Apple", "iBook G4", "#d4dfe3", "", "", "Macintosh PowerPC iBook G4 LCD 12,1″ TFT 800 MHz", "Tastiera integrata USA · trackpad"],
+  ["iBook_G3", "Apple", "iBook G3 Dual USB", "#d4dfe3", "", "", "Macintosh PowerPC iBook G3 Dual USB LCD 12,1″ TFT 500 MHz", "Tastiera integrata USA · trackpad"],
+  ["iBook_Clamshell", "Apple", "iBook Clamshell", "#008fab", "", "", "Macintosh PowerPC iBook Clamshell LCD 12,1″ TFT 300 MHz", "Tastiera integrata USA · trackpad"],
   ["iMac_G3", "Apple", "iMac G3", "#0086a4", "", "", "Macintosh PowerPC iMac G3 CRT 15″ colore 233 MHz", "Apple USB Keyboard M2452 USA"],
   ["PowerBook_G4_Aluminium_17", "Apple", "PowerBook G4 Aluminium 17″", "#aec7db", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Aluminium_17 LCD 17″ colore attivo trackpad G4 17 1.0", "Tastiera integrata USA · trackpad"],
   ["PowerBook_G4_Aluminium_15", "Apple", "PowerBook G4 Aluminium 15″", "#aec7db", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_G4_Aluminium_15 LCD 15,2″ colore attivo trackpad G4 15 1.25", "Tastiera integrata USA · trackpad"],
@@ -191,6 +194,9 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  iBook_G4: {"cover": "12", "comparison": null, "variants": [["12", "12,1″", "#d4dfe3", "800 MHz", "Tastiera integrata USA · trackpad"], ["14", "14,1″", "#d4dfe3", "933 MHz", "Tastiera integrata USA · trackpad"]]},
+  iBook_G3: {"cover": "12", "comparison": null, "variants": [["12", "12,1″", "#d4dfe3", "500 MHz", "Tastiera integrata USA · trackpad"], ["14", "14,1″", "#d4dfe3", "600 MHz", "Tastiera integrata USA · trackpad"]]},
+  iBook_Clamshell: {"cover": "Blueberry", "comparison": null, "variants": [["Blueberry", "Blueberry", "#008fab", "300 MHz", "Tastiera integrata USA · trackpad"], ["Tangerine", "Tangerine", "#f2791e", "300 MHz", "Tastiera integrata USA · trackpad"], ["SE_Graphite", "Graphite SE", "#526472", "366 MHz", "Tastiera integrata USA · trackpad"], ["FW_Indigo", "Indigo FireWire", "#153894", "366 MHz", "Tastiera integrata USA · trackpad"], ["FW_Key_Lime", "Key Lime FireWire", "#a7d823", "366 MHz", "Tastiera integrata USA · trackpad"], ["FW_SE_Graphite", "Graphite SE FireWire", "#526472", "466 MHz", "Tastiera integrata USA · trackpad"], ["FW_SE_Key_Lime", "Key Lime SE FireWire", "#a7d823", "466 MHz", "Tastiera integrata USA · trackpad"]]},
   iMac_G3: {"cover": "Bondi_Blue", "comparison": "fianco", "variants": [["Bondi_Blue", "Bondi Blue · cassetto", "#0086a4", "233 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Blueberry", "Blueberry · cassetto", "#008fab", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Lime", "Lime · cassetto", "#69ba38", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Tangerine", "Tangerine · cassetto", "#f2791e", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Strawberry", "Strawberry · cassetto", "#df4370", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Tray_Grape", "Grape · cassetto", "#7652a4", "266 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Blueberry", "Blueberry · fessura", "#008fab", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Lime", "Lime · fessura", "#69ba38", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Tangerine", "Tangerine · fessura", "#f2791e", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Strawberry", "Strawberry · fessura", "#df4370", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Slot_Grape", "Grape · fessura", "#7652a4", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Graphite", "Graphite · fessura", "#526472", "400 MHz", "Apple USB Keyboard M2452 USA"], ["Indigo", "Indigo · fessura", "#153894", "400 MHz", "Apple Pro Keyboard M7803 USA"], ["Ruby", "Ruby · fessura", "#af1834", "400 MHz", "Apple Pro Keyboard M7803 USA"], ["Sage", "Sage · fessura", "#4b8972", "450 MHz", "Apple Pro Keyboard M7803 USA"], ["Snow", "Snow · fessura", "#d4dfe3", "500 MHz", "Apple Pro Keyboard M7803 USA"], ["Flower_Power", "Flower Power · fessura", "#ef9779", "500 MHz", "Apple Pro Keyboard M7803 USA"], ["Blue_Dalmatian", "Blue Dalmatian · fessura", "#77badc", "500 MHz", "Apple Pro Keyboard M7803 USA"]]},
   Power_Macintosh_5400: {
     cover: '120',
@@ -423,6 +429,20 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  iBook_G4_14: '2003-10',
+  iBook_G4_12: '2003-10',
+  iBook_G4: '2003-10',
+  iBook_G3_14: '2002-01',
+  iBook_G3_12: '2001-05',
+  iBook_G3: '2001-05',
+  iBook_Clamshell_FW_SE_Key_Lime: '2000-09',
+  iBook_Clamshell_FW_SE_Graphite: '2000-09',
+  iBook_Clamshell_FW_Key_Lime: '2000-09',
+  iBook_Clamshell_FW_Indigo: '2000-09',
+  iBook_Clamshell_SE_Graphite: '2000-02',
+  iBook_Clamshell_Tangerine: '1999-07',
+  iBook_Clamshell_Blueberry: '1999-07',
+  iBook_Clamshell: '1999-07',
   iMac_G3_Blue_Dalmatian: '2001-02',
   iMac_G3_Flower_Power: '2001-02',
   iMac_G3_Snow: '2000-07',

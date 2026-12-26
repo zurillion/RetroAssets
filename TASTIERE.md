@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 124 computer con tastiera separata e 133 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 124 computer con tastiera separata e 144 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -175,6 +175,17 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [PowerBook G4 Aluminium 12″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_12/tastiera) | 807 | 831 | 97,1% |
 | [PowerBook G4 Aluminium 15″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_15/tastiera) | 845 | 1044 | 80,9% |
 | [PowerBook G4 Aluminium 17″](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Aluminium_17/tastiera) | 845 | 1176 | 71,9% |
+| [iBook Clamshell Blueberry](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_Blueberry/tastiera) | 805 | 1032 | 78,0% |
+| [iBook Clamshell Tangerine](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_Tangerine/tastiera) | 805 | 1032 | 78,0% |
+| [iBook Clamshell Graphite SE](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_SE_Graphite/tastiera) | 805 | 1032 | 78,0% |
+| [iBook Clamshell Indigo FireWire](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_FW_Indigo/tastiera) | 805 | 1032 | 78,0% |
+| [iBook Clamshell Key Lime FireWire](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_FW_Key_Lime/tastiera) | 805 | 1032 | 78,0% |
+| [iBook Clamshell Graphite SE FireWire](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_FW_SE_Graphite/tastiera) | 805 | 1032 | 78,0% |
+| [iBook Clamshell Key Lime SE FireWire](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_FW_SE_Key_Lime/tastiera) | 805 | 1032 | 78,0% |
+| [iBook G3 Dual USB 12,1″](https://zurillion.github.io/RetroAssets/#iBook_G3_12/tastiera) | 805 | 855 | 94,2% |
+| [iBook G3 Dual USB 14,1″](https://zurillion.github.io/RetroAssets/#iBook_G3_14/tastiera) | 805 | 969 | 83,1% |
+| [iBook G4 12,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_12/tastiera) | 805 | 855 | 94,2% |
+| [iBook G4 14,1″](https://zurillion.github.io/RetroAssets/#iBook_G4_14/tastiera) | 805 | 969 | 83,1% |
 | [Acorn Electron](https://zurillion.github.io/RetroAssets/#Acorn_Electron/tastiera) | 831 | 990 | 83,9% |
 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200/tastiera) · [Amiga 1200 HD](https://zurillion.github.io/RetroAssets/#Amiga_1200_HD/tastiera) · [Amiga 500](https://zurillion.github.io/RetroAssets/#Amiga_500/tastiera) · [Amiga 500 A500](https://zurillion.github.io/RetroAssets/#Amiga_500_A500/tastiera) · [Amiga 500 Plus](https://zurillion.github.io/RetroAssets/#Amiga_500_Plus/tastiera) · [Amiga 500 Prima serie](https://zurillion.github.io/RetroAssets/#Amiga_500_Prima_serie/tastiera) | 939 | 980 | 95,8% |
 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600/tastiera) · [Amiga 600 HD](https://zurillion.github.io/RetroAssets/#Amiga_600_HD/tastiera) | 699 | 750 | 93,2% |
