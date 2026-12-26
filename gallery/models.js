@@ -1,5 +1,13 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["PowerBook_180c", "Apple", "PowerBook 180c", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_180c LCD 8,4″ colore attivo trackball 180c", "Tastiera integrata USA · trackball"],
+  ["PowerBook_180", "Apple", "PowerBook 180", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_180 LCD 9,8″ 16 grigi attivo trackball 180", "Tastiera integrata USA · trackball"],
+  ["PowerBook_165c", "Apple", "PowerBook 165c", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_165c LCD 8,9″ colore passivo trackball 165c", "Tastiera integrata USA · trackball"],
+  ["PowerBook_165", "Apple", "PowerBook 165", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_165 LCD 9,8″ 16 grigi passivo trackball 165", "Tastiera integrata USA · trackball"],
+  ["PowerBook_160", "Apple", "PowerBook 160", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_160 LCD 9,8″ 16 grigi passivo trackball 160", "Tastiera integrata USA · trackball"],
+  ["PowerBook_150", "Apple", "PowerBook 150", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_150 LCD 9,5″ 4 grigi passivo trackball 150", "Tastiera integrata USA · trackball"],
+  ["PowerBook_145B", "Apple", "PowerBook 145B", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_145B LCD 9,8″ monocromatico passivo trackball 145B", "Tastiera integrata USA · trackball"],
+  ["PowerBook_145", "Apple", "PowerBook 145", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_145 LCD 9,8″ monocromatico passivo trackball 145", "Tastiera integrata USA · trackball"],
   ["PowerBook_170", "Apple", "PowerBook 170", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_170 LCD 9,8″ monocromatico attivo trackball 170", "Tastiera integrata USA · trackball"],
   ["PowerBook_140", "Apple", "PowerBook 140", "#ddc9ae", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_140 LCD 9,8″ monocromatico passivo trackball 140", "Tastiera integrata USA · trackball"],
   ["PowerBook_100", "Apple", "PowerBook 100", "#bbcfd9", "", "", "Macintosh PowerBook Apple portatile laptop notebook PowerBook_100 LCD 9″ monocromatico passivo trackball 100", "Tastiera integrata USA · trackball"],
@@ -383,6 +391,14 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  PowerBook_180c: '1993-06',
+  PowerBook_180: '1992-10',
+  PowerBook_165c: '1993-02',
+  PowerBook_165: '1993-08',
+  PowerBook_160: '1992-10',
+  PowerBook_150: '1994-07',
+  PowerBook_145B: '1993-06',
+  PowerBook_145: '1992-08',
   PowerBook_170: '1991-10',
   PowerBook_140: '1991-10',
   PowerBook_100: '1991-10',

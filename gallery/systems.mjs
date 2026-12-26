@@ -1,6 +1,14 @@
 // Versione, larghezza, altezza, scena e documento. Una scelta per disegno,
 // anche quando la macchina condivide lo schermo con un altro modello.
 export const systems = {
+  PowerBook_180c: ["7.1", 640, 480, "movie", "Sailing", {"width": 512, "control": "trackball", "label": "LCD 8,4″ colore attivo", "levels": 0}],
+  PowerBook_180: ["7.1", 640, 400, "calc", "Accounts", {"width": 633, "control": "trackball", "label": "LCD 9,8″ 16 grigi attivo", "levels": 16, "tone": [[21, 23, 30], [223, 230, 237]]}],
+  PowerBook_165c: ["7.1", 640, 400, "paint", "Marina", {"width": 575, "control": "trackball", "label": "LCD 8,9″ colore passivo", "levels": 0}],
+  PowerBook_165: ["7.1", 640, 400, "spread", "Budget", {"width": 633, "control": "trackball", "label": "LCD 9,8″ 16 grigi passivo", "levels": 16, "tone": [[27, 33, 49], [192, 205, 214]]}],
+  PowerBook_160: ["7.1", 640, 400, "notes", "Calendar", {"width": 633, "control": "trackball", "label": "LCD 9,8″ 16 grigi passivo", "levels": 16, "tone": [[27, 33, 49], [192, 205, 214]]}],
+  PowerBook_150: ["7.1.1", 640, 480, "chart", "Forecast", {"width": 579, "control": "trackball", "label": "LCD 9,5″ 4 grigi passivo", "levels": 4, "tone": [[27, 33, 49], [183, 199, 206]]}],
+  PowerBook_145B: ["7.1", 640, 400, "finder", "Macintosh HD", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico passivo", "levels": 2, "tone": [[31, 45, 65], [174, 198, 195]]}],
+  PowerBook_145: ["7.0.1", 640, 400, "write", "Journal", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico passivo", "levels": 2, "tone": [[31, 45, 65], [174, 198, 195]]}],
   PowerBook_170: ["7.0.1", 640, 400, "paint", "Sierra", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico attivo", "levels": 2, "tone": [[15, 20, 30], [222, 232, 238]]}],
   PowerBook_140: ["7.0.1", 640, 400, "spread", "Expenses", {"width": 633, "control": "trackball", "label": "LCD 9,8″ monocromatico passivo", "levels": 2, "tone": [[31, 45, 65], [174, 198, 195]]}],
   PowerBook_100: ["7.0.1", 640, 400, "calc", "Accounts", {"width": 582, "control": "trackball", "label": "LCD 9″ monocromatico passivo", "levels": 2, "tone": [[31, 45, 65], [174, 198, 195]]}],
