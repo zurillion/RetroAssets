@@ -42,9 +42,10 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
-| [Osborne Osborne Executive](https://zurillion.github.io/RetroAssets/#Osborne_Executive/tastiera) | 500 | 500 | 100,0% |
-| [Osborne Osborne 1A](https://zurillion.github.io/RetroAssets/#Osborne_1_A/tastiera) | 500 | 500 | 100,0% |
-| [Osborne Osborne 1](https://zurillion.github.io/RetroAssets/#Osborne_1_Beige/tastiera) | 500 | 500 | 100,0% |
+| [Apple I](https://zurillion.github.io/RetroAssets/#Apple_1/tastiera) | 305 | 394 | 77,4% |
+| [Osborne Executive](https://zurillion.github.io/RetroAssets/#Osborne_Executive/tastiera) | 500 | 500 | 100,0% |
+| [Osborne 1A](https://zurillion.github.io/RetroAssets/#Osborne_1_A/tastiera) | 500 | 500 | 100,0% |
+| [Osborne 1](https://zurillion.github.io/RetroAssets/#Osborne_1_Beige/tastiera) | 500 | 500 | 100,0% |
 | [Commodore CBM 256-80](https://zurillion.github.io/RetroAssets/#Commodore_CBM_256_80/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 128-80](https://zurillion.github.io/RetroAssets/#Commodore_CBM_128_80/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 8096-SK · fascia CBM](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096SK_CBM/tastiera) | 458 | 456 | 100,4% |
@@ -192,8 +193,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
-| [Osborne Osborne 4 Vixen](https://zurillion.github.io/RetroAssets/#Osborne_Vixen/tastiera) | 330 | 330 | 100,0% |
-| [Oric Oric Telestrat](https://zurillion.github.io/RetroAssets/#Oric_Telestrat/tastiera) | 1396 | 1840 | 75,9% |
+| [Apple II Plus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus/tastiera) | 1539 | 2304 | 66,8% |
+| [Apple II](https://zurillion.github.io/RetroAssets/#Apple_II/tastiera) | 1539 | 2304 | 66,8% |
+| [Osborne 4 Vixen](https://zurillion.github.io/RetroAssets/#Osborne_Vixen/tastiera) | 330 | 330 | 100,0% |
+| [Oric Telestrat](https://zurillion.github.io/RetroAssets/#Oric_Telestrat/tastiera) | 1396 | 1840 | 75,9% |
 | [Dragon Data Dragon 64](https://zurillion.github.io/RetroAssets/#Dragon_64/tastiera) | 1354 | 1610 | 84,1% |
 | [Jupiter Cantab Jupiter ACE](https://zurillion.github.io/RetroAssets/#Jupiter_Ace/tastiera) | 220 | 244 | 90,2% |
 | [Commodore MMF 9000](https://zurillion.github.io/RetroAssets/#Commodore_MMF_9000/tastiera) | 398 | 446 | 89,2% |

@@ -16,6 +16,16 @@ function device(file,prefix,w,unitScale) {
 }
 
 export function homeStation(id,view) {
+  if (id==='Apple_1' || id==='Apple_IIPlus') {
+    const kit=id==='Apple_1';
+    const crt=device('gallery/monitors/'+view.display,'crt',kit?462:508);
+    const pc=device('SVG/'+id,'pc',kit?804:810);
+    const extra=device('SVG/More/'+id+(kit?'_tastiera':'_lettore'),kit?'kb':'fd',kit?630:320);
+    const y=crt.h+18, h=y+pc.h+(kit?extra.h+16:0)+22;
+    const body=kit?crt.at(0)+pc.at(y)+extra.at(y+pc.h+16)
+      :'<g transform="translate(-166 0)">'+crt.at(0)+'</g><g transform="translate(266 0)">'+extra.at(crt.h-extra.h)+'</g>'+pc.at(y);
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="'+2*h+'" viewBox="-440 -10 880 '+h+'" role="img"><title>'+pc.title+' con monitor Sanyo e '+(kit?'tastiera ASCII esterna':'Disk II')+'</title>'+body+'</svg>\n';
+  }
   if (id==='TRS-80_Expanded') {
     const crt=device('gallery/monitors/RadioShack','crt',null,1);
     const base=device('SVG/More/'+id+'_frontale','ei',null,1);
@@ -33,6 +43,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+    Apple_II:890,
     Jupiter_Ace:454, Dragon_64:784, Oric_Telestrat:960,
     Commodore_CBM_610:870, Commodore_B128:870,
     Amstrad_CPC_464Plus:824, Amstrad_CPC_6128Plus:824,

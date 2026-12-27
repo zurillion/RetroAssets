@@ -242,7 +242,10 @@ function checkKeyboard(name, path) {
   check(Boolean(path) === (name !== 'Amiga_CD32'), 'Presenza tastiera · ' + name);
   if (!path) return;
   const body = file => read(file).toString().split('</defs>').at(-1).split('</svg>')[0].trim();
-  const full = body('SVG/' + name + '.svg');
+  // Apple-1 era una scheda. La tastiera ASCII esterna fa parte della postazione.
+  const full = name === 'Apple_1'
+    ? body(expectedViews[name].path).replaceAll('id="kb-', 'id="').replaceAll('url(#kb-', 'url(#')
+    : body('SVG/' + name + '.svg');
   const detail = body(path);
   check(detail.length > 0, 'Tastiera vuota · ' + name);
   if (full.includes(detail)) return;

@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Apple_IIPlus", "Apple", "Apple II Plus", "#e6cead", "", "", "Apple 2 Plus Apple ][+ II+ Applesoft", "USA · QWERTY"],
+  ["Apple_II", "Apple", "Apple II", "#e6cead", "", "", "Apple 2 Apple ][ Integer BASIC", "USA · QWERTY"],
+  ["Apple_1", "Apple", "Apple I", "#b4d7b8", "", "", "Apple-1 Apple 1 Wozniak 6502 Byte Shop", "Datanetics ASCII · accessorio di esempio"],
   ["Osborne_Vixen", "Osborne", "Osborne 4 Vixen", "#b7c8e2", "", "", "OCC 4 Vixen O4 CP/M Z80", "USA · QWERTY"],
   ["Osborne_Executive", "Osborne", "Osborne Executive", "#b7c8e2", "", "", "OCC 2 Executive CP/M Plus CP/M Z80", "USA · QWERTY"],
   ["Osborne_1", "Osborne", "Osborne 1 e 1A", "#dec49c", "", "", "OCC 1 1A OCC1 CP/M Z80", "USA · QWERTY"],
@@ -579,6 +582,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Apple_IIPlus': '1979-06',
+  'Apple_II': '1977-06',
+  'Apple_1': '1976-07',
   'Osborne_Vixen': '1984-11',
   'Osborne_Executive': '1983-04',
   'Osborne_1_A': '1982',
@@ -1001,6 +1007,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  processore: 'Processore e PIA',
   soundbox: 'NeXT Sound Box',
   guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', profile: 'ProFile', fianco: 'Fianco', diffusori: 'Apple Pro Speakers',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
