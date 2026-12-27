@@ -42,8 +42,10 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
-| [Commodore CBM 8096-SK](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096SK_CBM/tastiera) | 458 | 456 | 100,4% |
-| [Commodore CBM 8096-SK](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096SK_Filetti/tastiera) | 458 | 456 | 100,4% |
+| [Commodore CBM 256-80](https://zurillion.github.io/RetroAssets/#Commodore_CBM_256_80/tastiera) | 458 | 456 | 100,4% |
+| [Commodore CBM 128-80](https://zurillion.github.io/RetroAssets/#Commodore_CBM_128_80/tastiera) | 458 | 456 | 100,4% |
+| [Commodore CBM 8096-SK · fascia CBM](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096SK_CBM/tastiera) | 458 | 456 | 100,4% |
+| [Commodore CBM 8096-SK · doppio filetto](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096SK_Filetti/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 720](https://zurillion.github.io/RetroAssets/#Commodore_CBM_720/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 710](https://zurillion.github.io/RetroAssets/#Commodore_CBM_710/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 8296-D](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8296D/tastiera) | 458 | 456 | 100,4% |

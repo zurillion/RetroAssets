@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_CBM_256_80", "Commodore", "CBM 256-80", "#ddd5c7", "", "", "CBM-II serie 700 USA high profile 256K 720 80 colonne BASIC 4+", "USA · 94 tasti"],
+  ["Commodore_CBM_128_80", "Commodore", "CBM 128-80", "#ddd5c7", "", "", "CBM-II serie 700 USA high profile 128K 710 80 colonne BASIC 4+", "USA · 94 tasti"],
   ["Commodore_MMF_9000", "Commodore", "MMF 9000", "#e4e1d5", "", "", "PET CBM 9000 MicroMainFrame MMF9000 Waterloo 6809 6502 80 colonne", "Business · QWERTY"],
   ["Commodore_SuperPET", "Commodore", "SuperPET SP9000", "#e4e1d5", "", "", "PET CBM 9000 Super PET SP 9000 Waterloo 6809 6502 80 colonne", "Business · QWERTY"],
   ["Commodore_CBM_8096SK", "Commodore", "CBM 8096-SK", "#e3e1d7", "", "", "CBM 8096 SK 8096SK PET 96 KB 8032-SK 80 colonne BASIC 4.0", "Business · QWERTY"],
@@ -564,6 +566,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_CBM_256_80': '1983',
+  'Commodore_CBM_128_80': '1983',
   'Commodore_MMF_9000': '1981',
   'Commodore_SuperPET': '1981',
   'Commodore_CBM_8096SK_CBM': '1981',

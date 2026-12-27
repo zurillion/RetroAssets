@@ -33,6 +33,10 @@ pair(null,null,{
   pet80: 'Commodore_CBM_8096SK_Filetti Commodore_CBM_8096SK_CBM Commodore_MMF_9000',
   petPascal: 'Commodore_SuperPET'
 });
+pair(null,null,{
+  b710: 'Commodore_CBM_128_80',
+  b720: 'Commodore_CBM_256_80'
+});
 pair(null,null,{green:'Commodore_Educator_64',pet:'Commodore_Educator_64_4064 Commodore_Educator_64_PET',sx:'Commodore_SX-64'});
 pair('CBM1702','Commodore 1702',{
   b128:'Commodore_B128',
