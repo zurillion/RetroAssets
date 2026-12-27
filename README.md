@@ -54,7 +54,7 @@ Per 184 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 399 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 403 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 400 disegni, varianti comprese. Su 237 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 163 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 404 disegni, varianti comprese. Su 237 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 167 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 183 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 187 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -273,12 +273,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1981 | [PET 4032 Fat 40](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_017_1981_Oct.pdf#page=142) · anno della versione da 12″. [CBM 8096](https://collection.sciencemuseumgroup.org.uk/objects/co8411188) · data indicativa del museo, [targhetta specifica](https://www.vintagecomputer.net/commodore/8096/CBM_8096_label.jpg). |
 | 1981 | [CBM 8032-SK](https://www.iser.fau.de/2023/03/10/neuzugang-commodore-8032-sk-mit-ext-525-floppylaufwerk-i1901/) · anno indicativo dell’esemplare ISER, tastiera separata. |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
+| Aprile 1981 | [Osborne 1](OSBORNE.md) · Presentazione. |
 | Maggio 1981 | [Commodore VIC-20](https://www.computinghistory.org.uk/det/10388/VIC-20%20Released%20in%20Europe%20%26%20US) · uscita con il nome VIC-20 |
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
 | Dicembre 1981 | [Acorn BBC Micro Model B](https://www.computinghistory.org.uk/det/1345/Acorn-BBC-Micro-Model-B/) · lancio nel Regno Unito |
 | Dicembre 1981 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A) · 16 KB, avvio senza DFS. La scocca è comune al B. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCMicros.html). |
 | 1982 | [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7) · AZERTY a membrana. [Fonti](THOMSON.md). |
 | 1982 | [TDP-100](https://zurillion.github.io/RetroAssets/#TRS-80_TDP100) · System 100 da 16 KB, documentato nel 1982. [Fonti](RADIOSHACK.md). |
+| 1982 | [Osborne 1A](OSBORNE.md) · Seconda scocca. |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
@@ -294,6 +296,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
 | Gennaio 1983 | [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1) · Due lettori Twiggy e ProFile esterno. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
 | Marzo 1983 | [Atari 1200XL](https://www.atarimuseum.de/xl.htm) · primo modello della serie XL. Le proporzioni della scocca seguono le [specifiche Atari del dicembre 1982](https://atarimuseum.ctrl-alt-rees.com/computers/8bits/1200xl/1200XL_Test_Spec-23DEC82.pdf#page=2), la disposizione dei comandi è ricavata dalle fotografie |
+| Aprile 1983 | [Osborne Executive](OSBORNE.md) · Presentazione. |
 | Aprile 1983 | [TRS-80 Model 4](https://zurillion.github.io/RetroAssets/#TRS-80_M4) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
 | Settembre 1983 | [Timex Sinclair 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/) · Consegne rinviate da luglio. [Tastiera e scocca](https://loadzx.com/timexcomputerworld/ts1500/). |
@@ -326,6 +329,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1984 | [Acorn Electron + Plus 1](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus1) · Espansione posteriore con due vani cartuccia. [Fonte](https://www.acornelectron.co.uk/info/electron/acorn_computers/Acorn-Electron-Plus-1.html). |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
+| Novembre 1984 | [Osborne 4 Vixen](OSBORNE.md) · Data del Centre for Computing History. |
 | 1985 | [TRS-80 Model 4D](https://zurillion.github.io/RetroAssets/#TRS-80_4D) · Ultima serie, fine 1985 senza mese certo. [Fonti](RADIOSHACK.md). |
 | 1985 | [Timex Computer 2068](https://www.zxpress.ru/en/ezines/subliminal-extacy/03/history-of-timex-in-portugal-development-of-tc2068-and-tc2048-computers-tos-operating-system-with) · Anno indicativo della famiglia portoghese per entrambe le [finiture argento e nera](https://loadzx.com/timexcomputerworld/tc2068/). |
 | 1985 | [Thomson TO9](https://zurillion.github.io/RetroAssets/#Thomson_TO9) · AZERTY separata · 81 tasti. [Fonti](THOMSON.md). |

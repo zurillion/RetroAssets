@@ -34,3 +34,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 - ACE · Profondità dei due gradini, glifi e marchio da foto. Verificare su hardware la spaziatura della risposta FORTH. Dragon 64 · verificare le quote del guscio grigio rispetto a quello del 32 e i colori della serigrafia.
 - Telestrat · La lettura IQ 164 sulla piccola etichetta riprende la foto con il coperchio chiuso. Confermare con una macro e distinguere il marchio ereditato dallo Stratos dal nome di vendita. Percorso della piattina e misure del drive stimati. Pagina Hyper-Basic composta per la tavola. Da confrontare con l’editor originale. Aprile 1986 è il periodo di disponibilità annunciato.
+
+## [Osborne](OSBORNE.md)
+
+- 1 e 1A · Da confermare la prima consegna del secondo guscio. Il colore del tubo e delle plastiche cambia fra gli esemplari. Per 1 ed Executive i file di esempio illustrano una sessione CP/M. Verificare su fotografie ravvicinate le sigle delle porte e le legende dei tasti doppi.
+- Vixen · Il museo indica novembre 1984, da distinguere dalle vendite del 1985. Esistono frontali con e senza fascia, comandi dei drive e spie differenti. Scelta la fascia O4. Il disegno di avvio è leggibile nella foto, il testo minuto e la sua spaziatura sono approssimati.

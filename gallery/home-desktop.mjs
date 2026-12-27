@@ -66,6 +66,9 @@ const profiles={
   atmos:['Oric BASIC 1.1',40,28,black,white,black,6],
   ace:['Jupiter ACE · FORTH',32,24,white,black,black],
   strat:['Hyper-Basic · esempio',40,28,white,black,black,6],
+  occ1:['CP/M 2.2 · 52 × 24',52,24,'#e1f4ff','#161e23','none',8,10],
+  occ2:['CP/M Plus · 80 × 24',80,24,'#ffb75a','#241a12','none',8,10],
+  occ4:['Osborne 4 · 80 × 24',80,24,'#ffad50','#251811','none',8,10],
   dragon:['Dragon BASIC',32,16,'#032d09','#00ff00',black,8,12],
   mc10:['Microcolor BASIC 1.0',32,16,'#063210','#00ff00',black,8,12],
   coco3:['Extended Color BASIC 2.0',32,16,'#063210','#00ff00',black,8,12],
@@ -370,6 +373,28 @@ export function raster(id,internal) {
       line(3,9,'40 NEXT I');line(3,12,'RUN','#ffff00');
       for(let i=1;i<=8;i++) line(4,13+i,i+'  '+i*i);
       block(3,23);break;
+    case 'occ1':
+      if (id.endsWith('_Beige')) {
+        lines(0,0,'A>DIR','A: WS       COM : WSMSGS   OVR : WSOVLY1  OVR','','A>');
+        block(2,3);break;
+      }
+      rect(104,48,208,3,fg);rect(104,101,208,3,fg);
+      rect(104,48,4,56,fg);rect(308,48,4,56,fg);
+      center(6,'OSBORNE 1');center(8,'Rev 1.44 (c) 1983 OCC');
+      center(12,'Insert disk in Drive A and press RETURN');rect(368,128,7,2,fg);break;
+    case 'occ2':
+      lines(0,0,'A>DIR','A: PIP      COM : SHOW     COM : HELP     COM : TYPE     COM',
+        'A: WS       COM : WSMSGS   OVR : WSOVLY1  OVR','','A>WS');
+      block(4,4);break;
+    case 'occ4':
+      for(let i=0;i<8;i++){
+        const d=[32,12,4,0,0,4,12,32][i],w=d===32?0:72-d*2;
+        rect(46,27+19*i,527-d*2,8,fg);
+        if(w)rect(320+d*2,35+19*i,w,11,fg);
+        if(w)rect(501,35+19*i,w,11,fg);
+        if(i===0||i===7)rect(360,27+19*i+(i?-3:8),136,3,fg);
+      }
+      center(19,'O4 Operating System');center(20,'Osborne Computer Corp.');block(5,21);break;
     case 'dragon':case 'coco':case 'extended':
       if(key==='dragon') lines(0,0,'(C) 1982 DRAGON DATA LTD','16K BASIC INTERPRETER 1.0','(C) 1982 BY MICROSOFT');
       else lines(0,0,key==='coco'?'COLOR BASIC 1.0':'EXTENDED COLOR BASIC 1.1','COPYRIGHT (C) '+(key==='coco'?1980:1982)+' BY TANDY','UNDER LICENSE FROM MICROSOFT');
@@ -463,7 +488,7 @@ export function raster(id,internal) {
     default:throw Error(id);
   }
   const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:[6,7,88,86]):[-261,-193,522,386];
-  const pad=key==='pc128'?0.81:border===bg?0.93:0.83;
+  const pad=key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 
   // Sugli Educator il bordo del segnale segue la curvatura del vetro del PET.
   const background=is('green','pet')

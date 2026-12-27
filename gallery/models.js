@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Osborne_Vixen", "Osborne", "Osborne 4 Vixen", "#b7c8e2", "", "", "OCC 4 Vixen O4 CP/M Z80", "USA · QWERTY"],
+  ["Osborne_Executive", "Osborne", "Osborne Executive", "#b7c8e2", "", "", "OCC 2 Executive CP/M Plus CP/M Z80", "USA · QWERTY"],
+  ["Osborne_1", "Osborne", "Osborne 1 e 1A", "#dec49c", "", "", "OCC 1 1A OCC1 CP/M Z80", "USA · QWERTY"],
   ["Oric_Telestrat", "Oric", "Oric Telestrat", "#d4b8aa", "", "", "Téléstrat IQ164 64K Hyper Basic Telematic Stratsed", "Francia · QWERTY · 58 tasti"],
   ["Dragon_64", "Dragon Data", "Dragon 64", "#c7c7e4", "", "", "D64 64K Wales", "Regno Unito · 53 tasti"],
   ["Jupiter_Ace", "Jupiter Cantab", "Jupiter ACE", "#efb6b0", "", "", "FORTH Vickers Altwasser", "Regno Unito · 40 tasti in gomma"],
@@ -300,6 +303,13 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Osborne_1: {
+    pageId: 'Osborne_1_varianti', comparison: 'targhetta', cover: 'Beige',
+    variants: [
+      ["Beige", "Osborne 1", "#dec49c", "Prima scocca · Cavo piatto", "USA · QWERTY"],
+      ["A", "Osborne 1A", "#b7c8e2", "Seconda scocca · Cavo a spirale", "USA · QWERTY"]
+    ]
+  },
   Commodore_CBM_8096SK: {
     pageId: 'Commodore_CBM_8096SK_varianti', comparison: 'targhetta', cover: 'Filetti',
     variants: [
@@ -569,6 +579,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Osborne_Vixen': '1984-11',
+  'Osborne_Executive': '1983-04',
+  'Osborne_1_A': '1982',
+  'Osborne_1_Beige': '1981-04',
+  'Osborne_1': '1981-04',
   'Oric_Telestrat': '1986-04',
   'Dragon_64': '1983-11',
   'Jupiter_Ace': '1982-09',

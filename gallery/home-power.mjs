@@ -26,6 +26,8 @@ function lamps(svg,id) {
   if(id==='Commodore_Educator_64_PET') light('#9b2518');
   if(id.startsWith('Amstrad_CPC_')) light('redLens');
   if(id==='Amstrad_CPC_464') light('gemma');
+  if(id==='Osborne_Executive') light('#284956','#2fd6ff');
+  if(id==='Osborne_Vixen') light('#752523',red);
   if(id==='Apple_IIe') light('spia','#fff995');
   if(id.startsWith('Apple_IIc')) svg=svg.replace('M450 297h5l-6.7 22h-5z" fill="#46423e','M450 297h5l-6.7 22h-5z" fill="'+green);
   if(id==='Atari_800') light('vetro','#fb412e',true);
