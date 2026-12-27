@@ -15,7 +15,35 @@ function device(file,prefix,w,unitScale) {
     at:top=>`<g transform="translate(${-w/2} ${top}) scale(${scale}) translate(${-x} ${-y})">${body}</g>`};
 }
 
+// Misure in millimetri. Postazione con tastiera staccata e monitor sopra
+// il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
+const desks={
+  Olivetti_M24:[335],
+};
+function desktopStation(id,view) {
+  const [width,side=false,mouse=false]=desks[id];
+  const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
+  const kb=device('SVG/More/'+id+'_tastiera','kb',null,1);
+  const tv=device('gallery/monitors/'+view.display,'crt',width);
+  const span=side?width+18+pc.width:Math.max(width,pc.width);
+  const h=side?Math.max(tv.h,pc.h):tv.h+pc.h-3;
+  const bottom=h+kb.h+20;
+  const half=Math.ceil(Math.max(span,kb.width)/2)+6;
+  const offset=side?(pc.width+18)/2:0;
+  let body='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
+  body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+kb.at(h+15);
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+4*half+'" height="'+2*bottom+'" viewBox="'+(-half)+' 0 '+2*half+' '+bottom+'" role="img"><title>'+pc.title+' con '+tv.title+'</title>'+body+'</svg>\n';
+  return mouse?withMouse(svg,id,kb.width/2,bottom-5,true):svg;
+}
+
 export function homeStation(id,view) {
+  if (id==='Olivetti_M20') {
+    const tv=device('gallery/monitors/'+view.display,'crt',346);
+    const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
+    const h=tv.h+pc.h-2;
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="'+4*h+'" viewBox="-215 0 430 '+h+'" role="img"><title>Olivetti M20 con monitor</title>'+tv.at(0)+pc.at(tv.h-2)+'</svg>\n';
+  }
+  if(desks[id]) return desktopStation(id,view);
   if (id==='Apple_IIGS') {
     // Corpo da 284 mm, tastiera e unità esterna in scala 2 unità/mm.
     const tv=device('gallery/monitors/'+view.display,'crt',564);
@@ -78,6 +106,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   const separate=id.startsWith('Commodore_128_D');
   const widths={
     Enterprise_64:786, Enterprise_128:786,
+    Olivetti_Prodest_PC1:780,
     Apple_II:890,
     Jupiter_Ace:454, Dragon_64:784, Oric_Telestrat:960,
     Commodore_CBM_610:870, Commodore_B128:870,

@@ -54,7 +54,7 @@ Per 185 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 411 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 417 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 414 disegni, varianti comprese. Su 245 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 167 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 420 disegni, varianti comprese. Su 248 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 170 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 197 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 203 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -82,7 +82,7 @@ Per i 197 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. C
 | Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo 1 e 2, TDP-100, MC-10 e Dragon, [CM-8 per il CoCo 3](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#TRS-80_CoCo3). [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-I 61 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+I 64 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -285,6 +285,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
 | Dicembre 1981 | [Acorn BBC Micro Model B](https://www.computinghistory.org.uk/det/1345/Acorn-BBC-Micro-Model-B/) · lancio nel Regno Unito |
 | Dicembre 1981 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A) · 16 KB, avvio senza DFS. La scocca è comune al B. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCMicros.html). |
+| 1982 | [Olivetti M20 · presentazione del 31 marzo](SERIE.md) |
 | 1982 | [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7) · AZERTY a membrana. [Fonti](THOMSON.md). |
 | 1982 | [TDP-100](https://zurillion.github.io/RetroAssets/#TRS-80_TDP100) · System 100 da 16 KB, documentato nel 1982. [Fonti](RADIOSHACK.md). |
 | 1982 | [Osborne 1A](OSBORNE.md) · Seconda scocca. |
@@ -293,6 +294,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
 | Settembre 1982 | [Jupiter ACE](OTTO-BIT.md) · Annuncio della vendita per corrispondenza. |
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
+| 1983 | [Olivetti M10 e M24](SERIE.md) |
 | 1983 | [CBM 128-80 e 256-80](PET.md) · produzione statunitense in piccola serie, liquidata successivamente. |
 | 1983 | [CBM-II B128-80, 610, 710 e 720](https://www.insectria.org/b128/hard.html) · anno della produzione commerciale documentata, distinto dagli annunci del 1982. [Foto, monitor e serie 500](AMSTRAD-CBM.md). |
 | 1983 | [CBM 8296](https://carleton.ca/scs/vintage-computing/item/vin10/) · datazione della Carleton University, versione senza lettori interni. |
@@ -315,6 +317,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1983 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P) · Trasportabile con CRT da 9″ e tastiera staccabile. [Fonti](RADIOSHACK.md). |
 | Dicembre 1983 | [Apple III Plus](APPLE-CLASSICI.md) · Tastiera rivista. |
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
+| 1984 | [Olivetti M21](SERIE.md) |
 | 1984 | [CBM 8296-D](https://www.esocop.org/model.php?id=150) · anno indicato da ESOCOP per la versione a doppio floppy. |
 | 1984 | [ZX Spectrum portoghese](https://loadzx.com/timexcomputerworld/zxspectrum/) · Variante con scocca nera ricavata dallo stampo del TS 1500 e targhetta argentata. [Anno di produzione indicativo](https://www.sinclaircollection.site/?page_id=425), mese non documentato. |
 | 1984 | [Timex Computer 2048](https://oldcomputer.info/8bit/timex2048/index.htm) · [Edizione PAL portoghese](https://loadzx.com/timexcomputerworld/tc2048/). |
@@ -380,6 +383,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1986 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact) · Unità disco da 3½″ separata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/MasterCompact.html). |
 | Novembre 1986 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV) · Postazione Domesday, Philips VP415 e trackerball. [Fonte](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html). |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| 1987 | [Olivetti M15](SERIE.md) |
 | 1987 | [Amstrad PCW 9512](https://www.computinghistory.org.uk/det/2082/Amstrad-PCW-9512/) · anno indicato dal museo, 3″ e CRT bianco. |
 | 1987 | [Thomson TO8D](https://zurillion.github.io/RetroAssets/#Thomson_TO8D) · AZERTY · 81 tasti. [Fonti](THOMSON.md). |
 | 1987 | [Macintosh 512Ke platino](https://zurillion.github.io/RetroAssets/#Macintosh_512Ke) e [Macintosh Plus platino](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_Platino) · [Seconda finitura](https://earlymacintosh.org/), mese incerto. Il 512Ke adotta la posizione del logo del Plus e la M0110A, senza la scritta sul frontale. |
@@ -398,6 +402,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1987 | [Atari MEGA ST2 e ST4](https://www.atarimuseum.de/megast.htm) · uscita USA secondo la cronologia narrativa del museo, dopo il lancio europeo. La scheda tecnica riporta ottobre |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | 1987 | [ZX Spectrum +2A](https://www.computinghistory.org.uk/det/32520/Sinclair-ZX-Spectrum-2A/) · Mese incerto. [Simboli sopra i pulsanti](https://oldcomputer.info/8bit/zxplus2/index.htm). Vista superiore britannica condivisa con il [+2B](https://www.computinghistory.org.uk/det/48441/Sinclair-ZX-Spectrum-2B/). La sigla sul coperchio resta +2. |
+| 1988 | [Olivetti Prodest PC1](SERIE.md) |
 | 1988 | [Commodore 64G](https://www.sidspieler.de/c64g.html) · mercato di lingua tedesca, mese incerto |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Settembre 1988 | [Apple Macintosh IIx](https://zurillion.github.io/RetroAssets/#Macintosh_IIx) · [Presentato il 19 settembre](https://support.apple.com/en-ca/112189). Scocca del II con un SuperDrive e il secondo vano chiuso. |

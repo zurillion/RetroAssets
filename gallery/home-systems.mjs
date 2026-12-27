@@ -49,6 +49,10 @@ pair('CBM1802','Commodore 1802',{ted:'Commodore_16 Commodore_116',plus:'Commodor
 pair('CBM1901','Commodore 1901',{c128:'Commodore_128',vdc:'Commodore_128_D Commodore_128_DCR'});
 // Il pannello binario è l'interfaccia di base. Nessun CRT di serie.
 pair(null,null,{panel:'MITS_Altair_8800 IMSAI_8080'});
+pair(null,null,{om10:'Olivetti_M10',om21:'Olivetti_M21',om15:'Olivetti_M15'});
+pair('Olivetti20','Olivetti M20 · 12″',{om20:'Olivetti_M20'});
+pair('Olivetti24','Olivetti M24 · 12″',{om24:'Olivetti_M24'});
+pair('ProdestPC1','Olivetti Prodest · verde',{opc1:'Olivetti_Prodest_PC1'});
 pair('MonitorIII','Apple Monitor III',{sos:'Apple_III',sosPlus:'Apple_IIIPlus'});
 pair('AppleRGBGS','AppleColor RGB Monitor',{gs:'Apple_IIGS'});
 pair('SanyoVM','Sanyo · video monocromatico',{woz:'Apple_1',a2plus:'Apple_IIPlus'});

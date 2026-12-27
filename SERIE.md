@@ -12,3 +12,14 @@ L’interfaccia originale dei due kit è il pannello frontale. Accendi mostra un
 ## Enterprise Computers · 1985
 
 [Sixty Four](https://retrofixer.it/wp-content/uploads/2021/03/Enterprise64_out.png) e [One Two Eight](https://www.computinghistory.org.uk/det/521/enterprise-128/) britannici. [Particolare della tastiera](https://habrastorage.org/getpro/habr/upload_files/e46/95e/e80/e4695ee8078ec9309c67c53cf6c114f1.png). Scocca da 393 mm, fila di funzioni blu in due tonalità, cartellino dei comandi e joystick integrato nel lato destro. [Prova di Practical Computing](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1985-02-S-OCR.pdf#page=73). Con il televisore britannico Ferguson TX mostriamo una sessione IS-BASIC di esempio. [Foto dei colori e della riga di stato](https://www.modularcircuits.com/images/2025/02/image-5.png) su macchina espansa.
+
+## Olivetti · sei configurazioni
+
+- [M20](https://www.z80ne.com/m20/index.php?argument=sections%2Ftech%2Ftech.inc) · Presentazione del 31 marzo 1982, due lettori da 5¼″, etichetta gialla, tastiera internazionale e CRT monocromatico. [PCOS e monitor](https://computarium.lcd.lu/photos/machines/OLIVETTI/M20/IMG_0123.JPG), [particolare dei tasti](https://www.z80ne.com/m20/sections/photos/tix/m20_keybl.jpg). Schermata abbreviata a 64 colonne.
+- [M10](https://www.museotecnologicamente.it/olivetti-m-10-1983/) · [LCD orientabile e menu](https://www.appuntidigitali.it/wp-content/uploads/olivettim10.jpg). Otto righe da quaranta caratteri. Si vede il pannello alzato. La spia della batteria rimane spenta.
+- [M24](https://50anni.informatica.unisa.it/index.php/olivetti-m24/) · [Frontale](https://www.computinghistory.org.uk/userdata/images/large/63/23/product-106323.jpg), [tastiera a 18 funzioni](https://i.cloudup.com/qQDP5js5rG.JPG) e [CRT verde](https://i.servimg.com/u/f16/19/18/20/87/olivet10.jpg). Due floppy e monitor sulla base girevole.
+- [M21](https://www.museotecnologicamente.it/olivetti-m-21-1984/) · [Trasportabile aperto](https://www.sigecweb.beniculturali.it/images/fullsize/ICCD1070107/ICCD15513994_MSC_0053.jpg) con due unità verticali a destra, CRT ambra da 9″, tastiera separata da 83 tasti.
+- [M15](https://www.museotecnologicamente.it/olivetti-m-15-1987/) · [LCD, regolazioni e tastiera](https://i.ebayimg.com/images/g/fngAAOSwAuZmbfcz/s-l1200.jpg). Esemplare aperto con tastiera montata, schermo passivo a quattro livelli e colonne di funzioni laterali.
+- [Prodest PC1](https://www.museotecnologicamente.it/olivetti-prodest-pc1-1988/) · [Esemplare a un lettore con monitor verde](https://commons.wikimedia.org/wiki/File:Olivetti_Prodest_PC1_vintage_computer,_diagnostics_and_DOS_boot,_front_view_(crop).jpg). Vano sinistro chiuso e piramide blu sulla targhetta. Per la data seguiamo il museo di Ivrea.
+
+Le macchine compatibili PC mostrano VER sotto MS-DOS. Versione e unità corrente illustrano una sessione possibile, indipendente dalla revisione del BIOS.

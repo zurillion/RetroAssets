@@ -42,6 +42,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Olivetti M21](https://zurillion.github.io/RetroAssets/#Olivetti_M21/tastiera) | 385 | 385 | 100,0% |
+| [Olivetti M24](https://zurillion.github.io/RetroAssets/#Olivetti_M24/tastiera) | 468 | 398 | 117,6% |
 | [Apple IIGS](https://zurillion.github.io/RetroAssets/#Apple_IIGS/tastiera) | 380 | 284 | 133,8% |
 | [Apple I](https://zurillion.github.io/RetroAssets/#Apple_1/tastiera) | 305 | 394 | 77,4% |
 | [Osborne Executive](https://zurillion.github.io/RetroAssets/#Osborne_Executive/tastiera) | 500 | 500 | 100,0% |
@@ -194,6 +196,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Olivetti Prodest PC1](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC1/tastiera) | 361 | 390 | 92,6% |
+| [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
+| [Olivetti M10](https://zurillion.github.io/RetroAssets/#Olivetti_M10/tastiera) | 270 | 300 | 90,0% |
+| [Olivetti M20](https://zurillion.github.io/RetroAssets/#Olivetti_M20/tastiera) | 363 | 411 | 88,3% |
 | [Enterprise 128](https://zurillion.github.io/RetroAssets/#Enterprise_128/tastiera) | 338 | 393 | 86,0% |
 | [Enterprise 64](https://zurillion.github.io/RetroAssets/#Enterprise_64/tastiera) | 338 | 393 | 86,0% |
 | [Apple III Plus](https://zurillion.github.io/RetroAssets/#Apple_IIIPlus/tastiera) | 351,5 | 444 | 79,2% |

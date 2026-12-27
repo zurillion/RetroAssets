@@ -4,6 +4,12 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  om10:['M10 · menu ROM',40,8,'#202822','#9ba08c','#9ba08c',6,8],
+  om20:['PCOS · 64 colonne',64,16,'#e9f4ff','#111615','#111615',8,16],
+  om24:['MS-DOS · 80 colonne',80,25,phosphor,'#062315','#062315',8,16],
+  om21:['MS-DOS · ambra',80,25,'#ffc34f','#16110a','#16110a',8,16],
+  om15:['MS-DOS · LCD',80,25,'#1c241f','#90a18a','#90a18a',8,8],
+  opc1:['MS-DOS · CGA',80,25,phosphor,'#062315','#062315',8,8],
   ep64:['IS-BASIC · Sixty Four',40,25,'#00ffd7',black,black,8,9],
   ep128:['IS-BASIC · One Two Eight',40,25,'#00ffd7',black,black,8,9],
   trs3:['Model III BASIC · 64 × 16 caratteri',64,16,'#e1faff','none','none',8,12],
@@ -129,12 +135,23 @@ export function raster(id,internal) {
   function line(col,row,s,color=fg) {
     if(col<0 || row<0 || row>=rows || col+s.length>cols) throw Error(id+' '+s);
     const offset=teletext?3:ch===12?3:ch===10?1:style==='atari'?1:0;
-    art+=type.text(s,col*cw,row*ch+offset,teletext?2:1,color);
+    if (ch===16 && style==='narrow') {
+      art+='<g transform="scale(1 2)">'+type.text(s,col*cw,row*8,1,color)+'</g>';
+    } else art+=type.text(s,col*cw,row*ch+offset,teletext?2:1,color);
   }
   const center=(row,s,color)=>line(Math.floor((cols-s.length)/2),row,s,color);
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'om10':
+      lines(0,0,'Fri 01 Jul 1983  10:30:00','BASIC     TEXT      TELCOM    ADDRSS','SCHEDL    -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','Select:');
+      rect(0,8,30,8,fg);line(0,1,'BASIC',bg);break;
+    case 'om20':
+      lines(0,1,'System Configuration:','','  Total memory size:    128K Bytes.','  Display type:         Black and white.','  Disk drives:          2 units.','','PCOS','','>');block(1,9);break;
+    case 'om15':case 'om24':case 'om21':case 'opc1': {
+      const ver=key==='opc1'?'3.30':key==='om15'?'3.20':'2.11';
+      lines(0,1,'A>VER','','MS-DOS Version '+ver,'','A>');block(2,5);break;
+    }
     case 'ep64':case 'ep128': {
       line(9,0,'IS-BASIC','#ff3939');
       line(22,0,'program   0','#00b9ff');

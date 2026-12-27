@@ -1,5 +1,11 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Olivetti_Prodest_PC1", "Olivetti", "Olivetti Prodest PC1", "#dbac49", "", "", "PC 1 PC-1 NEC V40", "Internazionale"],
+  ["Olivetti_M15", "Olivetti", "Olivetti M15", "#334578", "", "", "portatile IBM compatibile LCD", "Internazionale"],
+  ["Olivetti_M21", "Olivetti", "Olivetti M21", "#50535a", "", "", "trasportabile 8086 MS-DOS", "Internazionale"],
+  ["Olivetti_M24", "Olivetti", "Olivetti M24", "#767d82", "", "", "8086 PC AT&T 6300 MS-DOS", "Internazionale"],
+  ["Olivetti_M10", "Olivetti", "Olivetti M10", "#697255", "", "", "Kyocera portatile LCD BASIC", "Internazionale"],
+  ["Olivetti_M20", "Olivetti", "Olivetti M20", "#b28645", "", "", "L1 PCOS Z8001", "Internazionale"],
   ["Enterprise_128", "Enterprise Computers", "Enterprise 128", "#0883ac", "", "", "Elan Flan IS-BASIC EXOS Nick Dave ONETWOEIGHT", "Regno Unito"],
   ["Enterprise_64", "Enterprise Computers", "Enterprise 64", "#1e50a1", "", "", "Elan Flan IS-BASIC EXOS Nick Dave SIXTYFOUR", "Regno Unito"],
   ["IMSAI_8080", "IMSAI", "IMSAI 8080", "#dda492", "", "", "IMS Associates S100 8080", "Pannello binario"],
@@ -589,6 +595,12 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Olivetti_Prodest_PC1': '1988',
+  'Olivetti_M15': '1987',
+  'Olivetti_M21': '1984',
+  'Olivetti_M24': '1983',
+  'Olivetti_M10': '1983',
+  'Olivetti_M20': '1982-03',
   'Enterprise_128': '1985',
   'Enterprise_64': '1985',
   'IMSAI_8080': '1975-12',
