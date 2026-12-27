@@ -175,7 +175,7 @@ export function raster(id,internal) {
       block(0,4);break;
     case 'sx68':case 'sxvi':
       lines(0,0,'Human68k version '+(key==='sx68'?'1.00':'2.03'),'Copyright (C) Hudson Soft / SHARP','','A>');rect(16,62,8,2,fg);
-      ['dir','type','copy','del','ren','mkdir','rmdir','cd','path','help'].forEach((s,i)=>{rect(8+75*i,496,68,16,white);line(2+i*9,31,s,black);});break;
+      ['dir','type','copy','del','ren','mkdir','rmdir','cd','path','help'].forEach((s,i)=>{rect(24+72*i,496,68,16,white);line(4+i*9,31,s,black);});break;
     case 'psmc':case 'psvga':case 'ps386': {
       lines(0,0,'The IBM Personal Computer DOS','Version 3.30','','C:>VER','','IBM Personal Computer DOS Version 3.30','','C:>');
       rect(3*cw,126,cw,2,fg);break;
@@ -613,7 +613,7 @@ export function raster(id,internal) {
     default:throw Error(id);
   }
   const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:key==='om10'?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
-  const pad=key==='om10'?0.962:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
+  const pad=is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 
   // Sugli Educator il bordo del segnale segue la curvatura del vetro del PET.
   const background=is('green','pet')

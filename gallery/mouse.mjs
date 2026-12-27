@@ -391,7 +391,10 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
   } else if (id.startsWith('SGI_')) {
     target=right-20; ty=bottom-126;
   } else if (kind==='x68'||kind==='xvi') {
-    target=right-18; ty=bottom-(kind==='x68'?151:140);
+    // La presa sul frontale segue la torre nelle due composizioni.
+    const port=svg.match(/data-mouse-port="([.0-9-]+) ([.0-9-]+)"/);
+    if (!port) throw new Error('Presa del mouse mancante · '+id);
+    [target,ty]=port.slice(1).map(Number);
   } else if (!integrated) {
     if (id.startsWith('Atari')) {
       target=right-12*s;
@@ -402,13 +405,18 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
       ty=bottom-(id==='Amiga_1000'?(monitor?257:211):233)*s;
     }
   }
-  const d='M'+w/2+' -5 C'+w/2+' -62 '+p(mx-9*s,ty)+' '+p(target,ty);
+  const d=kind==='x68'||kind==='xvi'
+    ? 'M'+w/2+' -5 C'+w/2+' -48 '+p(target,ty+48)+' '+p(target,ty)
+    : 'M'+w/2+' -5 C'+w/2+' -62 '+p(mx-9*s,ty)+' '+p(target,ty);
   const cable=[ [dark,3.8],[edge,3.3],[mid,2.1] ].map(([color,size])=>
     '<path d="'+d+'" stroke="'+color+'" stroke-width="'+size+'"/>').join('');
   const layer=`<g id="mouse" data-frame="${nominal}/${old}" data-keyboard="${right} ${bottom}" transform="translate(${n(mx)} ${n(my)}) scale(${s.toFixed(5)})" aria-label="${name}"><defs>${defs}</defs><g fill="none">${cable}</g>${shape}</g><!-- fine mouse -->\n`;
-  return svg.replace(/width="[^"]+"/,'width="'+Math.round(nominal*total/width)+'"')
-    .replace(/viewBox="[^"]+"/,`viewBox="${x} ${y} ${total} ${height}"`)
-    .replace(/<\/title>(?:\s*<desc[^>]*>[\s\S]*?<\/desc>)?/,match=>match+'\n'+layer);
+  const framed=svg.replace(/width="[^"]+"/,'width="'+Math.round(nominal*total/width)+'"')
+    .replace(/viewBox="[^"]+"/,`viewBox="${x} ${y} ${total} ${height}"`);
+  // Sulle torri Sharp il cavo entra davanti al computer.
+  if (kind==='x68'||kind==='xvi')
+    return framed.replace(/<\/svg>\s*$/,end=>'\n'+layer+end);
+  return framed.replace(/<\/title>(?:\s*<desc[^>]*>[\s\S]*?<\/desc>)?/,match=>match+'\n'+layer);
 }
 
 // L’angolo inferiore destro della tastiera è registrato nella tavola completa.

@@ -257,7 +257,9 @@ function checkSymmetry(path, profiles) {
 function checkKeyboard(name, path) {
   check(Boolean(path) === hasKeyboard(name), 'Presenza tastiera · ' + name);
   if (!path) return;
-  const body = file => read(file).toString().split('</defs>').at(-1).split('</svg>')[0].trim();
+  // Il cavo può passare davanti al telaio. Escludi il livello del mouse
+  // con le sue definizioni prima di confrontare i singoli tasti.
+  const body = file => withoutMouse(read(file).toString()).split('</defs>').at(-1).split('</svg>')[0].trim();
   // Apple-1 era una scheda. La tastiera ASCII esterna fa parte della postazione.
   const full = name === 'Apple_1'
     ? body(expectedViews[name].path).replaceAll('id="kb-', 'id="').replaceAll('url(#kb-', 'url(#')
@@ -425,7 +427,7 @@ for(const id of others){
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
   if (/^Sun_(SPARCstation_(10|20)|Ultra_1)$/.test(id))
     check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===118,'Tastiera Type 5 · '+id);
-  const sharpKeys={Sharp_MZ80K:78,Sharp_MZ721:69,Sharp_MZ821:69,Sharp_X68000:113};
+  const sharpKeys={Sharp_MZ80K:78,Sharp_MZ721:69,Sharp_MZ821:69,Sharp_X68000:113,Sharp_X1:96,Sharp_CompactXVI:96};
   if (sharpKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===sharpKeys[id],'Numero tasti Sharp · '+id);
   if (/^Sharp_MZ(80K|721|821)$/.test(id)) {
     const profiles=['profilo-scocca','profilo-labbro','profilo-zoccolo'];
@@ -439,6 +441,11 @@ for(const id of others){
           check(drawing.includes('id="'+name+'"'),'MZ-821 · '+name+' · '+file);
       }
     }
+  }
+  if (['Sharp_X1','Sharp_X68000','Sharp_CompactXVI'].includes(id)) {
+    const view=read(expectedViews[id].path).toString();
+    check(view.match(/id="kb-tasto-\d+"/g)?.length===sharpKeys[id],'Tastiera Sharp con monitor · '+id);
+    if (id==='Sharp_CompactXVI') check(expectedViews[id].display==='Sharp608','CRT del Compact XVI');
   }
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);

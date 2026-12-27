@@ -2,8 +2,15 @@ import {readFileSync} from 'node:fs';
 
 import { withMouse } from './mouse.mjs';
 
-function device(file,prefix,w,unitScale) {
-  const svg=readFileSync(new URL('../'+file+'.svg',import.meta.url),'utf8');
+function device(file,prefix,w,unitScale,part) {
+  let svg=readFileSync(new URL('../'+file+'.svg',import.meta.url),'utf8');
+  // Gli Sharp incorporano nel disegno intero la tastiera già in prospettiva.
+  // Il dettaglio separato resta in pianta per leggere le legende.
+  if (part) {
+    const start=svg.indexOf('<svg id="'+part+'"');
+    if (start<0) throw new Error('Elemento mancante · '+file+' / '+part);
+    svg=svg.slice(start,svg.indexOf('</svg>',start)+6);
+  }
   const box=svg.match(/viewBox="([^"]+)"/)[1];
   const [x,y,width,height]=box.split(/[ ,]+/).map(Number);
   const scale=unitScale ?? w/width;
@@ -39,7 +46,15 @@ function keyboardCable(id,h,kw,cw,offset) {
       '<path d="M'+(i*1.1-7)+' '+(i*2.7-1.6)+'q3 -2 9 -1.5" fill="none" stroke="#8f8e89" stroke-width=".66"/>').join('');
     return '<g id="spirale-'+id.slice(4)+'" transform="translate(-173 '+(h-5)+')">'+turns+'</g>';
   }
-  const dark=/^(SGI_|Sharp_|Philips_)/.test(id);
+  if (id.startsWith('Sharp_')) {
+    const light=id==='Sharp_X68000';
+    const x=id==='Sharp_X1'?-171.5:offset+(light?18.5:-1);
+    const y=h-(id==='Sharp_X1'?12:light?21:20);
+    const d='M'+x+' '+y+' C'+x+' '+(h+24)+' -99 '+(h-10)+' -99 '+(h+20);
+    return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="'+(light?'#908f86':'#242429')+'" stroke-width="3.3"/>'+
+      '<path d="'+d+'" stroke="'+(light?'#eeeae1':'#73727a')+'" stroke-width="1.25"/></g>';
+  }
+  const dark=/^(SGI_|Philips_)/.test(id);
   const x=offset ? Math.min(kw*.3,offset-18) : -kw*.26;
   const end=offset || -cw*.17;
   const d='M'+x+' '+(h+25)+' C'+x+' '+(h-5)+' '+end+' '+(h+24)+' '+end+' '+(h-7);
@@ -49,16 +64,25 @@ function keyboardCable(id,h,kw,cw,offset) {
 function desktopStation(id,view) {
   const [width,side=false,mouse=false]=desks[id];
   const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
-  const kb=device('SVG/More/'+id+'_tastiera','kb',null,1);
+  const kb=id.startsWith('Sharp_')
+    ? device('SVG/'+id,'kb',null,1,'tastiera-inclinata')
+    : device('SVG/More/'+id+'_tastiera','kb',null,1);
   const tv=device('gallery/monitors/'+view.display,'crt',width);
   const span=side?width+18+pc.width:Math.max(width,pc.width);
   const h=side?Math.max(tv.h,pc.h):tv.h+pc.h-3;
   const bottom=h+kb.h+20;
   const half=Math.ceil(Math.max(span,kb.width)/2)+6;
   const offset=side?(pc.width+18)/2:0;
-  let body=keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
+  const wire=keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
+  const frontPort=id.startsWith('Sharp_');
+  let body=frontPort?'':wire;
   body+='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
-  body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+kb.at(h+15);
+  body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+(frontPort?wire:'')+kb.at(h+15);
+  if (frontPort && mouse) {
+    const compact=id==='Sharp_CompactXVI';
+    const port=(width+18)/2+(compact?28:51.5);
+    body+='<g data-mouse-port="'+port+' '+(h-(compact?24.6:21.6))+'"/>';
+  }
   const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+4*half+'" height="'+2*bottom+'" viewBox="'+(-half)+' 0 '+2*half+' '+bottom+'" role="img"><title>'+pc.title+' con '+tv.title+'</title>'+body+'</svg>\n';
   return mouse?withMouse(svg,id,kb.width/2,bottom-5,true):svg;
 }
