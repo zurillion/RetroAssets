@@ -1,6 +1,7 @@
 import {readFileSync,readdirSync} from 'node:fs';
 import {monitorViews} from './monitors.mjs';
 import {home} from './home-systems.mjs';
+import {consoleMode,consoleScreen} from './console-screen.mjs';
 import {raster,sceneInfo} from './home-desktop.mjs';
 
 const root=new URL('../',import.meta.url);
@@ -93,11 +94,13 @@ export function* homePowered(){
       const marker=svg.match(/<g id="(?:home|trs)-raster"\/>/)?.[0] ??
         (id==='Acorn_A4'?'<g id="lcd-raster"/>':internal?'<path d="M4 23 Q5 8 15 7':'<g id="crt-raster"/>');
       const visible=svg.includes(marker);
-      if(visible) svg=svg.replace(marker,()=>raster(id,internal)+marker);
+      // Una vista ruotata può avere una matrice diversa, come la WonderSwan in verticale.
+      const mode=visible && consoleMode(svg.match(/data-console-mode="([^"]+)"/)?.[1]);
+      if(visible) svg=svg.replace(marker,()=>(mode ? consoleScreen(mode.key,internal) : raster(id,internal))+marker);
       if(original===svg) continue;
       const base='Accesi/'+source.split('/').pop().slice(0,-4)+'_acceso';
       const view={path:'SVG/'+base+'.svg'};
-      if(visible) view.label=sceneInfo(id).label;
+      if(visible) view.label=(mode || sceneInfo(id)).label;
       if(!source.startsWith('SVG/More/')){
         view.thumb='gallery/thumbs/'+base+'.webp';
       }

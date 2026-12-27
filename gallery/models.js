@@ -1,5 +1,28 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Nintendo_GBA", "Nintendo", "Nintendo Game Boy Advance", "#5b59ac", "", "", "Console AGB-001 GBA Gameboy Advance"],
+  ["Microsoft_Xbox", "Microsoft", "Microsoft Xbox", "#7fab2e", "", "", "Console Xbox original Duke 2001"],
+  ["Nintendo_GameCube", "Nintendo", "Nintendo GameCube", "#5348a6", "", "", "Console DOL-001 NGC GCN Indigo"],
+  ["SNK_Neo_Geo_Pocket_Color", "SNK", "Neo Geo Pocket Color", "#4383ca", "", "", "Console SNK NGPC"],
+  ["Bandai_WonderSwan", "Bandai", "Bandai WonderSwan", "#b59346", "", "", "Console SW-001 Pearl White"],
+  ["Nintendo_GBC", "Nintendo", "Nintendo Game Boy Color", "#9560b8", "", "", "Console Gameboy Color CGB-001 GBC"],
+  ["Sega_Nomad", "Sega", "Sega Nomad", "#434b94", "", "", "Console Genesis Mega Drive Nomad portable"],
+  ["Atari_Lynx", "Atari", "Atari Lynx", "#ec993d", "", "", "Console Handy Epyx Atari Lynx"],
+  ["Nintendo_GW_DK52", "Nintendo", "Nintendo Game & Watch · Donkey Kong", "#f87d28", "", "", "Console DK-52 Game and Watch Multi Screen"],
+  ["Nintendo_Virtual_Boy", "Nintendo", "Nintendo Virtual Boy", "#cd252b", "", "", "Console"],
+  ["Bandai_Pippin", "Bandai", "Bandai Pippin", "#437aba", "", "", "Console Apple Pippin PowerPC AppleJack Macintosh"],
+  ["SNK_Neo_Geo_CD", "SNK", "Neo Geo CD", "#cf9d5a", "", "", "Console SNK NeoGeo CD CDZ"],
+  ["Philips_CDi_450", "Philips", "Philips CD-i 450", "#568187", "", "", "Console CDi450 CD-i Compact Disc Interactive"],
+  ["Panasonic_3DO", "Panasonic", "Panasonic 3DO REAL", "#998268", "", "", "Console R.E.A.L. 3DO Interactive Multiplayer"],
+  ["Atari_Jaguar", "Atari", "Atari Jaguar", "#d3432c", "", "", "Console Jaguar 64 Atari Jaguar CD"],
+  ["Amstrad_GX4000", "Amstrad", "Amstrad GX4000", "#d22050", "", "", "Console"],
+  ["Atari_7800", "Atari", "Atari 7800 ProSystem", "#cb3b28", "", "", "Console CX24 CX78 Pro-Line 1984"],
+  ["Sega_SG1000", "Sega", "Sega SG-1000", "#1d63c5", "", "", "Console SG1000 SG-1000 Computer Video Game"],
+  ["Atari_5200", "Atari", "Atari 5200 SuperSystem", "#dc7a3a", "", "", "Console"],
+  ["Coleco_Telstar_Arcade", "Coleco", "Coleco Telstar Arcade", "#a46c45", "", "", "Console"],
+  ["Fairchild_Channel_F", "Fairchild", "Fairchild Channel F", "#f6bb4a", "", "", "Console Video Entertainment System VES"],
+  ["Atari_Home_Pong", "Atari", "Atari Home Pong", "#aaff39", "", "", "Console Sears Tele-Games C-100 Pong"],
+  ["Zanussi_Ping_O_Tronic", "Zanussi", "Zanussi Ping-O-Tronic", "#f06621", "", "", "Console Ping o tronic Pingotronic Sèleco Italia"],
   ["Sega_Dreamcast", "Sega", "Sega Dreamcast", "#de6335", "", "", "Console HKT-3000 Japan VMU Visual Memory Unit"],
   ["Sega_Saturn", "Sega", "Sega Saturn", "#525e99", "", "", "Console HST-3200 HST-3210 Japan GRAY control pad 6"],
   ["Nintendo_64", "Nintendo", "Nintendo 64", "#3c8a61", "", "", "Console N64 NUS-001 Japan tridente stick analogico"],
@@ -380,6 +403,53 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Atari_Jaguar: {
+    cover: "Base", comparison: "console",
+    variants: [
+      ["Base", "Jaguar", "#d3432c", "Console a cartucce con tre tasti rossi e tastierino per le mascherine."],
+      ["CD", "Jaguar CD", "#dd3d32", "Lettore Jaguar CD montato sulla porta cartucce, secondo slot posteriore."],
+    ]
+  },
+  Panasonic_3DO: {
+    cover: "FZ1", comparison: "console",
+    variants: [
+      ["FZ1", "FZ-1", "#998268", "FZ-1 a cassetto frontale e colonne scanalate con finitura dorata."],
+      ["FZ10", "FZ-10", "#587897", "FZ-10 con lettore dall’alto e pad a impugnature arrotondate."],
+    ]
+  },
+  SNK_Neo_Geo_CD: {
+    cover: "Top", comparison: "console",
+    variants: [
+      ["Front", "Front Loader", "#cf9d5a", "Prima serie giapponese a cassetto frontale e marchio dorato."],
+      ["Top", "Top Loader", "#d5a857", "Coperchio superiore, pulsante circolare di alimentazione e pad SNK."],
+      ["CDZ", "CDZ", "#cfb77a", "CDZ con due pulsanti triangolari e coperchio arrotondato."],
+    ]
+  },
+  Bandai_Pippin: {
+    cover: "Atmark", comparison: "console",
+    variants: [
+      ["Atmark", "Atmark", "#437aba", "Atmark giapponese platino e controller AppleJack con trackball centrale."],
+      ["World", "@WORLD", "#6e6c6d", "@WORLD nera per gli Stati Uniti e controller AppleJack."],
+    ]
+  },
+  Atari_Lynx: {
+    cover: "I", comparison: null,
+    variants: [
+      ["I", "Lynx I", "#ec993d", "Prima serie a pulsanti tondi e diffusore forato. Due coppie di pulsanti A e B."],
+      ["II", "Lynx II", "#ce6c2b", "Lynx II. Impugnature scure, feritoie verticali e pulsanti quadrati incassati."],
+    ]
+  },
+  Nintendo_GBC: {
+    cover: "Atomic", comparison: null,
+    variants: [
+      ["Atomic", "Atomic Purple", "#9560b8", "CGB-001 Atomic Purple con guscio viola traslucido. Circuiti interni stilizzati."],
+      ["Berry", "Berry", "#dc2059", "CGB-001 Berry con guscio opaco."],
+      ["Grape", "Grape", "#7040a6", "CGB-001 Grape con guscio opaco."],
+      ["Kiwi", "Kiwi", "#8cac15", "CGB-001 Kiwi con guscio opaco."],
+      ["Dandelion", "Dandelion", "#e5b516", "CGB-001 Dandelion con guscio opaco."],
+      ["Teal", "Teal", "#03959d", "CGB-001 Teal con guscio opaco."],
+    ]
+  },
   Atari_2600: {
     cover: "Heavy", comparison: "pannello",
     variants: [
@@ -665,6 +735,34 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Zanussi_Ping_O_Tronic: '1974',
+  Atari_Home_Pong: '1975',
+  Fairchild_Channel_F: '1976',
+  Coleco_Telstar_Arcade: '1977',
+  Atari_5200: '1982-11',
+  Sega_SG1000: '1983-07',
+  Atari_7800: '1986',
+  Amstrad_GX4000: '1990',
+  Atari_Jaguar: '1993-11',
+  Atari_Jaguar_CD: '1995-09',
+  Panasonic_3DO: '1993-10',
+  Panasonic_3DO_FZ10: '1994',
+  Philips_CDi_450: '1994',
+  SNK_Neo_Geo_CD: '1994',
+  SNK_Neo_Geo_CD_CDZ: '1995-12',
+  Bandai_Pippin: '1996-03',
+  Bandai_Pippin_World: '1996-09',
+  Nintendo_Virtual_Boy: '1995-07',
+  Nintendo_GW_DK52: '1982-06',
+  Atari_Lynx: '1989',
+  Atari_Lynx_II: '1991',
+  Sega_Nomad: '1995-10',
+  Nintendo_GBC: '1998-10',
+  Bandai_WonderSwan: '1999-03',
+  SNK_Neo_Geo_Pocket_Color: '1999-03',
+  Nintendo_GameCube: '2001-09',
+  Microsoft_Xbox: '2001-11',
+  Nintendo_GBA: '2001-03',
   Atari_2600: '1977-09',
   Magnavox_Odyssey: '1972-09',
   Atari_2600_Heavy: '1977-09',
@@ -1165,6 +1263,29 @@ function compareModels(a,b,mode) {
 // Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
 // CD32 e Aquarius mantengono anche la scheda in Computer.
 const consoleFamilies = new Set([
+  'Zanussi_Ping_O_Tronic',
+  'Atari_Home_Pong',
+  'Fairchild_Channel_F',
+  'Coleco_Telstar_Arcade',
+  'Atari_5200',
+  'Sega_SG1000',
+  'Atari_7800',
+  'Amstrad_GX4000',
+  'Atari_Jaguar',
+  'Panasonic_3DO',
+  'Philips_CDi_450',
+  'SNK_Neo_Geo_CD',
+  'Bandai_Pippin',
+  'Nintendo_Virtual_Boy',
+  'Nintendo_GW_DK52',
+  'Atari_Lynx',
+  'Sega_Nomad',
+  'Nintendo_GBC',
+  'Bandai_WonderSwan',
+  'SNK_Neo_Geo_Pocket_Color',
+  'Nintendo_GameCube',
+  'Microsoft_Xbox',
+  'Nintendo_GBA',
   'Amiga_CD32',
   'Atari_2600',
   'Magnavox_Odyssey',
@@ -1189,11 +1310,13 @@ const consoleFamilies = new Set([
   'Sega_Dreamcast',
 ]);
 const controllerLabels = {
+  volante: 'Volante',
   paddle: 'Comando a manopole', disco: 'Comando a disco', secondo: 'Controller II',
   mouse: 'Mouse', gamepad: 'Gamepad', trackball: 'Trackball', trackpad: 'Trackpad',
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  chiusa: 'Console chiusa', verticale: 'In verticale', visore: 'Visore',
   interruttori: 'Interruttori', indicatori: 'Indicatori',
   processore: 'Processore e PIA',
   soundbox: 'NeXT Sound Box',

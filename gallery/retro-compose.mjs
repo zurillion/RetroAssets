@@ -1,15 +1,22 @@
 import { withMouse, withoutMouse } from './mouse.mjs';
 import { readFileSync } from 'node:fs';
 
-function piece(path, prefix, scale=1) {
+function piece(path, prefix, scale=1, axis) {
   const svg=withoutMouse(readFileSync(new URL('../'+path+'.svg',import.meta.url),'utf8'));
   const [x,y,w,h]=svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
   const title=svg.match(/<title[^>]*>([^<]+)/)[1];
   const body=svg.slice(svg.indexOf('<defs>'),svg.lastIndexOf('</svg>')).trim()
     .replace(/\bid="/g,'id="'+prefix+'-').replaceAll('url(#','url(#'+prefix+'-')
     .replaceAll('href="#','href="#'+prefix+'-');
-  return {title,w:(w+2*x)*scale,h:(h+2*y)*scale,
-    at:(left,top)=>`<g id="${prefix}" transform="translate(${left} ${top}) scale(${scale})">${body}</g>`};
+  // Le piante hanno margini simmetrici. Nei disegni proiettati l'origine
+  // è interna alla scena e il cavo può sporgere da un solo lato.
+  const width=axis==null ? w+2*x : 2*Math.max(axis-x,x+w-axis);
+  const height=axis==null ? h+2*y : h;
+  if (!(width>0 && height>0)) throw new Error('Ingombro non valido · '+path);
+  const dx=axis==null ? 0 : (width/2-axis)*scale;
+  const dy=axis==null ? 0 : -y*scale;
+  return {title,w:width*scale,h:height*scale,
+    at:(left,top)=>`<g id="${prefix}" transform="translate(${left+dx} ${top+dy}) scale(${scale})">${body}</g>`};
 }
 
 function lead(x,y,gap,rise) {
@@ -34,7 +41,9 @@ export function workstation(id,view) {
   const integrated=/^Amiga_(500|600|1200|CD32)|^Atari_(ST_|Falcon)/.test(id);
   const atari=id.startsWith('Atari');
   const scale=atari ? .4 : id==='Amiga_CD32' ? .69 : 1;
-  const unit=piece(integrated?'SVG/'+id:'SVG/More/'+id+(tower?'_unita':'_frontale'),'computer',scale);
+  // La CD32 è proiettata sull'asse della scocca da 1000 unità, senza il cavo.
+  const axis=id==='Amiga_CD32' ? 500 : undefined;
+  const unit=piece(integrated?'SVG/'+id:'SVG/More/'+id+(tower?'_unita':'_frontale'),'computer',scale,axis);
   const keys=integrated?null:piece('SVG/More/'+id.replace(/^Atari_Mega_ST_.+$/,'Atari_Mega_ST')+'_tastiera','tastiera',scale);
   const width=Math.max(tower?crt.w+42+unit.w:Math.max(crt.w,unit.w),keys?.w||0);
   // Sul Mega STE il CRT poggia fra i solchi, dietro il bordo dei coperchi.

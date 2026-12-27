@@ -72,15 +72,18 @@ const parts = files('SVG/More', '.svg');
 const thumbs = files('gallery/thumbs', '.webp');
 const assets = [...svg, ...parts];
 const paths = new Set(assets);
-const { inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list } =
+const { inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, consoleFamilies, partLabels, list } =
   runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
-    '({inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, partLabels, list:catalogue(inventory)})'
+    '({inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, consoleFamilies, partLabels, list:catalogue(inventory)})'
   ].join('\n'));
 
 check(JSON.stringify(keyboardProfiles) === JSON.stringify(keyboardMeasurements(read('TASTIERE.md').toString())),
   'Misure tastiere da aggiornare');
 check(JSON.stringify(mouseSizes) === JSON.stringify(expectedSizes), 'Misure mouse da aggiornare');
 const computers = list.flatMap(item=>item.variants || [item]);
+const consoles = list.filter(card=>consoleFamilies.has(card.id));
+compare(consoles.flatMap(card=>(card.variants || [card]).map(v=>v.id)).sort(),
+  [...Object.keys(gameSystems),'Amiga_CD32'].sort(), 'Catalogo Console');
 const panelOnly = new Set(['MITS_Altair_8800','IMSAI_8080']);
 const hasKeyboard = id => id!=='Amiga_CD32' && !panelOnly.has(id) &&
   (!gameSystems[id] || ['Philips_G7000','Mattel_Aquarius'].includes(id));
@@ -203,6 +206,10 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = ["Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
+      'Zanussi_Ping_O_Tronic', 'Atari_Home_Pong', 'Fairchild_Channel_F', 'Coleco_Telstar_Arcade',
+      'Atari_7800', 'Amstrad_GX4000', 'Panasonic_3DO_FZ10', 'Philips_CDi_450',
+      'SNK_Neo_Geo_CD', 'SNK_Neo_Geo_CD_Front', 'SNK_Neo_Geo_CD_Top', 'Atari_Lynx',
+      'Atari_Lynx_I', 'Atari_Lynx_II',
       'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24',
       'Olivetti_M240', 'Olivetti_Quaderno', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_M15Plus', 'Olivetti_Prodest_PC1', 'Sony_HB75P',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
@@ -436,6 +443,22 @@ for (const id of retro) {
   checkScreen(display, p);
   check(!!powered[base]?.thumb,'Vista accesa senza monitor · '+id);
   check(powered[display]?.label===p.label && !!powered[display]?.thumb,'Schermo mancante · '+id);
+  if (id==='Amiga_CD32') {
+    // Verifica l'intero riquadro di origine, inclusi il cavo e il gamepad.
+    const box = svg => svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
+    const [x,y,w,h]=box(read(base).toString());
+    const [,,mw,mh]=box(read('gallery/monitors/'+expectedViews[id].display+'.svg').toString());
+    for (const path of [display,powered[display].path]) {
+      const svg=read(path).toString();
+      const [left,top,width,height]=box(svg);
+      const placement = name => svg.match(new RegExp('<g id="'+name+'" transform="translate[(]([^ ]+) ([^)]+)[)] scale[(]([^)]+)[)]"'))?.slice(1).map(Number) || [];
+      const [cx,cy,s]=placement('computer'), [mx,my,ms]=placement('monitor');
+      check(s>0 && ms>0 && cx+x*s>=left && cx+(x+w)*s<=left+width &&
+        cy+y*s>=my+mh*ms && cy+(y+h)*s<=top+height,
+        'CD32 tagliata o sovrapposta al monitor · '+path);
+      check(Math.abs(cx+500*s-(mx+mw*ms/2))<.01,'CD32 fuori asse · '+path);
+    }
+  }
   if (id==='Atari_Mega_STE') {
     const front='SVG/More/'+id+'_frontale.svg';
     checkSymmetry('SVG/More/'+id+'_unita.svg',['sagoma']);
@@ -459,8 +482,15 @@ for(const id of others){
     const drawing=read(main).toString();
     if (drawing.includes('data-power="on"')) check(powered[main]?.thumb,'Accensione · '+id);
     const game=computers.find(item=>item.id===id);
-    if (!['Nintendo_Game_Boy','Sega_Game_Gear'].includes(id))
+    if (gameSystems[id][1] === null && !['GCE_Vectrex','Nintendo_Virtual_Boy'].includes(id))
+      check(game.views.some(v=>v.key==='comandi'),'Comandi integrati da aggiungere · '+id);
+    else
       check(controllers.some(c=>c.id===id),'Controller da aggiungere · '+id);
+    if (id==='Bandai_WonderSwan') {
+      const portrait=game.views.find(view=>view.key==='verticale')?.path;
+      check(powered[portrait]?.label?.endsWith('144 × 224'),'WonderSwan · modalità verticale');
+      if (powered[portrait]) checkScreen(portrait,{w:144,h:224,label:powered[portrait].label});
+    }
     for(const {path} of game.views) {
       if (!read(path).toString().includes('data-power="on"')) continue;
       check(powered[path] && !read(powered[path].path).toString().includes('data-power="on" opacity="0"'),
