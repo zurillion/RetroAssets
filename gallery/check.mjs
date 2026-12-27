@@ -155,7 +155,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = entry.id.startsWith('Thomson_') || [
-      'NeXTcubeTurbo',
+      'NeXTcubeTurbo', 'TRS-80_Expanded', 'TRS-80_4D',
       'Acorn_Archimedes_A440',
       'BBC_Export_US',
       'BBC_Export_DE',
@@ -320,7 +320,7 @@ for (const id of retro) {
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
 compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
 for(const id of others){
-  const integrated=id==='Acorn_A4'||/^Commodore_(Educator_64|SX-64)/.test(id);
+  const integrated=id==='Acorn_A4'||/^TRS-80_(M[34]_|4[PD]$)/.test(id)||/^Commodore_(Educator_64|SX-64)/.test(id);
   if(!integrated) modular.push(id);
   const source=integrated?'SVG/'+id+'.svg':expectedViews[id]?.path;
   const p=homeScene(id);

@@ -36,7 +36,9 @@ function lamps(svg,id) {
   if(id.startsWith('BBC_')) svg=svg.replace(/(id="(?:pc-)?spia-caps"[\s\S]*?)fill="url\(#(?:pc-)?redGlass\)"/,'$1fill="'+red+'"');
   if(id==='Philips_VG-8020') light('led-rosso');
   if(id==='TI-99_4A') light('#c7392b');
-  if(id.startsWith('TRS-80_Model_I')) light('rubis');
+  if(id.startsWith('TRS-80_Model_I')||id==='TRS-80_Expanded') light('rubis');
+  if(id==='TRS-80_Expanded') svg=svg.replace('fill="#651a1a"','fill="#ff3421"');
+  if(id==='TRS-80_4P') light('#bf1b26','#ff3834');
   if(id.startsWith('ZX_Spectrum_Plus')) light('#7a2526');
   return svg.replace(/(id="crt-lamp"[^>]+fill=")(#[a-f0-9]+)/,(_,pre,c)=>pre+(c==='#274928'?green:red));
 }
@@ -53,7 +55,7 @@ export function* homePowered(){
       const original=readFileSync(new URL(source,root),'utf8');
       let svg=lamps(original,id);
       const internal=!monitorViews[id];
-      const marker=id==='Acorn_A4'?'<g id="lcd-raster"/>':internal?'<path d="M4 23 Q5 8 15 7':'<g id="crt-raster"/>';
+      const marker=svg.includes('<g id="trs-raster"/>')?'<g id="trs-raster"/>':id==='Acorn_A4'?'<g id="lcd-raster"/>':internal?'<path d="M4 23 Q5 8 15 7':'<g id="crt-raster"/>';
       const visible=svg.includes(marker);
       if(visible) svg=svg.replace(marker,()=>raster(id,internal)+marker);
       if(original===svg) continue;

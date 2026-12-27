@@ -4,6 +4,10 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  trs3:['Model III BASIC · 64 × 16 caratteri',64,16,'#e4edf2','#101618','#101618',8,12],
+  trs4:['TRSDOS 6.2.1 · 80 × 24 caratteri',80,24,'#edf4ff','#111618','#111618',8,10],
+  trs4p:['TRSDOS 6.2.1 · 80 × 24 caratteri',80,24,'#73fca5','#091715','#091715',8,10],
+  trs4d:['DeskMate · 80 × 24 caratteri',80,24,'#83ff75','#0c170f','#0c170f',8,10],
   to9:['TO9 · menu principale',40,25,'#14223a','#cdfbe8','#cdfbe8'],
   to9p:['TO9+ · BASIC 512',40,25,'#14223a','#a7ebf8','#a7ebf8'],
   mo6:['MO6 · BASIC 128',40,25,'#14223a','#90e0ed','#90e0ed'],
@@ -280,9 +284,51 @@ export function raster(id,internal) {
       if(key==='dragon') lines(0,0,'(C) 1982 DRAGON DATA LTD','16K BASIC INTERPRETER 1.0','(C) 1982 BY MICROSOFT');
       else lines(0,0,key==='coco'?'COLOR BASIC 1.0':'EXTENDED COLOR BASIC 1.1','COPYRIGHT (C) '+(key==='coco'?1980:1982)+' BY TANDY','UNDER LICENSE FROM MICROSOFT');
       line(0,4,'OK');block(0,5);break;
+    case 'trs3':
+      lines(0,0,'Cass?','Memory Size?','Radio Shack Model III Basic',"(c) '80 Tandy",'READY','>');
+      rect(8,68,8,4,fg);break;
+    case 'trs4': case 'trs4p': {
+      // Schermata di avvio 6.2.1, logo TC a blocchi di semigrafica.
+      center(0,'TRSDOS 06.02.01 - Copyright 1984 Logical Systems Inc.');
+      center(1,'All Rights Reserved. Licensed to Tandy Corporation.');
+      center(2,'TRSDOS62  Level-AR');
+      for(let j=0;j<48;j++) {
+        const half=4+Math.floor(Math.abs(23.5-j)*.49);
+        const y=40+Math.floor(j*10/3), height=40+Math.floor((j+1)*10/3)-y;
+        rect(308-half*8,y,half*16,height+.5,fg);
+        for(let i=1;i<=4;i++) rect(308+half*8+12*i,y,4,height,fg);
+      }
+      rect(262,58,92,6,bg);rect(302,64,12,35,bg);rect(279,118,58,6,bg);
+      for(let j=0;j<12;j++){
+        const d=Math.max(0,3-Math.min(j,11-j))*4;
+        const y=144+3*j;
+        if(j<2||j>=10) rect(264+d,y,88-2*d,3.5,bg);
+        else {rect(264+d,y,12,3.5,bg);if(j<4||j>=8)rect(340-d,y,12,3.5,bg);}
+      }
+      line(0,22,'TRSDOS Ready');rect(0,238,8,2,fg);break;
+    }
+    case 'trs4d': {
+      rect(0,0,640,240,fg);
+      rect(8,10,176,80,bg);rect(192,10,440,80,bg);
+      line(1,0,'Tandy DeskMate  Version 01.00.00',bg);
+      line(61,0,'01/01/86  12:05am',bg);
+      line(8,2,'JAN  1986');line(25,1,'Events for Today :');
+      for(let i=0;i<31;i++){
+        const x=2+3*((i+3)%7),y=3+Math.floor((i+3)/7);
+        if(!i)rect(x*8,y*10,16,10,fg);
+        line(x,y,String(i+1).padStart(2),i?fg:bg);
+      }
+      ['Text','Worksheet','Filer','Telecom','Calendar','Mail'].forEach((s,i)=>{
+        rect(8+i*105,100,98,10,bg);line(7+i*13-Math.floor(s.length/2),10,s);
+      });
+      rect(8,120,624,100,bg);line(54,12,'CAL');
+      ['DATE','NAME','FREE','ALARM','HOST','PASSWD','SELECT','COPY','DELETE','SWAP'].forEach((s,i)=>{
+        line(i*8+2,22,'('+i+')',bg);line(i*8+1,23,s,bg);
+      });break;
+    }
     case 'level1':case 'level2':{
-      const y=key==='level1'?0:4;
-      if(y) lines(0,0,'MEMORY SIZE?','','RADIO SHACK LEVEL II BASIC');
+      const y=key==='level1'?0:2;
+      if(y) lines(0,0,'MEMORY SIZE?','RADIO SHACK LEVEL II BASIC');
       lines(0,y,'READY','>');rect(6,(y+2)*12-2,6,2,fg);break;
     }
     case 'ti':
@@ -326,7 +372,7 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const [x,y,a,b]=internal?[6,7,88,86]:[-261,-193,522,386];
+  const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:[6,7,88,86]):[-261,-193,522,386];
   const pad=key==='pc128'?0.81:border===bg?0.93:0.83;
 
   return `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${a/29}" fill="${border}"/>

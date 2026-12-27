@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["TRS-80_4D", "Tandy", "TRS-80 Model 4D", "#c4c8cb", "", "", "Radio Shack 26-1070 Tandy DeskMate", "USA · frecce raggruppate"],
+  ["TRS-80_4P", "Radio Shack", "TRS-80 Model 4P", "#c4c8cb", "", "", "Tandy 26-1080 4P TRSDOS", "USA · 70 tasti"],
+  ["TRS-80_M4", "Radio Shack", "TRS-80 Model 4", "#c4c8cb", "", "", "Tandy Model 4 BASIC TRSDOS cassette", "USA · frecce separate"],
+  ["TRS-80_M3", "Radio Shack", "TRS-80 Model III", "#c4c8cb", "", "", "Tandy Model 3 BASIC TRSDOS cassette", "USA · 65 tasti"],
+  ["TRS-80_Expanded", "Radio Shack", "TRS-80 Model I · Expansion Interface", "#c4c8cb", "", "", "Tandy Model 1 TRSDOS floppy", "USA · 53 tasti"],
   ["NeXTstationTurboColor", "NeXT", "NeXTstation Turbo Color", "#80828c", "", "", "Annuncio della versione a 33 MHz a colori, raffigurata con periferiche ADB successive NeXTSTEP MegaPixel", "USA · ADB"],
   ["NeXTstationTurbo", "NeXT", "NeXTstation Turbo", "#80828c", "", "", "Presentazione della versione a 33 MHz, raffigurata con periferiche ADB successive NeXTSTEP MegaPixel", "USA · ADB"],
   ["NeXTstationColor", "NeXT", "NeXTstation Color", "#80828c", "", "", "Prime consegne il 12 marzo, 4096 colori e Sound Box NeXTSTEP MegaPixel", "USA · AAE"],
@@ -255,6 +260,8 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  "TRS-80_M4": {"cover": "Dual", "comparison": "frontale", "variants": [["Cassette", "Cassetta", "#c4c8cb", "16 KB, senza lettori interni", "USA · frecce separate"], ["Disk", "Un floppy", "#c4c8cb", "64 KB, un lettore da 5¼″", "USA · frecce separate"], ["Dual", "Due floppy", "#c4c8cb", "64 KB, due lettori da 5¼″", "USA · frecce separate"]]},
+  "TRS-80_M3": {"cover": "Dual", "comparison": "frontale", "variants": [["Cassette", "Cassetta", "#c4c8cb", "16 KB, senza lettori interni", "USA · 65 tasti"], ["Disk", "Un floppy", "#c4c8cb", "32 KB, un lettore da 5¼″", "USA · 65 tasti"], ["Dual", "Due floppy", "#c4c8cb", "32 KB, due lettori da 5¼″", "USA · 65 tasti"]]},
   Thomson_MO5E: {"cover": "Export", "comparison": "tastiera", "variants": [["Export", "Export", "#d7d4c9", "Export", "QWERTY"], ["Etendu", "Étendu", "#dedbd1", "Étendu", "AZERTY"]]},
   Thomson_MO5: {"cover": "Gomma", "comparison": "tastiera", "variants": [["Gomma", "Gomma", "#948c82", "Gomma", "AZERTY in gomma"], ["Meccanico", "Meccanica", "#66616a", "Meccanica", "AZERTY meccanica"], ["Platini", "Michel Platini", "#eae6d9", "Michel Platini", "AZERTY meccanica · serie limitata"]]},
   Thomson_TO770: {"cover": "Gomma", "comparison": "tastiera", "variants": [["Gomma", "Gomma", "#d7d4c9", "Gomma", "AZERTY francese"], ["Meccanico", "Meccanica", "#bfb6ad", "Meccanica", "QWERTY internazionale"]]},
@@ -497,6 +504,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  "TRS-80_4D": '1985',
+  "TRS-80_4P": '1983-11',
+  "TRS-80_M4": '1983-04',
+  "TRS-80_M3": '1980-07',
+  "TRS-80_Expanded": '1978',
   NeXTstationTurboColor: '1992-01',
   NeXTstationTurbo: '1992-01',
   NeXTstationColor: '1991-03',

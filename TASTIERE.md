@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 156 computer con tastiera separata e 165 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 166 computer con tastiera separata e 185 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -40,6 +40,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P/tastiera) | 820 | 820 | 100,0% |
 | [NeXTstation Turbo Color](https://zurillion.github.io/RetroAssets/#NeXTstationTurboColor/tastiera) | 896 | 796 | 112,6% |
 | [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo/tastiera) | 896 | 796 | 112,6% |
 | [NeXTstation Color](https://zurillion.github.io/RetroAssets/#NeXTstationColor/tastiera) | 896 | 796 | 112,6% |
@@ -175,6 +176,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [TRS-80 Model 4D](https://zurillion.github.io/RetroAssets/#TRS-80_4D/tastiera) | 737 | 960 | 76,8% |
+| [TRS-80 Model 4 Cassetta](https://zurillion.github.io/RetroAssets/#TRS-80_M4_Cassette/tastiera) · [TRS-80 Model 4 Un floppy](https://zurillion.github.io/RetroAssets/#TRS-80_M4_Disk/tastiera) · [TRS-80 Model 4 Due floppy](https://zurillion.github.io/RetroAssets/#TRS-80_M4_Dual/tastiera) | 737 | 960 | 76,8% |
+| [TRS-80 Model III Cassetta](https://zurillion.github.io/RetroAssets/#TRS-80_M3_Cassette/tastiera) · [TRS-80 Model III Un floppy](https://zurillion.github.io/RetroAssets/#TRS-80_M3_Disk/tastiera) · [TRS-80 Model III Due floppy](https://zurillion.github.io/RetroAssets/#TRS-80_M3_Dual/tastiera) | 737 | 960 | 76,8% |
+| [TRS-80 Model I · Expansion Interface](https://zurillion.github.io/RetroAssets/#TRS-80_Expanded/tastiera) | 1421 | 2200 | 64,6% |
 | [Thomson TO8D](https://zurillion.github.io/RetroAssets/#Thomson_TO8D/tastiera) | 800 | 900 | 88,9% |
 | [Thomson TO8](https://zurillion.github.io/RetroAssets/#Thomson_TO8/tastiera) | 800 | 900 | 88,9% |
 | [Thomson MO6](https://zurillion.github.io/RetroAssets/#Thomson_MO6/tastiera) | 1020 | 1140 | 89,5% |

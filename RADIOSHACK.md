@@ -1,0 +1,18 @@
+# Radio Shack e Tandy
+
+Le viste sono ricostruzioni vettoriali. I rapporti fra i componenti, i colori e le legende sono ricavati dalle fotografie. Le quote in [TASTIERE.md](TASTIERE.md) descrivono i disegni. Sui modelli con CRT integrato si affiancano nella stessa tavola il frontale e il piano tasti visto dall’alto. I tasti sono tracciati, i caratteri del CRT sono ricostruiti su griglia. Le spie dei lettori rimangono a riposo.
+
+## Model I
+
+I due [Model I](https://zurillion.github.io/RetroAssets/#TRS-80_Model_I) originali mantengono gli indirizzi e le due tastiere, con targhetta verticale o con [tastierino e targhetta orizzontale](https://zurillion.github.io/RetroAssets/#TRS-80_Model_I_Keypad). Il marchio della tastiera è riportato anche sul Video Display.
+
+Il [sistema espanso](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#TRS-80_Expanded) rappresenta una configurazione Level II con la tastiera corta, [Expansion Interface del 1978](https://www.trs-80.org/radio-shack-expansion-interface.html) sotto il monitor e due lettori Mini Disk in verticale. La [foto della postazione](https://i.imgur.com/W780DPW.png) guida l’abbinamento e la disposizione. Il riferimento cronologico è l’anno dell’espansione. La schermata mostra il BASIC, con avvio senza caricare il DOS.
+
+## Model III e Model 4
+
+- [TRS-80 Model III](https://zurillion.github.io/RetroAssets/#TRS-80_M3) · [dotazioni da catalogo](https://www.trs-80.com/sub-models-model3.htm), [frontale del Centre for Computing History](https://www.computinghistory.org.uk/userdata/images/large/56/16/product-75616.jpg), [tastiera da 65 tasti](https://druid77.github.io/trs-gpt/images/keyboard-top-down-view.jpeg). Configurazioni da 16 KB senza floppy e 32 KB con uno o due drive. La data è quella della presentazione della famiglia. I sistemi con disco mostrano anch’essi [Model III BASIC](https://www.teamten.com/lawrence/projects/my-trs-80/emulator.png).
+- [TRS-80 Model 4](https://zurillion.github.io/RetroAssets/#TRS-80_M4) · [aprile 1983, 26-1067, 26-1068 e 26-1069](https://www.trs-80.org/model-4.html). Versioni con 16 KB e cassette, 64 KB con uno o due drive. Frecce distribuite sui due lati, CRT chiaro e BASIC in modalità III sulla versione base. Le unità a disco mostrano un [avvio TRSDOS 6.2.1](https://www.classic-computers.org.nz/blog/images/2010-12-28-trsdos62.gif) del 1984. [Confronto fra revisioni e tastiere](https://www.trs-80.com/sub-models-model4.htm). La revisione Gate Array del Model 4 ha avuto più combinazioni di tastiera e tubo. La tastiera con frecce riunite è illustrata sul 4D.
+- [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/?power=1#TRS-80_4P) · [novembre 1983](https://www.trs-80.org/model-4p.html). [Esemplare aperto](https://museodelainformatica.com/photos/tandy_tsr-80_model4p.jpg), schermo da 9″, due drive verticali e tastiera staccabile. È stata scelta la configurazione con fosfori verdi.
+- [TRS-80 Model 4D](https://zurillion.github.io/RetroAssets/?power=1#TRS-80_4D) · [fine 1985](https://www.trs-80.org/model-4d.html), senza attribuire un mese incerto. [Frontale Tandy](https://www.trs-80.com/images/hardware/computer-model4dxall.png), tasto di cancellazione aggiuntivo, drive a doppia faccia e [DeskMate](https://www.trs-80.org/img/model4d.png). Il calendario e le finestre sono una scena esemplificativa a 80 colonne.
+
+Le varianti dei Model III e 4 usano l’anno e il mese del modello di partenza. I tre assetti descrivono l’equipaggiamento. Nel caso di un solo drive è rappresentato il vano inferiore occupato. Le geometrie dei fermi potevano cambiare con il fornitore e con le sostituzioni.

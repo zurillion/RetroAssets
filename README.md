@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 343 disegni, varianti comprese. Su 220 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 123 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 352 disegni, varianti comprese. Su 221 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 131 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -76,7 +76,7 @@ Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Ca
 | NeXT | [Cubi e NeXTstation con MegaPixel Display](NEXT.md) · Workspace, 1120 × 832. |
 | Olivetti | [Prodest PC 128](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Olivetti_Prodest_PC_128) con TV Soundcolor e menu SIMIV. [Prodest PC 128 S](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Olivetti_Prodest_PC_128S) con il monitor monocromatico da 12″ e la scena della pubblicità italiana. |
 | Acorn, Amstrad, Oric, Philips | Microvitec Cub per BBC ed Electron, CTM 640 per CPC 464, TV Ferguson TX per Oric e [Philips CM 8500](https://www.msx.org/wiki/Philips_CM_8500) per MSX. [Philips VG-8020](https://www.valoroso.it/en/philips-vg-8020-msx-computer/) in MSX BASIC. |
-| Radio Shack, Dragon, TI | Video Display monocromatico per il Model I, TV per CoCo e Dragon. [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
+| Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo e Dragon. [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
 I 54 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
@@ -256,10 +256,12 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Uscita | Modelli e fonti |
 |---|---|
 | Agosto 1977 | [TRS-80 Model I](https://time.com/3968790/tandy-trs-80-history/) |
+| 1978 | [TRS-80 Model I · Expansion Interface](https://zurillion.github.io/RetroAssets/#TRS-80_Expanded) · Configurazione espansa con due Mini Disk, mese incerto. [Fonti](RADIOSHACK.md). |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
 | Gennaio 1980 | [Sinclair ZX80](https://www.computinghistory.org.uk/det/5445/Sinclair-ZX80-Launched/) |
 | Marzo 1980 | [Acorn Atom](https://zurillion.github.io/RetroAssets/#Acorn_Atom) · Tastiera britannica, uscita TV monocromatica. [Fonte](https://www.homecomputermuseum.nl/en/collectie/acorn/acorn-atom/). |
 | Luglio 1980 | [TRS-80 Color Computer 1](https://www.trs-80.org/color-computer-1.html) |
+| Luglio 1980 | [TRS-80 Model III](https://zurillion.github.io/RetroAssets/#TRS-80_M3) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
 | Ottobre 1980 | [VIC-1001 giapponese](https://www.masswerk.at/misc/vic-1001-kana.html) · prima versione della famiglia, con [katakana e yen](https://www.vic-20.it/wp-content/uploads/2020/12/vic_1001_japan_1.jpg) |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
 | Maggio 1981 | [Commodore VIC-20](https://www.computinghistory.org.uk/det/10388/VIC-20%20Released%20in%20Europe%20%26%20US) · uscita con il nome VIC-20 |
@@ -276,11 +278,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
 | Gennaio 1983 | [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1) · Due lettori Twiggy e ProFile esterno. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
 | Marzo 1983 | [Atari 1200XL](https://www.atarimuseum.de/xl.htm) · primo modello della serie XL. Le proporzioni della scocca seguono le [specifiche Atari del dicembre 1982](https://atarimuseum.ctrl-alt-rees.com/computers/8bits/1200xl/1200XL_Test_Spec-23DEC82.pdf#page=2), la disposizione dei comandi è ricavata dalle fotografie |
+| Aprile 1983 | [TRS-80 Model 4](https://zurillion.github.io/RetroAssets/#TRS-80_M4) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
 | Settembre 1983 | [Timex Sinclair 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/) · Consegne rinviate da luglio. [Tastiera e scocca](https://loadzx.com/timexcomputerworld/ts1500/). |
 | Settembre 1983 | [TRS-80 Color Computer 2](https://www.trs-80.org/color-computer-1.html) |
 | Novembre 1983 | [Timex Sinclair 2068](https://www.timexsinclair.com/computers/timex-sinclair-2068/) · [Versione americana](https://loadzx.com/timexcomputerworld/ts2068/). |
 | Novembre 1983 | [Atari 600XL](https://www.atarimuseum.de/600xl.htm) · presentato al Summer CES di giugno. Per il mercato statunitense si segue il mese indicato dal museo, mentre [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta ottobre o novembre |
+| Novembre 1983 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P) · Trasportabile con CRT da 9″ e tastiera staccabile. [Fonti](RADIOSHACK.md). |
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
 | 1984 | [ZX Spectrum portoghese](https://loadzx.com/timexcomputerworld/zxspectrum/) · Variante con scocca nera ricavata dallo stampo del TS 1500 e targhetta argentata. [Anno di produzione indicativo](https://www.sinclaircollection.site/?page_id=425), mese non documentato. |
 | 1984 | [Timex Computer 2048](https://oldcomputer.info/8bit/timex2048/index.htm) · [Edizione PAL portoghese](https://loadzx.com/timexcomputerworld/tc2048/). |
@@ -303,6 +307,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1984 | [Acorn Electron + Plus 1](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus1) · Espansione posteriore con due vani cartuccia. [Fonte](https://www.acornelectron.co.uk/info/electron/acorn_computers/Acorn-Electron-Plus-1.html). |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
+| 1985 | [TRS-80 Model 4D](https://zurillion.github.io/RetroAssets/#TRS-80_4D) · Ultima serie, fine 1985 senza mese certo. [Fonti](RADIOSHACK.md). |
 | 1985 | [Timex Computer 2068](https://www.zxpress.ru/en/ezines/subliminal-extacy/03/history-of-timex-in-portugal-development-of-tc2068-and-tc2048-computers-tos-operating-system-with) · Anno indicativo della famiglia portoghese per entrambe le [finiture argento e nera](https://loadzx.com/timexcomputerworld/tc2068/). |
 | 1985 | [Thomson TO9](https://zurillion.github.io/RetroAssets/#Thomson_TO9) · AZERTY separata · 81 tasti. [Fonti](THOMSON.md). |
 | 1985 | [Thomson MO5E · Export](https://zurillion.github.io/RetroAssets/#Thomson_MO5E_Export) · QWERTY. [Fonti](THOMSON.md). |

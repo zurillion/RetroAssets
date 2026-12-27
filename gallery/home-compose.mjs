@@ -16,6 +16,17 @@ function device(file,prefix,w,unitScale) {
 }
 
 export function homeStation(id,view) {
+  if (id==='TRS-80_Expanded') {
+    const crt=device('gallery/monitors/RadioShack','crt',null,1);
+    const base=device('SVG/More/'+id+'_frontale','ei',null,1);
+    const pc=device('SVG/More/'+id+'_unita','pc',null,.388);
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="2380" height="2420" viewBox="-595 -10 1190 1210" role="img" aria-labelledby="titolo">
+<title id="titolo">TRS-80 Model I con Expansion Interface, due Mini Disk e Video Display</title>
+<path d="M-112 665V810" stroke="#96999d" stroke-width="59"/>
+${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transform="translate(146 0)">${pc.at(766)}</g>
+</svg>
+`;
+  }
   if (id.startsWith('NeXT')) return nextStation(id,view);
   if (id.startsWith("Thomson_TO9")) return armStation(id,view);
   if (/^Acorn_(Archimedes|A[3457]|Risc)/.test(id)) return armStation(id,view);
