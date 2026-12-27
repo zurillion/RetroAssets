@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 166 computer con tastiera separata e 185 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 166 computer con tastiera separata e 192 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -176,6 +176,12 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Color Computer 3](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo3/tastiera) | 566 | 758 | 74,7% |
+| [Color Computer 2 · USA Radio Shack · Tasti sagomati](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US_Melted/tastiera) | 542 | 758 | 71,5% |
+| [Color Computer 2 · USA Radio Shack · Corsa lunga](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US_Full/tastiera) · [Color Computer 2 · USA Tandy · 64K](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US_Tandy/tastiera) | 546 | 758 | 72,0% |
+| [TRS-80 MC-10](https://zurillion.github.io/RetroAssets/#TRS-80_MC10/tastiera) | 595 | 758 | 78,5% |
+| [TRS-80 Color Computer 1 · Bianco](https://zurillion.github.io/RetroAssets/#TRS-80_White/tastiera) | 1398 | 1948 | 71,8% |
+| [TDP-100](https://zurillion.github.io/RetroAssets/#TRS-80_TDP100/tastiera) | 531 | 758 | 70,1% |
 | [TRS-80 Model 4D](https://zurillion.github.io/RetroAssets/#TRS-80_4D/tastiera) | 737 | 960 | 76,8% |
 | [TRS-80 Model 4 Cassetta](https://zurillion.github.io/RetroAssets/#TRS-80_M4_Cassette/tastiera) · [TRS-80 Model 4 Un floppy](https://zurillion.github.io/RetroAssets/#TRS-80_M4_Disk/tastiera) · [TRS-80 Model 4 Due floppy](https://zurillion.github.io/RetroAssets/#TRS-80_M4_Dual/tastiera) | 737 | 960 | 76,8% |
 | [TRS-80 Model III Cassetta](https://zurillion.github.io/RetroAssets/#TRS-80_M3_Cassette/tastiera) · [TRS-80 Model III Un floppy](https://zurillion.github.io/RetroAssets/#TRS-80_M3_Disk/tastiera) · [TRS-80 Model III Due floppy](https://zurillion.github.io/RetroAssets/#TRS-80_M3_Dual/tastiera) | 737 | 960 | 76,8% |
@@ -301,7 +307,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |
 | [TRS-80 Color Computer 1](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_1/tastiera) · [TRS-80 Color Computer 1 Logo SX](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_1_Logo_SX/tastiera) | 1413 | 1946 | 72,6% |
-| [TRS-80 Color Computer 2](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2/tastiera) · [TRS-80 Color Computer 2 64K](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2_64K/tastiera) | 1398 | 1948 | 71,8% |
+| [TRS-80 Colour Computer 2](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2/tastiera) · [TRS-80 Colour Computer 2 64K](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2_64K/tastiera) | 1398 | 1948 | 71,8% |
 | [TRS-80 Model I](https://zurillion.github.io/RetroAssets/#TRS-80_Model_I/tastiera) | 1421 | 2200 | 64,6% |
 | [TRS-80 Model I Keypad](https://zurillion.github.io/RetroAssets/#TRS-80_Model_I_Keypad/tastiera) | 1831 | 2200 | 83,2% |
 | [Timex Computer 2048](https://zurillion.github.io/RetroAssets/#Timex_Computer_2048/tastiera) | 1142 | 1340 | 85,2% |

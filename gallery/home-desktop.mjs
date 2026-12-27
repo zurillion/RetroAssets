@@ -43,6 +43,8 @@ const profiles={
   oric:['Oric BASIC 1.0',40,28,black,white,black,6],
   atmos:['Oric BASIC 1.1',40,28,black,white,black,6],
   dragon:['Dragon BASIC',32,16,'#032d09','#00ff00',black,8,12],
+  mc10:['Microcolor BASIC 1.0',32,16,'#063210','#00ff00',black,8,12],
+  coco3:['Extended Color BASIC 2.0',32,16,'#063210','#00ff00',black,8,12],
   coco:['Color BASIC',32,16,'#063210','#00ff00',black,8,12],
   extended:['Extended Color BASIC',32,16,'#063210','#00ff00',black,8,12],
   level1:['Level I BASIC',64,16,white,black,black,6,12],
@@ -280,6 +282,11 @@ export function raster(id,internal) {
       lines(1,1,'Amstrad 64K Microcomputer  (v1)','','©1984 Amstrad Consumer Electronics plc','          and Locomotive Software Ltd.','','BASIC 1.0');line(0,8,'Ready');block(0,9);break;
     case 'oric':case 'atmos':
       lines(2,0,'ORIC EXTENDED BASIC V1.'+(key==='oric'?0:1),'© 1983 TANGERINE','',''+(key==='oric'?47870:37631)+' BYTES FREE','','Ready');block(2,6);break;
+    case 'mc10':
+      lines(0,0,'MICROCOLOR BASIC 1.0','COPYRIGHT 1982 MICROSOFT','OK');block(0,3);break;
+    case 'coco3':
+      lines(0,0,'EXTENDED COLOR BASIC 2.0','COPR. 1982, 1986 BY TANDY','UNDER LICENSE FROM MICROSOFT','AND MICROWARE SYSTEMS CORP.');
+      line(0,5,'OK');block(0,6);break;
     case 'dragon':case 'coco':case 'extended':
       if(key==='dragon') lines(0,0,'(C) 1982 DRAGON DATA LTD','16K BASIC INTERPRETER 1.0','(C) 1982 BY MICROSOFT');
       else lines(0,0,key==='coco'?'COLOR BASIC 1.0':'EXTENDED COLOR BASIC 1.1','COPYRIGHT (C) '+(key==='coco'?1980:1982)+' BY TANDY','UNDER LICENSE FROM MICROSOFT');

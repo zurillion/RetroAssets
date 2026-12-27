@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["TRS-80_CoCo3", "Tandy", "Color Computer 3", "#e1dacc", "", "", "Radio Shack CoCo3 CoCo 3 128K Tandy", "USA · 57 tasti"],
+  ["TRS-80_CoCo2_US", "Radio Shack", "Color Computer 2 · USA", "#e1dacc", "", "", "TRS-80 Radio Shack Tandy CoCo 2 64K USA", "USA · 53 tasti"],
+  ["TRS-80_MC10", "Radio Shack", "TRS-80 MC-10", "#e1dacc", "", "", "Tandy Micro Color Computer MC10 CoCo", "USA · 48 tasti"],
+  ["TRS-80_White", "Radio Shack", "TRS-80 Color Computer 1 · Bianco", "#e1dacc", "", "", "Tandy CoCo 1 white 26-3003B", "USA · 53 tasti"],
+  ["TRS-80_TDP100", "Tandy", "TDP-100", "#e1dacc", "", "", "Tandy Data Products Radio Shack Color Computer System 100 RCA CoCo 1", "USA · 53 tasti"],
   ["TRS-80_4D", "Tandy", "TRS-80 Model 4D", "#c4c8cb", "", "", "Radio Shack 26-1070 Tandy DeskMate", "USA · frecce raggruppate"],
   ["TRS-80_4P", "Radio Shack", "TRS-80 Model 4P", "#c4c8cb", "", "", "Tandy 26-1080 4P TRSDOS", "USA · 70 tasti"],
   ["TRS-80_M4", "Radio Shack", "TRS-80 Model 4", "#c4c8cb", "", "", "Tandy Model 4 BASIC TRSDOS cassette", "USA · frecce separate"],
@@ -211,10 +216,10 @@ const models = [
   ['Dragon_32', 'Dragon Data', 'Dragon 32', '#c7c7e4'],
   ['Sinclair_QL', 'Sinclair', 'Sinclair QL', '#edb9ad', '', '', 'quantum leap'],
   ['TRS-80_Color_Computer_1', 'Radio Shack', 'TRS-80 Color Computer 1', '#bdcee5', '', '', 'Tandy CoCo 1'],
-  ['TRS-80_Color_Computer_2', 'Radio Shack', 'TRS-80 Color Computer 2', '#bfdac4', '', '', 'Tandy CoCo 2 Colour'],
+  ['TRS-80_Color_Computer_2', 'Radio Shack', 'TRS-80 Colour Computer 2', '#bfdac4', '', '', 'Tandy CoCo 2 Color PAL'],
   ['TRS-80_Model_I_Keypad', 'Radio Shack', 'TRS-80 Model I', '#f4d396', 'Con tastierino numerico', 'TRS-80_Model_I', 'Tandy'],
   ['TRS-80_Color_Computer_1_Logo_SX', 'Radio Shack', 'TRS-80 Color Computer 1', '#efc3b0', 'Logo a sinistra', 'TRS-80_Color_Computer_1', 'Tandy CoCo 1'],
-  ['TRS-80_Color_Computer_2_64K', 'Radio Shack', 'TRS-80 Color Computer 2', '#cfc8e6', '64K', 'TRS-80_Color_Computer_2', 'Tandy CoCo 2 Colour'],
+  ['TRS-80_Color_Computer_2_64K', 'Radio Shack', 'TRS-80 Colour Computer 2', '#cfc8e6', '64K', 'TRS-80_Color_Computer_2', 'Tandy CoCo 2 Color PAL'],
   ['Philips_VG-8020', 'Philips', 'VG-8020', '#acd7d2', '', '', 'MSX MSX1 VG8020 Philips MSX VG 8020'],
   ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC Electron tedesco Germania German GLA01'],
   ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81'],
@@ -260,6 +265,7 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  "TRS-80_CoCo2_US": {"cover": "Melted", "comparison": "targhetta", "variants": [["Melted", "Radio Shack · Tasti sagomati", "#e1dacc", "Prima serie compatta", "USA · 53 tasti"], ["Full", "Radio Shack · Corsa lunga", "#e1dacc", "Logo TRS-80, tasti a corsa lunga", "USA · 53 tasti"], ["Tandy", "Tandy · 64K", "#e1dacc", "Marchio con tre bande inclinate", "USA · 53 tasti"]]},
   "TRS-80_M4": {"cover": "Dual", "comparison": "frontale", "variants": [["Cassette", "Cassetta", "#c4c8cb", "16 KB, senza lettori interni", "USA · frecce separate"], ["Disk", "Un floppy", "#c4c8cb", "64 KB, un lettore da 5¼″", "USA · frecce separate"], ["Dual", "Due floppy", "#c4c8cb", "64 KB, due lettori da 5¼″", "USA · frecce separate"]]},
   "TRS-80_M3": {"cover": "Dual", "comparison": "frontale", "variants": [["Cassette", "Cassetta", "#c4c8cb", "16 KB, senza lettori interni", "USA · 65 tasti"], ["Disk", "Un floppy", "#c4c8cb", "32 KB, un lettore da 5¼″", "USA · 65 tasti"], ["Dual", "Due floppy", "#c4c8cb", "32 KB, due lettori da 5¼″", "USA · 65 tasti"]]},
   Thomson_MO5E: {"cover": "Export", "comparison": "tastiera", "variants": [["Export", "Export", "#d7d4c9", "Export", "QWERTY"], ["Etendu", "Étendu", "#dedbd1", "Étendu", "AZERTY"]]},
@@ -504,6 +510,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  "TRS-80_CoCo3": '1986-07',
+  "TRS-80_CoCo2_US": '1983-09',
+  "TRS-80_MC10": '1983',
+  "TRS-80_White": '1983',
+  "TRS-80_TDP100": '1982',
   "TRS-80_4D": '1985',
   "TRS-80_4P": '1983-11',
   "TRS-80_M4": '1983-04',
@@ -845,6 +856,8 @@ const releases = {
 };
 
 const releasePeriods = {
+  "TRS-80_CoCo2_US_Full": 'serie successiva al debutto del 1983',
+  "TRS-80_CoCo2_US_Tandy": 'serie successiva al debutto del 1983',
   Commodore_128_DCR: 'seconda metà 1986',
   Amiga_3000_UX: 'entro gennaio 1991',
   Commodore_64_C_seconda_serie: 'metà 1987',

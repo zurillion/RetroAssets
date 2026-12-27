@@ -52,7 +52,7 @@ Per 184 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 321 tastiere alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 358 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,9 +64,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 352 disegni, varianti comprese. Su 221 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 131 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 359 disegni, varianti comprese. Su 228 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 131 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 142 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -76,10 +76,10 @@ Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Ca
 | NeXT | [Cubi e NeXTstation con MegaPixel Display](NEXT.md) · Workspace, 1120 × 832. |
 | Olivetti | [Prodest PC 128](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Olivetti_Prodest_PC_128) con TV Soundcolor e menu SIMIV. [Prodest PC 128 S](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Olivetti_Prodest_PC_128S) con il monitor monocromatico da 12″ e la scena della pubblicità italiana. |
 | Acorn, Amstrad, Oric, Philips | Microvitec Cub per BBC ed Electron, CTM 640 per CPC 464, TV Ferguson TX per Oric e [Philips CM 8500](https://www.msx.org/wiki/Philips_CM_8500) per MSX. [Philips VG-8020](https://www.valoroso.it/en/philips-vg-8020-msx-computer/) in MSX BASIC. |
-| Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo e Dragon. [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
+| Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo 1 e 2, TDP-100, MC-10 e Dragon, [CM-8 per il CoCo 3](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#TRS-80_CoCo3). [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-I 54 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+I 55 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -269,10 +269,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1981 | [Acorn BBC Micro Model B](https://www.computinghistory.org.uk/det/1345/Acorn-BBC-Micro-Model-B/) · lancio nel Regno Unito |
 | Dicembre 1981 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A) · 16 KB, avvio senza DFS. La scocca è comune al B. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCMicros.html). |
 | 1982 | [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7) · AZERTY a membrana. [Fonti](THOMSON.md). |
+| 1982 | [TDP-100](https://zurillion.github.io/RetroAssets/#TRS-80_TDP100) · System 100 da 16 KB, documentato nel 1982. [Fonti](RADIOSHACK.md). |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
+| 1983 | [TRS-80 MC-10](https://zurillion.github.io/RetroAssets/#TRS-80_MC10) · Micro Color Computer da 4 KB. [Fonti](RADIOSHACK.md). |
+| 1983 | [TRS-80 Color Computer 1 · Bianco](https://zurillion.github.io/RetroAssets/#TRS-80_White) · 64K con tasti sagomati, data indicativa. [Fonti](RADIOSHACK.md). |
 | 1983 | [Educator 64, PET 64 e CBM 4064](https://zurillion.github.io/RetroAssets/#Commodore_Educator_64_varianti) · Tre allestimenti scolastici distinti per la fascia identificativa. [Educator e PET 64](https://zimmers.net/cbmpics/ced64s.html) e [Model 4064](https://www.esocop.org/model.php?id=518). Anno di famiglia, mese e successione delle targhette incerti. Monitor frontale spento e piano tastiera USA visto dall’alto. Proporzioni stimate e promemoria BASIC ricostruiti, con testi semplificati nelle parti poco leggibili. |
 | Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
@@ -281,7 +284,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1983 | [TRS-80 Model 4](https://zurillion.github.io/RetroAssets/#TRS-80_M4) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
 | Settembre 1983 | [Timex Sinclair 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/) · Consegne rinviate da luglio. [Tastiera e scocca](https://loadzx.com/timexcomputerworld/ts1500/). |
-| Settembre 1983 | [TRS-80 Color Computer 2](https://www.trs-80.org/color-computer-1.html) |
+| Settembre 1983 | [TRS-80 Colour Computer 2](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2) · Data della famiglia, versioni con scocca lunga. [Fonti](RADIOSHACK.md). |
+| Settembre 1983 | [Color Computer 2 · USA](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US) · Esordio della famiglia, incluse due revisioni successive. [Fonti](RADIOSHACK.md). |
 | Novembre 1983 | [Timex Sinclair 2068](https://www.timexsinclair.com/computers/timex-sinclair-2068/) · [Versione americana](https://loadzx.com/timexcomputerworld/ts2068/). |
 | Novembre 1983 | [Atari 600XL](https://www.atarimuseum.de/600xl.htm) · presentato al Summer CES di giugno. Per il mercato statunitense si segue il mese indicato dal museo, mentre [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta ottobre o novembre |
 | Novembre 1983 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P) · Trasportabile con CRT da 9″ e tastiera staccabile. [Fonti](RADIOSHACK.md). |
@@ -337,6 +341,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1986 | [Atari 65XE](https://www.atarimuseum.de/65xe.htm) · uscita statunitense. Le prime consegne in Canada risalgono a marzo 1985 |
 | Marzo 1986 | [Atari 520STM](https://atari-computermuseum.de/520st.htm), [520STF e 1040STF](https://atari-computermuseum.de/1040st.htm) |
 | 1986 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · prima tastiera, mese di vendita incerto |
+| Luglio 1986 | [Color Computer 3](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo3) · 128 KB con video RGB e CM-8. [Fonti](RADIOSHACK.md). |
 | Seconda metà 1986 | [Commodore 128DCR](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/commodore-128d) · versione in acciaio, mese incerto |
 | Settembre 1986 | [ZX Spectrum +2](https://z00m.speccy.cz/files/ZXF11.pdf#page=18) · [Grigio, con comandi sul registratore](https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus2_(retouched).jpg). |
 | Settembre 1986 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact) · Unità disco da 3½″ separata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/MasterCompact.html). |

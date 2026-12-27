@@ -155,7 +155,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = entry.id.startsWith('Thomson_') || [
-      'NeXTcubeTurbo', 'TRS-80_Expanded', 'TRS-80_4D',
+      'TRS-80_TDP100', 'TRS-80_White', 'TRS-80_MC10', 'NeXTcubeTurbo', 'TRS-80_Expanded', 'TRS-80_4D',
       'Acorn_Archimedes_A440',
       'BBC_Export_US',
       'BBC_Export_DE',

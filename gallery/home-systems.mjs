@@ -35,7 +35,7 @@ pair('Vision','Sinclair Vision QL',{ql:'Sinclair_QL'});
 pair('Ferguson','Ferguson TX',{oric:'Oric-1',atmos:'Oric_Atmos',dragon:'Dragon_32',uk:'ZX_Spectrum_48K ZX_Spectrum_Issue_1 ZX_Spectrum_Plus ZX_Spectrum_Portogallo DK_Tronics Timex_Computer_2048',menu:'ZX_Spectrum_128K ZX_Spectrum_128K_Colori_48K',tape:'ZX_Spectrum_Plus2',timex:'Timex_Computer_2068_Black Timex_Computer_2068_Silver'});
 pair('RadioShack','Radio Shack TRS-80 Video Display',{level1:'TRS-80_Model_I',level2:'TRS-80_Model_I_Keypad TRS-80_Expanded'});
 pair('TIColor','Texas Instruments PHA4100A',{ti:'TI-99_4A'});
-pair('Trinitron','Sony Trinitron',{vic:'Commodore_VIC-20_1001 Commodore_VIC-20_PET',max:'Commodore_MAX_Machine',memo:'Atari_400',atari:'Atari_600XL Atari_XEGS',coco:'TRS-80_Color_Computer_1 TRS-80_Color_Computer_1_Logo_SX',extended:'TRS-80_Color_Computer_2 TRS-80_Color_Computer_2_64K',timex:'Timex_Sinclair_2068'});
+pair('Trinitron','Sony Trinitron',{vic:'Commodore_VIC-20_1001 Commodore_VIC-20_PET',max:'Commodore_MAX_Machine',memo:'Atari_400',atari:'Atari_600XL Atari_XEGS',coco:'TRS-80_Color_Computer_1 TRS-80_Color_Computer_1_Logo_SX',extended:'TRS-80_Color_Computer_2 TRS-80_Color_Computer_2_64K TRS-80_White TRS-80_TDP100 TRS-80_CoCo2_US_Melted TRS-80_CoCo2_US_Full TRS-80_CoCo2_US_Tandy',mc10:'TRS-80_MC10',timex:'Timex_Sinclair_2068'});
 pair('Portable','TV portatile B/N da 12 pollici',{atom:'Acorn_Atom',zx80:'ZX80',zx81:'ZX81 Timex_Sinclair_1000 Timex_Sinclair_1500'});
 
 pair('AKF12','Acorn AKF12',{"arthur": "Acorn_Archimedes_A305 Acorn_Archimedes_A310 Acorn_Archimedes_A440", "riscos2": "Acorn_Archimedes_A410rev1 Acorn_Archimedes_A420rev1 Acorn_Archimedes_A440rev1 Acorn_A3000 Acorn_Archimedes_A540"});
@@ -57,3 +57,5 @@ pair('NeXTMega','NeXT MegaPixel Display 17″',{"nx10": "NeXT_Computer", "nx20":
 pair('NeXTColor','NeXT MegaPixel Color Display',{"nx20": "NeXTstationColor", "nx30": "NeXTstationTurboColor"});
 
 pair(null,null,{"trs3": "TRS-80_M3_Cassette TRS-80_M3_Disk TRS-80_M3_Dual TRS-80_M4_Cassette", "trs4": "TRS-80_M4_Disk TRS-80_M4_Dual", "trs4p": "TRS-80_4P", "trs4d": "TRS-80_4D"});
+
+pair('CM8','Tandy CM-8',{"coco3": "TRS-80_CoCo3"});
