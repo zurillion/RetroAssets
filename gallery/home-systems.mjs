@@ -50,4 +50,4 @@ pair('AKF60','Acorn AKF60',{"riscos35": "Acorn_RiscPC_600 Acorn_RiscPC_Duo600", 
 
 pair('Peritel','monitor RGB Péritel',{"mo5":"Thomson_MO5_Gomma Thomson_MO5_Meccanico Thomson_MO5_Platini Thomson_MO5E_Export Thomson_MO5E_Etendu", "mo5nr":"Thomson_MO5NR", "to7": "Thomson_TO7", "to70": "Thomson_TO770_Gomma Thomson_TO770_Meccanico"});
 
-pair('ThomsonRGB','Thomson RGB a colori',{"mo6": "Thomson_MO6", "to8": "Thomson_TO8", "to8d": "Thomson_TO8D"});
+pair('ThomsonRGB','Thomson RGB a colori',{"mo6": "Thomson_MO6", "to8": "Thomson_TO8", "to8d": "Thomson_TO8D", "to9":"Thomson_TO9", "to9p":"Thomson_TO9plus"});

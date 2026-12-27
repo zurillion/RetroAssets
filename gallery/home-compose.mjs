@@ -16,6 +16,7 @@ function device(file,prefix,w,unitScale) {
 }
 
 export function homeStation(id,view) {
+  if (id.startsWith("Thomson_TO9")) return armStation(id,view);
   if (/^Acorn_(Archimedes|A[3457]|Risc)/.test(id)) return armStation(id,view);
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
@@ -73,7 +74,7 @@ function armStation(id,view) {
   const y=display.h+(integrated?23:-5);
   const bottom=y+unit.h;
   const height=bottom+(kb?kb.h+48:0);
-  const wire=kb?'<path d="M-360 '+(bottom-11)+'q0 26 70 26h140q25 0 25 43" fill="none" stroke="#958e81" stroke-width="7"/>':'';
+  const wire=id.startsWith('Thomson_TO9')?'<path d="M140 '+(bottom-22)+'v42H-438v90h48" fill="none" stroke="#26252a" stroke-width="8"/>':kb?'<path d="M-360 '+(bottom-11)+'q0 26 70 26h140q25 0 25 43" fill="none" stroke="#958e81" stroke-width="7"/>':'';
   const body=wire+unit.at(y)+display.at(0)+(kb?kb.at(bottom+48):'');
   const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(width*2)+'" height="'+2*(height+20)+'" viewBox="'+[-width/2,-10,width,height+20].join(' ')+'" role="img" aria-labelledby="titolo"><title id="titolo">'+unit.title+' con '+view.name+'</title>'+body+'</svg>\n';
   return withMouse(svg,id,(kb||unit).width/2,height,true);

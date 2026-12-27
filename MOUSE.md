@@ -30,3 +30,7 @@ Le postazioni Duo Dock e Duo Dock II usano rispettivamente Apple Desktop Bus Mou
 Nel Macintosh 128K il mouse occupa circa il 18,5% della larghezza della tastiera da 336 mm. Nel Mega STE la stessa larghezza di 62 mm corrisponde al 12,4% di una tastiera da 500 mm. Il fattore di scala dipende quindi dalla [tavola di riferimento](TASTIERE.md). Per le scene composite il monitor può avere una propria scala illustrativa. Le curve dei cavi sono semplificate e la lunghezza visibile non indica quella reale.
 
 Il [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh/trackpad), lo [STacy](https://zurillion.github.io/RetroAssets/#Atari_STacy_2/trackball) e lo [ST Book](https://zurillion.github.io/RetroAssets/#Atari_ST_Book/vector_pad) mantengono rispettivamente trackpad, trackball e Vector Pad. Il CD32 resta con il gamepad. Per gli altri computer, compresi gli Apple II in catalogo e i Commodore a 8 bit, la compatibilità con un mouse opzionale non basta per includerlo nella configurazione di base.
+
+### Thomson
+
+[TO9](https://zurillion.github.io/RetroAssets/?catalogo=controller#Thomson_TO9/mouse) con pulsanti gialli separati, circa 60 × 98 mm. [TO9+](https://zurillion.github.io/RetroAssets/?catalogo=controller#Thomson_TO9plus/mouse) con profilo ovale e pulsanti sul bordo anteriore, circa 62 × 100 mm. Dimensioni stimate rispetto al passo dei tasti. [Fotografie di confronto](https://retroordenadoresorty.blogspot.com/p/thomson.html).

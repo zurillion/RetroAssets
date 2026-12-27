@@ -5,6 +5,8 @@ import { stations } from './retro-systems.mjs';
 import {home} from './home-systems.mjs';
 
 const models = {
+  to9: ['Thomson · due pulsanti gialli',60,98,'ivory'],
+  to9p: ['Thomson · seconda serie',62,100,'ivory'],
   arc: ['Acorn Archimedes · tre pulsanti',64,101,'sand'],
   rpc: ['Acorn Risc PC · tre pulsanti',65,108,'grey'],
   ball: ['Acorn Trackerball · Domesday',104,178,'sand'],
@@ -90,6 +92,8 @@ function mouseName(id) {
   return fruit[id] ? "Apple USB Mouse M4848 · "+fruit[id][1] : models[type(id)][0];
 }
 function type(id) {
+  if (id==='Thomson_TO9') return 'to9';
+  if (id==='Thomson_TO9plus') return 'to9p';
   if (/^Acorn_(Archimedes|A[3457]|Risc)/.test(id)) return /^Acorn_(Risc|A7)/.test(id)?'rpc':'arc';
   if (id==='BBC_Master_AIV') return 'ball';
   if (systems[id]) {
@@ -148,7 +152,16 @@ function design(id) {
   }
   const apple='M13 8C12 4 16 1 19 1Q19 7 13 8ZM13 10C8 8 4 8 2 13C-1 19 5 30 9 29Q13 27 17 29C20 30 23 25 24 22C19 20 18 15 23 12Q20 6 13 10Z';
   let shape='';
-  if (kind==='arc'||kind==='rpc') {
+  if (kind==='to9'||kind==='to9p') {
+    shape=rect(1,1,w-2,h-2,7,side,edge)+rect(3,3,w-6,h-8,6,top,light);
+    if(kind==='to9'){
+      shape+=rect(10,9,16,29,2,'#ffb500','#93611b')+rect(32,9,16,29,2,'#ffb500','#93611b')+
+        rect(14,68,32,7,1,'#ddb054')+relief('M0 0H19V4H12V13H7V4H0ZM20 0H25V5H34V0H39V13H34V8H25V13H20ZM41 4Q41 0 46 0H56Q61 0 61 4V9Q61 13 56 13H46Q41 13 41 9ZM46 5V8Q46 10 48 10H54Q56 10 56 8V5Q56 3 54 3H48Q46 3 46 5ZM63 0H70L75 8L80 0H87V13H82V4L77 13H73L68 4V13H63ZM108 4H103Q103 3 101 3H95Q93 3 94 5H104Q109 5 109 9Q109 13 104 13H94Q89 13 89 9H94Q94 10 96 10H102Q104 10 104 8H94Q89 8 89 4Q89 0 94 0H103Q108 0 108 4ZM110 4Q110 0 115 0H125Q130 0 130 4V9Q130 13 125 13H115Q110 13 110 9ZM115 5V8Q115 10 117 10H123Q125 10 125 8V5Q125 3 123 3H117Q115 3 115 5ZM132 0H139L147 9V0H152V13H145L137 4V13H132ZM164 2L173 -1L183 2V6L179 5V10L183 9V12L173 15V12L176 11V4L169 2V10L173 12L163 9V5L166 6V3Z',15,70,.16);
+    } else {
+      shape+=rect(5,1,25,6,1,'#faca31',edge)+rect(31,1,25,6,1,'#faca31',edge)+
+        rect(5,7,52,87,26,dome,light)+relief('M0 0H19V4H12V13H7V4H0ZM20 0H25V5H34V0H39V13H34V8H25V13H20ZM41 4Q41 0 46 0H56Q61 0 61 4V9Q61 13 56 13H46Q41 13 41 9ZM46 5V8Q46 10 48 10H54Q56 10 56 8V5Q56 3 54 3H48Q46 3 46 5ZM63 0H70L75 8L80 0H87V13H82V4L77 13H73L68 4V13H63ZM108 4H103Q103 3 101 3H95Q93 3 94 5H104Q109 5 109 9Q109 13 104 13H94Q89 13 89 9H94Q94 10 96 10H102Q104 10 104 8H94Q89 8 89 4Q89 0 94 0H103Q108 0 108 4ZM110 4Q110 0 115 0H125Q130 0 130 4V9Q130 13 125 13H115Q110 13 110 9ZM115 5V8Q115 10 117 10H123Q125 10 125 8V5Q125 3 123 3H117Q115 3 115 5ZM132 0H139L147 9V0H152V13H145L137 4V13H132ZM164 2L173 -1L183 2V6L179 5V10L183 9V12L173 15V12L176 11V4L169 2V10L173 12L163 9V5L166 6V3Z',20,96,.12);
+    }
+  } else if (kind==='arc'||kind==='rpc') {
     const late=kind==='rpc';
     shape=rect(1,1,w-2,h-2,late?16:5,side,edge)+rect(3,3,w-6,h-9,late?14:3,dome,light)+
       rect(5,5,w-10,late?40:31,3,edge,dark);
@@ -216,6 +229,10 @@ function design(id) {
       path('M1 29V10Q1 .5 30 .5Q59 .5 59 10V29Q30 26 1 29Z',side,dark,.6)+path('M30 .5V27.5','none',dark,.8);
   }
   const grip=rect(w/2-3,-8,6,9,1,side,edge)+[2,4,6].map(y=>rect(w/2-3.4,-y,6.8,.9,.35,edge)).join('');
+  if (kind==='to9'||kind==='to9p') {
+    const sleeve=grip.replaceAll(side,'#242327').replaceAll(edge,'#101013');
+    return {name,w,h,defs,shape:sleeve+shape,dark:'#18181c',mid:'#393940',edge:'#1e1e25'};
+  }
   return {name,w,h,defs,shape:grip+shape,dark,mid,edge};
 }
 
@@ -290,6 +307,8 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
       target=right-157*s;
       ty=bottom-(kind==='adb2'||kind==='tv'?159:189)*s;
     }
+  } else if (kind==='to9'||kind==='to9p') {
+    target=right-110*s; ty=bottom-221*s;
   } else if (!integrated) {
     if (id.startsWith('Atari')) {
       target=right-12*s;
@@ -322,5 +341,5 @@ export const mouseNames=Object.fromEntries(mice.map(id=>[id,mouseName(id)]));
 
 export const mouseSizes=Object.fromEntries(mice.map(id=>{
   const [name,w,h]=models[type(id)];
-  return [id,{w,h,estimated:name.startsWith('Acorn') || name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
+  return [id,{w,h,estimated:name.startsWith('Thomson') || name.startsWith('Acorn') || name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
 }));

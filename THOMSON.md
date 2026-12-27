@@ -20,6 +20,12 @@ Sono ricostruzioni vettoriali. Misure relative, tinte, caratteri, profili dei ta
 
 ## MO6, TO8, TO8D
 
-- [Manuel MO6, 1986](https://www.retronik.fr/DOCUMENTS/Info/Thomson_MOTO/Thomson%20MO6%20Guide%20%28Thomson%201986%29.pdf) e [foto delle tastiere e accensione MO6](https://retroordenadoresorty.blogspot.com/p/thomson.html). Stessa base del Prodest PC 128 italiano con marchio, legende e trasporto nastro francesi.
+- [Manuale MO6, 1986](https://www.retronik.fr/DOCUMENTS/Info/Thomson_MOTO/Thomson%20MO6%20Guide%20%28Thomson%201986%29.pdf) e [foto delle tastiere e accensione MO6](https://retroordenadoresorty.blogspot.com/p/thomson.html). Stessa base del Prodest PC 128 italiano con marchio, legende e trasporto nastro francesi.
 - TO8 e TO8D con 256 K, tastierino scuro, tasti doppi F1–F10. Il floppy laterale del TO8D non è visibile dall’alto. [Fotografie](https://to8.boitasite.com/) e [menu di confronto, pagina 3](https://megarom.forler.ch/docs/megaromt2_v20_um_fr.pdf#page=3). Menu ridisegnati senza cartuccia e con data da impostare.
 - Monitor RGB a tre manopole in base alla [foto del MO6](https://amoweb.fr/pluxml/data/images/objetht/thomson/mo6.jpg). Abbinamento illustrativo, sigla del telaio incerta. Penna con cavo liscio e spina DIN in Controller, cavo accorciato.
+
+## TO9 e TO9+
+
+[TO9, foto del frontale](https://www.system-cfg.com/photos/thomson_to9_2.jpg) e [tastiera](https://commons.wikimedia.org/wiki/File:Thomson_TO9_keyboard.jpg). [TO9+ con mouse](https://www.system-cfg.com/photos/thomson_to9p_2.jpg). [Viste ortogonali, porte, accessori e imballi](https://retroordenadoresorty.blogspot.com/p/thomson.html). Nel TO9+ cambiano il lettore, i connettori anteriori e il tasto Caps Lock. Le griglie superiori e la profondità sono stime. La vista con monitor mostra il frontale, disponibile anche come dettaglio. Mouse opzionali, abbinati agli esemplari fotografati.
+
+I menu seguono il [confronto MegaROM](https://megarom.forler.ch/docs/megaromt2_v20_um_fr.pdf#page=3) adattato alla RAM di base e senza la cartuccia dimostrativa. Per il TO9+ è stata presa a riferimento la [configurazione con Portefeuille boursier](https://www.ti99.com/exelvision/website/uploads/images/to9plus.jpg). Le scene sono ridisegnate sulla griglia video, senza ROM. I tratti delle sigle e i glifi non costituiscono copie esatte del raster.

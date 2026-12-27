@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Thomson_TO9plus", "Thomson", "TO9+", "#d7d4c9", "", "", "SIMIV 6809E crayon optique souris Thomson", "AZERTY separata · 81 tasti"],
+  ["Thomson_TO9", "Thomson", "TO9", "#d7d4c9", "", "", "SIMIV 6809E crayon optique souris Thomson", "AZERTY separata · 81 tasti"],
   ["Thomson_TO8D", "Thomson", "TO8D", "#d7d4c9", "", "", "SIMIV 6809E crayon optique", "AZERTY · 81 tasti"],
   ["Thomson_TO8", "Thomson", "TO8", "#d7d4c9", "", "", "SIMIV 6809E crayon optique", "AZERTY · 81 tasti"],
   ["Thomson_MO6", "Thomson", "MO6", "#d7d4c9", "", "", "SIMIV 6809E crayon optique", "AZERTY · 69 tasti"],
@@ -488,6 +490,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Thomson_TO9plus: '1986',
+  Thomson_TO9: '1985-09',
   Thomson_TO8D: '1987',
   Thomson_TO8: '1986',
   Thomson_MO6: '1986',
@@ -920,6 +924,7 @@ function deviceKey(item,view) {
 }
 
 function viewLabel(item,view) {
+  if (item.brand==='Thomson' && view.key==='lightpen') return 'Penna ottica';
   if (item.id==='BBC_Master_AIV' && view.key==='mouse') return 'Trackerball';
   if (view.key==='targhetta' && /^Power_Macintosh_(G3_Blue_and_White|G4_Graphite|G4_Quicksilver)$/.test(item.id)) return 'Altoparlante';
   return controllerLabels[deviceKey(item,view)] || view.label;
@@ -935,7 +940,7 @@ function peripheralItems(computers, mode) {
       const profile = keyboardProfiles[computer.id];
       const type = keyboard ? profile?.type || 'Tastiera' : controllerLabels[key];
       const mouse = key==='mouse' && mouseSizes[computer.id];
-      const label = mouse ? mouseNames[computer.id] : keyboard ? computer.keyboardLabel : type;
+      const label = mouse ? mouseNames[computer.id] : keyboard ? computer.keyboardLabel : key==='lightpen' ? 'Penna ottica · Crayon optique' : type;
       const measure = mouse ? (mouse.estimated ? '≈ ' : '') + mouse.w+' × '+mouse.h+' mm' : profile?.ratio;
       const summary = keyboard ? [type,measure,label] : [label,mouse && measure];
       result.push({...computer, number:result.length+1, deviceType:type, focusPart:view,

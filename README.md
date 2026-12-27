@@ -303,6 +303,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | 1985 | [Timex Computer 2068](https://www.zxpress.ru/en/ezines/subliminal-extacy/03/history-of-timex-in-portugal-development-of-tc2068-and-tc2048-computers-tos-operating-system-with) · Anno indicativo della famiglia portoghese per entrambe le [finiture argento e nera](https://loadzx.com/timexcomputerworld/tc2068/). |
+| 1985 | [Thomson TO9](https://zurillion.github.io/RetroAssets/#Thomson_TO9) · AZERTY separata · 81 tasti. [Fonti](THOMSON.md). |
 | 1985 | [Thomson MO5E · Export](https://zurillion.github.io/RetroAssets/#Thomson_MO5E_Export) · QWERTY. [Fonti](THOMSON.md). |
 | 1985 | [Thomson MO5 · Michel Platini](https://zurillion.github.io/RetroAssets/#Thomson_MO5_Platini) · AZERTY meccanica · serie limitata. [Fonti](THOMSON.md). |
 | 1985 | [Acorn BBC Micro Model B+ 64K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_64) · Targhetta 64K e MOS 2.00. [Fonte](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=192). |
@@ -316,6 +317,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Dicembre 1985 | [Commodore 128D](https://www.computinghistory.org.uk/det/7652/Commodore-128D/) · versione europea con scocca in plastica e maniglia |
+| 1986 | [Thomson TO9+](https://zurillion.github.io/RetroAssets/#Thomson_TO9plus) · AZERTY separata · 81 tasti. [Fonti](THOMSON.md). |
 | 1986 | [Thomson TO8](https://zurillion.github.io/RetroAssets/#Thomson_TO8) · AZERTY · 81 tasti. [Fonti](THOMSON.md). |
 | 1986 | [Thomson MO6](https://zurillion.github.io/RetroAssets/#Thomson_MO6) · AZERTY · 69 tasti. [Fonti](THOMSON.md). |
 | 1986 | [Thomson MO5NR](https://zurillion.github.io/RetroAssets/#Thomson_MO5NR) · AZERTY · Nanoréseau. [Fonti](THOMSON.md). |
