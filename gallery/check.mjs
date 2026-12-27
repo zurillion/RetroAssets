@@ -427,6 +427,19 @@ for(const id of others){
     check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===118,'Tastiera Type 5 · '+id);
   const sharpKeys={Sharp_MZ80K:78,Sharp_MZ721:69,Sharp_MZ821:69,Sharp_X68000:113};
   if (sharpKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===sharpKeys[id],'Numero tasti Sharp · '+id);
+  if (/^Sharp_MZ(80K|721|821)$/.test(id)) {
+    const profiles=['profilo-scocca','profilo-labbro','profilo-zoccolo'];
+    if (id!=='Sharp_MZ80K') profiles.push('profilo-superiore','profilo-fascia','profilo-prese');
+    const base='SVG/'+id+'.svg';
+    for (const file of [base,powered[base]?.path].filter(Boolean)) {
+      checkSymmetry(file,profiles);
+      const drawing=read(file).toString();
+      if (id==='Sharp_MZ821') {
+        for (const name of ['griglia-46x16','feritoie-66','feritoie-18','copritasto-neutro'])
+          check(drawing.includes('id="'+name+'"'),'MZ-821 · '+name+' · '+file);
+      }
+    }
+  }
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);

@@ -14,7 +14,7 @@ const models = [
   ["Sharp_CompactXVI", "Sharp", "Sharp X68000 Compact XVI", "#515761", "", "", "CZ-674C Human68k", "Giappone"],
   ["Sharp_X68000", "Sharp", "Sharp X68000", "#b2aa98", "", "", "CZ-600C Human68k", "Giappone"],
   ["Sharp_X1", "Sharp", "Sharp X1 CZ-800C", "#a53d4a", "", "", "X1 CZ800C Hu-BASIC", "Giappone"],
-  ["Sharp_MZ821", "Sharp", "Sharp MZ-800 · MZ-821", "#84827b", "", "", "MZ800 821", "Regno Unito"],
+  ["Sharp_MZ821", "Sharp", "Sharp MZ-800 · MZ-821", "#9b8b73", "", "", "MZ800 821", "Regno Unito"],
   ["Sharp_MZ721", "Sharp", "Sharp MZ-700 · MZ-721", "#b77738", "", "", "MZ700 721", "Regno Unito"],
   ["Sharp_MZ80K", "Sharp", "Sharp MZ-80K", "#516486", "", "", "MZ 80K SP-1002", "Regno Unito"],
   ["IBM_PS2_80", "IBM", "IBM PS/2 Model 80", "#858787", "", "", "Personal System/2 8580 386 VGA MCA", "USA"],

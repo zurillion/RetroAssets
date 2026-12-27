@@ -221,8 +221,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
-| [Sharp MZ-800 · MZ-821](https://zurillion.github.io/RetroAssets/#Sharp_MZ821/tastiera) | 401 | 440 | 91,1% |
-| [Sharp MZ-700 · MZ-721](https://zurillion.github.io/RetroAssets/#Sharp_MZ721/tastiera) | 401 | 440 | 91,1% |
+| [Sharp MZ-800 · MZ-821](https://zurillion.github.io/RetroAssets/#Sharp_MZ821/tastiera) | 380 | 440 | 86,4% |
+| [Sharp MZ-700 · MZ-721](https://zurillion.github.io/RetroAssets/#Sharp_MZ721/tastiera) | 380 | 440 | 86,4% |
 | [Sharp MZ-80K](https://zurillion.github.io/RetroAssets/#Sharp_MZ80K/tastiera) | 307 | 410 | 74,9% |
 | [Panasonic FS-A1GT](https://zurillion.github.io/RetroAssets/#Panasonic_FSA1GT/tastiera) | 358 | 390 | 91,8% |
 | [Panasonic FS-A1WX](https://zurillion.github.io/RetroAssets/#Panasonic_FSA1WX/tastiera) | 348 | 380 | 91,6% |
