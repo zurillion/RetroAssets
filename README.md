@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 473 disegni, varianti comprese. Su 295 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 176 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 479 disegni, varianti comprese. Su 298 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 179 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Per i 256 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Per i 262 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -302,6 +302,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1982 | [TDP-100](https://zurillion.github.io/RetroAssets/#TRS-80_TDP100) · System 100 da 16 KB, documentato nel 1982. [Fonti](RADIOSHACK.md). |
 | 1982 | [Osborne 1A](OSBORNE.md) · Seconda scocca. |
 | 1982 | [Atari 2600 · Vader](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Vader) · [Configurazione e fonti](CONSOLE.md) |
+| 1982 | [Vectrex](https://zurillion.github.io/RetroAssets/?catalogo=console#GCE_Vectrex) · [Configurazione e fonti](CONSOLE.md) |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
@@ -448,6 +449,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Gennaio 1989 | [Apple Macintosh SE/30](https://zurillion.github.io/RetroAssets/#Macintosh_SE30) · [Presentato il 19 gennaio](https://everymac.com/systems/apple/mac_classic/specs/mac_se30.html). Cinque feritoie sopra il lettore e sigla accanto alla mela. |
 | Marzo 1989 | [Apple Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx) · [Presentato il 7 marzo](https://support.apple.com/en-us/112192). Cabinet a tre slot in posizione orizzontale, cinque scanalature sul frontale. |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
+| Aprile 1989 | [Nintendo Game Boy](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_Game_Boy) · [Configurazione e fonti](CONSOLE.md) |
 | Maggio 1989 | [Atari ATW800](https://www.atarimuseum.de/stmodel.htm) · avvio commerciale riportato nel catalogo, successivo alle [prime unità ABAQ per sviluppatori](https://www.atarimuseum.de/atw800.htm) |
 | Maggio 1989 | [Acorn Archimedes A410/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A410rev1) · Serie 400/1 con solo floppy. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4001.html). |
 | Maggio 1989 | [Acorn Archimedes A420/1](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A420rev1) · Disco da 20 MB. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4001.html). |
@@ -471,9 +473,12 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1990 | [Apple Macintosh Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Classic) · [Presentato il 15 ottobre](https://support.apple.com/en-mo/112195). Tastiera USA [Apple Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf) a 81 tasti, con [Return rettangolare ed Esc nella fila inferiore](https://savagetaylor.com/TIL/TIL09447.pdf). Per entrambi i Classic le dimensioni generali seguono le schede tecniche. Smussi, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Ottobre 1990 | [Apple Macintosh IIsi](https://zurillion.github.io/RetroAssets/#Macintosh_IIsi) · [Presentato il 15 ottobre](https://support.apple.com/en-ca/112193). Profilo ribassato, bordo anteriore curvo e tastiera Apple Keyboard II M0487 USA. |
 | Ottobre 1990 | [Apple Macintosh LC](https://zurillion.github.io/RetroAssets/#Macintosh_LC_originale) · In galleria vale il [lancio del 15 ottobre](https://support.apple.com/en-us/112199). [Electronics Australia](https://www.worldradiohistory.com/AUSTRALIA/Electronics-Australia/EA-1991-04.pdf#page=50) colloca l’inizio delle consegne a gennaio 1991. Configurazione con [due lettori da 1,44 MB](https://everymac.com/systems/apple/mac_lc/specs/mac_lc.html). |
+| Ottobre 1990 | [Sega Game Gear](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Game_Gear) · [Configurazione e fonti](CONSOLE.md) |
 | Novembre 1990 | [Atari TT030](https://www.atarimuseum.de/tt030.htm) · prima vendita professionale USA indicata nella scheda tecnica, prima dell’autorizzazione per uso domestico del 1993 |
+| Novembre 1990 | [Sega Mega Drive](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Mega_Drive) · [Configurazione e fonti](CONSOLE.md) |
 | 1991 | [Personal IRIS 4D/35 e IRIS Indigo](SERIE.md) |
 | 1991 | [Panasonic FS-A1GT · dicembre](SERIE.md) |
+| 1991 | [Neo Geo AES](https://zurillion.github.io/RetroAssets/?catalogo=console#SNK_Neo_Geo_AES) · [Configurazione e fonti](CONSOLE.md) |
 | Febbraio 1991 | [Macintosh Portable Backlit](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5126) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable_bl.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 6.0.7, trackball. |
 | Marzo 1991 | [NeXTstation Color](https://zurillion.github.io/RetroAssets/#NeXTstationColor) · Prime consegne il 12 marzo, 4096 colori e Sound Box. [Fonti](NEXT.md). |
 | Maggio 1991 | [Commodore CDTV](https://zurillion.github.io/RetroAssets/#Commodore_CDTV) · Prime spedizioni nei negozi californiani, dopo la [presentazione di marzo](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-amiga-cdtv/). Tastiera USA opzionale, frontale separato con orario illustrativo. [Fonte](https://commodore.international/2021/11/21/gail-wellington-far-more-than-just-a-herder-of-cats-and-mother-of-cdtv/) |
@@ -496,6 +501,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |
 | Marzo 1992 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600_varianti) · Data della famiglia. Tastiera USA compatta, senza tastierino numerico. La [variante HD](https://www.scuzzscink.com/amiga/a_scuzz_mar14/a_scuzz_march13_04.jpg) mostra la sigla sulla targhetta. [Fonte](https://www.computinghistory.org.uk/det/11989/Commodore-Amiga-A600HD/) |
 | Marzo 1992 | [Apple Macintosh LC II](https://zurillion.github.io/RetroAssets/#Macintosh_LC_II) · [Presentato il 23 marzo](https://support.apple.com/en-us/112198). Un solo lettore a destra, con scanalatura orizzontale a sinistra. |
+| Aprile 1992 | [Super Nintendo Entertainment System](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_SNES) · [Configurazione e fonti](CONSOLE.md) |
 | Maggio 1992 | [Apple Macintosh Quadra 950](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_950) · [Presentato il 18 maggio](https://support.apple.com/en-us/112221). Torre grande con selettore a chiave e lettore CD-ROM sotto il floppy. |
 | Giugno 1992 | [Acorn A4](https://zurillion.github.io/RetroAssets/#Acorn_A4) · Portatile con LCD 640 × 480 a 16 grigi. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4.html). |
 | Agosto 1992 | [PowerBook 145](https://zurillion.github.io/RetroAssets/#PowerBook_145) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook145.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |

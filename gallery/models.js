@@ -1,5 +1,11 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["GCE_Vectrex", "GCE", "Vectrex", "#588197", "", "", "Console General Consumer Electronics MB vector"],
+  ["Sega_Game_Gear", "Sega", "Sega Game Gear", "#555973", "", "", "Console GG handheld portable Japan"],
+  ["Nintendo_Game_Boy", "Nintendo", "Nintendo Game Boy", "#738759", "", "", "Console Gameboy DMG-01 Dot Matrix"],
+  ["SNK_Neo_Geo_AES", "SNK", "Neo Geo AES", "#b99c62", "", "", "Console NeoGeo Advanced Entertainment System arcade stick"],
+  ["Nintendo_SNES", "Nintendo", "Super Nintendo Entertainment System", "#786da9", "", "", "Console Super Nintendo SNES PAL UK SNSP"],
+  ["Sega_Mega_Drive", "Sega", "Sega Mega Drive", "#4978a0", "", "", "Console Genesis PAL Model 1 16 bit"],
   ["NEC_PC_Engine", "NEC", "NEC PC Engine", "#d8654c", "", "", "Console Hudson Soft PI-TG001 Japan TurboGrafx"],
   ["Sega_Master_System", "Sega", "Sega Master System", "#b34139", "", "", "Console Power Base SMS 1 PAL Europa"],
   ["Nintendo_NES", "Nintendo", "Nintendo Entertainment System", "#ae3a3b", "", "", "Console NES NES-001 toaster front loader USA"],
@@ -668,6 +674,12 @@ const releases = {
   Nintendo_NES: '1985-10',
   Sega_Master_System: '1987',
   NEC_PC_Engine: '1987-10',
+  Sega_Mega_Drive: '1990-11',
+  Nintendo_SNES: '1992-04',
+  SNK_Neo_Geo_AES: '1991',
+  Nintendo_Game_Boy: '1989-04',
+  Sega_Game_Gear: '1990-10',
+  GCE_Vectrex: '1982',
   'Cambridge_Z88': '1987-06',
   'Sharp_MZ2500': '1985-10',
   'Sharp_MZ80B': '1981-04',
@@ -1154,6 +1166,12 @@ const consoleFamilies = new Set([
   'Nintendo_NES',
   'Sega_Master_System',
   'NEC_PC_Engine',
+  'Sega_Mega_Drive',
+  'Nintendo_SNES',
+  'SNK_Neo_Geo_AES',
+  'Nintendo_Game_Boy',
+  'Sega_Game_Gear',
+  'GCE_Vectrex',
 ]);
 const controllerLabels = {
   paddle: 'Comando a manopole', disco: 'Comando a disco', secondo: 'Controller II',

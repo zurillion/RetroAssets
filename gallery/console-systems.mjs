@@ -14,4 +14,10 @@ export const gameSystems = {
   Nintendo_NES: ["nes", "Trinitron", 263],
   Sega_Master_System: ["sms", "Ferguson", 368],
   NEC_PC_Engine: ["pce", "Trinitron", 148],
+  Sega_Mega_Drive: ["md", "KX14", 297],
+  Nintendo_SNES: ["snes", "KX14", 208],
+  SNK_Neo_Geo_AES: ["aes", "KX14", 335],
+  Nintendo_Game_Boy: ["dmg", null, 90],
+  Sega_Game_Gear: ["gg", null, 210],
+  GCE_Vectrex: ["vector", null, 240],
 };
