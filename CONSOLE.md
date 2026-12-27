@@ -44,3 +44,9 @@ Nelle viste d’insieme le superfici proiettate condividono la stessa camera, ce
 - [Videopac G7000](<https://www.snellingsmuseum.co.uk/artefact/computing/philips-videopac-computer-g7000-35>) · Cambio di pendenza tra il pannello della cartuccia e la membrana della tastiera.
 - [Intellivision](<https://atari.com/pages/intellivision>) e [ColecoVision](<https://retrofam.com/ja/products/official-colecovision-console-retro-fam>) · Comandi riposti negli alloggiamenti e frontali con profondità distinta dal coperchio.
 - [Aquarius](<https://history.blueskyrangers.com/hardware/aquarius.html>) · Mini-Expander sul lato destro, arretrato rispetto al bordo della tastiera.
+- [Famicom](<https://www.nintendo.com/jp/famicom/hardware/index.html>) · Guide laterali dei due comandi, cavi verso il retro, profilo anteriore e copriporta.
+- [NES](<https://www.cbsnews.com/pictures/21-gadgets-thatll-make-you-feel-really-old/>) · Sportello, fascia di ventilazione, base rientrante e connettore della prima porta.
+- [Master System](<https://retrosix.co.uk/Sega-Master-System-1985-c71716012>) e [PC Engine](<https://gamesconnection.co.uk/blogs/games-connection/h2-id-introduction-to-pc-engine-a-pioneering-console-data-mce-fragment-1-introduction-to-pc-engine-a-pioneering-console-h2-p-data-mce-fragment-1-nbsp-p>) · Raccordo tra pannello e frontale, differenza tra spina multipolare e connettore circolare.
+- [Mega Drive](<https://www.wired.com/story/evolution-of-game-console-design-america/>) · Ripiano circolare sopraelevato, cuffia a sinistra e prese dei controller decentrate a destra.
+- [Super Nintendo PAL](<https://www.computinghistory.org.uk/det/24546/Super-Nintendo-Entertainment-System-%28SNES%29/>) · Guscio arrotondato, sede dei connettori sotto il bordo, spina larga.
+- [Neo Geo AES](<https://www.ebay.ca/itm/267537019552>) · Cuffia e volume tra le porte, memoria a destra e leva verticale sul controller arcade.
