@@ -235,7 +235,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Sony Hit Bit HB-75P](https://zurillion.github.io/RetroAssets/#Sony_HB75P/tastiera) | 373 | 405 | 92,1% |
 | [Olivetti Prodest PC1](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC1/tastiera) | 361 | 390 | 92,6% |
 | [Olivetti M10](https://zurillion.github.io/RetroAssets/#Olivetti_M10/tastiera) | 270 | 300 | 90,0% |
-| [Olivetti M20](https://zurillion.github.io/RetroAssets/#Olivetti_M20/tastiera) | 363 | 411 | 88,3% |
+| [Olivetti M20](https://zurillion.github.io/RetroAssets/#Olivetti_M20/tastiera) | 380 | 430 | 88,4% |
 | [Enterprise 128](https://zurillion.github.io/RetroAssets/#Enterprise_128/tastiera) | 338 | 393 | 86,0% |
 | [Enterprise 64](https://zurillion.github.io/RetroAssets/#Enterprise_64/tastiera) | 338 | 393 | 86,0% |
 | [Apple III Plus](https://zurillion.github.io/RetroAssets/#Apple_IIIPlus/tastiera) | 351,5 | 444 | 79,2% |

@@ -89,10 +89,10 @@ function desktopStation(id,view) {
 
 export function homeStation(id,view) {
   if (id==='Olivetti_M20') {
-    const tv=device('gallery/monitors/'+view.display,'crt',346);
-    const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
-    const h=tv.h+pc.h-2;
-    return '<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="'+4*h+'" viewBox="-215 0 430 '+h+'" role="img"><title>Olivetti M20 con monitor</title>'+tv.at(0)+pc.at(tv.h-2)+'</svg>\n';
+    // La base e il CRT dell’M20 condividono la proiezione e l’origine verticale.
+    const tv=device('gallery/monitors/'+view.display,'crt',null,1);
+    const pc=device('SVG/'+id,'pc',null,1);
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1824" height="2348" viewBox="-228 -344 456 587" role="img"><title>Olivetti M20 con monitor</title>'+pc.at(-118)+tv.at(-344)+'</svg>\n';
   }
   if(desks[id]) return desktopStation(id,view);
   if (id==='Apple_IIGS') {

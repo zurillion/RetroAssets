@@ -415,6 +415,20 @@ for(const id of others){
     }
     continue;
   }
+  if (id==='Olivetti_M20') {
+    const front='SVG/More/'+id+'_frontale.svg';
+    for (const source of ['SVG/'+id+'.svg',expectedViews[id].path,front]) {
+      const prefix=source===expectedViews[id].path?'pc-':'';
+      const profiles=['profilo-tastiera','profilo-labbro','profilo-lettori','profilo-zoccolo'];
+      if (source!==front) profiles.push('profilo-coperchio');
+      for (const path of [source,powered[source].path]) {
+        checkSymmetry(path,profiles.map(name=>prefix+name));
+        const drawing=read(path).toString();
+        check(drawing.match(/id="(?:pc-)?tasto-\d+"/g)?.length===72,'Tastiera M20 · '+path);
+        check(drawing.includes('id="'+prefix+'griglia-10x12"'),'Griglia M20 · '+path);
+      }
+    }
+  }
   if (id==='Olivetti_M15' || id==='Olivetti_M15Plus') {
     const plus=id==='Olivetti_M15Plus';
     const drawing=read('SVG/'+id+'.svg').toString();

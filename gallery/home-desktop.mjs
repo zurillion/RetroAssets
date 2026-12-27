@@ -159,7 +159,10 @@ export function raster(id,internal) {
   function line(col,row,s,color=fg) {
     if(col<0 || row<0 || row>=rows || col+s.length>cols) throw Error(id+' '+s);
     const offset=teletext?3:ch===12?3:ch===10?1:style==='atari'?1:0;
-    if ((ch===16 || ch===14) && style==='narrow') {
+    if (key==='om20') {
+      // Sul CRT dell’M20 le righe del testo sono separate da un ampio spazio.
+      art+=type.text(s,col*cw,row*ch+4,1,color);
+    } else if ((ch===16 || ch===14) && style==='narrow') {
       art+='<g transform="scale(1 2)">'+type.text(s,col*cw,row*ch/2,1,color)+'</g>';
     } else art+=type.text(s,col*cw,row*ch+offset,teletext?2:1,color);
   }
@@ -218,7 +221,13 @@ export function raster(id,internal) {
       line(23,7,'29638 Bytes free');
       break;
     case 'om20':
-      lines(0,1,'System Configuration:','','  Total memory size:    128K Bytes.','  Display type:         Black and white.','  Disk drives:          2 units.','','PCOS','','>');block(1,9);break;
+      lines(0,1,'L1.M20 System Configuration:',
+        '   Total memory size:     128 KBytes.',
+        '   Free memory size:    75628 Bytes.',
+        '   Basic memory size:   36140 Bytes.',
+        '   Display Type:        Black and White.',
+        '   Disk drive(s):       1 Ready.','',
+        'L1.M20 PCOS-8000 3.0e','COPYRIGHT (C) by Olivetti, 1983, all rights reserved','1>');rect(3*cw,10*ch+3,cw,10,fg);break;
     case 'om15plus':case 'om15':case 'om24':case 'om21':case 'opc1': {
       const ver=is('opc1','om15plus')?'3.30':key==='om15'?'3.20':'2.11';
       lines(0,1,'A>VER','','MS-DOS Version '+ver,'','A>');block(2,5);break;

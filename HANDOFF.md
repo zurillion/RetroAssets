@@ -19,6 +19,7 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 - [Jupiter ACE, Dragon 64 e Oric Telestrat](OTTO-BIT.md) · Il Dragon si avvia in modalità 32. Per il Telestrat conservare il disco esterno.
 
+- **Olivetti M20** · Mantieni la stessa proiezione della base con e senza video. Il compositore sovrappone il monitor al coperchio usando le coordinate della macchina completa. Il dettaglio Frontale isola lettori e piano inclinato. Il dettaglio Tastiera resta in pianta. [Fonti](SERIE.md#olivetti--sette-configurazioni).
 - **Olivetti M15 e M15 Plus** · Due schede con tastiera estraibile montata. Conserva le spie di accesso separate dai simboli stampati e la legenda delle funzioni come inserto. I due esemplari hanno entrambi due floppy. La leva sotto VOLUME comanda l’altoparlante sull’M15 e la retroilluminazione sul Plus. Vedi [fonti e scelte grafiche](SERIE.md#olivetti--sette-configurazioni).
 - **Sharp MZ** · Per il disegno intero usa una vista frontale rialzata, simmetrica rispetto al centro della base. Mostra il dislivello del registratore. Conserva il dettaglio della tastiera in pianta. Vedi [fonti e varianti](SERIE.md#sharp--mz-x1-e-x68000).
 - **Sharp X** · Con il monitor il compositore legge il sottoelemento SVG `tastiera-inclinata` del disegno completo. Usa gli stessi tasti nel dettaglio in pianta. Sulle torri conserva `data-mouse-port` alle coordinate della presa per ogni composizione. Il cavo passa davanti alla scocca.
