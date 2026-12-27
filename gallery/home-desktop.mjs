@@ -4,6 +4,9 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  psmc:['PC DOS 3.30 · MCGA',80,25,'#ddd',black,black,8,16],
+  psvga:['PC DOS 3.30 · VGA',80,25,'#ddd',black,black,9,16],
+  ps386:['PC DOS 3.30 · VGA',80,25,'#ddd',black,black,9,16],
   iPC:['PC DOS 1.10 · MDA',80,25,'#58ff77','#031608','#031608',9,14],
   iXT:['PC DOS 2.00 · CGA',80,25,'#aaaaaa',black,black,8,8],
   iJR:['Cartridge BASIC · 40 colonne',40,25,white,black,black,8,8],
@@ -154,6 +157,10 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'psmc':case 'psvga':case 'ps386': {
+      lines(0,0,'The IBM Personal Computer DOS','Version 3.30','','C:>VER','','IBM Personal Computer DOS Version 3.30','','C:>');
+      rect(3*cw,126,cw,2,fg);break;
+    }
     case 'iPC':case 'iXT':case 'iPT':case 'iAT': {
       const drv=is('iXT','iAT')?'C':'A',ver={iPC:'1.10',iXT:'2.00',iPT:'2.10',iAT:'3.00'}[key];
       lines(0,0,'The IBM Personal Computer DOS','Version '+ver,'',drv+'>');

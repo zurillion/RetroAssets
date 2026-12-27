@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["IBM_PS2_80", "IBM", "IBM PS/2 Model 80", "#858787", "", "", "Personal System/2 8580 386 VGA MCA", "USA"],
+  ["IBM_PS2_50", "IBM", "IBM PS/2 Model 50", "#858787", "", "", "Personal System/2 8550 286 VGA MCA", "USA"],
+  ["IBM_PS2_30", "IBM", "IBM PS/2 Model 30", "#858787", "", "", "Personal System/2 8530 MCGA", "USA"],
   ["IBM_5170", "IBM", "IBM PC AT 5170", "#727674", "", "", "Personal Computer 5170 AT 286", "USA"],
   ["IBM_5155", "IBM", "IBM Portable PC 5155", "#727674", "", "", "Personal Computer 5155", "USA"],
   ["IBM_PCjr_4860", "IBM", "IBM PCjr 4860", "#508e86", "", "", "PC junior PCjr 4860 chicklet", "USA"],
@@ -606,6 +609,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'IBM_PS2_80': '1987-04',
+  'IBM_PS2_50': '1987-04',
+  'IBM_PS2_30': '1987-04',
   'IBM_5170': '1984-08',
   'IBM_5155': '1984-02',
   'IBM_PCjr_4860': '1983-11',

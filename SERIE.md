@@ -40,3 +40,11 @@ Ai modelli si associano la modalità testuale 40 × 24 di [MSX BASIC](https://ww
 - [PCjr 4860](https://static.tweaktown.com/news/4x3/92376_this-website-is-powered-by-39-year-old-ibm-pcjr-dos-web-server-with-4-77-mhz-cpu.jpg) con [tastiera a infrarossi di prima serie](https://commons.wikimedia.org/wiki/File:Living_Computer_Museum_IMG_0034_(9639456054)_(cropped).jpg) da 62 tasti e 4863. Esempio di programma in BASIC.
 - [Portable 5155](https://minuszerodegrees.net/5155/doco/IBM%20Portable%20PC%20-%20Product%20Guide%20Update.pdf) · [Due unità e CRT ambra](https://americanhistory.si.edu/collections/object/nmah_1318465). Tastiera nella posizione di lavoro.
 - [PC AT 5170](https://www.minuszerodegrees.net/manuals/IBM/IBM_5170_Technical_Reference_MAR86.pdf) · [Configurazione con 5154](https://www.purepc.pl/image/felieton/2019/08/13_35_lat_temu_ibm_pokazal_pc_at_z_kluczykiem_i_dyskiem_twardym_2_b.jpg) e adattatore EGA. Confronto fra [83 tasti](https://keebs.fehmer.info/images/ibmmodelf/hero.jpg.webp) e [84 tasti](https://kbd.news/pic/2021/16/360.jpg).
+
+## IBM · Personal System/2
+
+Le tre macchine annunciate il 2 aprile 1987 rappresentano 8086, 80286 e 80386. La vista completa abbina [tastiera estesa americana](https://clickykeyboard.com/2017/apr23/001.jpg) da 101 tasti e [mouse IBM PS/2](https://i.ebayimg.com/images/g/6RIAAeSwW4xpl3gD/s-l500.jpg). Esempio di sessione in PC DOS 3.30 con disco fisso. I due desktop hanno un 8513, il tower un 8514 in modalità VGA.
+
+- Model 30 · [Annuncio](https://www.infania.net/misc1/techspecs/pdf/30.pdf#page=1), [406 × 102 mm](https://www.ardent-tool.com/qtechinfo/GJAN-43UQGQ.html). MCGA, 720 KB per dischetto.
+- Model 50 · [360 × 140 mm](https://www.ardent-tool.com/docs/pdf/PS2_Model_50_Technical_Reference_May88.pdf#page=17), [frontale](https://i.ebayimg.com/images/g/3fkAAOSwmiRoIMRo/s-l1200.jpg). Fascia inferiore ventilata.
+- Model 80 · [165 × 597 mm senza piedi estesi](https://www.ardent-tool.com/docs/pdf/PS2_Model_80_Technical_Reference_Apr87.pdf#page=30), [configurazione verticale](https://www.computinghistory.org.uk/userdata/images/large/82/34/product-78234.jpg).

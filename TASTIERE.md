@@ -42,6 +42,9 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [IBM PS/2 Model 80](https://zurillion.github.io/RetroAssets/#IBM_PS2_80/tastiera) | 492 | 165 | 298,2% |
+| [IBM PS/2 Model 50](https://zurillion.github.io/RetroAssets/#IBM_PS2_50/tastiera) | 492 | 360 | 136,7% |
+| [IBM PS/2 Model 30](https://zurillion.github.io/RetroAssets/#IBM_PS2_30/tastiera) | 492 | 406 | 121,2% |
 | [IBM PC AT 5170](https://zurillion.github.io/RetroAssets/#IBM_5170/tastiera) | 473 | 540 | 87,6% |
 | [IBM Portable PC 5155](https://zurillion.github.io/RetroAssets/#IBM_5155/tastiera) | 508 | 508 | 100,0% |
 | [IBM PCjr 4860](https://zurillion.github.io/RetroAssets/#IBM_PCjr_4860/tastiera) | 352 | 356 | 98,9% |

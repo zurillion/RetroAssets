@@ -399,7 +399,7 @@ for(const id of others){
     }
     continue;
   }
-  const ibmKeys={IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
+  const ibmKeys={IBM_PS2_30:101,IBM_PS2_50:101,IBM_PS2_80:101,IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);

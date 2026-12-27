@@ -59,6 +59,8 @@ pair('IBM5153','IBM 5153 Color Display',{iXT:'IBM_5160'});
 pair('IBM5154','IBM 5154 Enhanced Color Display',{iAT:'IBM_5170'});
 pair('IBM4863','IBM 4863 PCjr Color Display',{iJR:'IBM_PCjr_4860'});
 pair(null,null,{iPT:'IBM_5155'});
+pair('IBM8513','IBM 8513',{psmc:'IBM_PS2_30',psvga:'IBM_PS2_50'});
+pair('IBM8514','IBM 8514',{ps386:'IBM_PS2_80'});
 pair('MonitorIII','Apple Monitor III',{sos:'Apple_III',sosPlus:'Apple_IIIPlus'});
 pair('AppleRGBGS','AppleColor RGB Monitor',{gs:'Apple_IIGS'});
 pair('SanyoVM','Sanyo · video monocromatico',{woz:'Apple_1',a2plus:'Apple_IIPlus'});

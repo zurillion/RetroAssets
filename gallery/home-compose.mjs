@@ -18,6 +18,7 @@ function device(file,prefix,w,unitScale) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  IBM_PS2_30:[329,false,true], IBM_PS2_50:[329,false,true], IBM_PS2_80:[425,true,true],
   IBM_5150:[386], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   Philips_NMS8250:[372],
   Olivetti_M24:[335],

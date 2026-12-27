@@ -1,6 +1,6 @@
 # Mouse e proporzioni
 
-Il mouse è presente su 185 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
+Il mouse è presente su 188 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
 
 Le misure sono larghezza × lunghezza del corpo in millimetri, escluso il cavo. Per i modelli Commodore e per i mouse ottici Apple le misure sono stime. Gli abbinamenti descrivono una configurazione tipica, con possibili variazioni per lotto, paese e periodo di vendita.
 
@@ -37,3 +37,7 @@ Il [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Tw
 ### Thomson
 
 [TO9](https://zurillion.github.io/RetroAssets/?catalogo=controller#Thomson_TO9/mouse) con pulsanti gialli separati, circa 60 × 98 mm. [TO9+](https://zurillion.github.io/RetroAssets/?catalogo=controller#Thomson_TO9plus/mouse) con profilo ovale e pulsanti sul bordo anteriore, circa 62 × 100 mm. Dimensioni stimate rispetto al passo dei tasti. [Fotografie di confronto](https://retroordenadoresorty.blogspot.com/p/thomson.html).
+
+### PC e workstation
+
+- [IBM PS/2 Mouse](SERIE.md) · circa 62 × 103 mm.
