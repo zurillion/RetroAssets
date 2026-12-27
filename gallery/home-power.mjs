@@ -21,7 +21,7 @@ function lamps(svg,id) {
   if(id.startsWith('Commodore_64_C')) light('#963931');
   if(id.startsWith('Commodore_128_D')) light('#8c3530');
   if(id==='Commodore_B128'||id==='Commodore_CBM_610') light('redLens');
-  if(id==='Commodore_CBM_8296D') light('#284429',green);
+  if(id==='Commodore_CBM_8296D') light('#284429','#e4f563');
   if(id==='Commodore_116') light('power');
   if(id==='Commodore_Educator_64_PET') light('#9b2518');
   if(id.startsWith('Amstrad_CPC_')) light('redLens');

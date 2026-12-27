@@ -385,8 +385,18 @@ for(const id of others){
       checkSymmetry(path,['scocca','cornice','fascia','piano-tasti','bordo-frontale','zoccolo']);
   }
   if (swivel) {
-    for (const path of [source,powered[source]?.path].filter(Boolean))
-      checkSymmetry(path,['scocca','cornice']);
+    const disk=id==='Commodore_CBM_8296D';
+    const panels=['fascia'];
+    if (disk) panels.push('testata');
+    else if (id!=='Commodore_CBM_8032SK') panels.push('inserto');
+    const part='SVG/More/'+id+'_';
+    const views=[source,part+'monitor.svg',part+'targhetta.svg'];
+    if (disk) views.push(part+'lettore.svg');
+    for (const view of views) {
+      const profiles=view===source || view===part+'monitor.svg' ? ['scocca','cornice',...panels] : panels;
+      checkSymmetry(view,profiles);
+      if (powered[view]) checkSymmetry(powered[view].path,profiles);
+    }
   }
   if (id.startsWith('Commodore_Educator_64')) {
     for (const path of [source,powered[source]?.path].filter(Boolean))
