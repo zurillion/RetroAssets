@@ -13,6 +13,10 @@ function pair(display, name, profiles) {
   }
   if(display) homeDisplays[display]={name,models};
 }
+pair(null,null,{
+  petOrig: 'Commodore_PET_2001_Sanyo Commodore_PET_2001_Blue Commodore_PET_2001_Black',
+  petJapan: 'Commodore_PET_2001_JP'
+});
 pair(null,null,{green:'Commodore_Educator_64',pet:'Commodore_Educator_64_4064 Commodore_Educator_64_PET',sx:'Commodore_SX-64'});
 pair('CBM1702','Commodore 1702',{
   b128:'Commodore_B128',

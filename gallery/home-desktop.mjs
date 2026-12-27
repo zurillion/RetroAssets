@@ -41,6 +41,8 @@ const profiles={
   b610:['Commodore BASIC 128 · 80 colonne',80,25,'#7effa1','none','none'],
   b710:['Commodore BASIC 128 · 80 colonne',80,25,'#7efd92','none','none',8,16],
   b720:['Commodore BASIC 256 · 80 colonne',80,25,'#7efd92','none','none',8,16],
+  petOrig:['Commodore BASIC 1 · 8 KB',40,25,'#e6f4ff','none','none'],
+  petJapan:['Commodore BASIC · Giappone',40,25,'#8efab1','none','none'],
   pet40:['Commodore BASIC 4.0 · 40 colonne',40,25,'#78faa4','none','none'],
   pet80:['Commodore BASIC 4.0 · 80 colonne',80,25,'#78faa4','none','none',8,10],
   pcw8256:['CP/M Plus · 90 × 32 · verde',90,32,'#7bfab0','none','none'],
@@ -94,7 +96,7 @@ export function raster(id,internal) {
   const {key,cols,rows,fg,bg,border,cw,ch,w,h,label}=sceneInfo(id);
   if (armMode(id,key)) return armScreen(id,key);
   const is=(...keys)=>keys.includes(key);
-  const style=is('b710','b720')?'cbmHigh':is('b128','b610','pet40','pet80')?'petBusiness':is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
+  const style=is('b710','b720')?'cbmHigh':(key.startsWith('pet') && key!=='pet' || is('b128','b610'))?'petBusiness':is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
     id.startsWith('Thomson_')?'thomson':is('pc128','pcw8256','pcw9512')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
@@ -292,6 +294,10 @@ export function raster(id,internal) {
     case 'b128':case 'b610':case 'b710':case 'b720':
       line(0,0,'*** commodore basic '+(key==='b720'?'256':'128')+', v4.0 ***');
       line(0,3,'ready.');block(0,4);break;
+    case 'petOrig':case 'petJapan':
+      line(0,0,'*** COMMODORE BASIC ***');
+      line(1,2,'7167 BYTES FREE');
+      line(0,4,'READY.');block(0,5);break;
     case 'pet40':case 'pet80': {
       const business=key==='pet80';
       const msg=s=>business?s.toLowerCase():s;

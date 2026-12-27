@@ -185,6 +185,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Commodore PET 2001-8 · Giappone](https://zurillion.github.io/RetroAssets/#Commodore_PET_2001_JP/tastiera) | 732 | 1346 | 54,4% |
+| [Commodore PET 2001-8 · Black Label](https://zurillion.github.io/RetroAssets/#Commodore_PET_2001_Black/tastiera) | 732 | 1346 | 54,4% |
+| [Commodore PET 2001-8 · Blue Label](https://zurillion.github.io/RetroAssets/#Commodore_PET_2001_Blue/tastiera) | 732 | 1346 | 54,4% |
+| [Commodore PET 2001-8 · Sanyo](https://zurillion.github.io/RetroAssets/#Commodore_PET_2001_Sanyo/tastiera) | 732 | 1346 | 54,4% |
 | [Commodore B128-80](https://zurillion.github.io/RetroAssets/#Commodore_B128/tastiera) | 390 | 449 | 86,9% |
 | [Commodore CBM 610](https://zurillion.github.io/RetroAssets/#Commodore_CBM_610/tastiera) | 390 | 449 | 86,9% |
 | [Commodore CBM 8096](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096/tastiera) | 398 | 446 | 89,2% |

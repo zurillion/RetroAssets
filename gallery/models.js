@@ -1,5 +1,6 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_PET_2001", "Commodore", "PET 2001-8", "#cbcaca", "", "", "2001 Series PET 2001-8 8K chiclet Sanyo Blue Black Japan", "Chiclet · USA"],
   ["Commodore_B128", "Commodore", "B128-80", "#d4cbbd", "", "", "CBM-II CBM II serie 600 B-128 B128-80 BASIC 4+ 128K", "QWERTY · 94 tasti"],
   ["Commodore_CBM_720", "Commodore", "CBM 720", "#d4cbbd", "", "", "CBM-II CBM II serie 700 720 BASIC 4+ 256K", "QWERTY · 94 tasti"],
   ["Commodore_CBM_710", "Commodore", "CBM 710", "#d4cbbd", "", "", "CBM-II CBM II serie 700 710 BASIC 4+ 128K", "QWERTY · 94 tasti"],
@@ -281,6 +282,15 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Commodore_PET_2001: {
+    pageId: 'Commodore_PET_2001_varianti', comparison: 'targhetta', cover: 'Black',
+    variants: [
+      ["Sanyo", "Sanyo", "#cbcaca", "Prima serie · registratore Sanyo", "Chiclet · USA"],
+      ["Blue", "Blue Label", "#617697", "Cornice blu e tasti del registratore avorio", "Chiclet · USA"],
+      ["Black", "Black Label", "#cbcaca", "Cornice e tasti del registratore neri", "Chiclet · USA"],
+      ["JP", "Giappone", "#cbcaca", "Katakana e simbolo dello yen", "Chiclet · カナ"]
+    ]
+  },
   "TRS-80_CoCo2_US": {"cover": "Melted", "comparison": "targhetta", "variants": [["Melted", "Radio Shack · Tasti sagomati", "#e1dacc", "Prima serie compatta", "USA · 53 tasti"], ["Full", "Radio Shack · Corsa lunga", "#e1dacc", "Logo TRS-80, tasti a corsa lunga", "USA · 53 tasti"], ["Tandy", "Tandy · 64K", "#e1dacc", "Marchio con tre bande inclinate", "USA · 53 tasti"]]},
   "TRS-80_M4": {"cover": "Dual", "comparison": "frontale", "variants": [["Cassette", "Cassetta", "#c4c8cb", "16 KB, senza lettori interni", "USA · frecce separate"], ["Disk", "Un floppy", "#c4c8cb", "64 KB, un lettore da 5¼″", "USA · frecce separate"], ["Dual", "Due floppy", "#c4c8cb", "64 KB, due lettori da 5¼″", "USA · frecce separate"]]},
   "TRS-80_M3": {"cover": "Dual", "comparison": "frontale", "variants": [["Cassette", "Cassetta", "#c4c8cb", "16 KB, senza lettori interni", "USA · 65 tasti"], ["Disk", "Un floppy", "#c4c8cb", "32 KB, un lettore da 5¼″", "USA · 65 tasti"], ["Dual", "Due floppy", "#c4c8cb", "32 KB, due lettori da 5¼″", "USA · 65 tasti"]]},
@@ -526,6 +536,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_PET_2001_JP': '1978',
+  'Commodore_PET_2001_Black': '1978',
+  'Commodore_PET_2001_Blue': '1977',
+  'Commodore_PET_2001_Sanyo': '1977',
+  'Commodore_PET_2001': '1977',
   'Commodore_B128': '1983',
   'Commodore_CBM_720': '1983',
   'Commodore_CBM_710': '1983',
