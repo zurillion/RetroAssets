@@ -52,7 +52,7 @@ Per 184 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 358 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 360 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,9 +64,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 359 disegni, varianti comprese. Su 228 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 131 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 361 disegni, varianti comprese. Su 230 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 131 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 142 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 144 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -320,8 +320,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1985 | [Acorn BBC Micro Model B+ 128K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_128) · Esemplare con tre etichette 128K. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCB%2B128.html). |
 | Gennaio 1985 | [Macintosh XL](https://zurillion.github.io/RetroAssets/#Macintosh_XL) · Scocca Lisa 2/10, MacWorks XL su CRT standard. [Fonte](https://support.apple.com/en-us/112184). |
 | Marzo 1985 | [Atari 130XE](https://www.atarimuseum.de/130xe.htm) · Stati Uniti, dopo la presentazione al Winter CES di gennaio |
+| Maggio 1985 | [Amstrad CPC 664](https://www.computinghistory.org.uk/det/22701/Amstrad-CPC-664/) · [manuale britannico](https://www.cpcmania.com/Docs/Manuals/CPC664%20User%20Instructions.pdf#page=16), tastiera con gruppo COPY azzurro e CTM 644. |
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
 | Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |
+| Agosto 1985 | [Amstrad CPC 6128](https://amstrad.com/product/cpc6128/) · data indicata da Amstrad. [Tastiera QWERTY](https://retro-computing.org/?id=245&page=item), disco da 3″ e CTM 644. |
 | Settembre 1985 | [Sinclair ZX Spectrum 128K](https://www.computinghistory.org.uk/det/2584/sinclair-zx-spectrum-128/) · debutto in Spagna, seguito dal lancio britannico nel gennaio 1986 |
 | Settembre 1985 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000) · Prime consegne secondo il museo, due mesi dopo la presentazione di luglio. [Tastiera USA](https://bboah.claunia.com/a1000keyus_big.jpg) con tastierino a tre colonne. La [tastiera da circa 405 mm](https://collections.ingenium.ca/en/id/2002.0381.003/) rientra tra i supporti dello [chassis da 451 mm](https://www.esocop.org/model.php?id=116). Supporti e cavo sono stimati. Il frontale è separato dalla vista dall’alto. [Fonte](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/amiga-1000) |
 | Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |

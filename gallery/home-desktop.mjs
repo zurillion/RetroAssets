@@ -37,6 +37,8 @@ const profiles={
   memo:['Atari Memo Pad',40,24,'#ace8ff','#123fa8',black],
   test:['Atari Self Test',40,24,'#ffcb36','#084603',black],
   atari:['Atari BASIC',40,24,'#ace8ff','#123fa8',black],
+  cpc664:['Locomotive BASIC 1.1 · v2',40,25,'#ffff80','#000080','#000080'],
+  cpc6128:['Locomotive BASIC 1.1 · v3',40,25,'#ffff80','#000080','#000080'],
   cpc:['Locomotive BASIC 1.0',40,25,'#ffff80','#000080','#000080'],
   bbc:['BBC BASIC · MODE 7',40,25,white,black,black,12,20],
   electron:['BBC BASIC · MODE 6',40,25,white,black,black,8,10],
@@ -85,7 +87,7 @@ export function raster(id,internal) {
   const is=(...keys)=>keys.includes(key);
   const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
-    id.startsWith('Thomson_')?'thomson':is('pc128')?'terminal':is('cpc','vic')?key:is('electron','prodest')?'acorn':'narrow';
+    id.startsWith('Thomson_')?'thomson':is('pc128')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
   function rect(x,y,a,b,color) {
@@ -277,6 +279,13 @@ export function raster(id,internal) {
         id.startsWith('BBC_Bplus_')?['Acorn OS '+id.split('_').at(-1)+'K','','Acorn 1770 DFS','','BASIC','','>']:
         key==='bbc'?['BBC Computer 32K','','Acorn DFS','','BASIC','','>']:['Acorn Electron','','BASIC','','>'];
       lines(0,0,...boot);rect(cw,boot.length*ch-2,cw,teletext?2:1,fg);break;
+    }
+    case 'cpc664':case 'cpc6128': {
+      const small=key==='cpc664';
+      lines(1,1,small?'Amstrad 64K Microcomputer  (v2)':'Amstrad 128K Microcomputer  (v3)','',
+        '©'+(small?'1984':'1985')+' Amstrad Consumer Electronics plc',
+        '          and Locomotive Software Ltd.','','BASIC 1.1');
+      line(0,8,'Ready');block(0,9);break;
     }
     case 'cpc':
       lines(1,1,'Amstrad 64K Microcomputer  (v1)','','©1984 Amstrad Consumer Electronics plc','          and Locomotive Software Ltd.','','BASIC 1.0');line(0,8,'Ready');block(0,9);break;

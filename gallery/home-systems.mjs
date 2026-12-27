@@ -24,6 +24,7 @@ pair('CBM1901','Commodore 1901',{c128:'Commodore_128',vdc:'Commodore_128_D Commo
 pair('AppleII','Apple Monitor II',{apple:'Apple_IIe'});
 pair('AppleIIc','Apple Monitor IIc',{compact:'Apple_IIc'});
 pair('AppleColorIIc','AppleColor Composite Monitor IIc',{color:'Apple_IIc_Plus'});
+pair('CTM644','Amstrad CTM 644',{cpc664:'Amstrad_CPC_664',cpc6128:'Amstrad_CPC_6128'});
 pair('CTM640','Amstrad CTM 640',{cpc:'Amstrad_CPC_464'});
 pair('Domesday','BBC Colour Monitor',{domesday:'BBC_Master_AIV'});
 pair('Soundcolor','TV a colori Soundcolor',{pc128:'Olivetti_Prodest_PC_128'});

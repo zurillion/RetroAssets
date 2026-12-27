@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Amstrad_CPC_6128", "Amstrad", "CPC 6128", "#ced0cd", "", "", "CPC6128 CTM 644 AMSDOS Locomotive BASIC 1.1", "Regno Unito · QWERTY"],
+  ["Amstrad_CPC_664", "Amstrad", "CPC 664", "#9acfe7", "", "", "CPC664 CTM 644 AMSDOS Locomotive BASIC 1.1", "Regno Unito · QWERTY"],
   ["TRS-80_CoCo3", "Tandy", "Color Computer 3", "#e1dacc", "", "", "Radio Shack CoCo3 CoCo 3 128K Tandy", "USA · 57 tasti"],
   ["TRS-80_CoCo2_US", "Radio Shack", "Color Computer 2 · USA", "#e1dacc", "", "", "TRS-80 Radio Shack Tandy CoCo 2 64K USA", "USA · 53 tasti"],
   ["TRS-80_MC10", "Radio Shack", "TRS-80 MC-10", "#e1dacc", "", "", "Tandy Micro Color Computer MC10 CoCo", "USA · 48 tasti"],
@@ -510,6 +512,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Amstrad_CPC_6128': '1985-08',
+  'Amstrad_CPC_664': '1985-05',
   "TRS-80_CoCo3": '1986-07',
   "TRS-80_CoCo2_US": '1983-09',
   "TRS-80_MC10": '1983',

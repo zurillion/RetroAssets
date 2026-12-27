@@ -178,6 +178,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Amstrad CPC 6128](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_6128/tastiera) | 342 | 510 | 67,1% |
+| [Amstrad CPC 664](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_664/tastiera) | 370 | 556 | 66,5% |
 | [Color Computer 3](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo3/tastiera) | 566 | 758 | 74,7% |
 | [Color Computer 2 · USA Radio Shack · Tasti sagomati](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US_Melted/tastiera) | 542 | 758 | 71,5% |
 | [Color Computer 2 · USA Radio Shack · Corsa lunga](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US_Full/tastiera) · [Color Computer 2 · USA Tandy · 64K](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US_Tandy/tastiera) | 546 | 758 | 72,0% |

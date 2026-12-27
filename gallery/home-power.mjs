@@ -22,6 +22,7 @@ function lamps(svg,id) {
   if(id.startsWith('Commodore_128_D')) light('#8c3530');
   if(id==='Commodore_116') light('power');
   if(id==='Commodore_Educator_64_PET') light('#9b2518');
+  if(id.startsWith('Amstrad_CPC_')) light('redLens');
   if(id==='Amstrad_CPC_464') light('gemma');
   if(id==='Apple_IIe') light('spia','#fff995');
   if(id.startsWith('Apple_IIc')) svg=svg.replace('M450 297h5l-6.7 22h-5z" fill="#46423e','M450 297h5l-6.7 22h-5z" fill="'+green);
