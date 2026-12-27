@@ -1,3 +1,4 @@
+import {titles} from './console-titles.mjs';
 import {fixed} from './screen-type.mjs';
 
 // Le dimensioni dei due schermi analogici definiscono coordinate di disegno.
@@ -19,6 +20,11 @@ const modes={
   dmg:[160,144,'Game Boy · immersione'],
   gg:[160,144,'Game Gear · slalom'],
   vector:[300,400,'Vectrex · tubo vettoriale'],
+  ps:[640,480,'PlayStation · Sony Computer Entertainment'],
+  ps2:[640,448,'PlayStation 2 · Browser'],
+  sat:[640,448,'Saturn · avvio giapponese'],
+  n64:[320,240,'Nintendo 64 · la regata'],
+  dc:[640,480,'Dreamcast · avvio giapponese'],
   // modalità
 };
 
@@ -243,6 +249,56 @@ export function consoleScreen(key,internal) {
       beam('M150 260L202 346L150 319L98 346ZM150 260V319M140 336L150 364L160 336M145 227V203M155 227V203');
       break;
     }
+    case 'ps':
+      bg='#eeeded';
+      art+='<defs><linearGradient id="sce"><stop stop-color="#f04915"/><stop offset=".5" stop-color="#ffd32a"/><stop offset="1" stop-color="#ed3616"/></linearGradient></defs>';
+      path('M320 107L434 221L320 335L206 221Z','url(#sce)');
+      path('M320 221L279 180L320 139ZM320 221L361 262L320 303Z','url(#sce)');
+      art+=titles.ps; break;
+    case 'ps2':
+      bg='#020307';
+      art+='<defs><radialGradient id="blueLamp"><stop stop-color="#fff"/><stop offset=".19" stop-color="#c5e9ff"/><stop offset=".37" stop-color="#67bcf6" stop-opacity=".7"/><stop offset="1" stop-color="#368eed" stop-opacity="0"/></radialGradient></defs>';
+      art+='<circle cx="276" cy="205" r="68" stroke="#132034" fill="none" stroke-width="2"/>';
+      for(const deg of [44,66,89,112,224,247,270,293]){
+        const a=deg*Math.PI/180;
+        art+='<circle cx="'+Math.round(276+68*Math.cos(a))+'" cy="'+Math.round(205+68*Math.sin(a))+'" r="23" fill="url(#blueLamp)"/>';
+      }
+      path('M209 406L223 419M223 406L209 419M454 420H470L462 405Z','none','#9ad2f2',3);
+      art+=titles.ps2;break;
+    case 'sat':
+      bg='#cbd1d9';
+      for(let y=0;y<h;y++)box(0,y,w,2,'hsl(215 14% '+Math.round(83+Math.sin(y*.049)*5+Math.cos(y*2.7)*3)+'%)');
+      art+='<defs><linearGradient id="satSign" x2="0" y2="1"><stop stop-color="#d20a2c"/><stop offset=".74" stop-color="#140515"/></linearGradient><radialGradient id="satPlanet" cx=".35" cy=".2" r=".7"><stop stop-color="white"/><stop offset="1" stop-color="#123269"/></radialGradient></defs>';
+      path('M289 141Q236 163 257 217Q278 266 250 288Q311 269 281 205Q263 164 289 141Z','url(#satSign)');
+      art+='<circle cx="76" cy="412" r="22" fill="url(#satPlanet)"/>';
+      path('M54 411C-23 453 195 383 99 405C49 413 25 447 102 416','none','#21243d',5);
+      art+=titles.sat;break;
+    case 'dc':
+      bg='#fcfcfc';
+      path('M320 186C303 186 297 166 318 161C349 152 357 197 335 210C300 233 263 202 273 164C285 119 346 111 370 155C405 224 317 278 264 235C208 190 248 97 322 97C372 97 401 130 409 171','none','#dd3d19',14);
+      art+='<circle cx="320" cy="186" r="7" fill="#dd3d19"/><circle cx="409" cy="171" r="7" fill="#dd3d19"/>'+titles.dc;break;
+    case 'n64':
+      bg='#3ba4fa';
+      for(let i=0;i<34;i++)box(0,23+3*i,w,4,'hsl(198 88% '+(62+i)+'%)');
+      path('M0 94L30 83L52 50L99 100L127 87L172 120L235 70L312 96L320 79V144H0Z','#507f9e');
+      path('M52 50L99 100L48 86L19 111ZM235 70L249 120L192 112Z','#80b9bb');
+      path('M0 76L74 96L133 122H0ZM320 72L233 91L208 130H320Z','#37955c');
+      path('M0 94L86 112L74 120H0ZM320 79L254 107L240 118H320Z','#b9ce65');
+      box(0,118,w,122,'#148bc0');
+      for(let i=0;i<120;i++){
+        const x=(i*67)%320,y=120+i*17%120;
+        path('M'+x+' '+y+'l'+(3+(y-119)*.14)+' 1l-6 '+(1+i%3)+'Z',['#70d6f1','#2071b4','#079cd0'][i%3]);
+      }
+      for(const [x,y,z] of [[229,134,.42],[65,148,.59],[158,198,1]]){
+        art+='<g transform="translate('+x+' '+y+') scale('+z+')">';
+        path('M-29 1L-86 41L-12 15L65 38L17 2Z','#a5eaff');
+        path('M-34 -21L31 -20L19 6L-19 6Z','#ff5933');
+        path('M-34 -21L31 -20L0 -14Z','#752448');
+        path('M-2 -25V-106L-41 -33Z',white);path('M-2 -74L-4 -25L-41 -33Z','#c6d6ee');
+        path('M2 -25V-94L43 -29Z','#ffca26');path('M2 -25L16 -70L43 -29Z','#ff9121');
+        art+='</g>';
+      }
+      text('01/03           00:47:21',10);break;
     // scene
     default: throw Error(key);
   }

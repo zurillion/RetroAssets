@@ -20,4 +20,9 @@ export const gameSystems = {
   Nintendo_Game_Boy: ["dmg", null, 90],
   Sega_Game_Gear: ["gg", null, 210],
   GCE_Vectrex: ["vector", null, 240],
+  Sony_PlayStation: ["ps", "KX14", 260],
+  Sony_PlayStation2: ["ps2", "KX14", 301],
+  Nintendo_64: ["n64", "KX14", 260],
+  Sega_Saturn: ["sat", "KX14", 260],
+  Sega_Dreamcast: ["dc", "KX14", 190],
 };

@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Sega_Dreamcast", "Sega", "Sega Dreamcast", "#de6335", "", "", "Console HKT-3000 Japan VMU Visual Memory Unit"],
+  ["Sega_Saturn", "Sega", "Sega Saturn", "#525e99", "", "", "Console HST-3200 HST-3210 Japan GRAY control pad 6"],
+  ["Nintendo_64", "Nintendo", "Nintendo 64", "#3c8a61", "", "", "Console N64 NUS-001 Japan tridente stick analogico"],
+  ["Sony_PlayStation2", "Sony", "Sony PlayStation 2", "#324b8c", "", "", "Console PS2 fat SCPH-30001 DualShock 2 USA"],
+  ["Sony_PlayStation", "Sony", "Sony PlayStation", "#6c8493", "", "", "Console PS1 PSX Playstation 1 SCPH-1000 Japan"],
   ["GCE_Vectrex", "GCE", "Vectrex", "#588197", "", "", "Console General Consumer Electronics MB vector"],
   ["Sega_Game_Gear", "Sega", "Sega Game Gear", "#555973", "", "", "Console GG handheld portable Japan"],
   ["Nintendo_Game_Boy", "Nintendo", "Nintendo Game Boy", "#738759", "", "", "Console Gameboy DMG-01 Dot Matrix"],
@@ -680,6 +685,11 @@ const releases = {
   Nintendo_Game_Boy: '1989-04',
   Sega_Game_Gear: '1990-10',
   GCE_Vectrex: '1982',
+  Sony_PlayStation: '1994-12',
+  Sony_PlayStation2: '2000-10',
+  Nintendo_64: '1996-06',
+  Sega_Saturn: '1994-11',
+  Sega_Dreamcast: '1998-11',
   'Cambridge_Z88': '1987-06',
   'Sharp_MZ2500': '1985-10',
   'Sharp_MZ80B': '1981-04',
@@ -1172,6 +1182,11 @@ const consoleFamilies = new Set([
   'Nintendo_Game_Boy',
   'Sega_Game_Gear',
   'GCE_Vectrex',
+  'Sony_PlayStation',
+  'Sony_PlayStation2',
+  'Nintendo_64',
+  'Sega_Saturn',
+  'Sega_Dreamcast',
 ]);
 const controllerLabels = {
   paddle: 'Comando a manopole', disco: 'Comando a disco', secondo: 'Controller II',

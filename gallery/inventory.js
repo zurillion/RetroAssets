@@ -259,6 +259,7 @@ const inventory = [
   "SVG/NeXTstationColor.svg",
   "SVG/NeXTstationTurbo.svg",
   "SVG/NeXTstationTurboColor.svg",
+  "SVG/Nintendo_64.svg",
   "SVG/Nintendo_Famicom.svg",
   "SVG/Nintendo_Game_Boy.svg",
   "SVG/Nintendo_NES.svg",
@@ -365,9 +366,11 @@ const inventory = [
   "SVG/SGI_Indy.svg",
   "SVG/SGI_Personal_IRIS_4D35.svg",
   "SVG/SNK_Neo_Geo_AES.svg",
+  "SVG/Sega_Dreamcast.svg",
   "SVG/Sega_Game_Gear.svg",
   "SVG/Sega_Master_System.svg",
   "SVG/Sega_Mega_Drive.svg",
+  "SVG/Sega_Saturn.svg",
   "SVG/Sharp_CompactXVI.svg",
   "SVG/Sharp_MZ2500.svg",
   "SVG/Sharp_MZ721.svg",
@@ -379,6 +382,8 @@ const inventory = [
   "SVG/Sinclair_QL.svg",
   "SVG/Sony_HB75P.svg",
   "SVG/Sony_HBF1XD.svg",
+  "SVG/Sony_PlayStation.svg",
+  "SVG/Sony_PlayStation2.svg",
   "SVG/Sun_3_60.svg",
   "SVG/Sun_SPARCstation_1.svg",
   "SVG/Sun_SPARCstation_10.svg",
@@ -1803,6 +1808,10 @@ const inventory = [
   "SVG/More/NeXTstation_tastiera.svg",
   "SVG/More/NeXTstation_tastierino.svg",
   "SVG/More/NeXTstation_unita.svg",
+  "SVG/More/Nintendo_64_cartuccia.svg",
+  "SVG/More/Nintendo_64_console.svg",
+  "SVG/More/Nintendo_64_gamepad.svg",
+  "SVG/More/Nintendo_64_logo.svg",
   "SVG/More/Nintendo_Famicom_console.svg",
   "SVG/More/Nintendo_Famicom_gamepad.svg",
   "SVG/More/Nintendo_Famicom_logo.svg",
@@ -2460,6 +2469,10 @@ const inventory = [
   "SVG/More/SNK_Neo_Geo_AES_console.svg",
   "SVG/More/SNK_Neo_Geo_AES_joystick.svg",
   "SVG/More/SNK_Neo_Geo_AES_logo.svg",
+  "SVG/More/Sega_Dreamcast_console.svg",
+  "SVG/More/Sega_Dreamcast_frontale.svg",
+  "SVG/More/Sega_Dreamcast_gamepad.svg",
+  "SVG/More/Sega_Dreamcast_logo.svg",
   "SVG/More/Sega_Game_Gear_comandi.svg",
   "SVG/More/Sega_Game_Gear_cursori.svg",
   "SVG/More/Sega_Game_Gear_schermo.svg",
@@ -2470,6 +2483,10 @@ const inventory = [
   "SVG/More/Sega_Mega_Drive_console.svg",
   "SVG/More/Sega_Mega_Drive_frontale.svg",
   "SVG/More/Sega_Mega_Drive_gamepad.svg",
+  "SVG/More/Sega_Saturn_console.svg",
+  "SVG/More/Sega_Saturn_gamepad.svg",
+  "SVG/More/Sega_Saturn_logo.svg",
+  "SVG/More/Sega_Saturn_pannello.svg",
   "SVG/More/Sharp_CompactXVI_frontale.svg",
   "SVG/More/Sharp_CompactXVI_mouse.svg",
   "SVG/More/Sharp_CompactXVI_targhetta.svg",
@@ -2511,6 +2528,14 @@ const inventory = [
   "SVG/More/Sony_HB75P_tastiera.svg",
   "SVG/More/Sony_HBF1XD_targhetta.svg",
   "SVG/More/Sony_HBF1XD_tastiera.svg",
+  "SVG/More/Sony_PlayStation2_console.svg",
+  "SVG/More/Sony_PlayStation2_frontale.svg",
+  "SVG/More/Sony_PlayStation2_gamepad.svg",
+  "SVG/More/Sony_PlayStation2_logo.svg",
+  "SVG/More/Sony_PlayStation_console.svg",
+  "SVG/More/Sony_PlayStation_frontale.svg",
+  "SVG/More/Sony_PlayStation_gamepad.svg",
+  "SVG/More/Sony_PlayStation_logo.svg",
   "SVG/More/Sun_3_60_frontale.svg",
   "SVG/More/Sun_3_60_mouse.svg",
   "SVG/More/Sun_3_60_tastiera.svg",
@@ -3342,6 +3367,7 @@ const previewIds = [
   "NeXTstationColor",
   "NeXTstationTurbo",
   "NeXTstationTurboColor",
+  "Nintendo_64",
   "Nintendo_Famicom",
   "Nintendo_Game_Boy",
   "Nintendo_NES",
@@ -3448,9 +3474,11 @@ const previewIds = [
   "SGI_Indy",
   "SGI_Personal_IRIS_4D35",
   "SNK_Neo_Geo_AES",
+  "Sega_Dreamcast",
   "Sega_Game_Gear",
   "Sega_Master_System",
   "Sega_Mega_Drive",
+  "Sega_Saturn",
   "Sharp_CompactXVI",
   "Sharp_MZ2500",
   "Sharp_MZ721",
@@ -3462,6 +3490,8 @@ const previewIds = [
   "Sinclair_QL",
   "Sony_HB75P",
   "Sony_HBF1XD",
+  "Sony_PlayStation",
+  "Sony_PlayStation2",
   "Sun_3_60",
   "Sun_SPARCstation_1",
   "Sun_SPARCstation_10",
@@ -4563,6 +4593,36 @@ const monitorViews = {
     "name": "Sony KX-14CP1",
     "path": "SVG/Monitor/SNK_Neo_Geo_AES_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/SNK_Neo_Geo_AES_monitor.webp"
+  },
+  "Sony_PlayStation": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PlayStation_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation_monitor.webp"
+  },
+  "Sony_PlayStation2": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PlayStation2_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation2_monitor.webp"
+  },
+  "Nintendo_64": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_monitor.webp"
+  },
+  "Sega_Saturn": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Saturn_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Saturn_monitor.webp"
+  },
+  "Sega_Dreamcast": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Dreamcast_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Dreamcast_monitor.webp"
   },
   "IBM_5150": {
     "display": "IBM5151",
@@ -10792,6 +10852,78 @@ const powerViews = {
   "SVG/More/GCE_Vectrex_schermo.svg": {
     "path": "SVG/Accesi/GCE_Vectrex_schermo_acceso.svg",
     "label": "Vectrex · tubo vettoriale"
+  },
+  "SVG/Sony_PlayStation.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_monitor_acceso.svg",
+    "label": "PlayStation · Sony Computer Entertainment · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_frontale_acceso.svg"
+  },
+  "SVG/Sony_PlayStation2.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation2_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_monitor_acceso.svg",
+    "label": "PlayStation 2 · Browser · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation2_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation2_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_frontale_acceso.svg"
+  },
+  "SVG/Nintendo_64.svg": {
+    "path": "SVG/Accesi/Nintendo_64_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_console_acceso.svg"
+  },
+  "SVG/Sega_Saturn.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Saturn_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_monitor_acceso.svg",
+    "label": "Saturn · avvio giapponese · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Saturn_console.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_console_acceso.svg"
+  },
+  "SVG/More/Sega_Saturn_pannello.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_pannello_acceso.svg"
+  },
+  "SVG/Sega_Dreamcast.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Dreamcast_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Dreamcast_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_monitor_acceso.svg",
+    "label": "Dreamcast · avvio giapponese · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sega_Dreamcast_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Dreamcast_console.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_console_acceso.svg"
+  },
+  "SVG/More/Sega_Dreamcast_gamepad.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_gamepad_acceso.svg"
   }
 };
 const assetVersions = {
@@ -11054,6 +11186,7 @@ const assetVersions = {
   "SVG/NeXTstationColor.svg": "a74fda97d0a8",
   "SVG/NeXTstationTurbo.svg": "9b19d4952b31",
   "SVG/NeXTstationTurboColor.svg": "040036e5e6ad",
+  "SVG/Nintendo_64.svg": "33d35ab07eed",
   "SVG/Nintendo_Famicom.svg": "4a8a383389cc",
   "SVG/Nintendo_Game_Boy.svg": "ecb846945c68",
   "SVG/Nintendo_NES.svg": "bc09fb4819c3",
@@ -11160,9 +11293,11 @@ const assetVersions = {
   "SVG/SGI_Indy.svg": "e0ccc4742348",
   "SVG/SGI_Personal_IRIS_4D35.svg": "4ae0d4eb4334",
   "SVG/SNK_Neo_Geo_AES.svg": "f32052c2d05a",
+  "SVG/Sega_Dreamcast.svg": "b30941cc87fe",
   "SVG/Sega_Game_Gear.svg": "de44dc3239ed",
   "SVG/Sega_Master_System.svg": "6e897b999736",
   "SVG/Sega_Mega_Drive.svg": "ed0ec4e800b3",
+  "SVG/Sega_Saturn.svg": "12506a2ebfa5",
   "SVG/Sharp_CompactXVI.svg": "b0096c53fc9b",
   "SVG/Sharp_MZ2500.svg": "45be63d857e1",
   "SVG/Sharp_MZ721.svg": "e76fbd99ef94",
@@ -11174,6 +11309,8 @@ const assetVersions = {
   "SVG/Sinclair_QL.svg": "dd5e58da1233",
   "SVG/Sony_HB75P.svg": "6e6a759b6f26",
   "SVG/Sony_HBF1XD.svg": "b75de9bae069",
+  "SVG/Sony_PlayStation.svg": "db261e437b37",
+  "SVG/Sony_PlayStation2.svg": "2a6412a45309",
   "SVG/Sun_3_60.svg": "b138ab33c6b9",
   "SVG/Sun_SPARCstation_1.svg": "6d2b53a9e21e",
   "SVG/Sun_SPARCstation_10.svg": "3553ff4f517d",
@@ -12598,6 +12735,10 @@ const assetVersions = {
   "SVG/More/NeXTstation_tastiera.svg": "a2b5a62152c4",
   "SVG/More/NeXTstation_tastierino.svg": "14673bb86ec7",
   "SVG/More/NeXTstation_unita.svg": "be605e7396b9",
+  "SVG/More/Nintendo_64_cartuccia.svg": "fdcc214a4ab5",
+  "SVG/More/Nintendo_64_console.svg": "0dabbe75982d",
+  "SVG/More/Nintendo_64_gamepad.svg": "b1eafc60fee5",
+  "SVG/More/Nintendo_64_logo.svg": "e558027ef62c",
   "SVG/More/Nintendo_Famicom_console.svg": "508f8c5c617f",
   "SVG/More/Nintendo_Famicom_gamepad.svg": "ff41ab0ece08",
   "SVG/More/Nintendo_Famicom_logo.svg": "ea926093f2fd",
@@ -13255,6 +13396,10 @@ const assetVersions = {
   "SVG/More/SNK_Neo_Geo_AES_console.svg": "e5b376360ca4",
   "SVG/More/SNK_Neo_Geo_AES_joystick.svg": "ac7f66e6efe2",
   "SVG/More/SNK_Neo_Geo_AES_logo.svg": "6c067cf3665f",
+  "SVG/More/Sega_Dreamcast_console.svg": "f2459dbe8185",
+  "SVG/More/Sega_Dreamcast_frontale.svg": "cf904e73cb88",
+  "SVG/More/Sega_Dreamcast_gamepad.svg": "6992f6b6e17d",
+  "SVG/More/Sega_Dreamcast_logo.svg": "f11827c732e3",
   "SVG/More/Sega_Game_Gear_comandi.svg": "f3773c23198b",
   "SVG/More/Sega_Game_Gear_cursori.svg": "83caa7cbb406",
   "SVG/More/Sega_Game_Gear_schermo.svg": "74cbb231e65a",
@@ -13265,6 +13410,10 @@ const assetVersions = {
   "SVG/More/Sega_Mega_Drive_console.svg": "4558bb7a6ef0",
   "SVG/More/Sega_Mega_Drive_frontale.svg": "b6e9a12756cd",
   "SVG/More/Sega_Mega_Drive_gamepad.svg": "4be8bc848985",
+  "SVG/More/Sega_Saturn_console.svg": "358b99c1288f",
+  "SVG/More/Sega_Saturn_gamepad.svg": "187f87255dbf",
+  "SVG/More/Sega_Saturn_logo.svg": "725b6a0dd1e8",
+  "SVG/More/Sega_Saturn_pannello.svg": "326d4b92d092",
   "SVG/More/Sharp_CompactXVI_frontale.svg": "c1384126cc4f",
   "SVG/More/Sharp_CompactXVI_mouse.svg": "34f337aad23d",
   "SVG/More/Sharp_CompactXVI_targhetta.svg": "9ec234d20946",
@@ -13306,6 +13455,14 @@ const assetVersions = {
   "SVG/More/Sony_HB75P_tastiera.svg": "a3f7dacdcdcc",
   "SVG/More/Sony_HBF1XD_targhetta.svg": "45bc822047a2",
   "SVG/More/Sony_HBF1XD_tastiera.svg": "50822089cb08",
+  "SVG/More/Sony_PlayStation2_console.svg": "5d91a150f4bd",
+  "SVG/More/Sony_PlayStation2_frontale.svg": "307a4c5059af",
+  "SVG/More/Sony_PlayStation2_gamepad.svg": "438e86997054",
+  "SVG/More/Sony_PlayStation2_logo.svg": "be3944b48bcb",
+  "SVG/More/Sony_PlayStation_console.svg": "63f5560eff9f",
+  "SVG/More/Sony_PlayStation_frontale.svg": "439c25f9ed50",
+  "SVG/More/Sony_PlayStation_gamepad.svg": "f6c139783c2c",
+  "SVG/More/Sony_PlayStation_logo.svg": "de1ccff4c59e",
   "SVG/More/Sun_3_60_frontale.svg": "4a2b120dbe53",
   "SVG/More/Sun_3_60_mouse.svg": "8703d729cb94",
   "SVG/More/Sun_3_60_tastiera.svg": "7b30f0c02006",
@@ -14140,6 +14297,16 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Nintendo_SNES_monitor.webp": "e3256eb6e66a",
   "SVG/Monitor/SNK_Neo_Geo_AES_monitor.svg": "d32b74c37044",
   "gallery/thumbs/Monitor/SNK_Neo_Geo_AES_monitor.webp": "5be0318c98b1",
+  "SVG/Monitor/Sony_PlayStation_monitor.svg": "d6679d35373c",
+  "gallery/thumbs/Monitor/Sony_PlayStation_monitor.webp": "210cf3b92f3e",
+  "SVG/Monitor/Sony_PlayStation2_monitor.svg": "1a06bec7a732",
+  "gallery/thumbs/Monitor/Sony_PlayStation2_monitor.webp": "c0e65180254c",
+  "SVG/Monitor/Nintendo_64_monitor.svg": "b0209df1e671",
+  "gallery/thumbs/Monitor/Nintendo_64_monitor.webp": "27e51c029058",
+  "SVG/Monitor/Sega_Saturn_monitor.svg": "8ab9fa341f19",
+  "gallery/thumbs/Monitor/Sega_Saturn_monitor.webp": "f7b625432910",
+  "SVG/Monitor/Sega_Dreamcast_monitor.svg": "52d821a88482",
+  "gallery/thumbs/Monitor/Sega_Dreamcast_monitor.webp": "2a6a20be97f7",
   "SVG/Monitor/IBM_5150_monitor.svg": "1ad97604f7bf",
   "gallery/thumbs/Monitor/IBM_5150_monitor.webp": "cb8662536c55",
   "SVG/Monitor/IBM_5160_monitor.svg": "845c135f8ac8",
@@ -16461,6 +16628,35 @@ const assetVersions = {
   "gallery/thumbs/Accesi/GCE_Vectrex_acceso.webp": "9c3e7c260ae4",
   "SVG/Accesi/GCE_Vectrex_console_acceso.svg": "a1645c39bbed",
   "SVG/Accesi/GCE_Vectrex_schermo_acceso.svg": "b5377fcad6ff",
+  "SVG/Accesi/Sony_PlayStation_acceso.svg": "1ccb1feda814",
+  "gallery/thumbs/Accesi/Sony_PlayStation_acceso.webp": "0f6a658cca46",
+  "SVG/Accesi/Sony_PlayStation_monitor_acceso.svg": "15e13b3b699f",
+  "gallery/thumbs/Accesi/Sony_PlayStation_monitor_acceso.webp": "720952ae6473",
+  "SVG/Accesi/Sony_PlayStation_console_acceso.svg": "409ef1431510",
+  "SVG/Accesi/Sony_PlayStation_frontale_acceso.svg": "e3d70f78b29a",
+  "SVG/Accesi/Sony_PlayStation2_acceso.svg": "34412b275c3f",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_acceso.webp": "0994f90b0b0a",
+  "SVG/Accesi/Sony_PlayStation2_monitor_acceso.svg": "60b6e0e8b969",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_monitor_acceso.webp": "ff31daa82172",
+  "SVG/Accesi/Sony_PlayStation2_console_acceso.svg": "d39852809508",
+  "SVG/Accesi/Sony_PlayStation2_frontale_acceso.svg": "2cfbe484d2c7",
+  "SVG/Accesi/Nintendo_64_acceso.svg": "87c03dfc69e6",
+  "gallery/thumbs/Accesi/Nintendo_64_acceso.webp": "f9aa5ebb6766",
+  "SVG/Accesi/Nintendo_64_monitor_acceso.svg": "a8ed1ca2c57e",
+  "gallery/thumbs/Accesi/Nintendo_64_monitor_acceso.webp": "d298d790aa2a",
+  "SVG/Accesi/Nintendo_64_console_acceso.svg": "c93083f929a5",
+  "SVG/Accesi/Sega_Saturn_acceso.svg": "f454654bc5af",
+  "gallery/thumbs/Accesi/Sega_Saturn_acceso.webp": "4bc97cedb3f7",
+  "SVG/Accesi/Sega_Saturn_monitor_acceso.svg": "acdc8727e5cf",
+  "gallery/thumbs/Accesi/Sega_Saturn_monitor_acceso.webp": "1692bbcfb116",
+  "SVG/Accesi/Sega_Saturn_console_acceso.svg": "320822a7722a",
+  "SVG/Accesi/Sega_Saturn_pannello_acceso.svg": "e7a4969be5b9",
+  "SVG/Accesi/Sega_Dreamcast_acceso.svg": "f67797ae0cc6",
+  "gallery/thumbs/Accesi/Sega_Dreamcast_acceso.webp": "af5e74871d71",
+  "SVG/Accesi/Sega_Dreamcast_monitor_acceso.svg": "994c09f1796e",
+  "gallery/thumbs/Accesi/Sega_Dreamcast_monitor_acceso.webp": "7da4b1d5849d",
+  "SVG/Accesi/Sega_Dreamcast_console_acceso.svg": "471c46517e6a",
+  "SVG/Accesi/Sega_Dreamcast_gamepad_acceso.svg": "7a5ce7d3f06e",
   "gallery/thumbs/Acorn_A3000.webp": "db05c05cc06a",
   "gallery/thumbs/Acorn_A3010.webp": "54f1531b1add",
   "gallery/thumbs/Acorn_A3020.webp": "5fb41fc41b9a",
@@ -16720,6 +16916,7 @@ const assetVersions = {
   "gallery/thumbs/NeXTstationColor.webp": "3f23cb96d738",
   "gallery/thumbs/NeXTstationTurbo.webp": "918fa6fbc4d2",
   "gallery/thumbs/NeXTstationTurboColor.webp": "5c991c314511",
+  "gallery/thumbs/Nintendo_64.webp": "0c297e1a5e8a",
   "gallery/thumbs/Nintendo_Famicom.webp": "f256c978eaeb",
   "gallery/thumbs/Nintendo_Game_Boy.webp": "d4d5a6a0d91b",
   "gallery/thumbs/Nintendo_NES.webp": "9deb90165a1a",
@@ -16826,9 +17023,11 @@ const assetVersions = {
   "gallery/thumbs/SGI_Indy.webp": "01584b41f4a2",
   "gallery/thumbs/SGI_Personal_IRIS_4D35.webp": "b0ff8650f78d",
   "gallery/thumbs/SNK_Neo_Geo_AES.webp": "85410adffac5",
+  "gallery/thumbs/Sega_Dreamcast.webp": "6f7c8166f850",
   "gallery/thumbs/Sega_Game_Gear.webp": "3d4746193f2c",
   "gallery/thumbs/Sega_Master_System.webp": "a2c9607f0da1",
   "gallery/thumbs/Sega_Mega_Drive.webp": "c2acafd623fc",
+  "gallery/thumbs/Sega_Saturn.webp": "20d46d4e2376",
   "gallery/thumbs/Sharp_CompactXVI.webp": "f9c8b9414afa",
   "gallery/thumbs/Sharp_MZ2500.webp": "92632793211f",
   "gallery/thumbs/Sharp_MZ721.webp": "9c225cd20363",
@@ -16840,6 +17039,8 @@ const assetVersions = {
   "gallery/thumbs/Sinclair_QL.webp": "e734bf702b03",
   "gallery/thumbs/Sony_HB75P.webp": "d03c077126fd",
   "gallery/thumbs/Sony_HBF1XD.webp": "04ce58503d92",
+  "gallery/thumbs/Sony_PlayStation.webp": "fcc786c2a61d",
+  "gallery/thumbs/Sony_PlayStation2.webp": "e8b5e583667c",
   "gallery/thumbs/Sun_3_60.webp": "17e75e42108c",
   "gallery/thumbs/Sun_SPARCstation_1.webp": "abdd32483ce5",
   "gallery/thumbs/Sun_SPARCstation_10.webp": "a55a683aa0ec",
