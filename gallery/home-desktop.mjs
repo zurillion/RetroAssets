@@ -4,7 +4,7 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
-  trs3:['Model III BASIC · 64 × 16 caratteri',64,16,'#e4edf2','#101618','#101618',8,12],
+  trs3:['Model III BASIC · 64 × 16 caratteri',64,16,'#e1faff','none','none',8,12],
   trs4:['TRSDOS 6.2.1 · 80 × 24 caratteri',80,24,'#edf4ff','#111618','#111618',8,10],
   trs4p:['TRSDOS 6.2.1 · 80 × 24 caratteri',80,24,'#73fca5','#091715','#091715',8,10],
   trs4d:['DeskMate · 80 × 24 caratteri',80,24,'#83ff75','#0c170f','#0c170f',8,10],

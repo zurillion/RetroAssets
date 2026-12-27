@@ -1,6 +1,6 @@
 # Radio Shack e Tandy
 
-Le viste sono ricostruzioni vettoriali. I rapporti fra i componenti, i colori e le legende sono ricavati dalle fotografie. Le quote in [TASTIERE.md](TASTIERE.md) descrivono i disegni. Sui modelli con CRT integrato si affiancano nella stessa tavola il frontale e il piano tasti visto dall’alto. I tasti sono tracciati, i caratteri del CRT sono ricostruiti su griglia. Le spie dei lettori rimangono a riposo.
+Le viste sono ricostruzioni vettoriali. I rapporti fra i componenti, i colori e le legende sono ricavati dalle fotografie. Le quote in [TASTIERE.md](TASTIERE.md) descrivono i disegni. Sul Model III, sul 4 e sul 4D il piano dei tasti si raccorda al frontale con una curva continua. La vista completa segue la foto frontale del Model III a due floppy fornita per il progetto. Nel dettaglio la tastiera resta vista dall’alto. Il 4P conserva la tastiera staccata. I tasti sono tracciati, i caratteri del CRT sono ricostruiti su griglia. Le spie dei lettori rimangono a riposo.
 
 ## Model I
 

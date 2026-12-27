@@ -183,6 +183,39 @@ for (const card of list) {
       'La data della famiglia non coincide con il primo modello · ' + card.id);
   }
 }
+// Sagome in prospettiva. Ogni profilo parte in alto a sinistra e segue il
+// contorno fino al lato opposto. Confronta anche i punti di controllo Bézier.
+function checkSymmetry(path, profiles) {
+  const svg=read(path).toString();
+  const [x,,width]=svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
+  const mid=x+width/2;
+  for (const profile of profiles) {
+    const d=svg.match(new RegExp('<path id="'+profile+'" d="([^"]+)"'))?.[1];
+    const label=path+' · '+profile;
+    if (!d || !/^M[MLQC .0-9-]+Z$/.test(d)) {
+      check(false,'Profilo assente o non verificabile · '+label);
+      continue;
+    }
+    const parts=[...d.matchAll(/([MLQC])([ .0-9-]+)/g)].map(([,op,coords])=>{
+      const v=coords.trim().split(/ +/).map(Number);
+      check(v.length===({M:2,L:2,Q:4,C:6})[op],'Coordinate non valide · '+label);
+      return Array.from({length:v.length/2},(_,i)=>v.slice(i*2,i*2+2));
+    });
+    const first=parts[0][0], last=parts.at(-1).at(-1);
+    // Il raccordo superiore può essere una curva centrata o la chiusura Z.
+    if (last[0]===first[0] && last[1]===first[1]) {
+      const top=parts.pop();
+      check(top.length===2 && top[0][0]===mid,'Arco fuori asse · '+label);
+    }
+    const points=parts.flat();
+    check(parts.length%2===0 && parts.slice(1).every((p,i)=>p.length===parts.at(-1-i).length)
+      && points.every(([px,py],i)=>{
+        const [qx,qy]=points.at(-1-i);
+        return Math.abs(px+qx-2*mid)<1e-5 && py===qy;
+      }), 'Profilo asimmetrico · '+label);
+  }
+}
+
 // Anche le varianti con una tastiera condivisa devono mostrare gli stessi tasti.
 function checkKeyboard(name, path) {
   check(Boolean(path) === (name !== 'Amiga_CD32'), 'Presenza tastiera · ' + name);
@@ -323,6 +356,10 @@ for(const id of others){
   const integrated=id==='Acorn_A4'||/^TRS-80_(M[34]_|4[PD]$)/.test(id)||/^Commodore_(Educator_64|SX-64)/.test(id);
   if(!integrated) modular.push(id);
   const source=integrated?'SVG/'+id+'.svg':expectedViews[id]?.path;
+  if (/^TRS-80_(M[34]_|4D$)/.test(id)) {
+    for (const path of [source,powered[source]?.path].filter(Boolean))
+      checkSymmetry(path,['scocca','vano-tasti','bordo-frontale']);
+  }
   const p=homeScene(id);
   checkScreen(source, p);
   const {label}=p;
