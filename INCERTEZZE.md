@@ -27,6 +27,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 | [Sharp](SERIE.md) | Simboli grafici dell’MZ-80K, funzioni giapponesi e righe di avvio sono letture ottiche parziali. CRT multisync di famiglia. Misure del primo X68000 riprese da esemplari della stessa serie. | Cercare un dettaglio ortogonale dei tasti speciali, in particolare della Compact, e del suo mouse. Confrontare i font delle ROM e i messaggi con acquisizioni dirette. |
 
+| [Silicon Graphics](SERIE.md) | Monitor chiaro e Granite, tastiere americane, tre tipi di mouse. Il desktop è una composizione illustrativa, i font sono ricostruzioni. | Identificare i codici esatti dei CRT e delle periferiche per allestimento, verificare gli indicatori dietro agli sportelli e il tema IRIX 4.0. |
+
 ## Cronologia e configurazioni
 
 - [PET e CBM](PET.md) · 8032-SK e 8096-SK datati con esemplari museali. Verificare inizio vendite e successione delle fasce. Per i CBM 128-80 e 256-80 il 1983 è la produzione, distinta dalla liquidazione americana del 1986. SuperPET e MMF 9000 mostrano due modalità d’uso, senza mascherina APL. Le sigle 8N, 16N e 32N distinguono la memoria.
@@ -61,7 +63,7 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Date senza mese certo
 
-La galleria indica solo l’anno o un periodo per queste 94 configurazioni. La [cronologia](README.md) riporta i riferimenti. Aggiornare questa tabella e il controllo delle date in [check.mjs](gallery/check.mjs) quando si trova una prova più precisa.
+La galleria indica solo l’anno o un periodo per queste 98 configurazioni. La [cronologia](README.md) riporta i riferimenti. Aggiornare questa tabella e il controllo delle date in [check.mjs](gallery/check.mjs) quando si trova una prova più precisa.
 
 | Anno | Esemplari e varianti |
 |---|---|
@@ -79,5 +81,8 @@ La galleria indica solo l’anno o un periodo per queste 94 configurazioni. La [
 | 1988 | [Olivetti Prodest PC1](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC1), [Commodore 64 · C64G](https://zurillion.github.io/RetroAssets/#Commodore_64_G) |
 | 1989 | [Amiga 2000 · A2500](https://zurillion.github.io/RetroAssets/#Amiga_2000_2500) |
 | 1990 | [6128 Plus](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_6128Plus), [464 Plus](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464Plus), [Amiga 2000 · A1500](https://zurillion.github.io/RetroAssets/#Amiga_2000_1500) |
+| 1991 | [IRIS Indigo](https://zurillion.github.io/RetroAssets/#SGI_Indigo), [Personal IRIS 4D/35](https://zurillion.github.io/RetroAssets/#SGI_Personal_IRIS_4D35) |
 | 1992 | [NeXTcube Turbo](https://zurillion.github.io/RetroAssets/#NeXTcubeTurbo), [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170) |
+| 1993 | [Indigo²](https://zurillion.github.io/RetroAssets/#SGI_Indigo2) |
 | 1994 | [Amiga 4000 · A4000T](https://zurillion.github.io/RetroAssets/#Amiga_4000_T) |
+| 1995 | [Indigo² IMPACT](https://zurillion.github.io/RetroAssets/#SGI_Indigo2Impact) |

@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["SGI_Indigo2Impact", "Silicon Graphics", "Indigo² IMPACT", "#7f3b69", "", "", "SGI IRIX MIPS Indigo2Impact", "USA"],
+  ["SGI_Indy", "Silicon Graphics", "Indy", "#417ea7", "", "", "SGI IRIX MIPS Indy", "USA"],
+  ["SGI_Indigo2", "Silicon Graphics", "Indigo²", "#17636a", "", "", "SGI IRIX MIPS Indigo2", "USA"],
+  ["SGI_Indigo", "Silicon Graphics", "IRIS Indigo", "#483a7e", "", "", "SGI IRIX MIPS Indigo", "USA"],
+  ["SGI_Personal_IRIS_4D35", "Silicon Graphics", "Personal IRIS 4D/35", "#4d4855", "", "", "SGI IRIX MIPS Personal_IRIS_4D35", "USA"],
   ["Sharp_CompactXVI", "Sharp", "Sharp X68000 Compact XVI", "#515761", "", "", "CZ-674C Human68k", "Giappone"],
   ["Sharp_X68000", "Sharp", "Sharp X68000", "#b2aa98", "", "", "CZ-600C Human68k", "Giappone"],
   ["Sharp_X1", "Sharp", "Sharp X1 CZ-800C", "#a53d4a", "", "", "X1 CZ800C Hu-BASIC", "Giappone"],
@@ -615,6 +620,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'SGI_Indigo2Impact': '1995',
+  'SGI_Indy': '1993-07',
+  'SGI_Indigo2': '1993',
+  'SGI_Indigo': '1991',
+  'SGI_Personal_IRIS_4D35': '1991',
   'Sharp_CompactXVI': '1992-02',
   'Sharp_X68000': '1987-03',
   'Sharp_X1': '1982',

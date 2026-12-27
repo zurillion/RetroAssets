@@ -1,6 +1,6 @@
 # Mouse e proporzioni
 
-Il mouse è presente su 190 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
+Il mouse è presente su 195 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
 
 Le misure sono larghezza × lunghezza del corpo in millimetri, escluso il cavo. Per i modelli Commodore e per i mouse ottici Apple le misure sono stime. Gli abbinamenti descrivono una configurazione tipica, con possibili variazioni per lotto, paese e periodo di vendita.
 
@@ -43,3 +43,6 @@ Il [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Tw
 - [IBM PS/2 Mouse](SERIE.md) · circa 62 × 103 mm.
 - [Sharp X68000 · mouse e trackball](SERIE.md) · circa 73 × 105 mm.
 - [Sharp Compact XVI](SERIE.md) · circa 63 × 97 mm.
+- [Silicon Graphics Personal IRIS](SERIE.md) · circa 66 × 104 mm.
+- [Silicon Graphics Indigo](SERIE.md) · circa 65 × 103 mm.
+- [Silicon Graphics Granite](SERIE.md) · circa 64 × 111 mm.

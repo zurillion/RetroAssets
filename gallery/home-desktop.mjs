@@ -1,3 +1,4 @@
+import {unixMode,unixScreen} from './unix-desktop.mjs';
 import {armScreen, armMode} from './acorn-desktop.mjs';
 import {fixed} from './screen-type.mjs';
 import {home} from './home-systems.mjs';
@@ -130,6 +131,7 @@ import {nextMode,nextScreen} from './next-desktop.mjs';
 
 export function sceneInfo(id) {
   const key=home[id];
+  if (unixMode(key)) return unixMode(key);
   if (id.startsWith('NeXT')) return nextMode(id,key);
   if (armMode(id,key)) return armMode(id,key);
   const [name,cols,rows,fg,bg,border,cw=8,ch=8]=profiles[key];
@@ -140,6 +142,7 @@ export function sceneInfo(id) {
 
 // Il passo dei caratteri e il rapporto dei pixel sono indipendenti.
 export function raster(id,internal) {
+  if (unixMode(home[id])) return unixScreen(home[id]);
   if (id.startsWith('NeXT')) return nextScreen(id,home[id]);
   const {key,cols,rows,fg,bg,border,cw,ch,w,h,label}=sceneInfo(id);
   if (armMode(id,key)) return armScreen(id,key);

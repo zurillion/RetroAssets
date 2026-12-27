@@ -42,6 +42,11 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Indigo² IMPACT](https://zurillion.github.io/RetroAssets/#SGI_Indigo2Impact/tastiera) | 470 | 470 | 100,0% |
+| [Indy](https://zurillion.github.io/RetroAssets/#SGI_Indy/tastiera) | 470 | 406 | 115,8% |
+| [Indigo²](https://zurillion.github.io/RetroAssets/#SGI_Indigo2/tastiera) | 470 | 470 | 100,0% |
+| [IRIS Indigo](https://zurillion.github.io/RetroAssets/#SGI_Indigo/tastiera) | 470 | 250 | 188,0% |
+| [Personal IRIS 4D/35](https://zurillion.github.io/RetroAssets/#SGI_Personal_IRIS_4D35/tastiera) | 470 | 235 | 200,0% |
 | [Sharp X68000 Compact XVI](https://zurillion.github.io/RetroAssets/#Sharp_CompactXVI/tastiera) | 380 | 78 | 487,2% |
 | [Sharp X68000](https://zurillion.github.io/RetroAssets/#Sharp_X68000/tastiera) | 463 | 155 | 298,7% |
 | [Sharp X1 CZ-800C](https://zurillion.github.io/RetroAssets/#Sharp_X1/tastiera) | 390 | 390 | 100,0% |

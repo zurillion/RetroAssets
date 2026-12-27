@@ -7,6 +7,9 @@ import {home} from './home-systems.mjs';
 import {nextLogo} from './next-logo.mjs';
 
 const models = {
+  granite: ['Silicon Graphics Granite',64,111,'grey'],
+  indigo: ['Silicon Graphics Indigo',65,103,'ivory'],
+  iris: ['Silicon Graphics Personal IRIS',66,104,'platinum'],
   xvi: ['Sharp Compact XVI',63,97,'black'],
   x68: ['Sharp X68000 · mouse e trackball',73,105,'ivory'],
   ps2: ['IBM PS/2 Mouse',62,103,'ivory'],
@@ -99,6 +102,9 @@ function mouseName(id) {
   return fruit[id] ? "Apple USB Mouse M4848 · "+fruit[id][1] : models[type(id)][0];
 }
 function type(id) {
+  if (id.startsWith('SGI_')) return 'granite';
+  if (id==='SGI_Indigo') return 'indigo';
+  if (id==='SGI_Personal_IRIS_4D35') return 'iris';
   if (id==='Sharp_CompactXVI') return 'xvi';
   if (id==='Sharp_X68000') return 'x68';
   if (id.startsWith('IBM_PS2_')) return 'ps2';
@@ -173,6 +179,28 @@ function design(id) {
       rect(4,2,32,26,2,key,dark)+rect(37,2,32,26,2,key,dark)+rect(1,30,71,74,35,dome,edge);
   } else if (kind==='xvi') {
     shape=rect(1,0,61,96,19,side,dark)+rect(2,2,29,30,6,key,dark)+rect(32,2,29,30,6,key,dark)+rect(2,34,59,61,23,dome,edge);
+  } else if (kind==='iris') {
+    shape=rect(1,1,64,102,4,side,dark)+rect(3,3,60,98,3,top,edge);
+    for(let i=0;i<3;i++) shape+=rect(4+i*20,3,18,33,1.7,key,dark);
+  } else if (kind==='indigo') {
+    shape=rect(1,1,63,101,17,side,edge)+rect(3,3,59,96,16,top,edge);
+    for(let i=0;i<3;i++) shape+=rect(4+i*19,3,18.5,35,5,key,dark);
+  } else if (kind==='granite') {
+    shape=path('M1 22Q1 1 32 1Q63 1 63 22L61 83Q58 110 32 110Q6 110 3 83Z',side,dark)+
+      path('M4 45Q32 37 60 45L59 86Q51 108 32 108Q13 108 5 86Z',top,edge)+
+      path('M2 42L2 17Q6 5 21 3V40Z',key,dark)+rect(22,2,20,38,3,key,dark)+
+      path('M43 40V3Q58 5 62 17V42Z',key,dark);
+  } else if (kind==='iris') {
+    shape=rect(1,1,64,102,4,side,dark)+rect(3,3,60,98,3,top,edge);
+    for(let i=0;i<3;i++) shape+=rect(4+i*20,3,18,33,1.7,key,dark);
+  } else if (kind==='indigo') {
+    shape=rect(1,1,63,101,17,side,edge)+rect(3,3,59,96,16,top,edge);
+    for(let i=0;i<3;i++) shape+=rect(4+i*19,3,18.5,35,5,key,dark);
+  } else if (kind==='granite') {
+    shape=path('M1 22Q1 1 32 1Q63 1 63 22L61 83Q58 110 32 110Q6 110 3 83Z',side,dark)+
+      path('M4 45Q32 37 60 45L59 86Q51 108 32 108Q13 108 5 86Z',top,edge)+
+      path('M2 42L2 17Q6 5 21 3V40Z',key,dark)+rect(22,2,20,38,3,key,dark)+
+      path('M43 40V3Q58 5 62 17V42Z',key,dark);
   } else if (kind==='next') {
     shape=rect(.4,.4,59.2,85.2,5,side,dark)+rect(1.3,1,57.4,83.5,4,top,edge)+
       rect(1,1,28.6,27,2,key,dark)+rect(30.4,1,28.6,27,2,key,dark)+nextLogo(30,64,16);
@@ -284,6 +312,9 @@ ${shape}
 // Scala della tavola di partenza, in unità SVG per mm. Le viste Atari con CRT
 // riducono insieme la macchina, la tastiera e la periferica.
 function scaleOf(id) {
+  if (type(id)==='granite') return 1;
+  if (type(id)==='indigo') return 1;
+  if (type(id)==='iris') return 1;
   if (type(id)==='xvi') return 1;
   if (type(id)==='x68') return 1;
   if (type(id)==='ps2') return 1;
@@ -350,6 +381,8 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
     target=right-110*s; ty=bottom-221*s;
   } else if (monitor && id==='IBM_PS2_80') {
     target=right-10; ty=bottom-241;
+  } else if (id.startsWith('SGI_')) {
+    target=right-20; ty=bottom-126;
   } else if (kind==='x68'||kind==='xvi') {
     target=right-18; ty=bottom-(kind==='x68'?151:140);
   } else if (!integrated) {
@@ -384,5 +417,5 @@ export const mouseNames=Object.fromEntries(mice.map(id=>[id,mouseName(id)]));
 
 export const mouseSizes=Object.fromEntries(mice.map(id=>{
   const [name,w,h]=models[type(id)];
-  return [id,{w,h,estimated:type(id)==='xvi' || type(id)==='x68' || type(id)==='ps2' || type(id)==='nextADB' || name.startsWith('Thomson') || name.startsWith('Acorn') || name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
+  return [id,{w,h,estimated:type(id)==='granite' || type(id)==='indigo' || type(id)==='iris' || type(id)==='xvi' || type(id)==='x68' || type(id)==='ps2' || type(id)==='nextADB' || name.startsWith('Thomson') || name.startsWith('Acorn') || name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
 }));
