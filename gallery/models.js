@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_MMF_9000", "Commodore", "MMF 9000", "#e4e1d5", "", "", "PET CBM 9000 MicroMainFrame MMF9000 Waterloo 6809 6502 80 colonne", "Business · QWERTY"],
+  ["Commodore_SuperPET", "Commodore", "SuperPET SP9000", "#e4e1d5", "", "", "PET CBM 9000 Super PET SP 9000 Waterloo 6809 6502 80 colonne", "Business · QWERTY"],
+  ["Commodore_CBM_8096SK", "Commodore", "CBM 8096-SK", "#e3e1d7", "", "", "CBM 8096 SK 8096SK PET 96 KB 8032-SK 80 colonne BASIC 4.0", "Business · QWERTY"],
   ["Commodore_PET_4016", "Commodore", "PET 4016 · Fat 40", "#e5e1d3", "", "", "CBM 4016 Fat 40 12 pollici 16K BASIC 4.0", "USA · Graphics"],
   ["Commodore_CBM_4032B", "Commodore", "CBM 4032B", "#dcdcd5", "", "", "CBM PET 4032-B 4032 Business BASIC 4.0 Thin 40 9 pollici 32K 40 colonne", "QWERTY · Business"],
   ["Commodore_CBM_4032", "Commodore", "CBM 4032 · Thin 40", "#dcdcd5", "", "", "CBM PET 4032 BASIC 4.0 Thin 40 9 pollici 32K 40 colonne", "QWERTY · Graphics"],
@@ -292,6 +295,13 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Commodore_CBM_8096SK: {
+    pageId: 'Commodore_CBM_8096SK_varianti', comparison: 'targhetta', cover: 'Filetti',
+    variants: [
+      ["Filetti", "Doppio filetto", "#e3e1d7", "Marchio centrale", "Business · QWERTY"],
+      ["CBM", "Fascia CBM", "#e3e1d7", "Modello a destra", "Business · QWERTY"]
+    ]
+  },
   Commodore_PET_2001N: {
     pageId: 'Commodore_PET_2001N_varianti', comparison: 'targhetta', cover: '32N',
     variants: [
@@ -554,6 +564,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_MMF_9000': '1981',
+  'Commodore_SuperPET': '1981',
+  'Commodore_CBM_8096SK_CBM': '1981',
+  'Commodore_CBM_8096SK_Filetti': '1981',
+  'Commodore_CBM_8096SK': '1981',
   'Commodore_PET_4016': '1981',
   'Commodore_CBM_4032B': '1980',
   'Commodore_CBM_4032': '1980',

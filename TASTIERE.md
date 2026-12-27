@@ -42,6 +42,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Commodore CBM 8096-SK](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096SK_CBM/tastiera) | 458 | 456 | 100,4% |
+| [Commodore CBM 8096-SK](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096SK_Filetti/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 720](https://zurillion.github.io/RetroAssets/#Commodore_CBM_720/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 710](https://zurillion.github.io/RetroAssets/#Commodore_CBM_710/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 8296-D](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8296D/tastiera) | 458 | 456 | 100,4% |
@@ -185,6 +187,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Commodore MMF 9000](https://zurillion.github.io/RetroAssets/#Commodore_MMF_9000/tastiera) | 398 | 446 | 89,2% |
+| [Commodore SuperPET SP9000](https://zurillion.github.io/RetroAssets/#Commodore_SuperPET/tastiera) | 398 | 446 | 89,2% |
 | [Commodore PET 4016 · Fat 40](https://zurillion.github.io/RetroAssets/#Commodore_PET_4016/tastiera) | 386 | 455 | 84,8% |
 | [Commodore CBM 4032B](https://zurillion.github.io/RetroAssets/#Commodore_CBM_4032B/tastiera) | 398 | 454 | 87,7% |
 | [Commodore CBM 4032 · Thin 40](https://zurillion.github.io/RetroAssets/#Commodore_CBM_4032/tastiera) | 386 | 468 | 82,5% |

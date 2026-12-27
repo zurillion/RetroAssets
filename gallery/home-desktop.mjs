@@ -52,6 +52,7 @@ const profiles={
   petFour32:['Commodore BASIC 4.0 · 32 KB',40,25,'#78faa4','none','none'],
   petFourB:['Commodore BASIC 4.0 · Business',40,25,'#78faa4','none','none'],
   pet40:['Commodore BASIC 4.0 · 40 colonne',40,25,'#78faa4','none','none'],
+  petPascal:['Waterloo microPascal 1.1 · 6809',80,25,'#78faa4','none','none',8,10],
   pet80:['Commodore BASIC 4.0 · 80 colonne',80,25,'#78faa4','none','none',8,10],
   pcw8256:['CP/M Plus · 90 × 32 · verde',90,32,'#7bfab0','none','none'],
   pcw9512:['CP/M Plus · 90 × 32 · bianco',90,32,'#f3f5ef','none','none'],
@@ -310,6 +311,10 @@ export function raster(id,internal) {
       line(1,2,msg((kb*1024-1025)+' BYTES FREE'));
       line(0,4,msg('READY.'));block(0,5);break;
     }
+    case 'petPascal':
+      lines(0,0,"Loading 'disk/1.PASCAL'",'Waterloo microPascal Version 1.1','',
+        'Copyright 1982 by Waterloo Computing Systems Limited','','Press <RETURN>');
+      block(0,6);break;
     case 'petOrig':case 'petJapan':
       line(0,0,'*** COMMODORE BASIC ***');
       line(1,2,'7167 BYTES FREE');
