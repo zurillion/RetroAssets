@@ -164,11 +164,13 @@ const inventory = [
   "SVG/DK_Tronics.svg",
   "SVG/Dragon_32.svg",
   "SVG/Dragon_64.svg",
+  "SVG/IMSAI_8080.svg",
   "SVG/Jupiter_Ace.svg",
   "SVG/Lisa_1.svg",
   "SVG/Lisa_2.svg",
   "SVG/Lisa_2_10.svg",
   "SVG/Lisa_2_5.svg",
+  "SVG/MITS_Altair_8800.svg",
   "SVG/Mac_mini_G4.svg",
   "SVG/Macintosh_128K.svg",
   "SVG/Macintosh_512Ke.svg",
@@ -1082,6 +1084,10 @@ const inventory = [
   "SVG/More/Dragon_32_tastiera.svg",
   "SVG/More/Dragon_64_targhetta.svg",
   "SVG/More/Dragon_64_tastiera.svg",
+  "SVG/More/IMSAI_8080_indicatori.svg",
+  "SVG/More/IMSAI_8080_interruttori.svg",
+  "SVG/More/IMSAI_8080_pannello.svg",
+  "SVG/More/IMSAI_8080_targhetta.svg",
   "SVG/More/Jupiter_Ace_logo.svg",
   "SVG/More/Jupiter_Ace_tastiera.svg",
   "SVG/More/Lisa_1_comandi.svg",
@@ -1122,6 +1128,10 @@ const inventory = [
   "SVG/More/Lisa_2_tastiera.svg",
   "SVG/More/Lisa_2_tastierino.svg",
   "SVG/More/Lisa_2_unita.svg",
+  "SVG/More/MITS_Altair_8800_indicatori.svg",
+  "SVG/More/MITS_Altair_8800_interruttori.svg",
+  "SVG/More/MITS_Altair_8800_pannello.svg",
+  "SVG/More/MITS_Altair_8800_targhetta.svg",
   "SVG/More/Mac_mini_G4_cursori.svg",
   "SVG/More/Mac_mini_G4_fianco.svg",
   "SVG/More/Mac_mini_G4_frontale.svg",
@@ -2938,11 +2948,13 @@ const previewIds = [
   "DK_Tronics",
   "Dragon_32",
   "Dragon_64",
+  "IMSAI_8080",
   "Jupiter_Ace",
   "Lisa_1",
   "Lisa_2",
   "Lisa_2_10",
   "Lisa_2_5",
+  "MITS_Altair_8800",
   "Mac_mini_G4",
   "Macintosh_128K",
   "Macintosh_512Ke",
@@ -7917,6 +7929,32 @@ const powerViews = {
   "SVG/More/Commodore_128_DCR_frontale.svg": {
     "path": "SVG/Accesi/Commodore_128_DCR_frontale_acceso.svg"
   },
+  "SVG/MITS_Altair_8800.svg": {
+    "path": "SVG/Accesi/MITS_Altair_8800_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/MITS_Altair_8800_acceso.webp"
+  },
+  "SVG/More/MITS_Altair_8800_indicatori.svg": {
+    "path": "SVG/Accesi/MITS_Altair_8800_indicatori_acceso.svg"
+  },
+  "SVG/More/MITS_Altair_8800_interruttori.svg": {
+    "path": "SVG/Accesi/MITS_Altair_8800_interruttori_acceso.svg"
+  },
+  "SVG/More/MITS_Altair_8800_pannello.svg": {
+    "path": "SVG/Accesi/MITS_Altair_8800_pannello_acceso.svg"
+  },
+  "SVG/IMSAI_8080.svg": {
+    "path": "SVG/Accesi/IMSAI_8080_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/IMSAI_8080_acceso.webp"
+  },
+  "SVG/More/IMSAI_8080_indicatori.svg": {
+    "path": "SVG/Accesi/IMSAI_8080_indicatori_acceso.svg"
+  },
+  "SVG/More/IMSAI_8080_interruttori.svg": {
+    "path": "SVG/Accesi/IMSAI_8080_interruttori_acceso.svg"
+  },
+  "SVG/More/IMSAI_8080_pannello.svg": {
+    "path": "SVG/Accesi/IMSAI_8080_pannello_acceso.svg"
+  },
   "SVG/Apple_III.svg": {
     "path": "SVG/Accesi/Apple_III_acceso.svg",
     "thumb": "gallery/thumbs/Accesi/Apple_III_acceso.webp"
@@ -9441,11 +9479,13 @@ const assetVersions = {
   "SVG/DK_Tronics.svg": "3a27692d804f",
   "SVG/Dragon_32.svg": "c55e289367d6",
   "SVG/Dragon_64.svg": "d58fd19d9e94",
+  "SVG/IMSAI_8080.svg": "1fe7f1c80781",
   "SVG/Jupiter_Ace.svg": "08d1211b0171",
   "SVG/Lisa_1.svg": "8dfebd693d2d",
   "SVG/Lisa_2.svg": "57c0f439bf6b",
   "SVG/Lisa_2_10.svg": "356c7ef97336",
   "SVG/Lisa_2_5.svg": "3d4d531b1d42",
+  "SVG/MITS_Altair_8800.svg": "fd3448ae4739",
   "SVG/Mac_mini_G4.svg": "15ea14644ebc",
   "SVG/Macintosh_128K.svg": "1c7da78252ff",
   "SVG/Macintosh_512Ke.svg": "8d10fb71c73d",
@@ -10359,6 +10399,10 @@ const assetVersions = {
   "SVG/More/Dragon_32_tastiera.svg": "e9b97208ca4b",
   "SVG/More/Dragon_64_targhetta.svg": "dbcbb1f9749d",
   "SVG/More/Dragon_64_tastiera.svg": "82a23f184431",
+  "SVG/More/IMSAI_8080_indicatori.svg": "8d14247500d2",
+  "SVG/More/IMSAI_8080_interruttori.svg": "4c5b81a4f22c",
+  "SVG/More/IMSAI_8080_pannello.svg": "2f6ceab30cc5",
+  "SVG/More/IMSAI_8080_targhetta.svg": "1a2ecd2da709",
   "SVG/More/Jupiter_Ace_logo.svg": "604b1f6b5ea1",
   "SVG/More/Jupiter_Ace_tastiera.svg": "7e7c44b88972",
   "SVG/More/Lisa_1_comandi.svg": "51d44aa6979a",
@@ -10399,6 +10443,10 @@ const assetVersions = {
   "SVG/More/Lisa_2_tastiera.svg": "f2ee5ef81e4b",
   "SVG/More/Lisa_2_tastierino.svg": "bf1cca1ad7ec",
   "SVG/More/Lisa_2_unita.svg": "cc383f5a7202",
+  "SVG/More/MITS_Altair_8800_indicatori.svg": "c1019b9c72cc",
+  "SVG/More/MITS_Altair_8800_interruttori.svg": "1d3ebc2e6427",
+  "SVG/More/MITS_Altair_8800_pannello.svg": "a5bf38c9cc53",
+  "SVG/More/MITS_Altair_8800_targhetta.svg": "063da85f7b44",
   "SVG/More/Mac_mini_G4_cursori.svg": "29c8bb5fa6e9",
   "SVG/More/Mac_mini_G4_fianco.svg": "f35788950d5e",
   "SVG/More/Mac_mini_G4_frontale.svg": "d890a33ed3da",
@@ -13667,6 +13715,16 @@ const assetVersions = {
   "SVG/Accesi/Commodore_128_DCR_monitor_acceso.svg": "85a969dd32d3",
   "gallery/thumbs/Accesi/Commodore_128_DCR_monitor_acceso.webp": "374366ac549f",
   "SVG/Accesi/Commodore_128_DCR_frontale_acceso.svg": "1b67873cfff2",
+  "SVG/Accesi/MITS_Altair_8800_acceso.svg": "8eacd52990ae",
+  "gallery/thumbs/Accesi/MITS_Altair_8800_acceso.webp": "6ec65e88f2c5",
+  "SVG/Accesi/MITS_Altair_8800_indicatori_acceso.svg": "571c7bd46223",
+  "SVG/Accesi/MITS_Altair_8800_interruttori_acceso.svg": "b5ce8592ea7a",
+  "SVG/Accesi/MITS_Altair_8800_pannello_acceso.svg": "1602f4e216ee",
+  "SVG/Accesi/IMSAI_8080_acceso.svg": "0dc4501541c6",
+  "gallery/thumbs/Accesi/IMSAI_8080_acceso.webp": "f36d18693a6b",
+  "SVG/Accesi/IMSAI_8080_indicatori_acceso.svg": "e47e804545b2",
+  "SVG/Accesi/IMSAI_8080_interruttori_acceso.svg": "62575d54ca48",
+  "SVG/Accesi/IMSAI_8080_pannello_acceso.svg": "85357f52a80d",
   "SVG/Accesi/Apple_III_acceso.svg": "71089972ffe2",
   "gallery/thumbs/Accesi/Apple_III_acceso.webp": "7b23fcccca78",
   "SVG/Accesi/Apple_III_monitor_acceso.svg": "a0cfb447b259",
@@ -14371,11 +14429,13 @@ const assetVersions = {
   "gallery/thumbs/DK_Tronics.webp": "3dbb8a3ddce4",
   "gallery/thumbs/Dragon_32.webp": "27587ce1e5a0",
   "gallery/thumbs/Dragon_64.webp": "b865d90e82d9",
+  "gallery/thumbs/IMSAI_8080.webp": "b1b651415aa5",
   "gallery/thumbs/Jupiter_Ace.webp": "26769c08623d",
   "gallery/thumbs/Lisa_1.webp": "249bfea50c80",
   "gallery/thumbs/Lisa_2.webp": "bccab6d09767",
   "gallery/thumbs/Lisa_2_10.webp": "bccab6d09767",
   "gallery/thumbs/Lisa_2_5.webp": "a64f6c160c2d",
+  "gallery/thumbs/MITS_Altair_8800.webp": "f81da7c38dac",
   "gallery/thumbs/Mac_mini_G4.webp": "a49e2c9aab4f",
   "gallery/thumbs/Macintosh_128K.webp": "c70802f0c45c",
   "gallery/thumbs/Macintosh_512Ke.webp": "3e693104920b",

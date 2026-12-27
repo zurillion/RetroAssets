@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 410 disegni, varianti comprese. Su 243 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 167 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 412 disegni, varianti comprese. Su 243 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 167 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 193 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 195 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -258,6 +258,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 
 | Uscita | Modelli e fonti |
 |---|---|
+| Gennaio 1975 | [MITS Altair 8800](SERIE.md) · Numero di Popular Electronics. |
+| Dicembre 1975 | [IMSAI 8080](SERIE.md) · Spedizioni dei primi kit. |
 | Luglio 1976 | [Apple I](APPLE-CLASSICI.md) · Scheda con tastiera opzionale nella postazione. |
 | Giugno 1977 | [Apple II](APPLE-CLASSICI.md) · Prime macchine complete. |
 | 1977–1978 | [Commodore PET 2001-8](PET.md) · Sanyo, Blue Label, Black Label e versione giapponese con katakana. |

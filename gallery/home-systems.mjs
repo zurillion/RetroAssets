@@ -47,6 +47,8 @@ pair('CBM1702','Commodore 1702',{
 pair('CBM1701','Commodore 1701',{vic:'Commodore_VIC-20_Computer Commodore_VIC-20_Eurostile Commodore_VIC-20_Strisce Commodore_VIC-20_VC_Color Commodore_VIC-20_VC_Strisce Commodore_VIC-20_VIC_Color'});
 pair('CBM1802','Commodore 1802',{ted:'Commodore_16 Commodore_116',plus:'Commodore_Plus_4',cbm:'Commodore_64_C Commodore_64_C_seconda_serie Commodore_64_G'});
 pair('CBM1901','Commodore 1901',{c128:'Commodore_128',vdc:'Commodore_128_D Commodore_128_DCR'});
+// Il pannello binario è l'interfaccia di base. Nessun CRT di serie.
+pair(null,null,{panel:'MITS_Altair_8800 IMSAI_8080'});
 pair('MonitorIII','Apple Monitor III',{sos:'Apple_III',sosPlus:'Apple_IIIPlus'});
 pair('AppleRGBGS','AppleColor RGB Monitor',{gs:'Apple_IIGS'});
 pair('SanyoVM','Sanyo · video monocromatico',{woz:'Apple_1',a2plus:'Apple_IIPlus'});

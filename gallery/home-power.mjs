@@ -17,6 +17,12 @@ function lamps(svg,id) {
       svg=all?svg.replaceAll(old,lit):svg.replace(old,lit);
     }
   };
+  if (home[id]==='panel') {
+    svg=svg
+      .replace('<g transform="translate(935 232) " id="leva-22"', '<g transform="translate(935 290) scale(1 -1)" id="leva-22"')
+      .replaceAll('fill="url(#latent)"','fill="url(#lit)"')
+      .replace('id="alimentazione" transform="scale(1 1)"','id="alimentazione" transform="scale(1 -1)"');
+  }
   if(/^Commodore_|^Atari_/.test(id)) light('led',id==='Commodore_64_G'?green:red);
   if(id.startsWith('Commodore_64_C')) light('#963931');
   if(id.startsWith('Commodore_128_D')) light('#8c3530');

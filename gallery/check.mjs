@@ -80,9 +80,11 @@ check(JSON.stringify(keyboardProfiles) === JSON.stringify(keyboardMeasurements(r
   'Misure tastiere da aggiornare');
 check(JSON.stringify(mouseSizes) === JSON.stringify(expectedSizes), 'Misure mouse da aggiornare');
 const computers = list.flatMap(item=>item.variants || [item]);
+const panelOnly = new Set(['MITS_Altair_8800','IMSAI_8080']);
+const hasKeyboard = id => id!=='Amiga_CD32' && !panelOnly.has(id);
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
-compare(keyboards.map(item=>item.id).sort(),computers.filter(c=>c.id!=='Amiga_CD32').map(c=>c.id).sort(),
+compare(keyboards.map(item=>item.id).sort(),computers.filter(c=>hasKeyboard(c.id)).map(c=>c.id).sort(),
   'Catalogo Tastiere');
 compare(controllers.filter(c=>c.focusPart.key==='mouse').map(c=>c.id).sort(),mice.slice().sort(),
   'Mouse nel catalogo Controller');
@@ -239,7 +241,7 @@ function checkSymmetry(path, profiles) {
 
 // Anche le varianti con una tastiera condivisa devono mostrare gli stessi tasti.
 function checkKeyboard(name, path) {
-  check(Boolean(path) === (name !== 'Amiga_CD32'), 'Presenza tastiera · ' + name);
+  check(Boolean(path) === hasKeyboard(name), 'Presenza tastiera · ' + name);
   if (!path) return;
   const body = file => read(file).toString().split('</defs>').at(-1).split('</svg>')[0].trim();
   // Apple-1 era una scheda. La tastiera ASCII esterna fa parte della postazione.
@@ -384,6 +386,18 @@ for(const id of others){
     const path='SVG/'+id+'.svg';
     checkSymmetry(path,['ponte']);
     check(read(path).toString().match(/id="tasto-\d+"/g)?.length===(id==='Apple_III'?74:75),'Tastiera Apple III · '+id);
+  }
+  if (panelOnly.has(id)) {
+    const source='SVG/'+id+'.svg';
+    const panel='SVG/More/'+id+'_pannello.svg';
+    const altair=id==='MITS_Altair_8800';
+    for (const path of [source,panel]) {
+      const match=pattern=>(read(path).toString().match(pattern)||[]).length;
+      check(match(/id="led-[0-9]+"/g)===(altair?36:44),'Numero spie · '+path);
+      check(match(/id="leva-[0-9]+"/g)===(altair?25:22),'Numero leve · '+path);
+      check(powered[path]?.path && read(powered[path].path).toString().includes('url(#lit)'), 'Spie non accese · '+path);
+    }
+    continue;
   }
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);

@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["IMSAI_8080", "IMSAI", "IMSAI 8080", "#dda492", "", "", "IMS Associates S100 8080", "Pannello binario"],
+  ["MITS_Altair_8800", "MITS", "Altair 8800", "#9ec9e9", "", "", "Altair 8080 S100 Intel 8080", "Pannello binario"],
   ["Apple_IIGS", "Apple", "Apple IIGS", "#c8d6ed", "", "", "Apple IIgs II GS 2GS ADB 65C816", "USA · Apple Desktop Bus Keyboard A9M0330"],
   ["Apple_IIIPlus", "Apple", "Apple III Plus", "#d9c6a9", "", "", "Apple /// Plus III+ 3+ SOS Business BASIC", "USA · 75 tasti"],
   ["Apple_III", "Apple", "Apple III", "#d9c6a9", "", "", "Apple /// 3 SOS Business BASIC", "USA · 74 tasti"],
@@ -585,6 +587,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'IMSAI_8080': '1975-12',
+  'MITS_Altair_8800': '1975-01',
   'Apple_IIGS': '1986-09',
   'Apple_IIIPlus': '1983-12',
   'Apple_III': '1980-11',
@@ -1013,6 +1017,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  interruttori: 'Interruttori', indicatori: 'Indicatori',
   processore: 'Processore e PIA',
   soundbox: 'NeXT Sound Box',
   guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', profile: 'ProFile', fianco: 'Fianco', diffusori: 'Apple Pro Speakers',
