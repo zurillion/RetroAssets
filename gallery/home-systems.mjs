@@ -52,7 +52,7 @@ pair(null,null,{panel:'MITS_Altair_8800 IMSAI_8080'});
 pair(null,null,{om10:'Olivetti_M10',om21:'Olivetti_M21',om15:'Olivetti_M15',om15plus:'Olivetti_M15Plus'});
 pair('Olivetti20','Olivetti M20 · 12″',{om20:'Olivetti_M20'});
 pair(null,null,{quaderno:'Olivetti_Quaderno'});
-pair('Olivetti28','Olivetti M28 · CRT bianco',{om28:'Olivetti_M28'});
+pair('Olivetti28','Olivetti DSM 2812 · 12″ bianco',{om28:'Olivetti_M28'});
 pair('Olivetti240','Olivetti M240 · CRT verde',{om240:'Olivetti_M240'});
 pair('Olivetti24','Olivetti M24 · 12″',{om24:'Olivetti_M24'});
 pair('ProdestPC1','Olivetti Prodest · verde',{opc1:'Olivetti_Prodest_PC1'});

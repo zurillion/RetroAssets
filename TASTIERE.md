@@ -50,7 +50,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [IBM PS/2 Model 70](https://zurillion.github.io/RetroAssets/#IBM_PS2_70/tastiera) | 492 | 360 | 136,7% |
 | [IBM PS/2 Model 60](https://zurillion.github.io/RetroAssets/#IBM_PS2_60/tastiera) | 492 | 165 | 298,2% |
 | [Olivetti M240](https://zurillion.github.io/RetroAssets/#Olivetti_M240/tastiera) | 468 | 360 | 130,0% |
-| [Olivetti M28](https://zurillion.github.io/RetroAssets/#Olivetti_M28/tastiera) | 449 | 388 | 115,7% |
+| [Olivetti M28](https://zurillion.github.io/RetroAssets/#Olivetti_M28/tastiera) | 465 | 390 | 119,2% |
 | [Ultra 1 Creator](https://zurillion.github.io/RetroAssets/#Sun_Ultra_1/tastiera) | 510 | 417 | 122,3% |
 | [SPARCstation 20](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_20/tastiera) | 510 | 409 | 124,7% |
 | [SPARCstation 10](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_10/tastiera) | 510 | 409 | 124,7% |

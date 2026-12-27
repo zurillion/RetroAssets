@@ -20,7 +20,11 @@ function lamps(svg,id) {
   if (/^Olivetti_(M20|M21|M24|M15|M15Plus|Prodest_PC1)$/.test(id)) {
     light('#611021'); light('#183f32',green);
   }
-  if (id==='Olivetti_M28' || id==='Olivetti_M240') light('#183f32',green);
+  if (id==='Olivetti_M28') {
+    light('#183f32','#41e9b5');
+    svg=svg.replace(/translate\(0 0\) " id="((?:pc-)?bilanciere)"/,'translate(0 26.4) scale(1 -1)" id="$1"');
+  }
+  if (id==='Olivetti_M240') light('#183f32',green);
   if (home[id]?.startsWith('mx')) { light('#611021'); light('#183f32',green); }
   if (id.startsWith('IBM_')) light('#183f32',green);
   if (id.startsWith('IBM_PS2_')) {

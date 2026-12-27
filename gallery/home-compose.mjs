@@ -34,12 +34,12 @@ const desks={
   IBM_PS2_60:[329,true,true], IBM_PS2_70:[329,false,true],
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   Philips_NMS8250:[372],
-  Olivetti_M24:[335], Olivetti_M28:[355], Olivetti_M240:[340],
+  Olivetti_M24:[335], Olivetti_M240:[340],
 };
 // Tratto di cavo visibile tra la scocca e il bordo posteriore della tastiera.
 // Per il PCjr scegliamo il collegamento a infrarossi.
 function keyboardCable(id,h,kw,cw,offset) {
-  if (id==='Olivetti_M28' || id==='Olivetti_M240') {
+  if (id==='Olivetti_M240') {
     const coils=Array.from({length:13},(_,i)=>
       '<ellipse cx="'+(9+i*3.4)+'" cy="-12" rx="4" ry="7" stroke="#78756c" stroke-width="2.8" fill="none"/>'+
       '<path d="M'+(6+i*3.4)+' -9q0 -13 6 -8" fill="none" stroke="#d8d6ca" stroke-width="1.9"/>').join('');
@@ -101,6 +101,27 @@ function desktopStation(id,view) {
 }
 
 export function homeStation(id,view) {
+  if (id==='Olivetti_M28') {
+    // Composizione centrata sulla base. Il piedistallo poggia sul coperchio
+    // visibile dietro al frontale. La spirale passa a destra della macchina.
+    const crt=device('gallery/monitors/'+view.display,'crt',null,1);
+    const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
+    const cord=device('SVG/'+id,'cavo',null,1,'spirale');
+    // La ANK 2886 in pianta porta una seconda proiezione sui soli profili
+    // e gruppi di tasti. Le serigrafie restano solidali con i copritasti.
+    const keyboard=device('SVG/More/'+id+'_tastiera','kb',null,1).at(560)
+      .replace(/ (d|transform)="[^"]+" data-projection="([^"]+)"/g,' $1="$2"');
+    const lid='<g id="coperchio"><defs><linearGradient id="lacca" x2="0" y2="1">'+
+      '<stop stop-color="#aca491"/><stop offset=".68" stop-color="#dfd8c8"/><stop offset="1" stop-color="#eae4d7"/></linearGradient></defs>'+
+      '<path id="piano" d="M-148 270L-195 402L195 402L148 270Z" fill="url(#lacca)" stroke="#908773" stroke-width=".48"/>'+
+      '<path d="M-190 388H190L195 402H-195Z" fill="#e1d8bd" stroke="#95896c" stroke-width=".4"/>'+
+      '<path d="M-190 389H190" stroke="#fffbea" stroke-width=".58"/></g>';
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1824" height="2280" viewBox="-304 -1 608 760" role="img">'+
+      '<title>Olivetti M28 con DSM 2812 e tastiera ANK 2886</title>'+lid+crt.at(0)+
+      '<g transform="translate(0 402) scale(1 .8)">'+pc.at(-2)+'</g>'+
+      '<clipPath id="passaggio"><path d="M192 420H245V580H80V529H192Z"/></clipPath>'+
+      '<g clip-path="url(#passaggio)"><g transform="translate(165 0)">'+cord.at(444)+'</g></g>'+keyboard+'</svg>\n';
+  }
   if (id==='Olivetti_M20') {
     // La base e il CRT dell’M20 condividono la proiezione e l’origine verticale.
     const tv=device('gallery/monitors/'+view.display,'crt',null,1);

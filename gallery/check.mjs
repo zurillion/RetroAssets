@@ -484,6 +484,33 @@ for(const id of others){
       const keys=read(path).toString().match(/id="(?:kb-)?tasto-\d+"/g);
       check(keys?.length===olivettiKeys[id],'Numero tasti Olivetti · '+path);
     }
+    if (id==='Olivetti_M28') {
+      checkSymmetry('gallery/monitors/Olivetti28.svg',['cornice','fascia-forata']);
+      checkSymmetry('SVG/More/Olivetti_M28_frontale.svg',['scudo']);
+      const view=expectedViews[id].path;
+      for (const path of [view,powered[view].path]) {
+        const drawing=read(path).toString();
+        check(drawing.match(/id="crt-intaglio-\d+"/g)?.length===6,'Piedistallo DSM 2812 · '+path);
+        for (const [prefix,name] of [['pc','m28'],['kb','ank']]) {
+          const bars=drawing.split('id="'+prefix+'-nove-barre">')[1]?.split('</g>')[0];
+          check(drawing.includes('id="'+prefix+'-marchio-'+name+'"') && bars?.match(/<rect /g)?.length===9,
+            'Marchio Olivetti · '+prefix+' · '+path);
+        }
+        // Tutti i centri dei tasti convergono sull'asse della ANK 2886.
+        const keys=[...drawing.matchAll(/<g transform="matrix\(([^)]+)\)"><g id="kb-tasto-(\d+)" data-width="([^"]+)">/g)];
+        check(keys.length===olivettiKeys[id],'Proiezione ANK 2886 · '+path);
+        for (const [,matrix,num,width] of keys) {
+          const [sx,b,dx,sy,x,y]=matrix.split(' ').map(Number);
+          const slope=(x+sx*Number(width)/2-465/2)/(y+0.82*193/0.18);
+          check(sx>0 && sy>0 && b===0 && Math.abs(dx/sy-slope)<0.00003,
+            'Punto di fuga ANK 2886 · tasto '+num+' · '+path);
+        }
+      }
+      for (const path of [base,'SVG/More/Olivetti_M28_frontale.svg',view]) {
+        const on=read(powered[path].path).toString();
+        check(on.includes('#41e9b5') && /scale\(1 -1\)" id="(?:pc-)?bilanciere"/.test(on),'Accensione M28 · '+path);
+      }
+    }
     if (id==='Olivetti_Quaderno') {
       const lid=read('SVG/More/'+id+'_pannello.svg').toString();
       check(lid.match(/id="audio-\d+"/g)?.length===6,'Tasti del registratore · Quaderno');

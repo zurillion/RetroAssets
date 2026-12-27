@@ -6,7 +6,7 @@ const models = [
   ["IBM_PS2_60", "IBM", "IBM PS/2 Model 60", "#777b7a", "", "", "Personal System/2 8560 286 44 VGA MCA", "USA"],
   ["Olivetti_Quaderno", "Olivetti", "Olivetti Quaderno", "#555972", "", "", "PT-XT-20 PT XT V30 Quaderno originale A5 MS-ROM DOS", "Italia · QWERTY"],
   ["Olivetti_M240", "Olivetti", "Olivetti M240", "#772047", "", "", "M 240 8086 MS-DOS Italia", "Italia · QWERTY"],
-  ["Olivetti_M28", "Olivetti", "Olivetti M28", "#434e60", "", "", "M 28 80286 AT MS-DOS", "Danimarca · QWERTY"],
+  ["Olivetti_M28", "Olivetti", "Olivetti M28", "#434e60", "", "", "M 28 80286 AT MS-DOS ANK 2886 DSM 2812", "Danimarca · QWERTY"],
   ["Sun_Ultra_1", "Sun Microsystems", "Ultra 1 Creator", "#494879", "", "", "Sun Ultra 1 Creator Solaris SunOS Ultra_1", "USA"],
   ["Sun_SPARCstation_20", "Sun Microsystems", "SPARCstation 20", "#494879", "", "", "Sun SPARCstation 20 Solaris SunOS SPARCstation_20", "USA"],
   ["Sun_SPARCstation_10", "Sun Microsystems", "SPARCstation 10", "#494879", "", "", "Sun SPARCstation 10 Solaris SunOS SPARCstation_10", "USA"],
