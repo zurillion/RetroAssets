@@ -20,6 +20,7 @@ function lamps(svg,id) {
   if (/^Olivetti_(M20|M21|M24|M15|Prodest_PC1)$/.test(id)) {
     light('#611021'); light('#183f32',green);
   }
+  if (home[id]?.startsWith('mx')) { light('#611021'); light('#183f32',green); }
   if (id.startsWith('Enterprise_')) light('#5a1016');
   if (home[id]==='panel') {
     svg=svg

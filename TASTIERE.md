@@ -42,6 +42,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M21](https://zurillion.github.io/RetroAssets/#Olivetti_M21/tastiera) | 385 | 385 | 100,0% |
 | [Olivetti M24](https://zurillion.github.io/RetroAssets/#Olivetti_M24/tastiera) | 468 | 398 | 117,6% |
 | [Apple IIGS](https://zurillion.github.io/RetroAssets/#Apple_IIGS/tastiera) | 380 | 284 | 133,8% |
@@ -196,6 +197,11 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Panasonic FS-A1GT](https://zurillion.github.io/RetroAssets/#Panasonic_FSA1GT/tastiera) | 358 | 390 | 91,8% |
+| [Panasonic FS-A1WX](https://zurillion.github.io/RetroAssets/#Panasonic_FSA1WX/tastiera) | 348 | 380 | 91,6% |
+| [Sony Hit Bit HB-F1XD](https://zurillion.github.io/RetroAssets/#Sony_HBF1XD/tastiera) | 368 | 400 | 92,0% |
+| [Yamaha CX5M](https://zurillion.github.io/RetroAssets/#Yamaha_CX5M/tastiera) | 383 | 415 | 92,3% |
+| [Sony Hit Bit HB-75P](https://zurillion.github.io/RetroAssets/#Sony_HB75P/tastiera) | 373 | 405 | 92,1% |
 | [Olivetti Prodest PC1](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC1/tastiera) | 361 | 390 | 92,6% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M10](https://zurillion.github.io/RetroAssets/#Olivetti_M10/tastiera) | 270 | 300 | 90,0% |

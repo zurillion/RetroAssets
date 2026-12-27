@@ -166,7 +166,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = entry.id.startsWith('Thomson_') || [
-      'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
+      'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
       'Commodore_PET_2001_Black', 'Commodore_PET_2001_JP', 'Commodore_PET_2001B',
       'Commodore_PET_2001N_varianti', 'Commodore_PET_2001N_8N', 'Commodore_PET_2001N_16N',
       'Commodore_PET_2001N_32N', 'Commodore_CBM_3008', 'Commodore_CBM_3016', 'Commodore_CBM_3032',
@@ -307,7 +307,7 @@ for (const [id,,,,,base] of models) {
     const details = new Map();
     for (const view of item.views.slice(1)) {
       check(view.key && !details.has(view.key), 'Dettaglio duplicato · ' + name + '/' + view.key);
-      check(view.label === partLabels[view.key], 'Etichetta errata · ' + view.path);
+      check(view.label === (view.key==='monitor' && /^Olivetti_M1[05]$/.test(name)?'Schermo LCD':partLabels[view.key]), 'Etichetta errata · ' + view.path);
       details.set(view.key, view.path);
       usedParts.add(view.path);
     }

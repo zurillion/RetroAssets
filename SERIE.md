@@ -23,3 +23,11 @@ L’interfaccia originale dei due kit è il pannello frontale. Accendi mostra un
 - [Prodest PC1](https://www.museotecnologicamente.it/olivetti-prodest-pc1-1988/) · [Esemplare a un lettore con monitor verde](https://commons.wikimedia.org/wiki/File:Olivetti_Prodest_PC1_vintage_computer,_diagnostics_and_DOS_boot,_front_view_(crop).jpg). Vano sinistro chiuso e piramide blu sulla targhetta. Per la data seguiamo il museo di Ivrea.
 
 Le macchine compatibili PC mostrano VER sotto MS-DOS. Versione e unità corrente illustrano una sessione possibile, indipendente dalla revisione del BIOS.
+
+## MSX · quattro generazioni
+
+Ai modelli si associano la modalità testuale 40 × 24 di [MSX BASIC](https://www.msx.org/wiki/MSX_BASIC) e le funzioni sul bordo inferiore. Le scene si riferiscono all’interprete, dopo l’eventuale uscita dal software integrato. Il televisore o monitor è un abbinamento possibile.
+
+- MSX · [Sony HB-75P](https://www.msx.org/wiki/Sony_HB-75P), [piano dei tasti e cartuccia](https://oldcraporg.files.wordpress.com/2022/10/dsc_6119.jpg?strip=info&w=1500). [Yamaha CX5M](https://www.msx.org/wiki/Yamaha_CX5M), [vista superiore](https://www.perfectcircuit.com/media/wysiwyg/articles/yamaha-cx5m/Yamaha_CX-5M-Music-Computer-8-4_02.jpg). La tastiera musicale opzionale è esclusa.
+- MSX2 · [Philips NMS 8250](https://www.msx.org/wiki/Philips_NMS_8250), [tastiera separata](https://www.msx.org/wiki/images/4/40/Nms8250e.jpg) con Philips CM8833. [Sony HB-F1XD](https://www.msx.org/wiki/Sony_HB-F1XD), [FDD e gruppi di controllo](https://www.grauw.nl/etc/msx/hb-f1xd/hb-f1xd-finished.jpg).
+- MSX2+ · [Panasonic FS-A1WX](https://www.msx.org/wiki/Panasonic_FS-A1WX), [foto](https://commons.wikimedia.org/wiki/File:MSX_FS-A1WX.JPG). MSX turbo R · [Panasonic FS-A1GT](https://www.msx.org/wiki/Panasonic_FS-A1GT), [foto](https://www.msx.org/wiki/images/5/5d/Panasonic_FS-A1GT_wikitop.jpg). Come per il Sony rosso, usiamo un [Sony KX-14CP1](https://www.msx.org/wiki/images/f/f1/Kx14cp1h.jpg) RGB.

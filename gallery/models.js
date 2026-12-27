@@ -1,5 +1,11 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Panasonic_FSA1GT", "Panasonic", "Panasonic FS-A1GT", "#959aa0", "", "", "MSX turbo R R800", "Giappone"],
+  ["Panasonic_FSA1WX", "Panasonic", "Panasonic FS-A1WX", "#ac8d42", "", "", "MSX2+", "Giappone"],
+  ["Sony_HBF1XD", "Sony", "Sony Hit Bit HB-F1XD", "#da2532", "", "", "MSX2 FDD", "Giappone"],
+  ["Philips_NMS8250", "Philips", "Philips NMS 8250", "#373941", "", "", "MSX2", "Internazionale"],
+  ["Yamaha_CX5M", "Yamaha", "Yamaha CX5M", "#557e7d", "", "", "MSX1 Music Computer SFG-01", "Internazionale"],
+  ["Sony_HB75P", "Sony", "Sony Hit Bit HB-75P", "#373941", "", "", "MSX1 HB75P", "Internazionale"],
   ["Olivetti_Prodest_PC1", "Olivetti", "Olivetti Prodest PC1", "#dbac49", "", "", "PC 1 PC-1 NEC V40", "Internazionale"],
   ["Olivetti_M15", "Olivetti", "Olivetti M15", "#334578", "", "", "portatile IBM compatibile LCD", "Internazionale"],
   ["Olivetti_M21", "Olivetti", "Olivetti M21", "#50535a", "", "", "trasportabile 8086 MS-DOS", "Internazionale"],
@@ -595,6 +601,12 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Panasonic_FSA1GT': '1991-12',
+  'Panasonic_FSA1WX': '1988-10',
+  'Sony_HBF1XD': '1987',
+  'Philips_NMS8250': '1986',
+  'Yamaha_CX5M': '1984',
+  'Sony_HB75P': '1984',
   'Olivetti_Prodest_PC1': '1988',
   'Olivetti_M15': '1987',
   'Olivetti_M21': '1984',
@@ -1101,7 +1113,7 @@ function catalogue(paths) {
         return true;
       })
       .sort((a,b) => order.indexOf(a) - order.indexOf(b))
-      .map(s => ({label:partLabels[s] || s.replaceAll('_',' '), path:'SVG/More/' + prefix + s + '.svg', key:s}));
+      .map(s => ({label:s==='monitor' && /^Olivetti_M1[05]$/.test(id)?'Schermo LCD':partLabels[s] || s.replaceAll('_',' '), path:'SVG/More/' + prefix + s + '.svg', key:s}));
     return {
       id, brand, name, hue, variation, aliases, keyboardLabel, number:i+1,
       release, dateLabel, year:release.slice(0,4),

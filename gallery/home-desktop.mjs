@@ -4,6 +4,12 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  mxsony:['MSX BASIC 1.0',40,24,white,'#2525d4','#2525d4',6],
+  mxyam:['MSX BASIC 1.0',40,24,white,'#2525d4','#2525d4',6],
+  mxnl:['MSX BASIC 2.1',40,24,white,'#2525d4','#2525d4',6],
+  mxjp:['MSX BASIC 2.0',40,24,white,'#2525d4','#2525d4',6],
+  mxwx:['MSX BASIC 3.0',40,24,white,'#2525d4','#2525d4',6],
+  mxgt:['MSX BASIC 4.1',40,24,white,'#2525d4','#2525d4',6],
   om10:['M10 · menu ROM',40,8,'#202822','#9ba08c','#9ba08c',6,8],
   om20:['PCOS · 64 colonne',64,16,'#e9f4ff','#111615','#111615',8,16],
   om24:['MS-DOS · 80 colonne',80,25,phosphor,'#062315','#062315',8,16],
@@ -143,6 +149,22 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'mxsony':case 'mxyam':case 'mxnl':case 'mxjp':case 'mxwx':case 'mxgt': {
+      const [version,year,disk]={
+        mxsony:['1.0',1983],mxyam:['1.0',1983],mxnl:['2.1',1986,'1.0'],
+        mxjp:['2.0',1985,'1.0'],mxwx:['3.0',1988,'1.0'],mxgt:['4.1',1990,'2.01']
+      }[key];
+      lines(0,0,'MSX BASIC version '+version,'Copyright '+year+' by Microsoft');
+      if(disk){
+        const gt=key==='mxgt';
+        if(gt)line(0,2,'28815 Bytes free');
+        lines(0,3,'Disk BASIC version '+disk,'Ok');
+        block(0,5);
+      }else{
+        lines(0,2,'28815 Bytes free','Ok');block(0,4);
+      }
+      ['color','auto','goto','list','run'].forEach((s,i)=>line(i*8,23,s));break;
+    }
     case 'om10':
       lines(0,0,'Fri 01 Jul 1983  10:30:00','BASIC     TEXT      TELCOM    ADDRSS','SCHEDL    -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','Select:');
       rect(0,8,30,8,fg);line(0,1,'BASIC',bg);break;
