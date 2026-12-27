@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["IBM_5170", "IBM", "IBM PC AT 5170", "#727674", "", "", "Personal Computer 5170 AT 286", "USA"],
+  ["IBM_5155", "IBM", "IBM Portable PC 5155", "#727674", "", "", "Personal Computer 5155", "USA"],
+  ["IBM_PCjr_4860", "IBM", "IBM PCjr 4860", "#508e86", "", "", "PC junior PCjr 4860 chicklet", "USA"],
+  ["IBM_5160", "IBM", "IBM PC XT 5160", "#727674", "", "", "Personal Computer 5160 XT", "USA"],
+  ["IBM_5150", "IBM", "IBM PC 5150", "#727674", "", "", "Personal Computer 5150", "USA"],
   ["Panasonic_FSA1GT", "Panasonic", "Panasonic FS-A1GT", "#959aa0", "", "", "MSX turbo R R800", "Giappone"],
   ["Panasonic_FSA1WX", "Panasonic", "Panasonic FS-A1WX", "#ac8d42", "", "", "MSX2+", "Giappone"],
   ["Sony_HBF1XD", "Sony", "Sony Hit Bit HB-F1XD", "#da2532", "", "", "MSX2 FDD", "Giappone"],
@@ -601,6 +606,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'IBM_5170': '1984-08',
+  'IBM_5155': '1984-02',
+  'IBM_PCjr_4860': '1983-11',
+  'IBM_5160': '1983-03',
+  'IBM_5150': '1981-08',
   'Panasonic_FSA1GT': '1991-12',
   'Panasonic_FSA1WX': '1988-10',
   'Sony_HBF1XD': '1987',

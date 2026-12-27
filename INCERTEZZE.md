@@ -21,6 +21,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 | [MSX](SERIE.md) | Tasti kana ridisegnati. Indicazioni secondarie dei selettori e dei tasti speciali abbreviate. Schermate BASIC di esempio. | Verificare font e messaggi del disco per revisione ROM e lingua. Rilevare le misure di ogni scocca, salvo i 380 mm documentati del WX. |
 
+| [IBM PC](SERIE.md) | PC DOS e BASIC ricostruiti, prompt abbreviati e matrici tipografiche ottiche. Per il PCjr si usa la tastiera a tasti isolati. | Verificare le legende Fn della prima revisione e le ROM dei caratteri MDA, CGA ed EGA. |
+
 ## Cronologia e configurazioni
 
 - [PET e CBM](PET.md) · 8032-SK e 8096-SK datati con esemplari museali. Verificare inizio vendite e successione delle fasce. Per i CBM 128-80 e 256-80 il 1983 è la produzione, distinta dalla liquidazione americana del 1986. SuperPET e MMF 9000 mostrano due modalità d’uso, senza mascherina APL. Le sigle 8N, 16N e 32N distinguono la memoria.

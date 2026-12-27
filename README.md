@@ -54,7 +54,7 @@ Per 185 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 423 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 428 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 426 disegni, varianti comprese. Su 254 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 170 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 431 disegni, varianti comprese. Su 258 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 171 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 209 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 214 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -82,7 +82,7 @@ Per i 209 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. C
 | Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo 1 e 2, TDP-100, MC-10 e Dragon, [CM-8 per il CoCo 3](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#TRS-80_CoCo3). [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-I 65 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+I 69 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -268,6 +268,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1979 | [PET 2001-N e 2001-32B, CBM 3008, 3016, 3032](PET.md) · CRT da 9″, BASIC 2 e due tipi di tastiera. |
 | Giugno 1979 | [Apple II Plus](APPLE-CLASSICI.md) · Applesoft in ROM. |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
+| 1981 | [IBM 5150 · agosto](SERIE.md) |
 | 1980–1981 | [CBM 4008, 4016, 4032, 4032B e PET 4016](PET.md) · versioni da 9″ e 12″. |
 | 1980 | [Commodore CBM 8032](https://www.commodore.ca/wp-content/uploads/2018/11/commodore_cbm8032.pdf) · 80 colonne, tastiera business. [Prova di settembre](https://worldradiohistory.com/UK/Personal-Computer-World/80s/PCW-1980-09-S-OCR.pdf#page=87). |
 | Gennaio 1980 | [Sinclair ZX80](https://www.computinghistory.org.uk/det/5445/Sinclair-ZX80-Launched/) |
@@ -294,6 +295,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
 | Settembre 1982 | [Jupiter ACE](OTTO-BIT.md) · Annuncio della vendita per corrispondenza. |
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
+| 1983 | [IBM 5160 XT e PCjr · annunci di marzo e novembre](SERIE.md) |
 | 1983 | [Olivetti M10 e M24](SERIE.md) |
 | 1983 | [CBM 128-80 e 256-80](PET.md) · produzione statunitense in piccola serie, liquidata successivamente. |
 | 1983 | [CBM-II B128-80, 610, 710 e 720](https://www.insectria.org/b128/hard.html) · anno della produzione commerciale documentata, distinto dagli annunci del 1982. [Foto, monitor e serie 500](AMSTRAD-CBM.md). |
@@ -317,6 +319,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1983 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P) · Trasportabile con CRT da 9″ e tastiera staccabile. [Fonti](RADIOSHACK.md). |
 | Dicembre 1983 | [Apple III Plus](APPLE-CLASSICI.md) · Tastiera rivista. |
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
+| 1984 | [IBM Portable e AT · febbraio e agosto](SERIE.md) |
 | 1984 | [Sony HB-75P e Yamaha CX5M](SERIE.md) |
 | 1984 | [Olivetti M21](SERIE.md) |
 | 1984 | [CBM 8296-D](https://www.esocop.org/model.php?id=150) · anno indicato da ESOCOP per la versione a doppio floppy. |

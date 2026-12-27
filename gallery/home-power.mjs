@@ -21,6 +21,7 @@ function lamps(svg,id) {
     light('#611021'); light('#183f32',green);
   }
   if (home[id]?.startsWith('mx')) { light('#611021'); light('#183f32',green); }
+  if (id.startsWith('IBM_')) light('#183f32',green);
   if (id.startsWith('Enterprise_')) light('#5a1016');
   if (home[id]==='panel') {
     svg=svg

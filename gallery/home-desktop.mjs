@@ -4,6 +4,11 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  iPC:['PC DOS 1.10 · MDA',80,25,'#58ff77','#031608','#031608',9,14],
+  iXT:['PC DOS 2.00 · CGA',80,25,'#aaaaaa',black,black,8,8],
+  iJR:['Cartridge BASIC · 40 colonne',40,25,white,black,black,8,8],
+  iPT:['PC DOS 2.10 · CGA ambra',80,25,'#ffb748','#120901','#120901',8,8],
+  iAT:['PC DOS 3.00 · EGA',80,25,'#aaaaaa',black,black,8,14],
   mxsony:['MSX BASIC 1.0',40,24,white,'#2525d4','#2525d4',6],
   mxyam:['MSX BASIC 1.0',40,24,white,'#2525d4','#2525d4',6],
   mxnl:['MSX BASIC 2.1',40,24,white,'#2525d4','#2525d4',6],
@@ -141,14 +146,23 @@ export function raster(id,internal) {
   function line(col,row,s,color=fg) {
     if(col<0 || row<0 || row>=rows || col+s.length>cols) throw Error(id+' '+s);
     const offset=teletext?3:ch===12?3:ch===10?1:style==='atari'?1:0;
-    if (ch===16 && style==='narrow') {
-      art+='<g transform="scale(1 2)">'+type.text(s,col*cw,row*8,1,color)+'</g>';
+    if ((ch===16 || ch===14) && style==='narrow') {
+      art+='<g transform="scale(1 2)">'+type.text(s,col*cw,row*ch/2,1,color)+'</g>';
     } else art+=type.text(s,col*cw,row*ch+offset,teletext?2:1,color);
   }
   const center=(row,s,color)=>line(Math.floor((cols-s.length)/2),row,s,color);
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'iPC':case 'iXT':case 'iPT':case 'iAT': {
+      const drv=is('iXT','iAT')?'C':'A',ver={iPC:'1.10',iXT:'2.00',iPT:'2.10',iAT:'3.00'}[key];
+      lines(0,0,'The IBM Personal Computer DOS','Version '+ver,'',drv+'>');
+      rect(2*cw,4*ch-2,cw,2,fg);break;
+    }
+    case 'iJR':
+      lines(0,0,'10 PRINT "IBM PCjr"','RUN','IBM PCjr','Ok');
+      block(0,4);
+      ['LIST','RUN','LOAD','SAVE','CONT'].forEach((s,i)=>{rect(i*64+8,192,55,8,fg);line(i*8,24,String(i+1));line(i*8+1,24,s,bg);});break;
     case 'mxsony':case 'mxyam':case 'mxnl':case 'mxjp':case 'mxwx':case 'mxgt': {
       const [version,year,disk]={
         mxsony:['1.0',1983],mxyam:['1.0',1983],mxnl:['2.1',1986,'1.0'],
