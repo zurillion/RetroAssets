@@ -25,7 +25,7 @@ const profiles={
   mxjp:['MSX BASIC 2.0',40,24,white,'#2525d4','#2525d4',6],
   mxwx:['MSX BASIC 3.0',40,24,white,'#2525d4','#2525d4',6],
   mxgt:['MSX BASIC 4.1',40,24,white,'#2525d4','#2525d4',6],
-  om10:['M10 · menu ROM',40,8,'#202822','#9ba08c','#9ba08c',6,8],
+  om10:['M10 · menu ROM',40,8,'#283121','#929976','#929976',6,8],
   om20:['PCOS · 64 colonne',64,16,'#e9f4ff','#111615','#111615',8,16],
   om24:['MS-DOS · 80 colonne',80,25,phosphor,'#062315','#062315',8,16],
   om21:['MS-DOS · ambra',80,25,'#ffc34f','#16110a','#16110a',8,16],
@@ -206,8 +206,16 @@ export function raster(id,internal) {
       ['color','auto','goto','list','run'].forEach((s,i)=>line(i*8,23,s));break;
     }
     case 'om10':
-      lines(0,0,'Fri 01 Jul 1983  10:30:00','BASIC     TEXT      TELCOM    ADDRSS','SCHEDL    -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','-.-       -.-       -.-       -.-','Select:');
-      rect(0,8,30,8,fg);line(0,1,'BASIC',bg);break;
+      // Versione europea con 32 KiB. Ogni colonna del menu occupa dieci celle.
+      line(0,0,'13 Jun,1983 Mon 11:46:07   (C)Microsoft');
+      rect(0,8,60,8,fg);
+      line(1,1,'BASIC',bg);
+      line(11,1,'TEXT      TELCOM    ADDRSS');
+      line(1,2,'SCHEDL    -.-       -.-       -.-');
+      for (let row=3;row<=6;row++) line(1,row,'-.-       -.-       -.-       -.-');
+      line(0,7,'Select: _');
+      line(23,7,'29638 Bytes free');
+      break;
     case 'om20':
       lines(0,1,'System Configuration:','','  Total memory size:    128K Bytes.','  Display type:         Black and white.','  Disk drives:          2 units.','','PCOS','','>');block(1,9);break;
     case 'om15':case 'om24':case 'om21':case 'opc1': {
@@ -604,13 +612,13 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:[6,7,88,86]):[-261,-193,522,386];
-  const pad=key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
+  const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:key==='om10'?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
+  const pad=key==='om10'?0.962:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 
   // Sugli Educator il bordo del segnale segue la curvatura del vetro del PET.
   const background=is('green','pet')
     ? `<path d="M12 4Q50 -2 88 4Q97 5 98 18Q102 50 98 82Q97 95 88 96Q50 102 12 96Q3 95 2 82Q-2 50 2 18Q3 5 12 4Z" fill="${border}"/>`
-    : `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${a/29}" fill="${border}"/>`;
+    : `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${key==='om10'?0:a/29}" fill="${border}"/>`;
   return `${background}
 <svg x="${x+a*(1-pad)/2}" y="${y+b*(1-pad)/2}" width="${a*pad}" height="${b*pad}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-label="${label}">
 <defs>${type.defs()}</defs><rect width="${w}" height="${h}" fill="${bg}"/>${art}</svg>`;

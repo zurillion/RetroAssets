@@ -35,7 +35,7 @@ const models = [
   ["Olivetti_M15", "Olivetti", "Olivetti M15", "#334578", "", "", "portatile IBM compatibile LCD", "Internazionale"],
   ["Olivetti_M21", "Olivetti", "Olivetti M21", "#50535a", "", "", "trasportabile 8086 MS-DOS", "Internazionale"],
   ["Olivetti_M24", "Olivetti", "Olivetti M24", "#767d82", "", "", "8086 PC AT&T 6300 MS-DOS", "Internazionale"],
-  ["Olivetti_M10", "Olivetti", "Olivetti M10", "#697255", "", "", "Kyocera portatile LCD BASIC", "Internazionale"],
+  ["Olivetti_M10", "Olivetti", "Olivetti M10", "#697255", "", "", "M 10 Kyocera portatile LCD BASIC QZERTY", "Italia · QZERTY"],
   ["Olivetti_M20", "Olivetti", "Olivetti M20", "#b28645", "", "", "L1 PCOS Z8001", "Internazionale"],
   ["Enterprise_128", "Enterprise Computers", "Enterprise 128", "#0883ac", "", "", "Elan Flan IS-BASIC EXOS Nick Dave ONETWOEIGHT", "Regno Unito"],
   ["Enterprise_64", "Enterprise Computers", "Enterprise 64", "#1e50a1", "", "", "Elan Flan IS-BASIC EXOS Nick Dave SIXTYFOUR", "Regno Unito"],

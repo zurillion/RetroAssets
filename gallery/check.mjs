@@ -413,6 +413,14 @@ for(const id of others){
     }
     continue;
   }
+  if (id==='Olivetti_M10') {
+    const keyboard=read('SVG/More/'+id+'_tastiera.svg').toString();
+    check(keyboard.includes('id="qzerty"') && keyboard.match(/id="tasto-\d+"/g)?.length===73,'Tastiera italiana M10');
+    for (const part of [id,'More/'+id+'_monitor','More/'+id+'_targhetta']) {
+      const drawing=read('SVG/'+part+'.svg').toString();
+      check(drawing.includes('id="marchio-olivetti"') && drawing.includes('id="sigla-m10"'),'Marchio M10 · '+part);
+    }
+  }
   const ibmKeys={IBM_PS2_30:101,IBM_PS2_50:101,IBM_PS2_80:101,IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
   if (/^Sun_(SPARCstation_(10|20)|Ultra_1)$/.test(id))
