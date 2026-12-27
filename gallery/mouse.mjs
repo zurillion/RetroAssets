@@ -42,6 +42,7 @@ const models = {
   cdtv: ['Commodore CDTV · CD-1253',60,105,'black']
 };
 const colors = {
+  macBeige: ['#fff6dc','#daccb2','#d2c4a9','#ac9f85','#766950','#b7a98f'],
   sand: ['#f5edd6','#ded3b5','#c6b99b','#998868','#655847','#ad9e7e'],
   platinum: ['#faf9f2','#e1dfd5','#d0cec4','#aaa89e','#696960','#c4c1b6'],
   ivory: ['#fffef7','#efede3','#dedbcf','#b8b4a8','#79756b','#bcb7aa'],
@@ -132,8 +133,8 @@ function type(id) {
     if (/G4_Mirrored|_G5$/.test(id)) return 'snow';
     if (id.startsWith('PowerBook_DuoDock')) return id.includes('II_') ? 'adb2' : 'adb';
     if (/^(Twentieth|Macintosh_Portable_|PowerBook_)/.test(id)) return;
-    if (/_(128K|512Ke|Plus_Beige)$/.test(id)) return 'beige';
-    if (id.endsWith('Plus_Platino')) return 'platinum';
+    if (/_(128K|Plus_Beige)$/.test(id)) return 'beige';
+    if (id==='Macintosh_512Ke' || id.endsWith('Plus_Platino')) return 'platinum';
     if (['Macintosh_TV','Macintosh_Performa_5400_180','Power_Macintosh_5500_275'].includes(id)) return 'tv';
     if (/^Power_|_Centris|_Performa|_Quadra_630|_LC_(III|475|5)|_Color_Classic|_Quadra_(800|605|610|650|660AV|840AV)/.test(id)) return 'adb2';
     return 'adb';
@@ -157,7 +158,7 @@ function design(id) {
   const kind=type(id);
   const name=mouseName(id);
   const [,w,h,tone]=models[kind];
-  const [light,face,mid,edge,dark,button]=colors[tone];
+  const [light,face,mid,edge,dark,button]=colors[id==='Macintosh_128K'?'macBeige':tone];
   const gradient=(key,values,axis='x2="0" y2="1"') =>
     '<linearGradient id="ms-'+key+'" '+axis+'>'+values.map(([at,c])=>'<stop offset="'+at+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
   const defs=gradient('top',[[0,light],[.05,face],[.5,mid],[.76,face],[1,edge]])+

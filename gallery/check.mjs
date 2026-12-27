@@ -143,6 +143,16 @@ for (const path of assets.filter(p=>p.endsWith('_fianco.svg'))) {
   const main = 'SVG/'+id+'.svg';
   const unitPath = 'SVG/More/'+id+'_unita.svg';
   const unit = paths.has(unitPath) && read(unitPath).toString();
+  if (id==='Macintosh_128K') {
+    const beige=unit.match(/<linearGradient id="face"[^>]*>(.*?)<\/linearGradient>/)?.[1];
+    check(beige && read(path).toString().includes(beige),'Plastica del fianco · '+id);
+    check(mouseDetail(id).includes('#daccb2'),'Plastica del mouse · '+id);
+  }
+  if (id==='Macintosh_512Ke') {
+    const side=read(path).toString();
+    check(side.includes('fill="url(#pc)"') && side.includes('fill="url(#trim)"'),'Fianco platino · '+id);
+    check(mouseDetail(id)===mouseDetail('Macintosh_Plus_Platino'),'M0100 platino · '+id);
+  }
   const station = expectedViews[id]?.path;
   for (const source of [main,powered[main]?.path,station,powered[station]?.path].filter(Boolean)) {
     for (const bare of mice.includes(id) ? [true,false] : [false]) {
@@ -222,10 +232,10 @@ for (const card of list) {
 }
 // Sagome in prospettiva. Ogni profilo parte in alto a sinistra e segue il
 // contorno fino al lato opposto. Confronta anche i punti di controllo Bézier.
-function checkSymmetry(path, profiles) {
+function checkSymmetry(path, profiles, axis) {
   const svg=read(path).toString();
   const [x,,width]=svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
-  const mid=x+width/2;
+  const mid=axis ?? x+width/2;
   for (const profile of profiles) {
     const d=svg.match(new RegExp('<path id="'+profile+'" d="([^"]+)"'))?.[1];
     const label=path+' · '+profile;
@@ -409,6 +419,19 @@ for (const id of retro) {
   checkScreen(display, p);
   check(!!powered[base]?.thumb,'Vista accesa senza monitor · '+id);
   check(powered[display]?.label===p.label && !!powered[display]?.thumb,'Schermo mancante · '+id);
+  if (id==='Atari_Mega_STE') {
+    const front='SVG/More/'+id+'_frontale.svg';
+    checkSymmetry('SVG/More/'+id+'_unita.svg',['sagoma']);
+    // Il frontale è costruito su 1552 unità locali, poi portato alla scala della pianta.
+    for (const path of [front,powered[front].path])
+      checkSymmetry(path,['piede','bordo-basso','bordo-alto','piano','traversa','vaschetta','scasso'],776);
+    for (const path of [powered[front].path,powered[base].path,powered[display].path]) {
+      const cabinet=read(path).toString().split('id="monitor"')[0];
+      check(cabinet.match(/class="spia-accesa"/g)?.length===1 &&
+        /id="(?:computer-|panel-)?alimentazione"[^>]*>(?:<path [^>]+\/>)*<g class="spia-accesa"/.test(cabinet),
+        'Alimentazione Mega STE · '+path);
+    }
+  }
   if (laptop) check(powered['SVG/More/'+id+'_schermo.svg']?.label===p.label,'Dettaglio LCD · '+id);
 }
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
