@@ -1,3 +1,4 @@
+import {z88Mode,z88Screen} from './z88-desktop.mjs';
 import {unixMode,unixScreen} from './unix-desktop.mjs';
 import {armScreen, armMode} from './acorn-desktop.mjs';
 import {fixed} from './screen-type.mjs';
@@ -138,6 +139,7 @@ import {nextMode,nextScreen} from './next-desktop.mjs';
 
 export function sceneInfo(id) {
   const key=home[id];
+  if (key==='z88') return z88Mode;
   if (unixMode(key)) return unixMode(key);
   if (id.startsWith('NeXT')) return nextMode(id,key);
   if (armMode(id,key)) return armMode(id,key);
@@ -149,6 +151,7 @@ export function sceneInfo(id) {
 
 // Il passo dei caratteri e il rapporto dei pixel sono indipendenti.
 export function raster(id,internal) {
+  if (home[id]==='z88') return z88Screen();
   if (unixMode(home[id])) return unixScreen(home[id]);
   if (id.startsWith('NeXT')) return nextScreen(id,home[id]);
   const {key,cols,rows,fg,bg,border,cw,ch,w,h,label}=sceneInfo(id);

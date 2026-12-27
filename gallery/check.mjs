@@ -452,6 +452,19 @@ for (const id of retro) {
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
 compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
 for(const id of others){
+  if (id==='Cambridge_Z88') {
+    const path='SVG/Cambridge_Z88.svg';
+    const part='SVG/More/Cambridge_Z88_';
+    for (const file of [path,powered[path].path,part+'tastiera.svg']) {
+      const keys=read(file).toString();
+      check(keys.match(/id="tasto-\d+"/g)?.length===64 && keys.includes('href="#barra"'),
+        'Tastiera britannica Z88 · '+file);
+      if (file!==part+'tastiera.svg') checkSymmetry(file,['profilo-scocca','profilo-lcd']);
+    }
+    for (const file of [path,part+'schermo.svg',part+'promemoria.svg'])
+      check(read(file).toString().match(/id="comando-\d-\d"/g)?.length===34,'Promemoria Z88 · '+file);
+    checkScreen(part+'schermo.svg',homeScene(id));
+  }
   if (id.startsWith('Osborne_')) {
     checkSymmetry('SVG/'+id+'.svg',['valigia','faccia','coperchio','piano']);
   }
@@ -618,7 +631,7 @@ for(const id of others){
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
-  const integrated=['Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const integrated=['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);
@@ -663,7 +676,7 @@ for(const id of others){
   checkScreen(source, p);
   const {label}=p;
   check(powered[source]?.label===label && !!powered[source]?.thumb,'Schermo mancante · '+id);
-  if(integrated) check(powered['SVG/More/'+id+(['Acorn_A4','Olivetti_Quaderno'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
+  if(integrated) check(powered['SVG/More/'+id+(['Acorn_A4','Olivetti_Quaderno','Cambridge_Z88'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
 }
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Computer con monitor esterno');
 for (const path of [...svg,...thumbs]) {

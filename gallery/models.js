@@ -1,5 +1,6 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Cambridge_Z88", "Cambridge Computer", "Cambridge Z88", "#545f57", "", "", "Sinclair Clive Z 88 Z-88 Cambridge Computer Ltd OZ PipeDream BBC BASIC LCD", "Regno Unito · QWERTY"],
   ["Sharp_MZ2500", "Sharp", "Sharp MZ-2500 · MZ-2521", "#766343", "", "", "Super MZ MZ2500 MZ2521 Model 30", "Giappone · JIS"],
   ["Sharp_MZ80B", "Sharp", "Sharp MZ-80B", "#385978", "", "", "MZ80B SB-1510 SB-5510 Sharp Business", "Internazionale · ASCII"],
   ["IBM_PS2_70", "IBM", "IBM PS/2 Model 70", "#777b7a", "", "", "Personal System/2 8570 386 121 80386 VGA MCA", "USA"],
@@ -634,6 +635,7 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Cambridge_Z88': '1987-06',
   'Sharp_MZ2500': '1985-10',
   'Sharp_MZ80B': '1981-04',
   'IBM_PS2_70': '1988-06',
@@ -1114,7 +1116,7 @@ const partLabels = {
   interruttori: 'Interruttori', indicatori: 'Indicatori',
   processore: 'Processore e PIA',
   soundbox: 'NeXT Sound Box',
-  guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', profile: 'ProFile', fianco: 'Fianco', diffusori: 'Apple Pro Speakers',
+  promemoria: 'Promemoria di PipeDream', guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', profile: 'ProFile', fianco: 'Fianco', diffusori: 'Apple Pro Speakers',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',

@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 209 computer con tastiera separata e 240 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 209 computer con tastiera separata e 241 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -226,10 +226,13 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 ### Tastiere integrate
 
+Per lo Z88 il passo stimato di 19 mm per 15 posizioni dà 285 mm, compresi gli spazi delle celle in gomma. La larghezza di 294 mm è quella del [manuale](https://cambridgez88.jira.com/wiki/spaces/UG/pages/35913799/Appendix%2BF%2B-%2BSpecification).
+
 Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono compresi i cursori e il tastierino, se presenti nel gruppo, inclusa la variante del TRS-80 con tastierino separato. I pulsanti di sistema esterni al gruppo restano esclusi. La misura può includere la cornice del gruppo o piccole sporgenze della scocca.
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Cambridge Z88](https://zurillion.github.io/RetroAssets/#Cambridge_Z88/tastiera) | 285 | 294 | 96,9% |
 | [Sharp MZ-80B](https://zurillion.github.io/RetroAssets/#Sharp_MZ80B/tastiera) | 388 | 450 | 86,2% |
 | [Olivetti Quaderno](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno/tastiera) | 197 | 210 | 93,8% |
 | [Sharp MZ-800 · MZ-821](https://zurillion.github.io/RetroAssets/#Sharp_MZ821/tastiera) | 380 | 440 | 86,4% |
