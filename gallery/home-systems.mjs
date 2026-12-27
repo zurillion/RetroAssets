@@ -64,6 +64,8 @@ pair('IBM4863','IBM 4863 PCjr Color Display',{iJR:'IBM_PCjr_4860'});
 pair(null,null,{iPT:'IBM_5155'});
 pair('IBM8513','IBM 8513',{psmc:'IBM_PS2_30',psvga:'IBM_PS2_50 IBM_PS2_60',ps70:'IBM_PS2_70'});
 pair('IBM8514','IBM 8514',{ps386:'IBM_PS2_80'});
+pair(null,null,{mz80b:'Sharp_MZ80B'});
+pair('Sharp1D22','Sharp MZ-1D22',{mz2500:'Sharp_MZ2500'});
 pair(null,null,{mz80:'Sharp_MZ80K'});
 pair('SharpX1','Sharp X1 · TV a colori',{sx1:'Sharp_X1'});
 pair('Sharp68','Sharp · multisync X68000',{sx68:'Sharp_X68000'});

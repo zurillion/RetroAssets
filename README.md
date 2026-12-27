@@ -54,7 +54,7 @@ Per 203 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 454 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 456 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 457 disegni, varianti comprese. Su 281 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 174 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 459 disegni, varianti comprese. Su 282 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 175 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 240 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 242 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -82,7 +82,7 @@ Per i 240 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. C
 | Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo 1 e 2, TDP-100, MC-10 e Dragon, [CM-8 per il CoCo 3](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#TRS-80_CoCo3). [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-Gli 82 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+Gli 83 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -269,6 +269,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1979 | [PET 2001-N e 2001-32B, CBM 3008, 3016, 3032](PET.md) · CRT da 9″, BASIC 2 e due tipi di tastiera. |
 | Giugno 1979 | [Apple II Plus](APPLE-CLASSICI.md) · Applesoft in ROM. |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
+| 1981 | [Sharp MZ-80B · aprile in Giappone](SERIE.md#sharp--mz-x1-e-x68000) |
 | 1981 | [IBM 5150 · agosto](SERIE.md) |
 | 1980–1981 | [CBM 4008, 4016, 4032, 4032B e PET 4016](PET.md) · versioni da 9″ e 12″. |
 | 1980 | [Commodore CBM 8032](https://www.commodore.ca/wp-content/uploads/2018/11/commodore_cbm8032.pdf) · 80 colonne, tastiera business. [Prova di settembre](https://worldradiohistory.com/UK/Personal-Computer-World/80s/PCW-1980-09-S-OCR.pdf#page=87). |
@@ -349,6 +350,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | Novembre 1984 | [Osborne 4 Vixen](OSBORNE.md) · Data del Centre for Computing History. |
+| 1985 | [Sharp MZ-2500 · MZ-2521, ottobre](SERIE.md#sharp--mz-x1-e-x68000) |
 | 1985 | [Enterprise 64 e 128](SERIE.md) |
 | 1985 | [TRS-80 Model 4D](https://zurillion.github.io/RetroAssets/#TRS-80_4D) · Ultima serie, fine 1985 senza mese certo. [Fonti](RADIOSHACK.md). |
 | 1985 | [Timex Computer 2068](https://www.zxpress.ru/en/ezines/subliminal-extacy/03/history-of-timex-in-portugal-development-of-tc2068-and-tc2048-computers-tos-operating-system-with) · Anno indicativo della famiglia portoghese per entrambe le [finiture argento e nera](https://loadzx.com/timexcomputerworld/tc2068/). |

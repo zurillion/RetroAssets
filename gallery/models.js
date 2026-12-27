@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Sharp_MZ2500", "Sharp", "Sharp MZ-2500 · MZ-2521", "#766343", "", "", "Super MZ MZ2500 MZ2521 Model 30", "Giappone · JIS"],
+  ["Sharp_MZ80B", "Sharp", "Sharp MZ-80B", "#385978", "", "", "MZ80B SB-1510 SB-5510 Sharp Business", "Internazionale · ASCII"],
   ["IBM_PS2_70", "IBM", "IBM PS/2 Model 70", "#777b7a", "", "", "Personal System/2 8570 386 121 80386 VGA MCA", "USA"],
   ["IBM_PS2_60", "IBM", "IBM PS/2 Model 60", "#777b7a", "", "", "Personal System/2 8560 286 44 VGA MCA", "USA"],
   ["Olivetti_Quaderno", "Olivetti", "Olivetti Quaderno", "#555972", "", "", "PT-XT-20 PT XT V30 Quaderno originale A5 MS-ROM DOS", "Italia · QWERTY"],
@@ -632,6 +634,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Sharp_MZ2500': '1985-10',
+  'Sharp_MZ80B': '1981-04',
   'IBM_PS2_70': '1988-06',
   'IBM_PS2_60': '1987-04',
   'Olivetti_Quaderno': '1992',

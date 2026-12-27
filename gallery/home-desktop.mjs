@@ -5,6 +5,8 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  mz80b:['Sharp SB-1510 · BASIC SB-5510',40,25,'#79f8bd','#0d1915','#0d1915'],
+  mz2500:['Super MZ · IPL',80,25,white,'#050519','#050519',8,16],
   mz80:['Sharp SP-1002',40,25,'#b7f4ff','#090f15','#090f15'],
   mz721:['Sharp 1Z-013A',40,25,white,'#0000bb','#0000bb'],
   mz821:['Sharp 9Z-504M',40,25,white,'#0000cc','#0000cc'],
@@ -152,7 +154,7 @@ export function raster(id,internal) {
   const {key,cols,rows,fg,bg,border,cw,ch,w,h,label}=sceneInfo(id);
   if (armMode(id,key)) return armScreen(id,key);
   const is=(...keys)=>keys.includes(key);
-  const style=is('woz','integer','a2plus')?'appleEarly':is('b710','b720')?'cbmHigh':(key.startsWith('pet') && key!=='pet' || is('b128','b610'))?'petBusiness':is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
+  const style=key==='mz80b'?'mz80b':is('woz','integer','a2plus')?'appleEarly':is('b710','b720')?'cbmHigh':(key.startsWith('pet') && key!=='pet' || is('b128','b610'))?'petBusiness':is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('ace','uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
     id.startsWith('Thomson_')?'thomson':is('pc128','pcw8256','pcw9512')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
@@ -174,6 +176,29 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'mz80b':
+      line(0,0,'** MONITOR SB-1510 **');
+      rect(0,2*ch+3,33*cw,2,fg);
+      line(2,4,'BASIC interpreter  SB-5510');
+      line(2,6,'Copyright 1981 by SHARP Corp.');
+      rect(0,8*ch+3,33*cw,2,fg);
+      lines(0,10,' 11820 Bytes','Ready');block(0,12);break;
+    case 'mz2500': {
+      // Marchio Super MZ ricostruito dal fotogramma di avvio in modalità 2500.
+      const word='M31 11Q14 1 7 11Q1 23 15 30Q28 37 19 39L7 33L3 44Q14 54 28 48Q40 41 32 29L18 19Q15 14 28 21Z '+
+        'M35 19H47V36Q50 42 54 36V19H66V49H55V46Q39 55 35 42Z '+
+        'M69 19H81V21Q94 11 102 26Q107 44 95 49Q88 52 81 47V59H69ZM81 34Q82 44 88 39Q92 34 88 29Q82 25 81 34Z '+
+        'M137 35H117Q117 44 125 38L136 37Q134 50 120 50Q105 50 105 34Q106 16 121 16Q138 16 137 35ZM117 29H125Q122 20 117 29Z '+
+        'M140 18H152V21Q155 16 164 16V28Q153 27 153 34V49H140Z';
+      art+='<g transform="translate(192 174) scale(1 .82)"><defs><linearGradient id="super-mz" x2="0" y2="1">'+
+        '<stop offset="0" stop-color="#ff74e7"/><stop offset=".29" stop-color="#ffc0ff"/>'+
+        '<stop offset=".3" stop-color="#fff"/><stop offset="1" stop-color="#a8f4ff"/></linearGradient></defs>'+
+        '<path d="'+word+'" fill="none" stroke="url(#super-mz)" stroke-linejoin="round" stroke-width="8"/>'+
+        '<path d="'+word+'" fill="url(#super-mz)" fill-rule="evenodd" stroke="#151762" stroke-width="3"/>'+
+        '<path fill="url(#super-mz)" d="M170 10H183V50H170ZM186 10H196L199 13V50H186ZM202 10H212L215 13V50H202Z'+
+        'M220 10H236L229 20H220ZM240 10H250V17L228 50H217V44ZM239 40H250V50H232Z"/></g>';
+      break;
+    }
     case 'mz80':case 'mz721':case 'mz821': {
       const rom=key==='mz80'?'SP-1002':key==='mz721'?'1Z-013A':'9Z-504M';
       line(0,0,'**  MONITOR '+rom+'  **');line(0,1,'*');block(1,1);break;
@@ -636,8 +661,8 @@ export function raster(id,internal) {
     default:throw Error(id);
   }
   const lcdOlivetti=is('om10','om15','om15plus','quaderno');
-  const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:lcdOlivetti?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
-  const pad=is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdOlivetti?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
+  const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdOlivetti?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
+  const pad=key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdOlivetti?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 
   // Sugli Educator il bordo del segnale segue la curvatura del vetro del PET.
   const background=is('green','pet')

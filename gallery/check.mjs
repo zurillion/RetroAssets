@@ -502,8 +502,35 @@ for(const id of others){
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
   if (/^Sun_(SPARCstation_(10|20)|Ultra_1)$/.test(id))
     check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===118,'Tastiera Type 5 · '+id);
-  const sharpKeys={Sharp_MZ80K:78,Sharp_MZ721:69,Sharp_MZ821:69,Sharp_X68000:113,Sharp_X1:96,Sharp_CompactXVI:96};
+  const sharpKeys={Sharp_MZ80K:78,Sharp_MZ80B:92,Sharp_MZ2500:98,Sharp_MZ721:69,Sharp_MZ821:69,Sharp_X68000:113,Sharp_X1:96,Sharp_CompactXVI:96};
   if (sharpKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===sharpKeys[id],'Numero tasti Sharp · '+id);
+  if (id==='Sharp_MZ80B' || id==='Sharp_MZ2500') {
+    const builtIn=id==='Sharp_MZ80B';
+    // Asse e orizzonte nel piano locale della tastiera. Il secondo asse
+    // della matrice di ciascun tasto deve puntare verso la stessa fuga.
+    const axis=builtIn ? 225 : 205;
+    const horizon=builtIn ? -217*.645/.12 : -196*.61*.965/.09;
+    const sources=['SVG/'+id+'.svg'];
+    if (!builtIn) {
+      check(expectedViews[id].display==='Sharp1D22','CRT dedicato all’MZ-2500');
+      sources.push(expectedViews[id].path);
+      const screen=read(powered[expectedViews[id].path].path).toString();
+      check(/id="crt-lamp"[^>]+fill="#62ff5a"/.test(screen),'Spia del monitor MZ-1D22');
+      check((screen.match(/fill="#62ff5a"/g)||[]).length===2,'Spie di alimentazione MZ-2500 e CRT');
+    }
+    for (const file of sources.flatMap(source=>[source,powered[source].path])) {
+      if (builtIn) checkSymmetry(file,['profilo-scocca','profilo-labbro','profilo-zoccolo','tetto']);
+      const drawing=read(file).toString();
+      const keys=[...drawing.matchAll(/<g transform="matrix\(([^)]+)\)"><g id="(?:kb-)?tasto-(\d+)" data-width="([^"]+)">/g)];
+      check(keys.length===sharpKeys[id],'Numero di tasti in prospettiva · '+file);
+      for (const [,matrix,key,width] of keys) {
+        const [sx,b,dx,sy,x,y]=matrix.split(' ').map(Number);
+        const slope=(x+sx*Number(width)/2-axis)/(y-horizon);
+        check(sx>0 && sy>0 && b===0 && Math.abs(dx/sy-slope)<.00003,
+          'Fuga della tastiera · tasto '+key+' · '+file);
+      }
+    }
+  }
   if (/^Sharp_MZ(80K|721|821)$/.test(id)) {
     const profiles=['profilo-scocca','profilo-labbro','profilo-zoccolo'];
     if (id!=='Sharp_MZ80K') profiles.push('profilo-superiore','profilo-fascia','profilo-prese');
@@ -518,7 +545,7 @@ for(const id of others){
       }
     }
   }
-  if (['Sharp_X1','Sharp_X68000','Sharp_CompactXVI'].includes(id)) {
+  if (['Sharp_MZ2500','Sharp_X1','Sharp_X68000','Sharp_CompactXVI'].includes(id)) {
     const view=read(expectedViews[id].path).toString();
     check(view.match(/id="kb-tasto-\d+"/g)?.length===sharpKeys[id],'Tastiera Sharp con monitor · '+id);
     if (id==='Sharp_CompactXVI') check(expectedViews[id].display==='Sharp608','CRT del Compact XVI');
@@ -526,7 +553,7 @@ for(const id of others){
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
-  const integrated=['Sharp_MZ80K'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const integrated=['Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);

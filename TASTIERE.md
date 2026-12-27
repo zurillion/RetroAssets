@@ -46,6 +46,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Sharp MZ-2500 · MZ-2521](https://zurillion.github.io/RetroAssets/#Sharp_MZ2500/tastiera) | 410 | 350 | 117,1% |
 | [IBM PS/2 Model 70](https://zurillion.github.io/RetroAssets/#IBM_PS2_70/tastiera) | 492 | 360 | 136,7% |
 | [IBM PS/2 Model 60](https://zurillion.github.io/RetroAssets/#IBM_PS2_60/tastiera) | 492 | 165 | 298,2% |
 | [Olivetti M240](https://zurillion.github.io/RetroAssets/#Olivetti_M240/tastiera) | 468 | 360 | 130,0% |
@@ -229,6 +230,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Sharp MZ-80B](https://zurillion.github.io/RetroAssets/#Sharp_MZ80B/tastiera) | 388 | 450 | 86,2% |
 | [Olivetti Quaderno](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno/tastiera) | 197 | 210 | 93,8% |
 | [Sharp MZ-800 · MZ-821](https://zurillion.github.io/RetroAssets/#Sharp_MZ821/tastiera) | 380 | 440 | 86,4% |
 | [Sharp MZ-700 · MZ-721](https://zurillion.github.io/RetroAssets/#Sharp_MZ721/tastiera) | 380 | 440 | 86,4% |

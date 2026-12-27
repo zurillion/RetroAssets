@@ -29,7 +29,7 @@ const desks={
   Sun_SPARCstation_10:[487,false,true], Sun_SPARCstation_20:[487,false,true], Sun_Ultra_1:[487,false,true],
   SGI_Personal_IRIS_4D35:[480,true,true], SGI_Indigo:[480,true,true],
   SGI_Indy:[414,false,true], SGI_Indigo2:[485,false,true], SGI_Indigo2Impact:[485,false,true],
-  Sharp_X1:[390], Sharp_X68000:[358,true,true], Sharp_CompactXVI:[358,true,true],
+  Sharp_MZ2500:[350], Sharp_X1:[390], Sharp_X68000:[358,true,true], Sharp_CompactXVI:[358,true,true],
   IBM_PS2_30:[329,false,true], IBM_PS2_50:[329,false,true], IBM_PS2_80:[425,true,true],
   IBM_PS2_60:[329,true,true], IBM_PS2_70:[329,false,true],
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
@@ -52,6 +52,12 @@ function keyboardCable(id,h,kw,cw,offset) {
       '<ellipse cx="'+(i*1.1)+'" cy="'+(i*2.7)+'" rx="8.2" ry="3.6" fill="none" stroke="#181716" stroke-width="2.9"/>'+
       '<path d="M'+(i*1.1-7)+' '+(i*2.7-1.6)+'q3 -2 9 -1.5" fill="none" stroke="#8f8e89" stroke-width=".66"/>').join('');
     return '<g id="spirale-'+id.slice(4)+'" transform="translate(-173 '+(h-5)+')">'+turns+'</g>';
+  }
+  if (id==='Sharp_MZ2500') {
+    // Connettore accanto alla presa mouse, sul frontale del Model 30.
+    const d='M119 '+(h-4)+'c0 11 51 3 51 23';
+    return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="#80786e" stroke-width="4"/>'+
+      '<path d="'+d+'" stroke="#dcd5c7" stroke-width="2.52"/></g>';
   }
   if (id.startsWith('Sharp_')) {
     const light=id==='Sharp_X68000';
