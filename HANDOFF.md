@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **Prospettiva delle console** · Quando sono visibili più facce, usa una camera centrale rialzata comune a piani, frontali, connettori e periferiche. I bordi contigui devono coincidere. Controlla la continuità del cavo dal connettore al controller. Le tavole di dettaglio possono restare ortogonali. Verifica sia la vista singola sia la composizione col TV e i due stati di Accendi. Nei master con `data-projection="pinhole"`, l’angolo è in gradi sopra il piano di appoggio e la focale è in millesimi della larghezza della scocca.
+
 - **[Console](CONSOLE.md)** · La sezione ?catalogo=console usa le famiglie in consoleFamilies e le periferiche di tutti i cataloghi. Conserva i link brevi. gallery/console-systems.mjs registra le larghezze indicative della composizione, i TV e la scena. gallery/console-screen.mjs disegna i segnali e gallery/console-titles.mjs contiene le scritte degli avvii. I gruppi SVG con data-power separano le due posizioni dei comandi. Rigenera con node gallery/render-home.mjs, poi node gallery/update.mjs. Verifica anche la vista in Controller e i dettagli di ciascuna variante.
 
 - [Serie e fonti](SERIE.md). Altair e IMSAI si usano dal pannello. Sono esclusi da Tastiere e Mostra monitor, Accendi agisce sulle spie e sulla leva di alimentazione.

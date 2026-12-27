@@ -34,3 +34,13 @@ Le fotografie servono a stimare rapporti e profili. I disegni sono autonomi, con
 | [Nintendo 64](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_64) | Scocca antracite con quattro porte. Controller grigio a tre impugnature con leva analogica e quattro tasti C. | Regata originale con vele poligonali, 320 × 240. | [Fonte](https://www.nintendo.co.jp/corporate/en/history/index.html) · [Foto](https://www.estarland.com/product-description/Nintendo64/Nintendo-64-Black-Controller-Trade-In/44555) |
 | [Sega Dreamcast](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Dreamcast) | Versione giapponese con spirale arancio, quattro porte e Visual Memory opzionale nel controller. Cavo in uscita dal bordo inferiore. | Schermata giapponese di avvio con spirale arancio. | [Fonte](https://www.sega.jp/history/hard/dreamcast/index.html) |
 | [Sony PlayStation 2](https://zurillion.github.io/RetroAssets/?catalogo=console#Sony_PlayStation2) | Modello originale orizzontale statunitense con DualShock 2. Uscì in Giappone nel marzo 2000, negli USA in ottobre. | Menu di sistema in inglese con Browser selezionato. | [Fonte](https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/) |
+
+## Confronti per la prospettiva
+
+Nelle viste d’insieme le superfici proiettate condividono la stessa camera, centrata sulla macchina. Le inquadrature privilegiano la leggibilità dei comandi. L’angolo cambia secondo il modello. Le quote sono stime fotografiche. I dettagli isolati possono mostrare il pannello o il controller in vista ortogonale.
+
+- [Magnavox Odyssey](https://www.computinghistory.org.uk/det/68502/Magnavox-Odyssey-%28Boxed%29/) · Basamento a tre fasce, corpo centrale rialzato, scheda inserita verticalmente sul davanti, comandi con manopole laterali.
+- [Atari VCS](<https://www.pixxelife.com/en/atari-2600/atari-vcs-cx-2600-heavy-sixer-console-last-run.html>) · Profilo del pannello interruttori inclinato rispetto alla griglia. Rivisti anche i frontali di Woody e Vader e il profilo basso della Junior.
+- [Videopac G7000](<https://www.snellingsmuseum.co.uk/artefact/computing/philips-videopac-computer-g7000-35>) · Cambio di pendenza tra il pannello della cartuccia e la membrana della tastiera.
+- [Intellivision](<https://atari.com/pages/intellivision>) e [ColecoVision](<https://retrofam.com/ja/products/official-colecovision-console-retro-fam>) · Comandi riposti negli alloggiamenti e frontali con profondità distinta dal coperchio.
+- [Aquarius](<https://history.blueskyrangers.com/hardware/aquarius.html>) · Mini-Expander sul lato destro, arretrato rispetto al bordo della tastiera.
