@@ -24,7 +24,7 @@ pair('CBM1901','Commodore 1901',{c128:'Commodore_128',vdc:'Commodore_128_D Commo
 pair('AppleII','Apple Monitor II',{apple:'Apple_IIe'});
 pair('AppleIIc','Apple Monitor IIc',{compact:'Apple_IIc'});
 pair('AppleColorIIc','AppleColor Composite Monitor IIc',{color:'Apple_IIc_Plus'});
-pair(null,null,{pet40:'Commodore_PET_4032',pet80:'Commodore_CBM_8032 Commodore_CBM_8096'});
+pair(null,null,{pet40:'Commodore_PET_4032',pet80:'Commodore_CBM_8032 Commodore_CBM_8096 Commodore_CBM_8032SK Commodore_CBM_8296 Commodore_CBM_8296D'});
 pair(null,null,{pcw8256:'Amstrad_PCW_8256',pcw9512:'Amstrad_PCW_9512'});
 pair('CM14','Amstrad CM14',{cpcplus:'Amstrad_CPC_464Plus Amstrad_CPC_6128Plus'});
 pair('CTM644','Amstrad CTM 644',{cpc664:'Amstrad_CPC_664',cpc6128:'Amstrad_CPC_6128'});

@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_CBM_8296D", "Commodore", "CBM 8296-D", "#d8cbb5", "", "", "PET 8296-D 8296D 80 colonne BASIC 4.0", "Business · QWERTY"],
+  ["Commodore_CBM_8296", "Commodore", "CBM 8296", "#e5e1d3", "", "", "PET 8296 8296 80 colonne BASIC 4.0", "Business · QWERTY"],
+  ["Commodore_CBM_8032SK", "Commodore", "CBM 8032-SK", "#e5e1d3", "", "", "PET 8032-SK 8032SK 80 colonne BASIC 4.0", "Business · QWERTY"],
   ["Commodore_CBM_8096", "Commodore", "CBM 8096", "#e5e1d3", "", "", "PET 8096 CBM 8096 BASIC 4.0 80 colonne", "USA · Business"],
   ["Commodore_CBM_8032", "Commodore", "CBM 8032", "#e5e1d3", "", "", "PET 8032 CBM 8032 BASIC 4.0 80 colonne", "USA · Business"],
   ["Commodore_PET_4032", "Commodore", "PET 4032", "#e5e1d3", "", "", "PET 4032 CBM 4032 BASIC 4.0 Fat 40 4032-N 40 colonne", "USA · Graphics"],
@@ -519,6 +522,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_CBM_8296D': '1984',
+  'Commodore_CBM_8296': '1983',
+  'Commodore_CBM_8032SK': '1981',
   'Commodore_CBM_8096': '1981',
   'Commodore_CBM_8032': '1980',
   'Commodore_PET_4032': '1981',

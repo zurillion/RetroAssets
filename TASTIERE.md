@@ -42,6 +42,9 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Commodore CBM 8296-D](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8296D/tastiera) | 458 | 456 | 100,4% |
+| [Commodore CBM 8296](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8296/tastiera) | 458 | 456 | 100,4% |
+| [Commodore CBM 8032-SK](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8032SK/tastiera) | 458 | 456 | 100,4% |
 | [Amstrad PCW 9512](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9512/tastiera) | 456 | 340 | 134,1% |
 | [Amstrad PCW 8256](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_8256/tastiera) | 405 | 383 | 105,7% |
 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P/tastiera) | 820 | 820 | 100,0% |

@@ -154,7 +154,7 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = /^Commodore_(PET_4032|CBM_80(32|96))$/.test(entry.id) || entry.id==='Amstrad_PCW_9512' || /^Amstrad_CPC_(464|6128)Plus$/.test(entry.id) || entry.id.startsWith('Thomson_') || [
+    const yearOnly = /^Commodore_(PET_4032|CBM_(8032(SK)?|8096|8296D?))$/.test(entry.id) || entry.id==='Amstrad_PCW_9512' || /^Amstrad_CPC_(464|6128)Plus$/.test(entry.id) || entry.id.startsWith('Thomson_') || [
       'TRS-80_TDP100', 'TRS-80_White', 'TRS-80_MC10', 'NeXTcubeTurbo', 'TRS-80_Expanded', 'TRS-80_4D',
       'Acorn_Archimedes_A440',
       'BBC_Export_US',
@@ -353,7 +353,7 @@ for (const id of retro) {
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
 compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
 for(const id of others){
-  const integrated=/^Commodore_(PET_4032|CBM_80(32|96))$/.test(id)||id.startsWith('Amstrad_PCW_')||id==='Acorn_A4'||/^TRS-80_(M[34]_|4[PD]$)/.test(id)||/^Commodore_(Educator_64|SX-64)/.test(id);
+  const integrated=/^Commodore_(PET_4032|CBM_(8032(SK)?|8096|8296D?))$/.test(id)||id.startsWith('Amstrad_PCW_')||id==='Acorn_A4'||/^TRS-80_(M[34]_|4[PD]$)/.test(id)||/^Commodore_(Educator_64|SX-64)/.test(id);
   if(!integrated) modular.push(id);
   const source=integrated?'SVG/'+id+'.svg':expectedViews[id]?.path;
   if (/^TRS-80_(M[34]_|4D$)/.test(id)) {
@@ -363,6 +363,10 @@ for(const id of others){
   if (/^Commodore_(PET_4032|CBM_80(32|96))$/.test(id)) {
     for (const path of [source,powered[source]?.path].filter(Boolean))
       checkSymmetry(path,['scocca','cornice','fascia','piano-tasti','bordo-frontale','zoccolo']);
+  }
+  if (/^Commodore_CBM_(8032SK|8296D?)$/.test(id)) {
+    for (const path of [source,powered[source]?.path].filter(Boolean))
+      checkSymmetry(path,['scocca','cornice']);
   }
   if (id.startsWith('Commodore_Educator_64')) {
     for (const path of [source,powered[source]?.path].filter(Boolean))
