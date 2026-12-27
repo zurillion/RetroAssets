@@ -253,6 +253,25 @@ function checkSymmetry(path, profiles) {
   }
 }
 
+// Nell’MZ-80K il piano dei tasti prosegue lo chassis. La fuga è centrata
+// rispetto alla macchina, anche se la tastiera è spostata a sinistra.
+function checkMZ80K(drawing, path) {
+  const bed=drawing.match(/id="profilo-scocca" d="M([\d.]+) ([\d.]+)L([\d.]+) ([\d.]+)L([\d.]+)/);
+  if (!bed) return check(false,'Piano MZ-80K mancante · '+path);
+  const [,back,top,left,bottom,right]=bed.map(Number);
+  const axis=(left+right)/2;
+  const horizon=top-(axis-back)*(bottom-top)/(back-left);
+  const keys=[...drawing.matchAll(/<g transform="matrix\(([^)]+)\)"><g [^>]+id="tasto-(\d+)">/g)];
+  check(keys.length===78,'Proiezione dei 78 tasti MZ-80K · '+path);
+  for (const [,matrix,key] of keys) {
+    const [sx,b,dx,sy,x,y]=matrix.split(' ').map(Number);
+    const halfWidth=key==='68' || key==='72' ? 19 : 9.5; // SPACE e CR sono doppi
+    const slope=(x+sx*halfWidth-axis)/(y-horizon);
+    check(sx>0 && sy>0 && b===0 && Math.abs(dx/sy-slope)<0.00003,
+      'Fuga della tastiera MZ-80K · tasto '+key+' · '+path);
+  }
+}
+
 // Anche le varianti con una tastiera condivisa devono mostrare gli stessi tasti.
 function checkKeyboard(name, path) {
   check(Boolean(path) === hasKeyboard(name), 'Presenza tastiera · ' + name);
@@ -469,6 +488,7 @@ for(const id of others){
     for (const file of [base,powered[base]?.path].filter(Boolean)) {
       checkSymmetry(file,profiles);
       const drawing=read(file).toString();
+      if (id==='Sharp_MZ80K') checkMZ80K(drawing,file);
       if (id==='Sharp_MZ821') {
         for (const name of ['griglia-46x16','feritoie-66','feritoie-18','copritasto-neutro'])
           check(drawing.includes('id="'+name+'"'),'MZ-821 · '+name+' · '+file);
