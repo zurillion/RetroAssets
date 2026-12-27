@@ -440,8 +440,8 @@ const groups = {
     cover: 'Beige',
     comparison: 'logo',
     variants: [
-      ['Beige', 'Beige', '#d2c4ac', 'M0110A con tastierino', 'Tastiera USA'],
-      ['Platino', 'Platino', '#c4d5e6', 'M0110A con tastierino', 'Tastiera USA']
+      ['Beige', 'Beige', '#d2c4ac', 'Prima serie · M0110A', 'Tastiera USA'],
+      ['Platino', 'Platino', '#c4d5e6', 'Seconda serie · M0110A', 'Tastiera USA']
     ]
   },
   Timex_Computer_2068: {

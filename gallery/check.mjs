@@ -137,22 +137,37 @@ for (const id of mice) {
     }
   }
 }
+// Il campione delle plastiche è il 512Ke platino, anche per Lisa e XL.
+// Confrontiamo i gradienti applicati alle superfici, non i colori dei marchi.
+function plastic(svg, key) {
+  const pattern = new RegExp('<linearGradient id="'+key+'"[^>]*>(.*?)</linearGradient>');
+  return svg.includes('fill="url(#'+key+')"') && svg.match(pattern)?.[1];
+}
+const sampleMac = read('SVG/Macintosh_512Ke.svg').toString();
+const sampleSide = read('SVG/More/Macintosh_512Ke_fianco.svg').toString();
+for (const id of ['Macintosh_128K','Macintosh_512Ke','Macintosh_Plus_Beige','Macintosh_Plus_Platino',
+                  'Lisa_1','Lisa_2','Lisa_2_5','Lisa_2_10','Macintosh_XL']) {
+  const lisa = id.startsWith('Lisa_') || id==='Macintosh_XL';
+  const full = read('SVG/'+id+'.svg').toString();
+  const part = key => read('SVG/More/'+id+'_'+key+'.svg').toString();
+  for (const [component, drawing, key, sample, ref] of [
+    ['frontale',part('unita'),lisa?'ivory':'face',sampleMac,'face'],
+    ['tastiera',part('tastiera'),lisa?'kcap':'cap',sampleMac,'cap'],
+    ['fianco',part('fianco'),'pc',sampleSide,'pc'],
+    ['bordo del fianco',part('fianco'),'trim',sampleSide,'trim'],
+    ['mouse',part('mouse'),'ms-cap',sampleMac,'ms-cap']
+  ]) {
+    const stops = plastic(drawing,key);
+    check(stops && stops===plastic(sample,ref),'Tinta '+component+' · '+id);
+    if (sample===sampleMac) check(stops && stops===plastic(full,key),'Tinta nella vista completa · '+id+' · '+component);
+  }
+}
 for (const path of assets.filter(p=>p.endsWith('_fianco.svg'))) {
   const id = path.slice(9,-11);
   const data = JSON.parse(read('gallery/bare/'+id+'.js').toString().slice('registerDrawings('.length,-3));
   const main = 'SVG/'+id+'.svg';
   const unitPath = 'SVG/More/'+id+'_unita.svg';
   const unit = paths.has(unitPath) && read(unitPath).toString();
-  if (id==='Macintosh_128K') {
-    const beige=unit.match(/<linearGradient id="face"[^>]*>(.*?)<\/linearGradient>/)?.[1];
-    check(beige && read(path).toString().includes(beige),'Plastica del fianco · '+id);
-    check(mouseDetail(id).includes('#daccb2'),'Plastica del mouse · '+id);
-  }
-  if (id==='Macintosh_512Ke') {
-    const side=read(path).toString();
-    check(side.includes('fill="url(#pc)"') && side.includes('fill="url(#trim)"'),'Fianco platino · '+id);
-    check(mouseDetail(id)===mouseDetail('Macintosh_Plus_Platino'),'M0100 platino · '+id);
-  }
   const station = expectedViews[id]?.path;
   for (const source of [main,powered[main]?.path,station,powered[station]?.path].filter(Boolean)) {
     for (const bare of mice.includes(id) ? [true,false] : [false]) {

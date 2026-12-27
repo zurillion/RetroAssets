@@ -46,6 +46,7 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 - [Tastiere](TASTIERE.md) · I rapporti nel disegno non sono misure di officina. Controllare soprattutto profili e legende frontali PET e CBM, pittogrammi grafici, testi secondari dei [PCW](AMSTRAD-CBM.md) e dei TDP-100. Per i CBM girevoli verificare raccordo, cavetto e curvatura della fascia. Le fughe sono simmetriche per costruzione, la loro profondità è stimata.
 - [Mouse](MOUSE.md) · Restano da misurare Lisa e XL, Commodore, ottici Apple e Thomson TO9 e TO9+. Periferiche, cavi, penne e monitor sono messi in scala da specifiche ove disponibili, altrimenti da foto.
+- [Apple](APPLE-ROADMAP.md) · La tinta del 512Ke platino è una scelta grafica comune a 128K, 512K, 512Ke, Plus, Lisa e XL. Per quantificare la differenza tra le finiture storiche servirebbero campioni di plastica protetti dalla luce e misurati nelle stesse condizioni.
 - [Apple](APPLE-ROADMAP.md) · Quote di profili e coperchi, feritoie e connettori semplificati. Verde e ambra delle spie SE/30 stimati. Confrontare con misure e foto a macchina accesa.
 - [Monitor e schermi](README.md) · Curvatura, luci e colori non sono calibrati. I 1701 e 1901 hanno lo sportello chiuso. I televisori di uso domestico sono esempi di abbinamento. Le scene accese sono ricostruzioni vettoriali su reticolo, incluse [NeXT](NEXT.md), Mac, Amiga, Atari e [Thomson](THOMSON.md). Font, menu e icone richiedono un confronto con catture native della medesima versione. Non dedurre la risoluzione dall’anteprima ridimensionata.
 

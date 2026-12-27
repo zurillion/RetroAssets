@@ -141,6 +141,8 @@ Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e appli
 
 Le spie sono rappresentate in attività. Il verde e l’ambra del disco dell’SE/30 sono stime cromatiche. Sulle unità senza una spia disegnata non sono stati aggiunti indicatori. Tastiera e connettori restano invariati.
 
+Per le plastiche dei primi Macintosh, dei due Plus, dei Lisa e del Macintosh XL la galleria usa il [512Ke platino](https://zurillion.github.io/RetroAssets/?side=1&mouse=1#Macintosh_512Ke) come riferimento comune. Le diciture [Beige e Platino](https://earlymacintosh.org/) identificano le serie di produzione. Le due serie del Plus hanno quindi la stessa tinta nel disegno.
+
 ### [Apple Lisa](https://zurillion.github.io/RetroAssets/#Lisa)
 
 Le quattro configurazioni distinguono memoria di massa e avvio. Il [Macintosh XL](https://zurillion.github.io/RetroAssets/?power=1#Macintosh_XL) riprende il 2/10 con MacWorks. Sul CRT i 720 × 364 pixel rettangolari occupano la stessa apertura fisica. Le scene e le legende sono ricostruzioni vettoriali. Per le dimensioni della tastiera vedi il [manuale hardware](https://bitsavers.trailing-edge.com/pdf/apple/lisa/hardware/Lisa_Hardware_Manual_Sep82.pdf#page=67).

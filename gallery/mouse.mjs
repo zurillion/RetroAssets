@@ -22,13 +22,13 @@ const models = {
   arc: ['Acorn Archimedes · tre pulsanti',64,101,'sand'],
   rpc: ['Acorn Risc PC · tre pulsanti',65,108,'grey'],
   ball: ['Acorn Trackerball · Domesday',104,178,'sand'],
-  lisa: ['Apple Lisa Mouse A9M0050',68,88,'sand'],
+  lisa: ['Apple Lisa Mouse A9M0050',68,88,'platinum'],
   mighty: ['Apple Mighty Mouse A1152',59,114,'grey'],
   puck: ['Apple USB Mouse M4848 · Blueberry',75,75,'grey'],
   graphite: ['Apple USB Mouse M4848 · Graphite',75,75,'grey'],
   pro: ['Apple Pro Mouse M5769 · nero',59,114,'black'],
   snow: ['Apple Pro Mouse M5769 · bianco',59,114,'grey'],
-  beige: ['Apple Macintosh Mouse M0100',62,97,'sand'],
+  beige: ['Apple Macintosh Mouse M0100',62,97,'platinum'],
   platinum: ['Apple Macintosh Mouse M0100 platino',62,97,'platinum'],
   adb: ['Apple Desktop Bus Mouse',53,97,'platinum'],
   adb2: ['Apple Desktop Bus Mouse II M2706',62,106,'platinum'],
@@ -42,7 +42,6 @@ const models = {
   cdtv: ['Commodore CDTV · CD-1253',60,105,'black']
 };
 const colors = {
-  macBeige: ['#fff6dc','#daccb2','#d2c4a9','#ac9f85','#766950','#b7a98f'],
   sand: ['#f5edd6','#ded3b5','#c6b99b','#998868','#655847','#ad9e7e'],
   platinum: ['#faf9f2','#e1dfd5','#d0cec4','#aaa89e','#696960','#c4c1b6'],
   ivory: ['#fffef7','#efede3','#dedbcf','#b8b4a8','#79756b','#bcb7aa'],
@@ -158,7 +157,7 @@ function design(id) {
   const kind=type(id);
   const name=mouseName(id);
   const [,w,h,tone]=models[kind];
-  const [light,face,mid,edge,dark,button]=colors[id==='Macintosh_128K'?'macBeige':tone];
+  const [light,face,mid,edge,dark,button]=colors[tone];
   const gradient=(key,values,axis='x2="0" y2="1"') =>
     '<linearGradient id="ms-'+key+'" '+axis+'>'+values.map(([at,c])=>'<stop offset="'+at+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
   const defs=gradient('top',[[0,light],[.05,face],[.5,mid],[.76,face],[1,edge]])+
