@@ -1,9 +1,30 @@
 import {titles} from './console-titles.mjs';
 import {fixed} from './screen-type.mjs';
 
-// Le dimensioni degli schermi analogici e a segmenti definiscono coordinate di disegno.
+// Le dimensioni degli schermi analogici, a segmenti e dei giochi a coordinate indicative definiscono coordinate di disegno.
 // Le altre sono le matrici della singola scena prima della correzione sul CRT.
 const modes={
+  rca:[64,32,'Studio II · calcetto'],
+  bally:[160,102,'Bally Arcade · fortezza'],
+  ivc:[128,104,'VC 4000 · duello'],
+  racing:[400,300,'Racing 112 · curva a destra'],
+  microv:[16,16,'Microvision · mattoncini'],
+  epoch:[128,96,'Cassette Vision · traversata'],
+  arc:[128,208,'Arcadia · bersagli'],
+  adventure:[150,40,'Adventure Vision · galleria a LED'],
+  pv:[256,192,'PV-1000 · labirinto'],
+  twin:[256,240,'Twin Famicom · volo sui tetti'],
+  sgfx:[256,224,'SuperGrafx · pianeta di ghiaccio'],
+  pcegt:[256,224,'PC Engine GT · rotta nel deserto'],
+  sv:[160,160,'Supervision · le torri'],
+  marty:[640,480,'FM Towns Marty · planetario'],
+  pico:[320,224,'Pico · in mongolfiera'],
+  pacs:[320,224,'LaserActive Sega · passaggio orbitale'],
+  pacn:[256,224,'LaserActive NEC · cielo di cobalto'],
+  playdia:[320,240,'Playdia · le quattro forme'],
+  mmcd:[320,224,'Multi-Mega · corsa al tramonto'],
+  loopy:[256,224,'Loopy · crea un adesivo'],
+  gamecom:[200,160,'game.com · taccuino'],
   odyssey:[400,300,'Odyssey · segnale analogico'],
   vcs:[160,192,'VCS · pista a due corsie'],
   g7:[160,200,'Videopac · selezione'],
@@ -54,7 +75,7 @@ const modes={
 export function consoleMode(key) {
   if (!Object.hasOwn(modes,key)) return null;
   const [w,h,title]=modes[key];
-  return {key,w,h,label:['odyssey','vector','zpt','hpong','telarc','gw'].includes(key)?title:title+' · '+w+' × '+h};
+  return {key,w,h,label:['odyssey','vector','zpt','hpong','telarc','gw','racing','ivc','epoch','arc'].includes(key)?title:title+' · '+w+' × '+h};
 }
 
 export function consoleScreen(key,internal) {
@@ -70,6 +91,187 @@ export function consoleScreen(key,internal) {
   };
   const text=(s,y,c=white,size=1,x=w/2,center=true)=>{art+=type.text(s,x,y,size,c,center)};
   switch(key) {
+    case 'rca':
+      bg='#18191c';
+      box(2,2,60,1); box(2,29,60,1);
+      for(let y=3;y<29;y+=3) box(31,y,1,1);
+      for(const x of [3,60]) { box(x,3,1,8); box(x,21,1,8); }
+      box(9,8,2,8); box(53,15,2,8); box(24,18,2,2);
+      break;
+    case 'bally':
+      bg='#20205d';
+      for(let x=6;x<153;x+=19) {
+        box(x,45,13,39,'#de5859'); box(x+3,50,5,9,bg);
+      }
+      box(6,61,146,24,'#de5859'); box(68,67,22,18,bg);
+      box(0,85,160,17,'#41c398');
+      for(const x of [20,120]) {
+        box(x,22,18,62,'#41c398'); box(x+5,31,7,10,bg);
+        box(x+7,9,2,15); box(x+9,9,12,6);
+      }
+      text('0300',7,white,1);
+      break;
+    case 'ivc':
+      bg='#242665';
+      for(let i=0;i<5;i++) box(61,14+i*17,4,9,'#feae32');
+      for(const [x,y,c] of [[22,29,'#39e4dc'],[94,61,'#e86560']]){
+        box(x,y,9,12,c); box(x-3,y-2,2,16,c); box(x+10,y-2,2,16,c);
+        box(x<50?x+5:x-6,y+5,10,2,c);
+      }
+      box(47,34,4,2); box(81,66,4,2); text('1        2',4,white,1);
+      break;
+    case 'racing':
+      bg='#4d8842';
+      path('M17 300L195 99L305 99L253 129L360 300Z','#343437');
+      path('M17 300L195 99H206L39 300ZM340 300L245 129L294 99H305L253 129L360 300Z',white);
+      for (let i=0;i<4;i++) box(206-i*4,136+i*41,6,21,'#e9cc5d');
+      box(0,0,400,99,'#4cbbdb'); box(0,70,400,29,'#d9b036');
+      for(let i=0;i<7;i++) box(17+i*56,48,20,45,'#4c8841');
+      box(120,214,44,63,'#e04e35'); box(125,227,34,18,'#222225');
+      for(const x of [114,161]) for(const y of [219,259]) box(x,y,9,13,'#111');
+      text('042     03',15,white,3);
+      break;
+    case 'microv':
+      bg='#92936e';
+      for(let x=0;x<16;x++) for(let y=0;y<16;y++){
+        const active=y===1 || (y===2 && x!==5) || (y===3 && (x<4||x>9)) ||
+          (y===14 && x>=6 && x<10) || (y===9 && x===10);
+        box(x+.05,y+.05,.9,.9,active?'#272f24':'#9a9d77');
+      }
+      break;
+    case 'epoch':
+      bg='#3457ad';
+      for(const y of [12,78]) box(0,y,128,9,'#3cc065');
+      for(let i=0;i<9;i++){
+        const x=i*43%119,y=26+i%3*17;
+        box(x,y,15,5,'#ffb054'); box(x+4,y-4,9,4,white);
+      }
+      box(60,55,7,7,'#fc4942'); box(58,57,11,2,'#fc4942');
+      text('000840',2); break;
+    case 'arc':
+      bg='#111038';
+      for(let y=0;y<4;y++) for(let x=0;x<6;x++){
+        if(y===3 && (x===1||x===2)) continue;
+        const col=['#f4653a','#f7db40','#43cfb3',white][y], u=x*18+13,v=y*27+29;
+        box(u,v,12,16,col); box(u+3,v+4,6,8,bg);
+      }
+      box(44,158,2,9); box(63,147,2,9);
+      box(54,181,20,7,'#f4653a'); box(62,175,4,7,'#f4653a');
+      text('01240',7,white,2); break;
+    case 'adventure': {
+      bg='#1a0709';
+      for(let x=0;x<150;x++){
+        const mid=Math.round(20+5*Math.sin(x/17)),gap=Math.round(12+4*Math.cos(x/10));
+        for(let y=0;y<40;y++){
+          const wall=Math.abs(y-mid)>=gap;
+          const ship=x>=33 && x<45 && Math.abs(y-21)<(46-x)/3;
+          if((wall && ((x+y)%3===0 || Math.abs(y-mid)===gap)) || ship ||
+            (y===21 && (x===54||x===61)) || (x%37===12 && y%9===2))
+            box(x+.08,y+.12,.84,.76,'#ff3925');
+        }
+      }
+      break;
+    }
+    case 'pv':
+    case 'sv': {
+      const mono=key==='sv',brick=mono?'#454e35':'#487ce9',coin=mono?'#253423':'#ffe142';
+      bg=mono?'#aab66c':'#100f25';
+      text('01    00540',6,coin,1);
+      for(let i=0;i<5;i++) {
+        const y=25+(h-26)*i/5,x=i%2?7:29;
+        box(x,y,w-36,6,brick);
+        for(let j=0;j<7;j++) box(x+8+j*(w-48)/7,y-7,3,3,coin);
+        box(i%2?w-34:23,y+6,3,19,brick);
+      }
+      box(62,h-26,10,12,mono?'#253423':'#fb5e5e'); box(65,h-24,4,4,bg);
+      break;
+    }
+    case 'twin':
+    case 'pcegt':
+    case 'mmcd': {
+      const city=key==='twin',race=key==='mmcd';
+      const palette=city?['#203469','#566bb0','#fc9a72','#1a2054']:
+        race?['#3e2d71','#d3557a','#ffbb77','#642763']:['#006994','#20c1c6','#ffe8a3','#9d4146'];
+      for(let i=0;i<3;i++) box(0,46*i,w,54,palette[i]);
+      path('M160 89a24 24 0 1 1 48 0a24 24 0 1 1-48 0','#fff69c');
+      for(let i=0;i<18;i++){
+        let x=i*19,y=70+i*43%57;
+        if(city){
+          box(x,y,19,150,palette[3]);
+          for(let r=y+8;r<200;r+=14) box(x+5,r,5,6,'#ffe179');
+        }else path('M'+(x-60)+' 154L'+x+' '+y+'l59 '+(154-y)+'Z',palette[3]);
+      }
+      box(0,139,w,h-139,city?'#101931':race?'#db765a':'#efad52');
+      if(race){
+        path('M30 224L182 139H203L307 224Z','#312f52',white,3);
+        for(let i=0;i<3;i++) box(188-i*6,148+i*i*12,4+i,6+i*3);
+        box(116,173,63,29,'#f94f2e'); box(124,167,47,10,'#192942');
+        box(118,186,14,6,'#ffdb68'); box(163,186,14,6,'#ffdb68');
+      }else{
+        path('M45 73H65L77 63H86L83 73H98L111 82H81L72 92H65L67 82H51Z',white);
+        box(42,77,49,3,'#ea473b');
+        for(let i=0;i<13;i++) box(i*61%w,152+i*7%54,16,3,palette[3]);
+      }
+      text('001250',10,white,2,53); break;
+    }
+    case 'sgfx':
+    case 'marty':
+    case 'pacs':
+    case 'pacn': {
+      const chart=key==='marty',violet=key==='pacs',ice=key==='sgfx';
+      bg=chart?'#08122c':violet?'#240d3a':ice?'#182a5a':'#073887';
+      for(let i=0;i<112;i++) box(i*163%w,i*i*43%h,1+i%3,1+i%2,i%5?'#abbef4':white);
+      const u=w*.62,v=h*.38,r=h*.195;
+      path('M'+(u-r)+' '+v+'a'+r+' '+r+' 0 1 1 '+(r*2)+' 0a'+r+' '+r+' 0 1 1 '+(-2*r)+' 0',violet?'#fd7961':ice?'#c5f6fd':'#359bc9');
+      path('M'+(u-r*.67)+' '+(v+r*.75)+'q'+(r*1.52)+' '+(-r*.36)+' '+(r*1.24)+' '+(-r*1.56)+'q'+r+' '+(r*1.68)+' '+(-r*1.24)+' '+(r*1.56),violet?'#b9325c':'#1c549f');
+      if(chart){
+        path('M105 295Q180 367 453 208T564 116Q618 204 316 283T105 295','none','#be9c71',3);
+        text('PLANETARIUM',41,white,4); text('INCLINATION     23.4',418,'#76dbf3',2);
+        for(let i=0;i<5;i++) box(42,128+29*i,74-i*11,5,'#8399c8');
+      }else if(ice){
+        path('M0 204L48 132L81 186L111 111L177 202L212 161L256 195V224H0Z','#7eace1');
+        path('M73 184L111 111L153 169L112 148L95 167L99 148Z',white);
+      }else{
+        path('M19 140L83 154L41 158L23 168L27 156Z',white);
+        box(14,150,20,5,'#ff984c'); text('P1    002750',12,white,2,86);
+      }
+      break;
+    }
+    case 'pico':
+      bg='#64c7f6';
+      path('M0 141Q67 96 165 149T320 123V224H0Z','#80c351');
+      path('M0 198Q208 136 320 177V224H0Z','#229652');
+      path('M153 125C53 13 267 13 167 125Z','#ed4741',white,2);
+      path('M158 125C122 17 200 17 162 125Z','#ffd435');
+      box(151,125,2,15); box(167,125,2,15); box(147,139,27,18,'#cc753c');
+      text('UP IN THE SKY',10,white,2); break;
+    case 'playdia':
+      bg='#244392';
+      text('1   2   3   4',31,'#fadc41',3);
+      path('M27 143L55 87L83 143Z','#13d097'); box(98,93,51,51,'#f57165');
+      path('M163 117a30 30 0 1 1 60 0a30 30 0 1 1-60 0','#ffde3d');
+      path('M262 86L291 117L262 148L233 117Z','#52bff4');
+      path('M112 192L123 169L134 192Z',white); break;
+    case 'loopy':
+      bg='#fdb1d1';
+      box(44,19,168,181); box(51,26,154,166,'#81dbd5');
+      for(let i=0;i<8;i++){
+        const x=128+38*Math.cos(i*Math.PI/4),y=108+38*Math.sin(i*Math.PI/4);
+        path('M'+(x-21)+' '+y+'a21 21 0 1 1 42 0a21 21 0 1 1-42 0',white);
+      }
+      path('M94 108a34 34 0 1 1 68 0a34 34 0 1 1-68 0','#ffcb28');
+      box(113,98,6,9,'#5c3269'); box(137,98,6,9,'#5c3269');
+      path('M115 116Q128 134 141 116','none','#5c3269',4);
+      text('PRINT',205,'#572a70',1); break;
+    case 'gamecom':
+      bg='#acb777';
+      box(0,0,200,20,'#333b28'); text('NOTEBOOK',6,bg,1);
+      for(let i=1;i<=6;i++) box(14,16+i*19,172,1,'#858d5e');
+      text('SATURDAY   08:15',42,'#2c361f',1,21,false);
+      text('CAMERA',62,'#2c361f',1,21,false);
+      text('TICKETS',81,'#2c361f',1,21,false);
+      text('TRAIN   09:30',100,'#2c361f',1,21,false);
+      box(21,119,5,9,'#252d21'); break;
     case 'odyssey':
       bg='#121215';
       box(198,0,4,h); box(58,103,13,16); box(334,179,13,16); box(146,120,7,8);

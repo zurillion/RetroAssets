@@ -206,6 +206,12 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = ["Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
+      'Bally_Arcade', 'Bally_Arcade_Professional', 'Bally_Arcade_Astrocade', 'Interton_VC4000',
+      'MB_Microvision', 'Arcadia', 'Arcadia_Leonardo', 'Arcadia_Emerson',
+      'Entex_Adventure_Vision', 'NEC_Handheld', 'NEC_Handheld_Express', 'Watara_Supervision',
+      'Watara_Supervision_Original', 'Watara_Supervision_QuickShot', 'Fujitsu_FM_Towns_Marty', 'Sega_MultiMega',
+      'Sega_MultiMega_PAL', 'Sega_MultiMega_CDX', 'Tiger_GameCom', 'Tiger_GameCom_Original',
+      'Tiger_GameCom_PocketPro',
       'Zanussi_Ping_O_Tronic', 'Atari_Home_Pong', 'Fairchild_Channel_F', 'Coleco_Telstar_Arcade',
       'Atari_7800', 'Amstrad_GX4000', 'Panasonic_3DO_FZ10', 'Philips_CDi_450',
       'SNK_Neo_Geo_CD', 'SNK_Neo_Geo_CD_Front', 'SNK_Neo_Geo_CD_Top', 'Atari_Lynx',
@@ -486,6 +492,11 @@ for(const id of others){
       check(game.views.some(v=>v.key==='comandi'),'Comandi integrati da aggiungere · '+id);
     else
       check(controllers.some(c=>c.id===id),'Controller da aggiungere · '+id);
+    if (id==='Watara_Supervision_QuickShot') {
+      const tilted=game.views.find(view=>view.key==='inclinata')?.path;
+      check(tilted && powered[tilted]?.label===powered[main]?.label,'Supervision · schermo inclinato');
+      if (powered[tilted]) checkScreen(tilted,{w:160,h:160,label:powered[tilted].label});
+    }
     if (id==='Bandai_WonderSwan') {
       const portrait=game.views.find(view=>view.key==='verticale')?.path;
       check(powered[portrait]?.label?.endsWith('144 × 224'),'WonderSwan · modalità verticale');

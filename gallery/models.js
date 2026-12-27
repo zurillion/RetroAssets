@@ -1,5 +1,25 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Tiger_GameCom", "Tiger Electronics", "Tiger game.com", "#4ccccb", "", "", "Console Tiger Electronics gamecom Pocket Pro"],
+  ["Casio_Loopy", "Casio", "Casio Loopy", "#9c9ad9", "", "", "Console SV-100 My Seal Computer"],
+  ["Sega_MultiMega", "Sega", "Sega Multi-Mega / Genesis CDX", "#ed674b", "", "", "Console Mega Drive CDX Sega CD"],
+  ["Bandai_Playdia", "Bandai", "Bandai Playdia", "#5579f1", "", "", "Console Quick Interactive System QIS"],
+  ["Pioneer_LaserActive", "Pioneer", "Pioneer LaserActive", "#d4b377", "", "", "Console CLD-A100 PAC-S10 PAC-N10"],
+  ["Sega_Pico", "Sega", "Sega Pico", "#28c3bd", "", "", "Console Kids Computer Pico"],
+  ["Fujitsu_FM_Towns_Marty", "Fujitsu", "Fujitsu FM Towns Marty", "#9eabd6", "", "", "Console Towns Marty"],
+  ["Watara_Supervision", "Watara", "Watara Supervision", "#38d5c7", "", "", "Console QuickShot Supervision"],
+  ["NEC_Handheld", "NEC", "NEC PC Engine GT / TurboExpress", "#858e92", "", "", "Console PC Engine GT TurboGrafx-16 Turbo Express"],
+  ["NEC_SuperGrafx", "NEC", "NEC PC Engine SuperGrafx", "#4ebbea", "", "", "Console PC Engine Super Grafx"],
+  ["Sharp_Twin_Famicom", "Sharp", "Sharp Twin Famicom", "#f54437", "", "", "Console Nintendo Disk System"],
+  ["Casio_PV1000", "Casio", "Casio PV-1000", "#629ac7", "", "", "Console"],
+  ["Entex_Adventure_Vision", "Entex", "Entex Adventure Vision", "#dd582e", "", "", "Console"],
+  ["Arcadia", "GiG / Emerson", "Leonardo / Arcadia 2001", "#75c6ca", "", "", "Console Arcadia-2001 Leonardo"],
+  ["Epoch_Cassette_Vision", "Epoch", "Epoch Cassette Vision", "#d2b292", "", "", "Console"],
+  ["MB_Microvision", "Milton Bradley", "Milton Bradley Microvision", "#bb997c", "", "", "Console MB Block Buster"],
+  ["Nintendo_Racing_112", "Nintendo", "Nintendo Color TV-Game Racing 112", "#f9b851", "", "", "Console CTG-CR112"],
+  ["Interton_VC4000", "Interton", "Interton VC 4000", "#b2b4c6", "", "", "Console"],
+  ["Bally_Arcade", "Bally", "Bally Arcade / Astrocade", "#bf8253", "", "", "Console Bally Arcade Astrovision"],
+  ["RCA_Studio_II", "RCA", "RCA Studio II", "#d8c6a9", "", "", "Console"],
   ["Nintendo_GBA", "Nintendo", "Nintendo Game Boy Advance", "#5b59ac", "", "", "Console AGB-001 GBA Gameboy Advance"],
   ["Microsoft_Xbox", "Microsoft", "Microsoft Xbox", "#7fab2e", "", "", "Console Xbox original Duke 2001"],
   ["Nintendo_GameCube", "Nintendo", "Nintendo GameCube", "#5348a6", "", "", "Console DOL-001 NGC GCN Indigo"],
@@ -403,6 +423,62 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Bally_Arcade: {
+    cover: "Professional", comparison: "console",
+    variants: [
+      ["Professional", "Professional Arcade", "#bf8253", "Profilo a cuneo, tastierino a 24 tasti e impugnatura con grilletto e manopola. Targa Bally Professional Arcade."],
+      ["Astrocade", "Astrocade", "#e7b572", "Profilo a cuneo, tastierino a 24 tasti e impugnatura con grilletto e manopola. Targa Astrocade."],
+    ]
+  },
+  Arcadia: {
+    cover: "Leonardo", comparison: "console",
+    variants: [
+      ["Leonardo", "GiG Leonardo", "#75c6ca", "Console italiana GiG con un comando estratto e uno nel vano. La vista Console li mostra entrambi inseriti."],
+      ["Emerson", "Emerson Arcadia 2001", "#caa275", "Console americana Emerson con un comando estratto e uno nel vano. La vista Console li mostra entrambi inseriti."],
+    ]
+  },
+  Sharp_Twin_Famicom: {
+    cover: "Red", comparison: "console",
+    variants: [
+      ["Red", "Rossa · AN-500R", "#f54437", "AN-500R rossa con inserto scuro. Controller I davanti e II nel vano posteriore."],
+      ["Black", "Nera · AN-500B", "#d3888c", "AN-500B nera con inserto rosa. Controller I davanti e II nel vano posteriore."],
+    ]
+  },
+  NEC_Handheld: {
+    cover: "GT", comparison: null,
+    variants: [
+      ["GT", "PC Engine GT · Giappone", "#858e92", "Lente rialzata, due interruttori turbo e marchio GT sopra la croce."],
+      ["Express", "TurboExpress · USA", "#b6b6ba", "Lente rialzata, due interruttori turbo e stemma TurboGrafx-16 al centro."],
+    ]
+  },
+  Watara_Supervision: {
+    cover: "Original", comparison: null,
+    variants: [
+      ["Original", "Watara · monoblocco", "#38d5c7", "Prima scocca monoblocco, quattro direzioni separate e pulsanti turchesi."],
+      ["QuickShot", "QuickShot · snodata", "#38d5c7", "QuickShot con cerniera a soffietto, comando a rombo e vista inclinata."],
+    ]
+  },
+  Pioneer_LaserActive: {
+    cover: "Sega", comparison: "console",
+    variants: [
+      ["Sega", "Sega · PAC-S10", "#d4b377", "CLD-A100 con modulo Sega, doppia presa e pad a sei pulsanti."],
+      ["NEC", "NEC · PAC-N10", "#d4b377", "CLD-A100 con modulo NEC, ingresso tondo e pad con selettori turbo."],
+    ]
+  },
+  Sega_MultiMega: {
+    cover: "PAL", comparison: "console",
+    variants: [
+      ["PAL", "Multi-Mega · PAL", "#ed674b", "Lettore compatto con vano cartucce, finestra LCD rossa e marchio Multi-Mega."],
+      ["CDX", "Genesis CDX · USA", "#bdc9cd", "Lettore compatto con vano cartucce, finestra LCD grigia e marchio CDX."],
+    ]
+  },
+  Tiger_GameCom: {
+    cover: "Original", comparison: null,
+    variants: [
+      ["Original", "Originale", "#4ccccb", "Prima versione con pennino nella gola frontale e tre pulsanti turchesi."],
+      ["PocketPro", "Pocket Pro", "#4ccccb", "Pocket Pro con pulsante LIGHT, viti a vista e comandi laterali."],
+    ]
+  },
   Atari_Jaguar: {
     cover: "Base", comparison: "console",
     variants: [
@@ -735,6 +811,29 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  RCA_Studio_II: '1977-01',
+  Bally_Arcade: '1978',
+  Bally_Arcade_Astrocade: '1982',
+  Interton_VC4000: '1978',
+  Nintendo_Racing_112: '1978-06',
+  MB_Microvision: '1979',
+  Epoch_Cassette_Vision: '1981-07',
+  Arcadia: '1982',
+  Entex_Adventure_Vision: '1982',
+  Casio_PV1000: '1983-10',
+  Sharp_Twin_Famicom: '1986-07',
+  NEC_SuperGrafx: '1989-12',
+  NEC_Handheld: '1990-12',
+  NEC_Handheld_Express: '1990',
+  Watara_Supervision: '1992',
+  Fujitsu_FM_Towns_Marty: '1993',
+  Sega_Pico: '1993-06',
+  Pioneer_LaserActive: '1993-10',
+  Bandai_Playdia: '1994-09',
+  Sega_MultiMega: '1994',
+  Casio_Loopy: '1995-10',
+  Tiger_GameCom: '1997',
+  Tiger_GameCom_PocketPro: '1999',
   Zanussi_Ping_O_Tronic: '1974',
   Atari_Home_Pong: '1975',
   Fairchild_Channel_F: '1976',
@@ -1263,6 +1362,26 @@ function compareModels(a,b,mode) {
 // Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
 // CD32 e Aquarius mantengono anche la scheda in Computer.
 const consoleFamilies = new Set([
+  'RCA_Studio_II',
+  'Bally_Arcade',
+  'Interton_VC4000',
+  'Nintendo_Racing_112',
+  'MB_Microvision',
+  'Epoch_Cassette_Vision',
+  'Arcadia',
+  'Entex_Adventure_Vision',
+  'Casio_PV1000',
+  'Sharp_Twin_Famicom',
+  'NEC_SuperGrafx',
+  'NEC_Handheld',
+  'Watara_Supervision',
+  'Fujitsu_FM_Towns_Marty',
+  'Sega_Pico',
+  'Pioneer_LaserActive',
+  'Bandai_Playdia',
+  'Sega_MultiMega',
+  'Casio_Loopy',
+  'Tiger_GameCom',
   'Zanussi_Ping_O_Tronic',
   'Atari_Home_Pong',
   'Fairchild_Channel_F',
@@ -1310,12 +1429,14 @@ const consoleFamilies = new Set([
   'Sega_Dreamcast',
 ]);
 const controllerLabels = {
+  pulsantiera: 'Pulsantiera',
   volante: 'Volante',
   paddle: 'Comando a manopole', disco: 'Comando a disco', secondo: 'Controller II',
   mouse: 'Mouse', gamepad: 'Gamepad', trackball: 'Trackball', trackpad: 'Trackpad',
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  inclinata: 'Schermo inclinato', modulo: 'Modulo', stampa: 'Stampante', penna: 'Pennino', libro: 'Libro',
   chiusa: 'Console chiusa', verticale: 'In verticale', visore: 'Visore',
   interruttori: 'Interruttori', indicatori: 'Indicatori',
   processore: 'Processore e PIA',
