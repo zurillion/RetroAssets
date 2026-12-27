@@ -180,6 +180,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Commodore CBM 8096](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096/tastiera) | 398 | 446 | 89,2% |
+| [Commodore CBM 8032](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8032/tastiera) | 398 | 446 | 89,2% |
+| [Commodore PET 4032](https://zurillion.github.io/RetroAssets/#Commodore_PET_4032/tastiera) | 386 | 455 | 84,8% |
 | [Amstrad 6128 Plus](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_6128Plus/tastiera) | 342 | 394 | 86,8% |
 | [Amstrad 464 Plus](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464Plus/tastiera) | 342 | 394 | 86,8% |
 | [Amstrad CPC 6128](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_6128/tastiera) | 342 | 510 | 67,1% |

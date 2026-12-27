@@ -52,7 +52,7 @@ Per 184 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 364 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 367 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,9 +64,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 365 disegni, varianti comprese. Su 232 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 133 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 368 disegni, varianti comprese. Su 232 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 136 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 148 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 151 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -258,11 +258,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1977 | [TRS-80 Model I](https://time.com/3968790/tandy-trs-80-history/) |
 | 1978 | [TRS-80 Model I · Expansion Interface](https://zurillion.github.io/RetroAssets/#TRS-80_Expanded) · Configurazione espansa con due Mini Disk, mese incerto. [Fonti](RADIOSHACK.md). |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
+| 1980 | [Commodore CBM 8032](https://www.commodore.ca/wp-content/uploads/2018/11/commodore_cbm8032.pdf) · 80 colonne, tastiera business. [Prova di settembre](https://worldradiohistory.com/UK/Personal-Computer-World/80s/PCW-1980-09-S-OCR.pdf#page=87). |
 | Gennaio 1980 | [Sinclair ZX80](https://www.computinghistory.org.uk/det/5445/Sinclair-ZX80-Launched/) |
 | Marzo 1980 | [Acorn Atom](https://zurillion.github.io/RetroAssets/#Acorn_Atom) · Tastiera britannica, uscita TV monocromatica. [Fonte](https://www.homecomputermuseum.nl/en/collectie/acorn/acorn-atom/). |
 | Luglio 1980 | [TRS-80 Color Computer 1](https://www.trs-80.org/color-computer-1.html) |
 | Luglio 1980 | [TRS-80 Model III](https://zurillion.github.io/RetroAssets/#TRS-80_M3) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
 | Ottobre 1980 | [VIC-1001 giapponese](https://www.masswerk.at/misc/vic-1001-kana.html) · prima versione della famiglia, con [katakana e yen](https://www.vic-20.it/wp-content/uploads/2020/12/vic_1001_japan_1.jpg) |
+| 1981 | [PET 4032 Fat 40](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_017_1981_Oct.pdf#page=142) · anno della versione da 12″. [CBM 8096](https://collection.sciencemuseumgroup.org.uk/objects/co8411188) · data indicativa del museo, [targhetta specifica](https://www.vintagecomputer.net/commodore/8096/CBM_8096_label.jpg). |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
 | Maggio 1981 | [Commodore VIC-20](https://www.computinghistory.org.uk/det/10388/VIC-20%20Released%20in%20Europe%20%26%20US) · uscita con il nome VIC-20 |
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |

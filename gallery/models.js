@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_CBM_8096", "Commodore", "CBM 8096", "#e5e1d3", "", "", "PET 8096 CBM 8096 BASIC 4.0 80 colonne", "USA · Business"],
+  ["Commodore_CBM_8032", "Commodore", "CBM 8032", "#e5e1d3", "", "", "PET 8032 CBM 8032 BASIC 4.0 80 colonne", "USA · Business"],
+  ["Commodore_PET_4032", "Commodore", "PET 4032", "#e5e1d3", "", "", "PET 4032 CBM 4032 BASIC 4.0 Fat 40 4032-N 40 colonne", "USA · Graphics"],
   ["Amstrad_PCW_9512", "Amstrad", "PCW 9512", "#e5dfcf", "", "", "PCW9512 Joyce CP/M Plus LocoScript Word Processor", "Regno Unito · QWERTY"],
   ["Amstrad_PCW_8256", "Amstrad", "PCW 8256", "#e5dfcf", "", "", "PCW8256 Joyce CP/M Plus LocoScript Word Processor", "Regno Unito · QWERTY"],
   ["Amstrad_CPC_6128Plus", "Amstrad", "6128 Plus", "#e3dfd8", "", "", "CPC 6128+ 6128plus CM14 floppy Burnin Rubber", "Regno Unito · QWERTY"],
@@ -516,6 +519,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_CBM_8096': '1981',
+  'Commodore_CBM_8032': '1980',
+  'Commodore_PET_4032': '1981',
   'Amstrad_PCW_9512': '1987',
   'Amstrad_PCW_8256': '1985-09',
   'Amstrad_CPC_6128Plus': '1990',

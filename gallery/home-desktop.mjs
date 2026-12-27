@@ -37,6 +37,8 @@ const profiles={
   memo:['Atari Memo Pad',40,24,'#ace8ff','#123fa8',black],
   test:['Atari Self Test',40,24,'#ffcb36','#084603',black],
   atari:['Atari BASIC',40,24,'#ace8ff','#123fa8',black],
+  pet40:['Commodore BASIC 4.0 · 40 colonne',40,25,'#78faa4','none','none'],
+  pet80:['Commodore BASIC 4.0 · 80 colonne',80,25,'#78faa4','none','none',8,10],
   pcw8256:['CP/M Plus · 90 × 32 · verde',90,32,'#7bfab0','none','none'],
   pcw9512:['CP/M Plus · 90 × 32 · bianco',90,32,'#f3f5ef','none','none'],
   cpcplus:['Cartuccia di sistema · v4',40,25,'#ffff80','#000080','#000080'],
@@ -88,7 +90,7 @@ export function raster(id,internal) {
   const {key,cols,rows,fg,bg,border,cw,ch,w,h,label}=sceneInfo(id);
   if (armMode(id,key)) return armScreen(id,key);
   const is=(...keys)=>keys.includes(key);
-  const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
+  const style=is('pet40','pet80')?'petBusiness':is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
     id.startsWith('Thomson_')?'thomson':is('pc128','pcw8256','pcw9512')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
@@ -282,6 +284,13 @@ export function raster(id,internal) {
         id.startsWith('BBC_Bplus_')?['Acorn OS '+id.split('_').at(-1)+'K','','Acorn 1770 DFS','','BASIC','','>']:
         key==='bbc'?['BBC Computer 32K','','Acorn DFS','','BASIC','','>']:['Acorn Electron','','BASIC','','>'];
       lines(0,0,...boot);rect(cw,boot.length*ch-2,cw,teletext?2:1,fg);break;
+    }
+    case 'pet40':case 'pet80': {
+      const business=key==='pet80';
+      const msg=s=>business?s.toLowerCase():s;
+      line(0,0,msg('*** COMMODORE BASIC 4.0 ***'));
+      line(1,2,msg('31743 BYTES FREE'));
+      line(0,4,msg('READY.'));block(0,5);break;
     }
     case 'pcw8256':case 'pcw9512': {
       const first=key==='pcw8256';
