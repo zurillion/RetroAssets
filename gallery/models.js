@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_CBM_3032", "Commodore", "CBM 3032", "#dcdcd5", "", "", "PET 3032 CBM 3000 3001 series BASIC 2.0 32K 40 colonne", "QWERTY · Graphics"],
+  ["Commodore_CBM_3016", "Commodore", "CBM 3016", "#dcdcd5", "", "", "PET 3016 CBM 3000 3001 series BASIC 2.0 16K 40 colonne", "QWERTY · Graphics"],
+  ["Commodore_CBM_3008", "Commodore", "CBM 3008", "#dcdcd5", "", "", "PET 3008 CBM 3000 3001 series BASIC 2.0 8K 40 colonne", "QWERTY · Graphics"],
+  ["Commodore_PET_2001B", "Commodore", "PET 2001-32B", "#dcdcd5", "", "", "CBM PET 2001-B 2001B-32 2001 32B 32K BASIC 2.0 40 colonne", "QWERTY · Business"],
+  ["Commodore_PET_2001N", "Commodore", "PET 2001-N", "#dcdcd5", "", "", "PET 2001-8N 2001-16N 2001-32N BASIC 2.0 2001N-32 40 colonne", "QWERTY · Graphics"],
   ["Commodore_PET_2001", "Commodore", "PET 2001-8", "#cbcaca", "", "", "2001 Series PET 2001-8 8K chiclet Sanyo Blue Black Japan", "Chiclet · USA"],
   ["Commodore_B128", "Commodore", "B128-80", "#d4cbbd", "", "", "CBM-II CBM II serie 600 B-128 B128-80 BASIC 4+ 128K", "QWERTY · 94 tasti"],
   ["Commodore_CBM_720", "Commodore", "CBM 720", "#d4cbbd", "", "", "CBM-II CBM II serie 700 720 BASIC 4+ 256K", "QWERTY · 94 tasti"],
@@ -282,6 +287,14 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Commodore_PET_2001N: {
+    pageId: 'Commodore_PET_2001N_varianti', comparison: 'targhetta', cover: '32N',
+    variants: [
+      ["8N", "2001-8N", "#dcdcd5", "8 KB · 7167 byte liberi", "QWERTY · Graphics"],
+      ["16N", "2001-16N", "#dcdcd5", "16 KB · 15359 byte liberi", "QWERTY · Graphics"],
+      ["32N", "2001-32N", "#dcdcd5", "32 KB · 31743 byte liberi", "QWERTY · Graphics"]
+    ]
+  },
   Commodore_PET_2001: {
     pageId: 'Commodore_PET_2001_varianti', comparison: 'targhetta', cover: 'Black',
     variants: [
@@ -536,6 +549,14 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_CBM_3032': '1979',
+  'Commodore_CBM_3016': '1979',
+  'Commodore_CBM_3008': '1979',
+  'Commodore_PET_2001B': '1979',
+  'Commodore_PET_2001N_32N': '1979',
+  'Commodore_PET_2001N_16N': '1979',
+  'Commodore_PET_2001N_8N': '1979',
+  'Commodore_PET_2001N': '1979',
   'Commodore_PET_2001_JP': '1978',
   'Commodore_PET_2001_Black': '1978',
   'Commodore_PET_2001_Blue': '1977',

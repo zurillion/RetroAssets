@@ -17,6 +17,12 @@ pair(null,null,{
   petOrig: 'Commodore_PET_2001_Sanyo Commodore_PET_2001_Blue Commodore_PET_2001_Black',
   petJapan: 'Commodore_PET_2001_JP'
 });
+pair(null,null,{
+  petN8: 'Commodore_PET_2001N_8N Commodore_CBM_3008',
+  petN16: 'Commodore_PET_2001N_16N Commodore_CBM_3016',
+  petN32: 'Commodore_PET_2001N_32N Commodore_CBM_3032',
+  petNBusiness: 'Commodore_PET_2001B'
+});
 pair(null,null,{green:'Commodore_Educator_64',pet:'Commodore_Educator_64_4064 Commodore_Educator_64_PET',sx:'Commodore_SX-64'});
 pair('CBM1702','Commodore 1702',{
   b128:'Commodore_B128',

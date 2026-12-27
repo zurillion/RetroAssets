@@ -163,7 +163,7 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = /^Commodore_PET_2001_/.test(entry.id) || entry.id.startsWith('Thomson_') || [
+    const yearOnly = /^Commodore_(PET_2001|CBM_30)/.test(entry.id) || entry.id.startsWith('Thomson_') || [
       'Amstrad_CPC_464Plus', 'Amstrad_CPC_6128Plus', 'Amstrad_PCW_9512',
       'Commodore_PET_4032', 'Commodore_CBM_8032', 'Commodore_CBM_8096',
       'Commodore_CBM_8032SK', 'Commodore_CBM_8296', 'Commodore_CBM_8296D',
@@ -366,7 +366,7 @@ for (const id of retro) {
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
 compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
 for(const id of others){
-  const solid=id.startsWith('Commodore_PET_2001_') || /^Commodore_(PET_4032|CBM_80(32|96))$/.test(id);
+  const solid=/^Commodore_(PET_2001|CBM_30)/.test(id) || /^Commodore_(PET_4032|CBM_80(32|96))$/.test(id);
   const swivel=/^Commodore_CBM_(7[12]0|8032SK|8296D?)$/.test(id);
   const integrated=solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);

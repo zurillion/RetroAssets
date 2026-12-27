@@ -10,3 +10,11 @@ Le quattro viste corrispondono a configurazioni diverse di una macchina da 8 KB.
 - **Giappone** · [Tastiera con katakana](https://www.masswerk.at/nowgobang/2024/japanese-attractions). Si segue l’esemplare con tasti funzione colorati, simbolo dello yen e legende giapponesi. Cornice nera e fosfori verdi secondo il censimento del 2001-8B. Il tipo preciso di registratore e la data di questa combinazione rimangono indicativi.
 
 Il CRT da 9″ è rappresentato frontalmente, con una sola fuga centrale per il piano inclinato. Il rapporto in TASTIERE.md considera entrambi i gruppi di tasti, escludendo il registratore. I marchi, le legende minute, i simboli grafici, i colori e i rapporti dimensionali sono ricostruzioni visive. Le schermate raffigurano un avvio di esempio da 8 KB, 40 × 25 celle da 8 × 8 punti. [Guida tecnica alle generazioni](https://masswerk.at/nowgobang/2024/guide-to-pets).
+
+## PET 2001-N e CBM 3000 · 1979
+
+Il nuovo piano accoglie una tastiera meccanica al posto del registratore interno. I PET 2001-8N, 16N e 32N condividono la stessa [fascia PET](https://www.tvfilmprops.co.uk/userdata/prodpics/PRODPIC-363-1.jpg). Sono tre configurazioni della stessa scheda, con 7167, 15359 e 31743 byte liberi. Il [2001-32B](https://www.vintagecomputer.net/commodore/2001-32B/CBM_2001-32B.JPG) segue la foto con sigla CBM, tastiera business, tastierino stretto e avvio in minuscolo. Per il [messaggio del BASIC 2](https://www.landley.net/history/mirror/commodore/020227ar.htm) si usano i cancelletti.
+
+- [3008](https://upload.wikimedia.org/wikipedia/commons/0/0c/CBM3008_01_mod02_res.jpg) · Scritta cbm in minuscolo, 3001 series e numero a destra.
+- [3016](https://powerhouseprops.co.uk/cdn/shop/collections/Industrial_powerhouse_props_prop_rental_hire_vintage_tv_movie_film_set_dec_computer_CMB_commodore_computing_1.jpg?v=1765539553) · [Avvio a 16 KB](https://s3lph.me/images/2022-02-09-commodore-cbm-basic-interpreter-16k.jpg).
+- [3032](https://www.retrobug.org/resource/img/systems/sys_l_com_cbm3032.webp) · [Seconda vista](https://www.softwolves.pp.se/cbm/minaburkar/pics/3032-framsida.jpg). Si adotta il layout grafico internazionale. Le piccole legende sui fronti sono semplificate.

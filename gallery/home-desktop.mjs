@@ -41,6 +41,10 @@ const profiles={
   b610:['Commodore BASIC 128 · 80 colonne',80,25,'#7effa1','none','none'],
   b710:['Commodore BASIC 128 · 80 colonne',80,25,'#7efd92','none','none',8,16],
   b720:['Commodore BASIC 256 · 80 colonne',80,25,'#7efd92','none','none',8,16],
+  petN8:['Commodore BASIC 2 · 8 KB',40,25,'#91f7b3','none','none'],
+  petN16:['Commodore BASIC 2 · 16 KB',40,25,'#91f7b3','none','none'],
+  petN32:['Commodore BASIC 2 · 32 KB',40,25,'#91f7b3','none','none'],
+  petNBusiness:['Commodore BASIC 2 · Business',40,25,'#91f7b3','none','none'],
   petOrig:['Commodore BASIC 1 · 8 KB',40,25,'#e6f4ff','none','none'],
   petJapan:['Commodore BASIC · Giappone',40,25,'#8efab1','none','none'],
   pet40:['Commodore BASIC 4.0 · 40 colonne',40,25,'#78faa4','none','none'],
@@ -294,6 +298,14 @@ export function raster(id,internal) {
     case 'b128':case 'b610':case 'b710':case 'b720':
       line(0,0,'*** commodore basic '+(key==='b720'?'256':'128')+', v4.0 ***');
       line(0,3,'ready.');block(0,4);break;
+    case 'petN8':case 'petN16':case 'petN32':case 'petNBusiness': {
+      const business=key==='petNBusiness';
+      const msg=s=>business?s.toLowerCase():s;
+      const kb=business?32:Number(key.slice(4));
+      line(0,0,msg('### COMMODORE BASIC ###'));
+      line(1,2,msg((kb*1024-1025)+' BYTES FREE'));
+      line(0,4,msg('READY.'));block(0,5);break;
+    }
     case 'petOrig':case 'petJapan':
       line(0,0,'*** COMMODORE BASIC ***');
       line(1,2,'7167 BYTES FREE');

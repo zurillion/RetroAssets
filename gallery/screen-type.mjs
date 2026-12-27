@@ -58,7 +58,7 @@ const thomson={...terminal,...rows(upper,`
   040c1424447e04 7e407c0202423c 1c20407c42423c 7e020408101010 3c42423c42423c 3c42423e020438`),
   'é':'08103c427e403c','è':'20103c427e403c','à':'20103c023e423e'};
 // PET con CRT a 12 pollici. Tratto sottile della matrice 8 × 8.
-const petBusiness={...spectrum,...rows('03417', '3c42464a52623c 3c42021c02423c 040c14247e0404 0818280808083e 7e020408102020'),
+const petBusiness={...spectrum,'#':'24247e247e2424',...rows('03417', '3c42464a52623c 3c42021c02423c 040c14247e0404 0818280808083e 7e020408102020'),
   '*':'00105438541000','.':'00000000001818'};
 // CBM-II con monitor integrato. Celle alte sedici linee, discendenti sotto la linea di base.
 const cbmHigh=rows('abcdeimorsvy0124568*,.',`
