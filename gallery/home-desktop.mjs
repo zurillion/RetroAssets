@@ -64,6 +64,8 @@ const profiles={
   electron:['BBC BASIC · MODE 6',40,25,white,black,black,8,10],
   oric:['Oric BASIC 1.0',40,28,black,white,black,6],
   atmos:['Oric BASIC 1.1',40,28,black,white,black,6],
+  ace:['Jupiter ACE · FORTH',32,24,white,black,black],
+  strat:['Hyper-Basic · esempio',40,28,white,black,black,6],
   dragon:['Dragon BASIC',32,16,'#032d09','#00ff00',black,8,12],
   mc10:['Microcolor BASIC 1.0',32,16,'#063210','#00ff00',black,8,12],
   coco3:['Extended Color BASIC 2.0',32,16,'#063210','#00ff00',black,8,12],
@@ -106,7 +108,7 @@ export function raster(id,internal) {
   if (armMode(id,key)) return armScreen(id,key);
   const is=(...keys)=>keys.includes(key);
   const style=is('b710','b720')?'cbmHigh':(key.startsWith('pet') && key!=='pet' || is('b128','b610'))?'petBusiness':is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
-    is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
+    is('memo','cart','test','atari')?'atari':is('ace','uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
     id.startsWith('Thomson_')?'thomson':is('pc128','pcw8256','pcw9512')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
@@ -358,6 +360,16 @@ export function raster(id,internal) {
     case 'coco3':
       lines(0,0,'EXTENDED COLOR BASIC 2.0','COPR. 1982, 1986 BY TANDY','UNDER LICENSE FROM MICROSOFT','AND MICROWARE SYSTEMS CORP.');
       line(0,5,'OK');block(0,6);break;
+    case 'ace':
+      line(0,0,'42 OK');line(0,23,'6 7 * .');block(7,23);break;
+    case 'strat':
+      // Pagina di esempio a caratteri, dopo il caricamento da disco.
+      rect(0,8,240,8,'#0000ff');center(1,'O R I C   T E L E S T R A T');
+      line(3,4,'HYPER-BASIC','#00ffff');line(3,6,'10 REM CARRES');
+      line(3,7,'20 FOR I=1 TO 8');line(3,8,'30 PRINT I;I*I');
+      line(3,9,'40 NEXT I');line(3,12,'RUN','#ffff00');
+      for(let i=1;i<=8;i++) line(4,13+i,i+'  '+i*i);
+      block(3,23);break;
     case 'dragon':case 'coco':case 'extended':
       if(key==='dragon') lines(0,0,'(C) 1982 DRAGON DATA LTD','16K BASIC INTERPRETER 1.0','(C) 1982 BY MICROSOFT');
       else lines(0,0,key==='coco'?'COLOR BASIC 1.0':'EXTENDED COLOR BASIC 1.1','COPYRIGHT (C) '+(key==='coco'?1980:1982)+' BY TANDY','UNDER LICENSE FROM MICROSOFT');

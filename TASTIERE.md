@@ -189,6 +189,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Oric Oric Telestrat](https://zurillion.github.io/RetroAssets/#Oric_Telestrat/tastiera) | 1396 | 1840 | 75,9% |
+| [Dragon Data Dragon 64](https://zurillion.github.io/RetroAssets/#Dragon_64/tastiera) | 1354 | 1610 | 84,1% |
+| [Jupiter Cantab Jupiter ACE](https://zurillion.github.io/RetroAssets/#Jupiter_Ace/tastiera) | 220 | 244 | 90,2% |
 | [Commodore MMF 9000](https://zurillion.github.io/RetroAssets/#Commodore_MMF_9000/tastiera) | 398 | 446 | 89,2% |
 | [Commodore SuperPET SP9000](https://zurillion.github.io/RetroAssets/#Commodore_SuperPET/tastiera) | 398 | 446 | 89,2% |
 | [Commodore PET 4016 · Fat 40](https://zurillion.github.io/RetroAssets/#Commodore_PET_4016/tastiera) | 386 | 455 | 84,8% |

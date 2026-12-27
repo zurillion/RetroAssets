@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Oric_Telestrat", "Oric", "Oric Telestrat", "#d4b8aa", "", "", "Téléstrat IQ164 64K Hyper Basic Telematic Stratsed", "Francia · QWERTY · 58 tasti"],
+  ["Dragon_64", "Dragon Data", "Dragon 64", "#c7c7e4", "", "", "D64 64K Wales", "Regno Unito · 53 tasti"],
+  ["Jupiter_Ace", "Jupiter Cantab", "Jupiter ACE", "#efb6b0", "", "", "FORTH Vickers Altwasser", "Regno Unito · 40 tasti in gomma"],
   ["Commodore_CBM_256_80", "Commodore", "CBM 256-80", "#ddd5c7", "", "", "CBM-II serie 700 USA high profile 256K 720 80 colonne BASIC 4+", "USA · 94 tasti"],
   ["Commodore_CBM_128_80", "Commodore", "CBM 128-80", "#ddd5c7", "", "", "CBM-II serie 700 USA high profile 128K 710 80 colonne BASIC 4+", "USA · 94 tasti"],
   ["Commodore_MMF_9000", "Commodore", "MMF 9000", "#e4e1d5", "", "", "PET CBM 9000 MicroMainFrame MMF9000 Waterloo 6809 6502 80 colonne", "Business · QWERTY"],
@@ -566,6 +569,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Oric_Telestrat': '1986-04',
+  'Dragon_64': '1983-11',
+  'Jupiter_Ace': '1982-09',
   'Commodore_CBM_256_80': '1983',
   'Commodore_CBM_128_80': '1983',
   'Commodore_MMF_9000': '1981',

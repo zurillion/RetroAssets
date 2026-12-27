@@ -63,7 +63,7 @@ pair('Cub','Microvitec Cub',{dosplus:'BBC_Master_512',usbasic:'BBC_Export_US',bb
 pair('CM8500','Philips CM 8500',{msx:'Philips_VG-8020'});
 pair('CM8833','Philips CM8833',{ab:'ZX_Spectrum_Plus2_AB',disk:'ZX_Spectrum_Plus3',atari:'Atari_65XE Atari_130XE Atari_800XE'});
 pair('Vision','Sinclair Vision QL',{ql:'Sinclair_QL'});
-pair('Ferguson','Ferguson TX',{oric:'Oric-1',atmos:'Oric_Atmos',dragon:'Dragon_32',uk:'ZX_Spectrum_48K ZX_Spectrum_Issue_1 ZX_Spectrum_Plus ZX_Spectrum_Portogallo DK_Tronics Timex_Computer_2048',menu:'ZX_Spectrum_128K ZX_Spectrum_128K_Colori_48K',tape:'ZX_Spectrum_Plus2',timex:'Timex_Computer_2068_Black Timex_Computer_2068_Silver'});
+pair('Ferguson','Ferguson TX',{oric:'Oric-1',atmos:'Oric_Atmos',dragon:'Dragon_32 Dragon_64',ace:'Jupiter_Ace',uk:'ZX_Spectrum_48K ZX_Spectrum_Issue_1 ZX_Spectrum_Plus ZX_Spectrum_Portogallo DK_Tronics Timex_Computer_2048',menu:'ZX_Spectrum_128K ZX_Spectrum_128K_Colori_48K',tape:'ZX_Spectrum_Plus2',timex:'Timex_Computer_2068_Black Timex_Computer_2068_Silver'});
 pair('RadioShack','Radio Shack TRS-80 Video Display',{level1:'TRS-80_Model_I',level2:'TRS-80_Model_I_Keypad TRS-80_Expanded'});
 pair('TIColor','Texas Instruments PHA4100A',{ti:'TI-99_4A'});
 pair('Trinitron','Sony Trinitron',{vic:'Commodore_VIC-20_1001 Commodore_VIC-20_PET',max:'Commodore_MAX_Machine',memo:'Atari_400',atari:'Atari_600XL Atari_XEGS',coco:'TRS-80_Color_Computer_1 TRS-80_Color_Computer_1_Logo_SX',extended:'TRS-80_Color_Computer_2 TRS-80_Color_Computer_2_64K TRS-80_White TRS-80_TDP100 TRS-80_CoCo2_US_Melted TRS-80_CoCo2_US_Full TRS-80_CoCo2_US_Tandy',mc10:'TRS-80_MC10',timex:'Timex_Sinclair_2068'});
@@ -79,7 +79,7 @@ pair('AKF52','Acorn AKF52',{"riscos31": "Acorn_A3010 Acorn_A3020 Acorn_A4000"});
 
 pair('AKF60','Acorn AKF60',{"riscos35": "Acorn_RiscPC_600 Acorn_RiscPC_Duo600", "riscos36": "Acorn_RiscPC_700 Acorn_A7000", "riscos37": "Acorn_RiscPC_StrongARM Acorn_A7000plus"});
 
-pair('Peritel','monitor RGB Péritel',{"mo5":"Thomson_MO5_Gomma Thomson_MO5_Meccanico Thomson_MO5_Platini Thomson_MO5E_Export Thomson_MO5E_Etendu", "mo5nr":"Thomson_MO5NR", "to7": "Thomson_TO7", "to70": "Thomson_TO770_Gomma Thomson_TO770_Meccanico"});
+pair('Peritel','monitor RGB Péritel',{strat:'Oric_Telestrat',"mo5":"Thomson_MO5_Gomma Thomson_MO5_Meccanico Thomson_MO5_Platini Thomson_MO5E_Export Thomson_MO5E_Etendu", "mo5nr":"Thomson_MO5NR", "to7": "Thomson_TO7", "to70": "Thomson_TO770_Gomma Thomson_TO770_Meccanico"});
 
 pair('ThomsonRGB','Thomson RGB a colori',{"mo6": "Thomson_MO6", "to8": "Thomson_TO8", "to8d": "Thomson_TO8D", "to9":"Thomson_TO9", "to9p":"Thomson_TO9plus"});
 
