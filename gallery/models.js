@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Apple_IIGS", "Apple", "Apple IIGS", "#c8d6ed", "", "", "Apple IIgs II GS 2GS ADB 65C816", "USA · Apple Desktop Bus Keyboard A9M0330"],
+  ["Apple_IIIPlus", "Apple", "Apple III Plus", "#d9c6a9", "", "", "Apple /// Plus III+ 3+ SOS Business BASIC", "USA · 75 tasti"],
+  ["Apple_III", "Apple", "Apple III", "#d9c6a9", "", "", "Apple /// 3 SOS Business BASIC", "USA · 74 tasti"],
   ["Apple_IIPlus", "Apple", "Apple II Plus", "#e6cead", "", "", "Apple 2 Plus Apple ][+ II+ Applesoft", "USA · QWERTY"],
   ["Apple_II", "Apple", "Apple II", "#e6cead", "", "", "Apple 2 Apple ][ Integer BASIC", "USA · QWERTY"],
   ["Apple_1", "Apple", "Apple I", "#b4d7b8", "", "", "Apple-1 Apple 1 Wozniak 6502 Byte Shop", "Datanetics ASCII · accessorio di esempio"],
@@ -582,6 +585,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Apple_IIGS': '1986-09',
+  'Apple_IIIPlus': '1983-12',
+  'Apple_III': '1980-11',
   'Apple_IIPlus': '1979-06',
   'Apple_II': '1977-06',
   'Apple_1': '1976-07',

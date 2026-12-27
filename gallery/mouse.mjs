@@ -96,6 +96,7 @@ function mouseName(id) {
   return fruit[id] ? "Apple USB Mouse M4848 · "+fruit[id][1] : models[type(id)][0];
 }
 function type(id) {
+  if (id==='Apple_IIGS') return 'adb';
   if (id.startsWith('NeXT')) return id.startsWith('NeXTstationTurbo')?'nextADB':'next';
   if (id==='Thomson_TO9') return 'to9';
   if (id==='Thomson_TO9plus') return 'to9p';
@@ -304,6 +305,8 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
   let target=right-35*s, ty=my-39*s;
   if (id.startsWith('NeXT')) {
     target=right-12*s; ty=bottom-119*s;
+  } else if (id==='Apple_IIGS') {
+    target=right-62*s; ty=bottom-117*s;
   } else if (kind==='arc'||kind==='rpc') {
     target=right-31*s; ty=bottom-(id==='Acorn_A4'?182:146)*s;
   } else if (kind==='ball') {

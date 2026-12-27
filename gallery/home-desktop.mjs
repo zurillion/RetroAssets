@@ -35,6 +35,9 @@ const profiles={
   woz:['Apple-1 · Woz Monitor',40,24,white,black,black,7],
   integer:['Integer BASIC',40,24,white,black,black,7],
   a2plus:['Applesoft BASIC · Disk II',40,24,white,black,black,7],
+  sos:['SOS · Business BASIC',80,24,phosphor,black,black,7],
+  sosPlus:['SOS · System Utilities',80,24,phosphor,black,black,7],
+  gs:['IIGS · Avvio senza disco',40,24,white,'#181ab0','#181ab0',7],
   apple:['Applesoft BASIC · fosfori verdi',40,24,phosphor,black,black,7],
   color:['Applesoft BASIC',40,24,white,black,black,7],
   memo:['Atari Memo Pad',40,24,'#ace8ff','#123fa8',black],
@@ -144,6 +147,21 @@ export function raster(id,internal) {
     case 'c128':case 'vdc':
       ['COMMODORE BASIC V7.0 122365 BYTES FREE','(C)1985 COMMODORE ELECTRONICS, LTD.','(C)1977 MICROSOFT CORP.','ALL RIGHTS RESERVED'].forEach((s,i)=>center(i+1,s));
       line(0,6,'READY.');block(0,7);break;
+    case 'sos':
+      lines(0,0,'APPLE /// BUSINESS BASIC','',']PRINT 1024*8',' 8192',']');
+      block(1,4);break;
+    case 'sosPlus':
+      line(1,0,'Apple /// Utilities');line(34,0,'Main Menu');line(67,0,'Version 1.1');
+      line(1,2,'(C) 1980, 1981 Apple Computer');line(60,2,'All Rights Reserved');
+      rect(154,64,203,8,fg);line(22,8,'D - Device handling commands',bg);
+      lines(22,10,'F - File handling commands','','S - System Configuration Program (SCP)','','Q - Quit');
+      line(2,20,'Press: ? for Help');line(2,22,'Please select a command: Device handling commands');break;
+    case 'gs':
+      center(8,'Check startup device!');
+      rect(8,117,202,1,white);rect(217,113,55,1,white);
+      ['0000100','0001000','0110110','1111100','1111100','1111110','0110110'].forEach((row,y)=>{
+        for(let x=0;x<7;x++) if(row[x]==='1') rect(210+x,111+y,1,1,white);
+      });break;
     case 'woz':
       lines(0,0,'\\','FF00.FF0F','', 'FF00: D8 58 A0 7F 8C 12 D0 A9','FF08: A7 8D 11 D0 8D 13 D0 C9');
       line(0,5,'@');break;

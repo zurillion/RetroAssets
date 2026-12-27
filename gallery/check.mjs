@@ -380,6 +380,11 @@ for(const id of others){
   if (id.startsWith('Osborne_')) {
     checkSymmetry('SVG/'+id+'.svg',['valigia','faccia','coperchio','piano']);
   }
+  if (id.startsWith('Apple_III')) {
+    const path='SVG/'+id+'.svg';
+    checkSymmetry(path,['ponte']);
+    check(read(path).toString().match(/id="tasto-\d+"/g)?.length===(id==='Apple_III'?74:75),'Tastiera Apple III · '+id);
+  }
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);

@@ -42,6 +42,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Apple IIGS](https://zurillion.github.io/RetroAssets/#Apple_IIGS/tastiera) | 380 | 284 | 133,8% |
 | [Apple I](https://zurillion.github.io/RetroAssets/#Apple_1/tastiera) | 305 | 394 | 77,4% |
 | [Osborne Executive](https://zurillion.github.io/RetroAssets/#Osborne_Executive/tastiera) | 500 | 500 | 100,0% |
 | [Osborne 1A](https://zurillion.github.io/RetroAssets/#Osborne_1_A/tastiera) | 500 | 500 | 100,0% |
@@ -193,6 +194,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Apple III Plus](https://zurillion.github.io/RetroAssets/#Apple_IIIPlus/tastiera) | 351,5 | 444 | 79,2% |
+| [Apple III](https://zurillion.github.io/RetroAssets/#Apple_III/tastiera) | 351,5 | 444 | 79,2% |
 | [Apple II Plus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus/tastiera) | 1539 | 2304 | 66,8% |
 | [Apple II](https://zurillion.github.io/RetroAssets/#Apple_II/tastiera) | 1539 | 2304 | 66,8% |
 | [Osborne 4 Vixen](https://zurillion.github.io/RetroAssets/#Osborne_Vixen/tastiera) | 330 | 330 | 100,0% |

@@ -50,11 +50,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 184 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 185 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 406 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 409 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,22 +66,23 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 407 disegni, varianti comprese. Su 240 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 167 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 410 disegni, varianti comprese. Su 243 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 167 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 190 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 193 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
 | Commodore | I VIC-20 usano 22 colonne, i C64 il BASIC V2, i 116, 16 e Plus/4 il V3.5. Il 128 usa 40 colonne, i D e DCR il VDC a 80. Per il [MAX](https://www.c64-wiki.com/wiki/MAX_Machine) è inserita la cartuccia BASIC. SX-64 ed Educator usano il tubo integrato. |
-| Apple II | Monitor II e IIc verdi, AppleColor Composite Monitor IIc in finitura platino sul Plus. Esempio di programma Applesoft. |
+| [Apple](APPLE-CLASSICI.md) | Sanyo per Apple I e II Plus, Sony per II. Monitor II e IIc verdi per IIe e IIc, AppleColor Composite per IIc Plus. Monitor III per III e III Plus, AppleColor RGB per IIGS. |
+| [Osborne](OSBORNE.md) | CRT integrato da 5″ sul primo modello e sul successivo 1A, 7″ su Executive e Vixen. |
 | Atari 8 bit | Memo Pad sul 400, cartuccia BASIC sull’800, [autodiagnosi](https://www.atarimania.com/machines/atari-400-800-xl-xe/faq/20) sul 1200XL, BASIC sugli altri XL e XE. XEGS con tastiera collegata. |
 | NeXT | [Cubi e NeXTstation con MegaPixel Display](NEXT.md) · Workspace, 1120 × 832. |
 | Olivetti | [Prodest PC 128](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Olivetti_Prodest_PC_128) con TV Soundcolor e menu SIMIV. [Prodest PC 128 S](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Olivetti_Prodest_PC_128S) con il monitor monocromatico da 12″ e la scena della pubblicità italiana. |
-| Acorn, Amstrad, Oric, Philips | Microvitec Cub per BBC ed Electron, CTM 640 per CPC 464, TV Ferguson TX per Oric e [Philips CM 8500](https://www.msx.org/wiki/Philips_CM_8500) per MSX. [Philips VG-8020](https://www.valoroso.it/en/philips-vg-8020-msx-computer/) in MSX BASIC. |
+| Acorn, Amstrad, Oric, Philips | Microvitec Cub per BBC ed Electron, CTM 640 per CPC 464, TV Ferguson TX per Oric-1, Atmos e Jupiter ACE, RGB Péritel per [Telestrat](OTTO-BIT.md) e [Philips CM 8500](https://www.msx.org/wiki/Philips_CM_8500) per MSX. [Philips VG-8020](https://www.valoroso.it/en/philips-vg-8020-msx-computer/) in MSX BASIC. |
 | Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo 1 e 2, TDP-100, MC-10 e Dragon, [CM-8 per il CoCo 3](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#TRS-80_CoCo3). [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-I 55 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+I 61 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -272,6 +273,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1980 | [TRS-80 Color Computer 1](https://www.trs-80.org/color-computer-1.html) |
 | Luglio 1980 | [TRS-80 Model III](https://zurillion.github.io/RetroAssets/#TRS-80_M3) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
 | Ottobre 1980 | [VIC-1001 giapponese](https://www.masswerk.at/misc/vic-1001-kana.html) · prima versione della famiglia, con [katakana e yen](https://www.vic-20.it/wp-content/uploads/2020/12/vic_1001_japan_1.jpg) |
+| Novembre 1980 | [Apple III](APPLE-CLASSICI.md) · Prime consegne. |
 | 1981 | [CBM 8096-SK, SuperPET SP9000 e MMF 9000](PET.md) · due fasce SK e due modalità di lavoro dei sistemi Waterloo. |
 | 1981 | [PET 4032 Fat 40](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_017_1981_Oct.pdf#page=142) · anno della versione da 12″. [CBM 8096](https://collection.sciencemuseumgroup.org.uk/objects/co8411188) · data indicativa del museo, [targhetta specifica](https://www.vintagecomputer.net/commodore/8096/CBM_8096_label.jpg). |
 | 1981 | [CBM 8032-SK](https://www.iser.fau.de/2023/03/10/neuzugang-commodore-8032-sk-mit-ext-525-floppylaufwerk-i1901/) · anno indicativo dell’esemplare ISER, tastiera separata. |
@@ -309,6 +311,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1983 | [Timex Sinclair 2068](https://www.timexsinclair.com/computers/timex-sinclair-2068/) · [Versione americana](https://loadzx.com/timexcomputerworld/ts2068/). |
 | Novembre 1983 | [Atari 600XL](https://www.atarimuseum.de/600xl.htm) · presentato al Summer CES di giugno. Per il mercato statunitense si segue il mese indicato dal museo, mentre [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta ottobre o novembre |
 | Novembre 1983 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P) · Trasportabile con CRT da 9″ e tastiera staccabile. [Fonti](RADIOSHACK.md). |
+| Dicembre 1983 | [Apple III Plus](APPLE-CLASSICI.md) · Tastiera rivista. |
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
 | 1984 | [CBM 8296-D](https://www.esocop.org/model.php?id=150) · anno indicato da ESOCOP per la versione a doppio floppy. |
 | 1984 | [ZX Spectrum portoghese](https://loadzx.com/timexcomputerworld/zxspectrum/) · Variante con scocca nera ricavata dallo stampo del TS 1500 e targhetta argentata. [Anno di produzione indicativo](https://www.sinclaircollection.site/?page_id=425), mese non documentato. |
@@ -369,6 +372,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · prima tastiera, mese di vendita incerto |
 | Luglio 1986 | [Color Computer 3](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo3) · 128 KB con video RGB e CM-8. [Fonti](RADIOSHACK.md). |
 | Seconda metà 1986 | [Commodore 128DCR](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/commodore-128d) · versione in acciaio, mese incerto |
+| Settembre 1986 | [Apple IIGS](APPLE-CLASSICI.md) · Tastiera e mouse ADB. |
 | Settembre 1986 | [ZX Spectrum +2](https://z00m.speccy.cz/files/ZXF11.pdf#page=18) · [Grigio, con comandi sul registratore](https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus2_(retouched).jpg). |
 | Settembre 1986 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact) · Unità disco da 3½″ separata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/MasterCompact.html). |
 | Novembre 1986 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV) · Postazione Domesday, Philips VP415 e trackerball. [Fonte](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html). |

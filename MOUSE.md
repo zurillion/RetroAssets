@@ -1,6 +1,6 @@
 # Mouse e proporzioni
 
-Il mouse è presente su 184 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
+Il mouse è presente su 185 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
 
 Le misure sono larghezza × lunghezza del corpo in millimetri, escluso il cavo. Per i modelli Commodore e per i mouse ottici Apple le misure sono stime. Gli abbinamenti descrivono una configurazione tipica, con possibili variazioni per lotto, paese e periodo di vendita.
 
@@ -8,6 +8,7 @@ Le postazioni Duo Dock e Duo Dock II usano rispettivamente Apple Desktop Bus Mou
 
 | Esempio | Periferica e abbinamenti | Corpo | Riferimento |
 |---|---|---:|---|
+| [Apple IIGS](https://zurillion.github.io/RetroAssets/#Apple_IIGS/mouse) | Apple Desktop Bus Mouse · un pulsante | 53 × 97 | [Smithsonian](https://www.si.edu/object/apple-iigs-keyboard-and-mouse%3Anmah_553248) |
 | [NeXT Computer](https://zurillion.github.io/RetroAssets/#NeXT_Computer/mouse) | NeXT Mouse a due pulsanti | 60 × 86 | [The Henry Ford](https://www.thehenryford.org/collections/explore/artifact/425976) |
 | [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo/mouse) | NeXT ADB Mouse, anche sulla Turbo Color | ≈ 68 × 84 | [Foto](https://www.okqubit.net/machines/img/next_adb-mouse.jpg) |
 | [Risc PC](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_600/mouse) | Acorn a tre pulsanti, serie Risc PC e A7000 | ≈ 65 × 108 | [Scheda Acorn](https://4corn.co.uk/articles/websites/www95/acorn/store/machines/specs/A7000s.html) |

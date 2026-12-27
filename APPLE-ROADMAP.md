@@ -29,7 +29,7 @@ Il conteggio riguarda le configurazioni da scrivania già presenti. Condividere 
 
 - [ ] **Varianti**. Confrontare i Performa con LC, Quadra e Power Macintosh, le versioni per la scuola e per i mercati esteri, in particolare il Giappone. Controllare anche le tastiere locali. Per modelli indistinguibili esternamente registrare l’alias nella ricerca o nelle note. Servono fotografie di differenze visibili per motivare un nuovo disegno.
 - [ ] **Server**. Censire Apple Workgroup Server, Macintosh Server G3 e G4, Xserve G4 e G5, incluse le configurazioni Cluster Node. Separare le scocche in comune con i desktop dalle macchine rack. Verificare unità, spie, porte e dotazione reale prima di proporre monitor e periferiche.
-- [ ] **Apple precedenti e paralleli al Mac**. Aprire un filone autonomo per Apple I, Apple II, II Plus, IIe, IIc, IIc Plus, IIGS, III e III Plus. Per Apple I distinguere la scheda dai contenitori costruiti dai proprietari. Per i successivi documentare monitor, tastiere, controller, floppy e schermate di avvio.
+- [x] **Apple precedenti e paralleli al Mac**. [Fonti e scelte](APPLE-CLASSICI.md) per Apple I, II, II Plus, III, III Plus e IIGS. IIe, IIc e IIc Plus erano già presenti. [Verifiche aperte](INCERTEZZE.md).
 - [ ] **Verifica fotografica**. Affinare le quote stimate del mouse Lisa, le legende JLPGA e le misure di profili e coperchi, soprattutto quando si trovano nuove fotografie ortogonali. Per JLPGA è confermato solo l’anno. Le scene accese sono ricostruzioni e i dettagli come feritoie e connettori sono semplificati.
 
 ## Controlli per ripartire
