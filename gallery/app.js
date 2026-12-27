@@ -39,6 +39,8 @@ catalogLink.setAttribute('aria-current','page');
 const devices = !consoles && catalogLink.dataset.catalog
   ? peripheralItems(catalogueAll.flatMap(item=>item.variants || [item]),mode) : null;
 if (consoles) {
+  $('show-mouse').parentElement.hidden = true;
+  $('show-side').parentElement.hidden = true;
   document.title = 'Console · RetroAssets';
   $('heading').textContent = 'Console';
   grid.setAttribute('aria-label','Console');

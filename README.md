@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 468 disegni, varianti comprese. Su 290 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 176 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 473 disegni, varianti comprese. Su 295 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 176 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Per i 251 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Per i 256 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -323,6 +323,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1983 | [Atari 1200XL](https://www.atarimuseum.de/xl.htm) · primo modello della serie XL. Le proporzioni della scocca seguono le [specifiche Atari del dicembre 1982](https://atarimuseum.ctrl-alt-rees.com/computers/8bits/1200xl/1200XL_Test_Spec-23DEC82.pdf#page=2), la disposizione dei comandi è ricavata dalle fotografie |
 | Aprile 1983 | [Osborne Executive](OSBORNE.md) · Presentazione. |
 | Aprile 1983 | [TRS-80 Model 4](https://zurillion.github.io/RetroAssets/#TRS-80_M4) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
+| Giugno 1983 | [Mattel Aquarius](https://zurillion.github.io/RetroAssets/?catalogo=console#Mattel_Aquarius) · [Configurazione e fonti](CONSOLE.md) |
+| Luglio 1983 | [Nintendo Famicom](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_Famicom) · [Configurazione e fonti](CONSOLE.md) |
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
 | Settembre 1983 | [Timex Sinclair 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/) · Consegne rinviate da luglio. [Tastiera e scocca](https://loadzx.com/timexcomputerworld/ts1500/). |
 | Settembre 1983 | [TRS-80 Colour Computer 2](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2) · Data della famiglia, versioni con scocca lunga. [Fonti](RADIOSHACK.md). |
@@ -378,6 +380,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1985 | [Amstrad PCW 8256](https://www.computinghistory.org.uk/det/528/Amstrad-PCW-8256/) · lettore verticale e CRT verde. |
 | Settembre 1985 | [Sinclair ZX Spectrum 128K](https://www.computinghistory.org.uk/det/2584/sinclair-zx-spectrum-128/) · debutto in Spagna, seguito dal lancio britannico nel gennaio 1986 |
 | Settembre 1985 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000) · Prime consegne secondo il museo, due mesi dopo la presentazione di luglio. [Tastiera USA](https://bboah.claunia.com/a1000keyus_big.jpg) con tastierino a tre colonne. La [tastiera da circa 405 mm](https://collections.ingenium.ca/en/id/2002.0381.003/) rientra tra i supporti dello [chassis da 451 mm](https://www.esocop.org/model.php?id=116). Supporti e cavo sono stimati. Il frontale è separato dalla vista dall’alto. [Fonte](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/amiga-1000) |
+| Ottobre 1985 | [Nintendo Entertainment System](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_NES) · [Configurazione e fonti](CONSOLE.md) |
 | Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Dicembre 1985 | [Commodore 128D](https://www.computinghistory.org.uk/det/7652/Commodore-128D/) · versione europea con scocca in plastica e maniglia |
@@ -418,6 +421,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Metà 1987 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · periodo indicativo per la nuova tastiera |
 | 1987 | [Olivetti Prodest PC 128 S](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC_128S) · Variante italiana del Master Compact. [Fonte](https://www.esocop.org/model.php?id=312). |
 | 1987 | [Acorn Archimedes A440](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A440) · Serie professionale con disco da 20 MB. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A400.html). |
+| 1987 | [Sega Master System](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Master_System) · [Configurazione e fonti](CONSOLE.md) |
 | Marzo 1987 | [Apple Macintosh SE](https://zurillion.github.io/RetroAssets/#Macintosh_SE) · [Due lettori da 800 KB o un lettore e disco rigido](https://macdat.net/macintosh/compactmac/se.php). Per SE e SE/30 è stata scelta la tastiera ADB statunitense [Apple M0116](https://commons.wikimedia.org/wiki/File:Apple_(Standard)_Keyboard_M0116.jpg). Tinte, proporzioni, caratteri e percorso del cavo sono stimati dalle foto. |
 | Marzo 1987 | [Apple Macintosh II](https://zurillion.github.io/RetroAssets/#Macintosh_II) · [Presentato il 2 marzo](https://support.apple.com/en-euro/112188). Cabinet largo con due lettori da 800 KB. Per la serie II le viste mostrano scocca e tastiera USA collegate, con il frontale riportato in basso alla stessa scala. Dimensioni del cabinet dalle schede Apple, tinte, scanalature, scritte e percorso del cavo ADB stimati dalle fotografie. Tastiera Apple M0116 fino al IIfx incluso. |
 | Marzo 1987 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000_varianti) · La famiglia comprende [A2500](https://www.esocop.org/model.php?id=156) (1989 secondo ESOCOP, dopo la presentazione del 1988) e [A1500](https://www.esocop.org/model.php?id=305) (1990). Mese incerto per entrambi. Per confrontare i tre frontali si usa la stessa tastiera USA, anche sul modello britannico, come ricostruzione. [Fonte](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-2000/) |
@@ -431,6 +435,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1987 | [Atari MEGA ST2 e ST4](https://www.atarimuseum.de/megast.htm) · uscita USA secondo la cronologia narrativa del museo, dopo il lancio europeo. La scheda tecnica riporta ottobre |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | 1987 | [ZX Spectrum +2A](https://www.computinghistory.org.uk/det/32520/Sinclair-ZX-Spectrum-2A/) · Mese incerto. [Simboli sopra i pulsanti](https://oldcomputer.info/8bit/zxplus2/index.htm). Vista superiore britannica condivisa con il [+2B](https://www.computinghistory.org.uk/det/48441/Sinclair-ZX-Spectrum-2B/). La sigla sul coperchio resta +2. |
+| Ottobre 1987 | [NEC PC Engine](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PC_Engine) · [Configurazione e fonti](CONSOLE.md) |
 | Giugno 1988 | [IBM PS/2 Model 70 · annuncio del 2 giugno](SERIE.md#ibm--personal-system2) |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |
 | 1988 | [Olivetti M15 Plus](SERIE.md#olivetti--dieci-configurazioni) · LCD retroilluminato, due floppy. Anno del [catalogo Olivetti](https://www.museotecnologicamente.it/wp-content/uploads/M15_Depliant_inglese.pdf#page=4). |

@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["NEC_PC_Engine", "NEC", "NEC PC Engine", "#d8654c", "", "", "Console Hudson Soft PI-TG001 Japan TurboGrafx"],
+  ["Sega_Master_System", "Sega", "Sega Master System", "#b34139", "", "", "Console Power Base SMS 1 PAL Europa"],
+  ["Nintendo_NES", "Nintendo", "Nintendo Entertainment System", "#ae3a3b", "", "", "Console NES NES-001 toaster front loader USA"],
+  ["Nintendo_Famicom", "Nintendo", "Nintendo Famicom", "#ac3441", "", "", "Console Family Computer Famicon HVC-001 Japan"],
+  ["Mattel_Aquarius", "Mattel", "Mattel Aquarius", "#4778bc", "", "", "Console Radofin 5931 Microsoft BASIC Mini Expander", "USA · QWERTY"],
   ["ColecoVision", "Coleco", "ColecoVision", "#54759e", "", "", "Console Coleco Vision CBS USA"],
   ["Mattel_Intellivision", "Mattel", "Mattel Intellivision", "#997448", "", "", "Console Master Component 2609 Mattel Electronics"],
   ["Philips_G7000", "Philips", "Philips Videopac G7000", "#b43c3a", "", "", "Console G 7000 Odyssey 2 Videopac Computer", "Membrana · QWERTY"],
@@ -658,6 +663,11 @@ const releases = {
   Philips_G7000: '1978-12',
   Mattel_Intellivision: '1979',
   ColecoVision: '1982-08',
+  Mattel_Aquarius: '1983-06',
+  Nintendo_Famicom: '1983-07',
+  Nintendo_NES: '1985-10',
+  Sega_Master_System: '1987',
+  NEC_PC_Engine: '1987-10',
   'Cambridge_Z88': '1987-06',
   'Sharp_MZ2500': '1985-10',
   'Sharp_MZ80B': '1981-04',
@@ -1139,6 +1149,11 @@ const consoleFamilies = new Set([
   'Philips_G7000',
   'Mattel_Intellivision',
   'ColecoVision',
+  'Mattel_Aquarius',
+  'Nintendo_Famicom',
+  'Nintendo_NES',
+  'Sega_Master_System',
+  'NEC_PC_Engine',
 ]);
 const controllerLabels = {
   paddle: 'Comando a manopole', disco: 'Comando a disco', secondo: 'Controller II',

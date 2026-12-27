@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 209 computer con tastiera separata e 242 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 209 computer con tastiera separata e 243 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -233,6 +233,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
 | [Philips Videopac G7000](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7000/tastiera) | ≈ 222 | ≈ 318 | 69,7% |
+| [Mattel Aquarius](https://zurillion.github.io/RetroAssets/#Mattel_Aquarius/tastiera) | ≈ 202 | ≈ 340 | 59,5% |
 | [Cambridge Z88](https://zurillion.github.io/RetroAssets/#Cambridge_Z88/tastiera) | 285 | 294 | 96,9% |
 | [Sharp MZ-80B](https://zurillion.github.io/RetroAssets/#Sharp_MZ80B/tastiera) | 388 | 450 | 86,2% |
 | [Olivetti Quaderno](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno/tastiera) | 197 | 210 | 93,8% |

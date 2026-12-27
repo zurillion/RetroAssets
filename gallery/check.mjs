@@ -202,7 +202,7 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = ["Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
+    const yearOnly = ["Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
       'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24',
       'Olivetti_M240', 'Olivetti_Quaderno', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_M15Plus', 'Olivetti_Prodest_PC1', 'Sony_HB75P',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
