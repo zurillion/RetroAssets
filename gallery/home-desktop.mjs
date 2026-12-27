@@ -29,7 +29,8 @@ const profiles={
   om20:['PCOS · 64 colonne',64,16,'#e9f4ff','#111615','#111615',8,16],
   om24:['MS-DOS · 80 colonne',80,25,phosphor,'#062315','#062315',8,16],
   om21:['MS-DOS · ambra',80,25,'#ffc34f','#16110a','#16110a',8,16],
-  om15:['MS-DOS · LCD',80,25,'#1c241f','#90a18a','#90a18a',8,8],
+  om15:['MS-DOS 3.20 · LCD',80,25,'#242911','#97a939','#97a939',8,8],
+  om15plus:['MS-DOS 3.30 · LCD retroilluminato',80,25,'#1c2a22','#bbca8d','#bbca8d',8,8],
   opc1:['MS-DOS · CGA',80,25,phosphor,'#062315','#062315',8,8],
   ep64:['IS-BASIC · Sixty Four',40,25,'#00ffd7',black,black,8,9],
   ep128:['IS-BASIC · One Two Eight',40,25,'#00ffd7',black,black,8,9],
@@ -218,8 +219,8 @@ export function raster(id,internal) {
       break;
     case 'om20':
       lines(0,1,'System Configuration:','','  Total memory size:    128K Bytes.','  Display type:         Black and white.','  Disk drives:          2 units.','','PCOS','','>');block(1,9);break;
-    case 'om15':case 'om24':case 'om21':case 'opc1': {
-      const ver=key==='opc1'?'3.30':key==='om15'?'3.20':'2.11';
+    case 'om15plus':case 'om15':case 'om24':case 'om21':case 'opc1': {
+      const ver=is('opc1','om15plus')?'3.30':key==='om15'?'3.20':'2.11';
       lines(0,1,'A>VER','','MS-DOS Version '+ver,'','A>');block(2,5);break;
     }
     case 'ep64':case 'ep128': {
@@ -612,13 +613,14 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:key==='om10'?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
-  const pad=is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
+  const lcdOlivetti=is('om10','om15','om15plus');
+  const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:lcdOlivetti?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
+  const pad=is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdOlivetti?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 
   // Sugli Educator il bordo del segnale segue la curvatura del vetro del PET.
   const background=is('green','pet')
     ? `<path d="M12 4Q50 -2 88 4Q97 5 98 18Q102 50 98 82Q97 95 88 96Q50 102 12 96Q3 95 2 82Q-2 50 2 18Q3 5 12 4Z" fill="${border}"/>`
-    : `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${key==='om10'?0:a/29}" fill="${border}"/>`;
+    : `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${lcdOlivetti?0:a/29}" fill="${border}"/>`;
   return `${background}
 <svg x="${x+a*(1-pad)/2}" y="${y+b*(1-pad)/2}" width="${a*pad}" height="${b*pad}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-label="${label}">
 <defs>${type.defs()}</defs><rect width="${w}" height="${h}" fill="${bg}"/>${art}</svg>`;

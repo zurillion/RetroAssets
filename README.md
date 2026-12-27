@@ -54,7 +54,7 @@ Per 201 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 448 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 449 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 451 disegni, varianti comprese. Su 277 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 172 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 452 disegni, varianti comprese. Su 277 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 173 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 234 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 235 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -416,6 +416,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | 1987 | [ZX Spectrum +2A](https://www.computinghistory.org.uk/det/32520/Sinclair-ZX-Spectrum-2A/) · Mese incerto. [Simboli sopra i pulsanti](https://oldcomputer.info/8bit/zxplus2/index.htm). Vista superiore britannica condivisa con il [+2B](https://www.computinghistory.org.uk/det/48441/Sinclair-ZX-Spectrum-2B/). La sigla sul coperchio resta +2. |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |
+| 1988 | [Olivetti M15 Plus](SERIE.md#olivetti--sette-configurazioni) · LCD retroilluminato, due floppy. Anno del [catalogo Olivetti](https://www.museotecnologicamente.it/wp-content/uploads/M15_Depliant_inglese.pdf#page=4). |
 | 1988 | [Olivetti Prodest PC1](SERIE.md) |
 | 1988 | [Commodore 64G](https://www.sidspieler.de/c64g.html) · mercato di lingua tedesca, mese incerto |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
