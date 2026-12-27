@@ -360,6 +360,10 @@ for(const id of others){
     for (const path of [source,powered[source]?.path].filter(Boolean))
       checkSymmetry(path,['scocca','vano-tasti','bordo-frontale']);
   }
+  if (id.startsWith('Commodore_Educator_64')) {
+    for (const path of [source,powered[source]?.path].filter(Boolean))
+      checkSymmetry(path,['scocca','cornice','fascia','piano-tasti','promemoria','bordo-frontale','zoccolo']);
+  }
   const p=homeScene(id);
   checkScreen(source, p);
   const {label}=p;

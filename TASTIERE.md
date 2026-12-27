@@ -32,7 +32,7 @@ Per le tastiere USB le larghezze sono stime arrotondate. La M2452 compatta misur
 
 ## Rapporti nei disegni
 
-Per i TRS-80 Model III, 4 e 4D il rapporto è quello del piano tasti prima della proiezione prospettica.
+Per i TRS-80 Model III, 4 e 4D e per i Commodore Educator 64, PET 64 e CBM 4064 il rapporto è quello del piano tasti prima della proiezione prospettica.
 
 Le tabelle riportano unità SVG arrotondate e il loro rapporto, senza i margini della pagina. Il decimale serve a confrontare i disegni. Dove mancano quote fisiche abbinate, la proporzione resta una stima. Le viste di dettaglio vengono ingrandite indipendentemente dal visualizzatore, quindi la loro dimensione sullo schermo non indica la scala.
 

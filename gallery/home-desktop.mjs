@@ -382,7 +382,11 @@ export function raster(id,internal) {
   const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:[6,7,88,86]):[-261,-193,522,386];
   const pad=key==='pc128'?0.81:border===bg?0.93:0.83;
 
-  return `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${a/29}" fill="${border}"/>
+  // Sugli Educator il bordo del segnale segue la curvatura del vetro del PET.
+  const background=is('green','pet')
+    ? `<path d="M12 4Q50 -2 88 4Q97 5 98 18Q102 50 98 82Q97 95 88 96Q50 102 12 96Q3 95 2 82Q-2 50 2 18Q3 5 12 4Z" fill="${border}"/>`
+    : `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${a/29}" fill="${border}"/>`;
+  return `${background}
 <svg x="${x+a*(1-pad)/2}" y="${y+b*(1-pad)/2}" width="${a*pad}" height="${b*pad}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-label="${label}">
 <defs>${type.defs()}</defs><rect width="${w}" height="${h}" fill="${bg}"/>${art}</svg>`;
 }
