@@ -2,6 +2,12 @@
 
 I [TRS-80 classici e i Color Computer](RADIOSHACK.md) sono in galleria. Le cinque sezioni qui sotto sono proposte. La numerazione riprende il piano di lavoro. Per ogni famiglia conviene partire da una macchina rappresentativa e confrontare poi i modelli vicini con fotografie e cataloghi, prima di decidere quali varianti meritino una scheda.
 
+## Come leggere le sigle
+
+- **Model II e CoCo 2** appartengono rispettivamente alla linea aziendale e a quella domestica.
+- **Model 100, System 100 e Tandy 1000** identificano un portatile a batterie, un parente del Color Computer e una famiglia di PC DOS.
+- **PC-1** indica un Pocket Computer. **4P** è il trasportabile della famiglia Model 4.
+
 ## 3 · Computer da ufficio
 
 **Perché manca il II fra il Model I e il III?** Nel 1979 Radio Shack usò questo numero per una linea destinata alle aziende. Il [Model II](https://www.trs-80.org/model-2.html) ha un CRT incorporato, una tastiera separata e un vistoso lettore da 8″ a fianco del video. Aveva una propria versione di TRSDOS. Un ufficio poteva usarlo per contabilità, inventario e fatturazione.
@@ -32,7 +38,7 @@ Il [Tandy 2000](https://www.homecomputermuseum.nl/en/collectie/tandy/tandy-2000/
 
 Il **Tandy 1000** portò nelle case una grafica a 16 colori e un sonoro a più voci affini a quelli dell’IBM PCjr. Molti giochi DOS prevedevano una modalità Tandy. Il 1000 originale ha la tastiera separata. Il **1000 EX** integra tastiera e lettore da 5¼″, il **1000 HX** passa al 3½″. Le foto della [serie 1000](https://dosdays.co.uk/computers/Tandy%201000/tandy1000.php) illustrano il ritorno al formato desktop con l’SX e le opzioni video.
 
-**Scelta proposta** · 2000, 1000, EX, HX. Poi SX e TX, SL e TL, infine RL, RLX e RSX. Per ogni modello scegliere il monitor in base all’uscita video e verificare la versione di DeskMate o MS-DOS. In particolare i lettori laterali di EX e HX suggeriscono una vista di fianco.
+**Scelta proposta** · 2000, 1000, EX, HX. Poi SX e TX, SL e TL, infine RL, RLX e RSX. Per ogni modello scegliere il monitor in base all’uscita video e verificare la versione di DeskMate o MS-DOS. Come documenta [80 Micro nell’aprile 1988](https://colorcomputerarchive.com/repo/Documents/Magazines/80%20Micro/1988/80%20Micro%20-%208804%20-%20April%201988.pdf#page=43), il lettore dell’EX è sul lato destro, quello dell’HX è sul frontale. Per mostrare questa differenza servono due inquadrature diverse.
 
 ## 7 · PC da lavoro, laptop e multimedia
 
