@@ -155,6 +155,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = entry.id.startsWith('Thomson_') || [
+      'NeXTcubeTurbo',
       'Acorn_Archimedes_A440',
       'BBC_Export_US',
       'BBC_Export_DE',

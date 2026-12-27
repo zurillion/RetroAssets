@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["NeXTcubeTurbo", "NeXT", "NeXTcube Turbo", "#80828c", "", "", "68040 a 33 MHz nel medesimo chassis, documentato a marzo senza attribuire un mese di debutto NeXTSTEP MegaPixel", "USA · AAE"],
+  ["NeXTcube", "NeXT", "NeXTcube", "#80828c", "", "", "Annuncio del 68040 a 25 MHz, disponibilità prevista per novembre NeXTSTEP MegaPixel", "USA · AAE"],
+  ["NeXT_Computer", "NeXT", "NeXT Computer", "#80828c", "", "", "Presentazione del cubo con 68030 a 25 MHz e unità magneto-ottica, sistema 1.0 del 1989 NeXTSTEP MegaPixel", "USA · ABP"],
   ["Thomson_TO9plus", "Thomson", "TO9+", "#d7d4c9", "", "", "SIMIV 6809E crayon optique souris Thomson", "AZERTY separata · 81 tasti"],
   ["Thomson_TO9", "Thomson", "TO9", "#d7d4c9", "", "", "SIMIV 6809E crayon optique souris Thomson", "AZERTY separata · 81 tasti"],
   ["Thomson_TO8D", "Thomson", "TO8D", "#d7d4c9", "", "", "SIMIV 6809E crayon optique", "AZERTY · 81 tasti"],
@@ -490,6 +493,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  NeXTcubeTurbo: '1992',
+  NeXTcube: '1990-09',
+  NeXT_Computer: '1988-10',
   Thomson_TO9plus: '1986',
   Thomson_TO9: '1985-09',
   Thomson_TO8D: '1987',

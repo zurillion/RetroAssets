@@ -59,8 +59,11 @@ profiles.plus=profiles.ted;
 profiles.cart=['Atari BASIC · cartuccia',...profiles.atari.slice(1)];
 profiles.compact=profiles.apple;
 
+import {nextMode,nextScreen} from './next-desktop.mjs';
+
 export function sceneInfo(id) {
   const key=home[id];
+  if (id.startsWith('NeXT')) return nextMode(id,key);
   if (armMode(id,key)) return armMode(id,key);
   const [name,cols,rows,fg,bg,border,cw=8,ch=8]=profiles[key];
   const w=cw*cols,h=ch*rows;
@@ -70,6 +73,7 @@ export function sceneInfo(id) {
 
 // Il passo dei caratteri e il rapporto dei pixel sono indipendenti.
 export function raster(id,internal) {
+  if (id.startsWith('NeXT')) return nextScreen(id,home[id]);
   const {key,cols,rows,fg,bg,border,cw,ch,w,h,label}=sceneInfo(id);
   if (armMode(id,key)) return armScreen(id,key);
   const is=(...keys)=>keys.includes(key);

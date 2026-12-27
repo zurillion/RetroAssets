@@ -40,6 +40,9 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [NeXTcube Turbo](https://zurillion.github.io/RetroAssets/#NeXTcubeTurbo/tastiera) | 896 | 610 | 146,9% |
+| [NeXTcube](https://zurillion.github.io/RetroAssets/#NeXTcube/tastiera) | 896 | 610 | 146,9% |
+| [NeXT Computer](https://zurillion.github.io/RetroAssets/#NeXT_Computer/tastiera) | 896 | 610 | 146,9% |
 | [Thomson TO9+](https://zurillion.github.io/RetroAssets/#Thomson_TO9plus/tastiera) | 900 | 882 | 102,0% |
 | [Thomson TO9](https://zurillion.github.io/RetroAssets/#Thomson_TO9/tastiera) | 900 | 882 | 102,0% |
 | [Macintosh Centris 610](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_610/tastiera) | 950 | 828 | 114,7% |

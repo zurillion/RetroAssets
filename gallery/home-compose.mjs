@@ -16,6 +16,7 @@ function device(file,prefix,w,unitScale) {
 }
 
 export function homeStation(id,view) {
+  if (id.startsWith('NeXT')) return nextStation(id,view);
   if (id.startsWith("Thomson_TO9")) return armStation(id,view);
   if (/^Acorn_(Archimedes|A[3457]|Risc)/.test(id)) return armStation(id,view);
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
@@ -78,4 +79,22 @@ function armStation(id,view) {
   const body=wire+unit.at(y)+display.at(0)+(kb?kb.at(bottom+48):'');
   const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(width*2)+'" height="'+2*(height+20)+'" viewBox="'+[-width/2,-10,width,height+20].join(' ')+'" role="img" aria-labelledby="titolo"><title id="titolo">'+unit.title+' con '+view.name+'</title>'+body+'</svg>\n';
   return withMouse(svg,id,(kb||unit).width/2,height,true);
+}
+
+// Tutti i componenti NeXT hanno la stessa scala di due unità per millimetro.
+function nextStation(id,view) {
+  const part=(name,prefix)=>device('SVG/More/'+id+'_'+name,prefix,null,1);
+  const crt=device('gallery/monitors/'+view.display,'crt',null,1);
+  const unit=part('frontale','pc'), kb=part('tastiera','kb');
+  const slab=id.startsWith('NeXTstation');
+  const audio=id.endsWith('Color')?part('soundbox','audio'):null;
+  const offset=(x,body)=>`<g transform="translate(${x} 0)">${body}</g>`;
+  const bottom=crt.h+(slab?unit.h:0);
+  const left=slab?(audio?-crt.width/2-32-audio.width:-kb.width/2):-crt.width/2-38-unit.width;
+  const body=`<path d="M-112 ${bottom-42}q0 70 56 70T0 ${bottom+76}" fill="none" stroke="#19191d" stroke-width="8"/>`+
+    (audio?offset(left+audio.width/2,audio.at(bottom-audio.h)):'')+
+    offset(slab?0:left+unit.width/2,unit.at(bottom-unit.h))+crt.at(0)+kb.at(bottom+66);
+  const width=kb.width/2-left+20, height=bottom+66+kb.h;
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${width*2}" height="${(height+20)*2}" viewBox="${left-10} -10 ${width} ${height+20}" role="img" aria-labelledby="titolo"><title id="titolo">${unit.title} con ${view.name}</title>${body}</svg>\n`;
+  return withMouse(svg,id,kb.width/2,height,true);
 }
