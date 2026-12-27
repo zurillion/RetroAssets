@@ -22,6 +22,10 @@ function lamps(svg,id) {
   }
   if (home[id]?.startsWith('mx')) { light('#611021'); light('#183f32',green); }
   if (id.startsWith('IBM_')) light('#183f32',green);
+  if (id.startsWith('IBM_PS2_')) {
+    // Interruttore in alto su I. Sul Model 30 la spia del disco resta a riposo.
+    svg=svg.replace(/translate\(0 0\) " id="((?:pc-)?leva-ps2)"/,'translate(0 -10) " id="$1"');
+  }
   if (id.startsWith('Sharp_')) { light('#611021');light('#183f32',green); }
   if (id.startsWith('SGI_')) light('#183f32',green);
   if (id.startsWith('Sun_')) light('#183f32',green);

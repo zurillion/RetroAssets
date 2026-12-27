@@ -65,6 +65,13 @@ Le tre macchine annunciate il 2 aprile 1987 rappresentano 8086, 80286 e 80386. L
 - Model 50 · [360 × 140 mm](https://www.ardent-tool.com/docs/pdf/PS2_Model_50_Technical_Reference_May88.pdf#page=17), [frontale](https://i.ebayimg.com/images/g/3fkAAOSwmiRoIMRo/s-l1200.jpg). Fascia inferiore ventilata.
 - Model 80 · [165 × 597 mm senza piedi estesi](https://www.ardent-tool.com/docs/pdf/PS2_Model_80_Technical_Reference_Apr87.pdf#page=30), [configurazione verticale](https://www.computinghistory.org.uk/userdata/images/large/82/34/product-78234.jpg).
 
+### Dettagli dei PS/2
+
+- [Model 30 con monitor e tastiera](https://i0.wp.com/dfarq.homeip.net/wp-content/uploads/2017/05/IBM-PS-2-Model-30.jpg) e [frontale del modello a un lettore](https://cdn-d.amibay.com/data/attachments/227/227668-62264003b33ca2704fec9e48e017e95c.jpg?hash=F4PUsPMzuv). Zoccolo nero, 14 feritoie sotto il secondo modulo e interruttore rosso come nella prima foto. Esistono anche interruttori chiari.
+- [Model 50 di tre quarti](https://ineedths.com/cdn/shop/products/374696910638-1.jpg) e [frontale](https://i.ebayimg.com/images/g/3fkAAOSwmiRoIMRo/s-l1200.jpg). Fascia divisa in quattro sezioni, 12 aperture sotto il marchio ovale e 69 nella griglia inferiore. La levetta chiara è affiancata da spie separate.
+- [Model 80 del Centre for Computing History](https://www.computinghistory.org.uk/userdata/images/large/53/65/product-105365.jpg) con interruttore rosso, lettore singolo e stabilizzatori estesi. La misura in TASTIERE.md continua a indicare la larghezza del solo chassis. La posizione dei piedini è stimata. [Torre con monitor](https://www.computinghistory.org.uk/userdata/images/large/82/34/product-78234.jpg), [IBM 8513](https://crtdatabase.com/crts/ibm/ibm-8513) e [specifiche dei display nel catalogo IBM](https://bitsavers.trailing-edge.com/pdf/ibm/pc/ps2/G320-9781-00_PS2_and_Printers_Sales_Advisor_198905.pdf#page=19).
+
+
 ## Sharp · MZ, X1 e X68000
 
 - [MZ-80K britannico](https://www.computinghistory.org.uk/det/10226/Sharp-MZ-80K/) · Presentazione locale nell’ottobre 1979. Scocca da 410 mm e 78 tasti come da [manuale di servizio](https://mz-80a.com/Files/Manuals/Service-Manual-80K.pdf#page=3). [Fotografia](https://commons.wikimedia.org/wiki/File:Sharp_MZ-80K_computer.jpg) e [ingrandimento](https://www.system-cfg.com/photos/sharp_mz80k_2.jpg). CRT decentrato e registratore a destra, fila gialla e 25 tasti grafici azzurri. Monitor SP-1002.
