@@ -27,6 +27,9 @@ const profiles={
   mxgt:['MSX BASIC 4.1',40,24,white,'#2525d4','#2525d4',6],
   om10:['M10 · menu ROM',40,8,'#283121','#929976','#929976',6,8],
   om20:['PCOS · 64 colonne',64,16,'#e9f4ff','#111615','#111615',8,16],
+  om28:['MS-DOS 3.10 · Olivetti',80,25,'#e6e9e2','#171d1d','#171d1d',8,16],
+  om240:['MS-DOS 3.30 · Olivetti',80,25,phosphor,'#062315','#062315',8,16],
+  quaderno:['MS-ROM DOS 5.0 · LCD DCGA',80,25,'#292c46','#939675','#939675',8,16],
   om24:['MS-DOS · 80 colonne',80,25,phosphor,'#062315','#062315',8,16],
   om21:['MS-DOS · ambra',80,25,'#ffc34f','#16110a','#16110a',8,16],
   om15:['MS-DOS 3.20 · LCD',80,25,'#242911','#97a939','#97a939',8,8],
@@ -228,6 +231,12 @@ export function raster(id,internal) {
         '   Display Type:        Black and White.',
         '   Disk drive(s):       1 Ready.','',
         'L1.M20 PCOS-8000 3.0e','COPYRIGHT (C) by Olivetti, 1983, all rights reserved','1>');rect(3*cw,10*ch+3,cw,10,fg);break;
+    case 'om28':case 'om240':case 'quaderno': {
+      const rom=key==='quaderno';
+      const version=rom?'MS-ROM DOS Version 5.00':'MS-DOS Version '+(key==='om28'?'3.10':'3.30');
+      lines(0,1,'C:\\>VER','',version,'','C:\\>');
+      rect(4*cw,6*ch-3,cw,2,fg);break;
+    }
     case 'om15plus':case 'om15':case 'om24':case 'om21':case 'opc1': {
       const ver=is('opc1','om15plus')?'3.30':key==='om15'?'3.20':'2.11';
       lines(0,1,'A>VER','','MS-DOS Version '+ver,'','A>');block(2,5);break;
@@ -622,7 +631,7 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const lcdOlivetti=is('om10','om15','om15plus');
+  const lcdOlivetti=is('om10','om15','om15plus','quaderno');
   const [x,y,a,b]=internal?(key.startsWith('trs')?[10,8,80,84]:lcdOlivetti?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
   const pad=is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdOlivetti?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 

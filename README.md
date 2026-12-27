@@ -54,7 +54,7 @@ Per 201 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 449 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 452 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 452 disegni, varianti comprese. Su 277 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 173 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 455 disegni, varianti comprese. Su 279 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 174 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 235 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 238 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -82,7 +82,7 @@ Per i 235 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. C
 | Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo 1 e 2, TDP-100, MC-10 e Dragon, [CM-8 per il CoCo 3](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#TRS-80_CoCo3). [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-I 80 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+Gli 82 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -369,6 +369,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Dicembre 1985 | [Commodore 128D](https://www.computinghistory.org.uk/det/7652/Commodore-128D/) · versione europea con scocca in plastica e maniglia |
+| Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
 | Aprile 1986 | [Oric Telestrat](OTTO-BIT.md) · Disponibilità prevista in Francia a fine mese. |
 | 1986 | [Thomson TO9+](https://zurillion.github.io/RetroAssets/#Thomson_TO9plus) · AZERTY separata · 81 tasti. [Fonti](THOMSON.md). |
@@ -396,6 +397,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1987 | [Sharp X68000 · marzo](SERIE.md) |
 | 1987 | [IBM PS/2 Model 30, 50 e 80 · 2 aprile](SERIE.md) |
 | 1987 | [Sony HB-F1XD](SERIE.md) |
+| 1987 | [Olivetti M240](SERIE.md#olivetti--dieci-configurazioni) |
 | 1987 | [Olivetti M15](SERIE.md) |
 | 1987 | [Amstrad PCW 9512](https://www.computinghistory.org.uk/det/2082/Amstrad-PCW-9512/) · anno indicato dal museo, 3″ e CRT bianco. |
 | 1987 | [Thomson TO8D](https://zurillion.github.io/RetroAssets/#Thomson_TO8D) · AZERTY · 81 tasti. [Fonti](THOMSON.md). |
@@ -416,7 +418,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | 1987 | [ZX Spectrum +2A](https://www.computinghistory.org.uk/det/32520/Sinclair-ZX-Spectrum-2A/) · Mese incerto. [Simboli sopra i pulsanti](https://oldcomputer.info/8bit/zxplus2/index.htm). Vista superiore britannica condivisa con il [+2B](https://www.computinghistory.org.uk/det/48441/Sinclair-ZX-Spectrum-2B/). La sigla sul coperchio resta +2. |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |
-| 1988 | [Olivetti M15 Plus](SERIE.md#olivetti--sette-configurazioni) · LCD retroilluminato, due floppy. Anno del [catalogo Olivetti](https://www.museotecnologicamente.it/wp-content/uploads/M15_Depliant_inglese.pdf#page=4). |
+| 1988 | [Olivetti M15 Plus](SERIE.md#olivetti--dieci-configurazioni) · LCD retroilluminato, due floppy. Anno del [catalogo Olivetti](https://www.museotecnologicamente.it/wp-content/uploads/M15_Depliant_inglese.pdf#page=4). |
 | 1988 | [Olivetti Prodest PC1](SERIE.md) |
 | 1988 | [Commodore 64G](https://www.sidspieler.de/c64g.html) · mercato di lingua tedesca, mese incerto |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
@@ -464,6 +466,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1991 | [PowerBook 140](https://zurillion.github.io/RetroAssets/#PowerBook_140) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook140.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
 | Ottobre 1991 | [PowerBook 170](https://zurillion.github.io/RetroAssets/#PowerBook_170) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook170.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 7.0.1, trackball. |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
+| 1992 | [Olivetti Quaderno PT-XT-20](SERIE.md#olivetti--dieci-configurazioni) |
 | 1992 | [SPARCstation 10 · maggio](SERIE.md) |
 | 1992 | [Sharp Compact XVI · febbraio](SERIE.md) |
 | 1992 | [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170) · Edizione giapponese multicolore, con legende kana. [Fonte](https://www.rrauction.com/auctions/lot-detail/349790407146084-jlpga-powerbook-170-japanese-ladies-professional-golf-association-promo-model-limited-to-500/). |

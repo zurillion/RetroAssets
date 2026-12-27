@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Olivetti_Quaderno", "Olivetti", "Olivetti Quaderno", "#555972", "", "", "PT-XT-20 PT XT V30 Quaderno originale A5 MS-ROM DOS", "Italia · QWERTY"],
+  ["Olivetti_M240", "Olivetti", "Olivetti M240", "#772047", "", "", "M 240 8086 MS-DOS Italia", "Italia · QWERTY"],
+  ["Olivetti_M28", "Olivetti", "Olivetti M28", "#434e60", "", "", "M 28 80286 AT MS-DOS", "Danimarca · QWERTY"],
   ["Sun_Ultra_1", "Sun Microsystems", "Ultra 1 Creator", "#494879", "", "", "Sun Ultra 1 Creator Solaris SunOS Ultra_1", "USA"],
   ["Sun_SPARCstation_20", "Sun Microsystems", "SPARCstation 20", "#494879", "", "", "Sun SPARCstation 20 Solaris SunOS SPARCstation_20", "USA"],
   ["Sun_SPARCstation_10", "Sun Microsystems", "SPARCstation 10", "#494879", "", "", "Sun SPARCstation 10 Solaris SunOS SPARCstation_10", "USA"],
@@ -627,6 +630,9 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Olivetti_Quaderno': '1992',
+  'Olivetti_M240': '1987',
+  'Olivetti_M28': '1986-02',
   'Sun_Ultra_1': '1995-11',
   'Sun_SPARCstation_20': '1994-03',
   'Sun_SPARCstation_10': '1992-05',

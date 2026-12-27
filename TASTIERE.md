@@ -38,7 +38,7 @@ Le tabelle riportano unità SVG arrotondate e il loro rapporto, senza i margini 
 
 ### Tastiere separate
 
-Per gli Olivetti M15 e M15 Plus la tastiera da 78 tasti è estraibile. Nel disegno completo è montata. La larghezza di 338 mm è una stima fotografica. Vedi le [fonti Olivetti](SERIE.md#olivetti--sette-configurazioni).
+Per gli Olivetti M15 e M15 Plus la tastiera da 78 tasti è estraibile. Nel disegno completo è montata. La larghezza di 338 mm è una stima fotografica. Vedi le [fonti Olivetti](SERIE.md#olivetti--dieci-configurazioni).
 
 Per il [PC IBM](SERIE.md#rilievo-del-frontale-5150) il corpo della Model F del 5150 misura circa 465 mm nel disegno. Con i due comandi laterali si arriva a 495 mm. La stima tiene conto della [foto frontale IBM](https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/arc/cf/ul/g/0b/2e/1981_IBM%20PC_5150_Keyboard.jpg) e dell’ingombro indicativo di 500 × 200 mm riportato nell’annuncio.
 
@@ -46,6 +46,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Olivetti M240](https://zurillion.github.io/RetroAssets/#Olivetti_M240/tastiera) | 468 | 360 | 130,0% |
+| [Olivetti M28](https://zurillion.github.io/RetroAssets/#Olivetti_M28/tastiera) | 449 | 388 | 115,7% |
 | [Ultra 1 Creator](https://zurillion.github.io/RetroAssets/#Sun_Ultra_1/tastiera) | 510 | 417 | 122,3% |
 | [SPARCstation 20](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_20/tastiera) | 510 | 409 | 124,7% |
 | [SPARCstation 10](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_10/tastiera) | 510 | 409 | 124,7% |
@@ -225,6 +227,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Olivetti Quaderno](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno/tastiera) | 197 | 210 | 93,8% |
 | [Sharp MZ-800 · MZ-821](https://zurillion.github.io/RetroAssets/#Sharp_MZ821/tastiera) | 380 | 440 | 86,4% |
 | [Sharp MZ-700 · MZ-721](https://zurillion.github.io/RetroAssets/#Sharp_MZ721/tastiera) | 380 | 440 | 86,4% |
 | [Sharp MZ-80K](https://zurillion.github.io/RetroAssets/#Sharp_MZ80K/tastiera) | 307 | 410 | 74,9% |

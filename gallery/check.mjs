@@ -177,7 +177,7 @@ for (const card of list) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = entry.id.startsWith('Thomson_') || [
       'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24',
-      'Olivetti_M21', 'Olivetti_M15', 'Olivetti_M15Plus', 'Olivetti_Prodest_PC1', 'Sony_HB75P',
+      'Olivetti_M240', 'Olivetti_Quaderno', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_M15Plus', 'Olivetti_Prodest_PC1', 'Sony_HB75P',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -475,6 +475,20 @@ for(const id of others){
       check(drawing.includes('id="marchio-olivetti"') && drawing.includes('id="sigla-m10"'),'Marchio M10 · '+part);
     }
   }
+  const olivettiKeys={Olivetti_M28:86, Olivetti_M240:102, Olivetti_Quaderno:94};
+  if (olivettiKeys[id]) {
+    const base='SVG/'+id+'.svg';
+    const paths=[base,'SVG/More/'+id+'_tastiera.svg'];
+    if (expectedViews[id]) paths.push(expectedViews[id].path);
+    for (const path of paths) {
+      const keys=read(path).toString().match(/id="(?:kb-)?tasto-\d+"/g);
+      check(keys?.length===olivettiKeys[id],'Numero tasti Olivetti · '+path);
+    }
+    if (id==='Olivetti_Quaderno') {
+      const lid=read('SVG/More/'+id+'_pannello.svg').toString();
+      check(lid.match(/id="audio-\d+"/g)?.length===6,'Tasti del registratore · Quaderno');
+    }
+  }
   const ibmKeys={IBM_PS2_30:101,IBM_PS2_50:101,IBM_PS2_80:101,IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
   if (/^Sun_(SPARCstation_(10|20)|Ultra_1)$/.test(id))
@@ -503,7 +517,7 @@ for(const id of others){
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
-  const integrated=['Sharp_MZ80K'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const integrated=['Sharp_MZ80K'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);
@@ -548,7 +562,7 @@ for(const id of others){
   checkScreen(source, p);
   const {label}=p;
   check(powered[source]?.label===label && !!powered[source]?.thumb,'Schermo mancante · '+id);
-  if(integrated) check(powered['SVG/More/'+id+(id==='Acorn_A4'?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
+  if(integrated) check(powered['SVG/More/'+id+(['Acorn_A4','Olivetti_Quaderno'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
 }
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Computer con monitor esterno');
 for (const path of [...svg,...thumbs]) {

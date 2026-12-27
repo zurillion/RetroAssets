@@ -20,6 +20,7 @@ function lamps(svg,id) {
   if (/^Olivetti_(M20|M21|M24|M15|M15Plus|Prodest_PC1)$/.test(id)) {
     light('#611021'); light('#183f32',green);
   }
+  if (id==='Olivetti_M28' || id==='Olivetti_M240') light('#183f32',green);
   if (home[id]?.startsWith('mx')) { light('#611021'); light('#183f32',green); }
   if (id.startsWith('IBM_')) light('#183f32',green);
   if (id.startsWith('IBM_PS2_')) {
