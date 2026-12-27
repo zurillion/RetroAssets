@@ -9,7 +9,7 @@ export const gameSystems = {
   Philips_G7000: ["g7", "Ferguson", 524],
   Mattel_Intellivision: ["intv", "Trinitron", 399],
   ColecoVision: ["coleco", "Trinitron", 364],
-  Mattel_Aquarius: ["aqua", "Trinitron", 504],
+  Mattel_Aquarius: ["aqua", "Trinitron", 345],
   Nintendo_Famicom: ["fc", "Trinitron", 254],
   Nintendo_NES: ["nes", "Trinitron", 263],
   Sega_Master_System: ["sms", "Ferguson", 368],

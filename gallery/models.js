@@ -1203,7 +1203,7 @@ const partLabels = {
   tastiera: 'Tastiera', tastierino: 'Tastierino numerico', ...controllerLabels, registratore: 'Registratore',
   targhetta: 'Targhetta', targhetta_orizzontale: 'Targhetta orizzontale',
   targhetta_64K: 'Targhetta 64K', logo: 'Logo', modello: 'Sigla del modello',
-  retro: 'Pannello posteriore', espansione: 'Espansione', sportello: 'Sportello aperto', laserdisc: 'Lettore LaserDisc', lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
+  retro: 'Pannello posteriore', espansione: 'Espansione', con_espansione: 'Con Mini-Expander', sportello: 'Sportello aperto', laserdisc: 'Lettore LaserDisc', lettore: 'Lettore floppy', cdrom: 'Lettore ottico', zip: 'Unità Zip', bose: 'Unità bassi Bose', comandi: 'Comandi', adesivi: 'Adesivi', microdrive: 'Microdrive',
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };
