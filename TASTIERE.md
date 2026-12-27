@@ -40,6 +40,10 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [NeXTstation Turbo Color](https://zurillion.github.io/RetroAssets/#NeXTstationTurboColor/tastiera) | 896 | 796 | 112,6% |
+| [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo/tastiera) | 896 | 796 | 112,6% |
+| [NeXTstation Color](https://zurillion.github.io/RetroAssets/#NeXTstationColor/tastiera) | 896 | 796 | 112,6% |
+| [NeXTstation](https://zurillion.github.io/RetroAssets/#NeXTstation/tastiera) | 896 | 796 | 112,6% |
 | [NeXTcube Turbo](https://zurillion.github.io/RetroAssets/#NeXTcubeTurbo/tastiera) | 896 | 610 | 146,9% |
 | [NeXTcube](https://zurillion.github.io/RetroAssets/#NeXTcube/tastiera) | 896 | 610 | 146,9% |
 | [NeXT Computer](https://zurillion.github.io/RetroAssets/#NeXT_Computer/tastiera) | 896 | 610 | 146,9% |

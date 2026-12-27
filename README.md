@@ -48,7 +48,7 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 180 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 184 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
@@ -64,7 +64,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 339 disegni, varianti comprese. Su 216 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 123 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 343 disegni, varianti comprese. Su 220 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 123 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -73,13 +73,13 @@ Per i 70 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Ca
 | Commodore | I VIC-20 usano 22 colonne, i C64 il BASIC V2, i 116, 16 e Plus/4 il V3.5. Il 128 usa 40 colonne, i D e DCR il VDC a 80. Per il [MAX](https://www.c64-wiki.com/wiki/MAX_Machine) è inserita la cartuccia BASIC. SX-64 ed Educator usano il tubo integrato. |
 | Apple II | Monitor II e IIc verdi, AppleColor Composite Monitor IIc in finitura platino sul Plus. Esempio di programma Applesoft. |
 | Atari 8 bit | Memo Pad sul 400, cartuccia BASIC sull’800, [autodiagnosi](https://www.atarimania.com/machines/atari-400-800-xl-xe/faq/20) sul 1200XL, BASIC sugli altri XL e XE. XEGS con tastiera collegata. |
-| NeXT | [Cubi e MegaPixel Display](NEXT.md) · Workspace, 1120 × 832. |
+| NeXT | [Cubi e NeXTstation con MegaPixel Display](NEXT.md) · Workspace, 1120 × 832. |
 | Olivetti | [Prodest PC 128](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Olivetti_Prodest_PC_128) con TV Soundcolor e menu SIMIV. [Prodest PC 128 S](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Olivetti_Prodest_PC_128S) con il monitor monocromatico da 12″ e la scena della pubblicità italiana. |
 | Acorn, Amstrad, Oric, Philips | Microvitec Cub per BBC ed Electron, CTM 640 per CPC 464, TV Ferguson TX per Oric e [Philips CM 8500](https://www.msx.org/wiki/Philips_CM_8500) per MSX. [Philips VG-8020](https://www.valoroso.it/en/philips-vg-8020-msx-computer/) in MSX BASIC. |
 | Radio Shack, Dragon, TI | Video Display monocromatico per il Model I, TV per CoCo e Dragon. [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-I 53 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+I 54 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -378,11 +378,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1990 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000_varianti) · Presentazione del desktop. Per il [3000UX](https://www.tuhs.org/Usenet/comp.unix.amiga/1991-January/000084.html) si indica una consegna documentata entro gennaio 1991, con UNIX in beta, distinta dal [modello del 1990](https://www.esocop.org/model.php?id=291). [3000T](https://ftp.fau.de/aminet/mags/misc/amigaguidemagazine59.pdf#page=13) da ottobre 1991. Torre di fronte, tastiera dall’alto. Vani e cavi sono ricostruzioni indicative. [Fonte](https://amigaland.com/dataz/press_magazine/Amiga_World/Originals_PDF/Amiga_World_Vol_06_06_1990_Jun.pdf#page=21) |
 | Settembre 1990 | [Acorn Archimedes A540](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A540) · ARM3 e SCSI, debutto in fiera secondo Acorn. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/DN/Acorn_DevNL20.pdf). |
 | Settembre 1990 | [NeXTcube](https://zurillion.github.io/RetroAssets/#NeXTcube) · Annuncio del 68040 a 25 MHz, disponibilità prevista per novembre. [Fonti](NEXT.md). |
+| Settembre 1990 | [NeXTstation](https://zurillion.github.io/RetroAssets/#NeXTstation) · Annuncio della versione monocromatica con 68040 a 25 MHz. [Fonti](NEXT.md). |
 | Ottobre 1990 | [Apple Macintosh Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Classic) · [Presentato il 15 ottobre](https://support.apple.com/en-mo/112195). Tastiera USA [Apple Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf) a 81 tasti, con [Return rettangolare ed Esc nella fila inferiore](https://savagetaylor.com/TIL/TIL09447.pdf). Per entrambi i Classic le dimensioni generali seguono le schede tecniche. Smussi, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Ottobre 1990 | [Apple Macintosh IIsi](https://zurillion.github.io/RetroAssets/#Macintosh_IIsi) · [Presentato il 15 ottobre](https://support.apple.com/en-ca/112193). Profilo ribassato, bordo anteriore curvo e tastiera Apple Keyboard II M0487 USA. |
 | Ottobre 1990 | [Apple Macintosh LC](https://zurillion.github.io/RetroAssets/#Macintosh_LC_originale) · In galleria vale il [lancio del 15 ottobre](https://support.apple.com/en-us/112199). [Electronics Australia](https://www.worldradiohistory.com/AUSTRALIA/Electronics-Australia/EA-1991-04.pdf#page=50) colloca l’inizio delle consegne a gennaio 1991. Configurazione con [due lettori da 1,44 MB](https://everymac.com/systems/apple/mac_lc/specs/mac_lc.html). |
 | Novembre 1990 | [Atari TT030](https://www.atarimuseum.de/tt030.htm) · prima vendita professionale USA indicata nella scheda tecnica, prima dell’autorizzazione per uso domestico del 1993 |
 | Febbraio 1991 | [Macintosh Portable Backlit](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5126) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable_bl.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 6.0.7, trackball. |
+| Marzo 1991 | [NeXTstation Color](https://zurillion.github.io/RetroAssets/#NeXTstationColor) · Prime consegne il 12 marzo, 4096 colori e Sound Box. [Fonti](NEXT.md). |
 | Maggio 1991 | [Commodore CDTV](https://zurillion.github.io/RetroAssets/#Commodore_CDTV) · Prime spedizioni nei negozi californiani, dopo la [presentazione di marzo](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-amiga-cdtv/). Tastiera USA opzionale, frontale separato con orario illustrativo. [Fonte](https://commodore.international/2021/11/21/gail-wellington-far-more-than-just-a-herder-of-cats-and-mother-of-cdtv/) |
 | Luglio 1991 | [Atari Mega STE](https://www.atarimuseum.de/megaste.htm) · disponibilità USA secondo la tabella per mercato. Il testo generale indica settembre 1991 |
 | Settembre 1991 | [Acorn A5000](https://zurillion.github.io/RetroAssets/#Acorn_A5000) · ARM3 e monitor multiscan. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A5000.html). |
@@ -395,6 +397,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
 | 1992 | [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170) · Edizione giapponese multicolore, con legende kana. [Fonte](https://www.rrauction.com/auctions/lot-detail/349790407146084-jlpga-powerbook-170-japanese-ladies-professional-golf-association-promo-model-limited-to-500/). |
 | 1992 | [NeXTcube Turbo](https://zurillion.github.io/RetroAssets/#NeXTcubeTurbo) · 68040 a 33 MHz nel medesimo chassis, documentato a marzo senza attribuire un mese di debutto. [Fonti](NEXT.md). |
+| Gennaio 1992 | [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo) · Presentazione della versione a 33 MHz, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
+| Gennaio 1992 | [NeXTstation Turbo Color](https://zurillion.github.io/RetroAssets/#NeXTstationTurboColor) · Annuncio della versione a 33 MHz a colori, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |
 | Marzo 1992 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600_varianti) · Data della famiglia. Tastiera USA compatta, senza tastierino numerico. La [variante HD](https://www.scuzzscink.com/amiga/a_scuzz_mar14/a_scuzz_march13_04.jpg) mostra la sigla sulla targhetta. [Fonte](https://www.computinghistory.org.uk/det/11989/Commodore-Amiga-A600HD/) |
 | Marzo 1992 | [Apple Macintosh LC II](https://zurillion.github.io/RetroAssets/#Macintosh_LC_II) · [Presentato il 23 marzo](https://support.apple.com/en-us/112198). Un solo lettore a destra, con scanalatura orizzontale a sinistra. |

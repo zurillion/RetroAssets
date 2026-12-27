@@ -52,4 +52,6 @@ pair('Peritel','monitor RGB Péritel',{"mo5":"Thomson_MO5_Gomma Thomson_MO5_Mecc
 
 pair('ThomsonRGB','Thomson RGB a colori',{"mo6": "Thomson_MO6", "to8": "Thomson_TO8", "to8d": "Thomson_TO8D", "to9":"Thomson_TO9", "to9p":"Thomson_TO9plus"});
 
-pair('NeXTMega','NeXT MegaPixel Display 17″',{"nx10": "NeXT_Computer", "nx20": "NeXTcube", "nx22": "NeXTcubeTurbo"});
+pair('NeXTMega','NeXT MegaPixel Display 17″',{"nx10": "NeXT_Computer", "nx20": "NeXTcube NeXTstation", "nx22": "NeXTcubeTurbo", "nx30": "NeXTstationTurbo"});
+
+pair('NeXTColor','NeXT MegaPixel Color Display',{"nx20": "NeXTstationColor", "nx30": "NeXTstationTurboColor"});

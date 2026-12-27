@@ -93,7 +93,8 @@ function nextStation(id,view) {
   const left=slab?(audio?-crt.width/2-32-audio.width:-kb.width/2):-crt.width/2-38-unit.width;
   const body=`<path d="M-112 ${bottom-42}q0 70 56 70T0 ${bottom+76}" fill="none" stroke="#19191d" stroke-width="8"/>`+
     (audio?offset(left+audio.width/2,audio.at(bottom-audio.h)):'')+
-    offset(slab?0:left+unit.width/2,unit.at(bottom-unit.h))+crt.at(0)+kb.at(bottom+66);
+    `<g id="computer" transform="translate(0 ${bottom-unit.h})">`+
+    offset(slab?0:left+unit.width/2,unit.at(0))+'</g>'+crt.at(0)+kb.at(bottom+66);
   const width=kb.width/2-left+20, height=bottom+66+kb.h;
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${width*2}" height="${(height+20)*2}" viewBox="${left-10} -10 ${width} ${height+20}" role="img" aria-labelledby="titolo"><title id="titolo">${unit.title} con ${view.name}</title>${body}</svg>\n`;
   return withMouse(svg,id,kb.width/2,height,true);

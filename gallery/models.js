@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["NeXTstationTurboColor", "NeXT", "NeXTstation Turbo Color", "#80828c", "", "", "Annuncio della versione a 33 MHz a colori, raffigurata con periferiche ADB successive NeXTSTEP MegaPixel", "USA · ADB"],
+  ["NeXTstationTurbo", "NeXT", "NeXTstation Turbo", "#80828c", "", "", "Presentazione della versione a 33 MHz, raffigurata con periferiche ADB successive NeXTSTEP MegaPixel", "USA · ADB"],
+  ["NeXTstationColor", "NeXT", "NeXTstation Color", "#80828c", "", "", "Prime consegne il 12 marzo, 4096 colori e Sound Box NeXTSTEP MegaPixel", "USA · AAE"],
+  ["NeXTstation", "NeXT", "NeXTstation", "#80828c", "", "", "Annuncio della versione monocromatica con 68040 a 25 MHz NeXTSTEP MegaPixel", "USA · AAE"],
   ["NeXTcubeTurbo", "NeXT", "NeXTcube Turbo", "#80828c", "", "", "68040 a 33 MHz nel medesimo chassis, documentato a marzo senza attribuire un mese di debutto NeXTSTEP MegaPixel", "USA · AAE"],
   ["NeXTcube", "NeXT", "NeXTcube", "#80828c", "", "", "Annuncio del 68040 a 25 MHz, disponibilità prevista per novembre NeXTSTEP MegaPixel", "USA · AAE"],
   ["NeXT_Computer", "NeXT", "NeXT Computer", "#80828c", "", "", "Presentazione del cubo con 68030 a 25 MHz e unità magneto-ottica, sistema 1.0 del 1989 NeXTSTEP MegaPixel", "USA · ABP"],
@@ -493,6 +497,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  NeXTstationTurboColor: '1992-01',
+  NeXTstationTurbo: '1992-01',
+  NeXTstationColor: '1991-03',
+  NeXTstation: '1990-09',
   NeXTcubeTurbo: '1992',
   NeXTcube: '1990-09',
   NeXT_Computer: '1988-10',
@@ -850,6 +858,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  soundbox: 'NeXT Sound Box',
   guida: 'Promemoria BASIC', monitor: 'Monitor CRT', schermo: 'Schermo', profile: 'ProFile', fianco: 'Fianco', diffusori: 'Apple Pro Speakers',
   unita: 'Unità centrale', frontale: 'Pannello frontale',
   console: 'Console', atascii: 'Simboli ATASCII',

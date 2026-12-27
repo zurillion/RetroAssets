@@ -12,7 +12,7 @@ export function nextScreen(id,key) {
   const {version,color,label}=nextMode(id,key);
   const early=version==='1.0', late=version==='3.0';
   const black='#000',white='#fff',gray='#aaa',dim='#555';
-  const sky=color?'#69a':dim, folder=color?'#fc9':white;
+  const sky=color?'#69a':dim, folder=color?'#b87':white;
   const rect=(x,y,w,h,c=gray)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;
   const path=(d,c=black,s='none')=>`<path d="${d}" fill="${c}" stroke="${s}"/>`;
   const group=(x,y,b,angle=0)=>`<g transform="translate(${x} ${y}) rotate(${angle})">${b}</g>`;
@@ -37,7 +37,7 @@ export function nextScreen(id,key) {
   const books=book(5,13,sky)+book(17,11,white)+book(29,14,color?'#c43':dim)+group(39,2,book(0,9,folder),-9)+rect(3,53,53,3,black);
   const pen=rect(5,6,50,45,dim)+path('M6 51L19 29L46 6L53 11L31 39Z',white,black)+path('M6 51L19 29L25 39Z')+path('M9 29L25 18L40 42L24 48Z',sky,black);
   const printer=path('M10 19L37 5L55 17V33L28 46L7 35Z',dim,black)+path('M10 19L37 5L55 17L28 31Z',white,black)+path('M11 45L33 32L43 49L20 55Z',white,black);
-  const recycle=[0,120,240].map(a=>group(31,32,path('M-25 -5L-14 -24H3L10 -13L15 -16L13 -1L-2 -4L3 -8L-6 -22L-16 0Z',white,black),a)).join('');
+  const recycle=[0,120,240].map(a=>group(31,32,path('M-25 -5L-14 -24H3L10 -13L15 -16L13 -1L-2 -4L3 -8L-6 -22L-16 0Z',color?'#5b5':white,black),a)).join('');
   const wreath=[-1,1].map(side=>Array.from({length:11},(_,i)=>
     group(31,30,path('M0 26Q-7 22 -6 17Q0 17 0 26Z',i%2?white:dim,black),side*(10+14*i))).join('')).join('');
   const webster=wreath+text('W',31,37,black,1.8,true,true);
@@ -47,9 +47,9 @@ export function nextScreen(id,key) {
     group(31,31,rect(-2,-26,4,50,black)+bevel(-5,0,12,26),45);
   const prefs=bevel(4,4,54,54)+group(31,31,rect(-23,-2,46,5,black)+rect(-10,-5,24,10,white),-45)+
     [15,45].map(n=>group(n,n,'<circle r="6" fill="#555"/>'+path('M-3 3L3 -3','none',white))).join('');
-  const apps=early?[logo(31,30,57),printer,clock,mail,pen,webster,books,papers,prefs,tools]:[logo(31,30,57),clock,mail,webster,books,pen];
+  const apps=late?[logo(31,30,57),clock,mail,books,pen]:early?[logo(31,30,57),printer,clock,mail,pen,webster,books,papers,prefs,tools]:[logo(31,30,57),clock,mail,webster,books,pen];
   const tile=(y,b)=>group(1056,y,bevel(0,0,64,64)+b);
-  let body=rect(0,0,1120,832,color?'#568':dim)+apps.map((b,i)=>tile(i*64,b)).join('')+
+  let body=rect(0,0,1120,832,color?'#556':dim)+apps.map((b,i)=>tile(i*64,b)).join('')+
     tile(768,early?'<circle cx="31" cy="31" r="26" fill="#555"/><circle cx="31" cy="31" r="21"/>':recycle);
   const menu=early?['Info...','Window','Edit','Files','View','Optical','Utilities','Hide','Log Out']:['Info','File','Edit','Disk','View','Tools','Windows','Services','Hide','Log Out'];
   body+=rect(0,0,94,22,black)+text('Workspace',4,15,white,1,false,true)+menu.map((s,i)=>bevel(0,22+i*22,94,22)+text(s,5,37+i*22)+(i<menu.length-2?group(80,29+i*22,path('M0 0L6 4L0 8Z',white,dim)):'')).join('');
@@ -61,7 +61,7 @@ export function nextScreen(id,key) {
     return group(x,y,art[i]+text(name,20,57,black,1,true));
   }
   const w=early?534:604, h=early?294:440;
-  let viewer=frame(early?'Directory Browser':'File Viewer',w,h,true)+bevel(4,4,16,16)+rect(8,8,6,6,dim);
+  let viewer=frame(early?'Directory Browser':'File Viewer',w,h,!late)+bevel(4,4,16,16)+rect(8,8,6,6,dim);
   const cols=[['me','Net','NextAdmin','NextApps','NextDeveloper','NextLibrary'],['Apps','Library','Mailboxes'],['README.wn'],[]];
   if(early) {
     viewer+=bevel(426,106,94,96)+icon(452,132,2,'')+rect(426,206,94,31,white)+text('Apps',473,220,black,1,true);
@@ -70,7 +70,8 @@ export function nextScreen(id,key) {
     viewer+=icon(36,33,1,'me')+icon(134,33,2,'NextApps')+icon(230,33,2,'Demos')+
       rect(9,108,586,2,dim)+rect(9,110,586,2,white)+icon(56,120,0,'')+path('M133 132L140 137L133 142Z',white,dim)+rect(198,115,66,67,white)+icon(211,120,1,'me')+bevel(6,186,592,16);
   }
-  cols.slice(0,early?3:4).forEach((list,i)=>{
+  if(late) viewer+=icon(80,230,2,'Apps')+icon(216,230,2,'Library')+icon(350,230,2,'Mailboxes');
+  else cols.slice(0,early?3:4).forEach((list,i)=>{
     const x=early?24+i*134:10+i*147,y=early?48:216;
     viewer+=bevel(x-2,y-2,135,212,dim)+rect(x+1,y+1,129,206);
     if(early) viewer+=rect(x,26,131,19,dim)+text(['/','me','Apps'][i],x+65,40,white,1,true,true)+bevel(x,260,65,21)+bevel(x+65,260,66,21)+group(x,265,path('M25 0H36L31 10ZM90 10H101L95 0Z',dim));
@@ -80,11 +81,15 @@ export function nextScreen(id,key) {
       viewer+=text(s,x+5,row+12)+(i<2?group(x+119,row+4,path('M0 0L6 4L0 8Z',white,dim)):'');
     });
   });
-  body+=group(early?292:296,early?324:255,viewer);
+  body+=group(early?292:late?160:296,early?324:late?18:255,viewer);
   if(!early) {
     const info=frame('Info',444,205,false)+bevel(12,34,66,66,white)+logo(44,66,53)+text('Workspace Manager',104,68,black,2)+text('NeXT Computer Inc.',106,91)+
       bevel(10,113,424,75)+text('System Release '+version,19,135)+text('Processor  68040',316,135)+text('Display PostScript',19,160);
-    body+=group(218,30,info);
+    body+=late?group(440,318,frame('Info',380,258,true)+logo(69,83,70)+
+      text('Workspace',225,78,black,3.8,true)+text('Manager',225,117,black,3.8,true)+
+      text('NeXT Computer Inc.',190,146,black,1,true)+bevel(10,166,360,68)+
+      text('System Release '+version,19,188)+text('Processor  68040',253,188)+
+      text('Display PostScript',19,208)):group(218,30,info);
   }
   body+=group(early?654:598,early?529:426,path('M0 0V18L5 13L9 21L12 19L8 12H15Z',black,white));
   const defs=[...used].map(c=>`<path id="nx${c.charCodeAt(0)}" d="${glyphs[c][1]}"/>`).join('');
