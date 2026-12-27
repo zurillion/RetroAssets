@@ -23,6 +23,12 @@ pair(null,null,{
   petN32: 'Commodore_PET_2001N_32N Commodore_CBM_3032',
   petNBusiness: 'Commodore_PET_2001B'
 });
+pair(null,null,{
+  petFour8: 'Commodore_CBM_4008',
+  petFour16: 'Commodore_CBM_4016 Commodore_PET_4016',
+  petFour32: 'Commodore_CBM_4032',
+  petFourB: 'Commodore_CBM_4032B'
+});
 pair(null,null,{green:'Commodore_Educator_64',pet:'Commodore_Educator_64_4064 Commodore_Educator_64_PET',sx:'Commodore_SX-64'});
 pair('CBM1702','Commodore 1702',{
   b128:'Commodore_B128',

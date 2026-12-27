@@ -185,6 +185,11 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Commodore PET 4016 · Fat 40](https://zurillion.github.io/RetroAssets/#Commodore_PET_4016/tastiera) | 386 | 455 | 84,8% |
+| [Commodore CBM 4032B](https://zurillion.github.io/RetroAssets/#Commodore_CBM_4032B/tastiera) | 398 | 454 | 87,7% |
+| [Commodore CBM 4032 · Thin 40](https://zurillion.github.io/RetroAssets/#Commodore_CBM_4032/tastiera) | 386 | 468 | 82,5% |
+| [Commodore CBM 4016](https://zurillion.github.io/RetroAssets/#Commodore_CBM_4016/tastiera) | 386 | 468 | 82,5% |
+| [Commodore CBM 4008](https://zurillion.github.io/RetroAssets/#Commodore_CBM_4008/tastiera) | 386 | 468 | 82,5% |
 | [Commodore CBM 3032](https://zurillion.github.io/RetroAssets/#Commodore_CBM_3032/tastiera) | 386 | 468 | 82,5% |
 | [Commodore CBM 3016](https://zurillion.github.io/RetroAssets/#Commodore_CBM_3016/tastiera) | 386 | 468 | 82,5% |
 | [Commodore CBM 3008](https://zurillion.github.io/RetroAssets/#Commodore_CBM_3008/tastiera) | 386 | 468 | 82,5% |

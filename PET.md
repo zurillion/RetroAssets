@@ -18,3 +18,11 @@ Il nuovo piano accoglie una tastiera meccanica al posto del registratore interno
 - [3008](https://upload.wikimedia.org/wikipedia/commons/0/0c/CBM3008_01_mod02_res.jpg) · Scritta cbm in minuscolo, 3001 series e numero a destra.
 - [3016](https://powerhouseprops.co.uk/cdn/shop/collections/Industrial_powerhouse_props_prop_rental_hire_vintage_tv_movie_film_set_dec_computer_CMB_commodore_computing_1.jpg?v=1765539553) · [Avvio a 16 KB](https://s3lph.me/images/2022-02-09-commodore-cbm-basic-interpreter-16k.jpg).
 - [3032](https://www.retrobug.org/resource/img/systems/sys_l_com_cbm3032.webp) · [Seconda vista](https://www.softwolves.pp.se/cbm/minaburkar/pics/3032-framsida.jpg). Si adotta il layout grafico internazionale. Le piccole legende sui fronti sono semplificate.
+
+## Serie 4000 · 1980–1981
+
+Le versioni Thin 40 hanno il CRT da 9″. Le Fat 40 mantengono le 40 colonne sul CRT da 12″. Sulle macchine da 8, 16 e 32 KB l’avvio di BASIC 4.0 cambia il conteggio dei byte.
+
+- [CBM 4008](https://www.retrobug.org/resource/img/systems/sys_l_com_cbm4008.webp), [4016 di Museums Victoria](https://collections.museumsvictoria.com.au/content/media/37/704137-large.jpg) e [4032](https://images.auctionet.com/thumbs/large_item_4221405_70eda7b734.jpg). Si è scelta la fascia con modello sotto il marchio CBM. Esistono anche [fasce con il numero a destra](https://cdn.aukro.cz/images/sk1707644887143/commodore-cbm-4032-pet-plne-funkcni-top-stav-186206691.jpeg).
+- **4032B** · [Listino del 1980](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_007_1980_Nov_Dec.pdf#page=8) e [censimento delle tastiere](https://groups.google.com/g/comp.sys.cbm/c/l92EwIqen04/m/kkD3jxGmCNYJ). Ricostruzione del modello business a 40 colonne e tastierino stretto. Per la targhetta si adotta la sigla 4032, senza supporre una B stampata. Questo abbinamento resta da confermare su una foto frontale della stessa unità.
+- [PET 4016 da 12″](https://upload.wikimedia.org/wikipedia/commons/2/2d/Pet4016.png) e [annuncio del modello a grande schermo](https://messui.polygonal-moogle.com/comp/commodore.pdf#page=8). Il [4032 Fat 40](AMSTRAD-CBM.md) mantiene il collegamento esistente.

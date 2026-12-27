@@ -47,6 +47,10 @@ const profiles={
   petNBusiness:['Commodore BASIC 2 · Business',40,25,'#91f7b3','none','none'],
   petOrig:['Commodore BASIC 1 · 8 KB',40,25,'#e6f4ff','none','none'],
   petJapan:['Commodore BASIC · Giappone',40,25,'#8efab1','none','none'],
+  petFour8:['Commodore BASIC 4.0 · 8 KB',40,25,'#78faa4','none','none'],
+  petFour16:['Commodore BASIC 4.0 · 16 KB',40,25,'#78faa4','none','none'],
+  petFour32:['Commodore BASIC 4.0 · 32 KB',40,25,'#78faa4','none','none'],
+  petFourB:['Commodore BASIC 4.0 · Business',40,25,'#78faa4','none','none'],
   pet40:['Commodore BASIC 4.0 · 40 colonne',40,25,'#78faa4','none','none'],
   pet80:['Commodore BASIC 4.0 · 80 colonne',80,25,'#78faa4','none','none',8,10],
   pcw8256:['CP/M Plus · 90 × 32 · verde',90,32,'#7bfab0','none','none'],
@@ -310,11 +314,13 @@ export function raster(id,internal) {
       line(0,0,'*** COMMODORE BASIC ***');
       line(1,2,'7167 BYTES FREE');
       line(0,4,'READY.');block(0,5);break;
+    case 'petFour8':case 'petFour16':case 'petFour32':case 'petFourB':
     case 'pet40':case 'pet80': {
-      const business=key==='pet80';
+      const business=is('pet80','petFourB');
+      const available=key==='petFour8'?7167:key==='petFour16'?15359:31743;
       const msg=s=>business?s.toLowerCase():s;
       line(0,0,msg('*** COMMODORE BASIC 4.0 ***'));
-      line(1,2,msg('31743 BYTES FREE'));
+      line(1,2,msg(available+' BYTES FREE'));
       line(0,4,msg('READY.'));block(0,5);break;
     }
     case 'pcw8256':case 'pcw9512': {

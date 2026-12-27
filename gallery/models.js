@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_PET_4016", "Commodore", "PET 4016 · Fat 40", "#e5e1d3", "", "", "CBM 4016 Fat 40 12 pollici 16K BASIC 4.0", "USA · Graphics"],
+  ["Commodore_CBM_4032B", "Commodore", "CBM 4032B", "#dcdcd5", "", "", "CBM PET 4032-B 4032 Business BASIC 4.0 Thin 40 9 pollici 32K 40 colonne", "QWERTY · Business"],
+  ["Commodore_CBM_4032", "Commodore", "CBM 4032 · Thin 40", "#dcdcd5", "", "", "CBM PET 4032 BASIC 4.0 Thin 40 9 pollici 32K 40 colonne", "QWERTY · Graphics"],
+  ["Commodore_CBM_4016", "Commodore", "CBM 4016", "#dcdcd5", "", "", "CBM PET 4016 BASIC 4.0 Thin 40 9 pollici 16K 40 colonne", "QWERTY · Graphics"],
+  ["Commodore_CBM_4008", "Commodore", "CBM 4008", "#dcdcd5", "", "", "CBM PET 4008 BASIC 4.0 Thin 40 9 pollici 8K 40 colonne", "QWERTY · Graphics"],
   ["Commodore_CBM_3032", "Commodore", "CBM 3032", "#dcdcd5", "", "", "PET 3032 CBM 3000 3001 series BASIC 2.0 32K 40 colonne", "QWERTY · Graphics"],
   ["Commodore_CBM_3016", "Commodore", "CBM 3016", "#dcdcd5", "", "", "PET 3016 CBM 3000 3001 series BASIC 2.0 16K 40 colonne", "QWERTY · Graphics"],
   ["Commodore_CBM_3008", "Commodore", "CBM 3008", "#dcdcd5", "", "", "PET 3008 CBM 3000 3001 series BASIC 2.0 8K 40 colonne", "QWERTY · Graphics"],
@@ -549,6 +554,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_PET_4016': '1981',
+  'Commodore_CBM_4032B': '1980',
+  'Commodore_CBM_4032': '1980',
+  'Commodore_CBM_4016': '1980',
+  'Commodore_CBM_4008': '1980',
   'Commodore_CBM_3032': '1979',
   'Commodore_CBM_3016': '1979',
   'Commodore_CBM_3008': '1979',
