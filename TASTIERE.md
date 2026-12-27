@@ -42,6 +42,9 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Sharp X68000 Compact XVI](https://zurillion.github.io/RetroAssets/#Sharp_CompactXVI/tastiera) | 380 | 78 | 487,2% |
+| [Sharp X68000](https://zurillion.github.io/RetroAssets/#Sharp_X68000/tastiera) | 463 | 155 | 298,7% |
+| [Sharp X1 CZ-800C](https://zurillion.github.io/RetroAssets/#Sharp_X1/tastiera) | 390 | 390 | 100,0% |
 | [IBM PS/2 Model 80](https://zurillion.github.io/RetroAssets/#IBM_PS2_80/tastiera) | 492 | 165 | 298,2% |
 | [IBM PS/2 Model 50](https://zurillion.github.io/RetroAssets/#IBM_PS2_50/tastiera) | 492 | 360 | 136,7% |
 | [IBM PS/2 Model 30](https://zurillion.github.io/RetroAssets/#IBM_PS2_30/tastiera) | 492 | 406 | 121,2% |
@@ -205,6 +208,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Sharp MZ-800 · MZ-821](https://zurillion.github.io/RetroAssets/#Sharp_MZ821/tastiera) | 401 | 440 | 91,1% |
+| [Sharp MZ-700 · MZ-721](https://zurillion.github.io/RetroAssets/#Sharp_MZ721/tastiera) | 401 | 440 | 91,1% |
+| [Sharp MZ-80K](https://zurillion.github.io/RetroAssets/#Sharp_MZ80K/tastiera) | 307 | 410 | 74,9% |
 | [Panasonic FS-A1GT](https://zurillion.github.io/RetroAssets/#Panasonic_FSA1GT/tastiera) | 358 | 390 | 91,8% |
 | [Panasonic FS-A1WX](https://zurillion.github.io/RetroAssets/#Panasonic_FSA1WX/tastiera) | 348 | 380 | 91,6% |
 | [Sony Hit Bit HB-F1XD](https://zurillion.github.io/RetroAssets/#Sony_HBF1XD/tastiera) | 368 | 400 | 92,0% |

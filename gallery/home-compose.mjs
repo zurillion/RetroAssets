@@ -18,6 +18,7 @@ function device(file,prefix,w,unitScale) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  Sharp_X1:[390], Sharp_X68000:[358,true,true], Sharp_CompactXVI:[358,true,true],
   IBM_PS2_30:[329,false,true], IBM_PS2_50:[329,false,true], IBM_PS2_80:[425,true,true],
   IBM_5150:[386], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   Philips_NMS8250:[372],
@@ -111,6 +112,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
     Enterprise_64:786, Enterprise_128:786,
     Olivetti_Prodest_PC1:780,
     Sony_HB75P:810, Yamaha_CX5M:830, Sony_HBF1XD:800, Panasonic_FSA1WX:760, Panasonic_FSA1GT:780,
+    Sharp_MZ721:880, Sharp_MZ821:880,
     Apple_II:890,
     Jupiter_Ace:454, Dragon_64:784, Oric_Telestrat:960,
     Commodore_CBM_610:870, Commodore_B128:870,

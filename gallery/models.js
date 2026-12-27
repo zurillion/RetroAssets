@@ -1,5 +1,11 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Sharp_CompactXVI", "Sharp", "Sharp X68000 Compact XVI", "#515761", "", "", "CZ-674C Human68k", "Giappone"],
+  ["Sharp_X68000", "Sharp", "Sharp X68000", "#b2aa98", "", "", "CZ-600C Human68k", "Giappone"],
+  ["Sharp_X1", "Sharp", "Sharp X1 CZ-800C", "#a53d4a", "", "", "X1 CZ800C Hu-BASIC", "Giappone"],
+  ["Sharp_MZ821", "Sharp", "Sharp MZ-800 · MZ-821", "#84827b", "", "", "MZ800 821", "Regno Unito"],
+  ["Sharp_MZ721", "Sharp", "Sharp MZ-700 · MZ-721", "#b77738", "", "", "MZ700 721", "Regno Unito"],
+  ["Sharp_MZ80K", "Sharp", "Sharp MZ-80K", "#516486", "", "", "MZ 80K SP-1002", "Regno Unito"],
   ["IBM_PS2_80", "IBM", "IBM PS/2 Model 80", "#858787", "", "", "Personal System/2 8580 386 VGA MCA", "USA"],
   ["IBM_PS2_50", "IBM", "IBM PS/2 Model 50", "#858787", "", "", "Personal System/2 8550 286 VGA MCA", "USA"],
   ["IBM_PS2_30", "IBM", "IBM PS/2 Model 30", "#858787", "", "", "Personal System/2 8530 MCGA", "USA"],
@@ -609,6 +615,12 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Sharp_CompactXVI': '1992-02',
+  'Sharp_X68000': '1987-03',
+  'Sharp_X1': '1982',
+  'Sharp_MZ821': '1984-10',
+  'Sharp_MZ721': '1983-10',
+  'Sharp_MZ80K': '1979-10',
   'IBM_PS2_80': '1987-04',
   'IBM_PS2_50': '1987-04',
   'IBM_PS2_30': '1987-04',

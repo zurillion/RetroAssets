@@ -4,6 +4,12 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  mz80:['Sharp SP-1002',40,25,'#b7f4ff','#090f15','#090f15'],
+  mz721:['Sharp 1Z-013A',40,25,white,'#0000bb','#0000bb'],
+  mz821:['Sharp 9Z-504M',40,25,white,'#0000cc','#0000cc'],
+  sx1:['Hu-BASIC · X1',40,25,white,black,black],
+  sx68:['Human68k · 1.0',96,32,white,black,black,8,16],
+  sxvi:['Human68k · 2.03',96,32,white,black,black,8,16],
   psmc:['PC DOS 3.30 · MCGA',80,25,'#ddd',black,black,8,16],
   psvga:['PC DOS 3.30 · VGA',80,25,'#ddd',black,black,9,16],
   ps386:['PC DOS 3.30 · VGA',80,25,'#ddd',black,black,9,16],
@@ -157,6 +163,16 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'mz80':case 'mz721':case 'mz821': {
+      const rom=key==='mz80'?'SP-1002':key==='mz721'?'1Z-013A':'9Z-504M';
+      line(0,0,'**  MONITOR '+rom+'  **');line(0,1,'*');block(1,1);break;
+    }
+    case 'sx1':
+      lines(0,0,'SHARP-HuBASIC CZ-8FB01 Ver1.0','Copyright (C) 1982 by SHARP/Hudson','','Ok');
+      block(0,4);break;
+    case 'sx68':case 'sxvi':
+      lines(0,0,'Human68k version '+(key==='sx68'?'1.00':'2.03'),'Copyright (C) Hudson Soft / SHARP','','A>');rect(16,62,8,2,fg);
+      ['dir','type','copy','del','ren','mkdir','rmdir','cd','path','help'].forEach((s,i)=>{rect(8+75*i,496,68,16,white);line(2+i*9,31,s,black);});break;
     case 'psmc':case 'psvga':case 'ps386': {
       lines(0,0,'The IBM Personal Computer DOS','Version 3.30','','C:>VER','','IBM Personal Computer DOS Version 3.30','','C:>');
       rect(3*cw,126,cw,2,fg);break;

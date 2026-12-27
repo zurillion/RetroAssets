@@ -166,7 +166,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = entry.id.startsWith('Thomson_') || [
-      'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
+      'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1', 'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
       'Commodore_PET_2001_Black', 'Commodore_PET_2001_JP', 'Commodore_PET_2001B',
       'Commodore_PET_2001N_varianti', 'Commodore_PET_2001N_8N', 'Commodore_PET_2001N_16N',
       'Commodore_PET_2001N_32N', 'Commodore_CBM_3008', 'Commodore_CBM_3016', 'Commodore_CBM_3032',
@@ -401,10 +401,12 @@ for(const id of others){
   }
   const ibmKeys={IBM_PS2_30:101,IBM_PS2_50:101,IBM_PS2_80:101,IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
+  const sharpKeys={Sharp_MZ80K:78,Sharp_MZ721:69,Sharp_MZ821:69,Sharp_X68000:113};
+  if (sharpKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===sharpKeys[id],'Numero tasti Sharp · '+id);
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
-  const integrated=['IBM_5155'].includes(id) || ['Olivetti_M10','Olivetti_M15','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const integrated=['Sharp_MZ80K'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_M10','Olivetti_M15','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);

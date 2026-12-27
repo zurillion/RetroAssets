@@ -7,6 +7,8 @@ import {home} from './home-systems.mjs';
 import {nextLogo} from './next-logo.mjs';
 
 const models = {
+  xvi: ['Sharp Compact XVI',63,97,'black'],
+  x68: ['Sharp X68000 · mouse e trackball',73,105,'ivory'],
   ps2: ['IBM PS/2 Mouse',62,103,'ivory'],
   next: ['NeXT Mouse · due pulsanti',60,86,'black'],
   nextADB: ['NeXT ADB Mouse',68,84,'black'],
@@ -97,6 +99,8 @@ function mouseName(id) {
   return fruit[id] ? "Apple USB Mouse M4848 · "+fruit[id][1] : models[type(id)][0];
 }
 function type(id) {
+  if (id==='Sharp_CompactXVI') return 'xvi';
+  if (id==='Sharp_X68000') return 'x68';
   if (id.startsWith('IBM_PS2_')) return 'ps2';
   if (id==='Apple_IIGS') return 'adb';
   if (id.startsWith('NeXT')) return id.startsWith('NeXTstationTurbo')?'nextADB':'next';
@@ -164,6 +168,11 @@ function design(id) {
     shape=path('M1 3Q31 -2 61 3L57 77Q55 103 31 102Q7 103 5 77Z',side,dark)+
       path('M10 2L27 1V29Q26 37 19 37Q11 36 11 29Z',cap,dark)+
       path('M35 1L52 2L51 29Q51 36 43 37Q36 37 35 29Z',cap,dark)+'<g transform="translate(23 86) scale(0.16666666666666666 0.16666666666666666)" ><path d="M0 0H18v2.8H0ZM21 0H47v2.8H21ZM54 0H69v2.8H54ZM81 0H96v2.8H81ZM0 4H18v2.8H0ZM21 4H51v2.8H21ZM54 4H70.7v2.8H54ZM79.3 4H96v2.8H79.3ZM4 8H14v2.8H4ZM25 8H34v2.8H25ZM42 8H52v2.8H42ZM58 8H72.4v2.8H58ZM77.6 8H92v2.8H77.6ZM4 12H14v2.8H4ZM25 12H49v2.8H25ZM58 12H74.1v2.8H58ZM75.9 12H92v2.8H75.9ZM4 16H14v2.8H4ZM25 16H49v2.8H25ZM58 16H67v2.8H58ZM71 16H79v2.8H71ZM83 16H92v2.8H83ZM4 20H14v2.8H4ZM25 20H34v2.8H25ZM42 20H52v2.8H42ZM58 20H67v2.8H58ZM72 20H78v2.8H72ZM83 20H92v2.8H83ZM0 24H18v2.8H0ZM21 24H51v2.8H21ZM54 24H70v2.8H54ZM73 24H77v2.8H73ZM80 24H96v2.8H80ZM0 28H18v2.8H0ZM21 28H47v2.8H21ZM54 28H70v2.8H54ZM74 28H76v2.8H74ZM80 28H96v2.8H80Z" fill="#a8a298" stroke="none" stroke-width="1"/></g>';
+  } else if (kind==='x68') {
+    shape=path('M4 3Q36 -1 69 3L72 66A35.5 37 0 0 1 1 66Z',side,dark)+
+      rect(4,2,32,26,2,key,dark)+rect(37,2,32,26,2,key,dark)+rect(1,30,71,74,35,dome,edge);
+  } else if (kind==='xvi') {
+    shape=rect(1,0,61,96,19,side,dark)+rect(2,2,29,30,6,key,dark)+rect(32,2,29,30,6,key,dark)+rect(2,34,59,61,23,dome,edge);
   } else if (kind==='next') {
     shape=rect(.4,.4,59.2,85.2,5,side,dark)+rect(1.3,1,57.4,83.5,4,top,edge)+
       rect(1,1,28.6,27,2,key,dark)+rect(30.4,1,28.6,27,2,key,dark)+nextLogo(30,64,16);
@@ -275,6 +284,8 @@ ${shape}
 // Scala della tavola di partenza, in unità SVG per mm. Le viste Atari con CRT
 // riducono insieme la macchina, la tastiera e la periferica.
 function scaleOf(id) {
+  if (type(id)==='xvi') return 1;
+  if (type(id)==='x68') return 1;
   if (type(id)==='ps2') return 1;
   if (systems[id]) return /_(128K|512Ke|Plus_|SE)/.test(id) ? 500/246 : 2;
   if (id.startsWith('Atari')) {
@@ -337,6 +348,10 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
     }
   } else if (kind==='to9'||kind==='to9p') {
     target=right-110*s; ty=bottom-221*s;
+  } else if (monitor && id==='IBM_PS2_80') {
+    target=right-10; ty=bottom-241;
+  } else if (kind==='x68'||kind==='xvi') {
+    target=right-18; ty=bottom-(kind==='x68'?151:140);
   } else if (!integrated) {
     if (id.startsWith('Atari')) {
       target=right-12*s;
@@ -369,5 +384,5 @@ export const mouseNames=Object.fromEntries(mice.map(id=>[id,mouseName(id)]));
 
 export const mouseSizes=Object.fromEntries(mice.map(id=>{
   const [name,w,h]=models[type(id)];
-  return [id,{w,h,estimated:type(id)==='ps2' || type(id)==='nextADB' || name.startsWith('Thomson') || name.startsWith('Acorn') || name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
+  return [id,{w,h,estimated:type(id)==='xvi' || type(id)==='x68' || type(id)==='ps2' || type(id)==='nextADB' || name.startsWith('Thomson') || name.startsWith('Acorn') || name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
 }));
