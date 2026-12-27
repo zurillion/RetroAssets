@@ -26,6 +26,9 @@ function lamps(svg,id) {
     if (red.includes(fill)) return light(shape,'red');
     if (green.includes(fill)) return light(shape);
     if (fill==='#343831') return light(shape,id==='Amiga_1000'?'red':'green');
+    // Le spie sono tracciati in prospettiva sulla console e rettangoli nel dettaglio isolato.
+    const indicator=shape.match(/data-lamp="(green|amber)"/)?.[1];
+    if (id==='Amiga_CD32' && indicator) return light(shape,indicator);
     if (shape.includes('x="150" y="15" width="51"') && id==='Amiga_CD32') return light(shape);
     if (shape.includes('x="150" y="45" width="51"') && id==='Amiga_CD32') return light(shape,'amber');
     if (id==='Commodore_CDTV' && fill==='#bc9944') return light(shape,'amber',1);
