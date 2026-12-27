@@ -94,6 +94,16 @@ for (const item of [...keyboards,...controllers])
   check(paths.has(item.focusPart.path) && item.summary, 'Periferica incompleta · '+item.id);
 check(controllers.some(c=>c.id==='Amiga_CD32' && c.deviceType==='Gamepad'), 'Gamepad CD32 assente');
 check(JSON.stringify(mouseNames) === JSON.stringify(expectedNames), 'Nomi mouse da aggiornare');
+// Verifica gli abbinamenti storici anche quando disegno e inventario sono stati rigenerati insieme.
+for (const [model,ids] of [
+  ['Silicon Graphics Personal IRIS',['SGI_Personal_IRIS_4D35']],
+  ['Silicon Graphics Indigo',['SGI_Indigo']],
+  ['Silicon Graphics Granite',['SGI_Indigo2','SGI_Indigo2Impact','SGI_Indy']],
+  ['Sun · ottico rettangolare',['Sun_3_60','Sun_SPARCstation_1','Sun_SPARCstation_IPC']],
+  ['Sun Type 5 · ottico',['Sun_SPARCstation_10','Sun_SPARCstation_20','Sun_Ultra_1']],
+]) {
+  for (const id of ids) check(mouseNames[id]===model,'Mouse della workstation · '+id);
+}
 check(JSON.stringify(monitorViews) === JSON.stringify(expectedViews), 'Abbinamenti monitor da aggiornare');
 compare([...files('SVG/Monitor','.svg'),...files('gallery/thumbs/Monitor','.webp')].sort(),
   monitorPaths.slice().sort(), 'Vista con monitor');
@@ -166,7 +176,11 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = entry.id.startsWith('Thomson_') || [
-      'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Olivetti_M10', 'Olivetti_M24', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sony_HB75P', 'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1', 'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact', 'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact', 'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact', 'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact', 'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
+      'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24',
+      'Olivetti_M21', 'Olivetti_M15', 'Olivetti_Prodest_PC1', 'Sony_HB75P',
+      'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
+      'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
+      'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
       'Commodore_PET_2001_Black', 'Commodore_PET_2001_JP', 'Commodore_PET_2001B',
       'Commodore_PET_2001N_varianti', 'Commodore_PET_2001N_8N', 'Commodore_PET_2001N_16N',
       'Commodore_PET_2001N_32N', 'Commodore_CBM_3008', 'Commodore_CBM_3016', 'Commodore_CBM_3032',

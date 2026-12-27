@@ -11,6 +11,7 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 ### Stato alla chiusura della chat
 
 - [Serie e fonti](SERIE.md). Altair e IMSAI si usano dal pannello. Sono esclusi da Tastiere e Mostra monitor, Accendi agisce sulle spie e sulla leva di alimentazione.
+- Per le postazioni modulari recenti vedi [SERIE.md](SERIE.md). La tabella `desks` in `gallery/home-compose.mjs` compone i dettagli frontale e tastiera con il CRT. Il disegno di base dei desktop include anche il coperchio visto dall’alto. Il PCjr usa la tastiera a infrarossi. Le scene SGI e Sun sono in `gallery/unix-desktop.mjs`. In `gallery/mouse.mjs` mantieni le eccezioni per le prime SGI e Sun prima della regola generale di marca.
 
 - [Apple precedenti al Mac](APPLE-CLASSICI.md) · Apple-1 senza involucro, tastiera ASCII nella postazione. Apple II con POWER in rilievo, II Plus con POWER a filo.
 

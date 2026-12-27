@@ -28,6 +28,17 @@ const desks={
   Philips_NMS8250:[372],
   Olivetti_M24:[335],
 };
+// Tratto di cavo visibile tra la scocca e il bordo posteriore della tastiera.
+// Per il PCjr scegliamo il collegamento a infrarossi.
+function keyboardCable(id,h,kw,cw,offset) {
+  if(id==='IBM_PCjr_4860') return '';
+  const dark=/^(SGI_|Sharp_|Philips_)/.test(id);
+  const x=offset ? Math.min(kw*.3,offset-18) : -kw*.26;
+  const end=offset || -cw*.17;
+  const d='M'+x+' '+(h+25)+' C'+x+' '+(h-5)+' '+end+' '+(h+24)+' '+end+' '+(h-7);
+  return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="'+(dark?'#25262c':'#716e64')+'" stroke-width="4"/>'+
+    '<path d="'+d+'" stroke="'+(dark?'#55565a':'#d7d2c4')+'" stroke-width="2.5"/></g>';
+}
 function desktopStation(id,view) {
   const [width,side=false,mouse=false]=desks[id];
   const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
@@ -38,7 +49,8 @@ function desktopStation(id,view) {
   const bottom=h+kb.h+20;
   const half=Math.ceil(Math.max(span,kb.width)/2)+6;
   const offset=side?(pc.width+18)/2:0;
-  let body='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
+  let body=keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
+  body+='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
   body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+kb.at(h+15);
   const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+4*half+'" height="'+2*bottom+'" viewBox="'+(-half)+' 0 '+2*half+' '+bottom+'" role="img"><title>'+pc.title+' con '+tv.title+'</title>'+body+'</svg>\n';
   return mouse?withMouse(svg,id,kb.width/2,bottom-5,true):svg;

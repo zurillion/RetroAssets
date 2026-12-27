@@ -14,21 +14,15 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 | [Olivetti Prodest PC 128 S](HANDOFF.md) | Monitor da 12″ della pubblicità. Esistono foto con un frontale differente. Piramide, venature e piccole scritte sono ridisegnate. | Scansione delle tre targhette e codice del CRT pubblicizzato. |
 | [Acorn](ACORN.md) | Incavi e spie A7000 e A7000+, posizione spie A4000 e proporzioni delle periferiche da foto. | Frontali ortogonali e misure dei vani. Mantenere la configurazione Risc PC documentata, senza dedurre il numero di moduli dal processore. |
 | [PowerBook 170 JLPGA](APPLE-ROADMAP.md) | Legende giapponesi minute e data limitata all’anno. | Primo piano dei tasti e documento di distribuzione. |
-
+| [Pannelli MITS e IMSAI](SERIE.md) | Prima serie Altair e pannello IMSAI a 22 palette. Spie accese su un esempio di lettura in WAIT. | Confrontare varianti di serigrafia e illuminazione con la revisione del pannello. Lo stato rappresentato è statico. |
+| [Desktop con tastiera separata](SERIE.md) | Profondità e spaziatura delle griglie stimate dove mancano tavole quotate. Il cavo emerge solo fra le due scocche. | Verificare in particolare i coperchi X1, NMS 8250, PCjr e Indigo² con fotografie ortogonali e righello. |
 | [Enterprise](SERIE.md) | Tinte dei tasti funzione dipendenti dal lotto. Riga di stato IS-BASIC da foto, esempio PRINT ricostruito. | Verificare font e passo verticale su acquisizione diretta di entrambi gli EXOS. |
-
 | [Olivetti](SERIE.md) | Tastiere internazionali, scritte secondarie semplificate. Per M24 è stata scelta la tastiera con 18 funzioni. Dimensioni del monitor e interassi da foto. | Controllare le legende nazionali, i codici esatti dei CRT e il font PCOS. Per il PC1 verificare la prima consegna rispetto al 1988 indicato dal museo. |
-
 | [MSX](SERIE.md) | Tasti kana ridisegnati. Indicazioni secondarie dei selettori e dei tasti speciali abbreviate. Schermate BASIC di esempio. | Verificare font e messaggi del disco per revisione ROM e lingua. Rilevare le misure di ogni scocca, salvo i 380 mm documentati del WX. |
-
 | [IBM PC](SERIE.md) | PC DOS e BASIC ricostruiti, prompt abbreviati e matrici tipografiche ottiche. Per il PCjr si usa la tastiera a tasti isolati. | Verificare le legende Fn della prima revisione e le ROM dei caratteri MDA, CGA ed EGA. |
-
 | [IBM PS/2](SERIE.md) | Scocche su quote IBM. Tastiera, monitor e mouse scalati da fotografie. Posizione degli sportelli secondo la configurazione a un floppy. | Confermare i codici dei CRT e le misure del primo mouse bicolore. |
-
 | [Sharp](SERIE.md) | Simboli grafici dell’MZ-80K, funzioni giapponesi e righe di avvio sono letture ottiche parziali. CRT multisync di famiglia. Misure del primo X68000 riprese da esemplari della stessa serie. | Cercare un dettaglio ortogonale dei tasti speciali, in particolare della Compact, e del suo mouse. Confrontare i font delle ROM e i messaggi con acquisizioni dirette. |
-
 | [Silicon Graphics](SERIE.md) | Monitor chiaro e Granite, tastiere americane, tre tipi di mouse. Il desktop è una composizione illustrativa, i font sono ricostruzioni. | Identificare i codici esatti dei CRT e delle periferiche per allestimento, verificare gli indicatori dietro agli sportelli e il tema IRIX 4.0. |
-
 | [Sun](SERIE.md) | Date degli annunci per SPARCstation, schermi a 1152 × 900 e sessioni dimostrative. Mouse e CRT da proporzioni fotografiche. | Confermare la tastiera di prima fornitura della 3/60, i tasti speciali Type 3 e Type 4, la revisione del monitor e le versioni di OpenWindows per allestimento. |
 
 ## Cronologia e configurazioni

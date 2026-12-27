@@ -73,3 +73,18 @@ Le tre macchine annunciate il 2 aprile 1987 rappresentano 8086, 80286 e 80386. L
 - [Ultra 1 Creator](https://www.computinghistory.org.uk/det/11392/Sun-Ultra-1-Creator/) · [Quote del manuale Sun](https://docs.oracle.com/cd/E19127-01/ultra1.ws/802-4147-11/802-4147-11.pdf#page=38), [griglia a triangoli](https://www.oldsilicon.com/sun-pizza-boxes/ultra-1/images/2026-04-07-0034-main.jpg). Sessione Solaris 2.5 con CDE.
 
 Le quattro SPARCstation mostrano esempi di [OpenWindows](https://www.operating-system.org/betriebssystem/bsgfx/sun/sunos/sunos551-ow1-scr-02.png), a 1152 × 900. Le combinazioni software illustrano il periodo d’uso. Le due serie di mouse ottici sono rappresentate senza piastra riflettente.
+
+## Chassis e collegamenti
+
+Senza monitor, i desktop con tastiera separata mostrano il coperchio in pianta, il prospetto frontale alla stessa larghezza e la tastiera in scala. Le torri mantengono il prospetto verticale. Con il monitor il CRT poggia sul desktop o si affianca alla torre. Il percorso visibile dei cavi è indicativo. Il PCjr usa il collegamento a infrarossi.
+
+- [Olivetti M24](https://www.iser.fau.de/2024/01/11/neuzugang-olivetti-pc-m24/) e [IBM PC](https://collections.museumsvictoria.com.au/content/media/30/672630-medium.jpg) con coperchio liscio. [PCjr visto dall’alto](https://www.computinghistory.org.uk/userdata/images/large/72/41/product-107241.jpg) con cinque gruppi di feritoie e piastrina IBM.
+- [Philips NMS 8250](https://msx.hcc.nl/images/afbeeldingen/msx/nms8250.jpg) con tre zone di ventilazione centrali e [Sharp X1](https://www.vgdb.com.br/gf/fotos/consoles/media_1396/sharp-x1-computer-1396.jpg) con griglia in fondo.
+- [Indy](https://commons.wikimedia.org/wiki/File:Silicon_Graphics_Indy.jpg) con giunzione obliqua e [Indigo² viola](https://img3.board.com.ua/a/2003627105/wm/2-sgi-octane-indigo-o2.jpg) con sportello che interrompe le feritoie. La versione IMPACT illustrata ha la targhetta semplice senza suffisso del processore.
+- [Marchio SGI](https://guide-images.cdn.ifixit.com/igi/PQfRwH4oUoDHWvGW.large) e [monogramma Sun](https://cdn.thenewstack.io/media/2019/10/0b93384a-sun.png) ricostruiti a tracciati. I font dei logotipi sono approssimazioni.
+
+## Copertura della selezione
+
+Il gruppo comprende 41 disegni. Per IBM sono inclusi sia PC, XT e AT con le due diramazioni PCjr e Portable, sia tre PS/2 del 1987. Per MSX la selezione segue le quattro generazioni dello standard. Per Olivetti integra i due Prodest PC 128 già presenti. Per Sharp, Silicon Graphics e Sun si arriva al massimo al 1995.
+
+Rimangono da esaminare, fra gli altri, Olivetti M28, M240 e Quaderno, i produttori MSX Casio, Sanyo e Toshiba, i PS/2 Model 60 e 70, Sharp MZ-80B e MZ-2500, i tascabili Sharp, SGI Crimson, SPARCstation 2, IPX, Classic e LX. Queste voci sono piste di ricerca e non schede del catalogo.
