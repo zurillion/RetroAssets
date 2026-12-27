@@ -37,6 +37,8 @@ const profiles={
   memo:['Atari Memo Pad',40,24,'#ace8ff','#123fa8',black],
   test:['Atari Self Test',40,24,'#ffcb36','#084603',black],
   atari:['Atari BASIC',40,24,'#ace8ff','#123fa8',black],
+  pcw8256:['CP/M Plus · 90 × 32 · verde',90,32,'#7bfab0','none','none'],
+  pcw9512:['CP/M Plus · 90 × 32 · bianco',90,32,'#f3f5ef','none','none'],
   cpcplus:['Cartuccia di sistema · v4',40,25,'#ffff80','#000080','#000080'],
   cpc664:['Locomotive BASIC 1.1 · v2',40,25,'#ffff80','#000080','#000080'],
   cpc6128:['Locomotive BASIC 1.1 · v3',40,25,'#ffff80','#000080','#000080'],
@@ -88,7 +90,7 @@ export function raster(id,internal) {
   const is=(...keys)=>keys.includes(key);
   const style=is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
-    id.startsWith('Thomson_')?'thomson':is('pc128')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
+    id.startsWith('Thomson_')?'thomson':is('pc128','pcw8256','pcw9512')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
   function rect(x,y,a,b,color) {
@@ -280,6 +282,12 @@ export function raster(id,internal) {
         id.startsWith('BBC_Bplus_')?['Acorn OS '+id.split('_').at(-1)+'K','','Acorn 1770 DFS','','BASIC','','>']:
         key==='bbc'?['BBC Computer 32K','','Acorn DFS','','BASIC','','>']:['Acorn Electron','','BASIC','','>'];
       lines(0,0,...boot);rect(cw,boot.length*ch-2,cw,teletext?2:1,fg);break;
+    }
+    case 'pcw8256':case 'pcw9512': {
+      const first=key==='pcw8256';
+      lines(0,0,'CP/M Plus   Amstrad plc','',
+        (first?'v 1.15':'v 1.4')+', 61K TPA, 1 disc drive, '+(first?'112':'368')+'K drive M:','','A>');
+      block(2,4);break;
     }
     case 'cpcplus':
       lines(1,1,'Amstrad Microcomputer  (v4)','','©1985 Amstrad plc','      and Locomotive Software Ltd.');

@@ -42,6 +42,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Amstrad PCW 9512](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9512/tastiera) | 456 | 340 | 134,1% |
+| [Amstrad PCW 8256](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_8256/tastiera) | 405 | 383 | 105,7% |
 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P/tastiera) | 820 | 820 | 100,0% |
 | [NeXTstation Turbo Color](https://zurillion.github.io/RetroAssets/#NeXTstationTurboColor/tastiera) | 896 | 796 | 112,6% |
 | [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo/tastiera) | 896 | 796 | 112,6% |

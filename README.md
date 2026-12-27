@@ -52,7 +52,7 @@ Per 184 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 362 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 364 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -64,9 +64,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 363 disegni, varianti comprese. Su 232 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 131 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 365 disegni, varianti comprese. Su 232 macchine **Mostra monitor** aggiunge uno schermo esterno. Le altre 133 hanno già il display integrato. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 146 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 148 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -324,6 +324,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
 | Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |
 | Agosto 1985 | [Amstrad CPC 6128](https://amstrad.com/product/cpc6128/) · data indicata da Amstrad. [Tastiera QWERTY](https://retro-computing.org/?id=245&page=item), disco da 3″ e CTM 644. |
+| Settembre 1985 | [Amstrad PCW 8256](https://www.computinghistory.org.uk/det/528/Amstrad-PCW-8256/) · lettore verticale e CRT verde. |
 | Settembre 1985 | [Sinclair ZX Spectrum 128K](https://www.computinghistory.org.uk/det/2584/sinclair-zx-spectrum-128/) · debutto in Spagna, seguito dal lancio britannico nel gennaio 1986 |
 | Settembre 1985 | [Amiga 1000](https://zurillion.github.io/RetroAssets/#Amiga_1000) · Prime consegne secondo il museo, due mesi dopo la presentazione di luglio. [Tastiera USA](https://bboah.claunia.com/a1000keyus_big.jpg) con tastierino a tre colonne. La [tastiera da circa 405 mm](https://collections.ingenium.ca/en/id/2002.0381.003/) rientra tra i supporti dello [chassis da 451 mm](https://www.esocop.org/model.php?id=116). Supporti e cavo sono stimati. Il frontale è separato dalla vista dall’alto. [Fonte](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/amiga-1000) |
 | Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |
@@ -349,6 +350,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1986 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact) · Unità disco da 3½″ separata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/MasterCompact.html). |
 | Novembre 1986 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV) · Postazione Domesday, Philips VP415 e trackerball. [Fonte](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html). |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| 1987 | [Amstrad PCW 9512](https://www.computinghistory.org.uk/det/2082/Amstrad-PCW-9512/) · anno indicato dal museo, 3″ e CRT bianco. |
 | 1987 | [Thomson TO8D](https://zurillion.github.io/RetroAssets/#Thomson_TO8D) · AZERTY · 81 tasti. [Fonti](THOMSON.md). |
 | 1987 | [Macintosh 512Ke platino](https://zurillion.github.io/RetroAssets/#Macintosh_512Ke) e [Macintosh Plus platino](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_Platino) · [Seconda finitura](https://earlymacintosh.org/), mese incerto. Il 512Ke adotta la posizione del logo del Plus e la M0110A, senza la scritta sul frontale. |
 | Metà 1987 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · periodo indicativo per la nuova tastiera |

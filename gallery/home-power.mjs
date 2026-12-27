@@ -56,7 +56,7 @@ export function* homePowered(){
       const original=readFileSync(new URL(source,root),'utf8');
       let svg=lamps(original,id);
       const internal=!monitorViews[id];
-      const marker=svg.includes('<g id="trs-raster"/>')?'<g id="trs-raster"/>':id==='Acorn_A4'?'<g id="lcd-raster"/>':internal?'<path d="M4 23 Q5 8 15 7':'<g id="crt-raster"/>';
+      const marker=svg.includes('<g id="home-raster"/>')?'<g id="home-raster"/>':svg.includes('<g id="trs-raster"/>')?'<g id="trs-raster"/>':id==='Acorn_A4'?'<g id="lcd-raster"/>':internal?'<path d="M4 23 Q5 8 15 7':'<g id="crt-raster"/>';
       const visible=svg.includes(marker);
       if(visible) svg=svg.replace(marker,()=>raster(id,internal)+marker);
       if(original===svg) continue;

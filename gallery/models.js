@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Amstrad_PCW_9512", "Amstrad", "PCW 9512", "#e5dfcf", "", "", "PCW9512 Joyce CP/M Plus LocoScript Word Processor", "Regno Unito · QWERTY"],
+  ["Amstrad_PCW_8256", "Amstrad", "PCW 8256", "#e5dfcf", "", "", "PCW8256 Joyce CP/M Plus LocoScript Word Processor", "Regno Unito · QWERTY"],
   ["Amstrad_CPC_6128Plus", "Amstrad", "6128 Plus", "#e3dfd8", "", "", "CPC 6128+ 6128plus CM14 floppy Burnin Rubber", "Regno Unito · QWERTY"],
   ["Amstrad_CPC_464Plus", "Amstrad", "464 Plus", "#e3dfd8", "", "", "CPC 464+ 464plus CM14 cassette Burnin Rubber", "Regno Unito · QWERTY"],
   ["Amstrad_CPC_6128", "Amstrad", "CPC 6128", "#ced0cd", "", "", "CPC6128 CTM 644 AMSDOS Locomotive BASIC 1.1", "Regno Unito · QWERTY"],
@@ -514,6 +516,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Amstrad_PCW_9512': '1987',
+  'Amstrad_PCW_8256': '1985-09',
   'Amstrad_CPC_6128Plus': '1990',
   'Amstrad_CPC_464Plus': '1990',
   'Amstrad_CPC_6128': '1985-08',
