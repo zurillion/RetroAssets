@@ -4,6 +4,8 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  ep64:['IS-BASIC · Sixty Four',40,25,'#00ffd7',black,black,8,9],
+  ep128:['IS-BASIC · One Two Eight',40,25,'#00ffd7',black,black,8,9],
   trs3:['Model III BASIC · 64 × 16 caratteri',64,16,'#e1faff','none','none',8,12],
   trs4:['TRSDOS 6.2.1 · 80 × 24 caratteri',80,24,'#edf4ff','#111618','#111618',8,10],
   trs4p:['TRSDOS 6.2.1 · 80 × 24 caratteri',80,24,'#73fca5','#091715','#091715',8,10],
@@ -133,6 +135,13 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'ep64':case 'ep128': {
+      line(9,0,'IS-BASIC','#ff3939');
+      line(22,0,'program   0','#00b9ff');
+      const model=key==='ep64'?'64':'128';
+      lines(0,2,'10 PRINT "ENTERPRISE '+model+'"','RUN','ENTERPRISE '+model,'','ok');
+      block(0,7);break;
+    }
     case 'cbm':case 'green':case 'pet':case 'sx':
       center(1,key==='sx'?'*****  SX-64 BASIC V2.0  *****':'**** COMMODORE 64 BASIC V2 ****');
       lines(1,3,'64K RAM SYSTEM  38911 BASIC BYTES FREE');

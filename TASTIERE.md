@@ -194,6 +194,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Enterprise 128](https://zurillion.github.io/RetroAssets/#Enterprise_128/tastiera) | 338 | 393 | 86,0% |
+| [Enterprise 64](https://zurillion.github.io/RetroAssets/#Enterprise_64/tastiera) | 338 | 393 | 86,0% |
 | [Apple III Plus](https://zurillion.github.io/RetroAssets/#Apple_IIIPlus/tastiera) | 351,5 | 444 | 79,2% |
 | [Apple III](https://zurillion.github.io/RetroAssets/#Apple_III/tastiera) | 351,5 | 444 | 79,2% |
 | [Apple II Plus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus/tastiera) | 1539 | 2304 | 66,8% |

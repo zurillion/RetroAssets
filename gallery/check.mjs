@@ -166,7 +166,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = entry.id.startsWith('Thomson_') || [
-      'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
+      'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Enterprise_64', 'Enterprise_128', 'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
       'Commodore_PET_2001_Black', 'Commodore_PET_2001_JP', 'Commodore_PET_2001B',
       'Commodore_PET_2001N_varianti', 'Commodore_PET_2001N_8N', 'Commodore_PET_2001N_16N',
       'Commodore_PET_2001N_32N', 'Commodore_CBM_3008', 'Commodore_CBM_3016', 'Commodore_CBM_3032',

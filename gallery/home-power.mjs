@@ -17,6 +17,7 @@ function lamps(svg,id) {
       svg=all?svg.replaceAll(old,lit):svg.replace(old,lit);
     }
   };
+  if (id.startsWith('Enterprise_')) light('#5a1016');
   if (home[id]==='panel') {
     svg=svg
       .replace('<g transform="translate(935 232) " id="leva-22"', '<g transform="translate(935 290) scale(1 -1)" id="leva-22"')

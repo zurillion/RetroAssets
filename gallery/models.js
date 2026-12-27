@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Enterprise_128", "Enterprise Computers", "Enterprise 128", "#0883ac", "", "", "Elan Flan IS-BASIC EXOS Nick Dave ONETWOEIGHT", "Regno Unito"],
+  ["Enterprise_64", "Enterprise Computers", "Enterprise 64", "#1e50a1", "", "", "Elan Flan IS-BASIC EXOS Nick Dave SIXTYFOUR", "Regno Unito"],
   ["IMSAI_8080", "IMSAI", "IMSAI 8080", "#dda492", "", "", "IMS Associates S100 8080", "Pannello binario"],
   ["MITS_Altair_8800", "MITS", "Altair 8800", "#9ec9e9", "", "", "Altair 8080 S100 Intel 8080", "Pannello binario"],
   ["Apple_IIGS", "Apple", "Apple IIGS", "#c8d6ed", "", "", "Apple IIgs II GS 2GS ADB 65C816", "USA · Apple Desktop Bus Keyboard A9M0330"],
@@ -587,6 +589,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Enterprise_128': '1985',
+  'Enterprise_64': '1985',
   'IMSAI_8080': '1975-12',
   'MITS_Altair_8800': '1975-01',
   'Apple_IIGS': '1986-09',
