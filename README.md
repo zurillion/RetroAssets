@@ -2,6 +2,8 @@
 
 [**Apri la galleria interattiva**](https://zurillion.github.io/RetroAssets/)
 
+[Incertezze note e verifiche aperte](INCERTEZZE.md)
+
 Ricostruzioni vettoriali degli home computer visti dall’alto. Scegli un modello, ingrandisci la tastiera o esplora i dettagli separati con il menu **Vista completa**.
 
 [![Amstrad CPC 464](SVG/Amstrad_CPC_464.svg)](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464)

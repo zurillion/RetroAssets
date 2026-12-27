@@ -2,6 +2,8 @@
 
 [Repository](https://github.com/zurillion/RetroAssets) · [Galleria](https://zurillion.github.io/RetroAssets/) · [Istruzioni del progetto](AGENTS.md) · [Modelli e fonti](README.md) · [Pubblicazioni](https://github.com/zurillion/RetroAssets/actions)
 
+Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o una nuova prova.
+
 ## Ripartire in una nuova chat
 
 > Continuiamo RetroAssets in italiano. Apri il checkout in `/Users/giovanni/Documents/GitHub/RetroAssets` oppure il repository `zurillion/RetroAssets` su GitHub. Leggi `AGENTS.md` e `HANDOFF.md`, poi verifica lo stato corrente. La serie Macintosh II è completa fino a IIvi e IIvx. I Macintosh LC modulari sono in catalogo fino ai modelli LC III+ e LC 475. Il ramo modulare arriva a Power Mac G5 e Mac mini G4. I portatili includono iBook e PowerBook fino al G4. Gli all-in-one includono iMac G3, iMac G4, eMac e iMac G5. Fermarsi prima dei Mac Intel. La serie Apple è in pausa. Per riprenderla leggi [APPLE-ROADMAP.md](APPLE-ROADMAP.md).
