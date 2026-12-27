@@ -4,7 +4,7 @@
 
 [Incertezze note e verifiche aperte](INCERTEZZE.md)
 
-Ricostruzioni vettoriali degli home computer visti dall’alto. Scegli un modello, ingrandisci la tastiera o esplora i dettagli separati con il menu **Vista completa**.
+Ricostruzioni vettoriali di home computer e console. Scegli un modello, ingrandisci la tastiera o esplora i dettagli separati con il menu **Vista completa**.
 
 [![Amstrad CPC 464](SVG/Amstrad_CPC_464.svg)](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464)
 
@@ -14,7 +14,7 @@ Ricostruzioni vettoriali degli home computer visti dall’alto. Scegli un modell
 
 ## Consultazione
 
-La barra in alto apre i cataloghi [Computer](https://zurillion.github.io/RetroAssets/), [Tastiere](https://zurillion.github.io/RetroAssets/?catalogo=tastiere) e [Controller](https://zurillion.github.io/RetroAssets/?catalogo=controller). Ogni scheda di periferica corrisponde a un abbinamento con un computer. Filtra per tipo, marchio o anno del computer. Con **Mostra computer** passi dalla periferica alla tavola completa.
+La barra in alto apre i cataloghi [Computer](https://zurillion.github.io/RetroAssets/), [Console](https://zurillion.github.io/RetroAssets/?catalogo=console), [Tastiere](https://zurillion.github.io/RetroAssets/?catalogo=tastiere) e [Controller](https://zurillion.github.io/RetroAssets/?catalogo=controller). Ogni scheda di periferica corrisponde a un abbinamento con un sistema. Filtra per tipo, marchio o anno del computer. Con **Mostra sistema** passi dalla periferica alla tavola completa.
 
 Fra i controller trovi i mouse, il [gamepad del CD32](https://zurillion.github.io/RetroAssets/?catalogo=controller#Amiga_CD32/comandi), la trackball, il trackpad e il Vector Pad. Le frecce scorrono i risultati filtrati. Dal dettaglio puoi ingrandire il disegno, scaricare l’SVG o passare a un’altra vista.
 
@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 460 disegni, varianti comprese. Su 282 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 176 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 468 disegni, varianti comprese. Su 290 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 176 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 243 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Per i 251 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -261,17 +261,22 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 
 | Uscita | Modelli e fonti |
 |---|---|
+| Settembre 1972 | [Magnavox Odyssey](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey) · [Configurazione e fonti](CONSOLE.md) |
 | Gennaio 1975 | [MITS Altair 8800](SERIE.md) · Numero di Popular Electronics. |
 | Dicembre 1975 | [IMSAI 8080](SERIE.md) · Spedizioni dei primi kit. |
 | Luglio 1976 | [Apple I](APPLE-CLASSICI.md) · Scheda con tastiera opzionale nella postazione. |
 | Giugno 1977 | [Apple II](APPLE-CLASSICI.md) · Prime macchine complete. |
 | 1977–1978 | [Commodore PET 2001-8](PET.md) · Sanyo, Blue Label, Black Label e versione giapponese con katakana. |
 | Agosto 1977 | [TRS-80 Model I](https://time.com/3968790/tandy-trs-80-history/) |
+| Settembre 1977 | [Atari 2600 · Heavy Sixer](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Heavy) · [Configurazione e fonti](CONSOLE.md) |
 | 1978 | [TRS-80 Model I · Expansion Interface](https://zurillion.github.io/RetroAssets/#TRS-80_Expanded) · Configurazione espansa con due Mini Disk, mese incerto. [Fonti](RADIOSHACK.md). |
+| Dicembre 1978 | [Philips Videopac G7000](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7000) · [Configurazione e fonti](CONSOLE.md) |
 | 1979 | [Sharp MZ-80K · ottobre nel Regno Unito](SERIE.md) |
 | 1979 | [PET 2001-N e 2001-32B, CBM 3008, 3016, 3032](PET.md) · CRT da 9″, BASIC 2 e due tipi di tastiera. |
+| 1979 | [Mattel Intellivision](https://zurillion.github.io/RetroAssets/?catalogo=console#Mattel_Intellivision) · [Configurazione e fonti](CONSOLE.md) |
 | Giugno 1979 | [Apple II Plus](APPLE-CLASSICI.md) · Applesoft in ROM. |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
+| 1980 | [Atari 2600 · Woody](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Woody) · [Configurazione e fonti](CONSOLE.md) |
 | 1981 | [Sharp MZ-80B · aprile in Giappone](SERIE.md#sharp--mz-x1-e-x68000) |
 | 1981 | [IBM 5150 · agosto](SERIE.md) |
 | 1980–1981 | [CBM 4008, 4016, 4032, 4032B e PET 4016](PET.md) · versioni da 9″ e 12″. |
@@ -296,9 +301,11 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1982 | [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7) · AZERTY a membrana. [Fonti](THOMSON.md). |
 | 1982 | [TDP-100](https://zurillion.github.io/RetroAssets/#TRS-80_TDP100) · System 100 da 16 KB, documentato nel 1982. [Fonti](RADIOSHACK.md). |
 | 1982 | [Osborne 1A](OSBORNE.md) · Seconda scocca. |
+| 1982 | [Atari 2600 · Vader](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Vader) · [Configurazione e fonti](CONSOLE.md) |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
+| Agosto 1982 | [ColecoVision](https://zurillion.github.io/RetroAssets/?catalogo=console#ColecoVision) · [Configurazione e fonti](CONSOLE.md) |
 | Settembre 1982 | [Jupiter ACE](OTTO-BIT.md) · Annuncio della vendita per corrispondenza. |
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
 | 1983 | [Sharp MZ-721 · ottobre nel Regno Unito](SERIE.md) |
@@ -374,6 +381,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Atari 260ST](https://www.atarimuseum.de/stmodel.htm) · versione commercializzata da 512 KB. Quella prevista da 256 KB non arrivò sul mercato |
 | Dicembre 1985 | [Atari 520ST+](https://atari-computermuseum.de/520st.htm) · il testo del museo indica dicembre, la tabella riporta il 28 ottobre, data della presentazione a Monaco |
 | Dicembre 1985 | [Commodore 128D](https://www.computinghistory.org.uk/det/7652/Commodore-128D/) · versione europea con scocca in plastica e maniglia |
+| 1986 | [Atari 2600 · Jr.](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Jr) · [Configurazione e fonti](CONSOLE.md) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
 | Aprile 1986 | [Oric Telestrat](OTTO-BIT.md) · Disponibilità prevista in Francia a fine mese. |

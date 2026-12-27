@@ -8,6 +8,7 @@ import { monitorViews as expectedViews, monitorPaths, compose } from './monitors
 import { keyboardMeasurements } from './keyboards.mjs';
 import { gunzipSync } from 'node:zlib';
 import { withoutMouse, mice, mouseSizes as expectedSizes, mouseNames as expectedNames, mouseFile, mouseDetail, refreshMouse } from './mouse.mjs';
+import { gameSystems } from './console-systems.mjs';
 import { home } from './home-systems.mjs';
 import { sceneInfo as homeScene } from './home-desktop.mjs';
 import { poweredAssets, powerFiles } from './power.mjs';
@@ -81,7 +82,8 @@ check(JSON.stringify(keyboardProfiles) === JSON.stringify(keyboardMeasurements(r
 check(JSON.stringify(mouseSizes) === JSON.stringify(expectedSizes), 'Misure mouse da aggiornare');
 const computers = list.flatMap(item=>item.variants || [item]);
 const panelOnly = new Set(['MITS_Altair_8800','IMSAI_8080']);
-const hasKeyboard = id => id!=='Amiga_CD32' && !panelOnly.has(id);
+const hasKeyboard = id => id!=='Amiga_CD32' && !panelOnly.has(id) &&
+  (!gameSystems[id] || ['Philips_G7000','Mattel_Aquarius'].includes(id));
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
 compare(keyboards.map(item=>item.id).sort(),computers.filter(c=>hasKeyboard(c.id)).map(c=>c.id).sort(),
@@ -200,7 +202,7 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = entry.id.startsWith('Thomson_') || [
+    const yearOnly = ["Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
       'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24',
       'Olivetti_M240', 'Olivetti_Quaderno', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_M15Plus', 'Olivetti_Prodest_PC1', 'Sony_HB75P',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
@@ -452,6 +454,19 @@ for (const id of retro) {
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
 compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
 for(const id of others){
+  if (gameSystems[id]) {
+    const main='SVG/'+id+'.svg';
+    const drawing=read(main).toString();
+    if (drawing.includes('data-power="on"')) check(powered[main]?.thumb,'Accensione · '+id);
+    const game=computers.find(item=>item.id===id);
+    if (!['Nintendo_Game_Boy','Sega_Game_Gear'].includes(id))
+      check(controllers.some(c=>c.id===id),'Controller da aggiungere · '+id);
+    for(const {path} of game.views) {
+      if (!read(path).toString().includes('data-power="on"')) continue;
+      check(powered[path] && !read(powered[path].path).toString().includes('data-power="on" opacity="0"'),
+        'Comando o spia senza stato acceso · '+path);
+    }
+  }
   if (id==='Cambridge_Z88') {
     const path='SVG/Cambridge_Z88.svg';
     const part='SVG/More/Cambridge_Z88_';
@@ -631,7 +646,7 @@ for(const id of others){
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
-  const integrated=['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const integrated=gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);
@@ -676,7 +691,7 @@ for(const id of others){
   checkScreen(source, p);
   const {label}=p;
   check(powered[source]?.label===label && !!powered[source]?.thumb,'Schermo mancante · '+id);
-  if(integrated) check(powered['SVG/More/'+id+(['Acorn_A4','Olivetti_Quaderno','Cambridge_Z88'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
+  if(integrated) check(powered['SVG/More/'+id+(gameSystems[id] || ['Acorn_A4','Olivetti_Quaderno','Cambridge_Z88'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
 }
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Computer con monitor esterno');
 for (const path of [...svg,...thumbs]) {
@@ -689,4 +704,4 @@ for (const warning of warnings) console.warn('Avviso · ' + warning);
 for (const error of errors) console.error('Errore · ' + error);
 if (errors.size) process.exitCode = 1;
 else console.log('OK ·', list.length, 'schede,', svg.length, 'disegni,', parts.length,
-  'dettagli,', Object.keys(assetVersions).filter(path=>path.endsWith('.webp')).length, 'anteprime WebP,', monitorPaths.length/2, 'viste con monitor,', drawings.size, 'computer accendibili');
+  'dettagli,', Object.keys(assetVersions).filter(path=>path.endsWith('.webp')).length, 'anteprime WebP,', monitorPaths.length/2, 'viste con monitor,', drawings.size, 'sistemi accendibili');

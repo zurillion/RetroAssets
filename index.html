@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f9f8f4">
-  <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer in grafica vettoriale, dai singoli tasti ai registratori integrati.">
+  <meta name="description" content="La galleria interattiva di RetroAssets. Esplora gli home computer e le console in grafica vettoriale, dai singoli tasti ai registratori integrati.">
   <title>Home computer · RetroAssets</title>
   <link rel="icon" href="gallery/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="gallery/style.css?v=8c7fe9ac4481">
-  <script defer src="gallery/inventory.js?v=2ce76ec7fb81"></script>
-  <script defer src="gallery/models.js?v=829130e8faaf"></script>
-  <script defer src="gallery/app.js?v=07a9b0853453"></script>
+  <link rel="stylesheet" href="gallery/style.css?v=f4373251159c">
+  <script defer src="gallery/inventory.js?v=fcdc1fce8dd8"></script>
+  <script defer src="gallery/models.js?v=541288e1e01d"></script>
+  <script defer src="gallery/app.js?v=44f730b923e4"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -39,6 +39,7 @@
       <a class="brand" href="./" aria-label="RetroAssets, pagina iniziale"><img width="40" height="37" src="gallery/mark.svg" alt="">RetroAssets</a>
       <nav class="catalogs" aria-label="Cataloghi">
         <a href="index.html" data-catalog="">Computer</a>
+        <a href="?catalogo=console" data-catalog="console">Console</a>
         <a href="?catalogo=tastiere" data-catalog="tastiere">Tastiere</a>
         <a href="?catalogo=controller" data-catalog="controller">Controller</a>
       </nav>
@@ -60,7 +61,7 @@
         </div>
         <div id="peripheral-options" hidden>
           <div class="select"><select id="device-type" aria-label="Filtra per tipo"><option value="">Tutti i tipi</option></select><svg aria-hidden="true"><use href="#i-down"/></svg></div>
-          <label class="split-control"><input type="checkbox" role="switch" id="whole" aria-controls="grid">Mostra computer</label>
+          <label class="split-control"><input type="checkbox" role="switch" id="whole" aria-controls="grid">Mostra sistema</label>
         </div>
         <div class="collection-switches">
           <label class="split-control"><input type="checkbox" role="switch" id="show-mouse" aria-controls="grid">Mostra mouse</label>
@@ -198,7 +199,7 @@
     <button class="icon close" id="info-close" aria-label="Chiudi" autofocus><svg><use href="#i-close"/></svg></button>
     <img width="50" height="46" src="gallery/mark.svg" alt="">
     <h2 id="info-title">Il progetto</h2>
-    <p>RetroAssets raccoglie ricostruzioni vettoriali degli home computer che hanno portato l’informatica nelle case. Attiva <strong>Mostra monitor</strong> per affiancare un monitor o un televisore d’epoca a ogni computer privo di schermo integrato. La scelta vale per le anteprime, la vista completa e i download. <strong>Accendi</strong> illumina le spie e mostra il BASIC, il menu di avvio o la scrivania della macchina, anche sugli schermi integrati di portatili e all-in-one. Le due scelte sono indipendenti e restano memorizzate.</p>
+    <p>RetroAssets raccoglie ricostruzioni vettoriali degli home computer e delle console che hanno portato l’informatica nelle case. Attiva <strong>Mostra monitor</strong> per affiancare un monitor o un televisore d’epoca ai modelli con uscita video esterna. La scelta vale per le anteprime, la vista completa e i download. <strong>Accendi</strong> illumina le spie e mostra il BASIC, una scena di gioco, il menu di avvio o la scrivania della macchina, anche sugli schermi integrati di portatili e all-in-one. Le due scelte sono indipendenti e restano memorizzate.</p>
     <p>Apri un modello e fai clic sull’immagine per ingrandirla. Puoi usare la rotellina, i pulsanti <b>−</b> e <b>+</b> o due dita. Trascina per spostarti. Usa <kbd>←</kbd> e <kbd>→</kbd> per cambiare modello e <kbd>Esc</kbd> per tornare indietro.</p>
     <p>Le schede con più varianti aprono una pagina di confronto. Premi <kbd>↑</kbd> per aprire la prima variante. Usa <kbd>←</kbd> e <kbd>→</kbd> per scorrere le varianti e <kbd>↓</kbd> per tornare al confronto. Da qui <kbd>←</kbd> e <kbd>→</kbd> riprendono a scorrere la galleria.</p>
     <p>Per le macchine con componenti separati, il menu <b>Vista completa</b> permette di guardare da vicino anche tastiere, targhette e altri particolari.</p>

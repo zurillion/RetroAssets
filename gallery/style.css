@@ -363,7 +363,7 @@ dialog::backdrop { background:#151519b8 }
   .catalogs a { flex:1; padding-inline:4px }
 }
 @media (max-width:580px) {
-  .catalogs a { font-size:13px }
+  .catalogs a { font-size:clamp(11px,3.35vw,13px); padding-inline:1px }
   #peripheral-options { width:100%; gap:10px; justify-content:space-between }
   #peripheral-options .select { width:46% }
   #peripheral-options label { font-size:13px; gap:6px }

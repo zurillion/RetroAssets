@@ -9,6 +9,9 @@ const ids=Object.keys(home).sort((a,b)=>b.length-a.length);
 const red='#ff3421',green='#62ff5a';
 
 function lamps(svg,id) {
+  // Coppie di posizioni meccaniche e spie anche nei particolari e sotto il TV.
+  svg=svg.replaceAll('data-power="off"','data-power="off" opacity="0"')
+    .replaceAll('data-power="on" opacity="0"','data-power="on"');
   // Conserva i riflessi e lascia a riposo registratori, floppy e Microdrive.
   const light=(fill,color=red,all=false)=>{
     for(const prefix of ['', 'pc-','kb-']){

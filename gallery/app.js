@@ -23,15 +23,28 @@ const prefs = {
 };
 // Usa l'inventario versionato insieme a models.js. Il ramo main può già
 // contenere varianti che questa versione della pagina non conosce.
-const grouped = catalogue(inventory);
+const catalogueAll = catalogue(inventory);
+const mode = new URLSearchParams(location.search).get('catalogo');
+const consoles = mode==='console';
+const isConsole = item => consoleFamilies.has(item.id);
+const grouped = catalogueAll.filter(item=>consoles ? isConsole(item) :
+  !isConsole(item) || item.id==='Amiga_CD32' || item.id==='Mattel_Aquarius')
+  .map((item,i)=>({...item,number:i+1}));
 const singles = grouped.flatMap(item => item.variants || [item])
   .map((item,i) => ({...item, number:i+1}));
 const split = $('split');
-const mode = new URLSearchParams(location.search).get('catalogo');
 const catalogLink = [...document.querySelectorAll('[data-catalog]')].find(a=>a.dataset.catalog===mode)
   || document.querySelector('[data-catalog=""]');
 catalogLink.setAttribute('aria-current','page');
-const devices = catalogLink.dataset.catalog ? peripheralItems(singles,mode) : null;
+const devices = !consoles && catalogLink.dataset.catalog
+  ? peripheralItems(catalogueAll.flatMap(item=>item.variants || [item]),mode) : null;
+if (consoles) {
+  document.title = 'Console · RetroAssets';
+  $('heading').textContent = 'Console';
+  grid.setAttribute('aria-label','Console');
+  query.placeholder = 'Cerca una console';
+  query.setAttribute('aria-label',query.placeholder);
+}
 const deviceType = $('device-type'), whole = $('whole');
 const entryPart = item => item.focusPart && !whole.checked ? item.focusPart : item.views[0];
 if (devices) {
@@ -42,7 +55,7 @@ if (devices) {
   grid.setAttribute('aria-label',heading);
   document.querySelector('.collection-switches').hidden = true;
   $('peripheral-options').hidden = $('catalog-note').hidden = false;
-  query.placeholder = keyboards ? 'Cerca tastiera o computer' : 'Cerca controller o computer';
+  query.placeholder = keyboards ? 'Cerca tastiera o computer' : 'Cerca controller o modello';
   query.setAttribute('aria-label',query.placeholder);
   $('catalog-note').textContent = keyboards
     ? 'La percentuale confronta la larghezza della tastiera o del blocco tasti con quella dello chassis nel disegno.'
@@ -644,6 +657,17 @@ function openHash() {
   let id, key;
   try { [id,key] = location.hash.slice(1).split('/').map(decodeURIComponent); }
   catch { id = ''; }
+  // Anche i link brevi senza catalogo aprono la sezione del modello.
+  if (!devices && id && !grouped.some(it=>it.id===id || it.variants?.some(v=>v.id===id))) {
+    const target = catalogueAll.find(it=>it.id===id || it.variants?.some(v=>v.id===id));
+    if (target) {
+      const url = new URL(location.href);
+      if (isConsole(target)) url.searchParams.set('catalogo','console');
+      else url.searchParams.delete('catalogo');
+      location.replace(url.href);
+      return;
+    }
+  }
   // Il VIC-21 di Lechmere era un pacchetto commerciale del VIC-20.
   if (id === 'Commodore_VIC-20_Lechmere') {
     id = 'Commodore_VIC-20_Strisce';

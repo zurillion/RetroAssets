@@ -1,3 +1,5 @@
+import {gameSystems} from './console-systems.mjs';
+
 export const home = {};
 export const homeDisplays = {};
 
@@ -124,3 +126,9 @@ pair('NeXTColor','NeXT MegaPixel Color Display',{"nx20": "NeXTstationColor", "nx
 pair(null,null,{"trs3": "TRS-80_M3_Cassette TRS-80_M3_Disk TRS-80_M3_Dual TRS-80_M4_Cassette", "trs4": "TRS-80_M4_Disk TRS-80_M4_Dual", "trs4p": "TRS-80_4P", "trs4d": "TRS-80_4D"});
 
 pair('CM8','Tandy CM-8',{"coco3": "TRS-80_CoCo3"});
+
+for (const [id,[scene,display]] of Object.entries(gameSystems)) {
+  if (home[id]) throw Error('Profilo duplicato · '+id);
+  home[id]=scene;
+  if (display) homeDisplays[display].models.push(id);
+}

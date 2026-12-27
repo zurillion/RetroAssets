@@ -1,5 +1,10 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["ColecoVision", "Coleco", "ColecoVision", "#54759e", "", "", "Console Coleco Vision CBS USA"],
+  ["Mattel_Intellivision", "Mattel", "Mattel Intellivision", "#997448", "", "", "Console Master Component 2609 Mattel Electronics"],
+  ["Philips_G7000", "Philips", "Philips Videopac G7000", "#b43c3a", "", "", "Console G 7000 Odyssey 2 Videopac Computer", "Membrana · QWERTY"],
+  ["Magnavox_Odyssey", "Magnavox", "Magnavox Odyssey", "#a77451", "", "", "Console 1TL200 Ralph Baer Odyssey 1"],
+  ["Atari_2600", "Atari", "Atari 2600", "#964725", "", "", "Console VCS Video Computer System CX2600 CX2600A Junior Sunnyvale"],
   ["Cambridge_Z88", "Cambridge Computer", "Cambridge Z88", "#545f57", "", "", "Sinclair Clive Z 88 Z-88 Cambridge Computer Ltd OZ PipeDream BBC BASIC LCD", "Regno Unito · QWERTY"],
   ["Sharp_MZ2500", "Sharp", "Sharp MZ-2500 · MZ-2521", "#766343", "", "", "Super MZ MZ2500 MZ2521 Model 30", "Giappone · JIS"],
   ["Sharp_MZ80B", "Sharp", "Sharp MZ-80B", "#385978", "", "", "MZ80B SB-1510 SB-5510 Sharp Business", "Internazionale · ASCII"],
@@ -359,6 +364,15 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Atari_2600: {
+    cover: "Heavy", comparison: "pannello",
+    variants: [
+      ["Heavy", "Heavy Sixer", "#a96640", "Scocca spessa, sei leve e joystick CX10."],
+      ["Woody", "Woody", "#a96640", "Legno, quattro leve e joystick CX40."],
+      ["Vader", "Vader", "#a96640", "Frontale nero, quattro leve e CX40."],
+      ["Jr", "Jr.", "#a96640", "Junior, fascia argentata e arcobaleno lungo."],
+    ]
+  },
   Osborne_1: {
     pageId: 'Osborne_1_varianti', comparison: 'targhetta', cover: 'Beige',
     variants: [
@@ -635,6 +649,15 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Atari_2600: '1977-09',
+  Magnavox_Odyssey: '1972-09',
+  Atari_2600_Heavy: '1977-09',
+  Atari_2600_Woody: '1980',
+  Atari_2600_Vader: '1982',
+  Atari_2600_Jr: '1986',
+  Philips_G7000: '1978-12',
+  Mattel_Intellivision: '1979',
+  ColecoVision: '1982-08',
   'Cambridge_Z88': '1987-06',
   'Sharp_MZ2500': '1985-10',
   'Sharp_MZ80B': '1981-04',
@@ -1108,7 +1131,17 @@ function compareModels(a,b,mode) {
 }
 
 // Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
+// CD32 e Aquarius mantengono anche la scheda in Computer.
+const consoleFamilies = new Set([
+  'Amiga_CD32',
+  'Atari_2600',
+  'Magnavox_Odyssey',
+  'Philips_G7000',
+  'Mattel_Intellivision',
+  'ColecoVision',
+]);
 const controllerLabels = {
+  paddle: 'Comando a manopole', disco: 'Comando a disco', secondo: 'Controller II',
   mouse: 'Mouse', gamepad: 'Gamepad', trackball: 'Trackball', trackpad: 'Trackpad',
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };

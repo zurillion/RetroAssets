@@ -6,6 +6,7 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 | Oggetto | Che cosa abbiamo rappresentato | Prova da cercare |
 |---|---|---|
+| [Console](CONSOLE.md) | Profondità dei frontali e proporzioni delle periferiche stimate da fotografie. La lunghezza visibile dei cavi è ridotta. Le scene illustrative sono indicate nel documento. | Rilievi in pianta, foto per mercato e catture del segnale sulle revisioni raffigurate. |
 | [CBM 4032B](PET.md) | Tastiera Business attestata a listino. Fascia «4032» mutuata dal 4032. | Foto frontale leggibile con targhetta posteriore dello stesso 4032B. |
 | [PET 2001 giapponese](PET.md) | Legende kana e yen, cornice nera e schermo verde. Resta da identificare il registratore di quell’esemplare. | Vista intera, dettaglio del vano e matricola. |
 | [PET 2001-8](PET.md) | Sanyo, Blue e Black Label sono esempi del 1977–78. Associazioni tra registratori, colori dei tasti, targhette, ROM e fosfori variabili. | Serie di macchine datate, foto all’accensione e revisioni delle schede. |
