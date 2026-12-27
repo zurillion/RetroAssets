@@ -67,6 +67,9 @@ pair('Sharp68','Sharp · multisync X68000',{sx68:'Sharp_X68000',sxvi:'Sharp_Comp
 pair('IRISColor','Silicon Graphics Color Monitor',{pi35:'SGI_Personal_IRIS_4D35',iris:'SGI_Indigo'});
 pair('SGIIndy','Silicon Graphics Granite e IndyCam',{indy:'SGI_Indy'});
 pair('SGIColor','Silicon Graphics Granite',{teal:'SGI_Indigo2',impact:'SGI_Indigo2Impact'});
+pair('SunMono','Sun Monochrome',{sun3:'Sun_3_60'});
+pair('SunColor','Sun Color Monitor',{ss1:'Sun_SPARCstation_1',ipc:'Sun_SPARCstation_IPC'});
+pair('SunGDM','Sun GDM-20D10',{ss10:'Sun_SPARCstation_10',ss20:'Sun_SPARCstation_20',ultra:'Sun_Ultra_1'});
 pair('MonitorIII','Apple Monitor III',{sos:'Apple_III',sosPlus:'Apple_IIIPlus'});
 pair('AppleRGBGS','AppleColor RGB Monitor',{gs:'Apple_IIGS'});
 pair('SanyoVM','Sanyo · video monocromatico',{woz:'Apple_1',a2plus:'Apple_IIPlus'});

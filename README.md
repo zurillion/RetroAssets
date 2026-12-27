@@ -50,11 +50,11 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 195 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 201 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 442 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 448 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,9 +66,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 445 disegni, varianti comprese. Su 271 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 172 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 451 disegni, varianti comprese. Su 277 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 172 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-Per i 228 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+Per i 234 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -82,7 +82,7 @@ Per i 228 disegni di questo gruppo le schermate sono ricostruzioni vettoriali. C
 | Radio Shack, Dragon, TI | [TRS-80 classici](RADIOSHACK.md), Video Display monocromatico per il Model I, TV per CoCo 1 e 2, TDP-100, MC-10 e Dragon, [CM-8 per il CoCo 3](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#TRS-80_CoCo3). [Monitor TI](https://www.ti99.com/ti/index.php?article128%2Fcolor-monitor-10-pha4100a=) con schermata di benvenuto. |
 | Sinclair e Timex | TV in bianco e nero per ZX80, ZX81 e derivati. Spectrum 48K nel guscio DK’Tronics. Menu distinti per 128K, +2 e [+2A/B e +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B). QL in modalità monitor. |
 
-I 76 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
+I 79 modelli di monitor e TV comprendono varianti regionali e configurazioni con periferiche acquistate separatamente. Le targhette sono tracciati vettoriali. I caratteri a pixel sono riservati allo schermo.
 
 - Sui VIC-20 con [1701](https://www.computinghistory.org.uk/det/49248/Commodore%201701%20Monitor/) si usa il composito. Il 1702 è adatto anche agli [Atari a 8 bit](https://www.atarimax.com/freenet/freenet_material/5.8-BitComputersSupportArea/3.AtariReferenceArea/31Thecsa8FAQ.php). Il CM8833 riceve il composito degli XE e il segnale RGB degli Spectrum +2A/B e +3 con il cavo appropriato.
 - Il [CM 8500 del 1985](https://www.msx.org/wiki/Philips_CM_8500) usa gli ingressi video composito e audio mono per il VG-8020. Il [Vision QL](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1984-11-S-OCR.pdf#page=28) è dedicato al Sinclair QL.
@@ -392,6 +392,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1986 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact) · Unità disco da 3½″ separata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/MasterCompact.html). |
 | Novembre 1986 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV) · Postazione Domesday, Philips VP415 e trackerball. [Fonte](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html). |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| 1987 | [Sun-3/60 · luglio](SERIE.md) |
 | 1987 | [Sharp X68000 · marzo](SERIE.md) |
 | 1987 | [IBM PS/2 Model 30, 50 e 80 · 2 aprile](SERIE.md) |
 | 1987 | [Sony HB-F1XD](SERIE.md) |
@@ -420,6 +421,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Settembre 1988 | [Apple Macintosh IIx](https://zurillion.github.io/RetroAssets/#Macintosh_IIx) · [Presentato il 19 settembre](https://support.apple.com/en-ca/112189). Scocca del II con un SuperDrive e il secondo vano chiuso. |
 | Ottobre 1988 | [NeXT Computer](https://zurillion.github.io/RetroAssets/#NeXT_Computer) · Presentazione del cubo con 68030 a 25 MHz e unità magneto-ottica, sistema 1.0 del 1989. [Fonti](NEXT.md). |
+| 1989 | [SPARCstation 1 · aprile](SERIE.md) |
 | Gennaio 1989 | [Apple Macintosh SE/30](https://zurillion.github.io/RetroAssets/#Macintosh_SE30) · [Presentato il 19 gennaio](https://everymac.com/systems/apple/mac_classic/specs/mac_se30.html). Cinque feritoie sopra il lettore e sigla accanto alla mela. |
 | Marzo 1989 | [Apple Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx) · [Presentato il 7 marzo](https://support.apple.com/en-us/112192). Cabinet a tre slot in posizione orizzontale, cinque scanalature sul frontale. |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
@@ -435,6 +437,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1989 | [Apple Macintosh IIci](https://zurillion.github.io/RetroAssets/#Macintosh_IIci) · [Presentato il 20 settembre](https://support.apple.com/en-us/112191). Stessa scocca compatta del IIcx con la sigla IIci. |
 | Settembre 1989 | [Macintosh Portable](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5120) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable.html) · LCD 9,8″ monocromatico riflettente, 640 × 400, System 6.0.4, trackball. |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
+| 1990 | [SPARCstation IPC · luglio](SERIE.md) |
 | 1990 | [Amstrad 464 Plus](https://www.computinghistory.org.uk/det/35732/Amstrad-CPC-464-Plus/) e [6128 Plus](https://www.computinghistory.org.uk/det/45031/Amstrad-CPC-6128-Plus/) · anno della gamma, senza attribuire un mese alle singole consegne. [Cartuccia di sistema](https://www.cpctech.cpcwiki.de/docs/cpcpdiff.html). |
 | Gennaio 1990 | [Atari STacy 2 e 4](https://www.atarimuseum.de/stacy.htm) · disponibilità professionale USA dopo il debutto britannico di dicembre 1989 |
 | Marzo 1990 | [Apple Macintosh IIfx](https://zurillion.github.io/RetroAssets/#Macintosh_IIfx) · [Presentato il 19 marzo](https://support.apple.com/en-ca/112196). Versione con due lettori da 1,44 MB nel cabinet largo a sei slot. |
@@ -460,6 +463,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1991 | [PowerBook 140](https://zurillion.github.io/RetroAssets/#PowerBook_140) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook140.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
 | Ottobre 1991 | [PowerBook 170](https://zurillion.github.io/RetroAssets/#PowerBook_170) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook170.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 7.0.1, trackball. |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
+| 1992 | [SPARCstation 10 · maggio](SERIE.md) |
 | 1992 | [Sharp Compact XVI · febbraio](SERIE.md) |
 | 1992 | [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170) · Edizione giapponese multicolore, con legende kana. [Fonte](https://www.rrauction.com/auctions/lot-detail/349790407146084-jlpga-powerbook-170-japanese-ladies-professional-golf-association-promo-model-limited-to-500/). |
 | 1992 | [NeXTcube Turbo](https://zurillion.github.io/RetroAssets/#NeXTcubeTurbo) · 68040 a 33 MHz nel medesimo chassis, documentato a marzo senza attribuire un mese di debutto. [Fonti](NEXT.md). |
@@ -513,6 +517,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1993 | [Macintosh Performa 475](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_475) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_475.html) · Apple Macintosh Color Display 14″, 7.1P a 640 × 480, Apple Keyboard II M0487 USA. |
 | Ottobre 1993 | [PowerBook Duo 250](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_250) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo250.html) · LCD 9,1″ 16 grigi attivo, 640 × 400, System 7.1, trackball. |
 | Ottobre 1993 | [PowerBook Duo 270c](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_270c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo270c.html) · LCD 8,4″ colore attivo, 640 × 480, System 7.1, trackball. |
+| 1994 | [SPARCstation 20 · marzo](SERIE.md) |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |
 | Febbraio 1994 | [Apple Macintosh LC 575](https://zurillion.github.io/RetroAssets/#Macintosh_LC_575) · Lettore CD-ROM a cassetto. La [scheda Apple](https://support.apple.com/en-ca/112222) riporta novembre, ma il [Los Angeles Times del 3 febbraio](https://www.latimes.com/archives/la-xpm-1994-02-03-fi-18731-story.html) indicava già i prezzi dei due LC e la [descrizione tecnica Apple](https://savagetaylor.com/TIL/TIL14671.pdf) risale al 17 febbraio. |
 | Marzo 1994 | [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6100_60.html) · Apple Macintosh Color Display 14″, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
@@ -530,6 +535,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1994 | [Macintosh Quadra 630](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_quadra/specs/mac_quadra_630.html) · Apple Macintosh Color Display 14″, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Luglio 1994 | [Macintosh Performa 630](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_630.html) · Apple Multiple Scan 15 Display, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Luglio 1994 | [PowerBook 150](https://zurillion.github.io/RetroAssets/#PowerBook_150) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook150.html) · LCD 9,5″ 4 grigi passivo, 640 × 480, System 7.1.1, trackball. |
+| 1995 | [Ultra 1 Creator · novembre](SERIE.md) |
 | 1995 | [Indigo² IMPACT](SERIE.md) |
 | Aprile 1995 | [Apple Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580) · [Presentato il 3 aprile](https://support.apple.com/en-us/112226). Configurazione con lettore CD-ROM a cassetto e Apple Keyboard II M0487 USA, scelta per il confronto con gli altri LC. Il [monitor differisce da quello del 575](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_580.html). Per LC 580 e Macintosh TV la scala segue le dimensioni Apple. Curvature, tinte, scritte e percorso del cavo sono stimati dalle foto. |
 | Aprile 1995 | [Power Macintosh 5200/75 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5200) · [Scheda Apple](https://support.apple.com/en-us/112109). Per gli all-in-one della serie 5000 la scala del computer segue le misure Apple. Ho usato la [AppleDesign Keyboard](https://i0.wp.com/applerescueofdenver.com/wp-content/uploads/apple-design-kybd-A-1.jpg) USA come riferimento comune, anche per le finiture nere. Curvature, fori delle griglie, caratteri, tinte e percorso del cavo sono stimati dalle fotografie. |

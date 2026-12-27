@@ -42,6 +42,12 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Ultra 1 Creator](https://zurillion.github.io/RetroAssets/#Sun_Ultra_1/tastiera) | 510 | 417 | 122,3% |
+| [SPARCstation 20](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_20/tastiera) | 510 | 409 | 124,7% |
+| [SPARCstation 10](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_10/tastiera) | 510 | 409 | 124,7% |
+| [SPARCstation IPC](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_IPC/tastiera) | 480 | 244.5 | 196,3% |
+| [SPARCstation 1](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_1/tastiera) | 480 | 409 | 117,4% |
+| [Sun-3/60](https://zurillion.github.io/RetroAssets/#Sun_3_60/tastiera) | 460 | 616 | 74,7% |
 | [Indigo² IMPACT](https://zurillion.github.io/RetroAssets/#SGI_Indigo2Impact/tastiera) | 470 | 470 | 100,0% |
 | [Indy](https://zurillion.github.io/RetroAssets/#SGI_Indy/tastiera) | 470 | 406 | 115,8% |
 | [Indigo²](https://zurillion.github.io/RetroAssets/#SGI_Indigo2/tastiera) | 470 | 470 | 100,0% |

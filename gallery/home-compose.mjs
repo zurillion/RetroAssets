@@ -18,6 +18,8 @@ function device(file,prefix,w,unitScale) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  Sun_3_60:[478,false,true], Sun_SPARCstation_1:[410,false,true], Sun_SPARCstation_IPC:[410,false,true],
+  Sun_SPARCstation_10:[487,false,true], Sun_SPARCstation_20:[487,false,true], Sun_Ultra_1:[487,false,true],
   SGI_Personal_IRIS_4D35:[480,true,true], SGI_Indigo:[480,true,true],
   SGI_Indy:[414,false,true], SGI_Indigo2:[485,false,true], SGI_Indigo2Impact:[485,false,true],
   Sharp_X1:[390], Sharp_X68000:[358,true,true], Sharp_CompactXVI:[358,true,true],

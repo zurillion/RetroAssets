@@ -401,6 +401,8 @@ for(const id of others){
   }
   const ibmKeys={IBM_PS2_30:101,IBM_PS2_50:101,IBM_PS2_80:101,IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
+  if (/^Sun_(SPARCstation_(10|20)|Ultra_1)$/.test(id))
+    check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===118,'Tastiera Type 5 · '+id);
   const sharpKeys={Sharp_MZ80K:78,Sharp_MZ721:69,Sharp_MZ821:69,Sharp_X68000:113};
   if (sharpKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===sharpKeys[id],'Numero tasti Sharp · '+id);
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);

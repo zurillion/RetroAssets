@@ -29,6 +29,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 | [Silicon Graphics](SERIE.md) | Monitor chiaro e Granite, tastiere americane, tre tipi di mouse. Il desktop è una composizione illustrativa, i font sono ricostruzioni. | Identificare i codici esatti dei CRT e delle periferiche per allestimento, verificare gli indicatori dietro agli sportelli e il tema IRIX 4.0. |
 
+| [Sun](SERIE.md) | Date degli annunci per SPARCstation, schermi a 1152 × 900 e sessioni dimostrative. Mouse e CRT da proporzioni fotografiche. | Confermare la tastiera di prima fornitura della 3/60, i tasti speciali Type 3 e Type 4, la revisione del monitor e le versioni di OpenWindows per allestimento. |
+
 ## Cronologia e configurazioni
 
 - [PET e CBM](PET.md) · 8032-SK e 8096-SK datati con esemplari museali. Verificare inizio vendite e successione delle fasce. Per i CBM 128-80 e 256-80 il 1983 è la produzione, distinta dalla liquidazione americana del 1986. SuperPET e MMF 9000 mostrano due modalità d’uso, senza mascherina APL. Le sigle 8N, 16N e 32N distinguono la memoria.

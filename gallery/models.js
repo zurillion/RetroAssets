@@ -1,5 +1,11 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Sun_Ultra_1", "Sun Microsystems", "Ultra 1 Creator", "#494879", "", "", "Sun Ultra 1 Creator Solaris SunOS Ultra_1", "USA"],
+  ["Sun_SPARCstation_20", "Sun Microsystems", "SPARCstation 20", "#494879", "", "", "Sun SPARCstation 20 Solaris SunOS SPARCstation_20", "USA"],
+  ["Sun_SPARCstation_10", "Sun Microsystems", "SPARCstation 10", "#494879", "", "", "Sun SPARCstation 10 Solaris SunOS SPARCstation_10", "USA"],
+  ["Sun_SPARCstation_IPC", "Sun Microsystems", "SPARCstation IPC", "#494879", "", "", "Sun SPARCstation IPC Solaris SunOS SPARCstation_IPC", "USA"],
+  ["Sun_SPARCstation_1", "Sun Microsystems", "SPARCstation 1", "#494879", "", "", "Sun SPARCstation 1 Solaris SunOS SPARCstation_1", "USA"],
+  ["Sun_3_60", "Sun Microsystems", "Sun-3/60", "#494879", "", "", "Sun Sun-3/60 Solaris SunOS 3_60", "USA"],
   ["SGI_Indigo2Impact", "Silicon Graphics", "Indigo² IMPACT", "#7f3b69", "", "", "SGI IRIX MIPS Indigo2Impact", "USA"],
   ["SGI_Indy", "Silicon Graphics", "Indy", "#417ea7", "", "", "SGI IRIX MIPS Indy", "USA"],
   ["SGI_Indigo2", "Silicon Graphics", "Indigo²", "#17636a", "", "", "SGI IRIX MIPS Indigo2", "USA"],
@@ -620,6 +626,12 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Sun_Ultra_1': '1995-11',
+  'Sun_SPARCstation_20': '1994-03',
+  'Sun_SPARCstation_10': '1992-05',
+  'Sun_SPARCstation_IPC': '1990-07',
+  'Sun_SPARCstation_1': '1989-04',
+  'Sun_3_60': '1987-07',
   'SGI_Indigo2Impact': '1995',
   'SGI_Indy': '1993-07',
   'SGI_Indigo2': '1993',

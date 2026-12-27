@@ -24,6 +24,7 @@ function lamps(svg,id) {
   if (id.startsWith('IBM_')) light('#183f32',green);
   if (id.startsWith('Sharp_')) { light('#611021');light('#183f32',green); }
   if (id.startsWith('SGI_')) light('#183f32',green);
+  if (id.startsWith('Sun_')) light('#183f32',green);
   if (id.startsWith('Enterprise_')) light('#5a1016');
   if (home[id]==='panel') {
     svg=svg

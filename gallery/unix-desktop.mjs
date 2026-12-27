@@ -3,6 +3,12 @@ import {glyphs} from './next-type.mjs';
 import {fixed} from './screen-type.mjs';
 
 const modes={
+  sun3:['SunOS 3.4 · SunView',1152,900],
+  ss1:['SunOS 4.0.3 · OpenWindows',1152,900],
+  ipc:['SunOS 4.1.1 · OpenWindows',1152,900],
+  ss10:['SunOS 4.1.3 · OpenWindows',1152,900],
+  ss20:['Solaris 2.3 · OpenWindows',1152,900],
+  ultra:['Solaris 2.5 · CDE',1152,900],
   pi35:['IRIX 4.0 · Personal IRIS',1280,1024],
   iris:['IRIX 4.0 · Indigo',1280,1024],
   indy:['IRIX 5.1 · Indigo Magic',1024,768],
@@ -79,7 +85,50 @@ export function unixScreen(key){
     });
     art+=pointer(x0-17,y0+61);
   }
-  iris();
+  function sun(){
+    const mono=key==='sun3',cde=key==='ultra';
+    const bg=mono?'#fff':cde?'#b4b6c8':'#3e9fbb';
+    const titlebar=cde?'#9695af':mono?white:'#c5c5c5';
+    const panel=(x,y,a,b,title,body,hot=false)=>{
+      let head=mono?box(2,2,a-4,b-4,white):bevel(0,0,a,b,hot&&cde?'#bb7b8f':titlebar);
+      const inset=mono?2:cde?6:3;
+      head+=text(title,a/2,21,black,1.3,true);
+      if(!mono) head+=cde?bevel(6,5,21,20)+bevel(a-47,5,20,20)+bevel(a-27,5,20,20):path('M12 9H31L21 19Z',white,low);
+      return move(x,y,box(0,0,a,b,black)+head+box(inset,28,a-2*inset,b-29-inset,black)+
+        box(inset+1,29,a-2*inset-2,b-31-inset,hot&&cde?'#fff8df':white)+move(12,34,body));
+    };
+    const tools=(a,buttons)=>box(-8,-5,a-8,43,titlebar)+buttons.map((s,i)=>move(9+104*i,2,
+      box(0,0,95,28,low,13)+box(1,1,92,25,white,13)+box(3,3,88,22,mono?white:titlebar,11)+text(s,42,18,black,1.1,true))).join('');
+    const clock=move(0,0,box(0,0,82,82,low,41)+box(2,2,78,78,white,39)+
+      many(12,i=>box(39+35*Math.cos(i*Math.PI/6),39+35*Math.sin(i*Math.PI/6),3,3,black))+
+      path('M17 29L41 41L67 22','none',black,3));
+    const version={sun3:'3.4',ss1:'4.0.3',ipc:'4.1.1',ss10:'4.1.3',ss20:'5.3',ultra:'5.5'}[key];
+    const session=['SunOS Release '+version,'','% hostname',key,'% pwd','/home/guest','% ls','bin      demos      docs      src','%'];
+    if(mono){
+      art='<defs><pattern id="sun-weave" width="4" height="4" patternUnits="userSpaceOnUse">'+box(0,0,4,4,white)+box(0,0,2,2,black)+box(2,2,2,2,black)+'</pattern></defs>'+box(0,0,w,h,'#aaa')+box(0,0,w,h,'url(#sun-weave)');
+      art+=panel(13,9,741,94,'Console',terminal(['Sun Workstation   SunOS '+version+'   /dev/console'],black))+move(788,11,clock);
+      art+=panel(15,130,608,452,'Shell Tool',terminal(session,black));
+      art+=panel(310,411,736,401,'Text Editor - /home/guest/README',tools(735,['File','View','Edit','Find','Extras'])+move(0,65,terminal(['SunView','Window system for Sun Workstations','','Tools','  shelltool   textedit   clock'],black)));
+      art+=move(71,352,box(4,4,171,234,black)+box(0,0,171,234,black)+box(2,2,167,230,white)+many(8,i=>text(['SunView','Shell Tool','Command Tool','Text Editor','Clock','Tools','Utilities','Exit'][i],14,24+i*28,black,1.4)));
+    }else{
+      art=box(0,0,w,h,bg);
+      const labels=['bin','demos','docs','lib','mail','src'];
+      const folders=labels.map((s,i)=>move(34+95*i,77,box(0,0,16,7,low)+box(0,4,45,33,low)+box(1,5,43,30,i%3===2?'#eeccce':'#ece5ae')+text(s,22,55,black,1.15,true))).join('');
+      art+=panel(7,8,701,186,cde?'Console':'Command Tool',terminal(session.slice(0,5),black));
+      art+=panel(8,216,686,327,'File Manager - /home/guest',tools(686,['File','View','Edit','Goto','Workspace'])+folders+path('M2 189H662','none',low)+move(30,197,text('6 folders',0,20)));
+      art+=panel(331,407,772,341,cde?'Terminal':'Shell Tool',terminal(session,black),true);
+      art+=move(1008,37,clock);
+      if(cde)art+=move(115,775,bevel(0,0,925,108,titlebar)+many(12,i=>move(10+i*76,15,bevel(0,0,70,78,'#a6a6b6')+(i===0?move(5,9,clock,.7):bevel(10,17,50,45,['#ebe8d8','#637e8f','#989597','#5c78b4'][i%4])+box(17,24,34,17,white)+box(17,44,34,4,low)))));
+      else{
+        const list=['Workspace','Programs','Utilities','Properties','Help','Exit'];
+        art+=move(761,116,box(5,5,194,214,low)+bevel(0,0,194,214,titlebar)+many(list.length,i=>text(list[i],22,28+i*33,black,1.32))+box(9,37,176,2,low)+path('M161 52l9 5 -9 5ZM161 85l9 5 -9 5Z',black));
+        art+=move(11,791,files(['Mail Tool','Text Editor','Calendar','Wastebasket'],4,133,77,white));
+      }
+    }
+    art+=pointer(mono?133:877,mono?455:181);
+  }
+  if(key==='sun3'||key==='ss1'||key==='ss10'||key==='ss20'||key==='ipc'||key==='ultra') sun();
+  else iris();
   const defs=[...used].map(c=>'<path id="uni'+c.charCodeAt(0)+'" d="'+glyphs[c][1]+'"/>').join('')+fixedType.defs();
-  return '<svg x="-261" y="-193" width="522" height="386" preserveAspectRatio="none" viewBox="0 0 '+w+' '+h+'" aria-label="'+label+'"><defs>'+defs+'</defs>'+art+'</svg>';
+  return '<svg x="-240" y="-174" width="480" height="348" preserveAspectRatio="none" viewBox="0 0 '+w+' '+h+'" aria-label="'+label+'"><defs>'+defs+'</defs>'+art+'</svg>';
 }
