@@ -37,6 +37,7 @@ const profiles={
   memo:['Atari Memo Pad',40,24,'#ace8ff','#123fa8',black],
   test:['Atari Self Test',40,24,'#ffcb36','#084603',black],
   atari:['Atari BASIC',40,24,'#ace8ff','#123fa8',black],
+  cpcplus:['Cartuccia di sistema · v4',40,25,'#ffff80','#000080','#000080'],
   cpc664:['Locomotive BASIC 1.1 · v2',40,25,'#ffff80','#000080','#000080'],
   cpc6128:['Locomotive BASIC 1.1 · v3',40,25,'#ffff80','#000080','#000080'],
   cpc:['Locomotive BASIC 1.0',40,25,'#ffff80','#000080','#000080'],
@@ -280,6 +281,14 @@ export function raster(id,internal) {
         key==='bbc'?['BBC Computer 32K','','Acorn DFS','','BASIC','','>']:['Acorn Electron','','BASIC','','>'];
       lines(0,0,...boot);rect(cw,boot.length*ch-2,cw,teletext?2:1,fg);break;
     }
+    case 'cpcplus':
+      lines(1,1,'Amstrad Microcomputer  (v4)','','©1985 Amstrad plc','      and Locomotive Software Ltd.');
+      rect(65,85,150,24,fg);rect(67,87,146,20,bg);
+      lines(9,11,'f1 Amstrad BASIC',"f2 Burnin' Rubber");break;
+    case 'cpcplus':
+      lines(1,1,'Amstrad Microcomputer  (v4)','','©1985 Amstrad plc','      and Locomotive Software Ltd.');
+      rect(65,85,142,24,fg);rect(67,87,138,20,bg);
+      lines(9,11,'f1 Amstrad BASIC',"f2 Burnin' Rubber");break;
     case 'cpc664':case 'cpc6128': {
       const small=key==='cpc664';
       lines(1,1,small?'Amstrad 64K Microcomputer  (v2)':'Amstrad 128K Microcomputer  (v3)','',

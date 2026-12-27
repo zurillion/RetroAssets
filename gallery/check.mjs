@@ -154,7 +154,7 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = entry.id.startsWith('Thomson_') || [
+    const yearOnly = /^Amstrad_CPC_(464|6128)Plus$/.test(entry.id) || entry.id.startsWith('Thomson_') || [
       'TRS-80_TDP100', 'TRS-80_White', 'TRS-80_MC10', 'NeXTcubeTurbo', 'TRS-80_Expanded', 'TRS-80_4D',
       'Acorn_Archimedes_A440',
       'BBC_Export_US',

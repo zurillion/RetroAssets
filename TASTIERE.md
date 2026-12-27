@@ -178,6 +178,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Amstrad 6128 Plus](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_6128Plus/tastiera) | 342 | 394 | 86,8% |
+| [Amstrad 464 Plus](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464Plus/tastiera) | 342 | 394 | 86,8% |
 | [Amstrad CPC 6128](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_6128/tastiera) | 342 | 510 | 67,1% |
 | [Amstrad CPC 664](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_664/tastiera) | 370 | 556 | 66,5% |
 | [Color Computer 3](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo3/tastiera) | 566 | 758 | 74,7% |
