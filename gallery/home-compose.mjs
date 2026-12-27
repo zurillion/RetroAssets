@@ -32,12 +32,12 @@ const desks={
 // Per il PCjr scegliamo il collegamento a infrarossi.
 function keyboardCable(id,h,kw,cw,offset) {
   if(id==='IBM_PCjr_4860') return '';
-  if(id==='IBM_5150') {
+  if(id==='IBM_5150' || id==='IBM_5160') {
     // Solo il tratto di spirale visibile dietro il lato sinistro della Model F.
     const turns=Array.from({length:10},(_,i)=>
       '<ellipse cx="'+(i*1.1)+'" cy="'+(i*2.7)+'" rx="8.2" ry="3.6" fill="none" stroke="#181716" stroke-width="2.9"/>'+
       '<path d="M'+(i*1.1-7)+' '+(i*2.7-1.6)+'q3 -2 9 -1.5" fill="none" stroke="#8f8e89" stroke-width=".66"/>').join('');
-    return '<g id="spirale-5150" transform="translate(-173 '+(h-5)+')">'+turns+'</g>';
+    return '<g id="spirale-'+id.slice(4)+'" transform="translate(-173 '+(h-5)+')">'+turns+'</g>';
   }
   const dark=/^(SGI_|Sharp_|Philips_)/.test(id);
   const x=offset ? Math.min(kw*.3,offset-18) : -kw*.26;

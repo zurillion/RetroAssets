@@ -61,10 +61,10 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [IBM PS/2 Model 80](https://zurillion.github.io/RetroAssets/#IBM_PS2_80/tastiera) | 492 | 165 | 298,2% |
 | [IBM PS/2 Model 50](https://zurillion.github.io/RetroAssets/#IBM_PS2_50/tastiera) | 492 | 360 | 136,7% |
 | [IBM PS/2 Model 30](https://zurillion.github.io/RetroAssets/#IBM_PS2_30/tastiera) | 492 | 406 | 121,2% |
-| [IBM PC AT 5170](https://zurillion.github.io/RetroAssets/#IBM_5170/tastiera) | 473 | 540 | 87,6% |
+| [IBM PC AT 5170](https://zurillion.github.io/RetroAssets/#IBM_5170/tastiera) | 495 | 540 | 91,7% |
 | [IBM Portable PC 5155](https://zurillion.github.io/RetroAssets/#IBM_5155/tastiera) | 508 | 508 | 100,0% |
 | [IBM PCjr 4860](https://zurillion.github.io/RetroAssets/#IBM_PCjr_4860/tastiera) | 352 | 356 | 98,9% |
-| [IBM PC XT 5160](https://zurillion.github.io/RetroAssets/#IBM_5160/tastiera) | 465 | 505 | 92,1% |
+| [IBM PC XT 5160](https://zurillion.github.io/RetroAssets/#IBM_5160/tastiera) | 495 | 505 | 98,0% |
 | [IBM PC 5150](https://zurillion.github.io/RetroAssets/#IBM_5150/tastiera) | 495 | 505 | 98,0% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M21](https://zurillion.github.io/RetroAssets/#Olivetti_M21/tastiera) | 385 | 385 | 100,0% |
