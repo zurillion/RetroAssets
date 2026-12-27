@@ -1,5 +1,7 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["IBM_PS2_70", "IBM", "IBM PS/2 Model 70", "#777b7a", "", "", "Personal System/2 8570 386 121 80386 VGA MCA", "USA"],
+  ["IBM_PS2_60", "IBM", "IBM PS/2 Model 60", "#777b7a", "", "", "Personal System/2 8560 286 44 VGA MCA", "USA"],
   ["Olivetti_Quaderno", "Olivetti", "Olivetti Quaderno", "#555972", "", "", "PT-XT-20 PT XT V30 Quaderno originale A5 MS-ROM DOS", "Italia · QWERTY"],
   ["Olivetti_M240", "Olivetti", "Olivetti M240", "#772047", "", "", "M 240 8086 MS-DOS Italia", "Italia · QWERTY"],
   ["Olivetti_M28", "Olivetti", "Olivetti M28", "#434e60", "", "", "M 28 80286 AT MS-DOS", "Danimarca · QWERTY"],
@@ -630,6 +632,8 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'IBM_PS2_70': '1988-06',
+  'IBM_PS2_60': '1987-04',
   'Olivetti_Quaderno': '1992',
   'Olivetti_M240': '1987',
   'Olivetti_M28': '1986-02',

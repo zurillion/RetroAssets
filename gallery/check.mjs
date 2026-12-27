@@ -489,7 +489,16 @@ for(const id of others){
       check(lid.match(/id="audio-\d+"/g)?.length===6,'Tasti del registratore · Quaderno');
     }
   }
-  const ibmKeys={IBM_PS2_30:101,IBM_PS2_50:101,IBM_PS2_80:101,IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
+  if (id==='IBM_PS2_60' || id==='IBM_PS2_70') {
+    const front='SVG/More/'+id+'_frontale.svg';
+    const panel=read(front).toString();
+    check(panel.includes(id==='IBM_PS2_60'?'viewBox="-2 -2 322 601"':'viewBox="-2 -2 364 144"'),'Ingombro PS/2 · '+id);
+    for (const path of [front,'SVG/'+id+'.svg',expectedViews[id].path]) {
+      const on=read(powered[path].path).toString();
+      check(/translate\(0 -10\) " id="(?:pc-)?leva-ps2"/.test(on) && on.includes('#62ff5a'),'Interruttore e spia PS/2 · '+path);
+    }
+  }
+  const ibmKeys={IBM_PS2_30:101,IBM_PS2_50:101,IBM_PS2_60:101,IBM_PS2_70:101,IBM_PS2_80:101,IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
   if (/^Sun_(SPARCstation_(10|20)|Ultra_1)$/.test(id))
     check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===118,'Tastiera Type 5 · '+id);

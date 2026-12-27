@@ -384,7 +384,7 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
     target=right-110*s; ty=bottom-221*s;
   } else if (kind==='ps2') {
     // All’arrivo il cavo deve scomparire dietro il case, anche con il tower centrato.
-    target=monitor && id==='IBM_PS2_80' ? right-10 : right-204;
+    target=monitor && (id==='IBM_PS2_80' || id==='IBM_PS2_60') ? right-10 : right-204;
     ty=bottom-243;
   } else if (id.startsWith('Sun_')) {
     target=right-28; ty=bottom-129;

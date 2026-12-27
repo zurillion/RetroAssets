@@ -31,6 +31,7 @@ const desks={
   SGI_Indy:[414,false,true], SGI_Indigo2:[485,false,true], SGI_Indigo2Impact:[485,false,true],
   Sharp_X1:[390], Sharp_X68000:[358,true,true], Sharp_CompactXVI:[358,true,true],
   IBM_PS2_30:[329,false,true], IBM_PS2_50:[329,false,true], IBM_PS2_80:[425,true,true],
+  IBM_PS2_60:[329,true,true], IBM_PS2_70:[329,false,true],
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   Philips_NMS8250:[372],
   Olivetti_M24:[335], Olivetti_M28:[355], Olivetti_M240:[340],

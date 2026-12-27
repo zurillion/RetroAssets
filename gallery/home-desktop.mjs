@@ -13,6 +13,7 @@ const profiles={
   sxvi:['Human68k · 2.03',96,32,white,black,black,8,16],
   psmc:['PC DOS 3.30 · MCGA',80,25,'#ddd',black,black,8,16],
   psvga:['PC DOS 3.30 · VGA',80,25,'#ddd',black,black,9,16],
+  ps70:['PC DOS 3.30 · VGA',80,25,'#ddd',black,black,9,16],
   ps386:['PC DOS 3.30 · VGA',80,25,'#ddd',black,black,9,16],
   iPC:['PC DOS 1.10 · MDA',80,25,'#58ff77','#031608','#031608',9,14],
   iXT:['PC DOS 2.00 · CGA',80,25,'#aaaaaa',black,black,8,8],
@@ -183,6 +184,9 @@ export function raster(id,internal) {
     case 'sx68':case 'sxvi':
       lines(0,0,'Human68k version '+(key==='sx68'?'1.00':'2.03'),'Copyright (C) Hudson Soft / SHARP','','A>');rect(16,62,8,2,fg);
       ['dir','type','copy','del','ren','mkdir','rmdir','cd','path','help'].forEach((s,i)=>{rect(24+72*i,496,68,16,white);line(4+i*9,31,s,black);});break;
+    case 'ps70':
+      lines(0,0,'C:\\>VER','','IBM Personal Computer DOS Version 3.30','','C:\\>');
+      rect(4*cw,5*ch-3,cw,2,fg);break;
     case 'psmc':case 'psvga':case 'ps386': {
       lines(0,0,'The IBM Personal Computer DOS','Version 3.30','','C:>VER','','IBM Personal Computer DOS Version 3.30','','C:>');
       rect(3*cw,126,cw,2,fg);break;

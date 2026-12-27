@@ -69,10 +69,12 @@ Ai modelli si associano la modalità testuale 40 × 24 di [MSX BASIC](https://ww
 
 ## IBM · Personal System/2
 
-Le tre macchine annunciate il 2 aprile 1987 rappresentano 8086, 80286 e 80386. La vista completa abbina [tastiera estesa americana](https://clickykeyboard.com/2017/apr23/001.jpg) da 101 tasti e [mouse IBM PS/2](https://i.ebayimg.com/images/g/6RIAAeSwW4xpl3gD/s-l500.jpg). Esempio di sessione in PC DOS 3.30 con disco fisso. I due desktop hanno un 8513, il tower un 8514 in modalità VGA.
+Le quattro macchine annunciate il 2 aprile 1987 rappresentano 8086, 80286 e 80386. La vista completa abbina [tastiera estesa americana](https://clickykeyboard.com/2017/apr23/001.jpg) da 101 tasti e [mouse IBM PS/2](https://i.ebayimg.com/images/g/6RIAAeSwW4xpl3gD/s-l500.jpg). Esempio di sessione in PC DOS 3.30 con disco fisso. I tre desktop e il Model 60 hanno un 8513, il Model 80 un 8514 in modalità VGA.
 
 - Model 30 · [Annuncio](https://www.infania.net/misc1/techspecs/pdf/30.pdf#page=1), [406 × 102 mm](https://www.ardent-tool.com/qtechinfo/GJAN-43UQGQ.html). MCGA, 720 KB per dischetto.
 - Model 50 · [360 × 140 mm](https://www.ardent-tool.com/docs/pdf/PS2_Model_50_Technical_Reference_May88.pdf#page=17), [frontale](https://i.ebayimg.com/images/g/3fkAAOSwmiRoIMRo/s-l1200.jpg). Fascia inferiore ventilata.
+- Model 60 · [Annuncio IBM](https://sharktastica.co.uk/resources/docs/pdf/IBM_ZG87-4005_PS2-60_1987_IBM.pdf) e [quote del Technical Reference](https://ps2.infania.net/PS2_Model_60_Technical_Reference_Oct90.pdf#page=18). Unità 8560 con 80286 da 10 MHz. Il corpo misura 165 × 597 mm frontalmente, con i piedi aperti la larghezza sale a 318 mm. [Brochure](https://gunkies.org/w/images/0/0b/Ps2_model60_brochure_page1.jpg), [frontale](https://i.imgur.com/z4zjNen.jpeg) e [tre quarti](https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/EDMAAOSw7gBmY5F5/%24_57.JPG?set_id=880000500F). Una leva rossa, un lettore, un pannello cieco e due file di feritoie. Monitor a sinistra come per le altre torri della galleria.
+- Model 70 · [Annuncio del 2 giugno 1988 e misure](https://www.infania.net/misc1/techspecs/pdf/70.pdf). Desktop 8570 da 360 × 420 × 140 mm con 80386. [Vista di tre quarti](https://upload.wikimedia.org/wikipedia/commons/6/6a/IBM_PS2_MCA_Model_70%2C_front_view.jpg) e [dettaglio delle quattro mascherine](https://upload.wikimedia.org/wikipedia/commons/0/08/IBM_Model70_80386.JPG). Ovale con dicitura Model 70 386, spia sotto la fessura, tasto blu da 1,44 MB e leva avorio.
 - Model 80 · [165 × 597 mm senza piedi estesi](https://www.ardent-tool.com/docs/pdf/PS2_Model_80_Technical_Reference_Apr87.pdf#page=30), [configurazione verticale](https://www.computinghistory.org.uk/userdata/images/large/82/34/product-78234.jpg).
 
 ### Dettagli dei PS/2
@@ -122,6 +124,6 @@ Senza monitor, i desktop con tastiera separata mostrano il coperchio in pianta (
 
 ## Copertura della selezione
 
-Il gruppo comprende 45 disegni. Per IBM sono inclusi sia PC, XT e AT con le due diramazioni PCjr e Portable, sia tre PS/2 del 1987. Per MSX la selezione segue le quattro generazioni dello standard. Per Olivetti integra i due Prodest PC 128 già presenti. Per Sharp, Silicon Graphics e Sun si arriva al massimo al 1995.
+Il gruppo comprende 47 disegni. Per IBM sono inclusi sia PC, XT e AT con le due diramazioni PCjr e Portable, sia cinque PS/2 del 1987–88. Per MSX la selezione segue le quattro generazioni dello standard. Per Olivetti integra i due Prodest PC 128 già presenti. Per Sharp, Silicon Graphics e Sun si arriva al massimo al 1995.
 
-Rimangono da esaminare, fra gli altri, i produttori MSX Casio, Sanyo e Toshiba, i PS/2 Model 60 e 70, Sharp MZ-80B e MZ-2500, i tascabili Sharp, SGI Crimson, SPARCstation 2, IPX, Classic e LX. Queste voci sono piste di ricerca e non schede del catalogo.
+Rimangono da esaminare, fra gli altri, i produttori MSX Casio, Sanyo e Toshiba, Sharp MZ-80B e MZ-2500, i tascabili Sharp, SGI Crimson, SPARCstation 2, IPX, Classic e LX. Queste voci sono piste di ricerca e non schede del catalogo.
