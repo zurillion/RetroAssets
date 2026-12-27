@@ -41,7 +41,7 @@ Nelle viste d’insieme le superfici proiettate condividono la stessa camera, ce
 
 - [Magnavox Odyssey](https://www.computinghistory.org.uk/det/68502/Magnavox-Odyssey-%28Boxed%29/) · Basamento a tre fasce, corpo centrale rialzato, scheda inserita verticalmente sul davanti, comandi con manopole laterali.
 - [Atari VCS](<https://www.pixxelife.com/en/atari-2600/atari-vcs-cx-2600-heavy-sixer-console-last-run.html>) · Profilo del pannello interruttori inclinato rispetto alla griglia. Rivisti anche i frontali di Woody e Vader e il profilo basso della Junior.
-- [Videopac G7000](<https://www.snellingsmuseum.co.uk/artefact/computing/philips-videopac-computer-g7000-35>) · Cambio di pendenza tra il pannello della cartuccia e la membrana della tastiera.
+- [Videopac G7000](<https://www.snellingsmuseum.co.uk/artefact/computing/philips-videopac-computer-g7000-35>) · L’esemplare G7000/35 mostra il cambio di pendenza tra vano cartucce e tastiera. Le interruzioni nella serigrafia di VIDEOPAC COMPUTER e G7000 seguono il disegno dei singoli caratteri. Lo scudetto Philips a sinistra contiene il nome, le tre onde e le quattro stelle.
 - [Intellivision](<https://atari.com/pages/intellivision>) e [ColecoVision](<https://retrofam.com/ja/products/official-colecovision-console-retro-fam>) · Comandi riposti negli alloggiamenti e frontali con profondità distinta dal coperchio.
 - [Aquarius](<https://history.blueskyrangers.com/hardware/aquarius.html>) · Mini-Expander sul lato destro, arretrato rispetto al bordo della tastiera.
 - [Famicom](<https://www.nintendo.com/jp/famicom/hardware/index.html>) · Guide laterali dei due comandi, cavi verso il retro, profilo anteriore e copriporta.
