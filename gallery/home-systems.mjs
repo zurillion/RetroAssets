@@ -15,6 +15,7 @@ function pair(display, name, profiles) {
 }
 pair(null,null,{green:'Commodore_Educator_64',pet:'Commodore_Educator_64_4064 Commodore_Educator_64_PET',sx:'Commodore_SX-64'});
 pair('CBM1702','Commodore 1702',{
+  b128:'Commodore_B128',
   cbm:'Commodore_64 Commodore_64_Silver_Label Commodore_64_Aldi',
   cart:'Atari_800',atari:'Atari_800XL',test:'Atari_1200XL'
 });
@@ -24,6 +25,8 @@ pair('CBM1901','Commodore 1901',{c128:'Commodore_128',vdc:'Commodore_128_D Commo
 pair('AppleII','Apple Monitor II',{apple:'Apple_IIe'});
 pair('AppleIIc','Apple Monitor IIc',{compact:'Apple_IIc'});
 pair('AppleColorIIc','AppleColor Composite Monitor IIc',{color:'Apple_IIc_Plus'});
+pair('DM602','Commodore DM602-00E',{b610:'Commodore_CBM_610'});
+pair(null,null,{b710:'Commodore_CBM_710',b720:'Commodore_CBM_720'});
 pair(null,null,{pet40:'Commodore_PET_4032',pet80:'Commodore_CBM_8032 Commodore_CBM_8096 Commodore_CBM_8032SK Commodore_CBM_8296 Commodore_CBM_8296D'});
 pair(null,null,{pcw8256:'Amstrad_PCW_8256',pcw9512:'Amstrad_PCW_9512'});
 pair('CM14','Amstrad CM14',{cpcplus:'Amstrad_CPC_464Plus Amstrad_CPC_6128Plus'});

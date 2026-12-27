@@ -42,6 +42,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Commodore CBM 720](https://zurillion.github.io/RetroAssets/#Commodore_CBM_720/tastiera) | 458 | 456 | 100,4% |
+| [Commodore CBM 710](https://zurillion.github.io/RetroAssets/#Commodore_CBM_710/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 8296-D](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8296D/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 8296](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8296/tastiera) | 458 | 456 | 100,4% |
 | [Commodore CBM 8032-SK](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8032SK/tastiera) | 458 | 456 | 100,4% |
@@ -183,6 +185,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Commodore B128-80](https://zurillion.github.io/RetroAssets/#Commodore_B128/tastiera) | 390 | 449 | 86,9% |
+| [Commodore CBM 610](https://zurillion.github.io/RetroAssets/#Commodore_CBM_610/tastiera) | 390 | 449 | 86,9% |
 | [Commodore CBM 8096](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8096/tastiera) | 398 | 446 | 89,2% |
 | [Commodore CBM 8032](https://zurillion.github.io/RetroAssets/#Commodore_CBM_8032/tastiera) | 398 | 446 | 89,2% |
 | [Commodore PET 4032](https://zurillion.github.io/RetroAssets/#Commodore_PET_4032/tastiera) | 386 | 455 | 84,8% |

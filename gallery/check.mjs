@@ -56,6 +56,15 @@ function version(path) {
   return createHash('sha256').update(bytes).digest('hex').slice(0,12);
 }
 
+// Gli studi delle preserie restano separati dalla cronologia commerciale.
+for (const model of ['B500','P500']) {
+  const base='Studi/CBM-II/'+model;
+  for (const suffix of ['','_acceso','_monitor','_monitor_acceso','_tastiera'])
+    version(base+suffix+'.svg');
+  const width=model==='P500'?320:640;
+  check(read(base+'_monitor_acceso.svg').toString().includes('viewBox="0 0 '+width+' 200"'),
+    'Modalità video dello studio · '+model);
+}
 const svg = files('SVG', '.svg');
 check(!readdirSync(root).includes('PNG'), 'I PNG si esportano nella galleria. Conserva gli archivi fuori dal progetto.');
 const parts = files('SVG/More', '.svg');
@@ -154,7 +163,11 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = /^Commodore_(PET_4032|CBM_(8032(SK)?|8096|8296D?))$/.test(entry.id) || entry.id==='Amstrad_PCW_9512' || /^Amstrad_CPC_(464|6128)Plus$/.test(entry.id) || entry.id.startsWith('Thomson_') || [
+    const yearOnly = entry.id.startsWith('Thomson_') || [
+      'Amstrad_CPC_464Plus', 'Amstrad_CPC_6128Plus', 'Amstrad_PCW_9512',
+      'Commodore_PET_4032', 'Commodore_CBM_8032', 'Commodore_CBM_8096',
+      'Commodore_CBM_8032SK', 'Commodore_CBM_8296', 'Commodore_CBM_8296D',
+      'Commodore_B128', 'Commodore_CBM_610', 'Commodore_CBM_710', 'Commodore_CBM_720',
       'TRS-80_TDP100', 'TRS-80_White', 'TRS-80_MC10', 'NeXTcubeTurbo', 'TRS-80_Expanded', 'TRS-80_4D',
       'Acorn_Archimedes_A440',
       'BBC_Export_US',
@@ -353,18 +366,25 @@ for (const id of retro) {
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
 compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
 for(const id of others){
-  const integrated=/^Commodore_(PET_4032|CBM_(8032(SK)?|8096|8296D?))$/.test(id)||id.startsWith('Amstrad_PCW_')||id==='Acorn_A4'||/^TRS-80_(M[34]_|4[PD]$)/.test(id)||/^Commodore_(Educator_64|SX-64)/.test(id);
+  const solid=/^Commodore_(PET_4032|CBM_80(32|96))$/.test(id);
+  const swivel=/^Commodore_CBM_(7[12]0|8032SK|8296D?)$/.test(id);
+  const integrated=solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+    /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
+  if (/^Commodore_(B128|CBM_(610|7[12]0))$/.test(id)) {
+    const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);
+    check(keys?.length===94,'CBM-II · Tastiera incompleta · '+id);
+  }
   if(!integrated) modular.push(id);
   const source=integrated?'SVG/'+id+'.svg':expectedViews[id]?.path;
   if (/^TRS-80_(M[34]_|4D$)/.test(id)) {
     for (const path of [source,powered[source]?.path].filter(Boolean))
       checkSymmetry(path,['scocca','vano-tasti','bordo-frontale']);
   }
-  if (/^Commodore_(PET_4032|CBM_80(32|96))$/.test(id)) {
+  if (solid) {
     for (const path of [source,powered[source]?.path].filter(Boolean))
       checkSymmetry(path,['scocca','cornice','fascia','piano-tasti','bordo-frontale','zoccolo']);
   }
-  if (/^Commodore_CBM_(8032SK|8296D?)$/.test(id)) {
+  if (swivel) {
     for (const path of [source,powered[source]?.path].filter(Boolean))
       checkSymmetry(path,['scocca','cornice']);
   }

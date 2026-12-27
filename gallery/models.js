@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_B128", "Commodore", "B128-80", "#d4cbbd", "", "", "CBM-II CBM II serie 600 B-128 B128-80 BASIC 4+ 128K", "QWERTY · 94 tasti"],
+  ["Commodore_CBM_720", "Commodore", "CBM 720", "#d4cbbd", "", "", "CBM-II CBM II serie 700 720 BASIC 4+ 256K", "QWERTY · 94 tasti"],
+  ["Commodore_CBM_710", "Commodore", "CBM 710", "#d4cbbd", "", "", "CBM-II CBM II serie 700 710 BASIC 4+ 128K", "QWERTY · 94 tasti"],
+  ["Commodore_CBM_610", "Commodore", "CBM 610", "#d4cbbd", "", "", "CBM-II CBM II serie 600 610 BASIC 4+ 128K", "QWERTY · 94 tasti"],
   ["Commodore_CBM_8296D", "Commodore", "CBM 8296-D", "#d8cbb5", "", "", "PET 8296-D 8296D 80 colonne BASIC 4.0", "Business · QWERTY"],
   ["Commodore_CBM_8296", "Commodore", "CBM 8296", "#e5e1d3", "", "", "PET 8296 8296 80 colonne BASIC 4.0", "Business · QWERTY"],
   ["Commodore_CBM_8032SK", "Commodore", "CBM 8032-SK", "#e5e1d3", "", "", "PET 8032-SK 8032SK 80 colonne BASIC 4.0", "Business · QWERTY"],
@@ -522,6 +526,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Commodore_B128': '1983',
+  'Commodore_CBM_720': '1983',
+  'Commodore_CBM_710': '1983',
+  'Commodore_CBM_610': '1983',
   'Commodore_CBM_8296D': '1984',
   'Commodore_CBM_8296': '1983',
   'Commodore_CBM_8032SK': '1981',
