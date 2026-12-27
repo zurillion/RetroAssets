@@ -38,6 +38,8 @@ Le tabelle riportano unità SVG arrotondate e il loro rapporto, senza i margini 
 
 ### Tastiere separate
 
+Per il [PC IBM](SERIE.md#rilievo-del-frontale-5150) il corpo della Model F del 5150 misura circa 465 mm nel disegno. Con i due comandi laterali si arriva a 495 mm. La stima tiene conto della [foto frontale IBM](https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/arc/cf/ul/g/0b/2e/1981_IBM%20PC_5150_Keyboard.jpg) e dell’ingombro indicativo di 500 × 200 mm riportato nell’annuncio.
+
 Si confrontano le larghezze esterne della periferica e del corpo macchina frontale, senza mouse o monitor esterno. Per le torri conta la larghezza della facciata.
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
@@ -63,7 +65,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [IBM Portable PC 5155](https://zurillion.github.io/RetroAssets/#IBM_5155/tastiera) | 508 | 508 | 100,0% |
 | [IBM PCjr 4860](https://zurillion.github.io/RetroAssets/#IBM_PCjr_4860/tastiera) | 352 | 356 | 98,9% |
 | [IBM PC XT 5160](https://zurillion.github.io/RetroAssets/#IBM_5160/tastiera) | 465 | 505 | 92,1% |
-| [IBM PC 5150](https://zurillion.github.io/RetroAssets/#IBM_5150/tastiera) | 465 | 505 | 92,1% |
+| [IBM PC 5150](https://zurillion.github.io/RetroAssets/#IBM_5150/tastiera) | 495 | 505 | 98,0% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M21](https://zurillion.github.io/RetroAssets/#Olivetti_M21/tastiera) | 385 | 385 | 100,0% |
 | [Olivetti M24](https://zurillion.github.io/RetroAssets/#Olivetti_M24/tastiera) | 468 | 398 | 117,6% |

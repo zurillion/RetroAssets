@@ -24,7 +24,7 @@ const desks={
   SGI_Indy:[414,false,true], SGI_Indigo2:[485,false,true], SGI_Indigo2Impact:[485,false,true],
   Sharp_X1:[390], Sharp_X68000:[358,true,true], Sharp_CompactXVI:[358,true,true],
   IBM_PS2_30:[329,false,true], IBM_PS2_50:[329,false,true], IBM_PS2_80:[425,true,true],
-  IBM_5150:[386], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
+  IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   Philips_NMS8250:[372],
   Olivetti_M24:[335],
 };
@@ -32,6 +32,13 @@ const desks={
 // Per il PCjr scegliamo il collegamento a infrarossi.
 function keyboardCable(id,h,kw,cw,offset) {
   if(id==='IBM_PCjr_4860') return '';
+  if(id==='IBM_5150') {
+    // Solo il tratto di spirale visibile dietro il lato sinistro della Model F.
+    const turns=Array.from({length:10},(_,i)=>
+      '<ellipse cx="'+(i*1.1)+'" cy="'+(i*2.7)+'" rx="8.2" ry="3.6" fill="none" stroke="#181716" stroke-width="2.9"/>'+
+      '<path d="M'+(i*1.1-7)+' '+(i*2.7-1.6)+'q3 -2 9 -1.5" fill="none" stroke="#8f8e89" stroke-width=".66"/>').join('');
+    return '<g id="spirale-5150" transform="translate(-173 '+(h-5)+')">'+turns+'</g>';
+  }
   const dark=/^(SGI_|Sharp_|Philips_)/.test(id);
   const x=offset ? Math.min(kw*.3,offset-18) : -kw*.26;
   const end=offset || -cw*.17;
