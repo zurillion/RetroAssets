@@ -1,5 +1,14 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Microsoft_XboxAlly", "Microsoft", "ASUS ROG Xbox Ally", "#cfd2d6", "", "", "Console ASUS ROG Xbox Ally X Ally X20 portatile PC Windows Edition 20"],
+  ["Microsoft_XboxSeriesX", "Microsoft", "Microsoft Xbox Series X", "#94ba93", "", "", "Console Xbox Series X UHD All Digital 2 TB Elite Series 2 25th Anniversary OG Green"],
+  ["Microsoft_XboxSeriesS", "Microsoft", "Microsoft Xbox Series S", "#c7d2d8", "", "", "Console Xbox Series S All Digital 512 GB 1 TB"],
+  ["Microsoft_XboxOneX", "Microsoft", "Microsoft Xbox One X", "#8abb97", "", "", "Console Xbox One X Scorpio Adaptive Controller"],
+  ["Microsoft_XboxOneS", "Microsoft", "Microsoft Xbox One S", "#c7d2d8", "", "", "Console Xbox One S All-Digital UHD"],
+  ["Microsoft_XboxOne", "Microsoft", "Microsoft Xbox One", "#8abb97", "", "", "Console Xbox One Fat Kinect controller Elite"],
+  ["Microsoft_Xbox360E", "Microsoft", "Microsoft Xbox 360 E", "#8abb97", "", "", "Console Xbox 360 E"],
+  ["Microsoft_Xbox360S", "Microsoft", "Microsoft Xbox 360 S", "#8abb97", "", "", "Console Xbox 360 Slim S Kinect"],
+  ["Microsoft_Xbox360", "Microsoft", "Microsoft Xbox 360", "#cbd1c7", "", "", "Console Xbox 360 Fat Core Pro Premium Arcade Elite Ring of Light"],
   ["Sony_XperiaPlay", "Sony", "Sony Ericsson Xperia PLAY", "#4a4650", "", "", "Console PlayStation Xperia Play R800i Android Xperia telefono PlayStation Certified"],
   ["Sony_PocketStation", "Sony", "Sony PocketStation", "#afbad7", "", "", "Console PlayStation PS1 Pocket Station SCPH-4000 memoria accessorio portatile"],
   ["Sony_Portal", "Sony", "Sony PlayStation Portal", "#b6c1d5", "", "", "Console PlayStation PS Portal Remote Player PS5 streaming 30th Midnight Black"],
@@ -36,7 +45,7 @@ const models = [
   ["Bally_Arcade", "Bally", "Bally Arcade / Astrocade", "#bf8253", "", "", "Console Bally Arcade Astrovision"],
   ["RCA_Studio_II", "RCA", "RCA Studio II", "#d8c6a9", "", "", "Console"],
   ["Nintendo_GBA", "Nintendo", "Nintendo Game Boy Advance", "#5b59ac", "", "", "Console AGB-001 GBA Gameboy Advance"],
-  ["Microsoft_Xbox", "Microsoft", "Microsoft Xbox", "#7fab2e", "", "", "Console Xbox original Duke 2001"],
+  ["Microsoft_Xbox", "Microsoft", "Microsoft Xbox", "#7fab2e", "", "", "Console Xbox original Duke Controller S Crystal Skeleton Halo Kasumi 2001"],
   ["Nintendo_GameCube", "Nintendo", "Nintendo GameCube", "#5348a6", "", "", "Console DOL-001 NGC GCN Indigo"],
   ["SNK_Neo_Geo_Pocket_Color", "SNK", "Neo Geo Pocket Color", "#4383ca", "", "", "Console SNK NGPC"],
   ["Bandai_WonderSwan", "Bandai", "Bandai WonderSwan", "#b59346", "", "", "Console SW-001 Pearl White"],
@@ -438,6 +447,98 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Microsoft_Xbox: {
+    pageId: 'Microsoft_Xbox_varianti',
+    cover: "", comparison: "frontale",
+    variants: [
+      ["", "Prima serie · Duke", "#7fab2e", "Scocca nera con medaglione verde e primo controller americano."],
+      ["Skeleton", "Special Edition · Giappone", "#a0a6a4", "Involucro nero fumé, medaglione scuro e controller giapponese compatto."],
+      ["Crystal", "Crystal", "#c4d2db", "Plastica incolore, medaglione argentato e Controller S trasparente."],
+      ["Halo", "Halo Limited Edition", "#acc992", "Scocca verde traslucida e scritta Halo sul lato destro del frontale."],
+      ["Kasumi", "Kasumi Blue", "#919dd9", "Versione giapponese azzurra con medaglione argento e dicitura Dead or Alive Ultimate."],
+    ]
+  },
+  Microsoft_Xbox360: {
+    cover: "Core", comparison: "frontale",
+    variants: [
+      ["Core", "Core · cablata", "#cbd1c7", "Prima serie con frontalino bianco, sportello USB aperto e controller con cavo."],
+      ["Pro", "Premium · 20 GB", "#cbd1c7", "Lettore cromato, disco esterno sul lato sinistro e controller wireless."],
+      ["Arcade", "Arcade", "#cbd1c7", "Scocca bianca senza disco rigido esterno, lettore bianco e gamepad wireless."],
+      ["Elite", "Elite · 120 GB", "#8abb97", "Scocca nera con cassetto cromato e disco rigido rimovibile."],
+      ["Halo", "Halo 3", "#b3b591", "Verde militare, lettore e inserto del disco rigido color rame."],
+      ["Red", "Resident Evil 5", "#d3898b", "Elite rossa, disco rigido nero e gamepad coordinato."],
+    ]
+  },
+  Microsoft_Xbox360S: {
+    cover: "Gloss", comparison: "frontale",
+    variants: [
+      ["Gloss", "250 GB · Kinect", "#8abb97", "Xbox 360 S lucida di giugno, con grande tasto cromato e griglia inclinata. La tavola affianca il Kinect uscito a novembre."],
+      ["Matte", "4 GB · opaca", "#8abb97", "Rivestimento opaco, frontale sfaccettato e sportello per due prese USB."],
+      ["White", "Kinect Family Bundle", "#c7d2d8", "Edizione bianca lucida con gamepad e sensore bianchi."],
+      ["StarWars", "Kinect Star Wars", "#c7d2d8", "Pannelli bianchi con inserti blu, controller dorato e Kinect bianco."],
+    ]
+  },
+  Microsoft_Xbox360E: {
+    cover: "Black", comparison: "frontale",
+    variants: [
+      ["Black", "Nera", "#8abb97", "Due finiture nere, indicatore piccolo e pulsante di espulsione accanto all’accensione."],
+      ["Blue", "Blue Special Edition", "#89a8d4", "Due toni di blu e particolari verde menta sul gamepad."],
+    ]
+  },
+  Microsoft_XboxOne: {
+    cover: "DayOne", comparison: "frontale",
+    variants: [
+      ["DayOne", "Day One", "#8abb97", "Modello di lancio con metà coperchio lucida, Kinect di seconda generazione e gamepad Day One 2013."],
+      ["White", "Sunset Overdrive", "#c7d2d8", "Prima serie bianca con vano disco nero e parte superiore del controller a contrasto."],
+      ["AW", "Advanced Warfare", "#8abb97", "Edizione grigio acciaio con linee dorate, sigla AW e croce direzionale metallica."],
+      ["Elite", "Elite Bundle", "#8abb97", "Pannello superiore opaco e primo controller Elite con croce sfaccettata intercambiabile."],
+      ["Forza", "Forza Motorsport 6", "#869cb0", "Scocca blu con strisce da corsa e ghiera graduata attorno al pulsante Xbox."],
+    ]
+  },
+  Microsoft_XboxOneS: {
+    cover: "White", comparison: "frontale",
+    variants: [
+      ["White", "Robot White", "#c7d2d8", "Xbox One S con unità Ultra HD Blu-ray, base rientrante nera e griglia circolare sotto la lamiera forata."],
+      ["Blue", "Deep Blue", "#899ba6", "Finitura blu scuro opaca con controller coordinato."],
+      ["Grey", "Storm Grey", "#acafb5", "Versione grigia da 500 GB con controller nello stesso colore."],
+      ["Military", "Military Green", "#b0ad9b", "Verde militare, tasti tono su tono e base nera."],
+      ["Digital", "All-Digital Edition", "#c7d2d8", "Pannello bianco continuo, privo di lettore e tasto di espulsione."],
+    ]
+  },
+  Microsoft_XboxOneX: {
+    cover: "Black", comparison: "frontale",
+    variants: [
+      ["Black", "Nera", "#8abb97", "La One X sposta l’unità sotto il bordo superiore. USB a destra, emettitore IR a sinistra."],
+      ["Scorpio", "Project Scorpio", "#8abb97", "Finitura a puntini sfumati, dicitura verde sul fronte e sul gamepad."],
+      ["White", "Robot White", "#c7d2d8", "Piano superiore bianco sopra una base nera arretrata."],
+      ["Gold", "Gold Rush", "#c6b19c", "Finitura sfumata tra oro e nero con controller antracite."],
+    ]
+  },
+  Microsoft_XboxSeriesS: {
+    cover: "White", comparison: "frontale",
+    variants: [
+      ["White", "Robot White · 512 GB", "#c7d2d8", "Modello bianco senza lettore, grande griglia nera circolare e pulsante di associazione."],
+      ["Carbon", "Carbon Black · 1 TB", "#8abb97", "Versione nera da 1 TB, griglia circolare sopra e USB a sinistra."],
+    ]
+  },
+  Microsoft_XboxSeriesX: {
+    cover: "Black", comparison: "gamepad",
+    variants: [
+      ["Black", "Carbon Black · 1 TB", "#94ba93", "Torre nera, unità ottica verticale, griglia superiore concava verde e controller con pulsante Condividi."],
+      ["Digital", "Robot White · Digital", "#c7d2d8", "Scocca bianca senza fessura per dischi né pulsante di espulsione."],
+      ["Galaxy", "Galaxy Black · 2 TB", "#94ba93", "Puntinatura argento e verde, supporto e retro del controller verde brillante."],
+      ["Halo", "Halo Infinite", "#94ba93", "Campitura stellata, profili dorati, griglia blu e gamepad coordinato."],
+      ["X25", "X25 · 25º anniversario", "#b0c683", "Finitura OG Green traslucida, sigla Xbox 25 sul frontale e pulsanti colorati."],
+    ]
+  },
+  Microsoft_XboxAlly: {
+    cover: "White", comparison: "schermo",
+    variants: [
+      ["White", "Ally · bianca", "#cfd2d6", "PC portatile ASUS con comandi Xbox, display da 7 pollici e anelli luminosi attorno agli stick."],
+      ["X", "Ally X · nera", "#999da2", "ROG Xbox Ally X con impugnature nere e levette analogiche asimmetriche."],
+      ["X20", "Ally X20 · Edition 20", "#dac39b", "Edizione dei vent’anni di ROG con scocca nera traslucida, comandi dorati e OLED da 7,4 pollici."],
+    ]
+  },
   Sony_PlayStation: {
     pageId: 'Sony_PlayStation_varianti',
     cover: "", comparison: "console",
@@ -940,6 +1041,43 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Microsoft_Xbox_Skeleton: '2002-02',
+  Microsoft_Xbox_Crystal: '2004-03',
+  Microsoft_Xbox_Halo: '2004-04',
+  Microsoft_Xbox_Kasumi: '2004-11',
+  Microsoft_Xbox360: '2005-11',
+  Microsoft_Xbox360_Arcade: '2007-10',
+  Microsoft_Xbox360_Elite: '2007-04',
+  Microsoft_Xbox360_Halo: '2007-09',
+  Microsoft_Xbox360_Red: '2009-03',
+  Microsoft_Xbox360S: '2010-06',
+  Microsoft_Xbox360S_Matte: '2010-08',
+  Microsoft_Xbox360S_White: '2012-02',
+  Microsoft_Xbox360S_StarWars: '2012-04',
+  Microsoft_Xbox360E: '2013-06',
+  Microsoft_Xbox360E_Blue: '2014-09',
+  Microsoft_XboxOne: '2013-11',
+  Microsoft_XboxOne_White: '2014-10',
+  Microsoft_XboxOne_AW: '2014-11',
+  Microsoft_XboxOne_Elite: '2015-11',
+  Microsoft_XboxOne_Forza: '2015-09',
+  Microsoft_XboxOneS: '2016-08',
+  Microsoft_XboxOneS_Blue: '2016-11',
+  Microsoft_XboxOneS_Grey: '2016-11',
+  Microsoft_XboxOneS_Military: '2016-10',
+  Microsoft_XboxOneS_Digital: '2019-05',
+  Microsoft_XboxOneX: '2017-11',
+  Microsoft_XboxOneX_White: '2018-11',
+  Microsoft_XboxOneX_Gold: '2018-11',
+  Microsoft_XboxSeriesS: '2020-11',
+  Microsoft_XboxSeriesS_Carbon: '2023-09',
+  Microsoft_XboxSeriesX: '2020-11',
+  Microsoft_XboxSeriesX_Digital: '2024-10',
+  Microsoft_XboxSeriesX_Galaxy: '2024-10',
+  Microsoft_XboxSeriesX_Halo: '2021-11',
+  Microsoft_XboxSeriesX_X25: '2026-11',
+  Microsoft_XboxAlly: '2025-10',
+  Microsoft_XboxAlly_X20: '2026-10',
   Sony_PlayStation_Yaroze: '1996',
   Sony_PlayStation_DualShock: '1998',
   Sony_One: '2000-07',
@@ -1541,6 +1679,15 @@ function compareModels(a,b,mode) {
 // Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
 // CD32 e Aquarius mantengono anche la scheda in Computer.
 const consoleFamilies = new Set([
+  'Microsoft_Xbox360',
+  'Microsoft_Xbox360S',
+  'Microsoft_Xbox360E',
+  'Microsoft_XboxOne',
+  'Microsoft_XboxOneS',
+  'Microsoft_XboxOneX',
+  'Microsoft_XboxSeriesS',
+  'Microsoft_XboxSeriesX',
+  'Microsoft_XboxAlly',
   'Sony_One',
   'Sony_OneLCD',
   'Sony_Classic',
@@ -1597,7 +1744,7 @@ const consoleFamilies = new Set([
   'Bandai_WonderSwan',
   'SNK_Neo_Geo_Pocket_Color',
   'Nintendo_GameCube',
-  'Microsoft_Xbox',
+  'Microsoft_Xbox_varianti',
   'Nintendo_GBA',
   'Amiga_CD32',
   'Atari_2600',
@@ -1623,6 +1770,7 @@ const consoleFamilies = new Set([
   'Sega_Dreamcast',
 ]);
 const controllerLabels = {
+  kinect: 'Kinect', adaptive: 'Xbox Adaptive Controller', elite: 'Xbox Elite Series 2',
   telecomando: 'Telecomando', edge: 'DualSense Edge',
   pulsantiera: 'Pulsantiera',
   volante: 'Volante',
@@ -1631,6 +1779,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  griglia: 'Griglia di ventilazione', hdd: 'Disco rigido',
   base: 'Base',
   inclinata: 'Schermo inclinato', modulo: 'Modulo', stampa: 'Stampante', penna: 'Pennino', libro: 'Libro',
   chiusa: 'Console chiusa', verticale: 'In verticale', visore: 'Visore',

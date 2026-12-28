@@ -277,6 +277,46 @@ const inventory = [
   "SVG/Mattel_Aquarius.svg",
   "SVG/Mattel_Intellivision.svg",
   "SVG/Microsoft_Xbox.svg",
+  "SVG/Microsoft_Xbox360E_Black.svg",
+  "SVG/Microsoft_Xbox360E_Blue.svg",
+  "SVG/Microsoft_Xbox360S_Gloss.svg",
+  "SVG/Microsoft_Xbox360S_Matte.svg",
+  "SVG/Microsoft_Xbox360S_StarWars.svg",
+  "SVG/Microsoft_Xbox360S_White.svg",
+  "SVG/Microsoft_Xbox360_Arcade.svg",
+  "SVG/Microsoft_Xbox360_Core.svg",
+  "SVG/Microsoft_Xbox360_Elite.svg",
+  "SVG/Microsoft_Xbox360_Halo.svg",
+  "SVG/Microsoft_Xbox360_Pro.svg",
+  "SVG/Microsoft_Xbox360_Red.svg",
+  "SVG/Microsoft_XboxAlly_White.svg",
+  "SVG/Microsoft_XboxAlly_X.svg",
+  "SVG/Microsoft_XboxAlly_X20.svg",
+  "SVG/Microsoft_XboxOneS_Blue.svg",
+  "SVG/Microsoft_XboxOneS_Digital.svg",
+  "SVG/Microsoft_XboxOneS_Grey.svg",
+  "SVG/Microsoft_XboxOneS_Military.svg",
+  "SVG/Microsoft_XboxOneS_White.svg",
+  "SVG/Microsoft_XboxOneX_Black.svg",
+  "SVG/Microsoft_XboxOneX_Gold.svg",
+  "SVG/Microsoft_XboxOneX_Scorpio.svg",
+  "SVG/Microsoft_XboxOneX_White.svg",
+  "SVG/Microsoft_XboxOne_AW.svg",
+  "SVG/Microsoft_XboxOne_DayOne.svg",
+  "SVG/Microsoft_XboxOne_Elite.svg",
+  "SVG/Microsoft_XboxOne_Forza.svg",
+  "SVG/Microsoft_XboxOne_White.svg",
+  "SVG/Microsoft_XboxSeriesS_Carbon.svg",
+  "SVG/Microsoft_XboxSeriesS_White.svg",
+  "SVG/Microsoft_XboxSeriesX_Black.svg",
+  "SVG/Microsoft_XboxSeriesX_Digital.svg",
+  "SVG/Microsoft_XboxSeriesX_Galaxy.svg",
+  "SVG/Microsoft_XboxSeriesX_Halo.svg",
+  "SVG/Microsoft_XboxSeriesX_X25.svg",
+  "SVG/Microsoft_Xbox_Crystal.svg",
+  "SVG/Microsoft_Xbox_Halo.svg",
+  "SVG/Microsoft_Xbox_Kasumi.svg",
+  "SVG/Microsoft_Xbox_Skeleton.svg",
   "SVG/NEC_Handheld_Express.svg",
   "SVG/NEC_Handheld_GT.svg",
   "SVG/NEC_PC_Engine.svg",
@@ -1950,6 +1990,205 @@ const inventory = [
   "SVG/More/Mattel_Intellivision_console.svg",
   "SVG/More/Mattel_Intellivision_disco.svg",
   "SVG/More/Mattel_Intellivision_pannello.svg",
+  "SVG/More/Microsoft_Xbox360E_Black_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360E_Black_console.svg",
+  "SVG/More/Microsoft_Xbox360E_Black_frontale.svg",
+  "SVG/More/Microsoft_Xbox360E_Black_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360E_Black_pannello.svg",
+  "SVG/More/Microsoft_Xbox360E_Blue_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360E_Blue_console.svg",
+  "SVG/More/Microsoft_Xbox360E_Blue_frontale.svg",
+  "SVG/More/Microsoft_Xbox360E_Blue_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360E_Blue_pannello.svg",
+  "SVG/More/Microsoft_Xbox360S_Gloss_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360S_Gloss_console.svg",
+  "SVG/More/Microsoft_Xbox360S_Gloss_frontale.svg",
+  "SVG/More/Microsoft_Xbox360S_Gloss_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360S_Gloss_kinect.svg",
+  "SVG/More/Microsoft_Xbox360S_Gloss_pannello.svg",
+  "SVG/More/Microsoft_Xbox360S_Matte_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360S_Matte_console.svg",
+  "SVG/More/Microsoft_Xbox360S_Matte_frontale.svg",
+  "SVG/More/Microsoft_Xbox360S_Matte_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360S_Matte_pannello.svg",
+  "SVG/More/Microsoft_Xbox360S_StarWars_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360S_StarWars_console.svg",
+  "SVG/More/Microsoft_Xbox360S_StarWars_frontale.svg",
+  "SVG/More/Microsoft_Xbox360S_StarWars_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360S_StarWars_kinect.svg",
+  "SVG/More/Microsoft_Xbox360S_StarWars_pannello.svg",
+  "SVG/More/Microsoft_Xbox360S_White_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360S_White_console.svg",
+  "SVG/More/Microsoft_Xbox360S_White_frontale.svg",
+  "SVG/More/Microsoft_Xbox360S_White_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360S_White_kinect.svg",
+  "SVG/More/Microsoft_Xbox360S_White_pannello.svg",
+  "SVG/More/Microsoft_Xbox360_Arcade_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360_Arcade_console.svg",
+  "SVG/More/Microsoft_Xbox360_Arcade_frontale.svg",
+  "SVG/More/Microsoft_Xbox360_Arcade_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360_Arcade_pannello.svg",
+  "SVG/More/Microsoft_Xbox360_Core_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360_Core_console.svg",
+  "SVG/More/Microsoft_Xbox360_Core_frontale.svg",
+  "SVG/More/Microsoft_Xbox360_Core_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360_Core_pannello.svg",
+  "SVG/More/Microsoft_Xbox360_Elite_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360_Elite_console.svg",
+  "SVG/More/Microsoft_Xbox360_Elite_frontale.svg",
+  "SVG/More/Microsoft_Xbox360_Elite_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360_Elite_hdd.svg",
+  "SVG/More/Microsoft_Xbox360_Elite_pannello.svg",
+  "SVG/More/Microsoft_Xbox360_Halo_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360_Halo_console.svg",
+  "SVG/More/Microsoft_Xbox360_Halo_frontale.svg",
+  "SVG/More/Microsoft_Xbox360_Halo_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360_Halo_hdd.svg",
+  "SVG/More/Microsoft_Xbox360_Halo_pannello.svg",
+  "SVG/More/Microsoft_Xbox360_Pro_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360_Pro_console.svg",
+  "SVG/More/Microsoft_Xbox360_Pro_frontale.svg",
+  "SVG/More/Microsoft_Xbox360_Pro_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360_Pro_hdd.svg",
+  "SVG/More/Microsoft_Xbox360_Pro_pannello.svg",
+  "SVG/More/Microsoft_Xbox360_Red_cdrom.svg",
+  "SVG/More/Microsoft_Xbox360_Red_console.svg",
+  "SVG/More/Microsoft_Xbox360_Red_frontale.svg",
+  "SVG/More/Microsoft_Xbox360_Red_gamepad.svg",
+  "SVG/More/Microsoft_Xbox360_Red_hdd.svg",
+  "SVG/More/Microsoft_Xbox360_Red_pannello.svg",
+  "SVG/More/Microsoft_XboxAlly_White_comandi.svg",
+  "SVG/More/Microsoft_XboxAlly_White_schermo.svg",
+  "SVG/More/Microsoft_XboxAlly_X20_comandi.svg",
+  "SVG/More/Microsoft_XboxAlly_X20_schermo.svg",
+  "SVG/More/Microsoft_XboxAlly_X_comandi.svg",
+  "SVG/More/Microsoft_XboxAlly_X_schermo.svg",
+  "SVG/More/Microsoft_XboxOneS_Blue_cdrom.svg",
+  "SVG/More/Microsoft_XboxOneS_Blue_console.svg",
+  "SVG/More/Microsoft_XboxOneS_Blue_frontale.svg",
+  "SVG/More/Microsoft_XboxOneS_Blue_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneS_Blue_pannello.svg",
+  "SVG/More/Microsoft_XboxOneS_Digital_console.svg",
+  "SVG/More/Microsoft_XboxOneS_Digital_frontale.svg",
+  "SVG/More/Microsoft_XboxOneS_Digital_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneS_Digital_pannello.svg",
+  "SVG/More/Microsoft_XboxOneS_Grey_cdrom.svg",
+  "SVG/More/Microsoft_XboxOneS_Grey_console.svg",
+  "SVG/More/Microsoft_XboxOneS_Grey_frontale.svg",
+  "SVG/More/Microsoft_XboxOneS_Grey_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneS_Grey_pannello.svg",
+  "SVG/More/Microsoft_XboxOneS_Military_cdrom.svg",
+  "SVG/More/Microsoft_XboxOneS_Military_console.svg",
+  "SVG/More/Microsoft_XboxOneS_Military_frontale.svg",
+  "SVG/More/Microsoft_XboxOneS_Military_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneS_Military_pannello.svg",
+  "SVG/More/Microsoft_XboxOneS_White_cdrom.svg",
+  "SVG/More/Microsoft_XboxOneS_White_console.svg",
+  "SVG/More/Microsoft_XboxOneS_White_frontale.svg",
+  "SVG/More/Microsoft_XboxOneS_White_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneS_White_pannello.svg",
+  "SVG/More/Microsoft_XboxOneX_Black_adaptive.svg",
+  "SVG/More/Microsoft_XboxOneX_Black_cdrom.svg",
+  "SVG/More/Microsoft_XboxOneX_Black_console.svg",
+  "SVG/More/Microsoft_XboxOneX_Black_frontale.svg",
+  "SVG/More/Microsoft_XboxOneX_Black_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneX_Black_pannello.svg",
+  "SVG/More/Microsoft_XboxOneX_Gold_cdrom.svg",
+  "SVG/More/Microsoft_XboxOneX_Gold_console.svg",
+  "SVG/More/Microsoft_XboxOneX_Gold_frontale.svg",
+  "SVG/More/Microsoft_XboxOneX_Gold_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneX_Gold_pannello.svg",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_cdrom.svg",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_console.svg",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_frontale.svg",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_pannello.svg",
+  "SVG/More/Microsoft_XboxOneX_White_cdrom.svg",
+  "SVG/More/Microsoft_XboxOneX_White_console.svg",
+  "SVG/More/Microsoft_XboxOneX_White_frontale.svg",
+  "SVG/More/Microsoft_XboxOneX_White_gamepad.svg",
+  "SVG/More/Microsoft_XboxOneX_White_pannello.svg",
+  "SVG/More/Microsoft_XboxOne_AW_cdrom.svg",
+  "SVG/More/Microsoft_XboxOne_AW_console.svg",
+  "SVG/More/Microsoft_XboxOne_AW_frontale.svg",
+  "SVG/More/Microsoft_XboxOne_AW_gamepad.svg",
+  "SVG/More/Microsoft_XboxOne_AW_pannello.svg",
+  "SVG/More/Microsoft_XboxOne_DayOne_cdrom.svg",
+  "SVG/More/Microsoft_XboxOne_DayOne_console.svg",
+  "SVG/More/Microsoft_XboxOne_DayOne_frontale.svg",
+  "SVG/More/Microsoft_XboxOne_DayOne_gamepad.svg",
+  "SVG/More/Microsoft_XboxOne_DayOne_kinect.svg",
+  "SVG/More/Microsoft_XboxOne_DayOne_pannello.svg",
+  "SVG/More/Microsoft_XboxOne_Elite_cdrom.svg",
+  "SVG/More/Microsoft_XboxOne_Elite_console.svg",
+  "SVG/More/Microsoft_XboxOne_Elite_frontale.svg",
+  "SVG/More/Microsoft_XboxOne_Elite_gamepad.svg",
+  "SVG/More/Microsoft_XboxOne_Elite_pannello.svg",
+  "SVG/More/Microsoft_XboxOne_Forza_cdrom.svg",
+  "SVG/More/Microsoft_XboxOne_Forza_console.svg",
+  "SVG/More/Microsoft_XboxOne_Forza_frontale.svg",
+  "SVG/More/Microsoft_XboxOne_Forza_gamepad.svg",
+  "SVG/More/Microsoft_XboxOne_Forza_pannello.svg",
+  "SVG/More/Microsoft_XboxOne_White_cdrom.svg",
+  "SVG/More/Microsoft_XboxOne_White_console.svg",
+  "SVG/More/Microsoft_XboxOne_White_frontale.svg",
+  "SVG/More/Microsoft_XboxOne_White_gamepad.svg",
+  "SVG/More/Microsoft_XboxOne_White_pannello.svg",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_console.svg",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_frontale.svg",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_gamepad.svg",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_griglia.svg",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_pannello.svg",
+  "SVG/More/Microsoft_XboxSeriesS_White_console.svg",
+  "SVG/More/Microsoft_XboxSeriesS_White_frontale.svg",
+  "SVG/More/Microsoft_XboxSeriesS_White_gamepad.svg",
+  "SVG/More/Microsoft_XboxSeriesS_White_griglia.svg",
+  "SVG/More/Microsoft_XboxSeriesS_White_pannello.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Black_cdrom.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Black_console.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Black_elite.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Black_frontale.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Black_gamepad.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Black_pannello.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Digital_console.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Digital_frontale.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Digital_gamepad.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Digital_pannello.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_cdrom.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_console.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_frontale.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_gamepad.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_pannello.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_cdrom.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_console.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_frontale.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_gamepad.svg",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_pannello.svg",
+  "SVG/More/Microsoft_XboxSeriesX_X25_cdrom.svg",
+  "SVG/More/Microsoft_XboxSeriesX_X25_console.svg",
+  "SVG/More/Microsoft_XboxSeriesX_X25_frontale.svg",
+  "SVG/More/Microsoft_XboxSeriesX_X25_gamepad.svg",
+  "SVG/More/Microsoft_XboxSeriesX_X25_pannello.svg",
+  "SVG/More/Microsoft_Xbox_Crystal_cdrom.svg",
+  "SVG/More/Microsoft_Xbox_Crystal_console.svg",
+  "SVG/More/Microsoft_Xbox_Crystal_frontale.svg",
+  "SVG/More/Microsoft_Xbox_Crystal_gamepad.svg",
+  "SVG/More/Microsoft_Xbox_Crystal_pannello.svg",
+  "SVG/More/Microsoft_Xbox_Halo_cdrom.svg",
+  "SVG/More/Microsoft_Xbox_Halo_console.svg",
+  "SVG/More/Microsoft_Xbox_Halo_frontale.svg",
+  "SVG/More/Microsoft_Xbox_Halo_gamepad.svg",
+  "SVG/More/Microsoft_Xbox_Halo_pannello.svg",
+  "SVG/More/Microsoft_Xbox_Kasumi_cdrom.svg",
+  "SVG/More/Microsoft_Xbox_Kasumi_console.svg",
+  "SVG/More/Microsoft_Xbox_Kasumi_frontale.svg",
+  "SVG/More/Microsoft_Xbox_Kasumi_gamepad.svg",
+  "SVG/More/Microsoft_Xbox_Kasumi_pannello.svg",
+  "SVG/More/Microsoft_Xbox_Skeleton_cdrom.svg",
+  "SVG/More/Microsoft_Xbox_Skeleton_console.svg",
+  "SVG/More/Microsoft_Xbox_Skeleton_frontale.svg",
+  "SVG/More/Microsoft_Xbox_Skeleton_gamepad.svg",
+  "SVG/More/Microsoft_Xbox_Skeleton_pannello.svg",
   "SVG/More/Microsoft_Xbox_console.svg",
   "SVG/More/Microsoft_Xbox_frontale.svg",
   "SVG/More/Microsoft_Xbox_gamepad.svg",
@@ -3944,6 +4183,46 @@ const previewIds = [
   "Mattel_Aquarius",
   "Mattel_Intellivision",
   "Microsoft_Xbox",
+  "Microsoft_Xbox360E_Black",
+  "Microsoft_Xbox360E_Blue",
+  "Microsoft_Xbox360S_Gloss",
+  "Microsoft_Xbox360S_Matte",
+  "Microsoft_Xbox360S_StarWars",
+  "Microsoft_Xbox360S_White",
+  "Microsoft_Xbox360_Arcade",
+  "Microsoft_Xbox360_Core",
+  "Microsoft_Xbox360_Elite",
+  "Microsoft_Xbox360_Halo",
+  "Microsoft_Xbox360_Pro",
+  "Microsoft_Xbox360_Red",
+  "Microsoft_XboxAlly_White",
+  "Microsoft_XboxAlly_X",
+  "Microsoft_XboxAlly_X20",
+  "Microsoft_XboxOneS_Blue",
+  "Microsoft_XboxOneS_Digital",
+  "Microsoft_XboxOneS_Grey",
+  "Microsoft_XboxOneS_Military",
+  "Microsoft_XboxOneS_White",
+  "Microsoft_XboxOneX_Black",
+  "Microsoft_XboxOneX_Gold",
+  "Microsoft_XboxOneX_Scorpio",
+  "Microsoft_XboxOneX_White",
+  "Microsoft_XboxOne_AW",
+  "Microsoft_XboxOne_DayOne",
+  "Microsoft_XboxOne_Elite",
+  "Microsoft_XboxOne_Forza",
+  "Microsoft_XboxOne_White",
+  "Microsoft_XboxSeriesS_Carbon",
+  "Microsoft_XboxSeriesS_White",
+  "Microsoft_XboxSeriesX_Black",
+  "Microsoft_XboxSeriesX_Digital",
+  "Microsoft_XboxSeriesX_Galaxy",
+  "Microsoft_XboxSeriesX_Halo",
+  "Microsoft_XboxSeriesX_X25",
+  "Microsoft_Xbox_Crystal",
+  "Microsoft_Xbox_Halo",
+  "Microsoft_Xbox_Kasumi",
+  "Microsoft_Xbox_Skeleton",
   "NEC_Handheld_Express",
   "NEC_Handheld_GT",
   "NEC_PC_Engine",
@@ -5251,6 +5530,30 @@ const monitorViews = {
     "name": "Sony KX-14CP1",
     "path": "SVG/Monitor/Panasonic_FSA1GT_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Panasonic_FSA1GT_monitor.webp"
+  },
+  "Microsoft_Xbox_Skeleton": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Microsoft_Xbox_Skeleton_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox_Skeleton_monitor.webp"
+  },
+  "Microsoft_Xbox_Crystal": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Microsoft_Xbox_Crystal_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox_Crystal_monitor.webp"
+  },
+  "Microsoft_Xbox_Halo": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Microsoft_Xbox_Halo_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox_Halo_monitor.webp"
+  },
+  "Microsoft_Xbox_Kasumi": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Microsoft_Xbox_Kasumi_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox_Kasumi_monitor.webp"
   },
   "Sony_PlayStation_Yaroze": {
     "display": "KX14",
@@ -6583,6 +6886,204 @@ const monitorViews = {
     "name": "Tandy CM-8",
     "path": "SVG/Monitor/TRS-80_CoCo3_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/TRS-80_CoCo3_monitor.webp"
+  },
+  "Microsoft_Xbox360_Core": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360_Core_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360_Core_monitor.webp"
+  },
+  "Microsoft_Xbox360_Pro": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360_Pro_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360_Pro_monitor.webp"
+  },
+  "Microsoft_Xbox360_Arcade": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360_Arcade_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360_Arcade_monitor.webp"
+  },
+  "Microsoft_Xbox360_Elite": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360_Elite_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360_Elite_monitor.webp"
+  },
+  "Microsoft_Xbox360_Halo": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360_Halo_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360_Halo_monitor.webp"
+  },
+  "Microsoft_Xbox360_Red": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360_Red_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360_Red_monitor.webp"
+  },
+  "Microsoft_Xbox360S_Gloss": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360S_Gloss_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360S_Gloss_monitor.webp"
+  },
+  "Microsoft_Xbox360S_Matte": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360S_Matte_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360S_Matte_monitor.webp"
+  },
+  "Microsoft_Xbox360S_White": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360S_White_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360S_White_monitor.webp"
+  },
+  "Microsoft_Xbox360S_StarWars": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360S_StarWars_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360S_StarWars_monitor.webp"
+  },
+  "Microsoft_Xbox360E_Black": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360E_Black_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360E_Black_monitor.webp"
+  },
+  "Microsoft_Xbox360E_Blue": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_Xbox360E_Blue_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_Xbox360E_Blue_monitor.webp"
+  },
+  "Microsoft_XboxOne_DayOne": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOne_DayOne_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOne_DayOne_monitor.webp"
+  },
+  "Microsoft_XboxOne_White": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOne_White_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOne_White_monitor.webp"
+  },
+  "Microsoft_XboxOne_AW": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOne_AW_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOne_AW_monitor.webp"
+  },
+  "Microsoft_XboxOne_Elite": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOne_Elite_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOne_Elite_monitor.webp"
+  },
+  "Microsoft_XboxOne_Forza": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOne_Forza_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOne_Forza_monitor.webp"
+  },
+  "Microsoft_XboxOneS_White": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneS_White_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneS_White_monitor.webp"
+  },
+  "Microsoft_XboxOneS_Blue": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneS_Blue_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneS_Blue_monitor.webp"
+  },
+  "Microsoft_XboxOneS_Grey": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneS_Grey_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneS_Grey_monitor.webp"
+  },
+  "Microsoft_XboxOneS_Military": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneS_Military_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneS_Military_monitor.webp"
+  },
+  "Microsoft_XboxOneS_Digital": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneS_Digital_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneS_Digital_monitor.webp"
+  },
+  "Microsoft_XboxOneX_Black": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneX_Black_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneX_Black_monitor.webp"
+  },
+  "Microsoft_XboxOneX_Scorpio": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneX_Scorpio_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneX_Scorpio_monitor.webp"
+  },
+  "Microsoft_XboxOneX_White": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneX_White_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneX_White_monitor.webp"
+  },
+  "Microsoft_XboxOneX_Gold": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxOneX_Gold_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxOneX_Gold_monitor.webp"
+  },
+  "Microsoft_XboxSeriesS_White": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxSeriesS_White_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxSeriesS_White_monitor.webp"
+  },
+  "Microsoft_XboxSeriesS_Carbon": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxSeriesS_Carbon_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxSeriesS_Carbon_monitor.webp"
+  },
+  "Microsoft_XboxSeriesX_Black": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxSeriesX_Black_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_Black_monitor.webp"
+  },
+  "Microsoft_XboxSeriesX_Digital": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxSeriesX_Digital_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_Digital_monitor.webp"
+  },
+  "Microsoft_XboxSeriesX_Galaxy": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxSeriesX_Galaxy_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_Galaxy_monitor.webp"
+  },
+  "Microsoft_XboxSeriesX_Halo": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxSeriesX_Halo_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_Halo_monitor.webp"
+  },
+  "Microsoft_XboxSeriesX_X25": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Microsoft_XboxSeriesX_X25_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_X25_monitor.webp"
   },
   "Sony_Classic": {
     "display": "Wide",
@@ -11723,6 +12224,714 @@ const powerViews = {
     "label": "Extended Color BASIC 2.0 · 256 × 192",
     "thumb": "gallery/thumbs/Accesi/TRS-80_CoCo3_monitor_acceso.webp"
   },
+  "SVG/Microsoft_Xbox_Skeleton.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Skeleton_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Skeleton_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox_Skeleton_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Skeleton_monitor_acceso.svg",
+    "label": "Xbox · orbite verdi · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Skeleton_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox_Skeleton_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Skeleton_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox_Skeleton_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Skeleton_frontale_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox_Crystal.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Crystal_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Crystal_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox_Crystal_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Crystal_monitor_acceso.svg",
+    "label": "Xbox · orbite verdi · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Crystal_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox_Crystal_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Crystal_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox_Crystal_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Crystal_frontale_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox_Halo.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Halo_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Halo_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox_Halo_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Halo_monitor_acceso.svg",
+    "label": "Xbox · orbite verdi · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Halo_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox_Halo_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Halo_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox_Halo_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Halo_frontale_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox_Kasumi.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Kasumi_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Kasumi_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox_Kasumi_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Kasumi_monitor_acceso.svg",
+    "label": "Xbox · orbite verdi · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Kasumi_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox_Kasumi_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Kasumi_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox_Kasumi_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox_Kasumi_frontale_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360_Core.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Core_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Core_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360_Core_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Core_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a schede · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Core_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360_Core_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Core_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Core_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Core_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Core_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Core_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360_Pro.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Pro_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Pro_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360_Pro_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Pro_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a schede · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Pro_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360_Pro_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Pro_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Pro_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Pro_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Pro_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Pro_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360_Arcade.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Arcade_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Arcade_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360_Arcade_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Arcade_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a schede · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Arcade_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360_Arcade_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Arcade_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Arcade_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Arcade_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Arcade_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Arcade_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360_Elite.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Elite_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Elite_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360_Elite_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Elite_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a schede · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Elite_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360_Elite_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Elite_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Elite_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Elite_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Elite_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Elite_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360_Halo.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Halo_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Halo_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360_Halo_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Halo_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a schede · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Halo_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360_Halo_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Halo_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Halo_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Halo_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Halo_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Halo_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360_Red.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Red_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Red_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360_Red_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Red_monitor_acceso.svg",
+    "label": "Xbox 360 · New Xbox Experience · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360_Red_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360_Red_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Red_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Red_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Red_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360_Red_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360_Red_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360S_Gloss.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Gloss_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360S_Gloss_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360S_Gloss_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Gloss_monitor_acceso.svg",
+    "label": "Xbox 360 · New Xbox Experience · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360S_Gloss_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360S_Gloss_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Gloss_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_Gloss_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Gloss_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_Gloss_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Gloss_gamepad_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_Gloss_kinect.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Gloss_kinect_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360S_Matte.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Matte_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360S_Matte_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360S_Matte_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Matte_monitor_acceso.svg",
+    "label": "Xbox 360 · New Xbox Experience · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360S_Matte_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360S_Matte_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Matte_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_Matte_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Matte_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_Matte_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_Matte_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360S_White.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_White_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360S_White_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360S_White_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_White_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a riquadri · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360S_White_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360S_White_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_White_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_White_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_White_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_White_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_White_gamepad_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_White_kinect.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_White_kinect_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360S_StarWars.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_StarWars_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360S_StarWars_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360S_StarWars_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_StarWars_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a riquadri · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360S_StarWars_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360S_StarWars_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_StarWars_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_StarWars_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_StarWars_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_StarWars_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_StarWars_gamepad_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360S_StarWars_kinect.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360S_StarWars_kinect_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360E_Black.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Black_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360E_Black_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360E_Black_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Black_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a riquadri · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360E_Black_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360E_Black_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Black_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360E_Black_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Black_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360E_Black_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Black_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_Xbox360E_Blue.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Blue_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360E_Blue_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_Xbox360E_Blue_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Blue_monitor_acceso.svg",
+    "label": "Xbox 360 · Dashboard a riquadri · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox360E_Blue_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_Xbox360E_Blue_console.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Blue_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360E_Blue_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Blue_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_Xbox360E_Blue_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_Xbox360E_Blue_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOne_DayOne.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_DayOne_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_DayOne_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOne_DayOne_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_DayOne_monitor_acceso.svg",
+    "label": "Xbox One · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_DayOne_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOne_DayOne_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_DayOne_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_DayOne_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_DayOne_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_DayOne_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_DayOne_gamepad_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_DayOne_kinect.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_DayOne_kinect_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOne_White.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_White_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_White_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOne_White_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_White_monitor_acceso.svg",
+    "label": "Xbox One · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_White_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOne_White_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_White_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_White_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_White_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_White_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_White_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOne_AW.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_AW_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_AW_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOne_AW_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_AW_monitor_acceso.svg",
+    "label": "Xbox One · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_AW_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOne_AW_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_AW_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_AW_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_AW_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_AW_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_AW_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOne_Elite.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Elite_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_Elite_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOne_Elite_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Elite_monitor_acceso.svg",
+    "label": "Xbox One · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_Elite_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOne_Elite_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Elite_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_Elite_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Elite_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_Elite_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Elite_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOne_Forza.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Forza_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_Forza_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOne_Forza_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Forza_monitor_acceso.svg",
+    "label": "Xbox One · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOne_Forza_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOne_Forza_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Forza_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_Forza_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Forza_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOne_Forza_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOne_Forza_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneS_White.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_White_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_White_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneS_White_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_White_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_White_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneS_White_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_White_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_White_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_White_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_White_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_White_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneS_Blue.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Blue_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_Blue_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneS_Blue_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Blue_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_Blue_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneS_Blue_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Blue_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_Blue_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Blue_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_Blue_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Blue_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneS_Grey.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Grey_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_Grey_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneS_Grey_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Grey_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_Grey_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneS_Grey_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Grey_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_Grey_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Grey_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_Grey_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Grey_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneS_Military.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Military_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_Military_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneS_Military_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Military_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_Military_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneS_Military_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Military_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_Military_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Military_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_Military_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Military_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneS_Digital.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Digital_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_Digital_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneS_Digital_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Digital_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneS_Digital_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneS_Digital_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Digital_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_Digital_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Digital_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneS_Digital_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneS_Digital_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneX_Black.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Black_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneX_Black_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneX_Black_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Black_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneX_Black_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneX_Black_adaptive.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Black_adaptive_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_Black_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Black_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_Black_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Black_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_Black_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Black_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneX_Scorpio.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Scorpio_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneX_Scorpio_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneX_Scorpio_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Scorpio_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneX_Scorpio_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneX_Scorpio_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Scorpio_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_Scorpio_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Scorpio_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_Scorpio_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Scorpio_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneX_White.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_White_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneX_White_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneX_White_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_White_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneX_White_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneX_White_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_White_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_White_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_White_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_White_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_White_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxOneX_Gold.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Gold_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneX_Gold_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxOneX_Gold_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Gold_monitor_acceso.svg",
+    "label": "Xbox One · Raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxOneX_Gold_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxOneX_Gold_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Gold_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_Gold_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Gold_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxOneX_Gold_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxOneX_Gold_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxSeriesS_White.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_White_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesS_White_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxSeriesS_White_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_White_monitor_acceso.svg",
+    "label": "Xbox Series · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesS_White_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxSeriesS_White_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_White_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesS_White_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_White_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesS_White_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_White_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxSeriesS_Carbon.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesS_Carbon_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxSeriesS_Carbon_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_monitor_acceso.svg",
+    "label": "Xbox Series · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesS_Carbon_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxSeriesX_Black.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Black_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Black_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxSeriesX_Black_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Black_monitor_acceso.svg",
+    "label": "Xbox Series · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Black_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Black_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Black_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Black_elite.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Black_elite_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Black_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Black_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Black_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Black_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxSeriesX_Digital.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Digital_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Digital_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxSeriesX_Digital_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Digital_monitor_acceso.svg",
+    "label": "Xbox Series · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Digital_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Digital_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Digital_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Digital_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Digital_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Digital_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Digital_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxSeriesX_Galaxy.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Galaxy_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxSeriesX_Galaxy_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_monitor_acceso.svg",
+    "label": "Xbox Series · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Galaxy_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxSeriesX_Halo.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Halo_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Halo_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxSeriesX_Halo_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Halo_monitor_acceso.svg",
+    "label": "Xbox Series · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Halo_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Halo_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Halo_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Halo_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Halo_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_Halo_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_Halo_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxSeriesX_X25.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_X25_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_X25_acceso.webp"
+  },
+  "SVG/Monitor/Microsoft_XboxSeriesX_X25_monitor.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_X25_monitor_acceso.svg",
+    "label": "Xbox Series · Home · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_X25_monitor_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_X25_console.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_X25_console_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_X25_frontale.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_X25_frontale_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxSeriesX_X25_gamepad.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxSeriesX_X25_gamepad_acceso.svg"
+  },
+  "SVG/Microsoft_XboxAlly_White.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_White_acceso.svg",
+    "label": "ROG Xbox Ally · Modalità Xbox · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxAlly_White_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxAlly_White_comandi.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_White_comandi_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxAlly_White_schermo.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_White_schermo_acceso.svg",
+    "label": "ROG Xbox Ally · Modalità Xbox · 1920 × 1080"
+  },
+  "SVG/Microsoft_XboxAlly_X.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_X_acceso.svg",
+    "label": "ROG Xbox Ally · Modalità Xbox · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxAlly_X_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxAlly_X_comandi.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_X_comandi_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxAlly_X_schermo.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_X_schermo_acceso.svg",
+    "label": "ROG Xbox Ally · Modalità Xbox · 1920 × 1080"
+  },
+  "SVG/Microsoft_XboxAlly_X20.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_X20_acceso.svg",
+    "label": "ROG Xbox Ally · Modalità Xbox · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Microsoft_XboxAlly_X20_acceso.webp"
+  },
+  "SVG/More/Microsoft_XboxAlly_X20_comandi.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_X20_comandi_acceso.svg"
+  },
+  "SVG/More/Microsoft_XboxAlly_X20_schermo.svg": {
+    "path": "SVG/Accesi/Microsoft_XboxAlly_X20_schermo_acceso.svg",
+    "label": "ROG Xbox Ally · Modalità Xbox · 1920 × 1080"
+  },
   "SVG/Sony_PlayStation_Yaroze.svg": {
     "path": "SVG/Accesi/Sony_PlayStation_Yaroze_acceso.svg",
     "thumb": "gallery/thumbs/Accesi/Sony_PlayStation_Yaroze_acceso.webp"
@@ -13830,6 +15039,46 @@ const assetVersions = {
   "SVG/Mattel_Aquarius.svg": "dee58dad9b3d",
   "SVG/Mattel_Intellivision.svg": "640fea5da645",
   "SVG/Microsoft_Xbox.svg": "d56153f2049a",
+  "SVG/Microsoft_Xbox360E_Black.svg": "cc5a426c74f0",
+  "SVG/Microsoft_Xbox360E_Blue.svg": "2af5f6834da4",
+  "SVG/Microsoft_Xbox360S_Gloss.svg": "41d8fca79801",
+  "SVG/Microsoft_Xbox360S_Matte.svg": "b8a167c61553",
+  "SVG/Microsoft_Xbox360S_StarWars.svg": "381a44f6c0d4",
+  "SVG/Microsoft_Xbox360S_White.svg": "250df67d8417",
+  "SVG/Microsoft_Xbox360_Arcade.svg": "6b278d071f9a",
+  "SVG/Microsoft_Xbox360_Core.svg": "e972097e1da4",
+  "SVG/Microsoft_Xbox360_Elite.svg": "1af2ca11c989",
+  "SVG/Microsoft_Xbox360_Halo.svg": "07978f52f0f7",
+  "SVG/Microsoft_Xbox360_Pro.svg": "a76806a1420e",
+  "SVG/Microsoft_Xbox360_Red.svg": "f087d04ce9c3",
+  "SVG/Microsoft_XboxAlly_White.svg": "6d0f4d0cc665",
+  "SVG/Microsoft_XboxAlly_X.svg": "525d805ec750",
+  "SVG/Microsoft_XboxAlly_X20.svg": "5a0137c474ec",
+  "SVG/Microsoft_XboxOneS_Blue.svg": "889b9f6e8353",
+  "SVG/Microsoft_XboxOneS_Digital.svg": "09044122de2d",
+  "SVG/Microsoft_XboxOneS_Grey.svg": "8790c9729bd1",
+  "SVG/Microsoft_XboxOneS_Military.svg": "30e74af5cff2",
+  "SVG/Microsoft_XboxOneS_White.svg": "777d18bcab5a",
+  "SVG/Microsoft_XboxOneX_Black.svg": "9cd44cb44e99",
+  "SVG/Microsoft_XboxOneX_Gold.svg": "26fc5370029e",
+  "SVG/Microsoft_XboxOneX_Scorpio.svg": "0c3022d2f8dc",
+  "SVG/Microsoft_XboxOneX_White.svg": "cdfab779c5b7",
+  "SVG/Microsoft_XboxOne_AW.svg": "8394f22cf1be",
+  "SVG/Microsoft_XboxOne_DayOne.svg": "5ccfff51226e",
+  "SVG/Microsoft_XboxOne_Elite.svg": "78a5811e7d5a",
+  "SVG/Microsoft_XboxOne_Forza.svg": "7a26b9edb4ee",
+  "SVG/Microsoft_XboxOne_White.svg": "3d4982fc0899",
+  "SVG/Microsoft_XboxSeriesS_Carbon.svg": "45b2d7acfde9",
+  "SVG/Microsoft_XboxSeriesS_White.svg": "8dd5a3777f3d",
+  "SVG/Microsoft_XboxSeriesX_Black.svg": "d051be742c45",
+  "SVG/Microsoft_XboxSeriesX_Digital.svg": "4ddf4aadd323",
+  "SVG/Microsoft_XboxSeriesX_Galaxy.svg": "af0f38af554b",
+  "SVG/Microsoft_XboxSeriesX_Halo.svg": "835a729f7644",
+  "SVG/Microsoft_XboxSeriesX_X25.svg": "4895fa7698c8",
+  "SVG/Microsoft_Xbox_Crystal.svg": "5ff8f02e1366",
+  "SVG/Microsoft_Xbox_Halo.svg": "78c110229f32",
+  "SVG/Microsoft_Xbox_Kasumi.svg": "39c7a2cbd777",
+  "SVG/Microsoft_Xbox_Skeleton.svg": "0234b947419c",
   "SVG/NEC_Handheld_Express.svg": "064f62bfcdd0",
   "SVG/NEC_Handheld_GT.svg": "5dd5ea886fe6",
   "SVG/NEC_PC_Engine.svg": "2ee16b665834",
@@ -15503,6 +16752,205 @@ const assetVersions = {
   "SVG/More/Mattel_Intellivision_console.svg": "3b60bf733650",
   "SVG/More/Mattel_Intellivision_disco.svg": "19f650d7f223",
   "SVG/More/Mattel_Intellivision_pannello.svg": "d113e11a4b2d",
+  "SVG/More/Microsoft_Xbox360E_Black_cdrom.svg": "6fd0f0f10b15",
+  "SVG/More/Microsoft_Xbox360E_Black_console.svg": "655422187f3b",
+  "SVG/More/Microsoft_Xbox360E_Black_frontale.svg": "61ddbee009af",
+  "SVG/More/Microsoft_Xbox360E_Black_gamepad.svg": "efcd569b3814",
+  "SVG/More/Microsoft_Xbox360E_Black_pannello.svg": "7e9064a64c09",
+  "SVG/More/Microsoft_Xbox360E_Blue_cdrom.svg": "bcf0e8a5809a",
+  "SVG/More/Microsoft_Xbox360E_Blue_console.svg": "fc163f903c79",
+  "SVG/More/Microsoft_Xbox360E_Blue_frontale.svg": "d5a2868bafb7",
+  "SVG/More/Microsoft_Xbox360E_Blue_gamepad.svg": "959082a33c7a",
+  "SVG/More/Microsoft_Xbox360E_Blue_pannello.svg": "406165e8b9d0",
+  "SVG/More/Microsoft_Xbox360S_Gloss_cdrom.svg": "d74e8344be6b",
+  "SVG/More/Microsoft_Xbox360S_Gloss_console.svg": "f1232d0f4965",
+  "SVG/More/Microsoft_Xbox360S_Gloss_frontale.svg": "4267402d7c9d",
+  "SVG/More/Microsoft_Xbox360S_Gloss_gamepad.svg": "0c8fb8d0d202",
+  "SVG/More/Microsoft_Xbox360S_Gloss_kinect.svg": "42d920ba9042",
+  "SVG/More/Microsoft_Xbox360S_Gloss_pannello.svg": "33d5e1d30f4a",
+  "SVG/More/Microsoft_Xbox360S_Matte_cdrom.svg": "f535a61e0042",
+  "SVG/More/Microsoft_Xbox360S_Matte_console.svg": "a670702f0748",
+  "SVG/More/Microsoft_Xbox360S_Matte_frontale.svg": "9e303f3898ee",
+  "SVG/More/Microsoft_Xbox360S_Matte_gamepad.svg": "47b3537acc73",
+  "SVG/More/Microsoft_Xbox360S_Matte_pannello.svg": "fcf6f301fb7c",
+  "SVG/More/Microsoft_Xbox360S_StarWars_cdrom.svg": "3575e80d5d32",
+  "SVG/More/Microsoft_Xbox360S_StarWars_console.svg": "1833fc74b1a5",
+  "SVG/More/Microsoft_Xbox360S_StarWars_frontale.svg": "d56f9446f283",
+  "SVG/More/Microsoft_Xbox360S_StarWars_gamepad.svg": "e16eada00a7e",
+  "SVG/More/Microsoft_Xbox360S_StarWars_kinect.svg": "70e38bc44ea8",
+  "SVG/More/Microsoft_Xbox360S_StarWars_pannello.svg": "46b3fdaa67cb",
+  "SVG/More/Microsoft_Xbox360S_White_cdrom.svg": "3ddd61473c94",
+  "SVG/More/Microsoft_Xbox360S_White_console.svg": "c0eac1c347eb",
+  "SVG/More/Microsoft_Xbox360S_White_frontale.svg": "9a6869fe256d",
+  "SVG/More/Microsoft_Xbox360S_White_gamepad.svg": "73b2f4979007",
+  "SVG/More/Microsoft_Xbox360S_White_kinect.svg": "4083c675440f",
+  "SVG/More/Microsoft_Xbox360S_White_pannello.svg": "edb9e6e3831a",
+  "SVG/More/Microsoft_Xbox360_Arcade_cdrom.svg": "dd9e4b3e5623",
+  "SVG/More/Microsoft_Xbox360_Arcade_console.svg": "215a4d64e18c",
+  "SVG/More/Microsoft_Xbox360_Arcade_frontale.svg": "82af176f4365",
+  "SVG/More/Microsoft_Xbox360_Arcade_gamepad.svg": "b97991665460",
+  "SVG/More/Microsoft_Xbox360_Arcade_pannello.svg": "d60f9238722f",
+  "SVG/More/Microsoft_Xbox360_Core_cdrom.svg": "fb6dcbdb6d2d",
+  "SVG/More/Microsoft_Xbox360_Core_console.svg": "57a5724c4858",
+  "SVG/More/Microsoft_Xbox360_Core_frontale.svg": "328b2292156c",
+  "SVG/More/Microsoft_Xbox360_Core_gamepad.svg": "3752830f2aa8",
+  "SVG/More/Microsoft_Xbox360_Core_pannello.svg": "de8cb5c8e3d8",
+  "SVG/More/Microsoft_Xbox360_Elite_cdrom.svg": "49dd6257fea1",
+  "SVG/More/Microsoft_Xbox360_Elite_console.svg": "54989481e146",
+  "SVG/More/Microsoft_Xbox360_Elite_frontale.svg": "c101226d70d1",
+  "SVG/More/Microsoft_Xbox360_Elite_gamepad.svg": "c06efeadd453",
+  "SVG/More/Microsoft_Xbox360_Elite_hdd.svg": "fe89116f6c5f",
+  "SVG/More/Microsoft_Xbox360_Elite_pannello.svg": "887dacc441ba",
+  "SVG/More/Microsoft_Xbox360_Halo_cdrom.svg": "e54594e28c12",
+  "SVG/More/Microsoft_Xbox360_Halo_console.svg": "bbf61d0918d5",
+  "SVG/More/Microsoft_Xbox360_Halo_frontale.svg": "a3f7ccf2049b",
+  "SVG/More/Microsoft_Xbox360_Halo_gamepad.svg": "447695b77fff",
+  "SVG/More/Microsoft_Xbox360_Halo_hdd.svg": "95dbf9dd0e0b",
+  "SVG/More/Microsoft_Xbox360_Halo_pannello.svg": "35016e3b650f",
+  "SVG/More/Microsoft_Xbox360_Pro_cdrom.svg": "36df820f532c",
+  "SVG/More/Microsoft_Xbox360_Pro_console.svg": "bdbcae3235c5",
+  "SVG/More/Microsoft_Xbox360_Pro_frontale.svg": "294034fba5d9",
+  "SVG/More/Microsoft_Xbox360_Pro_gamepad.svg": "d07dd18dc19d",
+  "SVG/More/Microsoft_Xbox360_Pro_hdd.svg": "a9436126b918",
+  "SVG/More/Microsoft_Xbox360_Pro_pannello.svg": "956b876140e6",
+  "SVG/More/Microsoft_Xbox360_Red_cdrom.svg": "3d7eeb18c158",
+  "SVG/More/Microsoft_Xbox360_Red_console.svg": "d6a816878ee9",
+  "SVG/More/Microsoft_Xbox360_Red_frontale.svg": "c6699010f45c",
+  "SVG/More/Microsoft_Xbox360_Red_gamepad.svg": "a8513eb2ae53",
+  "SVG/More/Microsoft_Xbox360_Red_hdd.svg": "2b703a1c4f28",
+  "SVG/More/Microsoft_Xbox360_Red_pannello.svg": "b4a906f5653d",
+  "SVG/More/Microsoft_XboxAlly_White_comandi.svg": "78f50537604d",
+  "SVG/More/Microsoft_XboxAlly_White_schermo.svg": "e4b2cafdc74d",
+  "SVG/More/Microsoft_XboxAlly_X20_comandi.svg": "5b5913b50964",
+  "SVG/More/Microsoft_XboxAlly_X20_schermo.svg": "29495100b76d",
+  "SVG/More/Microsoft_XboxAlly_X_comandi.svg": "2f6980a8d2f2",
+  "SVG/More/Microsoft_XboxAlly_X_schermo.svg": "fb3b95a261f0",
+  "SVG/More/Microsoft_XboxOneS_Blue_cdrom.svg": "c5d7783c6771",
+  "SVG/More/Microsoft_XboxOneS_Blue_console.svg": "c8b080ba84eb",
+  "SVG/More/Microsoft_XboxOneS_Blue_frontale.svg": "ad4bc5c5be1b",
+  "SVG/More/Microsoft_XboxOneS_Blue_gamepad.svg": "c1fc2b3d4204",
+  "SVG/More/Microsoft_XboxOneS_Blue_pannello.svg": "1c98dd3372db",
+  "SVG/More/Microsoft_XboxOneS_Digital_console.svg": "553fc65e3a01",
+  "SVG/More/Microsoft_XboxOneS_Digital_frontale.svg": "7eaf5ea3f426",
+  "SVG/More/Microsoft_XboxOneS_Digital_gamepad.svg": "c7bb70e2a9e0",
+  "SVG/More/Microsoft_XboxOneS_Digital_pannello.svg": "066dcef37380",
+  "SVG/More/Microsoft_XboxOneS_Grey_cdrom.svg": "d2d3afcb4934",
+  "SVG/More/Microsoft_XboxOneS_Grey_console.svg": "83e392258436",
+  "SVG/More/Microsoft_XboxOneS_Grey_frontale.svg": "996da68951df",
+  "SVG/More/Microsoft_XboxOneS_Grey_gamepad.svg": "b0b151b6b94e",
+  "SVG/More/Microsoft_XboxOneS_Grey_pannello.svg": "db3d0c783e7c",
+  "SVG/More/Microsoft_XboxOneS_Military_cdrom.svg": "0dc4ee8c983c",
+  "SVG/More/Microsoft_XboxOneS_Military_console.svg": "42ac337bea64",
+  "SVG/More/Microsoft_XboxOneS_Military_frontale.svg": "948bf534af24",
+  "SVG/More/Microsoft_XboxOneS_Military_gamepad.svg": "ccadadde1e21",
+  "SVG/More/Microsoft_XboxOneS_Military_pannello.svg": "e0af3d7e7021",
+  "SVG/More/Microsoft_XboxOneS_White_cdrom.svg": "6bae346b7a1f",
+  "SVG/More/Microsoft_XboxOneS_White_console.svg": "8d3abfbfbb75",
+  "SVG/More/Microsoft_XboxOneS_White_frontale.svg": "10aeec61031c",
+  "SVG/More/Microsoft_XboxOneS_White_gamepad.svg": "c6ceb9a14129",
+  "SVG/More/Microsoft_XboxOneS_White_pannello.svg": "184734c19eb2",
+  "SVG/More/Microsoft_XboxOneX_Black_adaptive.svg": "2165af2ff900",
+  "SVG/More/Microsoft_XboxOneX_Black_cdrom.svg": "c4ca780235e3",
+  "SVG/More/Microsoft_XboxOneX_Black_console.svg": "6375d14baf2d",
+  "SVG/More/Microsoft_XboxOneX_Black_frontale.svg": "0ea71101f812",
+  "SVG/More/Microsoft_XboxOneX_Black_gamepad.svg": "4af0ac7363ae",
+  "SVG/More/Microsoft_XboxOneX_Black_pannello.svg": "b59b118f7225",
+  "SVG/More/Microsoft_XboxOneX_Gold_cdrom.svg": "803ebd06efaa",
+  "SVG/More/Microsoft_XboxOneX_Gold_console.svg": "2704f72f2021",
+  "SVG/More/Microsoft_XboxOneX_Gold_frontale.svg": "44b90f87c704",
+  "SVG/More/Microsoft_XboxOneX_Gold_gamepad.svg": "2cfa709eef69",
+  "SVG/More/Microsoft_XboxOneX_Gold_pannello.svg": "7465654a2ba7",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_cdrom.svg": "f188be70a3d4",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_console.svg": "eb5299c3a7fa",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_frontale.svg": "81bf9de66c08",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_gamepad.svg": "04236e576ac2",
+  "SVG/More/Microsoft_XboxOneX_Scorpio_pannello.svg": "c4219e98191e",
+  "SVG/More/Microsoft_XboxOneX_White_cdrom.svg": "8a5b9083a4c9",
+  "SVG/More/Microsoft_XboxOneX_White_console.svg": "c744731c2b85",
+  "SVG/More/Microsoft_XboxOneX_White_frontale.svg": "e33bd0c18722",
+  "SVG/More/Microsoft_XboxOneX_White_gamepad.svg": "170a86b85d05",
+  "SVG/More/Microsoft_XboxOneX_White_pannello.svg": "22b2397d6670",
+  "SVG/More/Microsoft_XboxOne_AW_cdrom.svg": "058f8cdaa2d0",
+  "SVG/More/Microsoft_XboxOne_AW_console.svg": "62045c37dd29",
+  "SVG/More/Microsoft_XboxOne_AW_frontale.svg": "f9d219e5d4e5",
+  "SVG/More/Microsoft_XboxOne_AW_gamepad.svg": "bc7897e534d8",
+  "SVG/More/Microsoft_XboxOne_AW_pannello.svg": "7975dbb33cf3",
+  "SVG/More/Microsoft_XboxOne_DayOne_cdrom.svg": "bb732c4f3f9d",
+  "SVG/More/Microsoft_XboxOne_DayOne_console.svg": "4bb59ed1f775",
+  "SVG/More/Microsoft_XboxOne_DayOne_frontale.svg": "510e215c8cfd",
+  "SVG/More/Microsoft_XboxOne_DayOne_gamepad.svg": "757cc7b6fcab",
+  "SVG/More/Microsoft_XboxOne_DayOne_kinect.svg": "dd55e5b4be65",
+  "SVG/More/Microsoft_XboxOne_DayOne_pannello.svg": "f1c5fa7c210d",
+  "SVG/More/Microsoft_XboxOne_Elite_cdrom.svg": "f113d3f8c1f2",
+  "SVG/More/Microsoft_XboxOne_Elite_console.svg": "5316354256c3",
+  "SVG/More/Microsoft_XboxOne_Elite_frontale.svg": "ed26da84177b",
+  "SVG/More/Microsoft_XboxOne_Elite_gamepad.svg": "ed4a7765ac15",
+  "SVG/More/Microsoft_XboxOne_Elite_pannello.svg": "ad551073ff0a",
+  "SVG/More/Microsoft_XboxOne_Forza_cdrom.svg": "802282f02f9d",
+  "SVG/More/Microsoft_XboxOne_Forza_console.svg": "4629c65d1d35",
+  "SVG/More/Microsoft_XboxOne_Forza_frontale.svg": "2b4b2e80c2e8",
+  "SVG/More/Microsoft_XboxOne_Forza_gamepad.svg": "2c3cf0553689",
+  "SVG/More/Microsoft_XboxOne_Forza_pannello.svg": "0cd855436611",
+  "SVG/More/Microsoft_XboxOne_White_cdrom.svg": "f24f342c9c6e",
+  "SVG/More/Microsoft_XboxOne_White_console.svg": "908530879944",
+  "SVG/More/Microsoft_XboxOne_White_frontale.svg": "5af1d96ae9ae",
+  "SVG/More/Microsoft_XboxOne_White_gamepad.svg": "8e544e4bd24a",
+  "SVG/More/Microsoft_XboxOne_White_pannello.svg": "eb508f72dbee",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_console.svg": "2dc9b8fb7749",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_frontale.svg": "3e622a95d95f",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_gamepad.svg": "e52eabf04f96",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_griglia.svg": "d62f135a838e",
+  "SVG/More/Microsoft_XboxSeriesS_Carbon_pannello.svg": "1d71952e7b82",
+  "SVG/More/Microsoft_XboxSeriesS_White_console.svg": "22a00f10decf",
+  "SVG/More/Microsoft_XboxSeriesS_White_frontale.svg": "bd55446abef5",
+  "SVG/More/Microsoft_XboxSeriesS_White_gamepad.svg": "b1aaf560575b",
+  "SVG/More/Microsoft_XboxSeriesS_White_griglia.svg": "af34f7c014ed",
+  "SVG/More/Microsoft_XboxSeriesS_White_pannello.svg": "4173fad14b3e",
+  "SVG/More/Microsoft_XboxSeriesX_Black_cdrom.svg": "71281725f45d",
+  "SVG/More/Microsoft_XboxSeriesX_Black_console.svg": "5b594a66325a",
+  "SVG/More/Microsoft_XboxSeriesX_Black_elite.svg": "aa54b9ba1832",
+  "SVG/More/Microsoft_XboxSeriesX_Black_frontale.svg": "178e2af78409",
+  "SVG/More/Microsoft_XboxSeriesX_Black_gamepad.svg": "55856be9a6e2",
+  "SVG/More/Microsoft_XboxSeriesX_Black_pannello.svg": "c93fcbd05bd5",
+  "SVG/More/Microsoft_XboxSeriesX_Digital_console.svg": "2613d9b1cd84",
+  "SVG/More/Microsoft_XboxSeriesX_Digital_frontale.svg": "40e7a63e0333",
+  "SVG/More/Microsoft_XboxSeriesX_Digital_gamepad.svg": "7569c32091f1",
+  "SVG/More/Microsoft_XboxSeriesX_Digital_pannello.svg": "3936c920cfba",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_cdrom.svg": "1665ffbaf797",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_console.svg": "cf07c6e96895",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_frontale.svg": "11087445286e",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_gamepad.svg": "5d50817ff472",
+  "SVG/More/Microsoft_XboxSeriesX_Galaxy_pannello.svg": "3d927a9f8a88",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_cdrom.svg": "20b18414773a",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_console.svg": "536c667b6665",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_frontale.svg": "0890f067e670",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_gamepad.svg": "98de2efc04c6",
+  "SVG/More/Microsoft_XboxSeriesX_Halo_pannello.svg": "0945743928fc",
+  "SVG/More/Microsoft_XboxSeriesX_X25_cdrom.svg": "b87c59876781",
+  "SVG/More/Microsoft_XboxSeriesX_X25_console.svg": "caff69b55b40",
+  "SVG/More/Microsoft_XboxSeriesX_X25_frontale.svg": "054a77610918",
+  "SVG/More/Microsoft_XboxSeriesX_X25_gamepad.svg": "7f24c3ad73b6",
+  "SVG/More/Microsoft_XboxSeriesX_X25_pannello.svg": "860a8140b287",
+  "SVG/More/Microsoft_Xbox_Crystal_cdrom.svg": "207dc056c688",
+  "SVG/More/Microsoft_Xbox_Crystal_console.svg": "ee1c68416563",
+  "SVG/More/Microsoft_Xbox_Crystal_frontale.svg": "39c0a5532398",
+  "SVG/More/Microsoft_Xbox_Crystal_gamepad.svg": "b764151e200e",
+  "SVG/More/Microsoft_Xbox_Crystal_pannello.svg": "ae9e2827dd86",
+  "SVG/More/Microsoft_Xbox_Halo_cdrom.svg": "5495a6f729d1",
+  "SVG/More/Microsoft_Xbox_Halo_console.svg": "1dc4cadf623f",
+  "SVG/More/Microsoft_Xbox_Halo_frontale.svg": "463944b8a848",
+  "SVG/More/Microsoft_Xbox_Halo_gamepad.svg": "8674a1ddc6a7",
+  "SVG/More/Microsoft_Xbox_Halo_pannello.svg": "f0006d70317a",
+  "SVG/More/Microsoft_Xbox_Kasumi_cdrom.svg": "5a7e7ec29988",
+  "SVG/More/Microsoft_Xbox_Kasumi_console.svg": "14b99924a1cb",
+  "SVG/More/Microsoft_Xbox_Kasumi_frontale.svg": "a0746954b0b6",
+  "SVG/More/Microsoft_Xbox_Kasumi_gamepad.svg": "bf3d4c7dc7bb",
+  "SVG/More/Microsoft_Xbox_Kasumi_pannello.svg": "5d8cc2e1dd58",
+  "SVG/More/Microsoft_Xbox_Skeleton_cdrom.svg": "b529c0fafbe0",
+  "SVG/More/Microsoft_Xbox_Skeleton_console.svg": "dcd3655854b7",
+  "SVG/More/Microsoft_Xbox_Skeleton_frontale.svg": "2ab1eb1edd58",
+  "SVG/More/Microsoft_Xbox_Skeleton_gamepad.svg": "052235fb60f9",
+  "SVG/More/Microsoft_Xbox_Skeleton_pannello.svg": "ed1ecb8633a8",
   "SVG/More/Microsoft_Xbox_console.svg": "37add750034f",
   "SVG/More/Microsoft_Xbox_frontale.svg": "ca5e6af968e6",
   "SVG/More/Microsoft_Xbox_gamepad.svg": "a19c40ac756e",
@@ -17476,6 +18924,14 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Panasonic_FSA1WX_monitor.webp": "de35c6f0c49b",
   "SVG/Monitor/Panasonic_FSA1GT_monitor.svg": "33a1b3ade1fd",
   "gallery/thumbs/Monitor/Panasonic_FSA1GT_monitor.webp": "15319cf1be97",
+  "SVG/Monitor/Microsoft_Xbox_Skeleton_monitor.svg": "6c1e6795c262",
+  "gallery/thumbs/Monitor/Microsoft_Xbox_Skeleton_monitor.webp": "1509526cedbc",
+  "SVG/Monitor/Microsoft_Xbox_Crystal_monitor.svg": "d3a98b05447d",
+  "gallery/thumbs/Monitor/Microsoft_Xbox_Crystal_monitor.webp": "22af4da9a01f",
+  "SVG/Monitor/Microsoft_Xbox_Halo_monitor.svg": "37faf3f0e8f6",
+  "gallery/thumbs/Monitor/Microsoft_Xbox_Halo_monitor.webp": "24af85163eb1",
+  "SVG/Monitor/Microsoft_Xbox_Kasumi_monitor.svg": "e62eb3647318",
+  "gallery/thumbs/Monitor/Microsoft_Xbox_Kasumi_monitor.webp": "63fcf3e1b196",
   "SVG/Monitor/Sony_PlayStation_Yaroze_monitor.svg": "6ef903692ad2",
   "gallery/thumbs/Monitor/Sony_PlayStation_Yaroze_monitor.webp": "508f6a9493f2",
   "SVG/Monitor/Sony_PlayStation_DualShock_monitor.svg": "24d26fe7ccac",
@@ -17920,6 +19376,72 @@ const assetVersions = {
   "gallery/thumbs/Monitor/NeXTstationTurboColor_monitor.webp": "c3e335c69095",
   "SVG/Monitor/TRS-80_CoCo3_monitor.svg": "95eac3022e77",
   "gallery/thumbs/Monitor/TRS-80_CoCo3_monitor.webp": "3b6cebb0986a",
+  "SVG/Monitor/Microsoft_Xbox360_Core_monitor.svg": "8d9d1011fb04",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360_Core_monitor.webp": "a9d750fd143c",
+  "SVG/Monitor/Microsoft_Xbox360_Pro_monitor.svg": "12e29ac8900b",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360_Pro_monitor.webp": "83061874e822",
+  "SVG/Monitor/Microsoft_Xbox360_Arcade_monitor.svg": "fdd0ca5ed45d",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360_Arcade_monitor.webp": "a15af381f422",
+  "SVG/Monitor/Microsoft_Xbox360_Elite_monitor.svg": "d27fc70696b0",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360_Elite_monitor.webp": "70f4ca1226c1",
+  "SVG/Monitor/Microsoft_Xbox360_Halo_monitor.svg": "1ed523088ccd",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360_Halo_monitor.webp": "8bde8efdff78",
+  "SVG/Monitor/Microsoft_Xbox360_Red_monitor.svg": "79ae2e2ad9a3",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360_Red_monitor.webp": "ea6960b23f02",
+  "SVG/Monitor/Microsoft_Xbox360S_Gloss_monitor.svg": "db3753e860fa",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360S_Gloss_monitor.webp": "e81b357a3407",
+  "SVG/Monitor/Microsoft_Xbox360S_Matte_monitor.svg": "6c3e8696b73e",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360S_Matte_monitor.webp": "11d118a8f742",
+  "SVG/Monitor/Microsoft_Xbox360S_White_monitor.svg": "03434a023500",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360S_White_monitor.webp": "4501034aead9",
+  "SVG/Monitor/Microsoft_Xbox360S_StarWars_monitor.svg": "5e1399012e37",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360S_StarWars_monitor.webp": "bb4b7cf8699c",
+  "SVG/Monitor/Microsoft_Xbox360E_Black_monitor.svg": "a99e69b8279b",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360E_Black_monitor.webp": "049841ffe6e5",
+  "SVG/Monitor/Microsoft_Xbox360E_Blue_monitor.svg": "e36dcb0fa6f9",
+  "gallery/thumbs/Monitor/Microsoft_Xbox360E_Blue_monitor.webp": "35ffa926bed8",
+  "SVG/Monitor/Microsoft_XboxOne_DayOne_monitor.svg": "10b444c9d23a",
+  "gallery/thumbs/Monitor/Microsoft_XboxOne_DayOne_monitor.webp": "697b217c431b",
+  "SVG/Monitor/Microsoft_XboxOne_White_monitor.svg": "3e633dd88d76",
+  "gallery/thumbs/Monitor/Microsoft_XboxOne_White_monitor.webp": "65e1ef22691a",
+  "SVG/Monitor/Microsoft_XboxOne_AW_monitor.svg": "c79ca2acd605",
+  "gallery/thumbs/Monitor/Microsoft_XboxOne_AW_monitor.webp": "7daee484baa0",
+  "SVG/Monitor/Microsoft_XboxOne_Elite_monitor.svg": "e8cc9ca50369",
+  "gallery/thumbs/Monitor/Microsoft_XboxOne_Elite_monitor.webp": "28788e5910b9",
+  "SVG/Monitor/Microsoft_XboxOne_Forza_monitor.svg": "8bd4d374c1fb",
+  "gallery/thumbs/Monitor/Microsoft_XboxOne_Forza_monitor.webp": "30e956319e5d",
+  "SVG/Monitor/Microsoft_XboxOneS_White_monitor.svg": "011ecd482b79",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneS_White_monitor.webp": "e500022c78f0",
+  "SVG/Monitor/Microsoft_XboxOneS_Blue_monitor.svg": "efe20ea1c76b",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneS_Blue_monitor.webp": "71ab6e331240",
+  "SVG/Monitor/Microsoft_XboxOneS_Grey_monitor.svg": "49f5799d3788",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneS_Grey_monitor.webp": "13e568270405",
+  "SVG/Monitor/Microsoft_XboxOneS_Military_monitor.svg": "d55b65583869",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneS_Military_monitor.webp": "a2c20c0ccc8c",
+  "SVG/Monitor/Microsoft_XboxOneS_Digital_monitor.svg": "fe8dfef5a480",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneS_Digital_monitor.webp": "6f0d662fd22f",
+  "SVG/Monitor/Microsoft_XboxOneX_Black_monitor.svg": "d2448a2b443b",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneX_Black_monitor.webp": "ea3299703fee",
+  "SVG/Monitor/Microsoft_XboxOneX_Scorpio_monitor.svg": "66cce05dd1d2",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneX_Scorpio_monitor.webp": "13d7b64b4a3d",
+  "SVG/Monitor/Microsoft_XboxOneX_White_monitor.svg": "7ae2e3ed3bdb",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneX_White_monitor.webp": "905eed0df2c1",
+  "SVG/Monitor/Microsoft_XboxOneX_Gold_monitor.svg": "2cd7862114ba",
+  "gallery/thumbs/Monitor/Microsoft_XboxOneX_Gold_monitor.webp": "3906cf2831c4",
+  "SVG/Monitor/Microsoft_XboxSeriesS_White_monitor.svg": "6eee1e83cf1d",
+  "gallery/thumbs/Monitor/Microsoft_XboxSeriesS_White_monitor.webp": "19f932cee1e3",
+  "SVG/Monitor/Microsoft_XboxSeriesS_Carbon_monitor.svg": "7dc23e81aecf",
+  "gallery/thumbs/Monitor/Microsoft_XboxSeriesS_Carbon_monitor.webp": "70afb2ab0cb5",
+  "SVG/Monitor/Microsoft_XboxSeriesX_Black_monitor.svg": "0e1bdce7b9e5",
+  "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_Black_monitor.webp": "44c21c64d2c3",
+  "SVG/Monitor/Microsoft_XboxSeriesX_Digital_monitor.svg": "b315e4768449",
+  "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_Digital_monitor.webp": "c981e3b97783",
+  "SVG/Monitor/Microsoft_XboxSeriesX_Galaxy_monitor.svg": "47d19840ae08",
+  "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_Galaxy_monitor.webp": "65ae45cdda0a",
+  "SVG/Monitor/Microsoft_XboxSeriesX_Halo_monitor.svg": "6b2b3b849692",
+  "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_Halo_monitor.webp": "b0ec2f3f6f5b",
+  "SVG/Monitor/Microsoft_XboxSeriesX_X25_monitor.svg": "ee9384589e7f",
+  "gallery/thumbs/Monitor/Microsoft_XboxSeriesX_X25_monitor.webp": "0dabae88ad82",
   "SVG/Monitor/Sony_Classic_monitor.svg": "f98f8b36023e",
   "gallery/thumbs/Monitor/Sony_Classic_monitor.webp": "006f660b6a44",
   "SVG/Monitor/Sony_PlayStation3_60GB_monitor.svg": "23d545fa95db",
@@ -19862,6 +21384,279 @@ const assetVersions = {
   "SVG/Accesi/TRS-80_4D_monitor_acceso.svg": "c938db7eb6c2",
   "SVG/Accesi/TRS-80_CoCo3_monitor_acceso.svg": "0018d7ec6351",
   "gallery/thumbs/Accesi/TRS-80_CoCo3_monitor_acceso.webp": "fb9139277501",
+  "SVG/Accesi/Microsoft_Xbox_Skeleton_acceso.svg": "525fc2f891ff",
+  "gallery/thumbs/Accesi/Microsoft_Xbox_Skeleton_acceso.webp": "9d25191cb090",
+  "SVG/Accesi/Microsoft_Xbox_Skeleton_monitor_acceso.svg": "3beea450d100",
+  "gallery/thumbs/Accesi/Microsoft_Xbox_Skeleton_monitor_acceso.webp": "77edba11d4c4",
+  "SVG/Accesi/Microsoft_Xbox_Skeleton_console_acceso.svg": "ed6ea39f5362",
+  "SVG/Accesi/Microsoft_Xbox_Skeleton_frontale_acceso.svg": "8d3a14d9e437",
+  "SVG/Accesi/Microsoft_Xbox_Crystal_acceso.svg": "b6e28e583b29",
+  "gallery/thumbs/Accesi/Microsoft_Xbox_Crystal_acceso.webp": "4edd47a77793",
+  "SVG/Accesi/Microsoft_Xbox_Crystal_monitor_acceso.svg": "26e9c64ace99",
+  "gallery/thumbs/Accesi/Microsoft_Xbox_Crystal_monitor_acceso.webp": "d1c5897d76ba",
+  "SVG/Accesi/Microsoft_Xbox_Crystal_console_acceso.svg": "f0a3a0427b83",
+  "SVG/Accesi/Microsoft_Xbox_Crystal_frontale_acceso.svg": "197558415dd3",
+  "SVG/Accesi/Microsoft_Xbox_Halo_acceso.svg": "1d79408325d4",
+  "gallery/thumbs/Accesi/Microsoft_Xbox_Halo_acceso.webp": "c412ce80b89a",
+  "SVG/Accesi/Microsoft_Xbox_Halo_monitor_acceso.svg": "0152bddf8fe4",
+  "gallery/thumbs/Accesi/Microsoft_Xbox_Halo_monitor_acceso.webp": "6749caa253b2",
+  "SVG/Accesi/Microsoft_Xbox_Halo_console_acceso.svg": "393a48970d1f",
+  "SVG/Accesi/Microsoft_Xbox_Halo_frontale_acceso.svg": "664fcb3a0b98",
+  "SVG/Accesi/Microsoft_Xbox_Kasumi_acceso.svg": "6c755498fc21",
+  "gallery/thumbs/Accesi/Microsoft_Xbox_Kasumi_acceso.webp": "71d9530becff",
+  "SVG/Accesi/Microsoft_Xbox_Kasumi_monitor_acceso.svg": "1089fe60495c",
+  "gallery/thumbs/Accesi/Microsoft_Xbox_Kasumi_monitor_acceso.webp": "3335f180fe9e",
+  "SVG/Accesi/Microsoft_Xbox_Kasumi_console_acceso.svg": "5fdbd46e01a2",
+  "SVG/Accesi/Microsoft_Xbox_Kasumi_frontale_acceso.svg": "0ad9c2913b48",
+  "SVG/Accesi/Microsoft_Xbox360_Core_acceso.svg": "457514ab8b6e",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Core_acceso.webp": "7c419de77082",
+  "SVG/Accesi/Microsoft_Xbox360_Core_monitor_acceso.svg": "f24d6b854d2e",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Core_monitor_acceso.webp": "de9f302e9674",
+  "SVG/Accesi/Microsoft_Xbox360_Core_console_acceso.svg": "023ce96ae8c9",
+  "SVG/Accesi/Microsoft_Xbox360_Core_frontale_acceso.svg": "52e6b10f536a",
+  "SVG/Accesi/Microsoft_Xbox360_Core_gamepad_acceso.svg": "1519a4dfd702",
+  "SVG/Accesi/Microsoft_Xbox360_Pro_acceso.svg": "65dfc5a06995",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Pro_acceso.webp": "976097842ebc",
+  "SVG/Accesi/Microsoft_Xbox360_Pro_monitor_acceso.svg": "2809e6875d0c",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Pro_monitor_acceso.webp": "ad4a3c42ee9b",
+  "SVG/Accesi/Microsoft_Xbox360_Pro_console_acceso.svg": "8d2d29d3c507",
+  "SVG/Accesi/Microsoft_Xbox360_Pro_frontale_acceso.svg": "d47e8a897d6d",
+  "SVG/Accesi/Microsoft_Xbox360_Pro_gamepad_acceso.svg": "60268404c8e3",
+  "SVG/Accesi/Microsoft_Xbox360_Arcade_acceso.svg": "77ea65048345",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Arcade_acceso.webp": "d5b7a0ae25bc",
+  "SVG/Accesi/Microsoft_Xbox360_Arcade_monitor_acceso.svg": "fe37aaa09027",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Arcade_monitor_acceso.webp": "174bc875b6d3",
+  "SVG/Accesi/Microsoft_Xbox360_Arcade_console_acceso.svg": "85fbd71bfe52",
+  "SVG/Accesi/Microsoft_Xbox360_Arcade_frontale_acceso.svg": "bfb67b827490",
+  "SVG/Accesi/Microsoft_Xbox360_Arcade_gamepad_acceso.svg": "b16fb58bc876",
+  "SVG/Accesi/Microsoft_Xbox360_Elite_acceso.svg": "998622a185be",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Elite_acceso.webp": "e4cafb708c62",
+  "SVG/Accesi/Microsoft_Xbox360_Elite_monitor_acceso.svg": "1c3898b614ba",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Elite_monitor_acceso.webp": "81a2f5c0b18f",
+  "SVG/Accesi/Microsoft_Xbox360_Elite_console_acceso.svg": "a0632e9b869e",
+  "SVG/Accesi/Microsoft_Xbox360_Elite_frontale_acceso.svg": "172f4a1040d4",
+  "SVG/Accesi/Microsoft_Xbox360_Elite_gamepad_acceso.svg": "30fb283be892",
+  "SVG/Accesi/Microsoft_Xbox360_Halo_acceso.svg": "23e04e2aae03",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Halo_acceso.webp": "46c4d4f1cbd3",
+  "SVG/Accesi/Microsoft_Xbox360_Halo_monitor_acceso.svg": "5630b3151e30",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Halo_monitor_acceso.webp": "c2494ec8ac29",
+  "SVG/Accesi/Microsoft_Xbox360_Halo_console_acceso.svg": "c706d71c7480",
+  "SVG/Accesi/Microsoft_Xbox360_Halo_frontale_acceso.svg": "31223e61e9b1",
+  "SVG/Accesi/Microsoft_Xbox360_Halo_gamepad_acceso.svg": "7482247fa3bc",
+  "SVG/Accesi/Microsoft_Xbox360_Red_acceso.svg": "81cdb500723e",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Red_acceso.webp": "1e995214cdde",
+  "SVG/Accesi/Microsoft_Xbox360_Red_monitor_acceso.svg": "bc8364e47922",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360_Red_monitor_acceso.webp": "2a9bc470b52f",
+  "SVG/Accesi/Microsoft_Xbox360_Red_console_acceso.svg": "cebb69111952",
+  "SVG/Accesi/Microsoft_Xbox360_Red_frontale_acceso.svg": "495657d4d959",
+  "SVG/Accesi/Microsoft_Xbox360_Red_gamepad_acceso.svg": "0ddc2bb48293",
+  "SVG/Accesi/Microsoft_Xbox360S_Gloss_acceso.svg": "b365c3dce00c",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360S_Gloss_acceso.webp": "111e3ec57948",
+  "SVG/Accesi/Microsoft_Xbox360S_Gloss_monitor_acceso.svg": "486d1e95d9f2",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360S_Gloss_monitor_acceso.webp": "661d57f5b6d2",
+  "SVG/Accesi/Microsoft_Xbox360S_Gloss_console_acceso.svg": "a8f6e294e636",
+  "SVG/Accesi/Microsoft_Xbox360S_Gloss_frontale_acceso.svg": "4c8e0c4d87e5",
+  "SVG/Accesi/Microsoft_Xbox360S_Gloss_gamepad_acceso.svg": "7dcdca02c692",
+  "SVG/Accesi/Microsoft_Xbox360S_Gloss_kinect_acceso.svg": "352a3c10444d",
+  "SVG/Accesi/Microsoft_Xbox360S_Matte_acceso.svg": "87f7b7a1b5ea",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360S_Matte_acceso.webp": "1a2488164db1",
+  "SVG/Accesi/Microsoft_Xbox360S_Matte_monitor_acceso.svg": "fd3472989f3e",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360S_Matte_monitor_acceso.webp": "da8fac2b4e0d",
+  "SVG/Accesi/Microsoft_Xbox360S_Matte_console_acceso.svg": "7ffe47ec8da8",
+  "SVG/Accesi/Microsoft_Xbox360S_Matte_frontale_acceso.svg": "d2c91d19bab9",
+  "SVG/Accesi/Microsoft_Xbox360S_Matte_gamepad_acceso.svg": "ac50b382579b",
+  "SVG/Accesi/Microsoft_Xbox360S_White_acceso.svg": "685f61ea4239",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360S_White_acceso.webp": "c48652d688b8",
+  "SVG/Accesi/Microsoft_Xbox360S_White_monitor_acceso.svg": "5ff914a91184",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360S_White_monitor_acceso.webp": "12fae19fa7ff",
+  "SVG/Accesi/Microsoft_Xbox360S_White_console_acceso.svg": "21a291a9a3c2",
+  "SVG/Accesi/Microsoft_Xbox360S_White_frontale_acceso.svg": "82b1b2bb0148",
+  "SVG/Accesi/Microsoft_Xbox360S_White_gamepad_acceso.svg": "5da43f94889e",
+  "SVG/Accesi/Microsoft_Xbox360S_White_kinect_acceso.svg": "e65ae3b6988e",
+  "SVG/Accesi/Microsoft_Xbox360S_StarWars_acceso.svg": "8ab9970c9218",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360S_StarWars_acceso.webp": "253392e42ab5",
+  "SVG/Accesi/Microsoft_Xbox360S_StarWars_monitor_acceso.svg": "8de92a6d138f",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360S_StarWars_monitor_acceso.webp": "069f1d19eb93",
+  "SVG/Accesi/Microsoft_Xbox360S_StarWars_console_acceso.svg": "f67be07c1bdf",
+  "SVG/Accesi/Microsoft_Xbox360S_StarWars_frontale_acceso.svg": "f3d7ad48b77f",
+  "SVG/Accesi/Microsoft_Xbox360S_StarWars_gamepad_acceso.svg": "c35a9f4f69ee",
+  "SVG/Accesi/Microsoft_Xbox360S_StarWars_kinect_acceso.svg": "ca19562937dc",
+  "SVG/Accesi/Microsoft_Xbox360E_Black_acceso.svg": "aaa463376534",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360E_Black_acceso.webp": "4ba16d86a28c",
+  "SVG/Accesi/Microsoft_Xbox360E_Black_monitor_acceso.svg": "983ef7c221a4",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360E_Black_monitor_acceso.webp": "a941c44c3518",
+  "SVG/Accesi/Microsoft_Xbox360E_Black_console_acceso.svg": "9c9afd8e1c27",
+  "SVG/Accesi/Microsoft_Xbox360E_Black_frontale_acceso.svg": "9d851a7e5760",
+  "SVG/Accesi/Microsoft_Xbox360E_Black_gamepad_acceso.svg": "248262094421",
+  "SVG/Accesi/Microsoft_Xbox360E_Blue_acceso.svg": "beae2d493cb6",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360E_Blue_acceso.webp": "5993f7b9b18d",
+  "SVG/Accesi/Microsoft_Xbox360E_Blue_monitor_acceso.svg": "6b64fd9ca978",
+  "gallery/thumbs/Accesi/Microsoft_Xbox360E_Blue_monitor_acceso.webp": "112f3fae412d",
+  "SVG/Accesi/Microsoft_Xbox360E_Blue_console_acceso.svg": "c68518953206",
+  "SVG/Accesi/Microsoft_Xbox360E_Blue_frontale_acceso.svg": "ea5f27c202b0",
+  "SVG/Accesi/Microsoft_Xbox360E_Blue_gamepad_acceso.svg": "cc5999859a41",
+  "SVG/Accesi/Microsoft_XboxOne_DayOne_acceso.svg": "dfa2138f0271",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_DayOne_acceso.webp": "5af53bd5f7ae",
+  "SVG/Accesi/Microsoft_XboxOne_DayOne_monitor_acceso.svg": "d59f38399edd",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_DayOne_monitor_acceso.webp": "c8264250439c",
+  "SVG/Accesi/Microsoft_XboxOne_DayOne_console_acceso.svg": "313856dada90",
+  "SVG/Accesi/Microsoft_XboxOne_DayOne_frontale_acceso.svg": "8edad355345b",
+  "SVG/Accesi/Microsoft_XboxOne_DayOne_gamepad_acceso.svg": "1ecbbb25747b",
+  "SVG/Accesi/Microsoft_XboxOne_DayOne_kinect_acceso.svg": "f9144a2ded79",
+  "SVG/Accesi/Microsoft_XboxOne_White_acceso.svg": "031c9a353283",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_White_acceso.webp": "8dff739a16ca",
+  "SVG/Accesi/Microsoft_XboxOne_White_monitor_acceso.svg": "679591f0aae5",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_White_monitor_acceso.webp": "08330d5a2e5e",
+  "SVG/Accesi/Microsoft_XboxOne_White_console_acceso.svg": "932d725f4a4e",
+  "SVG/Accesi/Microsoft_XboxOne_White_frontale_acceso.svg": "998b44b967be",
+  "SVG/Accesi/Microsoft_XboxOne_White_gamepad_acceso.svg": "386815f3b441",
+  "SVG/Accesi/Microsoft_XboxOne_AW_acceso.svg": "c6f8288dcbd0",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_AW_acceso.webp": "30b53b642093",
+  "SVG/Accesi/Microsoft_XboxOne_AW_monitor_acceso.svg": "69d8f6efac15",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_AW_monitor_acceso.webp": "d0c23c52f61f",
+  "SVG/Accesi/Microsoft_XboxOne_AW_console_acceso.svg": "d55c45877fee",
+  "SVG/Accesi/Microsoft_XboxOne_AW_frontale_acceso.svg": "7c65e9289310",
+  "SVG/Accesi/Microsoft_XboxOne_AW_gamepad_acceso.svg": "11d552ee55d6",
+  "SVG/Accesi/Microsoft_XboxOne_Elite_acceso.svg": "57d5d31d1367",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_Elite_acceso.webp": "00115b7b8ce3",
+  "SVG/Accesi/Microsoft_XboxOne_Elite_monitor_acceso.svg": "4139964aca0d",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_Elite_monitor_acceso.webp": "eb246445f093",
+  "SVG/Accesi/Microsoft_XboxOne_Elite_console_acceso.svg": "b11676eaf4a0",
+  "SVG/Accesi/Microsoft_XboxOne_Elite_frontale_acceso.svg": "a66956a41200",
+  "SVG/Accesi/Microsoft_XboxOne_Elite_gamepad_acceso.svg": "f709f2f38e8a",
+  "SVG/Accesi/Microsoft_XboxOne_Forza_acceso.svg": "fb318fecce22",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_Forza_acceso.webp": "546a1b8e8bdb",
+  "SVG/Accesi/Microsoft_XboxOne_Forza_monitor_acceso.svg": "eaebffb37fc2",
+  "gallery/thumbs/Accesi/Microsoft_XboxOne_Forza_monitor_acceso.webp": "3505e7b1bcfd",
+  "SVG/Accesi/Microsoft_XboxOne_Forza_console_acceso.svg": "7362932d6e33",
+  "SVG/Accesi/Microsoft_XboxOne_Forza_frontale_acceso.svg": "ad19077a80d9",
+  "SVG/Accesi/Microsoft_XboxOne_Forza_gamepad_acceso.svg": "ef65e301721a",
+  "SVG/Accesi/Microsoft_XboxOneS_White_acceso.svg": "2491cf9a10a9",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_White_acceso.webp": "d02da4253fb9",
+  "SVG/Accesi/Microsoft_XboxOneS_White_monitor_acceso.svg": "adbb1067b0ba",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_White_monitor_acceso.webp": "af50eb710549",
+  "SVG/Accesi/Microsoft_XboxOneS_White_console_acceso.svg": "e40a943ec7ec",
+  "SVG/Accesi/Microsoft_XboxOneS_White_frontale_acceso.svg": "66d5ed9e93c8",
+  "SVG/Accesi/Microsoft_XboxOneS_White_gamepad_acceso.svg": "d3704781165f",
+  "SVG/Accesi/Microsoft_XboxOneS_Blue_acceso.svg": "e4088ccf0e55",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_Blue_acceso.webp": "9a99d6bad99a",
+  "SVG/Accesi/Microsoft_XboxOneS_Blue_monitor_acceso.svg": "528714b9344d",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_Blue_monitor_acceso.webp": "625c6b81eaa3",
+  "SVG/Accesi/Microsoft_XboxOneS_Blue_console_acceso.svg": "1b19331b7256",
+  "SVG/Accesi/Microsoft_XboxOneS_Blue_frontale_acceso.svg": "7e5dc9b910a5",
+  "SVG/Accesi/Microsoft_XboxOneS_Blue_gamepad_acceso.svg": "8cacb78bcf33",
+  "SVG/Accesi/Microsoft_XboxOneS_Grey_acceso.svg": "0a8dd98668d1",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_Grey_acceso.webp": "d432449d53f2",
+  "SVG/Accesi/Microsoft_XboxOneS_Grey_monitor_acceso.svg": "8f286f79d7c3",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_Grey_monitor_acceso.webp": "5490bdf5f89a",
+  "SVG/Accesi/Microsoft_XboxOneS_Grey_console_acceso.svg": "d870069524d2",
+  "SVG/Accesi/Microsoft_XboxOneS_Grey_frontale_acceso.svg": "7abeac65c743",
+  "SVG/Accesi/Microsoft_XboxOneS_Grey_gamepad_acceso.svg": "25bc399032b6",
+  "SVG/Accesi/Microsoft_XboxOneS_Military_acceso.svg": "0745a9a2fce7",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_Military_acceso.webp": "b1ec5728b66e",
+  "SVG/Accesi/Microsoft_XboxOneS_Military_monitor_acceso.svg": "1e742a09374e",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_Military_monitor_acceso.webp": "27e3f1604aba",
+  "SVG/Accesi/Microsoft_XboxOneS_Military_console_acceso.svg": "4e4acaa7198a",
+  "SVG/Accesi/Microsoft_XboxOneS_Military_frontale_acceso.svg": "f34a45f7d15a",
+  "SVG/Accesi/Microsoft_XboxOneS_Military_gamepad_acceso.svg": "245e767446b5",
+  "SVG/Accesi/Microsoft_XboxOneS_Digital_acceso.svg": "47370e30178f",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_Digital_acceso.webp": "7e7c9b9969c4",
+  "SVG/Accesi/Microsoft_XboxOneS_Digital_monitor_acceso.svg": "45549a603b53",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneS_Digital_monitor_acceso.webp": "f1557cdb5517",
+  "SVG/Accesi/Microsoft_XboxOneS_Digital_console_acceso.svg": "adc890182e7b",
+  "SVG/Accesi/Microsoft_XboxOneS_Digital_frontale_acceso.svg": "5e757e938138",
+  "SVG/Accesi/Microsoft_XboxOneS_Digital_gamepad_acceso.svg": "1fa20d68c122",
+  "SVG/Accesi/Microsoft_XboxOneX_Black_acceso.svg": "e69905ce8bd4",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneX_Black_acceso.webp": "37ffe5224313",
+  "SVG/Accesi/Microsoft_XboxOneX_Black_monitor_acceso.svg": "02c2cce747dd",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneX_Black_monitor_acceso.webp": "73c3520b9596",
+  "SVG/Accesi/Microsoft_XboxOneX_Black_adaptive_acceso.svg": "7788e017b480",
+  "SVG/Accesi/Microsoft_XboxOneX_Black_console_acceso.svg": "b2fbfffb0f1a",
+  "SVG/Accesi/Microsoft_XboxOneX_Black_frontale_acceso.svg": "374ec89b6eec",
+  "SVG/Accesi/Microsoft_XboxOneX_Black_gamepad_acceso.svg": "99109849ef95",
+  "SVG/Accesi/Microsoft_XboxOneX_Scorpio_acceso.svg": "4831e9850d71",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneX_Scorpio_acceso.webp": "8a9b15721a9b",
+  "SVG/Accesi/Microsoft_XboxOneX_Scorpio_monitor_acceso.svg": "4da31f5d5370",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneX_Scorpio_monitor_acceso.webp": "8caff3554017",
+  "SVG/Accesi/Microsoft_XboxOneX_Scorpio_console_acceso.svg": "bfa5933b5f7c",
+  "SVG/Accesi/Microsoft_XboxOneX_Scorpio_frontale_acceso.svg": "4f45e3d6fe34",
+  "SVG/Accesi/Microsoft_XboxOneX_Scorpio_gamepad_acceso.svg": "b46e3d820975",
+  "SVG/Accesi/Microsoft_XboxOneX_White_acceso.svg": "cadd83ee538e",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneX_White_acceso.webp": "89fc67763175",
+  "SVG/Accesi/Microsoft_XboxOneX_White_monitor_acceso.svg": "cb89e049e67c",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneX_White_monitor_acceso.webp": "e5448de920a5",
+  "SVG/Accesi/Microsoft_XboxOneX_White_console_acceso.svg": "6681e7075c6a",
+  "SVG/Accesi/Microsoft_XboxOneX_White_frontale_acceso.svg": "79f7aecf7aa6",
+  "SVG/Accesi/Microsoft_XboxOneX_White_gamepad_acceso.svg": "aa7b347eba6c",
+  "SVG/Accesi/Microsoft_XboxOneX_Gold_acceso.svg": "4abbdb9dbf4d",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneX_Gold_acceso.webp": "c18b81e25c8f",
+  "SVG/Accesi/Microsoft_XboxOneX_Gold_monitor_acceso.svg": "09aad7d20112",
+  "gallery/thumbs/Accesi/Microsoft_XboxOneX_Gold_monitor_acceso.webp": "52d192e06506",
+  "SVG/Accesi/Microsoft_XboxOneX_Gold_console_acceso.svg": "48ad1857df99",
+  "SVG/Accesi/Microsoft_XboxOneX_Gold_frontale_acceso.svg": "dfe0975aa44a",
+  "SVG/Accesi/Microsoft_XboxOneX_Gold_gamepad_acceso.svg": "224b55c60310",
+  "SVG/Accesi/Microsoft_XboxSeriesS_White_acceso.svg": "4150250564e7",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesS_White_acceso.webp": "ec5b7e224a81",
+  "SVG/Accesi/Microsoft_XboxSeriesS_White_monitor_acceso.svg": "aa860e9db8ee",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesS_White_monitor_acceso.webp": "056ff7684366",
+  "SVG/Accesi/Microsoft_XboxSeriesS_White_console_acceso.svg": "cd1067741494",
+  "SVG/Accesi/Microsoft_XboxSeriesS_White_frontale_acceso.svg": "06b5220230f2",
+  "SVG/Accesi/Microsoft_XboxSeriesS_White_gamepad_acceso.svg": "106a1d08576a",
+  "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_acceso.svg": "92c558084731",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesS_Carbon_acceso.webp": "1e5f67ff85cc",
+  "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_monitor_acceso.svg": "6b81206032e4",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesS_Carbon_monitor_acceso.webp": "e2d1a9e1f95c",
+  "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_console_acceso.svg": "f46d57bfc7ec",
+  "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_frontale_acceso.svg": "4b512412fb4d",
+  "SVG/Accesi/Microsoft_XboxSeriesS_Carbon_gamepad_acceso.svg": "edfb322c2126",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Black_acceso.svg": "7336655c78db",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Black_acceso.webp": "43f11a2d6eac",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Black_monitor_acceso.svg": "eccda80707e3",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Black_monitor_acceso.webp": "717742d16d74",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Black_console_acceso.svg": "11c1e4ca45cd",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Black_elite_acceso.svg": "b94be7232d37",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Black_frontale_acceso.svg": "08c2042df7f0",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Black_gamepad_acceso.svg": "e0c553c41955",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Digital_acceso.svg": "7d8487c95935",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Digital_acceso.webp": "a8702b09c3f3",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Digital_monitor_acceso.svg": "a0d3828a9024",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Digital_monitor_acceso.webp": "16d0ec8e4a39",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Digital_console_acceso.svg": "78323a21a454",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Digital_frontale_acceso.svg": "faa206d0aeb7",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Digital_gamepad_acceso.svg": "fdc1fc81b571",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_acceso.svg": "25cbd7fafa33",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Galaxy_acceso.webp": "bc8266a09f42",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_monitor_acceso.svg": "9a5728c712bc",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Galaxy_monitor_acceso.webp": "af438c0b99af",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_console_acceso.svg": "03496a015a63",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_frontale_acceso.svg": "bbe6030b5b52",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Galaxy_gamepad_acceso.svg": "329a11031215",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Halo_acceso.svg": "f5e8a2807fbd",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Halo_acceso.webp": "bf24732ad9a1",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Halo_monitor_acceso.svg": "6fd3c78b222e",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_Halo_monitor_acceso.webp": "f963b3d22fc3",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Halo_console_acceso.svg": "0462bd8a4e70",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Halo_frontale_acceso.svg": "d0ac7b9becce",
+  "SVG/Accesi/Microsoft_XboxSeriesX_Halo_gamepad_acceso.svg": "0f5f2f55f8a6",
+  "SVG/Accesi/Microsoft_XboxSeriesX_X25_acceso.svg": "0946106f50d8",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_X25_acceso.webp": "b9ef73ee1ee8",
+  "SVG/Accesi/Microsoft_XboxSeriesX_X25_monitor_acceso.svg": "07d924bcdaf4",
+  "gallery/thumbs/Accesi/Microsoft_XboxSeriesX_X25_monitor_acceso.webp": "f4a93c7befa1",
+  "SVG/Accesi/Microsoft_XboxSeriesX_X25_console_acceso.svg": "7057ffb5b5ea",
+  "SVG/Accesi/Microsoft_XboxSeriesX_X25_frontale_acceso.svg": "89efe508aa75",
+  "SVG/Accesi/Microsoft_XboxSeriesX_X25_gamepad_acceso.svg": "29dc3f557868",
+  "SVG/Accesi/Microsoft_XboxAlly_White_acceso.svg": "924b33f2982f",
+  "gallery/thumbs/Accesi/Microsoft_XboxAlly_White_acceso.webp": "6b84a92518c4",
+  "SVG/Accesi/Microsoft_XboxAlly_White_comandi_acceso.svg": "4a386de645e8",
+  "SVG/Accesi/Microsoft_XboxAlly_White_schermo_acceso.svg": "f7b6ac23b875",
+  "SVG/Accesi/Microsoft_XboxAlly_X_acceso.svg": "5e8ae3be2d36",
+  "gallery/thumbs/Accesi/Microsoft_XboxAlly_X_acceso.webp": "11538c030cf7",
+  "SVG/Accesi/Microsoft_XboxAlly_X_comandi_acceso.svg": "fe1b976ccda8",
+  "SVG/Accesi/Microsoft_XboxAlly_X_schermo_acceso.svg": "d1eb9b108c4f",
+  "SVG/Accesi/Microsoft_XboxAlly_X20_acceso.svg": "cfacf3368d12",
+  "gallery/thumbs/Accesi/Microsoft_XboxAlly_X20_acceso.webp": "d725b766f2f7",
+  "SVG/Accesi/Microsoft_XboxAlly_X20_comandi_acceso.svg": "65fc191224b5",
+  "SVG/Accesi/Microsoft_XboxAlly_X20_schermo_acceso.svg": "93787c39dcda",
   "SVG/Accesi/Sony_PlayStation_Yaroze_acceso.svg": "5d3742d08a74",
   "gallery/thumbs/Accesi/Sony_PlayStation_Yaroze_acceso.webp": "53f669827982",
   "SVG/Accesi/Sony_PlayStation_Yaroze_monitor_acceso.svg": "58785378c325",
@@ -20836,6 +22631,46 @@ const assetVersions = {
   "gallery/thumbs/Mattel_Aquarius.webp": "ba2fb9e875e9",
   "gallery/thumbs/Mattel_Intellivision.webp": "2fd03372e591",
   "gallery/thumbs/Microsoft_Xbox.webp": "4a18ace8c551",
+  "gallery/thumbs/Microsoft_Xbox360E_Black.webp": "2b70337aee35",
+  "gallery/thumbs/Microsoft_Xbox360E_Blue.webp": "46237aad1168",
+  "gallery/thumbs/Microsoft_Xbox360S_Gloss.webp": "c31d76916455",
+  "gallery/thumbs/Microsoft_Xbox360S_Matte.webp": "08eae2bf306e",
+  "gallery/thumbs/Microsoft_Xbox360S_StarWars.webp": "ac48b85b2cee",
+  "gallery/thumbs/Microsoft_Xbox360S_White.webp": "994f648cb11d",
+  "gallery/thumbs/Microsoft_Xbox360_Arcade.webp": "a826a92b0455",
+  "gallery/thumbs/Microsoft_Xbox360_Core.webp": "37135cc203cd",
+  "gallery/thumbs/Microsoft_Xbox360_Elite.webp": "99bbc87af329",
+  "gallery/thumbs/Microsoft_Xbox360_Halo.webp": "cd643f7da2d4",
+  "gallery/thumbs/Microsoft_Xbox360_Pro.webp": "833db1608c30",
+  "gallery/thumbs/Microsoft_Xbox360_Red.webp": "9f5130095139",
+  "gallery/thumbs/Microsoft_XboxAlly_White.webp": "a82fd25b71b8",
+  "gallery/thumbs/Microsoft_XboxAlly_X.webp": "58c829d2bb91",
+  "gallery/thumbs/Microsoft_XboxAlly_X20.webp": "9a4493200b99",
+  "gallery/thumbs/Microsoft_XboxOneS_Blue.webp": "bf3624e11a5e",
+  "gallery/thumbs/Microsoft_XboxOneS_Digital.webp": "9a67f790a429",
+  "gallery/thumbs/Microsoft_XboxOneS_Grey.webp": "c78d5de62278",
+  "gallery/thumbs/Microsoft_XboxOneS_Military.webp": "de89f0f9d153",
+  "gallery/thumbs/Microsoft_XboxOneS_White.webp": "6e5624425c94",
+  "gallery/thumbs/Microsoft_XboxOneX_Black.webp": "b117c3be3ab4",
+  "gallery/thumbs/Microsoft_XboxOneX_Gold.webp": "3e1e6e93fe9d",
+  "gallery/thumbs/Microsoft_XboxOneX_Scorpio.webp": "6a8a56f9fc93",
+  "gallery/thumbs/Microsoft_XboxOneX_White.webp": "eb12f54d8189",
+  "gallery/thumbs/Microsoft_XboxOne_AW.webp": "9a7af1f9930a",
+  "gallery/thumbs/Microsoft_XboxOne_DayOne.webp": "2cdaf94f7bb5",
+  "gallery/thumbs/Microsoft_XboxOne_Elite.webp": "7bea7accda4f",
+  "gallery/thumbs/Microsoft_XboxOne_Forza.webp": "f21646d0cc29",
+  "gallery/thumbs/Microsoft_XboxOne_White.webp": "51d1b13c874e",
+  "gallery/thumbs/Microsoft_XboxSeriesS_Carbon.webp": "6caf7eaf3eaf",
+  "gallery/thumbs/Microsoft_XboxSeriesS_White.webp": "5f6b64ae60b3",
+  "gallery/thumbs/Microsoft_XboxSeriesX_Black.webp": "7052fd404aa7",
+  "gallery/thumbs/Microsoft_XboxSeriesX_Digital.webp": "28f57bb2a058",
+  "gallery/thumbs/Microsoft_XboxSeriesX_Galaxy.webp": "b61987b86a73",
+  "gallery/thumbs/Microsoft_XboxSeriesX_Halo.webp": "0864c47a28ea",
+  "gallery/thumbs/Microsoft_XboxSeriesX_X25.webp": "a716f5184883",
+  "gallery/thumbs/Microsoft_Xbox_Crystal.webp": "a01ca715d7ae",
+  "gallery/thumbs/Microsoft_Xbox_Halo.webp": "926372c42ada",
+  "gallery/thumbs/Microsoft_Xbox_Kasumi.webp": "0b02bbf46681",
+  "gallery/thumbs/Microsoft_Xbox_Skeleton.webp": "8ce001faa696",
   "gallery/thumbs/NEC_Handheld_Express.webp": "a32274226967",
   "gallery/thumbs/NEC_Handheld_GT.webp": "4936b655506a",
   "gallery/thumbs/NEC_PC_Engine.webp": "ccbd88fbbd9c",

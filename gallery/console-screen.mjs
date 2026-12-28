@@ -4,6 +4,13 @@ import {fixed} from './screen-type.mjs';
 // Le dimensioni degli schermi analogici, a segmenti e dei giochi a coordinate indicative definiscono coordinate di disegno.
 // Le altre sono le matrici della singola scena prima della correzione sul CRT.
 const modes={
+  blades:[1280,720,'Xbox 360 · Dashboard a schede'],
+  nxe:[1280,720,'Xbox 360 · New Xbox Experience'],
+  metro:[1280,720,'Xbox 360 · Dashboard a riquadri'],
+  xbone:[1920,1080,'Xbox One · Home'],
+  xbtiles:[1920,1080,'Xbox One · Raccolta'],
+  xbhome:[1920,1080,'Xbox Series · Home'],
+  rogally:[1920,1080,'ROG Xbox Ally · Modalità Xbox'],
   psclassic:[1280,720,'PlayStation Classic · selezione'],
   psx:[640,480,'PSX · videoregistratore'],
   bravia:[1366,768,'BRAVIA · ingresso PlayStation 2'],
@@ -104,6 +111,136 @@ export function consoleScreen(key,internal) {
   };
   const text=(s,y,c=white,size=1,x=w/2,center=true)=>{art+=type.text(s,x,y,size,c,center)};
   switch(key) {
+    case 'blades': case 'nxe': case 'metro': case 'xbone':
+    case 'xbtiles': case 'xbhome': case 'rogally': {
+      // Interfacce illustrative. Le tessere usano solo paesaggi e simboli vettoriali.
+      const modern=key==='xbhome', handheld=key==='rogally';
+      const themes={
+        blades:['#ca6631','#fae999'], nxe:['#154b2c','#a0d867'],
+        metro:['#565760','#dedbe0'], xbone:['#0a0c12','#1c252a'],
+        xbtiles:['#1b2435','#213852'], xbhome:['#131d30','#0d4856'],
+        rogally:['#0a1219','#202530']
+      };
+      const [dark,light]=themes[key];
+      const green='#149440';
+      const disk=(x,y,r,c)=>{art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';};
+      const panel=(x,y,a,b,r,c,edge='none',sw=1)=>{
+        art+='<rect x="'+x+'" y="'+y+'" width="'+a+'" height="'+b+'" rx="'+r+'" fill="'+c+'" stroke="'+edge+'" stroke-width="'+sw+'"/>';
+      };
+      const scene=(x,y,width,height,i)=>{
+        const palette=[
+          ['#186679','#6cded1','#dae6ac','#11827e','#0f3a4b'],
+          ['#972546','#ff8361','#fbd66c','#ca3b45','#541931'],
+          ['#151c51','#5369ae','#8de7df','#4c3b93','#0f1545'],
+          ['#ce4c17','#ffb22b','#ffec96','#ec6932','#722934'],
+          ['#043b3a','#65bb69','#e2f5af','#118354','#104447']
+        ][i%5];
+        const [sky,haze,sun,ridge,ground]=palette;
+        art+='<g transform="translate('+x+' '+y+') scale('+width/300+' '+height/180+')">';
+        box(0,0,300,180,sky);
+        for(let j=1;j<=6;j++)
+          path('M0 '+(37+j*18)+'Q110 '+(85-j*8)+' 300 '+(5+j*18)+'V180H0Z',haze+['20','30','50','80','bf','ee'][j-1]);
+        disk(210-i%3*47,67,34,sun);
+        if(i%2){
+          for(let j=0;j<20;j++)box(j*15,120-(j*29)%65,16,60+(j*29)%65,ridge);
+          path('M0 117L70 106L171 142L300 93V180H0Z',ground);
+          path('M47 180L160 128L92 180ZM277 180L182 126L298 180Z',haze);
+        }else{
+          path('M0 102L86 39L192 120L250 61L300 87V180H0Z',ridge);
+          path('M0 123L35 115L88 128L190 81L210 105L245 98L300 124V180H0Z',ground);
+          path('M0 154L98 139L184 150L300 135V180H0Z',sky);
+        }
+        art+='</g>';
+      };
+      const menu=(s,y,x=54,size=1.6,c=white)=>text(s,y,c,size,x,false);
+      bg=dark;
+      art+='<defs><linearGradient id="xb-sky" x2="0" y2="1"><stop stop-color="'+dark+'"/><stop offset="1" stop-color="'+light+'"/></linearGradient>'+
+        '<linearGradient id="xb-metal"><stop stop-color="#aba9a4"/><stop offset=".52" stop-color="#f8f6f1"/><stop offset="1" stop-color="#a8a7a5"/></linearGradient></defs>'+
+        '<g transform="scale('+w/960+' '+h/540+')">';
+      box(0,0,960,540,'url(#xb-sky)');
+      if(key==='blades'){
+        const ink='#563724';
+        for(const [x,name] of [[85,'MARKETPLACE'],[758,'GAMES'],[820,'MEDIA'],[882,'SYSTEM']]){
+          art+='<g transform="translate('+x+' 0)">';
+          path('M-16 0H43Q14 270 43 540H-16Q-54 270 -16 0Z','url(#xb-metal)','#8c7c75',2);
+          art+='<g transform="translate(6 260) rotate(90)">';
+          text(name,0,ink,2.4,0);
+          art+='</g></g>';
+        }
+        menu('XBOX LIVE',47,151,3.8,white);
+        panel(149,116,319,111,12,'#f5cb91',ink);
+        disk(209,171,36,green);
+        menu('Player 1',140,259,2,ink);
+        menu('Gamerscore  0',180,259,1.7,ink);
+        menu('XBOX',138,505,4,'#506c23');
+        menu('LIVE',178,571,3.6,'#a13e12');
+        for(const [i,name] of ['Messages','Friends','Xbox Live Marketplace','Open Tray'].entries()){
+          panel(149,244+i*51,538,44,21,i?'#f4cb83':'#654939','#ae7033',1.8);
+          menu(name,257+i*51,181,2.1,i?ink:white);
+        }
+      } else if(key==='nxe'){
+        box(0,340,960,200,'#e1e2de');
+        menu('Xbox LIVE',55,58);menu('My Xbox',86,58,2.8);
+        menu('Player 1',51,781);
+        for(let i=3;i>=0;i--){
+          const x=52+i*231,y=143+i*12;
+          panel(x,y,248,255-i*22,2,green,white,2);
+          scene(x+2,y+2,244,198-i*22,i+1);
+          menu(['Game Library','Kinect','Music Library','Videos'][i],y+217-i*22,x+15);
+        }
+      } else if(key==='metro'||key==='xbone'||key==='xbtiles'){
+        const m=key==='metro',one=key==='xbone';
+        menu(m?'bing   home   social   games   tv    music   apps':one?'Pins    Home    Store':'Home   Community   Mixer   Store',57,57,2);
+        menu('Player 1',22,793);
+        const tile=(x,y,width,height,name,c=green)=>{
+          panel(x,y,width,height,1,c);
+          menu(name,y+height-29,x+12,1.55);
+        };
+        tile(56,118,153,95,'Friends','#146eb7');
+        tile(56,218,153,95,'My pins');
+        tile(56,318,153,95,'Recent');
+        scene(216,118,392,195,one?1:0);
+        panel(214,116,396,199,1,'none',white,3);
+        tile(216,318,128,95,'Music','#ba2230');
+        tile(348,318,128,95,'Browser','#107daa');
+        tile(480,318,128,95,'Video','#7d4193');
+        tile(615,118,121,195,'My games');
+        tile(615,318,121,95,'Store','#206338');
+        for(let i=0;i<3;i++)scene(743,118+i*100,163,95,i+2);
+      } else {
+        if(modern){
+          for(let i=0;i<57;i++)
+            path('M0 '+(411-i*3)+'Q446 '+(426-i*9)+' 960 '+(58+i*4),'none',i%3?'#3cb77342':'#6af8965e',4);
+        }
+        disk(57,42,18,green);
+        menu('Player 1',36,87,1.45);
+        menu('19:30',36,844,1.65);
+        for(let i=0;i<5;i++){
+          disk(377+i*51,42,18,i===2?white:'#00000070');
+          if(i===2)path('M470 41L479 33L488 41V49H470Z',dark);
+          else panel(370+i*51,36,14,12,2,'none',white,2);
+        }
+        const top=handheld?166:273;
+        menu(handheld?'Jump back in':'Home',top-44,42,handheld?3:2);
+        for(let i=0;i<8;i++){
+          const x=42+i*110;
+          if(!i)panel(x-4,top-4,111,111,7,'none','#64ef69',3);
+          scene(x,top,103,103,i);
+        }
+        if(handheld)menu('My library',321,42,2.25);
+        for(let i=0;i<4;i++){
+          const x=42+i*220,y=handheld?363:394;
+          if(i===0||i===2)scene(x,y,213,101,i+3);
+          else {panel(x,y,213,101,4,i===1?'#115c37':'#20232c');menu(i===1?'Game Pass':'Store',y+62,x+17,1.85);}
+        }
+      }
+      if(['metro','blades','nxe'].includes(key)){
+        disk(124,487,14,'#5c981b');text('A',480,white,1.7,124);
+        menu('Select',480,150,1.6,'#3f4138');
+      }
+      art+='</g>';
+      break;
+    }
     case 'pocketps': {
       bg='#b6bea1';
       const ink='#28332c';

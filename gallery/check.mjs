@@ -130,6 +130,23 @@ for (const {source,view,svg} of poweredAssets()) {
   check(read(view.path).toString() === svg,'Vista accesa da aggiornare · '+source);
 }
 check(JSON.stringify(powerViews) === JSON.stringify(powered),'Viste accese da aggiornare');
+// Le varianti Xbox mantengono il link al modello originale e i suoi dettagli.
+const xbox = consoles.find(card=>card.id==='Microsoft_Xbox_varianti');
+check(xbox?.cover?.id==='Microsoft_Xbox','Indirizzo storico · Xbox');
+for (const game of computers.filter(g=>g.id.startsWith('Microsoft_Xbox'))) {
+  const {id,views}=game;
+  for (const v of views.slice(1))
+    check(v.path==='SVG/More/'+id+'_'+v.key+'.svg','Dettaglio Xbox · '+v.path);
+  const [scene,tv]=gameSystems[id];
+  check(tv===(scene==='xbox'?'KX14':scene==='rogally'?null:'Wide'),'Display Xbox · '+id);
+  if (scene!=='rogally') {
+    check(read('SVG/'+id+'.svg').toString().includes('data-projection="pinhole"'),'Prospettiva · '+id);
+    check(views.some(v=>v.key==='frontale') && views.some(v=>v.key==='gamepad'),'Frontale e gamepad · '+id);
+    check(Boolean(powered['SVG/More/'+id+'_frontale.svg']),'Accensione frontale · '+id);
+    if (/Xbox(One|Series)/.test(id))
+      check(views.some(v=>v.key==='cdrom')===!/(Digital|SeriesS)/.test(id),'Lettore Xbox · '+id);
+  }
+}
 // Conserva i link ai primi due disegni anche nelle schede con varianti.
 for (const id of ['Sony_PlayStation','Sony_PlayStation2']) {
   const family=consoles.find(card=>card.id===id+'_varianti');
