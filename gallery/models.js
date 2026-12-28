@@ -1,5 +1,50 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Nintendo_Satellaview", "Nintendo", "Nintendo Super Famicom con Satellaview", "#d9dcde", "", "", "Console Super Famicom BS-X satellitare"],
+  ["Nintendo_PokemonMini", "Nintendo", "Nintendo Pokémon mini", "#a4d2dc", "", "", "Console Pokemon mini MIN-001"],
+  ["Nintendo_GWBoxing", "Nintendo", "Nintendo Game & Watch Boxing", "#d19795", "", "", "Console Micro Vs System BX-301"],
+  ["Nintendo_GWBros", "Nintendo", "Nintendo Game & Watch Mario Bros.", "#bc939d", "", "", "Console Multi Screen MW-56"],
+  ["Nintendo_GWZelda", "Nintendo", "Nintendo Game & Watch The Legend of Zelda", "#8cc8b0", "", "", "Console Game and Watch The Legend of Zelda"],
+  ["Nintendo_GWMario", "Nintendo", "Nintendo Game & Watch Super Mario Bros.", "#e4919a", "", "", "Console Game and Watch Super Mario Bros."],
+  ["Nintendo_GWOctopus", "Nintendo", "Nintendo Game & Watch Octopus", "#e4919a", "", "", "Console Game and Watch Octopus"],
+  ["Nintendo_GWBall", "Nintendo", "Nintendo Game & Watch Ball", "#b49094", "", "", "Console Game and Watch Ball"],
+  ["Nintendo_ComputerTV", "Nintendo", "Nintendo Computer TV-Game", "#f1ecdc", "", "", "Console Color TV Game CTG Computer Othello"],
+  ["Nintendo_Block", "Nintendo", "Nintendo Color TV-Game Block Kuzushi", "#f6ca89", "", "", "Console Color TV Game CTG BK6"],
+  ["Nintendo_CTG15", "Nintendo", "Nintendo Color TV-Game 15", "#e39c8f", "", "", "Console Color TV Game CTG 15"],
+  ["Nintendo_CTG6", "Nintendo", "Nintendo Color TV-Game 6", "#f1f0ee", "", "", "Console CTG-6S CTG-6V"],
+  ["Nintendo_iQue", "Nintendo", "Nintendo iQue Player", "#d9dcde", "", "", "Console China Shen You N64"],
+  ["Nintendo_SFCMini", "Nintendo", "Nintendo Classic Mini Super Famicom", "#d9dcde", "", "", "Console SNES Super Nintendo Mini Classic"],
+  ["Nintendo_SNESMiniUS", "Nintendo", "Nintendo Super NES Classic Edition", "#a19fc8", "", "", "Console SNES Super Nintendo Mini Classic"],
+  ["Nintendo_SNESMini", "Nintendo", "Nintendo Classic Mini Super Nintendo", "#d9dcde", "", "", "Console SNES Super Nintendo Mini Classic"],
+  ["Nintendo_SNES101", "Nintendo", "Nintendo New-Style Super NES", "#a19fc8", "", "", "Console SNES Super Nintendo Jr SNS-101 SHVC-101"],
+  ["Nintendo_SFCJr", "Nintendo", "Nintendo Super Famicom Jr.", "#d9dcde", "", "", "Console SNES Super Nintendo Jr SNS-101 SHVC-101"],
+  ["Nintendo_SNESUS", "Nintendo", "Nintendo Super NES USA", "#a19fc8", "", "", "Console SNES Super Nintendo "],
+  ["Nintendo_SFC", "Nintendo", "Nintendo Super Famicom", "#d9dcde", "", "", "Console SNES Super Nintendo "],
+  ["Nintendo_NES101", "Nintendo", "Nintendo NES Top Loader", "#d9dcde", "", "", "Console NES 2 NES-101 dogbone"],
+  ["Nintendo_AVFamicom", "Nintendo", "Nintendo AV Famicom", "#d9dcde", "", "", "Console New Famicom AV HVC-101"],
+  ["Nintendo_NESMini", "Nintendo", "Nintendo Classic Mini NES", "#d9dcde", "", "", "Console NES Classic Edition Nintendo Entertainment System"],
+  ["Nintendo_FamicomMini", "Nintendo", "Nintendo Classic Mini Family Computer", "#e4919a", "", "", "Console Famicom Mini Classic"],
+  ["Nintendo_DiskSystem", "Nintendo", "Nintendo Famicom Disk System", "#e4919a", "", "", "Console FDS HVC-022 Family Computer"],
+  ["Nintendo_WiiU", "Nintendo", "Nintendo Wii U", "#f4f4f3", "", "", "Console WiiU GamePad Basic Deluxe Premium"],
+  ["Nintendo_Wii", "Nintendo", "Nintendo Wii", "#f4f4f3", "", "", "Console Wii Remote Plus Nunchuk RVL-101 Family Edition Wii mini"],
+  ["Nintendo_Micro", "Nintendo", "Nintendo Game Boy micro", "#d9dcde", "", "", "Console Gameboy Advance Micro OXY-001"],
+  ["Nintendo_GBASP", "Nintendo", "Nintendo Game Boy Advance SP", "#98a2ce", "", "", "Console Gameboy GBA SP AGS-001 AGS-101"],
+  ["Nintendo_GameBoyLight", "Nintendo", "Nintendo Game Boy Light", "#e1d4bd", "", "", "Console Gameboy MGB-101"],
+  ["Nintendo_GameBoyPocket", "Nintendo", "Nintendo Game Boy Pocket", "#d9dcde", "", "", "Console Gameboy MGB-001"],
+  ["Nintendo_New2DSXL", "Nintendo", "New Nintendo 2DS XL", "#98999b", "", "", "Console New Nintendo 2DS XL LL XL JAN-001"],
+  ["Nintendo_New3DSXL", "Nintendo", "New Nintendo 3DS XL", "#939cab", "", "", "Console New Nintendo 3DS XL LL XL RED-001"],
+  ["Nintendo_New3DS", "Nintendo", "New Nintendo 3DS", "#f4f4f3", "", "", "Console New Nintendo 3DS KTR-001"],
+  ["Nintendo_2DS", "Nintendo", "Nintendo 2DS", "#98999b", "", "", "Console Nintendo 2DS FTR-001"],
+  ["Nintendo_3DSXL", "Nintendo", "Nintendo 3DS XL", "#98999b", "", "", "Console Nintendo 3DS XL LL XL SPR-001"],
+  ["Nintendo_3DS", "Nintendo", "Nintendo 3DS", "#89bac8", "", "", "Console Nintendo 3DS CTR-001"],
+  ["Nintendo_DSiXL", "Nintendo", "Nintendo DSi XL", "#ba9498", "", "", "Console Nintendo DSi XL LL XL UTL-001"],
+  ["Nintendo_DSi", "Nintendo", "Nintendo DSi", "#98999b", "", "", "Console Nintendo DSi TWL-001"],
+  ["Nintendo_DSLite", "Nintendo", "Nintendo DS Lite", "#f4f4f3", "", "", "Console Nintendo DS Lite USG-001"],
+  ["Nintendo_DS", "Nintendo", "Nintendo DS", "#dbdddf", "", "", "Console Nintendo DS NTR-001"],
+  ["Nintendo_Switch2", "Nintendo", "Nintendo Switch 2", "#98999b", "", "", "Console BEE Joy-Con 2 Switch Blu e rosso"],
+  ["Nintendo_SwitchOLED", "Nintendo", "Nintendo Switch OLED", "#f4f4f3", "", "", "Console HEG Joy-Con Switch Bianco"],
+  ["Nintendo_SwitchLite", "Nintendo", "Nintendo Switch Lite", "#90dcdc", "", "", "Console HDH Switch Turchese"],
+  ["Nintendo_Switch", "Nintendo", "Nintendo Switch", "#82ddeb", "", "", "Console HAC Joy-Con Switch Blu e rosso neon"],
   ["Microsoft_XboxAlly", "Microsoft", "ASUS ROG Xbox Ally", "#cfd2d6", "", "", "Console ASUS ROG Xbox Ally X Ally X20 portatile PC Windows Edition 20"],
   ["Microsoft_XboxSeriesX", "Microsoft", "Microsoft Xbox Series X", "#94ba93", "", "", "Console Xbox Series X UHD All Digital 2 TB Elite Series 2 25th Anniversary OG Green"],
   ["Microsoft_XboxSeriesS", "Microsoft", "Microsoft Xbox Series S", "#c7d2d8", "", "", "Console Xbox Series S All Digital 512 GB 1 TB"],
@@ -447,6 +492,234 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Nintendo_Switch: {
+    cover: "Neon", comparison: "dock",
+    variants: [
+      ["Neon", "Blu e rosso neon", "#82ddeb", "HAC-001 con Joy-Con neon e base antracite."],
+      ["Grey", "Grigio", "#a2a4a7", "Versione di lancio con entrambi i Joy-Con grigi."],
+      ["Island", "Animal Crossing", "#c6f4e4", "Joy-Con pastello e base illustrata con isola e palma."],
+    ]
+  },
+  Nintendo_SwitchLite: {
+    cover: "Turquoise", comparison: "comandi",
+    variants: [
+      ["Turquoise", "Turchese", "#90dcdc", "HDH-001 con croce direzionale e comandi integrati, senza uscita TV."],
+      ["Grey", "Grigio", "#b1b2b5", "HDH-001 con croce direzionale e comandi integrati, senza uscita TV."],
+      ["Yellow", "Giallo", "#f7e398", "HDH-001 con croce direzionale e comandi integrati, senza uscita TV."],
+      ["Coral", "Corallo", "#f9b9bf", "HDH-001 con croce direzionale e comandi integrati, senza uscita TV."],
+      ["Blue", "Blu", "#9facd5", "HDH-001 con croce direzionale e comandi integrati, senza uscita TV."],
+      ["Hyrule", "Hyrule Edition", "#decdae", "HDH-001 con croce direzionale e comandi integrati, senza uscita TV."],
+    ]
+  },
+  Nintendo_SwitchOLED: {
+    cover: "White", comparison: "dock",
+    variants: [
+      ["White", "Bianco", "#f4f4f3", "HEG-001 con cornice più sottile, pannello OLED da 7 pollici e base dagli angoli arrotondati."],
+      ["Neon", "Neon", "#81dbed", "HEG-001 con cornice più sottile, pannello OLED da 7 pollici e base dagli angoli arrotondati."],
+      ["Kingdom", "Tears of the Kingdom", "#e7d6b2", "HEG-001 con cornice più sottile, pannello OLED da 7 pollici e base dagli angoli arrotondati."],
+      ["Mario", "Rosso Mario", "#f09194", "HEG-001 con cornice più sottile, pannello OLED da 7 pollici e base dagli angoli arrotondati."],
+    ]
+  },
+  Nintendo_Switch2: {
+    cover: "Launch", comparison: "dock",
+    variants: [
+      ["Launch", "Blu e rosso", "#98999b", "Joy-Con 2 con innesto magnetico, tasto C e schermo da 7,9 pollici."],
+      ["Pastel", "Viola chiaro e verde chiaro", "#98999b", "Joy-Con 2 con innesto magnetico, tasto C e schermo da 7,9 pollici. Coppia di controller venduta separatamente."],
+      ["Deep", "Blu e giallo chiaro", "#98999b", "Joy-Con 2 con innesto magnetico, tasto C e schermo da 7,9 pollici. Coppia di controller venduta separatamente."],
+      ["Zelda", "Zelda · 40º anniversario", "#90aca4", "Joy-Con 2 con innesto magnetico, tasto C e schermo da 7,9 pollici."],
+    ]
+  },
+  Nintendo_DS: {
+    cover: "Silver", comparison: "comandi",
+    variants: [
+      ["Silver", "Argento", "#dbdddf", "Prima scocca con pulsante di accensione sopra la croce. Argento."],
+      ["Blue", "Electric Blue", "#98accc", "Prima scocca con pulsante di accensione sopra la croce. Electric Blue."],
+    ]
+  },
+  Nintendo_DSLite: {
+    cover: "White", comparison: "comandi",
+    variants: [
+      ["White", "Bianco", "#f4f4f3", "Scocca sottile e spie sulla cerniera destra. Bianco."],
+      ["Black", "Nero", "#98999b", "Scocca sottile e spie sulla cerniera destra. Nero."],
+      ["Pink", "Rosa", "#f4d9e0", "Scocca sottile e spie sulla cerniera destra. Rosa."],
+    ]
+  },
+  Nintendo_DSi: {
+    cover: "Black", comparison: "comandi",
+    variants: [
+      ["Black", "Nero", "#98999b", "Fotocamera nella cerniera e tre indicatori a sinistra. Nero."],
+      ["White", "Bianco", "#f4f4f3", "Fotocamera nella cerniera e tre indicatori a sinistra. Bianco."],
+      ["Blue", "Blu metallico", "#909fbc", "Fotocamera nella cerniera e tre indicatori a sinistra. Blu metallico."],
+    ]
+  },
+  Nintendo_DSiXL: {
+    cover: "Wine", comparison: "comandi",
+    variants: [
+      ["Wine", "Bordeaux", "#ba9498", "Fotocamera nella cerniera e tre indicatori a sinistra. Bordeaux."],
+      ["Brown", "Marrone scuro", "#9f9898", "Fotocamera nella cerniera e tre indicatori a sinistra. Marrone scuro."],
+    ]
+  },
+  Nintendo_3DS: {
+    cover: "Aqua", comparison: "comandi",
+    variants: [
+      ["Aqua", "Aqua Blue", "#89bac8", "Schermo panoramico e regolazione 3D laterale. Aqua Blue."],
+      ["Black", "Cosmos Black", "#98999b", "Schermo panoramico e regolazione 3D laterale. Cosmos Black."],
+    ]
+  },
+  Nintendo_3DSXL: {
+    cover: "Red", comparison: "comandi",
+    variants: [
+      ["Red", "Rosso e nero", "#98999b", "Schermo panoramico e regolazione 3D laterale. Rosso e nero."],
+      ["Blue", "Blu e nero", "#98999b", "Schermo panoramico e regolazione 3D laterale. Blu e nero."],
+    ]
+  },
+  Nintendo_2DS: {
+    cover: "Blue", comparison: "comandi",
+    variants: [
+      ["Blue", "Nero e blu", "#98999b", "Corpo monoblocco e due finestre. Nero e blu."],
+      ["Red", "Bianco e rosso", "#f4f4f3", "Corpo monoblocco e due finestre. Bianco e rosso."],
+    ]
+  },
+  Nintendo_New3DS: {
+    cover: "White", comparison: "comandi",
+    variants: [
+      ["White", "Bianco", "#f4f4f3", "C Stick a destra, Circle Pad a sinistra. Bianco."],
+      ["Black", "Nero", "#98999b", "C Stick a destra, Circle Pad a sinistra. Nero."],
+    ]
+  },
+  Nintendo_New3DSXL: {
+    cover: "Blue", comparison: "comandi",
+    variants: [
+      ["Blue", "Blu metallizzato", "#939cab", "C Stick a destra, Circle Pad a sinistra. Blu metallizzato."],
+      ["Black", "Nero metallizzato", "#929398", "C Stick a destra, Circle Pad a sinistra. Nero metallizzato."],
+    ]
+  },
+  Nintendo_New2DSXL: {
+    cover: "Black", comparison: "comandi",
+    variants: [
+      ["Black", "Nero e turchese", "#98999b", "C Stick a destra, Circle Pad a sinistra. Nero e turchese."],
+      ["White", "Bianco e arancione", "#f4f4f3", "C Stick a destra, Circle Pad a sinistra. Bianco e arancione."],
+    ]
+  },
+  Nintendo_Game_Boy: {
+    pageId: 'Nintendo_Game_Boy_varianti',
+    cover: "", comparison: "comandi",
+    variants: [
+      ["", "Grigio classico", "#ced1ce", "DMG-01 grigio con pulsanti bordeaux."],
+      ["Red", "Play It Loud! · Rosso", "#e39397", "DMG-01 Play It Loud! con cornice scura e tasti neri. Rosso."],
+      ["Yellow", "Play It Loud! · Giallo", "#f5dd8b", "DMG-01 Play It Loud! con cornice scura e tasti neri. Giallo."],
+      ["Black", "Play It Loud! · Nero", "#9f9fa1", "DMG-01 Play It Loud! con cornice scura e tasti neri. Nero."],
+      ["Green", "Play It Loud! · Verde", "#92c1a7", "DMG-01 Play It Loud! con cornice scura e tasti neri. Verde."],
+      ["Blue", "Play It Loud! · Blu", "#90aad1", "DMG-01 Play It Loud! con cornice scura e tasti neri. Blu."],
+      ["Clear", "Play It Loud! · Trasparente", "#d8dddf", "DMG-01 Play It Loud! con cornice scura e tasti neri. Trasparente."],
+    ]
+  },
+  Nintendo_GameBoyPocket: {
+    cover: "Silver", comparison: "comandi",
+    variants: [
+      ["Silver", "Argento · prima serie", "#d9dcde", "MGB-001 con cornice argento e senza spia di alimentazione."],
+      ["Red", "Rosso", "#e4919a", "MGB-001 con cornice nera e spia di alimentazione."],
+      ["Black", "Nero", "#98999b", "MGB-001 con cornice nera e spia di alimentazione."],
+    ]
+  },
+  Nintendo_GameBoyLight: {
+    cover: "Gold", comparison: "comandi",
+    variants: [
+      ["Gold", "Oro", "#e1d4bd", "MGB-101 giapponese con illuminazione elettroluminescente azzurra."],
+      ["SilverLight", "Argento", "#d9dcde", "MGB-101 giapponese con illuminazione elettroluminescente azzurra."],
+    ]
+  },
+  Nintendo_GBA: {
+    pageId: 'Nintendo_GBA_varianti',
+    cover: "", comparison: "comandi",
+    variants: [
+      ["", "Indigo", "#bab5d2", "AGB-001 indaco con due tasti dorsali."],
+      ["Glacier", "Glacier", "#d6dff3", "AGB-001 con tasti dorsali e altoparlante a destra. Glacier."],
+      ["White", "Bianco", "#f4f4f3", "AGB-001 con tasti dorsali e altoparlante a destra. Bianco."],
+      ["Black", "Nero", "#98999b", "AGB-001 con tasti dorsali e altoparlante a destra. Nero."],
+    ]
+  },
+  Nintendo_GBASP: {
+    cover: "Cobalt", comparison: "comandi",
+    variants: [
+      ["Cobalt", "Cobalt · AGS-001", "#98a2ce", "Schermo con illuminazione frontale, cerniera in tre sezioni e pulsante luce sopra l’altoparlante."],
+      ["Silver", "Platinum · AGS-001", "#d9dcde", "Schermo con illuminazione frontale, cerniera in tre sezioni e pulsante luce sopra l’altoparlante."],
+      ["Classic", "Classic NES · AGS-001", "#dadad8", "Schermo con illuminazione frontale, cerniera in tre sezioni e pulsante luce sopra l’altoparlante."],
+      ["Pearl", "Pearl Blue · AGS-101", "#c8dae2", "Schermo retroilluminato, cerniera in tre sezioni e pulsante luce sopra l’altoparlante."],
+      ["Graphite", "Graphite · AGS-101", "#a1a1a3", "Schermo retroilluminato, cerniera in tre sezioni e pulsante luce sopra l’altoparlante."],
+    ]
+  },
+  Nintendo_Micro: {
+    cover: "Silver", comparison: "comandi",
+    variants: [
+      ["Silver", "Argento", "#d9dcde", "OXY-001 con frontalino intercambiabile, tre fori audio e tasti sul bordo inferiore. Argento."],
+      ["Black", "Nero", "#98999b", "OXY-001 con frontalino intercambiabile, tre fori audio e tasti sul bordo inferiore. Nero."],
+      ["Pink", "Rosa", "#eaa3c1", "OXY-001 con frontalino intercambiabile, tre fori audio e tasti sul bordo inferiore. Rosa."],
+      ["FC", "Famicom", "#d09aa0", "OXY-001 con frontalino intercambiabile, tre fori audio e tasti sul bordo inferiore. Famicom."],
+    ]
+  },
+  Nintendo_Wii: {
+    cover: "White", comparison: "telecomando",
+    variants: [
+      ["White", "RVL-001 · bianca", "#f4f4f3", "RVL-001 verticale sul supporto, con telecomando Wii e Nunchuk."],
+      ["Black", "RVL-001 · nera", "#8f8f91", "RVL-001 verticale sul supporto, con telecomando Wii e Nunchuk."],
+      ["Red", "25º anniversario", "#df9093", "RVL-001 verticale sul supporto, con telecomando Wii e Nunchuk."],
+      ["Family", "Family Edition · bianca", "#f4f4f3", "RVL-101 orizzontale, marchio Wii ruotato e sportello SD."],
+      ["Blue", "Family Edition · azzurra", "#84d5e7", "RVL-101 orizzontale, marchio Wii ruotato e sportello SD."],
+      ["Mini", "Wii mini", "#e4919a", "RVL-201 rossa e nera con caricamento dall’alto."],
+    ]
+  },
+  Nintendo_WiiU: {
+    cover: "Basic", comparison: "wiipad",
+    variants: [
+      ["Basic", "Basic · 8 GB", "#f4f4f3", "WUP-001 con Wii U GamePad, doppia levetta, lettore NFC e schermo tattile da 6,2 pollici."],
+      ["Premium", "Premium · 32 GB", "#8f8f92", "WUP-001 con Wii U GamePad, doppia levetta, lettore NFC e schermo tattile da 6,2 pollici."],
+    ]
+  },
+  Nintendo_64: {
+    pageId: 'Nintendo_64_varianti',
+    cover: "", comparison: "console",
+    variants: [
+      ["", "Charcoal Grey", "#9c9fa2", "Console NUS-001 e controller grigio a tre impugnature."],
+      ["Ice", "Ice Blue", "#9fd7e6", "Serie Funtastic, scocca e controller coordinati in finitura traslucida Ice Blue."],
+      ["Grape", "Grape Purple", "#b0a8c8", "Serie Funtastic, scocca e controller coordinati in finitura traslucida Grape Purple."],
+      ["Jungle", "Jungle Green", "#92c8b9", "Serie Funtastic, scocca e controller coordinati in finitura traslucida Jungle Green."],
+      ["Smoke", "Smoke Black", "#a9a9ac", "Serie Funtastic, scocca e controller coordinati in finitura traslucida Smoke Black."],
+      ["Fire", "Fire Orange", "#f3b08e", "Serie Funtastic, scocca e controller coordinati in finitura traslucida Fire Orange."],
+      ["Watermelon", "Watermelon Red", "#e3a3ad", "Serie Funtastic, scocca e controller coordinati in finitura traslucida Watermelon Red."],
+      ["DD", "Con 64DD", "#9fa0a7", "Unità a dischi magnetici sotto il Nintendo 64 con pulsante di espulsione a destra."],
+      ["PikaBlue", "Pikachu · blu", "#91b9e2", "NUS-101 giapponese con scocca asimmetrica, pulsante a sfera e guance luminose."],
+      ["PikaOrange", "Pikachu · arancio", "#f7c395", "NUS-101 giapponese con scocca asimmetrica, pulsante a sfera e guance luminose."],
+    ]
+  },
+  Nintendo_GameCube: {
+    pageId: 'Nintendo_GameCube_varianti',
+    cover: "", comparison: "frontale",
+    variants: [
+      ["", "Indigo", "#b5b4db", "Modello indaco con maniglia posteriore e quattro prese frontali."],
+      ["Jet", "Jet Black", "#969698", "Console e controller nella finitura Jet Black."],
+      ["Spice", "Spice Orange", "#f4b58a", "Console e controller nella finitura Spice Orange."],
+      ["Platinum", "Platinum", "#d6d7d9", "Console e controller nella finitura Platinum."],
+      ["Pearl", "Pearl White", "#f4f3ef", "Console e controller nella finitura Pearl White."],
+      ["Player", "Indigo con Game Boy Player", "#a6a4ce", "Unità per le cartucce Game Boy sotto il cubo indaco."],
+      ["Q", "Panasonic Q", "#dadcde", "Panasonic SL-GC10 con vassoio DVD frontale, display e quattro prese illuminate."],
+    ]
+  },
+  Nintendo_CTG6: {
+    cover: "S", comparison: "pannello",
+    variants: [
+      ["S", "CTG-6S · avorio", "#f1f0ee", "Prima scocca chiara con manopole piccole e targhetta arretrata."],
+      ["V", "CTG-6V · arancio", "#f6ca8b", "Modello arancio con due manopole solidali alla scocca."],
+    ]
+  },
+  Nintendo_PokemonMini: {
+    cover: "Blue", comparison: "comandi",
+    variants: [
+      ["Blue", "Wooper Blue", "#a4d2dc", "Mini portatile a cartucce con LCD monocromatico e scocca Wooper Blue."],
+      ["Purple", "Smoochum Purple", "#c6b3d2", "Mini portatile a cartucce con LCD monocromatico e scocca Smoochum Purple."],
+      ["Green", "Chikorita Green", "#c1d7a2", "Mini portatile a cartucce con LCD monocromatico e scocca Chikorita Green."],
+    ]
+  },
   Microsoft_Xbox: {
     pageId: 'Microsoft_Xbox_varianti',
     cover: "", comparison: "frontale",
@@ -1041,6 +1314,100 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Nintendo_Switch: '2017-03',
+  Nintendo_Switch_Island: '2020-03',
+  Nintendo_SwitchLite: '2019-09',
+  Nintendo_SwitchLite_Coral: '2020-03',
+  Nintendo_SwitchLite_Blue: '2021-05',
+  Nintendo_SwitchLite_Hyrule: '2024-09',
+  Nintendo_SwitchOLED: '2021-10',
+  Nintendo_SwitchOLED_Kingdom: '2023-04',
+  Nintendo_SwitchOLED_Mario: '2023-10',
+  Nintendo_Switch2: '2025-06',
+  Nintendo_Switch2_Pastel: '2026-02',
+  Nintendo_Switch2_Deep: '2026-07',
+  Nintendo_Switch2_Zelda: '2026-10',
+  Nintendo_DS: '2004-11',
+  Nintendo_DS_Blue: '2005-06',
+  Nintendo_DSLite: '2006-03',
+  Nintendo_DSLite_Black: '2006-06',
+  Nintendo_DSLite_Pink: '2006-07',
+  Nintendo_DSi: '2008-11',
+  Nintendo_DSi_Blue: '2009-03',
+  Nintendo_DSiXL: '2010-03',
+  Nintendo_3DS: '2011-02',
+  Nintendo_3DSXL: '2012-07',
+  Nintendo_2DS: '2013-10',
+  Nintendo_New3DS: '2014-10',
+  Nintendo_New3DSXL: '2015-02',
+  Nintendo_New2DSXL: '2017-07',
+  Nintendo_Game_Boy_Red: '1995-03',
+  Nintendo_Game_Boy_Yellow: '1995-03',
+  Nintendo_Game_Boy_Black: '1995-03',
+  Nintendo_Game_Boy_Green: '1995-03',
+  Nintendo_Game_Boy_Blue: '1995-03',
+  Nintendo_Game_Boy_Clear: '1995-03',
+  Nintendo_GameBoyPocket: '1996-07',
+  Nintendo_GameBoyPocket_Red: '1996-09',
+  Nintendo_GameBoyPocket_Black: '1996-09',
+  Nintendo_GameBoyLight: '1998-04',
+  Nintendo_GBA_Glacier: '2001-06',
+  Nintendo_GBA_White: '2001-06',
+  Nintendo_GBA_Black: '2001-10',
+  Nintendo_GBASP: '2003-03',
+  Nintendo_GBASP_Silver: '2003-02',
+  Nintendo_GBASP_Classic: '2004-06',
+  Nintendo_GBASP_Pearl: '2005-09',
+  Nintendo_GBASP_Graphite: '2005-09',
+  Nintendo_Micro: '2005-09',
+  Nintendo_Wii: '2006-11',
+  Nintendo_Wii_Black: '2009-08',
+  Nintendo_Wii_Red: '2010-10',
+  Nintendo_Wii_Family: '2011-11',
+  Nintendo_Wii_Blue: '2011-11',
+  Nintendo_Wii_Mini: '2012-12',
+  Nintendo_WiiU: '2012-11',
+  Nintendo_DiskSystem: '1986-02',
+  Nintendo_FamicomMini: '2016-11',
+  Nintendo_NESMini: '2016-11',
+  Nintendo_AVFamicom: '1993-12',
+  Nintendo_NES101: '1993-10',
+  Nintendo_SFC: '1990-11',
+  Nintendo_SNESUS: '1991-08',
+  Nintendo_SFCJr: '1998-03',
+  Nintendo_SNES101: '1997-10',
+  Nintendo_SNESMini: '2017-09',
+  Nintendo_SNESMiniUS: '2017-09',
+  Nintendo_SFCMini: '2017-10',
+  Nintendo_64_Ice: '2000-02',
+  Nintendo_64_Grape: '2000-02',
+  Nintendo_64_Jungle: '1999-11',
+  Nintendo_64_Smoke: '2000-02',
+  Nintendo_64_Fire: '2000-02',
+  Nintendo_64_Watermelon: '2000-02',
+  Nintendo_64_DD: '1999-12',
+  Nintendo_64_PikaBlue: '2000-07',
+  Nintendo_64_PikaOrange: '2000-07',
+  Nintendo_iQue: '2003-11',
+  Nintendo_GameCube_Jet: '2001-11',
+  Nintendo_GameCube_Spice: '2001-11',
+  Nintendo_GameCube_Platinum: '2002-11',
+  Nintendo_GameCube_Pearl: '2005-11',
+  Nintendo_GameCube_Player: '2003-03',
+  Nintendo_GameCube_Q: '2001-12',
+  Nintendo_CTG6: '1977-06',
+  Nintendo_CTG6_V: '1977',
+  Nintendo_CTG15: '1977-06',
+  Nintendo_Block: '1979-04',
+  Nintendo_ComputerTV: '1980-12',
+  Nintendo_GWBall: '1980-04',
+  Nintendo_GWOctopus: '1981-07',
+  Nintendo_GWMario: '2020-11',
+  Nintendo_GWZelda: '2021-11',
+  Nintendo_GWBros: '1983-03',
+  Nintendo_GWBoxing: '1984-07',
+  Nintendo_PokemonMini: '2001-11',
+  Nintendo_Satellaview: '1995-04',
   Microsoft_Xbox_Skeleton: '2002-02',
   Microsoft_Xbox_Crystal: '2004-03',
   Microsoft_Xbox_Halo: '2004-04',
@@ -1679,6 +2046,51 @@ function compareModels(a,b,mode) {
 // Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
 // CD32 e Aquarius mantengono anche la scheda in Computer.
 const consoleFamilies = new Set([
+  'Nintendo_Switch',
+  'Nintendo_SwitchLite',
+  'Nintendo_SwitchOLED',
+  'Nintendo_Switch2',
+  'Nintendo_DS',
+  'Nintendo_DSLite',
+  'Nintendo_DSi',
+  'Nintendo_DSiXL',
+  'Nintendo_3DS',
+  'Nintendo_3DSXL',
+  'Nintendo_2DS',
+  'Nintendo_New3DS',
+  'Nintendo_New3DSXL',
+  'Nintendo_New2DSXL',
+  'Nintendo_GameBoyPocket',
+  'Nintendo_GameBoyLight',
+  'Nintendo_GBASP',
+  'Nintendo_Micro',
+  'Nintendo_Wii',
+  'Nintendo_WiiU',
+  'Nintendo_DiskSystem',
+  'Nintendo_FamicomMini',
+  'Nintendo_NESMini',
+  'Nintendo_AVFamicom',
+  'Nintendo_NES101',
+  'Nintendo_SFC',
+  'Nintendo_SNESUS',
+  'Nintendo_SFCJr',
+  'Nintendo_SNES101',
+  'Nintendo_SNESMini',
+  'Nintendo_SNESMiniUS',
+  'Nintendo_SFCMini',
+  'Nintendo_iQue',
+  'Nintendo_CTG6',
+  'Nintendo_CTG15',
+  'Nintendo_Block',
+  'Nintendo_ComputerTV',
+  'Nintendo_GWBall',
+  'Nintendo_GWOctopus',
+  'Nintendo_GWMario',
+  'Nintendo_GWZelda',
+  'Nintendo_GWBros',
+  'Nintendo_GWBoxing',
+  'Nintendo_PokemonMini',
+  'Nintendo_Satellaview',
   'Microsoft_Xbox360',
   'Microsoft_Xbox360S',
   'Microsoft_Xbox360E',
@@ -1743,9 +2155,9 @@ const consoleFamilies = new Set([
   'Nintendo_GBC',
   'Bandai_WonderSwan',
   'SNK_Neo_Geo_Pocket_Color',
-  'Nintendo_GameCube',
+  'Nintendo_GameCube_varianti',
   'Microsoft_Xbox_varianti',
-  'Nintendo_GBA',
+  'Nintendo_GBA_varianti',
   'Amiga_CD32',
   'Atari_2600',
   'Magnavox_Odyssey',
@@ -1760,16 +2172,17 @@ const consoleFamilies = new Set([
   'Sega_Mega_Drive',
   'Nintendo_SNES',
   'SNK_Neo_Geo_AES',
-  'Nintendo_Game_Boy',
+  'Nintendo_Game_Boy_varianti',
   'Sega_Game_Gear',
   'GCE_Vectrex',
   'Sony_PlayStation_varianti',
   'Sony_PlayStation2_varianti',
-  'Nintendo_64',
+  'Nintendo_64_varianti',
   'Sega_Saturn',
   'Sega_Dreamcast',
 ]);
 const controllerLabels = {
+  joycon: 'Joy-Con', joycon2: 'Joy-Con 2', pro: 'Controller Pro', nunchuk: 'Nunchuk', wiipad: 'Wii U GamePad',
   kinect: 'Kinect', adaptive: 'Xbox Adaptive Controller', elite: 'Xbox Elite Series 2',
   telecomando: 'Telecomando', edge: 'DualSense Edge',
   pulsantiera: 'Pulsantiera',
@@ -1779,6 +2192,8 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  dock: 'Nella base TV', satellaview: 'Satellaview', gbplayer: 'Game Boy Player', dd64: 'Lettore 64DD',
+  superiore: 'Schermo superiore', touch: 'Touch screen', sinistro: 'Schermo sinistro', destro: 'Schermo destro',
   griglia: 'Griglia di ventilazione', hdd: 'Disco rigido',
   base: 'Base',
   inclinata: 'Schermo inclinato', modulo: 'Modulo', stampa: 'Stampante', penna: 'Pennino', libro: 'Libro',

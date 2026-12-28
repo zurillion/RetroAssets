@@ -130,6 +130,33 @@ for (const {source,view,svg} of poweredAssets()) {
   check(read(view.path).toString() === svg,'Vista accesa da aggiornare · '+source);
 }
 check(JSON.stringify(powerViews) === JSON.stringify(powered),'Viste accese da aggiornare');
+// I quattro collegamenti preesistenti aprono ancora il disegno originale.
+for (const family of ['Nintendo_64','Nintendo_GameCube','Nintendo_Game_Boy','Nintendo_GBA']) {
+  const card=consoles.find(c=>c.id===family+'_varianti');
+  check(card?.cover?.id===family,'Indirizzo storico · '+family);
+  for (const variant of card.variants)
+    for (const v of variant.views.slice(1))
+      check(v.path==='SVG/More/'+variant.id+'_'+v.key+'.svg','Dettaglio Nintendo · '+v.path);
+}
+for (const [id,[scene,tv]] of Object.entries(gameSystems)) {
+  if (!id.startsWith('Nintendo_')) continue;
+  const full='SVG/'+id+'.svg',part='SVG/More/'+id+'_';
+  const display=expectedViews[id]?.path;
+  if (['nx','nx2'].includes(scene)) {
+    const lite=id.startsWith('Nintendo_SwitchLite_');
+    check(Boolean(display)===!lite && Boolean(tv)===!lite,'Modalità TV · '+id);
+    check(powered[full]?.label && powered[part+'schermo.svg']?.label===powered[full].label,'LCD portatile · '+id);
+    if (!lite) check(powered[part+'dock.svg'] && !read(display).toString().includes('data-lcd='),'Base TV · '+id);
+  }
+  if (['nds','dsi','ctr','wiiu','gwleft'].includes(scene)) {
+    const dual=scene==='wiiu'?display:full;
+    const second=part+({wiiu:'wiipad',gwleft:'destro'}[scene] || 'touch')+'.svg';
+    const screens=read(powered[dual].path).toString();
+    check(powered[second]?.label && [dual,second].every(k=>screens.includes('aria-label="'+powered[k].label+'"')) &&
+      powered[dual].label!==powered[second].label,'Due schermi indipendenti · '+id);
+  }
+}
+
 // Le varianti Xbox mantengono il link al modello originale e i suoi dettagli.
 const xbox = consoles.find(card=>card.id==='Microsoft_Xbox_varianti');
 check(xbox?.cover?.id==='Microsoft_Xbox','Indirizzo storico · Xbox');
@@ -273,7 +300,7 @@ for (const card of list) {
       'TRS-80_TDP100', 'TRS-80_White', 'TRS-80_MC10', 'NeXTcubeTurbo', 'TRS-80_Expanded', 'TRS-80_4D',
       'Acorn_Archimedes_A440',
       'BBC_Export_US',
-      'BBC_Export_DE',
+      'BBC_Export_DE', 'Nintendo_CTG6', 'Nintendo_CTG6_V',
       'Acorn_Elk_Plus3',
       'Olivetti_Prodest_PC_128', 'Olivetti_Prodest_PC_128S',
       'BBC_Master_512',

@@ -204,7 +204,8 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   const width=gameSystems[id] ? 2*gameSystems[id][2] : widths[id] ?? (id==='TRS-80_MC10'?432:id.startsWith('TRS-80_CoCo')?748:id==="Thomson_MO6"?756:id.startsWith("Thomson_TO8")?910:id.startsWith("Thomson_MO5_")?642:id.startsWith("Thomson_TO7")?1030:id==="Acorn_Elk_Plus3"?1067:id==="Acorn_Atom"?788:/ZX8|Timex_Sinclair_1/.test(id)?420:/ZX_Spectrum_(48|Issue|Port)|Oric|Timex_Computer_2048/.test(id)?500:
     /CPC|XEGS|128|Apple_IIe|BBC|Atari_1200|QL/.test(id)?944:784);
   const tv=device('gallery/monitors/'+view.display,'crt',view.display==='Wide'?1100:view.display==='Soundcolor'?940:/Ferguson|Trinitron|RadioShack/.test(view.display)?800:/Portable|AppleIIc|TIColor/.test(view.display)?560:700);
-  const pc=device(separate?'SVG/More/'+id+'_frontale':'SVG/'+id,'pc',width);
+  const docked=/^Nintendo_Switch(?:OLED|2)?_/.test(id);
+  const pc=device(docked?'SVG/More/'+id+'_dock':separate?'SVG/More/'+id+'_frontale':'SVG/'+id,'pc',width);
   const y=tv.h+(separate?-4:24);
   let body=pc.at(y)+tv.at(0), h=y+pc.h;
   let span=width;

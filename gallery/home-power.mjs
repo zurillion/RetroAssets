@@ -97,10 +97,20 @@ export function* homePowered(){
       // Una vista ruotata può avere una matrice diversa, come la WonderSwan in verticale.
       const mode=visible && consoleMode(svg.match(/data-console-mode="([^"]+)"/)?.[1]);
       if(visible) svg=svg.replace(marker,()=>(mode ? consoleScreen(mode.key,internal) : raster(id,internal))+marker);
+      // Il secondo LCD è indipendente dal TV e dall'eventuale schermo principale.
+      let lcd;
+      svg=svg.replace(/<g data-lcd="(\w+)"\/>/g,(_,key)=>{
+        lcd=consoleMode(key);
+        if (!lcd) throw new Error('Modalità LCD sconosciuta · '+key);
+        return consoleScreen(key,true).replaceAll('id="','id="lcd-')
+          .replaceAll('href="#','href="#lcd-').replaceAll('url(#','url(#lcd-');
+      });
+
       if(original===svg) continue;
       const base='Accesi/'+source.split('/').pop().slice(0,-4)+'_acceso';
       const view={path:'SVG/'+base+'.svg'};
       if(visible) view.label=(mode || sceneInfo(id)).label;
+      else if(lcd) view.label=lcd.label;
       if(!source.startsWith('SVG/More/')){
         view.thumb='gallery/thumbs/'+base+'.webp';
       }

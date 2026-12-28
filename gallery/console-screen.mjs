@@ -4,6 +4,32 @@ import {fixed} from './screen-type.mjs';
 // Le dimensioni degli schermi analogici, a segmenti e dei giochi a coordinate indicative definiscono coordinate di disegno.
 // Le altre sono le matrici della singola scena prima della correzione sul CRT.
 const modes={
+  ctg:[320,240,'Color TV-Game 6 · campo'],
+  ctg15:[320,240,'Color TV-Game 15 · doppio'],
+  block:[320,240,'Block Kuzushi · mattoni'],
+  board:[320,240,'Computer TV-Game · scacchiera'],
+  ball:[240,160,'Ball · orologio'],
+  octo:[240,150,'Octopus · fondale'],
+  gwleft:[224,138,'Multi Screen · LCD sinistro'],
+  gwright:[224,138,'Multi Screen · LCD destro'],
+  boxing:[320,100,'Micro Vs. System · orologio'],
+  clockM:[320,240,'Game and Watch · giorno'],
+  clockZ:[320,240,'Game and Watch · tramonto'],
+  pokemini:[96,72,'Pokémon mini · orologio a punti'],
+  gblight:[160,144,'Game Boy Light · immersione'],
+  nds:[256,192,'Nintendo DS · calendario'],
+  ndstouch:[256,192,'Nintendo DS · avvio'],
+  dsi:[256,192,'Nintendo DSi · album'],
+  dsitouch:[256,192,'Nintendo DSi · applicazioni'],
+  ctr:[400,240,'Nintendo 3DS · fotocamera'],
+  ctrtouch:[320,240,'Nintendo 3DS · menu HOME'],
+  wii:[640,480,'Wii · canali'],
+  wiiu:[1280,720,'Wii U · piazza'],
+  wpad:[854,480,'Wii U GamePad · software'],
+  classic:[1280,720,'Classic Mini · selezione'],
+  nx:[1280,720,'Nintendo Switch · menu HOME'],
+  nx2:[1920,1080,'Nintendo Switch 2 · menu HOME'],
+
   blades:[1280,720,'Xbox 360 · Dashboard a schede'],
   nxe:[1280,720,'Xbox 360 · New Xbox Experience'],
   metro:[1280,720,'Xbox 360 · Dashboard a riquadri'],
@@ -95,7 +121,7 @@ const modes={
 export function consoleMode(key) {
   if (!Object.hasOwn(modes,key)) return null;
   const [w,h,title]=modes[key];
-  return {key,w,h,label:['odyssey','vector','zpt','hpong','telarc','gw','racing','ivc','epoch','arc'].includes(key)?title:title+' · '+w+' × '+h};
+  return {key,w,h,label:['ctg','ctg15','block','board','ball','octo','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','gw','racing','ivc','epoch','arc'].includes(key)?title:title+' · '+w+' × '+h};
 }
 
 export function consoleScreen(key,internal) {
@@ -111,6 +137,190 @@ export function consoleScreen(key,internal) {
   };
   const text=(s,y,c=white,size=1,x=w/2,center=true)=>{art+=type.text(s,x,y,size,c,center)};
   switch(key) {
+    case 'nx': case 'nx2': case 'classic':
+    case 'wii': case 'wiiu': case 'wpad':
+    case 'nds': case 'ndstouch': case 'dsi': case 'dsitouch': case 'ctr': case 'ctrtouch': {
+      // Schermate indicative, con illustrazioni originali nelle tessere.
+      const ink='#475263', aqua='#05bacf', pale='#e6ecef';
+      const colors=['#f36550','#ffbd42','#52c1a8','#40b2ee','#454997','#a458cd','#f994b3'];
+      const rect=(x,y,width,height,r,fill,stroke='none',sw=1)=>{
+        art+='<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" rx="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+sw+'"/>';
+      };
+      const disk=(x,y,r,c)=>rect(x-r,y-r,2*r,2*r,r,c);
+      const landscape=(x,y,s,k)=>{
+        art+='<g transform="translate('+x+' '+y+') scale('+s/100+')">';
+        box(0,0,100,100,colors[k%7]);
+        disk(20+k%3*26,25,14,'#ffec9e');
+        path('M0 68L23 43L37 53L64 22L100 61V100H0Z',colors[(k+5)%7]);
+        path('M0 76Q21 39 55 69L100 48V100H0Z','#194568');
+        path('M0 88Q34 75 54 89T100 77V100H0Z','#1e2b51');
+        art+='</g>';
+      };
+      const camera=(x,y,r)=>{
+        rect(x-r,y-.61*r,2*r,r*1.35,r*.18,'#df524c');
+        rect(x-r/2,y-.8*r,.58*r,r*.3,1,'#da5651');
+        disk(x,y,.58*r,white);
+        disk(x,y,.45*r,ink);
+        disk(x-r*.16,y-r*.15,r*.13,'#9bdbef');
+      };
+      bg='#f5f7f7';
+      if(key==='nx'||key==='nx2'||key==='classic'){
+        const classic=key==='classic',two=key==='nx2';
+        if(classic) bg='#192643';
+        if(two) bg='#222426';
+        const fg=two||classic?white:ink;
+        art+='<g transform="scale('+w/1280+')">';
+        if(classic) text('CLASSIC  MINI',70,'#f75143',6,640);
+        else {
+          disk(83,68,31,colors[0]);
+          disk(83,58,11,white);
+          rect(65,72,36,17,8,white);
+          text('10:28',57,fg,3.8,1001);
+          for(let i=0;i<4;i++) box(1100+i*10,74-i*7,7,9+i*7,fg);
+          rect(1166,55,50,24,4,'none',fg,3);
+          box(1171,60,31,14,fg);
+          box(1217,61,6,12,fg);
+        }
+        const start=classic?70:84;
+        rect(start-11,186,238,238,7,'none',aqua,6);
+        for(let i=0;i<5;i++){
+          const x=start+i*229;
+          landscape(x,197,216,i*2);
+          if(classic)text('0'+(i+1),446,white,3,x+108);
+        }
+        if(!classic){
+          const n=two?8:6;
+          for(let i=0;i<n;i++){
+            const x=640+(i-(n-1)/2)*112;
+            disk(x,526,45,two?'#414345':white);
+            disk(x,526,24,colors[(i+2)%7]);
+            if(i%2) disk(x,526,12,bg);
+            else rect(x-13,518,26,16,3,white);
+          }
+        }
+        box(43,616,1194,2,fg);
+        text('A  OK',652,fg,3,1145);
+        art+='</g>';
+      } else if(key==='nds'){
+        box(0,0,w,18,'#7ba3d0');
+        text('DS',6,white,1,18);
+        text('10:28',6,white,1,207);
+        rect(7,33,117,127,7,white,'#8e98ac');
+        disk(65,95,52,pale);
+        for(let i=0;i<12;i++)
+          disk(65+45*Math.cos(i*Math.PI/6),95+45*Math.sin(i*Math.PI/6),2,ink);
+        path('M44 76L65 95L73 130','none',ink,3);
+        rect(130,33,118,127,6,white,'#8e98ac');
+        text('NOV 2004',43,ink,1,189);
+        for(let i=0;i<30;i++){
+          const x=141+16*(i%7),y=66+17*Math.floor(i/7);
+          if(i===20)disk(x,y+3,8,'#ffc446');
+          text(String(i+1),y,i%7===6?'#e37473':ink,.85,x);
+        }
+      } else if(key==='ndstouch'){
+        for(const [x,y,a,b,s,c] of [[12,8,232,61,'DS','#7e94be'],[12,76,112,48,'CHAT','#ecaa42'],[132,76,112,48,'PLAY','#4aaa98'],[12,131,232,43,'GBA','#7e94be']]){
+          rect(x,y,a,b,6,white,c,2);
+          text(s,y+b/2-5,ink,1.6,x+a/2);
+        }
+      } else if(key==='dsi'){
+        box(0,0,256,22,'#60a8ce');
+        text('10:28',8,white,1,206);
+        rect(32,26,192,158,8,white,'#aaaeb7');
+        landscape(56,32,144,3);
+      } else if(key==='ctr'){
+        for(let i=0;i<240;i+=6) box(0,i,400,3,pale);
+        box(0,0,w,22,white);
+        text('10:28',6,ink,1.4,319);
+        camera(200,114,64);
+        text('CAMERA',198,ink,2);
+      } else if(key==='wiiu'){
+        for(let i=0;i<11;i++){
+          const angle=2*Math.PI*i/11,x=640+467*Math.sin(angle),y=355+243*Math.cos(angle);
+          rect(x-51,y-51,102,102,21,colors[i%7]);
+          disk(x,y,28,white);
+          for(let j=0;j<7;j++){
+            const a=x*.72+180+Math.cos(j*2.7)*52,b=y*.72+96+Math.sin(j*2.7)*36;
+            rect(a-7,b,14,25,6,colors[(i+j)%7]);
+            disk(a,b,11,'#ebc4aa');
+          }
+        }
+        text('Wii U'.toUpperCase(),336,aqua,5);
+      } else {
+        const wii=key==='wii',small=key==='dsitouch',pad=key==='wpad';
+        const cols=wii?4:small?5:6,rows=small?1:3;
+        const step=w/(cols+.46),dy=wii?107:step*.84,r=dy*.38;
+        for(let i=0;i<cols*rows;i++){
+          const x=w/2+((i%cols)-(cols-1)/2)*step,y=h*.44+(Math.floor(i/cols)-(rows-1)/2)*dy;
+          const sel=i===(small?2:0);
+          rect(x-step*.46,y-r*1.2,step*.92,r*2.4,r*.26,white,sel?aqua:'#cfd5dc',sel?3:1);
+          if(i>cols+1&&!pad)continue;
+          if(sel&&!wii)camera(x,y,r*.79);
+          else if(wii&&i===0)text('DISC',y-8,ink,2.2,x);
+          else if(i%3===0)landscape(x-r*.86,y-r*.86,r*1.72,i);
+          else disk(x,y,r*.83,colors[i%7]);
+        }
+        box(0,h*.84,w,h*.16,'#d7e4ea');
+        text(wii?'10:28':small?'START':'OPEN',h*.88,ink,wii?3:pad?4:1.6);
+      }
+      break;
+    }
+    case 'ctg': case 'ctg15': case 'block': case 'board': {
+      bg='#172140';
+      if(key==='board'){
+        for(let i=0;i<64;i++){
+          const x=48+28*(i%8),y=8+28*Math.floor(i/8);
+          box(x,y,26,26,'#2ba364');
+          if([19,26,27,28,35,36,37,44].includes(i))
+            for(let j=-10;j<=10;j++){
+              const d=Math.round(Math.sqrt(100-j*j));
+              box(x+13-d,y+13+j,d*2,1,i%3===1?white:'#141420');
+            }
+        }
+      } else if(key==='block'){
+        for(let i=0;i<60;i++)
+          if(![43,44,55,56].includes(i))box(18+24*(i%12),27+13*Math.floor(i/12),21,10,['#e55151','#fe8f32','#f6d525','#55b765','#3685ce'][Math.floor(i/12)]);
+        box(87,215,48,5,white);
+        box(144,144,6,6,white);
+      } else {
+        bg='#318456';
+        box(15,27,291,4,white);
+        box(15,213,291,4,white);
+        for(let y=33;y<213;y+=10)box(159,y,3,6,white);
+        box(33,62,7,57,'#ffdc45');
+        box(280,119,7,57,'#99ecff');
+        if(key==='ctg15'){
+          box(83,145,7,38,'#ffdc45');
+          box(231,78,7,38,'#99ecff');
+        }
+        box(111,94,7,7,white);
+        text('2   4',41,white,3);
+      }
+      break;
+    }
+    case 'clockM': case 'clockZ': case 'ball': case 'octo': case 'gwleft': case 'gwright': case 'boxing': case 'pokemini': {
+      const modern=key.startsWith('clock'),dual=key.startsWith('gw'),ink='#2e342a';
+      bg=modern?key==='clockZ'?'#f6b560':'#7ecafa':key==='pokemini'?'#a1b58b':'#b2b9a2';
+      if(modern||key==='octo'){
+        const blue=key==='octo';
+        path('M0 127L61 80L121 148L213 104L320 171V240H0Z',blue?'#539597':'#63a785');
+        path('M0 163L55 120L101 187L225 140L320 191V240H0Z',blue?'#264d57':'#2e8170');
+        for(let i=0;i<8;i++)box(i*41,208,39,32,'#96724d');
+      }
+      if(dual){
+        for(let i=0;i<4;i++){
+          box(5,35+i*28,214,4,ink);
+          const x=key==='gwleft'?31+i*25:175-i*34;
+          box(x,23+i*28,16,11,ink);
+        }
+        text(key==='gwleft'?'GAME A':'0028',5,ink);
+      } else if(key==='pokemini'){
+        for(let i=0;i<38;i++)box((13*i)%96,(23*i)%70,2,2,ink);
+        box(18,21,60,30,ink);
+        text('10:28',33,bg);
+      } else text('10:28',Math.round(.31*h),modern?'#613d28':ink,modern?7:key==='boxing'?5:4);
+      break;
+    }
+
     case 'blades': case 'nxe': case 'metro': case 'xbone':
     case 'xbtiles': case 'xbhome': case 'rogally': {
       // Interfacce illustrative. Le tessere usano solo paesaggi e simboli vettoriali.
@@ -689,7 +899,7 @@ export function consoleScreen(key,internal) {
       text('MAX 330 MEGA',120,'#202024',2);
       text('PRO-GEAR SPEC',140,'#202024',2);
       text('SNK',178,'#1358a9',3);break;
-    case 'dmg': {
+    case 'gblight': case 'dmg': {
       const dark='#243821',mid='#506733',pale='#8d9f47';
       bg='#b8c860';
       box(0,16,w,1,dark);
@@ -1025,7 +1235,11 @@ export function consoleScreen(key,internal) {
     }
     default: throw Error(key);
   }
-  if(['md','snes','dmg','gg'].includes(key))art='<g shape-rendering="crispEdges">'+art+'</g>';
+  if(key==='gblight'){
+    bg='#67ceca';
+    art=art.replaceAll('#243821','#182c37').replaceAll('#506733','#29535c').replaceAll('#8d9f47','#3da5a2');
+  }
+  if(['md','snes','dmg','gblight','gg'].includes(key))art='<g shape-rendering="crispEdges">'+art+'</g>';
   const area=internal?'x="0" y="0" width="100" height="100"':
     'x="-235" y="-174" width="470" height="348"';
   return (internal?'':'<rect x="-264" y="-202" width="528" height="404" fill="'+bg+'"/>')+

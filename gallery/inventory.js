@@ -328,22 +328,135 @@ const inventory = [
   "SVG/NeXTstationColor.svg",
   "SVG/NeXTstationTurbo.svg",
   "SVG/NeXTstationTurboColor.svg",
+  "SVG/Nintendo_2DS_Blue.svg",
+  "SVG/Nintendo_2DS_Red.svg",
+  "SVG/Nintendo_3DSXL_Blue.svg",
+  "SVG/Nintendo_3DSXL_Red.svg",
+  "SVG/Nintendo_3DS_Aqua.svg",
+  "SVG/Nintendo_3DS_Black.svg",
   "SVG/Nintendo_64.svg",
+  "SVG/Nintendo_64_DD.svg",
+  "SVG/Nintendo_64_Fire.svg",
+  "SVG/Nintendo_64_Grape.svg",
+  "SVG/Nintendo_64_Ice.svg",
+  "SVG/Nintendo_64_Jungle.svg",
+  "SVG/Nintendo_64_PikaBlue.svg",
+  "SVG/Nintendo_64_PikaOrange.svg",
+  "SVG/Nintendo_64_Smoke.svg",
+  "SVG/Nintendo_64_Watermelon.svg",
+  "SVG/Nintendo_AVFamicom.svg",
+  "SVG/Nintendo_Block.svg",
+  "SVG/Nintendo_CTG15.svg",
+  "SVG/Nintendo_CTG6_S.svg",
+  "SVG/Nintendo_CTG6_V.svg",
+  "SVG/Nintendo_ComputerTV.svg",
+  "SVG/Nintendo_DSLite_Black.svg",
+  "SVG/Nintendo_DSLite_Pink.svg",
+  "SVG/Nintendo_DSLite_White.svg",
+  "SVG/Nintendo_DS_Blue.svg",
+  "SVG/Nintendo_DS_Silver.svg",
+  "SVG/Nintendo_DSiXL_Brown.svg",
+  "SVG/Nintendo_DSiXL_Wine.svg",
+  "SVG/Nintendo_DSi_Black.svg",
+  "SVG/Nintendo_DSi_Blue.svg",
+  "SVG/Nintendo_DSi_White.svg",
+  "SVG/Nintendo_DiskSystem.svg",
   "SVG/Nintendo_Famicom.svg",
+  "SVG/Nintendo_FamicomMini.svg",
   "SVG/Nintendo_GBA.svg",
+  "SVG/Nintendo_GBASP_Classic.svg",
+  "SVG/Nintendo_GBASP_Cobalt.svg",
+  "SVG/Nintendo_GBASP_Graphite.svg",
+  "SVG/Nintendo_GBASP_Pearl.svg",
+  "SVG/Nintendo_GBASP_Silver.svg",
+  "SVG/Nintendo_GBA_Black.svg",
+  "SVG/Nintendo_GBA_Glacier.svg",
+  "SVG/Nintendo_GBA_White.svg",
   "SVG/Nintendo_GBC_Atomic.svg",
   "SVG/Nintendo_GBC_Berry.svg",
   "SVG/Nintendo_GBC_Dandelion.svg",
   "SVG/Nintendo_GBC_Grape.svg",
   "SVG/Nintendo_GBC_Kiwi.svg",
   "SVG/Nintendo_GBC_Teal.svg",
+  "SVG/Nintendo_GWBall.svg",
+  "SVG/Nintendo_GWBoxing.svg",
+  "SVG/Nintendo_GWBros.svg",
+  "SVG/Nintendo_GWMario.svg",
+  "SVG/Nintendo_GWOctopus.svg",
+  "SVG/Nintendo_GWZelda.svg",
   "SVG/Nintendo_GW_DK52.svg",
+  "SVG/Nintendo_GameBoyLight_Gold.svg",
+  "SVG/Nintendo_GameBoyLight_SilverLight.svg",
+  "SVG/Nintendo_GameBoyPocket_Black.svg",
+  "SVG/Nintendo_GameBoyPocket_Red.svg",
+  "SVG/Nintendo_GameBoyPocket_Silver.svg",
   "SVG/Nintendo_GameCube.svg",
+  "SVG/Nintendo_GameCube_Jet.svg",
+  "SVG/Nintendo_GameCube_Pearl.svg",
+  "SVG/Nintendo_GameCube_Platinum.svg",
+  "SVG/Nintendo_GameCube_Player.svg",
+  "SVG/Nintendo_GameCube_Q.svg",
+  "SVG/Nintendo_GameCube_Spice.svg",
   "SVG/Nintendo_Game_Boy.svg",
+  "SVG/Nintendo_Game_Boy_Black.svg",
+  "SVG/Nintendo_Game_Boy_Blue.svg",
+  "SVG/Nintendo_Game_Boy_Clear.svg",
+  "SVG/Nintendo_Game_Boy_Green.svg",
+  "SVG/Nintendo_Game_Boy_Red.svg",
+  "SVG/Nintendo_Game_Boy_Yellow.svg",
+  "SVG/Nintendo_Micro_Black.svg",
+  "SVG/Nintendo_Micro_FC.svg",
+  "SVG/Nintendo_Micro_Pink.svg",
+  "SVG/Nintendo_Micro_Silver.svg",
   "SVG/Nintendo_NES.svg",
+  "SVG/Nintendo_NES101.svg",
+  "SVG/Nintendo_NESMini.svg",
+  "SVG/Nintendo_New2DSXL_Black.svg",
+  "SVG/Nintendo_New2DSXL_White.svg",
+  "SVG/Nintendo_New3DSXL_Black.svg",
+  "SVG/Nintendo_New3DSXL_Blue.svg",
+  "SVG/Nintendo_New3DS_Black.svg",
+  "SVG/Nintendo_New3DS_White.svg",
+  "SVG/Nintendo_PokemonMini_Blue.svg",
+  "SVG/Nintendo_PokemonMini_Green.svg",
+  "SVG/Nintendo_PokemonMini_Purple.svg",
   "SVG/Nintendo_Racing_112.svg",
+  "SVG/Nintendo_SFC.svg",
+  "SVG/Nintendo_SFCJr.svg",
+  "SVG/Nintendo_SFCMini.svg",
   "SVG/Nintendo_SNES.svg",
+  "SVG/Nintendo_SNES101.svg",
+  "SVG/Nintendo_SNESMini.svg",
+  "SVG/Nintendo_SNESMiniUS.svg",
+  "SVG/Nintendo_SNESUS.svg",
+  "SVG/Nintendo_Satellaview.svg",
+  "SVG/Nintendo_Switch2_Deep.svg",
+  "SVG/Nintendo_Switch2_Launch.svg",
+  "SVG/Nintendo_Switch2_Pastel.svg",
+  "SVG/Nintendo_Switch2_Zelda.svg",
+  "SVG/Nintendo_SwitchLite_Blue.svg",
+  "SVG/Nintendo_SwitchLite_Coral.svg",
+  "SVG/Nintendo_SwitchLite_Grey.svg",
+  "SVG/Nintendo_SwitchLite_Hyrule.svg",
+  "SVG/Nintendo_SwitchLite_Turquoise.svg",
+  "SVG/Nintendo_SwitchLite_Yellow.svg",
+  "SVG/Nintendo_SwitchOLED_Kingdom.svg",
+  "SVG/Nintendo_SwitchOLED_Mario.svg",
+  "SVG/Nintendo_SwitchOLED_Neon.svg",
+  "SVG/Nintendo_SwitchOLED_White.svg",
+  "SVG/Nintendo_Switch_Grey.svg",
+  "SVG/Nintendo_Switch_Island.svg",
+  "SVG/Nintendo_Switch_Neon.svg",
   "SVG/Nintendo_Virtual_Boy.svg",
+  "SVG/Nintendo_WiiU_Basic.svg",
+  "SVG/Nintendo_WiiU_Premium.svg",
+  "SVG/Nintendo_Wii_Black.svg",
+  "SVG/Nintendo_Wii_Blue.svg",
+  "SVG/Nintendo_Wii_Family.svg",
+  "SVG/Nintendo_Wii_Mini.svg",
+  "SVG/Nintendo_Wii_Red.svg",
+  "SVG/Nintendo_Wii_White.svg",
+  "SVG/Nintendo_iQue.svg",
   "SVG/Olivetti_M10.svg",
   "SVG/Olivetti_M15.svg",
   "SVG/Olivetti_M15Plus.svg",
@@ -2269,14 +2382,196 @@ const inventory = [
   "SVG/More/NeXTstation_tastiera.svg",
   "SVG/More/NeXTstation_tastierino.svg",
   "SVG/More/NeXTstation_unita.svg",
+  "SVG/More/Nintendo_2DS_Blue_comandi.svg",
+  "SVG/More/Nintendo_2DS_Blue_penna.svg",
+  "SVG/More/Nintendo_2DS_Blue_schermo.svg",
+  "SVG/More/Nintendo_2DS_Blue_superiore.svg",
+  "SVG/More/Nintendo_2DS_Blue_touch.svg",
+  "SVG/More/Nintendo_2DS_Red_comandi.svg",
+  "SVG/More/Nintendo_2DS_Red_penna.svg",
+  "SVG/More/Nintendo_2DS_Red_schermo.svg",
+  "SVG/More/Nintendo_2DS_Red_superiore.svg",
+  "SVG/More/Nintendo_2DS_Red_touch.svg",
+  "SVG/More/Nintendo_3DSXL_Blue_chiusa.svg",
+  "SVG/More/Nintendo_3DSXL_Blue_comandi.svg",
+  "SVG/More/Nintendo_3DSXL_Blue_penna.svg",
+  "SVG/More/Nintendo_3DSXL_Blue_schermo.svg",
+  "SVG/More/Nintendo_3DSXL_Blue_superiore.svg",
+  "SVG/More/Nintendo_3DSXL_Blue_touch.svg",
+  "SVG/More/Nintendo_3DSXL_Red_chiusa.svg",
+  "SVG/More/Nintendo_3DSXL_Red_comandi.svg",
+  "SVG/More/Nintendo_3DSXL_Red_penna.svg",
+  "SVG/More/Nintendo_3DSXL_Red_schermo.svg",
+  "SVG/More/Nintendo_3DSXL_Red_superiore.svg",
+  "SVG/More/Nintendo_3DSXL_Red_touch.svg",
+  "SVG/More/Nintendo_3DS_Aqua_chiusa.svg",
+  "SVG/More/Nintendo_3DS_Aqua_comandi.svg",
+  "SVG/More/Nintendo_3DS_Aqua_penna.svg",
+  "SVG/More/Nintendo_3DS_Aqua_schermo.svg",
+  "SVG/More/Nintendo_3DS_Aqua_superiore.svg",
+  "SVG/More/Nintendo_3DS_Aqua_touch.svg",
+  "SVG/More/Nintendo_3DS_Black_chiusa.svg",
+  "SVG/More/Nintendo_3DS_Black_comandi.svg",
+  "SVG/More/Nintendo_3DS_Black_penna.svg",
+  "SVG/More/Nintendo_3DS_Black_schermo.svg",
+  "SVG/More/Nintendo_3DS_Black_superiore.svg",
+  "SVG/More/Nintendo_3DS_Black_touch.svg",
+  "SVG/More/Nintendo_64_DD_cartuccia.svg",
+  "SVG/More/Nintendo_64_DD_console.svg",
+  "SVG/More/Nintendo_64_DD_dd64.svg",
+  "SVG/More/Nintendo_64_DD_gamepad.svg",
+  "SVG/More/Nintendo_64_DD_logo.svg",
+  "SVG/More/Nintendo_64_Fire_cartuccia.svg",
+  "SVG/More/Nintendo_64_Fire_console.svg",
+  "SVG/More/Nintendo_64_Fire_gamepad.svg",
+  "SVG/More/Nintendo_64_Fire_logo.svg",
+  "SVG/More/Nintendo_64_Grape_cartuccia.svg",
+  "SVG/More/Nintendo_64_Grape_console.svg",
+  "SVG/More/Nintendo_64_Grape_gamepad.svg",
+  "SVG/More/Nintendo_64_Grape_logo.svg",
+  "SVG/More/Nintendo_64_Ice_cartuccia.svg",
+  "SVG/More/Nintendo_64_Ice_console.svg",
+  "SVG/More/Nintendo_64_Ice_gamepad.svg",
+  "SVG/More/Nintendo_64_Ice_logo.svg",
+  "SVG/More/Nintendo_64_Jungle_cartuccia.svg",
+  "SVG/More/Nintendo_64_Jungle_console.svg",
+  "SVG/More/Nintendo_64_Jungle_gamepad.svg",
+  "SVG/More/Nintendo_64_Jungle_logo.svg",
+  "SVG/More/Nintendo_64_PikaBlue_cartuccia.svg",
+  "SVG/More/Nintendo_64_PikaBlue_console.svg",
+  "SVG/More/Nintendo_64_PikaBlue_gamepad.svg",
+  "SVG/More/Nintendo_64_PikaBlue_logo.svg",
+  "SVG/More/Nintendo_64_PikaBlue_pannello.svg",
+  "SVG/More/Nintendo_64_PikaOrange_cartuccia.svg",
+  "SVG/More/Nintendo_64_PikaOrange_console.svg",
+  "SVG/More/Nintendo_64_PikaOrange_gamepad.svg",
+  "SVG/More/Nintendo_64_PikaOrange_logo.svg",
+  "SVG/More/Nintendo_64_PikaOrange_pannello.svg",
+  "SVG/More/Nintendo_64_Smoke_cartuccia.svg",
+  "SVG/More/Nintendo_64_Smoke_console.svg",
+  "SVG/More/Nintendo_64_Smoke_gamepad.svg",
+  "SVG/More/Nintendo_64_Smoke_logo.svg",
+  "SVG/More/Nintendo_64_Watermelon_cartuccia.svg",
+  "SVG/More/Nintendo_64_Watermelon_console.svg",
+  "SVG/More/Nintendo_64_Watermelon_gamepad.svg",
+  "SVG/More/Nintendo_64_Watermelon_logo.svg",
   "SVG/More/Nintendo_64_cartuccia.svg",
   "SVG/More/Nintendo_64_console.svg",
   "SVG/More/Nintendo_64_gamepad.svg",
   "SVG/More/Nintendo_64_logo.svg",
+  "SVG/More/Nintendo_AVFamicom_console.svg",
+  "SVG/More/Nintendo_AVFamicom_frontale.svg",
+  "SVG/More/Nintendo_AVFamicom_gamepad.svg",
+  "SVG/More/Nintendo_AVFamicom_pannello.svg",
+  "SVG/More/Nintendo_Block_console.svg",
+  "SVG/More/Nintendo_Block_paddle.svg",
+  "SVG/More/Nintendo_Block_pannello.svg",
+  "SVG/More/Nintendo_CTG15_console.svg",
+  "SVG/More/Nintendo_CTG15_paddle.svg",
+  "SVG/More/Nintendo_CTG15_pannello.svg",
+  "SVG/More/Nintendo_CTG6_S_console.svg",
+  "SVG/More/Nintendo_CTG6_S_paddle.svg",
+  "SVG/More/Nintendo_CTG6_S_pannello.svg",
+  "SVG/More/Nintendo_CTG6_V_console.svg",
+  "SVG/More/Nintendo_CTG6_V_paddle.svg",
+  "SVG/More/Nintendo_CTG6_V_pannello.svg",
+  "SVG/More/Nintendo_ComputerTV_console.svg",
+  "SVG/More/Nintendo_ComputerTV_pannello.svg",
+  "SVG/More/Nintendo_ComputerTV_pulsantiera.svg",
+  "SVG/More/Nintendo_DSLite_Black_chiusa.svg",
+  "SVG/More/Nintendo_DSLite_Black_comandi.svg",
+  "SVG/More/Nintendo_DSLite_Black_penna.svg",
+  "SVG/More/Nintendo_DSLite_Black_schermo.svg",
+  "SVG/More/Nintendo_DSLite_Black_superiore.svg",
+  "SVG/More/Nintendo_DSLite_Black_touch.svg",
+  "SVG/More/Nintendo_DSLite_Pink_chiusa.svg",
+  "SVG/More/Nintendo_DSLite_Pink_comandi.svg",
+  "SVG/More/Nintendo_DSLite_Pink_penna.svg",
+  "SVG/More/Nintendo_DSLite_Pink_schermo.svg",
+  "SVG/More/Nintendo_DSLite_Pink_superiore.svg",
+  "SVG/More/Nintendo_DSLite_Pink_touch.svg",
+  "SVG/More/Nintendo_DSLite_White_chiusa.svg",
+  "SVG/More/Nintendo_DSLite_White_comandi.svg",
+  "SVG/More/Nintendo_DSLite_White_penna.svg",
+  "SVG/More/Nintendo_DSLite_White_schermo.svg",
+  "SVG/More/Nintendo_DSLite_White_superiore.svg",
+  "SVG/More/Nintendo_DSLite_White_touch.svg",
+  "SVG/More/Nintendo_DS_Blue_chiusa.svg",
+  "SVG/More/Nintendo_DS_Blue_comandi.svg",
+  "SVG/More/Nintendo_DS_Blue_penna.svg",
+  "SVG/More/Nintendo_DS_Blue_schermo.svg",
+  "SVG/More/Nintendo_DS_Blue_superiore.svg",
+  "SVG/More/Nintendo_DS_Blue_touch.svg",
+  "SVG/More/Nintendo_DS_Silver_chiusa.svg",
+  "SVG/More/Nintendo_DS_Silver_comandi.svg",
+  "SVG/More/Nintendo_DS_Silver_penna.svg",
+  "SVG/More/Nintendo_DS_Silver_schermo.svg",
+  "SVG/More/Nintendo_DS_Silver_superiore.svg",
+  "SVG/More/Nintendo_DS_Silver_touch.svg",
+  "SVG/More/Nintendo_DSiXL_Brown_chiusa.svg",
+  "SVG/More/Nintendo_DSiXL_Brown_comandi.svg",
+  "SVG/More/Nintendo_DSiXL_Brown_penna.svg",
+  "SVG/More/Nintendo_DSiXL_Brown_schermo.svg",
+  "SVG/More/Nintendo_DSiXL_Brown_superiore.svg",
+  "SVG/More/Nintendo_DSiXL_Brown_touch.svg",
+  "SVG/More/Nintendo_DSiXL_Wine_chiusa.svg",
+  "SVG/More/Nintendo_DSiXL_Wine_comandi.svg",
+  "SVG/More/Nintendo_DSiXL_Wine_penna.svg",
+  "SVG/More/Nintendo_DSiXL_Wine_schermo.svg",
+  "SVG/More/Nintendo_DSiXL_Wine_superiore.svg",
+  "SVG/More/Nintendo_DSiXL_Wine_touch.svg",
+  "SVG/More/Nintendo_DSi_Black_chiusa.svg",
+  "SVG/More/Nintendo_DSi_Black_comandi.svg",
+  "SVG/More/Nintendo_DSi_Black_penna.svg",
+  "SVG/More/Nintendo_DSi_Black_schermo.svg",
+  "SVG/More/Nintendo_DSi_Black_superiore.svg",
+  "SVG/More/Nintendo_DSi_Black_touch.svg",
+  "SVG/More/Nintendo_DSi_Blue_chiusa.svg",
+  "SVG/More/Nintendo_DSi_Blue_comandi.svg",
+  "SVG/More/Nintendo_DSi_Blue_penna.svg",
+  "SVG/More/Nintendo_DSi_Blue_schermo.svg",
+  "SVG/More/Nintendo_DSi_Blue_superiore.svg",
+  "SVG/More/Nintendo_DSi_Blue_touch.svg",
+  "SVG/More/Nintendo_DSi_White_chiusa.svg",
+  "SVG/More/Nintendo_DSi_White_comandi.svg",
+  "SVG/More/Nintendo_DSi_White_penna.svg",
+  "SVG/More/Nintendo_DSi_White_schermo.svg",
+  "SVG/More/Nintendo_DSi_White_superiore.svg",
+  "SVG/More/Nintendo_DSi_White_touch.svg",
+  "SVG/More/Nintendo_DiskSystem_console.svg",
+  "SVG/More/Nintendo_DiskSystem_gamepad.svg",
+  "SVG/More/Nintendo_DiskSystem_lettore.svg",
+  "SVG/More/Nintendo_DiskSystem_logo.svg",
+  "SVG/More/Nintendo_DiskSystem_secondo.svg",
+  "SVG/More/Nintendo_FamicomMini_console.svg",
+  "SVG/More/Nintendo_FamicomMini_gamepad.svg",
+  "SVG/More/Nintendo_FamicomMini_logo.svg",
+  "SVG/More/Nintendo_FamicomMini_secondo.svg",
   "SVG/More/Nintendo_Famicom_console.svg",
   "SVG/More/Nintendo_Famicom_gamepad.svg",
   "SVG/More/Nintendo_Famicom_logo.svg",
   "SVG/More/Nintendo_Famicom_secondo.svg",
+  "SVG/More/Nintendo_GBASP_Classic_chiusa.svg",
+  "SVG/More/Nintendo_GBASP_Classic_comandi.svg",
+  "SVG/More/Nintendo_GBASP_Classic_schermo.svg",
+  "SVG/More/Nintendo_GBASP_Cobalt_chiusa.svg",
+  "SVG/More/Nintendo_GBASP_Cobalt_comandi.svg",
+  "SVG/More/Nintendo_GBASP_Cobalt_schermo.svg",
+  "SVG/More/Nintendo_GBASP_Graphite_chiusa.svg",
+  "SVG/More/Nintendo_GBASP_Graphite_comandi.svg",
+  "SVG/More/Nintendo_GBASP_Graphite_schermo.svg",
+  "SVG/More/Nintendo_GBASP_Pearl_chiusa.svg",
+  "SVG/More/Nintendo_GBASP_Pearl_comandi.svg",
+  "SVG/More/Nintendo_GBASP_Pearl_schermo.svg",
+  "SVG/More/Nintendo_GBASP_Silver_chiusa.svg",
+  "SVG/More/Nintendo_GBASP_Silver_comandi.svg",
+  "SVG/More/Nintendo_GBASP_Silver_schermo.svg",
+  "SVG/More/Nintendo_GBA_Black_comandi.svg",
+  "SVG/More/Nintendo_GBA_Black_schermo.svg",
+  "SVG/More/Nintendo_GBA_Glacier_comandi.svg",
+  "SVG/More/Nintendo_GBA_Glacier_schermo.svg",
+  "SVG/More/Nintendo_GBA_White_comandi.svg",
+  "SVG/More/Nintendo_GBA_White_schermo.svg",
   "SVG/More/Nintendo_GBA_comandi.svg",
   "SVG/More/Nintendo_GBA_schermo.svg",
   "SVG/More/Nintendo_GBC_Atomic_comandi.svg",
@@ -2291,29 +2586,316 @@ const inventory = [
   "SVG/More/Nintendo_GBC_Kiwi_schermo.svg",
   "SVG/More/Nintendo_GBC_Teal_comandi.svg",
   "SVG/More/Nintendo_GBC_Teal_schermo.svg",
+  "SVG/More/Nintendo_GWBall_comandi.svg",
+  "SVG/More/Nintendo_GWBall_schermo.svg",
+  "SVG/More/Nintendo_GWBoxing_comandi.svg",
+  "SVG/More/Nintendo_GWBoxing_gamepad.svg",
+  "SVG/More/Nintendo_GWBoxing_schermo.svg",
+  "SVG/More/Nintendo_GWBros_comandi.svg",
+  "SVG/More/Nintendo_GWBros_destro.svg",
+  "SVG/More/Nintendo_GWBros_schermo.svg",
+  "SVG/More/Nintendo_GWBros_sinistro.svg",
+  "SVG/More/Nintendo_GWMario_comandi.svg",
+  "SVG/More/Nintendo_GWMario_schermo.svg",
+  "SVG/More/Nintendo_GWOctopus_comandi.svg",
+  "SVG/More/Nintendo_GWOctopus_schermo.svg",
+  "SVG/More/Nintendo_GWZelda_comandi.svg",
+  "SVG/More/Nintendo_GWZelda_schermo.svg",
   "SVG/More/Nintendo_GW_DK52_chiusa.svg",
   "SVG/More/Nintendo_GW_DK52_comandi.svg",
   "SVG/More/Nintendo_GW_DK52_schermo.svg",
+  "SVG/More/Nintendo_GameBoyLight_Gold_comandi.svg",
+  "SVG/More/Nintendo_GameBoyLight_Gold_schermo.svg",
+  "SVG/More/Nintendo_GameBoyLight_SilverLight_comandi.svg",
+  "SVG/More/Nintendo_GameBoyLight_SilverLight_schermo.svg",
+  "SVG/More/Nintendo_GameBoyPocket_Black_comandi.svg",
+  "SVG/More/Nintendo_GameBoyPocket_Black_schermo.svg",
+  "SVG/More/Nintendo_GameBoyPocket_Red_comandi.svg",
+  "SVG/More/Nintendo_GameBoyPocket_Red_schermo.svg",
+  "SVG/More/Nintendo_GameBoyPocket_Silver_comandi.svg",
+  "SVG/More/Nintendo_GameBoyPocket_Silver_schermo.svg",
+  "SVG/More/Nintendo_GameCube_Jet_console.svg",
+  "SVG/More/Nintendo_GameCube_Jet_frontale.svg",
+  "SVG/More/Nintendo_GameCube_Jet_gamepad.svg",
+  "SVG/More/Nintendo_GameCube_Jet_pannello.svg",
+  "SVG/More/Nintendo_GameCube_Pearl_console.svg",
+  "SVG/More/Nintendo_GameCube_Pearl_frontale.svg",
+  "SVG/More/Nintendo_GameCube_Pearl_gamepad.svg",
+  "SVG/More/Nintendo_GameCube_Pearl_pannello.svg",
+  "SVG/More/Nintendo_GameCube_Platinum_console.svg",
+  "SVG/More/Nintendo_GameCube_Platinum_frontale.svg",
+  "SVG/More/Nintendo_GameCube_Platinum_gamepad.svg",
+  "SVG/More/Nintendo_GameCube_Platinum_pannello.svg",
+  "SVG/More/Nintendo_GameCube_Player_console.svg",
+  "SVG/More/Nintendo_GameCube_Player_frontale.svg",
+  "SVG/More/Nintendo_GameCube_Player_gamepad.svg",
+  "SVG/More/Nintendo_GameCube_Player_gbplayer.svg",
+  "SVG/More/Nintendo_GameCube_Player_pannello.svg",
+  "SVG/More/Nintendo_GameCube_Q_console.svg",
+  "SVG/More/Nintendo_GameCube_Q_frontale.svg",
+  "SVG/More/Nintendo_GameCube_Q_gamepad.svg",
+  "SVG/More/Nintendo_GameCube_Q_pannello.svg",
+  "SVG/More/Nintendo_GameCube_Spice_console.svg",
+  "SVG/More/Nintendo_GameCube_Spice_frontale.svg",
+  "SVG/More/Nintendo_GameCube_Spice_gamepad.svg",
+  "SVG/More/Nintendo_GameCube_Spice_pannello.svg",
   "SVG/More/Nintendo_GameCube_console.svg",
   "SVG/More/Nintendo_GameCube_frontale.svg",
   "SVG/More/Nintendo_GameCube_gamepad.svg",
   "SVG/More/Nintendo_GameCube_pannello.svg",
+  "SVG/More/Nintendo_Game_Boy_Black_comandi.svg",
+  "SVG/More/Nintendo_Game_Boy_Black_logo.svg",
+  "SVG/More/Nintendo_Game_Boy_Black_schermo.svg",
+  "SVG/More/Nintendo_Game_Boy_Blue_comandi.svg",
+  "SVG/More/Nintendo_Game_Boy_Blue_logo.svg",
+  "SVG/More/Nintendo_Game_Boy_Blue_schermo.svg",
+  "SVG/More/Nintendo_Game_Boy_Clear_comandi.svg",
+  "SVG/More/Nintendo_Game_Boy_Clear_logo.svg",
+  "SVG/More/Nintendo_Game_Boy_Clear_schermo.svg",
+  "SVG/More/Nintendo_Game_Boy_Green_comandi.svg",
+  "SVG/More/Nintendo_Game_Boy_Green_logo.svg",
+  "SVG/More/Nintendo_Game_Boy_Green_schermo.svg",
+  "SVG/More/Nintendo_Game_Boy_Red_comandi.svg",
+  "SVG/More/Nintendo_Game_Boy_Red_logo.svg",
+  "SVG/More/Nintendo_Game_Boy_Red_schermo.svg",
+  "SVG/More/Nintendo_Game_Boy_Yellow_comandi.svg",
+  "SVG/More/Nintendo_Game_Boy_Yellow_logo.svg",
+  "SVG/More/Nintendo_Game_Boy_Yellow_schermo.svg",
   "SVG/More/Nintendo_Game_Boy_comandi.svg",
   "SVG/More/Nintendo_Game_Boy_logo.svg",
   "SVG/More/Nintendo_Game_Boy_schermo.svg",
+  "SVG/More/Nintendo_Micro_Black_comandi.svg",
+  "SVG/More/Nintendo_Micro_Black_schermo.svg",
+  "SVG/More/Nintendo_Micro_FC_comandi.svg",
+  "SVG/More/Nintendo_Micro_FC_schermo.svg",
+  "SVG/More/Nintendo_Micro_Pink_comandi.svg",
+  "SVG/More/Nintendo_Micro_Pink_schermo.svg",
+  "SVG/More/Nintendo_Micro_Silver_comandi.svg",
+  "SVG/More/Nintendo_Micro_Silver_schermo.svg",
+  "SVG/More/Nintendo_NES101_console.svg",
+  "SVG/More/Nintendo_NES101_frontale.svg",
+  "SVG/More/Nintendo_NES101_gamepad.svg",
+  "SVG/More/Nintendo_NES101_pannello.svg",
+  "SVG/More/Nintendo_NESMini_console.svg",
+  "SVG/More/Nintendo_NESMini_frontale.svg",
+  "SVG/More/Nintendo_NESMini_gamepad.svg",
   "SVG/More/Nintendo_NES_console.svg",
   "SVG/More/Nintendo_NES_frontale.svg",
   "SVG/More/Nintendo_NES_gamepad.svg",
+  "SVG/More/Nintendo_New2DSXL_Black_chiusa.svg",
+  "SVG/More/Nintendo_New2DSXL_Black_comandi.svg",
+  "SVG/More/Nintendo_New2DSXL_Black_penna.svg",
+  "SVG/More/Nintendo_New2DSXL_Black_schermo.svg",
+  "SVG/More/Nintendo_New2DSXL_Black_superiore.svg",
+  "SVG/More/Nintendo_New2DSXL_Black_touch.svg",
+  "SVG/More/Nintendo_New2DSXL_White_chiusa.svg",
+  "SVG/More/Nintendo_New2DSXL_White_comandi.svg",
+  "SVG/More/Nintendo_New2DSXL_White_penna.svg",
+  "SVG/More/Nintendo_New2DSXL_White_schermo.svg",
+  "SVG/More/Nintendo_New2DSXL_White_superiore.svg",
+  "SVG/More/Nintendo_New2DSXL_White_touch.svg",
+  "SVG/More/Nintendo_New3DSXL_Black_chiusa.svg",
+  "SVG/More/Nintendo_New3DSXL_Black_comandi.svg",
+  "SVG/More/Nintendo_New3DSXL_Black_penna.svg",
+  "SVG/More/Nintendo_New3DSXL_Black_schermo.svg",
+  "SVG/More/Nintendo_New3DSXL_Black_superiore.svg",
+  "SVG/More/Nintendo_New3DSXL_Black_touch.svg",
+  "SVG/More/Nintendo_New3DSXL_Blue_chiusa.svg",
+  "SVG/More/Nintendo_New3DSXL_Blue_comandi.svg",
+  "SVG/More/Nintendo_New3DSXL_Blue_penna.svg",
+  "SVG/More/Nintendo_New3DSXL_Blue_schermo.svg",
+  "SVG/More/Nintendo_New3DSXL_Blue_superiore.svg",
+  "SVG/More/Nintendo_New3DSXL_Blue_touch.svg",
+  "SVG/More/Nintendo_New3DS_Black_chiusa.svg",
+  "SVG/More/Nintendo_New3DS_Black_comandi.svg",
+  "SVG/More/Nintendo_New3DS_Black_penna.svg",
+  "SVG/More/Nintendo_New3DS_Black_schermo.svg",
+  "SVG/More/Nintendo_New3DS_Black_superiore.svg",
+  "SVG/More/Nintendo_New3DS_Black_touch.svg",
+  "SVG/More/Nintendo_New3DS_White_chiusa.svg",
+  "SVG/More/Nintendo_New3DS_White_comandi.svg",
+  "SVG/More/Nintendo_New3DS_White_penna.svg",
+  "SVG/More/Nintendo_New3DS_White_schermo.svg",
+  "SVG/More/Nintendo_New3DS_White_superiore.svg",
+  "SVG/More/Nintendo_New3DS_White_touch.svg",
+  "SVG/More/Nintendo_PokemonMini_Blue_comandi.svg",
+  "SVG/More/Nintendo_PokemonMini_Blue_schermo.svg",
+  "SVG/More/Nintendo_PokemonMini_Green_comandi.svg",
+  "SVG/More/Nintendo_PokemonMini_Green_schermo.svg",
+  "SVG/More/Nintendo_PokemonMini_Purple_comandi.svg",
+  "SVG/More/Nintendo_PokemonMini_Purple_schermo.svg",
   "SVG/More/Nintendo_Racing_112_logo.svg",
   "SVG/More/Nintendo_Racing_112_pannello.svg",
   "SVG/More/Nintendo_Racing_112_volante.svg",
+  "SVG/More/Nintendo_SFCJr_console.svg",
+  "SVG/More/Nintendo_SFCJr_frontale.svg",
+  "SVG/More/Nintendo_SFCJr_gamepad.svg",
+  "SVG/More/Nintendo_SFCJr_pannello.svg",
+  "SVG/More/Nintendo_SFCMini_console.svg",
+  "SVG/More/Nintendo_SFCMini_frontale.svg",
+  "SVG/More/Nintendo_SFCMini_gamepad.svg",
+  "SVG/More/Nintendo_SFCMini_logo.svg",
+  "SVG/More/Nintendo_SFC_console.svg",
+  "SVG/More/Nintendo_SFC_frontale.svg",
+  "SVG/More/Nintendo_SFC_gamepad.svg",
+  "SVG/More/Nintendo_SFC_logo.svg",
+  "SVG/More/Nintendo_SNES101_console.svg",
+  "SVG/More/Nintendo_SNES101_frontale.svg",
+  "SVG/More/Nintendo_SNES101_gamepad.svg",
+  "SVG/More/Nintendo_SNES101_pannello.svg",
+  "SVG/More/Nintendo_SNESMiniUS_console.svg",
+  "SVG/More/Nintendo_SNESMiniUS_frontale.svg",
+  "SVG/More/Nintendo_SNESMiniUS_gamepad.svg",
+  "SVG/More/Nintendo_SNESMiniUS_pannello.svg",
+  "SVG/More/Nintendo_SNESMini_console.svg",
+  "SVG/More/Nintendo_SNESMini_frontale.svg",
+  "SVG/More/Nintendo_SNESMini_gamepad.svg",
+  "SVG/More/Nintendo_SNESMini_logo.svg",
+  "SVG/More/Nintendo_SNESUS_console.svg",
+  "SVG/More/Nintendo_SNESUS_frontale.svg",
+  "SVG/More/Nintendo_SNESUS_gamepad.svg",
+  "SVG/More/Nintendo_SNESUS_pannello.svg",
   "SVG/More/Nintendo_SNES_cartuccia.svg",
   "SVG/More/Nintendo_SNES_console.svg",
   "SVG/More/Nintendo_SNES_frontale.svg",
   "SVG/More/Nintendo_SNES_gamepad.svg",
+  "SVG/More/Nintendo_Satellaview_console.svg",
+  "SVG/More/Nintendo_Satellaview_frontale.svg",
+  "SVG/More/Nintendo_Satellaview_gamepad.svg",
+  "SVG/More/Nintendo_Satellaview_modulo.svg",
+  "SVG/More/Nintendo_Satellaview_satellaview.svg",
+  "SVG/More/Nintendo_Switch2_Deep_base.svg",
+  "SVG/More/Nintendo_Switch2_Deep_comandi.svg",
+  "SVG/More/Nintendo_Switch2_Deep_dock.svg",
+  "SVG/More/Nintendo_Switch2_Deep_gamepad.svg",
+  "SVG/More/Nintendo_Switch2_Deep_joycon2.svg",
+  "SVG/More/Nintendo_Switch2_Deep_schermo.svg",
+  "SVG/More/Nintendo_Switch2_Launch_base.svg",
+  "SVG/More/Nintendo_Switch2_Launch_comandi.svg",
+  "SVG/More/Nintendo_Switch2_Launch_dock.svg",
+  "SVG/More/Nintendo_Switch2_Launch_gamepad.svg",
+  "SVG/More/Nintendo_Switch2_Launch_joycon2.svg",
+  "SVG/More/Nintendo_Switch2_Launch_pro.svg",
+  "SVG/More/Nintendo_Switch2_Launch_schermo.svg",
+  "SVG/More/Nintendo_Switch2_Pastel_base.svg",
+  "SVG/More/Nintendo_Switch2_Pastel_comandi.svg",
+  "SVG/More/Nintendo_Switch2_Pastel_dock.svg",
+  "SVG/More/Nintendo_Switch2_Pastel_gamepad.svg",
+  "SVG/More/Nintendo_Switch2_Pastel_joycon2.svg",
+  "SVG/More/Nintendo_Switch2_Pastel_schermo.svg",
+  "SVG/More/Nintendo_Switch2_Zelda_base.svg",
+  "SVG/More/Nintendo_Switch2_Zelda_comandi.svg",
+  "SVG/More/Nintendo_Switch2_Zelda_dock.svg",
+  "SVG/More/Nintendo_Switch2_Zelda_gamepad.svg",
+  "SVG/More/Nintendo_Switch2_Zelda_joycon2.svg",
+  "SVG/More/Nintendo_Switch2_Zelda_schermo.svg",
+  "SVG/More/Nintendo_SwitchLite_Blue_comandi.svg",
+  "SVG/More/Nintendo_SwitchLite_Blue_schermo.svg",
+  "SVG/More/Nintendo_SwitchLite_Coral_comandi.svg",
+  "SVG/More/Nintendo_SwitchLite_Coral_schermo.svg",
+  "SVG/More/Nintendo_SwitchLite_Grey_comandi.svg",
+  "SVG/More/Nintendo_SwitchLite_Grey_schermo.svg",
+  "SVG/More/Nintendo_SwitchLite_Hyrule_comandi.svg",
+  "SVG/More/Nintendo_SwitchLite_Hyrule_schermo.svg",
+  "SVG/More/Nintendo_SwitchLite_Turquoise_comandi.svg",
+  "SVG/More/Nintendo_SwitchLite_Turquoise_schermo.svg",
+  "SVG/More/Nintendo_SwitchLite_Yellow_comandi.svg",
+  "SVG/More/Nintendo_SwitchLite_Yellow_schermo.svg",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_base.svg",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_comandi.svg",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_dock.svg",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_gamepad.svg",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_joycon.svg",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_schermo.svg",
+  "SVG/More/Nintendo_SwitchOLED_Mario_base.svg",
+  "SVG/More/Nintendo_SwitchOLED_Mario_comandi.svg",
+  "SVG/More/Nintendo_SwitchOLED_Mario_dock.svg",
+  "SVG/More/Nintendo_SwitchOLED_Mario_gamepad.svg",
+  "SVG/More/Nintendo_SwitchOLED_Mario_joycon.svg",
+  "SVG/More/Nintendo_SwitchOLED_Mario_schermo.svg",
+  "SVG/More/Nintendo_SwitchOLED_Neon_base.svg",
+  "SVG/More/Nintendo_SwitchOLED_Neon_comandi.svg",
+  "SVG/More/Nintendo_SwitchOLED_Neon_dock.svg",
+  "SVG/More/Nintendo_SwitchOLED_Neon_gamepad.svg",
+  "SVG/More/Nintendo_SwitchOLED_Neon_joycon.svg",
+  "SVG/More/Nintendo_SwitchOLED_Neon_pro.svg",
+  "SVG/More/Nintendo_SwitchOLED_Neon_schermo.svg",
+  "SVG/More/Nintendo_SwitchOLED_White_base.svg",
+  "SVG/More/Nintendo_SwitchOLED_White_comandi.svg",
+  "SVG/More/Nintendo_SwitchOLED_White_dock.svg",
+  "SVG/More/Nintendo_SwitchOLED_White_gamepad.svg",
+  "SVG/More/Nintendo_SwitchOLED_White_joycon.svg",
+  "SVG/More/Nintendo_SwitchOLED_White_schermo.svg",
+  "SVG/More/Nintendo_Switch_Grey_base.svg",
+  "SVG/More/Nintendo_Switch_Grey_comandi.svg",
+  "SVG/More/Nintendo_Switch_Grey_dock.svg",
+  "SVG/More/Nintendo_Switch_Grey_gamepad.svg",
+  "SVG/More/Nintendo_Switch_Grey_joycon.svg",
+  "SVG/More/Nintendo_Switch_Grey_schermo.svg",
+  "SVG/More/Nintendo_Switch_Island_base.svg",
+  "SVG/More/Nintendo_Switch_Island_comandi.svg",
+  "SVG/More/Nintendo_Switch_Island_dock.svg",
+  "SVG/More/Nintendo_Switch_Island_gamepad.svg",
+  "SVG/More/Nintendo_Switch_Island_joycon.svg",
+  "SVG/More/Nintendo_Switch_Island_schermo.svg",
+  "SVG/More/Nintendo_Switch_Neon_base.svg",
+  "SVG/More/Nintendo_Switch_Neon_comandi.svg",
+  "SVG/More/Nintendo_Switch_Neon_dock.svg",
+  "SVG/More/Nintendo_Switch_Neon_gamepad.svg",
+  "SVG/More/Nintendo_Switch_Neon_joycon.svg",
+  "SVG/More/Nintendo_Switch_Neon_pro.svg",
+  "SVG/More/Nintendo_Switch_Neon_schermo.svg",
   "SVG/More/Nintendo_Virtual_Boy_gamepad.svg",
   "SVG/More/Nintendo_Virtual_Boy_schermo.svg",
   "SVG/More/Nintendo_Virtual_Boy_visore.svg",
+  "SVG/More/Nintendo_WiiU_Basic_comandi.svg",
+  "SVG/More/Nintendo_WiiU_Basic_console.svg",
+  "SVG/More/Nintendo_WiiU_Basic_frontale.svg",
+  "SVG/More/Nintendo_WiiU_Basic_schermo.svg",
+  "SVG/More/Nintendo_WiiU_Basic_wiipad.svg",
+  "SVG/More/Nintendo_WiiU_Premium_comandi.svg",
+  "SVG/More/Nintendo_WiiU_Premium_console.svg",
+  "SVG/More/Nintendo_WiiU_Premium_frontale.svg",
+  "SVG/More/Nintendo_WiiU_Premium_schermo.svg",
+  "SVG/More/Nintendo_WiiU_Premium_wiipad.svg",
+  "SVG/More/Nintendo_Wii_Black_base.svg",
+  "SVG/More/Nintendo_Wii_Black_console.svg",
+  "SVG/More/Nintendo_Wii_Black_frontale.svg",
+  "SVG/More/Nintendo_Wii_Black_gamepad.svg",
+  "SVG/More/Nintendo_Wii_Black_nunchuk.svg",
+  "SVG/More/Nintendo_Wii_Black_telecomando.svg",
+  "SVG/More/Nintendo_Wii_Blue_console.svg",
+  "SVG/More/Nintendo_Wii_Blue_frontale.svg",
+  "SVG/More/Nintendo_Wii_Blue_gamepad.svg",
+  "SVG/More/Nintendo_Wii_Blue_nunchuk.svg",
+  "SVG/More/Nintendo_Wii_Blue_pannello.svg",
+  "SVG/More/Nintendo_Wii_Blue_telecomando.svg",
+  "SVG/More/Nintendo_Wii_Family_console.svg",
+  "SVG/More/Nintendo_Wii_Family_frontale.svg",
+  "SVG/More/Nintendo_Wii_Family_gamepad.svg",
+  "SVG/More/Nintendo_Wii_Family_nunchuk.svg",
+  "SVG/More/Nintendo_Wii_Family_pannello.svg",
+  "SVG/More/Nintendo_Wii_Family_telecomando.svg",
+  "SVG/More/Nintendo_Wii_Mini_console.svg",
+  "SVG/More/Nintendo_Wii_Mini_frontale.svg",
+  "SVG/More/Nintendo_Wii_Mini_gamepad.svg",
+  "SVG/More/Nintendo_Wii_Mini_nunchuk.svg",
+  "SVG/More/Nintendo_Wii_Mini_pannello.svg",
+  "SVG/More/Nintendo_Wii_Mini_telecomando.svg",
+  "SVG/More/Nintendo_Wii_Red_base.svg",
+  "SVG/More/Nintendo_Wii_Red_console.svg",
+  "SVG/More/Nintendo_Wii_Red_frontale.svg",
+  "SVG/More/Nintendo_Wii_Red_gamepad.svg",
+  "SVG/More/Nintendo_Wii_Red_nunchuk.svg",
+  "SVG/More/Nintendo_Wii_Red_telecomando.svg",
+  "SVG/More/Nintendo_Wii_White_base.svg",
+  "SVG/More/Nintendo_Wii_White_console.svg",
+  "SVG/More/Nintendo_Wii_White_frontale.svg",
+  "SVG/More/Nintendo_Wii_White_gamepad.svg",
+  "SVG/More/Nintendo_Wii_White_nunchuk.svg",
+  "SVG/More/Nintendo_Wii_White_telecomando.svg",
+  "SVG/More/Nintendo_iQue_comandi.svg",
+  "SVG/More/Nintendo_iQue_gamepad.svg",
   "SVG/More/Olivetti_M10_monitor.svg",
   "SVG/More/Olivetti_M10_targhetta.svg",
   "SVG/More/Olivetti_M10_tastiera.svg",
@@ -4234,22 +4816,135 @@ const previewIds = [
   "NeXTstationColor",
   "NeXTstationTurbo",
   "NeXTstationTurboColor",
+  "Nintendo_2DS_Blue",
+  "Nintendo_2DS_Red",
+  "Nintendo_3DSXL_Blue",
+  "Nintendo_3DSXL_Red",
+  "Nintendo_3DS_Aqua",
+  "Nintendo_3DS_Black",
   "Nintendo_64",
+  "Nintendo_64_DD",
+  "Nintendo_64_Fire",
+  "Nintendo_64_Grape",
+  "Nintendo_64_Ice",
+  "Nintendo_64_Jungle",
+  "Nintendo_64_PikaBlue",
+  "Nintendo_64_PikaOrange",
+  "Nintendo_64_Smoke",
+  "Nintendo_64_Watermelon",
+  "Nintendo_AVFamicom",
+  "Nintendo_Block",
+  "Nintendo_CTG15",
+  "Nintendo_CTG6_S",
+  "Nintendo_CTG6_V",
+  "Nintendo_ComputerTV",
+  "Nintendo_DSLite_Black",
+  "Nintendo_DSLite_Pink",
+  "Nintendo_DSLite_White",
+  "Nintendo_DS_Blue",
+  "Nintendo_DS_Silver",
+  "Nintendo_DSiXL_Brown",
+  "Nintendo_DSiXL_Wine",
+  "Nintendo_DSi_Black",
+  "Nintendo_DSi_Blue",
+  "Nintendo_DSi_White",
+  "Nintendo_DiskSystem",
   "Nintendo_Famicom",
+  "Nintendo_FamicomMini",
   "Nintendo_GBA",
+  "Nintendo_GBASP_Classic",
+  "Nintendo_GBASP_Cobalt",
+  "Nintendo_GBASP_Graphite",
+  "Nintendo_GBASP_Pearl",
+  "Nintendo_GBASP_Silver",
+  "Nintendo_GBA_Black",
+  "Nintendo_GBA_Glacier",
+  "Nintendo_GBA_White",
   "Nintendo_GBC_Atomic",
   "Nintendo_GBC_Berry",
   "Nintendo_GBC_Dandelion",
   "Nintendo_GBC_Grape",
   "Nintendo_GBC_Kiwi",
   "Nintendo_GBC_Teal",
+  "Nintendo_GWBall",
+  "Nintendo_GWBoxing",
+  "Nintendo_GWBros",
+  "Nintendo_GWMario",
+  "Nintendo_GWOctopus",
+  "Nintendo_GWZelda",
   "Nintendo_GW_DK52",
+  "Nintendo_GameBoyLight_Gold",
+  "Nintendo_GameBoyLight_SilverLight",
+  "Nintendo_GameBoyPocket_Black",
+  "Nintendo_GameBoyPocket_Red",
+  "Nintendo_GameBoyPocket_Silver",
   "Nintendo_GameCube",
+  "Nintendo_GameCube_Jet",
+  "Nintendo_GameCube_Pearl",
+  "Nintendo_GameCube_Platinum",
+  "Nintendo_GameCube_Player",
+  "Nintendo_GameCube_Q",
+  "Nintendo_GameCube_Spice",
   "Nintendo_Game_Boy",
+  "Nintendo_Game_Boy_Black",
+  "Nintendo_Game_Boy_Blue",
+  "Nintendo_Game_Boy_Clear",
+  "Nintendo_Game_Boy_Green",
+  "Nintendo_Game_Boy_Red",
+  "Nintendo_Game_Boy_Yellow",
+  "Nintendo_Micro_Black",
+  "Nintendo_Micro_FC",
+  "Nintendo_Micro_Pink",
+  "Nintendo_Micro_Silver",
   "Nintendo_NES",
+  "Nintendo_NES101",
+  "Nintendo_NESMini",
+  "Nintendo_New2DSXL_Black",
+  "Nintendo_New2DSXL_White",
+  "Nintendo_New3DSXL_Black",
+  "Nintendo_New3DSXL_Blue",
+  "Nintendo_New3DS_Black",
+  "Nintendo_New3DS_White",
+  "Nintendo_PokemonMini_Blue",
+  "Nintendo_PokemonMini_Green",
+  "Nintendo_PokemonMini_Purple",
   "Nintendo_Racing_112",
+  "Nintendo_SFC",
+  "Nintendo_SFCJr",
+  "Nintendo_SFCMini",
   "Nintendo_SNES",
+  "Nintendo_SNES101",
+  "Nintendo_SNESMini",
+  "Nintendo_SNESMiniUS",
+  "Nintendo_SNESUS",
+  "Nintendo_Satellaview",
+  "Nintendo_Switch2_Deep",
+  "Nintendo_Switch2_Launch",
+  "Nintendo_Switch2_Pastel",
+  "Nintendo_Switch2_Zelda",
+  "Nintendo_SwitchLite_Blue",
+  "Nintendo_SwitchLite_Coral",
+  "Nintendo_SwitchLite_Grey",
+  "Nintendo_SwitchLite_Hyrule",
+  "Nintendo_SwitchLite_Turquoise",
+  "Nintendo_SwitchLite_Yellow",
+  "Nintendo_SwitchOLED_Kingdom",
+  "Nintendo_SwitchOLED_Mario",
+  "Nintendo_SwitchOLED_Neon",
+  "Nintendo_SwitchOLED_White",
+  "Nintendo_Switch_Grey",
+  "Nintendo_Switch_Island",
+  "Nintendo_Switch_Neon",
   "Nintendo_Virtual_Boy",
+  "Nintendo_WiiU_Basic",
+  "Nintendo_WiiU_Premium",
+  "Nintendo_Wii_Black",
+  "Nintendo_Wii_Blue",
+  "Nintendo_Wii_Family",
+  "Nintendo_Wii_Mini",
+  "Nintendo_Wii_Red",
+  "Nintendo_Wii_White",
+  "Nintendo_iQue",
   "Olivetti_M10",
   "Olivetti_M15",
   "Olivetti_M15Plus",
@@ -5531,6 +6226,138 @@ const monitorViews = {
     "path": "SVG/Monitor/Panasonic_FSA1GT_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Panasonic_FSA1GT_monitor.webp"
   },
+  "Nintendo_Wii_Mini": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_Wii_Mini_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Wii_Mini_monitor.webp"
+  },
+  "Nintendo_SFC": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_SFC_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SFC_monitor.webp"
+  },
+  "Nintendo_SNESUS": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_SNESUS_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SNESUS_monitor.webp"
+  },
+  "Nintendo_SFCJr": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_SFCJr_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SFCJr_monitor.webp"
+  },
+  "Nintendo_SNES101": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_SNES101_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SNES101_monitor.webp"
+  },
+  "Nintendo_64_Ice": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_Ice_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_Ice_monitor.webp"
+  },
+  "Nintendo_64_Grape": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_Grape_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_Grape_monitor.webp"
+  },
+  "Nintendo_64_Jungle": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_Jungle_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_Jungle_monitor.webp"
+  },
+  "Nintendo_64_Smoke": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_Smoke_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_Smoke_monitor.webp"
+  },
+  "Nintendo_64_Fire": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_Fire_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_Fire_monitor.webp"
+  },
+  "Nintendo_64_Watermelon": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_Watermelon_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_Watermelon_monitor.webp"
+  },
+  "Nintendo_64_DD": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_DD_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_DD_monitor.webp"
+  },
+  "Nintendo_iQue": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_iQue_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_iQue_monitor.webp"
+  },
+  "Nintendo_GameCube_Jet": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_GameCube_Jet_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_GameCube_Jet_monitor.webp"
+  },
+  "Nintendo_GameCube_Spice": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_GameCube_Spice_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_GameCube_Spice_monitor.webp"
+  },
+  "Nintendo_GameCube_Platinum": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_GameCube_Platinum_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_GameCube_Platinum_monitor.webp"
+  },
+  "Nintendo_GameCube_Pearl": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_GameCube_Pearl_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_GameCube_Pearl_monitor.webp"
+  },
+  "Nintendo_GameCube_Player": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_GameCube_Player_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_GameCube_Player_monitor.webp"
+  },
+  "Nintendo_GameCube_Q": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_GameCube_Q_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_GameCube_Q_monitor.webp"
+  },
+  "Nintendo_Satellaview": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_Satellaview_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Satellaview_monitor.webp"
+  },
+  "Nintendo_64_PikaBlue": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_PikaBlue_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_PikaBlue_monitor.webp"
+  },
+  "Nintendo_64_PikaOrange": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Nintendo_64_PikaOrange_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_64_PikaOrange_monitor.webp"
+  },
   "Microsoft_Xbox_Skeleton": {
     "display": "KX14",
     "name": "Sony KX-14CP1",
@@ -6455,6 +7282,54 @@ const monitorViews = {
     "path": "SVG/Monitor/Timex_Sinclair_2068_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Timex_Sinclair_2068_monitor.webp"
   },
+  "Nintendo_DiskSystem": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Nintendo_DiskSystem_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_DiskSystem_monitor.webp"
+  },
+  "Nintendo_AVFamicom": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Nintendo_AVFamicom_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_AVFamicom_monitor.webp"
+  },
+  "Nintendo_NES101": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Nintendo_NES101_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_NES101_monitor.webp"
+  },
+  "Nintendo_CTG6_S": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Nintendo_CTG6_S_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_CTG6_S_monitor.webp"
+  },
+  "Nintendo_CTG6_V": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Nintendo_CTG6_V_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_CTG6_V_monitor.webp"
+  },
+  "Nintendo_CTG15": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Nintendo_CTG15_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_CTG15_monitor.webp"
+  },
+  "Nintendo_Block": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Nintendo_Block_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Block_monitor.webp"
+  },
+  "Nintendo_ComputerTV": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Nintendo_ComputerTV_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_ComputerTV_monitor.webp"
+  },
   "RCA_Studio_II": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
@@ -6886,6 +7761,144 @@ const monitorViews = {
     "name": "Tandy CM-8",
     "path": "SVG/Monitor/TRS-80_CoCo3_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/TRS-80_CoCo3_monitor.webp"
+  },
+  "Nintendo_Switch_Neon": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Switch_Neon_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Switch_Neon_monitor.webp"
+  },
+  "Nintendo_Switch_Grey": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Switch_Grey_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Switch_Grey_monitor.webp"
+  },
+  "Nintendo_Switch_Island": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Switch_Island_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Switch_Island_monitor.webp"
+  },
+  "Nintendo_SwitchOLED_White": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_SwitchOLED_White_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SwitchOLED_White_monitor.webp"
+  },
+  "Nintendo_SwitchOLED_Neon": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_SwitchOLED_Neon_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SwitchOLED_Neon_monitor.webp"
+  },
+  "Nintendo_SwitchOLED_Kingdom": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_SwitchOLED_Kingdom_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SwitchOLED_Kingdom_monitor.webp"
+  },
+  "Nintendo_SwitchOLED_Mario": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_SwitchOLED_Mario_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SwitchOLED_Mario_monitor.webp"
+  },
+  "Nintendo_Switch2_Launch": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Switch2_Launch_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Switch2_Launch_monitor.webp"
+  },
+  "Nintendo_Switch2_Pastel": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Switch2_Pastel_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Switch2_Pastel_monitor.webp"
+  },
+  "Nintendo_Switch2_Deep": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Switch2_Deep_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Switch2_Deep_monitor.webp"
+  },
+  "Nintendo_Switch2_Zelda": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Switch2_Zelda_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Switch2_Zelda_monitor.webp"
+  },
+  "Nintendo_Wii_White": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Wii_White_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Wii_White_monitor.webp"
+  },
+  "Nintendo_Wii_Black": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Wii_Black_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Wii_Black_monitor.webp"
+  },
+  "Nintendo_Wii_Red": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Wii_Red_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Wii_Red_monitor.webp"
+  },
+  "Nintendo_Wii_Family": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Wii_Family_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Wii_Family_monitor.webp"
+  },
+  "Nintendo_Wii_Blue": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_Wii_Blue_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_Wii_Blue_monitor.webp"
+  },
+  "Nintendo_WiiU_Basic": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_WiiU_Basic_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_WiiU_Basic_monitor.webp"
+  },
+  "Nintendo_WiiU_Premium": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_WiiU_Premium_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_WiiU_Premium_monitor.webp"
+  },
+  "Nintendo_FamicomMini": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_FamicomMini_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_FamicomMini_monitor.webp"
+  },
+  "Nintendo_NESMini": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_NESMini_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_NESMini_monitor.webp"
+  },
+  "Nintendo_SNESMini": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_SNESMini_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SNESMini_monitor.webp"
+  },
+  "Nintendo_SNESMiniUS": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_SNESMiniUS_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SNESMiniUS_monitor.webp"
+  },
+  "Nintendo_SFCMini": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Nintendo_SFCMini_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Nintendo_SFCMini_monitor.webp"
   },
   "Microsoft_Xbox360_Core": {
     "display": "Wide",
@@ -12224,6 +13237,1631 @@ const powerViews = {
     "label": "Extended Color BASIC 2.0 · 256 × 192",
     "thumb": "gallery/thumbs/Accesi/TRS-80_CoCo3_monitor_acceso.webp"
   },
+  "SVG/Nintendo_Switch_Neon.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Neon_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch_Neon_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Switch_Neon_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Neon_monitor_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch_Neon_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Switch_Neon_base.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Neon_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch_Neon_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Neon_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch_Neon_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Neon_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_Switch_Grey.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Grey_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch_Grey_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Switch_Grey_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Grey_monitor_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch_Grey_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Switch_Grey_base.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Grey_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch_Grey_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Grey_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch_Grey_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Grey_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_Switch_Island.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Island_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch_Island_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Switch_Island_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Island_monitor_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch_Island_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Switch_Island_base.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Island_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch_Island_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Island_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch_Island_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch_Island_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchLite_Turquoise.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Turquoise_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchLite_Turquoise_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchLite_Turquoise_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Turquoise_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchLite_Grey.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Grey_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchLite_Grey_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchLite_Grey_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Grey_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchLite_Yellow.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Yellow_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchLite_Yellow_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchLite_Yellow_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Yellow_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchLite_Coral.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Coral_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchLite_Coral_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchLite_Coral_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Coral_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchLite_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Blue_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchLite_Blue_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchLite_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Blue_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchLite_Hyrule.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Hyrule_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchLite_Hyrule_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchLite_Hyrule_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchLite_Hyrule_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchOLED_White.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_White_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchOLED_White_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SwitchOLED_White_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_White_monitor_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchOLED_White_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchOLED_White_base.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_White_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_SwitchOLED_White_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_White_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_SwitchOLED_White_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_White_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchOLED_Neon.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Neon_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Neon_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SwitchOLED_Neon_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Neon_monitor_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Neon_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Neon_base.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Neon_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Neon_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Neon_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Neon_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Neon_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchOLED_Kingdom.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Kingdom_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SwitchOLED_Kingdom_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_monitor_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Kingdom_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_base.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_SwitchOLED_Mario.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Mario_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Mario_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SwitchOLED_Mario_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Mario_monitor_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Mario_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Mario_base.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Mario_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Mario_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Mario_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_SwitchOLED_Mario_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_SwitchOLED_Mario_schermo_acceso.svg",
+    "label": "Nintendo Switch · menu HOME · 1280 × 720"
+  },
+  "SVG/Nintendo_Switch2_Launch.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Launch_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch2_Launch_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Switch2_Launch_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Launch_monitor_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch2_Launch_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Switch2_Launch_base.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Launch_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch2_Launch_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Launch_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch2_Launch_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Launch_schermo_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080"
+  },
+  "SVG/Nintendo_Switch2_Pastel.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Pastel_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch2_Pastel_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Switch2_Pastel_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Pastel_monitor_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch2_Pastel_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Switch2_Pastel_base.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Pastel_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch2_Pastel_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Pastel_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch2_Pastel_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Pastel_schermo_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080"
+  },
+  "SVG/Nintendo_Switch2_Deep.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Deep_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch2_Deep_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Switch2_Deep_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Deep_monitor_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch2_Deep_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Switch2_Deep_base.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Deep_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch2_Deep_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Deep_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch2_Deep_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Deep_schermo_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080"
+  },
+  "SVG/Nintendo_Switch2_Zelda.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Zelda_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch2_Zelda_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Switch2_Zelda_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Zelda_monitor_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Switch2_Zelda_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Switch2_Zelda_base.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Zelda_base_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch2_Zelda_dock.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Zelda_dock_acceso.svg"
+  },
+  "SVG/More/Nintendo_Switch2_Zelda_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Switch2_Zelda_schermo_acceso.svg",
+    "label": "Nintendo Switch 2 · menu HOME · 1920 × 1080"
+  },
+  "SVG/Nintendo_DS_Silver.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Silver_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DS_Silver_acceso.webp"
+  },
+  "SVG/More/Nintendo_DS_Silver_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Silver_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_DS_Silver_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Silver_schermo_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DS_Silver_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Silver_superiore_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DS_Silver_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Silver_touch_acceso.svg",
+    "label": "Nintendo DS · avvio · 256 × 192"
+  },
+  "SVG/Nintendo_DS_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Blue_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DS_Blue_acceso.webp"
+  },
+  "SVG/More/Nintendo_DS_Blue_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Blue_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_DS_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Blue_schermo_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DS_Blue_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Blue_superiore_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DS_Blue_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DS_Blue_touch_acceso.svg",
+    "label": "Nintendo DS · avvio · 256 × 192"
+  },
+  "SVG/Nintendo_DSLite_White.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_White_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DSLite_White_acceso.webp"
+  },
+  "SVG/More/Nintendo_DSLite_White_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_White_schermo_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSLite_White_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_White_superiore_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSLite_White_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_White_touch_acceso.svg",
+    "label": "Nintendo DS · avvio · 256 × 192"
+  },
+  "SVG/Nintendo_DSLite_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_Black_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DSLite_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_DSLite_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_Black_schermo_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSLite_Black_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_Black_superiore_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSLite_Black_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_Black_touch_acceso.svg",
+    "label": "Nintendo DS · avvio · 256 × 192"
+  },
+  "SVG/Nintendo_DSLite_Pink.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_Pink_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DSLite_Pink_acceso.webp"
+  },
+  "SVG/More/Nintendo_DSLite_Pink_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_Pink_schermo_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSLite_Pink_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_Pink_superiore_acceso.svg",
+    "label": "Nintendo DS · calendario · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSLite_Pink_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DSLite_Pink_touch_acceso.svg",
+    "label": "Nintendo DS · avvio · 256 × 192"
+  },
+  "SVG/Nintendo_DSi_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_Black_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DSi_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_DSi_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_Black_schermo_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSi_Black_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_Black_superiore_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSi_Black_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_Black_touch_acceso.svg",
+    "label": "Nintendo DSi · applicazioni · 256 × 192"
+  },
+  "SVG/Nintendo_DSi_White.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_White_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DSi_White_acceso.webp"
+  },
+  "SVG/More/Nintendo_DSi_White_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_White_schermo_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSi_White_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_White_superiore_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSi_White_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_White_touch_acceso.svg",
+    "label": "Nintendo DSi · applicazioni · 256 × 192"
+  },
+  "SVG/Nintendo_DSi_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_Blue_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DSi_Blue_acceso.webp"
+  },
+  "SVG/More/Nintendo_DSi_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_Blue_schermo_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSi_Blue_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_Blue_superiore_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSi_Blue_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DSi_Blue_touch_acceso.svg",
+    "label": "Nintendo DSi · applicazioni · 256 × 192"
+  },
+  "SVG/Nintendo_DSiXL_Wine.svg": {
+    "path": "SVG/Accesi/Nintendo_DSiXL_Wine_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DSiXL_Wine_acceso.webp"
+  },
+  "SVG/More/Nintendo_DSiXL_Wine_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DSiXL_Wine_schermo_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSiXL_Wine_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DSiXL_Wine_superiore_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSiXL_Wine_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DSiXL_Wine_touch_acceso.svg",
+    "label": "Nintendo DSi · applicazioni · 256 × 192"
+  },
+  "SVG/Nintendo_DSiXL_Brown.svg": {
+    "path": "SVG/Accesi/Nintendo_DSiXL_Brown_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DSiXL_Brown_acceso.webp"
+  },
+  "SVG/More/Nintendo_DSiXL_Brown_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_DSiXL_Brown_schermo_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSiXL_Brown_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_DSiXL_Brown_superiore_acceso.svg",
+    "label": "Nintendo DSi · album · 256 × 192"
+  },
+  "SVG/More/Nintendo_DSiXL_Brown_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_DSiXL_Brown_touch_acceso.svg",
+    "label": "Nintendo DSi · applicazioni · 256 × 192"
+  },
+  "SVG/Nintendo_3DS_Aqua.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Aqua_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_3DS_Aqua_acceso.webp"
+  },
+  "SVG/More/Nintendo_3DS_Aqua_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Aqua_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_3DS_Aqua_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Aqua_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_3DS_Aqua_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Aqua_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_3DS_Aqua_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Aqua_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_3DS_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Black_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_3DS_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_3DS_Black_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Black_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_3DS_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Black_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_3DS_Black_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Black_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_3DS_Black_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_3DS_Black_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_3DSXL_Red.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Red_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_3DSXL_Red_acceso.webp"
+  },
+  "SVG/More/Nintendo_3DSXL_Red_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Red_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_3DSXL_Red_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Red_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_3DSXL_Red_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Red_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_3DSXL_Red_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Red_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_3DSXL_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Blue_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_3DSXL_Blue_acceso.webp"
+  },
+  "SVG/More/Nintendo_3DSXL_Blue_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Blue_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_3DSXL_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Blue_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_3DSXL_Blue_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Blue_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_3DSXL_Blue_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_3DSXL_Blue_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_2DS_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Blue_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_2DS_Blue_acceso.webp"
+  },
+  "SVG/More/Nintendo_2DS_Blue_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Blue_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_2DS_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Blue_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_2DS_Blue_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Blue_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_2DS_Blue_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Blue_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_2DS_Red.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Red_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_2DS_Red_acceso.webp"
+  },
+  "SVG/More/Nintendo_2DS_Red_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Red_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_2DS_Red_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Red_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_2DS_Red_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Red_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_2DS_Red_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_2DS_Red_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_New3DS_White.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_White_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_New3DS_White_acceso.webp"
+  },
+  "SVG/More/Nintendo_New3DS_White_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_White_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_New3DS_White_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_White_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New3DS_White_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_White_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New3DS_White_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_White_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_New3DS_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_Black_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_New3DS_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_New3DS_Black_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_Black_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_New3DS_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_Black_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New3DS_Black_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_Black_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New3DS_Black_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DS_Black_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_New3DSXL_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Blue_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_New3DSXL_Blue_acceso.webp"
+  },
+  "SVG/More/Nintendo_New3DSXL_Blue_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Blue_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_New3DSXL_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Blue_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New3DSXL_Blue_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Blue_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New3DSXL_Blue_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Blue_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_New3DSXL_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Black_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_New3DSXL_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_New3DSXL_Black_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Black_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_New3DSXL_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Black_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New3DSXL_Black_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Black_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New3DSXL_Black_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_New3DSXL_Black_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_New2DSXL_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_Black_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_New2DSXL_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_New2DSXL_Black_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_Black_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_New2DSXL_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_Black_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New2DSXL_Black_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_Black_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New2DSXL_Black_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_Black_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_New2DSXL_White.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_White_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_New2DSXL_White_acceso.webp"
+  },
+  "SVG/More/Nintendo_New2DSXL_White_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_White_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_New2DSXL_White_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_White_schermo_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New2DSXL_White_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_White_superiore_acceso.svg",
+    "label": "Nintendo 3DS · fotocamera · 400 × 240"
+  },
+  "SVG/More/Nintendo_New2DSXL_White_touch.svg": {
+    "path": "SVG/Accesi/Nintendo_New2DSXL_White_touch_acceso.svg",
+    "label": "Nintendo 3DS · menu HOME · 320 × 240"
+  },
+  "SVG/Nintendo_Game_Boy_Red.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Red_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Game_Boy_Red_acceso.webp"
+  },
+  "SVG/More/Nintendo_Game_Boy_Red_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Red_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_Game_Boy_Yellow.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Yellow_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Game_Boy_Yellow_acceso.webp"
+  },
+  "SVG/More/Nintendo_Game_Boy_Yellow_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Yellow_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_Game_Boy_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Black_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Game_Boy_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_Game_Boy_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Black_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_Game_Boy_Green.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Green_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Game_Boy_Green_acceso.webp"
+  },
+  "SVG/More/Nintendo_Game_Boy_Green_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Green_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_Game_Boy_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Blue_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Game_Boy_Blue_acceso.webp"
+  },
+  "SVG/More/Nintendo_Game_Boy_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Blue_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_Game_Boy_Clear.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Clear_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Game_Boy_Clear_acceso.webp"
+  },
+  "SVG/More/Nintendo_Game_Boy_Clear_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Clear_comandi_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/More/Nintendo_Game_Boy_Clear_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Game_Boy_Clear_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_GameBoyPocket_Silver.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyPocket_Silver_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameBoyPocket_Silver_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameBoyPocket_Silver_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyPocket_Silver_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_GameBoyPocket_Red.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyPocket_Red_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameBoyPocket_Red_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameBoyPocket_Red_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyPocket_Red_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_GameBoyPocket_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyPocket_Black_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameBoyPocket_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameBoyPocket_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyPocket_Black_schermo_acceso.svg",
+    "label": "Game Boy · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_GameBoyLight_Gold.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyLight_Gold_acceso.svg",
+    "label": "Game Boy Light · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameBoyLight_Gold_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameBoyLight_Gold_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyLight_Gold_schermo_acceso.svg",
+    "label": "Game Boy Light · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_GameBoyLight_SilverLight.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyLight_SilverLight_acceso.svg",
+    "label": "Game Boy Light · immersione · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameBoyLight_SilverLight_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameBoyLight_SilverLight_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GameBoyLight_SilverLight_schermo_acceso.svg",
+    "label": "Game Boy Light · immersione · 160 × 144"
+  },
+  "SVG/Nintendo_GBA_Glacier.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_Glacier_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GBA_Glacier_acceso.webp"
+  },
+  "SVG/More/Nintendo_GBA_Glacier_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_Glacier_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_GBA_Glacier_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_Glacier_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_GBA_White.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_White_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GBA_White_acceso.webp"
+  },
+  "SVG/More/Nintendo_GBA_White_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_White_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_GBA_White_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_White_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_GBA_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_Black_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GBA_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_GBA_Black_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_Black_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_GBA_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GBA_Black_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_GBASP_Cobalt.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Cobalt_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GBASP_Cobalt_acceso.webp"
+  },
+  "SVG/More/Nintendo_GBASP_Cobalt_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Cobalt_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_GBASP_Cobalt_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Cobalt_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_GBASP_Silver.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Silver_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GBASP_Silver_acceso.webp"
+  },
+  "SVG/More/Nintendo_GBASP_Silver_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Silver_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_GBASP_Silver_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Silver_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_GBASP_Classic.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Classic_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GBASP_Classic_acceso.webp"
+  },
+  "SVG/More/Nintendo_GBASP_Classic_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Classic_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_GBASP_Classic_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Classic_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_GBASP_Pearl.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Pearl_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GBASP_Pearl_acceso.webp"
+  },
+  "SVG/More/Nintendo_GBASP_Pearl_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Pearl_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_GBASP_Pearl_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Pearl_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_GBASP_Graphite.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Graphite_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GBASP_Graphite_acceso.webp"
+  },
+  "SVG/More/Nintendo_GBASP_Graphite_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Graphite_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_GBASP_Graphite_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GBASP_Graphite_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_Micro_Silver.svg": {
+    "path": "SVG/Accesi/Nintendo_Micro_Silver_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Micro_Silver_acceso.webp"
+  },
+  "SVG/More/Nintendo_Micro_Silver_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Micro_Silver_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_Micro_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_Micro_Black_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Micro_Black_acceso.webp"
+  },
+  "SVG/More/Nintendo_Micro_Black_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Micro_Black_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_Micro_Pink.svg": {
+    "path": "SVG/Accesi/Nintendo_Micro_Pink_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Micro_Pink_acceso.webp"
+  },
+  "SVG/More/Nintendo_Micro_Pink_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Micro_Pink_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_Micro_FC.svg": {
+    "path": "SVG/Accesi/Nintendo_Micro_FC_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Micro_FC_acceso.webp"
+  },
+  "SVG/More/Nintendo_Micro_FC_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_Micro_FC_schermo_acceso.svg",
+    "label": "Game Boy Advance · l’arcipelago · 240 × 160"
+  },
+  "SVG/Nintendo_Wii_White.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_White_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_White_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Wii_White_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_White_monitor_acceso.svg",
+    "label": "Wii · canali · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_White_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Wii_White_console.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_White_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_White_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_White_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_White_gamepad.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_White_gamepad_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_White_telecomando.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_White_telecomando_acceso.svg"
+  },
+  "SVG/Nintendo_Wii_Black.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Black_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Black_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Wii_Black_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Black_monitor_acceso.svg",
+    "label": "Wii · canali · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Black_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Wii_Black_console.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Black_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Black_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Black_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Black_gamepad.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Black_gamepad_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Black_telecomando.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Black_telecomando_acceso.svg"
+  },
+  "SVG/Nintendo_Wii_Red.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Red_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Red_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Wii_Red_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Red_monitor_acceso.svg",
+    "label": "Wii · canali · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Red_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Wii_Red_console.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Red_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Red_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Red_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Red_gamepad.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Red_gamepad_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Red_telecomando.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Red_telecomando_acceso.svg"
+  },
+  "SVG/Nintendo_Wii_Family.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Family_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Family_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Wii_Family_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Family_monitor_acceso.svg",
+    "label": "Wii · canali · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Family_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Wii_Family_console.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Family_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Family_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Family_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Family_gamepad.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Family_gamepad_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Family_telecomando.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Family_telecomando_acceso.svg"
+  },
+  "SVG/Nintendo_Wii_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Blue_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Blue_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Wii_Blue_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Blue_monitor_acceso.svg",
+    "label": "Wii · canali · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Blue_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Wii_Blue_console.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Blue_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Blue_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Blue_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Blue_gamepad.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Blue_gamepad_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Blue_telecomando.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Blue_telecomando_acceso.svg"
+  },
+  "SVG/Nintendo_Wii_Mini.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Mini_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Mini_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Wii_Mini_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Mini_monitor_acceso.svg",
+    "label": "Wii · canali · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Wii_Mini_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Wii_Mini_console.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Mini_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Mini_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Mini_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Mini_gamepad.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Mini_gamepad_acceso.svg"
+  },
+  "SVG/More/Nintendo_Wii_Mini_telecomando.svg": {
+    "path": "SVG/Accesi/Nintendo_Wii_Mini_telecomando_acceso.svg"
+  },
+  "SVG/Nintendo_WiiU_Basic.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Basic_acceso.svg",
+    "label": "Wii U GamePad · software · 854 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_WiiU_Basic_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_WiiU_Basic_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Basic_monitor_acceso.svg",
+    "label": "Wii U · piazza · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_WiiU_Basic_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_WiiU_Basic_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Basic_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_WiiU_Basic_console.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Basic_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_WiiU_Basic_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Basic_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_WiiU_Basic_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Basic_schermo_acceso.svg",
+    "label": "Wii U GamePad · software · 854 × 480"
+  },
+  "SVG/More/Nintendo_WiiU_Basic_wiipad.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Basic_wiipad_acceso.svg",
+    "label": "Wii U GamePad · software · 854 × 480"
+  },
+  "SVG/Nintendo_WiiU_Premium.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Premium_acceso.svg",
+    "label": "Wii U GamePad · software · 854 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_WiiU_Premium_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_WiiU_Premium_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Premium_monitor_acceso.svg",
+    "label": "Wii U · piazza · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_WiiU_Premium_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_WiiU_Premium_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Premium_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_WiiU_Premium_console.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Premium_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_WiiU_Premium_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Premium_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_WiiU_Premium_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Premium_schermo_acceso.svg",
+    "label": "Wii U GamePad · software · 854 × 480"
+  },
+  "SVG/More/Nintendo_WiiU_Premium_wiipad.svg": {
+    "path": "SVG/Accesi/Nintendo_WiiU_Premium_wiipad_acceso.svg",
+    "label": "Wii U GamePad · software · 854 × 480"
+  },
+  "SVG/Nintendo_DiskSystem.svg": {
+    "path": "SVG/Accesi/Nintendo_DiskSystem_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DiskSystem_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_DiskSystem_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_DiskSystem_monitor_acceso.svg",
+    "label": "Famicom · volo al tramonto · 256 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_DiskSystem_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_DiskSystem_console.svg": {
+    "path": "SVG/Accesi/Nintendo_DiskSystem_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_DiskSystem_lettore.svg": {
+    "path": "SVG/Accesi/Nintendo_DiskSystem_lettore_acceso.svg"
+  },
+  "SVG/Nintendo_FamicomMini.svg": {
+    "path": "SVG/Accesi/Nintendo_FamicomMini_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_FamicomMini_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_FamicomMini_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_FamicomMini_monitor_acceso.svg",
+    "label": "Classic Mini · selezione · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_FamicomMini_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_FamicomMini_console.svg": {
+    "path": "SVG/Accesi/Nintendo_FamicomMini_console_acceso.svg"
+  },
+  "SVG/Nintendo_NESMini.svg": {
+    "path": "SVG/Accesi/Nintendo_NESMini_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_NESMini_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_NESMini_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_NESMini_monitor_acceso.svg",
+    "label": "Classic Mini · selezione · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_NESMini_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_NESMini_console.svg": {
+    "path": "SVG/Accesi/Nintendo_NESMini_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_NESMini_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_NESMini_frontale_acceso.svg"
+  },
+  "SVG/Nintendo_AVFamicom.svg": {
+    "path": "SVG/Accesi/Nintendo_AVFamicom_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_AVFamicom_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_AVFamicom_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_AVFamicom_monitor_acceso.svg",
+    "label": "Famicom · volo al tramonto · 256 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_AVFamicom_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_AVFamicom_console.svg": {
+    "path": "SVG/Accesi/Nintendo_AVFamicom_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_AVFamicom_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_AVFamicom_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_NES101.svg": {
+    "path": "SVG/Accesi/Nintendo_NES101_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_NES101_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_NES101_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_NES101_monitor_acceso.svg",
+    "label": "NES · le isole · 256 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_NES101_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_NES101_console.svg": {
+    "path": "SVG/Accesi/Nintendo_NES101_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_NES101_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_NES101_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_SFC.svg": {
+    "path": "SVG/Accesi/Nintendo_SFC_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SFC_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SFC_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SFC_monitor_acceso.svg",
+    "label": "Super Nintendo · mongolfiere · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SFC_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SFC_console.svg": {
+    "path": "SVG/Accesi/Nintendo_SFC_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_SFC_logo.svg": {
+    "path": "SVG/Accesi/Nintendo_SFC_logo_acceso.svg"
+  },
+  "SVG/Nintendo_SNESUS.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESUS_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SNESUS_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SNESUS_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESUS_monitor_acceso.svg",
+    "label": "Super Nintendo · mongolfiere · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SNESUS_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SNESUS_console.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESUS_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_SNESUS_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESUS_pannello_acceso.svg"
+  },
+  "SVG/Monitor/Nintendo_SFCJr_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SFCJr_monitor_acceso.svg",
+    "label": "Super Nintendo · mongolfiere · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SFCJr_monitor_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SNES101_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SNES101_monitor_acceso.svg",
+    "label": "Super Nintendo · mongolfiere · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SNES101_monitor_acceso.webp"
+  },
+  "SVG/Nintendo_SNESMini.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESMini_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SNESMini_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SNESMini_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESMini_monitor_acceso.svg",
+    "label": "Classic Mini · selezione · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SNESMini_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SNESMini_console.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESMini_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_SNESMini_logo.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESMini_logo_acceso.svg"
+  },
+  "SVG/Nintendo_SNESMiniUS.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESMiniUS_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SNESMiniUS_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SNESMiniUS_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESMiniUS_monitor_acceso.svg",
+    "label": "Classic Mini · selezione · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SNESMiniUS_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SNESMiniUS_console.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESMiniUS_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_SNESMiniUS_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_SNESMiniUS_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_SFCMini.svg": {
+    "path": "SVG/Accesi/Nintendo_SFCMini_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SFCMini_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_SFCMini_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_SFCMini_monitor_acceso.svg",
+    "label": "Classic Mini · selezione · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_SFCMini_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_SFCMini_console.svg": {
+    "path": "SVG/Accesi/Nintendo_SFCMini_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_SFCMini_logo.svg": {
+    "path": "SVG/Accesi/Nintendo_SFCMini_logo_acceso.svg"
+  },
+  "SVG/Nintendo_64_Ice.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Ice_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Ice_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_Ice_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Ice_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Ice_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_Ice_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Ice_console_acceso.svg"
+  },
+  "SVG/Nintendo_64_Grape.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Grape_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Grape_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_Grape_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Grape_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Grape_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_Grape_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Grape_console_acceso.svg"
+  },
+  "SVG/Nintendo_64_Jungle.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Jungle_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Jungle_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_Jungle_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Jungle_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Jungle_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_Jungle_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Jungle_console_acceso.svg"
+  },
+  "SVG/Nintendo_64_Smoke.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Smoke_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Smoke_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_Smoke_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Smoke_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Smoke_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_Smoke_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Smoke_console_acceso.svg"
+  },
+  "SVG/Nintendo_64_Fire.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Fire_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Fire_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_Fire_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Fire_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Fire_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_Fire_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Fire_console_acceso.svg"
+  },
+  "SVG/Nintendo_64_Watermelon.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Watermelon_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Watermelon_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_Watermelon_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Watermelon_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_Watermelon_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_Watermelon_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_Watermelon_console_acceso.svg"
+  },
+  "SVG/Nintendo_64_DD.svg": {
+    "path": "SVG/Accesi/Nintendo_64_DD_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_DD_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_DD_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_DD_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_DD_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_DD_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_DD_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_64_DD_dd64.svg": {
+    "path": "SVG/Accesi/Nintendo_64_DD_dd64_acceso.svg"
+  },
+  "SVG/Nintendo_iQue.svg": {
+    "path": "SVG/Accesi/Nintendo_iQue_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_iQue_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_iQue_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_iQue_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_iQue_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_iQue_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_iQue_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_iQue_gamepad.svg": {
+    "path": "SVG/Accesi/Nintendo_iQue_gamepad_acceso.svg"
+  },
+  "SVG/Nintendo_GameCube_Jet.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Jet_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Jet_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_GameCube_Jet_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Jet_monitor_acceso.svg",
+    "label": "GameCube · prisma · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Jet_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameCube_Jet_console.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Jet_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_GameCube_Jet_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Jet_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_GameCube_Spice.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Spice_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Spice_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_GameCube_Spice_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Spice_monitor_acceso.svg",
+    "label": "GameCube · prisma · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Spice_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameCube_Spice_console.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Spice_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_GameCube_Spice_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Spice_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_GameCube_Platinum.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Platinum_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Platinum_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_GameCube_Platinum_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Platinum_monitor_acceso.svg",
+    "label": "GameCube · prisma · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Platinum_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameCube_Platinum_console.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Platinum_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_GameCube_Platinum_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Platinum_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_GameCube_Pearl.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Pearl_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Pearl_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_GameCube_Pearl_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Pearl_monitor_acceso.svg",
+    "label": "GameCube · prisma · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Pearl_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameCube_Pearl_console.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Pearl_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_GameCube_Pearl_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Pearl_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_GameCube_Player.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Player_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Player_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_GameCube_Player_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Player_monitor_acceso.svg",
+    "label": "GameCube · prisma · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Player_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameCube_Player_console.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Player_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_GameCube_Player_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Player_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_GameCube_Q.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Q_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Q_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_GameCube_Q_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Q_monitor_acceso.svg",
+    "label": "GameCube · prisma · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GameCube_Q_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_GameCube_Q_console.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Q_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_GameCube_Q_frontale.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Q_frontale_acceso.svg"
+  },
+  "SVG/More/Nintendo_GameCube_Q_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_GameCube_Q_pannello_acceso.svg"
+  },
+  "SVG/Monitor/Nintendo_CTG6_S_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_CTG6_S_monitor_acceso.svg",
+    "label": "Color TV-Game 6 · campo",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_CTG6_S_monitor_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_CTG6_V_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_CTG6_V_monitor_acceso.svg",
+    "label": "Color TV-Game 6 · campo",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_CTG6_V_monitor_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_CTG15_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_CTG15_monitor_acceso.svg",
+    "label": "Color TV-Game 15 · doppio",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_CTG15_monitor_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Block_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Block_monitor_acceso.svg",
+    "label": "Block Kuzushi · mattoni",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Block_monitor_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_ComputerTV_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_ComputerTV_monitor_acceso.svg",
+    "label": "Computer TV-Game · scacchiera",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_ComputerTV_monitor_acceso.webp"
+  },
+  "SVG/Nintendo_GWBall.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBall_acceso.svg",
+    "label": "Ball · orologio",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBall_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWBall_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBall_schermo_acceso.svg",
+    "label": "Ball · orologio"
+  },
+  "SVG/Nintendo_GWOctopus.svg": {
+    "path": "SVG/Accesi/Nintendo_GWOctopus_acceso.svg",
+    "label": "Octopus · fondale",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWOctopus_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWOctopus_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWOctopus_schermo_acceso.svg",
+    "label": "Octopus · fondale"
+  },
+  "SVG/Nintendo_GWMario.svg": {
+    "path": "SVG/Accesi/Nintendo_GWMario_acceso.svg",
+    "label": "Game and Watch · giorno · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWMario_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWMario_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWMario_schermo_acceso.svg",
+    "label": "Game and Watch · giorno · 320 × 240"
+  },
+  "SVG/Nintendo_GWZelda.svg": {
+    "path": "SVG/Accesi/Nintendo_GWZelda_acceso.svg",
+    "label": "Game and Watch · tramonto · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWZelda_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWZelda_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWZelda_schermo_acceso.svg",
+    "label": "Game and Watch · tramonto · 320 × 240"
+  },
+  "SVG/Nintendo_GWBros.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBros_acceso.svg",
+    "label": "Multi Screen · LCD sinistro",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBros_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWBros_destro.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBros_destro_acceso.svg",
+    "label": "Multi Screen · LCD destro"
+  },
+  "SVG/More/Nintendo_GWBros_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBros_schermo_acceso.svg",
+    "label": "Multi Screen · LCD sinistro"
+  },
+  "SVG/More/Nintendo_GWBros_sinistro.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBros_sinistro_acceso.svg",
+    "label": "Multi Screen · LCD sinistro"
+  },
+  "SVG/Nintendo_GWBoxing.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBoxing_acceso.svg",
+    "label": "Micro Vs. System · orologio",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBoxing_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWBoxing_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBoxing_schermo_acceso.svg",
+    "label": "Micro Vs. System · orologio"
+  },
+  "SVG/Nintendo_PokemonMini_Blue.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Blue_acceso.svg",
+    "label": "Pokémon mini · orologio a punti · 96 × 72",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_PokemonMini_Blue_acceso.webp"
+  },
+  "SVG/More/Nintendo_PokemonMini_Blue_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Blue_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_PokemonMini_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Blue_schermo_acceso.svg",
+    "label": "Pokémon mini · orologio a punti · 96 × 72"
+  },
+  "SVG/Nintendo_PokemonMini_Purple.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Purple_acceso.svg",
+    "label": "Pokémon mini · orologio a punti · 96 × 72",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_PokemonMini_Purple_acceso.webp"
+  },
+  "SVG/More/Nintendo_PokemonMini_Purple_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Purple_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_PokemonMini_Purple_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Purple_schermo_acceso.svg",
+    "label": "Pokémon mini · orologio a punti · 96 × 72"
+  },
+  "SVG/Nintendo_PokemonMini_Green.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Green_acceso.svg",
+    "label": "Pokémon mini · orologio a punti · 96 × 72",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_PokemonMini_Green_acceso.webp"
+  },
+  "SVG/More/Nintendo_PokemonMini_Green_comandi.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Green_comandi_acceso.svg"
+  },
+  "SVG/More/Nintendo_PokemonMini_Green_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_PokemonMini_Green_schermo_acceso.svg",
+    "label": "Pokémon mini · orologio a punti · 96 × 72"
+  },
+  "SVG/Nintendo_Satellaview.svg": {
+    "path": "SVG/Accesi/Nintendo_Satellaview_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Satellaview_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_Satellaview_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_Satellaview_monitor_acceso.svg",
+    "label": "Super Nintendo · mongolfiere · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_Satellaview_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_Satellaview_console.svg": {
+    "path": "SVG/Accesi/Nintendo_Satellaview_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_Satellaview_satellaview.svg": {
+    "path": "SVG/Accesi/Nintendo_Satellaview_satellaview_acceso.svg"
+  },
+  "SVG/Nintendo_64_PikaBlue.svg": {
+    "path": "SVG/Accesi/Nintendo_64_PikaBlue_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_PikaBlue_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_PikaBlue_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_PikaBlue_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_PikaBlue_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_PikaBlue_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_PikaBlue_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_64_PikaBlue_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_64_PikaBlue_pannello_acceso.svg"
+  },
+  "SVG/Nintendo_64_PikaOrange.svg": {
+    "path": "SVG/Accesi/Nintendo_64_PikaOrange_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_PikaOrange_acceso.webp"
+  },
+  "SVG/Monitor/Nintendo_64_PikaOrange_monitor.svg": {
+    "path": "SVG/Accesi/Nintendo_64_PikaOrange_monitor_acceso.svg",
+    "label": "Nintendo 64 · la regata · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_64_PikaOrange_monitor_acceso.webp"
+  },
+  "SVG/More/Nintendo_64_PikaOrange_console.svg": {
+    "path": "SVG/Accesi/Nintendo_64_PikaOrange_console_acceso.svg"
+  },
+  "SVG/More/Nintendo_64_PikaOrange_pannello.svg": {
+    "path": "SVG/Accesi/Nintendo_64_PikaOrange_pannello_acceso.svg"
+  },
   "SVG/Microsoft_Xbox_Skeleton.svg": {
     "path": "SVG/Accesi/Microsoft_Xbox_Skeleton_acceso.svg",
     "thumb": "gallery/thumbs/Accesi/Microsoft_Xbox_Skeleton_acceso.webp"
@@ -15090,22 +17728,135 @@ const assetVersions = {
   "SVG/NeXTstationColor.svg": "a74fda97d0a8",
   "SVG/NeXTstationTurbo.svg": "9b19d4952b31",
   "SVG/NeXTstationTurboColor.svg": "040036e5e6ad",
+  "SVG/Nintendo_2DS_Blue.svg": "181a6ed6b5b4",
+  "SVG/Nintendo_2DS_Red.svg": "e9131b94d37f",
+  "SVG/Nintendo_3DSXL_Blue.svg": "4cd8ad07a1aa",
+  "SVG/Nintendo_3DSXL_Red.svg": "fd7121763edc",
+  "SVG/Nintendo_3DS_Aqua.svg": "78039c334493",
+  "SVG/Nintendo_3DS_Black.svg": "d718b29f0937",
   "SVG/Nintendo_64.svg": "d434fafb8f44",
+  "SVG/Nintendo_64_DD.svg": "8c7cfba567a0",
+  "SVG/Nintendo_64_Fire.svg": "437b1be9cd5f",
+  "SVG/Nintendo_64_Grape.svg": "defb48dfe54e",
+  "SVG/Nintendo_64_Ice.svg": "d5ada1b749be",
+  "SVG/Nintendo_64_Jungle.svg": "6c67f408f2f2",
+  "SVG/Nintendo_64_PikaBlue.svg": "198aa632e783",
+  "SVG/Nintendo_64_PikaOrange.svg": "d45bc636ca6a",
+  "SVG/Nintendo_64_Smoke.svg": "b144ac4909ae",
+  "SVG/Nintendo_64_Watermelon.svg": "c15df4ee23b4",
+  "SVG/Nintendo_AVFamicom.svg": "db5f057ea1c0",
+  "SVG/Nintendo_Block.svg": "8c3ecee7de1f",
+  "SVG/Nintendo_CTG15.svg": "b673b0c287aa",
+  "SVG/Nintendo_CTG6_S.svg": "1084789fa8dc",
+  "SVG/Nintendo_CTG6_V.svg": "ba480d0b7980",
+  "SVG/Nintendo_ComputerTV.svg": "54f3837d74c0",
+  "SVG/Nintendo_DSLite_Black.svg": "5ce671a80b92",
+  "SVG/Nintendo_DSLite_Pink.svg": "86207ce21992",
+  "SVG/Nintendo_DSLite_White.svg": "6efe374449ea",
+  "SVG/Nintendo_DS_Blue.svg": "20bd6b20e219",
+  "SVG/Nintendo_DS_Silver.svg": "b4a531778728",
+  "SVG/Nintendo_DSiXL_Brown.svg": "c9d72572575f",
+  "SVG/Nintendo_DSiXL_Wine.svg": "2a2f6e705b8b",
+  "SVG/Nintendo_DSi_Black.svg": "9b2fe06baf5b",
+  "SVG/Nintendo_DSi_Blue.svg": "b84bb9fbd5f0",
+  "SVG/Nintendo_DSi_White.svg": "7263f6825888",
+  "SVG/Nintendo_DiskSystem.svg": "fa595b2d597e",
   "SVG/Nintendo_Famicom.svg": "d258b1156597",
+  "SVG/Nintendo_FamicomMini.svg": "057e8441a010",
   "SVG/Nintendo_GBA.svg": "b6d0e2d53eb5",
+  "SVG/Nintendo_GBASP_Classic.svg": "3cde9ff56a9e",
+  "SVG/Nintendo_GBASP_Cobalt.svg": "92f6016b1c4d",
+  "SVG/Nintendo_GBASP_Graphite.svg": "787194d173d9",
+  "SVG/Nintendo_GBASP_Pearl.svg": "533630c48e65",
+  "SVG/Nintendo_GBASP_Silver.svg": "853a94ee1614",
+  "SVG/Nintendo_GBA_Black.svg": "2218fa7ef374",
+  "SVG/Nintendo_GBA_Glacier.svg": "cf046a7cb95d",
+  "SVG/Nintendo_GBA_White.svg": "4ddd57fcced2",
   "SVG/Nintendo_GBC_Atomic.svg": "5ee4861e05df",
   "SVG/Nintendo_GBC_Berry.svg": "35eed907a903",
   "SVG/Nintendo_GBC_Dandelion.svg": "4367d2ac7962",
   "SVG/Nintendo_GBC_Grape.svg": "303c34826a69",
   "SVG/Nintendo_GBC_Kiwi.svg": "e95f2d202d51",
   "SVG/Nintendo_GBC_Teal.svg": "9e726cc3f945",
+  "SVG/Nintendo_GWBall.svg": "9ca91051d4fe",
+  "SVG/Nintendo_GWBoxing.svg": "8d560911ea8b",
+  "SVG/Nintendo_GWBros.svg": "6e3220fb8748",
+  "SVG/Nintendo_GWMario.svg": "e5b638277f33",
+  "SVG/Nintendo_GWOctopus.svg": "335eae63b1cd",
+  "SVG/Nintendo_GWZelda.svg": "305fd15b1533",
   "SVG/Nintendo_GW_DK52.svg": "eda75de6ecb7",
+  "SVG/Nintendo_GameBoyLight_Gold.svg": "8aabcb9db6d5",
+  "SVG/Nintendo_GameBoyLight_SilverLight.svg": "1ec2b1d42726",
+  "SVG/Nintendo_GameBoyPocket_Black.svg": "656e36aaea01",
+  "SVG/Nintendo_GameBoyPocket_Red.svg": "94fa2498908b",
+  "SVG/Nintendo_GameBoyPocket_Silver.svg": "b87d5d8ea346",
   "SVG/Nintendo_GameCube.svg": "73881500727f",
+  "SVG/Nintendo_GameCube_Jet.svg": "4242898ba78a",
+  "SVG/Nintendo_GameCube_Pearl.svg": "cccdec3ae05c",
+  "SVG/Nintendo_GameCube_Platinum.svg": "abe4a7086968",
+  "SVG/Nintendo_GameCube_Player.svg": "961b59112c45",
+  "SVG/Nintendo_GameCube_Q.svg": "1bbad8709b1a",
+  "SVG/Nintendo_GameCube_Spice.svg": "289a61aaa9ee",
   "SVG/Nintendo_Game_Boy.svg": "c6a2c8143cdc",
+  "SVG/Nintendo_Game_Boy_Black.svg": "5d4773100012",
+  "SVG/Nintendo_Game_Boy_Blue.svg": "fba67d8157d0",
+  "SVG/Nintendo_Game_Boy_Clear.svg": "54481b95feae",
+  "SVG/Nintendo_Game_Boy_Green.svg": "be2409ccc030",
+  "SVG/Nintendo_Game_Boy_Red.svg": "8e81706108ed",
+  "SVG/Nintendo_Game_Boy_Yellow.svg": "95db31f7ebd8",
+  "SVG/Nintendo_Micro_Black.svg": "3f940b76c3d0",
+  "SVG/Nintendo_Micro_FC.svg": "88e11f67d617",
+  "SVG/Nintendo_Micro_Pink.svg": "970c83efc7b6",
+  "SVG/Nintendo_Micro_Silver.svg": "e1c9589b7819",
   "SVG/Nintendo_NES.svg": "12e89729a8ac",
+  "SVG/Nintendo_NES101.svg": "d6d00f6972ba",
+  "SVG/Nintendo_NESMini.svg": "707f760a228f",
+  "SVG/Nintendo_New2DSXL_Black.svg": "91ae723601e4",
+  "SVG/Nintendo_New2DSXL_White.svg": "20ca19b43a4b",
+  "SVG/Nintendo_New3DSXL_Black.svg": "1b8f462c9dbb",
+  "SVG/Nintendo_New3DSXL_Blue.svg": "f48b834ee5c6",
+  "SVG/Nintendo_New3DS_Black.svg": "4590c86add27",
+  "SVG/Nintendo_New3DS_White.svg": "22d6c4a335e5",
+  "SVG/Nintendo_PokemonMini_Blue.svg": "40e661c0e0aa",
+  "SVG/Nintendo_PokemonMini_Green.svg": "468ca82239d5",
+  "SVG/Nintendo_PokemonMini_Purple.svg": "9934274a0352",
   "SVG/Nintendo_Racing_112.svg": "3ff62533f03a",
+  "SVG/Nintendo_SFC.svg": "6f593cc4351f",
+  "SVG/Nintendo_SFCJr.svg": "5f9fd8289642",
+  "SVG/Nintendo_SFCMini.svg": "e8cf3e20c49f",
   "SVG/Nintendo_SNES.svg": "100e4a1e2d92",
+  "SVG/Nintendo_SNES101.svg": "253e7e1e0c89",
+  "SVG/Nintendo_SNESMini.svg": "bda0effdc7ac",
+  "SVG/Nintendo_SNESMiniUS.svg": "7940b2fdefb0",
+  "SVG/Nintendo_SNESUS.svg": "83d6e70abe97",
+  "SVG/Nintendo_Satellaview.svg": "3d0797d2ecfa",
+  "SVG/Nintendo_Switch2_Deep.svg": "29dd89ea3853",
+  "SVG/Nintendo_Switch2_Launch.svg": "a37dc4cead19",
+  "SVG/Nintendo_Switch2_Pastel.svg": "adf91a234bd1",
+  "SVG/Nintendo_Switch2_Zelda.svg": "b62ca93053cc",
+  "SVG/Nintendo_SwitchLite_Blue.svg": "8f94c47e329c",
+  "SVG/Nintendo_SwitchLite_Coral.svg": "0fae648f7d1c",
+  "SVG/Nintendo_SwitchLite_Grey.svg": "6743ffa7f8a4",
+  "SVG/Nintendo_SwitchLite_Hyrule.svg": "2662c777b632",
+  "SVG/Nintendo_SwitchLite_Turquoise.svg": "f1289fd4e96f",
+  "SVG/Nintendo_SwitchLite_Yellow.svg": "911f8dc986bd",
+  "SVG/Nintendo_SwitchOLED_Kingdom.svg": "3aadf4746c76",
+  "SVG/Nintendo_SwitchOLED_Mario.svg": "a2c40593fb5b",
+  "SVG/Nintendo_SwitchOLED_Neon.svg": "4ba984bb62e5",
+  "SVG/Nintendo_SwitchOLED_White.svg": "11532b58a612",
+  "SVG/Nintendo_Switch_Grey.svg": "e50bc3fae733",
+  "SVG/Nintendo_Switch_Island.svg": "f4ed4a4f2492",
+  "SVG/Nintendo_Switch_Neon.svg": "6a12b1193d2c",
   "SVG/Nintendo_Virtual_Boy.svg": "65ff7338bd47",
+  "SVG/Nintendo_WiiU_Basic.svg": "bd18f58b51e7",
+  "SVG/Nintendo_WiiU_Premium.svg": "0b80b66eeeed",
+  "SVG/Nintendo_Wii_Black.svg": "aa37f39d1173",
+  "SVG/Nintendo_Wii_Blue.svg": "5292e76c0ecf",
+  "SVG/Nintendo_Wii_Family.svg": "a5a0c8636ff2",
+  "SVG/Nintendo_Wii_Mini.svg": "cc1b2dd4ee23",
+  "SVG/Nintendo_Wii_Red.svg": "436afb9f7113",
+  "SVG/Nintendo_Wii_White.svg": "179235dedad0",
+  "SVG/Nintendo_iQue.svg": "dceac6826fc6",
   "SVG/Olivetti_M10.svg": "26d9a7c5f152",
   "SVG/Olivetti_M15.svg": "fb436e7365ec",
   "SVG/Olivetti_M15Plus.svg": "cebee69dff20",
@@ -17031,14 +19782,196 @@ const assetVersions = {
   "SVG/More/NeXTstation_tastiera.svg": "a2b5a62152c4",
   "SVG/More/NeXTstation_tastierino.svg": "14673bb86ec7",
   "SVG/More/NeXTstation_unita.svg": "be605e7396b9",
+  "SVG/More/Nintendo_2DS_Blue_comandi.svg": "f1c9bddd4a87",
+  "SVG/More/Nintendo_2DS_Blue_penna.svg": "3f1305d34acc",
+  "SVG/More/Nintendo_2DS_Blue_schermo.svg": "d79f9e5feb31",
+  "SVG/More/Nintendo_2DS_Blue_superiore.svg": "6c76ce602b8f",
+  "SVG/More/Nintendo_2DS_Blue_touch.svg": "0effbc6563ef",
+  "SVG/More/Nintendo_2DS_Red_comandi.svg": "47531bce7a99",
+  "SVG/More/Nintendo_2DS_Red_penna.svg": "d7c6cd259031",
+  "SVG/More/Nintendo_2DS_Red_schermo.svg": "42fadf716009",
+  "SVG/More/Nintendo_2DS_Red_superiore.svg": "babd3c849de5",
+  "SVG/More/Nintendo_2DS_Red_touch.svg": "e4954502623e",
+  "SVG/More/Nintendo_3DSXL_Blue_chiusa.svg": "4e14a3812f74",
+  "SVG/More/Nintendo_3DSXL_Blue_comandi.svg": "a47a2c03f8a9",
+  "SVG/More/Nintendo_3DSXL_Blue_penna.svg": "6b99ef8a548e",
+  "SVG/More/Nintendo_3DSXL_Blue_schermo.svg": "7d0ec3d5ac30",
+  "SVG/More/Nintendo_3DSXL_Blue_superiore.svg": "6752b2111052",
+  "SVG/More/Nintendo_3DSXL_Blue_touch.svg": "b6f597d46423",
+  "SVG/More/Nintendo_3DSXL_Red_chiusa.svg": "c9dbe77dca11",
+  "SVG/More/Nintendo_3DSXL_Red_comandi.svg": "e473bb06caea",
+  "SVG/More/Nintendo_3DSXL_Red_penna.svg": "8f276bda18b3",
+  "SVG/More/Nintendo_3DSXL_Red_schermo.svg": "38b5a5c7b1b0",
+  "SVG/More/Nintendo_3DSXL_Red_superiore.svg": "e548714f32f2",
+  "SVG/More/Nintendo_3DSXL_Red_touch.svg": "0c88e7e83236",
+  "SVG/More/Nintendo_3DS_Aqua_chiusa.svg": "f6853a945e7f",
+  "SVG/More/Nintendo_3DS_Aqua_comandi.svg": "ffe102635341",
+  "SVG/More/Nintendo_3DS_Aqua_penna.svg": "1090f42d67d9",
+  "SVG/More/Nintendo_3DS_Aqua_schermo.svg": "d08fcd9c5769",
+  "SVG/More/Nintendo_3DS_Aqua_superiore.svg": "c705a180a7ef",
+  "SVG/More/Nintendo_3DS_Aqua_touch.svg": "b684702d30db",
+  "SVG/More/Nintendo_3DS_Black_chiusa.svg": "4a76a90c55d3",
+  "SVG/More/Nintendo_3DS_Black_comandi.svg": "42deb01239aa",
+  "SVG/More/Nintendo_3DS_Black_penna.svg": "419b0cbc7852",
+  "SVG/More/Nintendo_3DS_Black_schermo.svg": "d7115ee875c0",
+  "SVG/More/Nintendo_3DS_Black_superiore.svg": "3eb9ba481deb",
+  "SVG/More/Nintendo_3DS_Black_touch.svg": "00ebe1d294b8",
+  "SVG/More/Nintendo_64_DD_cartuccia.svg": "0778ab1019e4",
+  "SVG/More/Nintendo_64_DD_console.svg": "a19877b7b5e7",
+  "SVG/More/Nintendo_64_DD_dd64.svg": "5164cb9e8781",
+  "SVG/More/Nintendo_64_DD_gamepad.svg": "abc3c2cf9fb3",
+  "SVG/More/Nintendo_64_DD_logo.svg": "b8d2c1d6097d",
+  "SVG/More/Nintendo_64_Fire_cartuccia.svg": "b43fb414dd3d",
+  "SVG/More/Nintendo_64_Fire_console.svg": "ce9b8e1b04a5",
+  "SVG/More/Nintendo_64_Fire_gamepad.svg": "9025953b538d",
+  "SVG/More/Nintendo_64_Fire_logo.svg": "7ff6616de30c",
+  "SVG/More/Nintendo_64_Grape_cartuccia.svg": "691aed3bc8a2",
+  "SVG/More/Nintendo_64_Grape_console.svg": "cbcd62d07bf8",
+  "SVG/More/Nintendo_64_Grape_gamepad.svg": "2fc9c451032f",
+  "SVG/More/Nintendo_64_Grape_logo.svg": "07b89f10f128",
+  "SVG/More/Nintendo_64_Ice_cartuccia.svg": "e83a4d2c6914",
+  "SVG/More/Nintendo_64_Ice_console.svg": "a11a6c1dfa38",
+  "SVG/More/Nintendo_64_Ice_gamepad.svg": "7829280c1d42",
+  "SVG/More/Nintendo_64_Ice_logo.svg": "7d1ad76cec6b",
+  "SVG/More/Nintendo_64_Jungle_cartuccia.svg": "052b37983686",
+  "SVG/More/Nintendo_64_Jungle_console.svg": "5e92febfe18c",
+  "SVG/More/Nintendo_64_Jungle_gamepad.svg": "8a1429e0ca04",
+  "SVG/More/Nintendo_64_Jungle_logo.svg": "3a249dc016f4",
+  "SVG/More/Nintendo_64_PikaBlue_cartuccia.svg": "f5f194f557b5",
+  "SVG/More/Nintendo_64_PikaBlue_console.svg": "8e051563b169",
+  "SVG/More/Nintendo_64_PikaBlue_gamepad.svg": "090451b39350",
+  "SVG/More/Nintendo_64_PikaBlue_logo.svg": "eee83dbf0857",
+  "SVG/More/Nintendo_64_PikaBlue_pannello.svg": "ebc775fb58be",
+  "SVG/More/Nintendo_64_PikaOrange_cartuccia.svg": "37333b762e2b",
+  "SVG/More/Nintendo_64_PikaOrange_console.svg": "6cd795cc9cd7",
+  "SVG/More/Nintendo_64_PikaOrange_gamepad.svg": "75c495efb154",
+  "SVG/More/Nintendo_64_PikaOrange_logo.svg": "f2fbca6c330d",
+  "SVG/More/Nintendo_64_PikaOrange_pannello.svg": "38d984e32d5b",
+  "SVG/More/Nintendo_64_Smoke_cartuccia.svg": "35348e09444a",
+  "SVG/More/Nintendo_64_Smoke_console.svg": "f90d54ed190f",
+  "SVG/More/Nintendo_64_Smoke_gamepad.svg": "85fc9b92c92c",
+  "SVG/More/Nintendo_64_Smoke_logo.svg": "9ae26adf6921",
+  "SVG/More/Nintendo_64_Watermelon_cartuccia.svg": "86c117b8f2ec",
+  "SVG/More/Nintendo_64_Watermelon_console.svg": "744e51715126",
+  "SVG/More/Nintendo_64_Watermelon_gamepad.svg": "ad649c435c2c",
+  "SVG/More/Nintendo_64_Watermelon_logo.svg": "c74cf5359c68",
   "SVG/More/Nintendo_64_cartuccia.svg": "5498a15cd4a0",
   "SVG/More/Nintendo_64_console.svg": "3e8232c12f25",
   "SVG/More/Nintendo_64_gamepad.svg": "13c0fa8f3c6c",
   "SVG/More/Nintendo_64_logo.svg": "18bcd8fa1254",
+  "SVG/More/Nintendo_AVFamicom_console.svg": "17ceab605f65",
+  "SVG/More/Nintendo_AVFamicom_frontale.svg": "69f2cac961aa",
+  "SVG/More/Nintendo_AVFamicom_gamepad.svg": "bb347e9f1337",
+  "SVG/More/Nintendo_AVFamicom_pannello.svg": "748c53bbb408",
+  "SVG/More/Nintendo_Block_console.svg": "e433d91111e9",
+  "SVG/More/Nintendo_Block_paddle.svg": "e6b0448b3d79",
+  "SVG/More/Nintendo_Block_pannello.svg": "15c018745901",
+  "SVG/More/Nintendo_CTG15_console.svg": "47c31f1313e7",
+  "SVG/More/Nintendo_CTG15_paddle.svg": "50b8db91c946",
+  "SVG/More/Nintendo_CTG15_pannello.svg": "9aa1d3b7497c",
+  "SVG/More/Nintendo_CTG6_S_console.svg": "de43ddad49b7",
+  "SVG/More/Nintendo_CTG6_S_paddle.svg": "c753de5d24ce",
+  "SVG/More/Nintendo_CTG6_S_pannello.svg": "f1b7d7fce8b4",
+  "SVG/More/Nintendo_CTG6_V_console.svg": "69f2de442520",
+  "SVG/More/Nintendo_CTG6_V_paddle.svg": "113e6b7ea369",
+  "SVG/More/Nintendo_CTG6_V_pannello.svg": "7c57f89e5aa5",
+  "SVG/More/Nintendo_ComputerTV_console.svg": "bd9e989d10c5",
+  "SVG/More/Nintendo_ComputerTV_pannello.svg": "8fcb572eb73b",
+  "SVG/More/Nintendo_ComputerTV_pulsantiera.svg": "ad31f786859d",
+  "SVG/More/Nintendo_DSLite_Black_chiusa.svg": "431ef80da15e",
+  "SVG/More/Nintendo_DSLite_Black_comandi.svg": "1f60a8ddb34a",
+  "SVG/More/Nintendo_DSLite_Black_penna.svg": "f4bb7cbff8b7",
+  "SVG/More/Nintendo_DSLite_Black_schermo.svg": "c506fa9a357e",
+  "SVG/More/Nintendo_DSLite_Black_superiore.svg": "c1f81fa5105f",
+  "SVG/More/Nintendo_DSLite_Black_touch.svg": "30e50b9a6f58",
+  "SVG/More/Nintendo_DSLite_Pink_chiusa.svg": "75ab470665f3",
+  "SVG/More/Nintendo_DSLite_Pink_comandi.svg": "864b0de32f80",
+  "SVG/More/Nintendo_DSLite_Pink_penna.svg": "f212c1bd7f77",
+  "SVG/More/Nintendo_DSLite_Pink_schermo.svg": "5a5263d1cd19",
+  "SVG/More/Nintendo_DSLite_Pink_superiore.svg": "893be3b68b77",
+  "SVG/More/Nintendo_DSLite_Pink_touch.svg": "f58c91862f87",
+  "SVG/More/Nintendo_DSLite_White_chiusa.svg": "bb4282a57648",
+  "SVG/More/Nintendo_DSLite_White_comandi.svg": "8c1df55bbc28",
+  "SVG/More/Nintendo_DSLite_White_penna.svg": "aeeb913c9bc0",
+  "SVG/More/Nintendo_DSLite_White_schermo.svg": "70d260995243",
+  "SVG/More/Nintendo_DSLite_White_superiore.svg": "e596f4d8cbf1",
+  "SVG/More/Nintendo_DSLite_White_touch.svg": "72e1237e5c01",
+  "SVG/More/Nintendo_DS_Blue_chiusa.svg": "5a66568fcbbf",
+  "SVG/More/Nintendo_DS_Blue_comandi.svg": "e46bc36e7607",
+  "SVG/More/Nintendo_DS_Blue_penna.svg": "1f9c03231596",
+  "SVG/More/Nintendo_DS_Blue_schermo.svg": "3f8604533fcb",
+  "SVG/More/Nintendo_DS_Blue_superiore.svg": "e993e0c86a82",
+  "SVG/More/Nintendo_DS_Blue_touch.svg": "aef54acbf702",
+  "SVG/More/Nintendo_DS_Silver_chiusa.svg": "2c97eff52062",
+  "SVG/More/Nintendo_DS_Silver_comandi.svg": "f999b412371c",
+  "SVG/More/Nintendo_DS_Silver_penna.svg": "e2b8d1130284",
+  "SVG/More/Nintendo_DS_Silver_schermo.svg": "9e10fd59c55a",
+  "SVG/More/Nintendo_DS_Silver_superiore.svg": "24e5833f8ffc",
+  "SVG/More/Nintendo_DS_Silver_touch.svg": "2240792aaad4",
+  "SVG/More/Nintendo_DSiXL_Brown_chiusa.svg": "55241aae4964",
+  "SVG/More/Nintendo_DSiXL_Brown_comandi.svg": "c835e74fab6d",
+  "SVG/More/Nintendo_DSiXL_Brown_penna.svg": "74aa3d79cf9f",
+  "SVG/More/Nintendo_DSiXL_Brown_schermo.svg": "c8ced47ace16",
+  "SVG/More/Nintendo_DSiXL_Brown_superiore.svg": "ebb8e1410569",
+  "SVG/More/Nintendo_DSiXL_Brown_touch.svg": "606f38ca44c2",
+  "SVG/More/Nintendo_DSiXL_Wine_chiusa.svg": "a3fc89e67383",
+  "SVG/More/Nintendo_DSiXL_Wine_comandi.svg": "1d48de035981",
+  "SVG/More/Nintendo_DSiXL_Wine_penna.svg": "c02a73b5ef01",
+  "SVG/More/Nintendo_DSiXL_Wine_schermo.svg": "8e92a2fad90d",
+  "SVG/More/Nintendo_DSiXL_Wine_superiore.svg": "b75cf9d2a7ed",
+  "SVG/More/Nintendo_DSiXL_Wine_touch.svg": "be5e61684e50",
+  "SVG/More/Nintendo_DSi_Black_chiusa.svg": "d8e4621122aa",
+  "SVG/More/Nintendo_DSi_Black_comandi.svg": "654269a929d4",
+  "SVG/More/Nintendo_DSi_Black_penna.svg": "c9ff0a0a9929",
+  "SVG/More/Nintendo_DSi_Black_schermo.svg": "9a434bd11341",
+  "SVG/More/Nintendo_DSi_Black_superiore.svg": "9830d7f4d230",
+  "SVG/More/Nintendo_DSi_Black_touch.svg": "58b9cd472721",
+  "SVG/More/Nintendo_DSi_Blue_chiusa.svg": "c35137e7dc2d",
+  "SVG/More/Nintendo_DSi_Blue_comandi.svg": "70261547616a",
+  "SVG/More/Nintendo_DSi_Blue_penna.svg": "373ed8b45d71",
+  "SVG/More/Nintendo_DSi_Blue_schermo.svg": "7bbbbdf2adb4",
+  "SVG/More/Nintendo_DSi_Blue_superiore.svg": "3c56ff8873e7",
+  "SVG/More/Nintendo_DSi_Blue_touch.svg": "786e6fd324cd",
+  "SVG/More/Nintendo_DSi_White_chiusa.svg": "2b8fec1cfe71",
+  "SVG/More/Nintendo_DSi_White_comandi.svg": "c518f65b4553",
+  "SVG/More/Nintendo_DSi_White_penna.svg": "18d5ce05302d",
+  "SVG/More/Nintendo_DSi_White_schermo.svg": "a5c7429c8151",
+  "SVG/More/Nintendo_DSi_White_superiore.svg": "0d70693b003a",
+  "SVG/More/Nintendo_DSi_White_touch.svg": "472fcb16b48d",
+  "SVG/More/Nintendo_DiskSystem_console.svg": "7683146b750a",
+  "SVG/More/Nintendo_DiskSystem_gamepad.svg": "b8541d9911c9",
+  "SVG/More/Nintendo_DiskSystem_lettore.svg": "d6eddc85fd62",
+  "SVG/More/Nintendo_DiskSystem_logo.svg": "7b0ee1e9f520",
+  "SVG/More/Nintendo_DiskSystem_secondo.svg": "0f1727fc691b",
+  "SVG/More/Nintendo_FamicomMini_console.svg": "796894690c2a",
+  "SVG/More/Nintendo_FamicomMini_gamepad.svg": "f282cf8bbcf4",
+  "SVG/More/Nintendo_FamicomMini_logo.svg": "7ff988e41e4b",
+  "SVG/More/Nintendo_FamicomMini_secondo.svg": "173bf0624492",
   "SVG/More/Nintendo_Famicom_console.svg": "101f77e56417",
   "SVG/More/Nintendo_Famicom_gamepad.svg": "e1fdf37159cc",
   "SVG/More/Nintendo_Famicom_logo.svg": "52baf70f30b9",
   "SVG/More/Nintendo_Famicom_secondo.svg": "2984b23d6c65",
+  "SVG/More/Nintendo_GBASP_Classic_chiusa.svg": "5ed67506f264",
+  "SVG/More/Nintendo_GBASP_Classic_comandi.svg": "2ed5ffa2c6d8",
+  "SVG/More/Nintendo_GBASP_Classic_schermo.svg": "b8c44d350f0a",
+  "SVG/More/Nintendo_GBASP_Cobalt_chiusa.svg": "0cfc8fca2ea0",
+  "SVG/More/Nintendo_GBASP_Cobalt_comandi.svg": "11796dbead03",
+  "SVG/More/Nintendo_GBASP_Cobalt_schermo.svg": "013b604fcce3",
+  "SVG/More/Nintendo_GBASP_Graphite_chiusa.svg": "2876ec339ae5",
+  "SVG/More/Nintendo_GBASP_Graphite_comandi.svg": "a2c7bfc2824a",
+  "SVG/More/Nintendo_GBASP_Graphite_schermo.svg": "4da1a1a15130",
+  "SVG/More/Nintendo_GBASP_Pearl_chiusa.svg": "a7d2f9c1314e",
+  "SVG/More/Nintendo_GBASP_Pearl_comandi.svg": "74c32a7469b0",
+  "SVG/More/Nintendo_GBASP_Pearl_schermo.svg": "006315bb8304",
+  "SVG/More/Nintendo_GBASP_Silver_chiusa.svg": "84fff2f76b65",
+  "SVG/More/Nintendo_GBASP_Silver_comandi.svg": "6c46232c167c",
+  "SVG/More/Nintendo_GBASP_Silver_schermo.svg": "ee0a07810876",
+  "SVG/More/Nintendo_GBA_Black_comandi.svg": "cdddc7f4e5b3",
+  "SVG/More/Nintendo_GBA_Black_schermo.svg": "55744874bfd1",
+  "SVG/More/Nintendo_GBA_Glacier_comandi.svg": "62069b6ce1af",
+  "SVG/More/Nintendo_GBA_Glacier_schermo.svg": "04d1e244e6bb",
+  "SVG/More/Nintendo_GBA_White_comandi.svg": "25be374d2d18",
+  "SVG/More/Nintendo_GBA_White_schermo.svg": "2ead400a3b65",
   "SVG/More/Nintendo_GBA_comandi.svg": "ef901adc1f5e",
   "SVG/More/Nintendo_GBA_schermo.svg": "5cd917c5ebdd",
   "SVG/More/Nintendo_GBC_Atomic_comandi.svg": "15fc99d068cc",
@@ -17053,29 +19986,316 @@ const assetVersions = {
   "SVG/More/Nintendo_GBC_Kiwi_schermo.svg": "1bc49997941c",
   "SVG/More/Nintendo_GBC_Teal_comandi.svg": "d15400b2823a",
   "SVG/More/Nintendo_GBC_Teal_schermo.svg": "eb5b3758353d",
+  "SVG/More/Nintendo_GWBall_comandi.svg": "3dc86ccbd2ff",
+  "SVG/More/Nintendo_GWBall_schermo.svg": "8fed4790dcee",
+  "SVG/More/Nintendo_GWBoxing_comandi.svg": "9fc6dd9885e5",
+  "SVG/More/Nintendo_GWBoxing_gamepad.svg": "bd98b3be3f88",
+  "SVG/More/Nintendo_GWBoxing_schermo.svg": "a743e35bc425",
+  "SVG/More/Nintendo_GWBros_comandi.svg": "9595de755f6d",
+  "SVG/More/Nintendo_GWBros_destro.svg": "ceb408b275c1",
+  "SVG/More/Nintendo_GWBros_schermo.svg": "27096a74e40a",
+  "SVG/More/Nintendo_GWBros_sinistro.svg": "6fbfecf3cc33",
+  "SVG/More/Nintendo_GWMario_comandi.svg": "95441c8d568f",
+  "SVG/More/Nintendo_GWMario_schermo.svg": "4c4123345b64",
+  "SVG/More/Nintendo_GWOctopus_comandi.svg": "8c47b30a5a4d",
+  "SVG/More/Nintendo_GWOctopus_schermo.svg": "e6ef0f7dff97",
+  "SVG/More/Nintendo_GWZelda_comandi.svg": "de05a492a6cc",
+  "SVG/More/Nintendo_GWZelda_schermo.svg": "c807b8f61333",
   "SVG/More/Nintendo_GW_DK52_chiusa.svg": "e6e0de08364d",
   "SVG/More/Nintendo_GW_DK52_comandi.svg": "4f4e8294912b",
   "SVG/More/Nintendo_GW_DK52_schermo.svg": "408236d6aa91",
+  "SVG/More/Nintendo_GameBoyLight_Gold_comandi.svg": "4fd997f35803",
+  "SVG/More/Nintendo_GameBoyLight_Gold_schermo.svg": "693f84cd28fc",
+  "SVG/More/Nintendo_GameBoyLight_SilverLight_comandi.svg": "7ba1ccb8309e",
+  "SVG/More/Nintendo_GameBoyLight_SilverLight_schermo.svg": "427f3ae52e33",
+  "SVG/More/Nintendo_GameBoyPocket_Black_comandi.svg": "c0f4694158f7",
+  "SVG/More/Nintendo_GameBoyPocket_Black_schermo.svg": "c4149880e146",
+  "SVG/More/Nintendo_GameBoyPocket_Red_comandi.svg": "8a44e5f0c76d",
+  "SVG/More/Nintendo_GameBoyPocket_Red_schermo.svg": "8710deb7914c",
+  "SVG/More/Nintendo_GameBoyPocket_Silver_comandi.svg": "8515e5450aaa",
+  "SVG/More/Nintendo_GameBoyPocket_Silver_schermo.svg": "264bc44a6bbb",
+  "SVG/More/Nintendo_GameCube_Jet_console.svg": "c0742e5365d0",
+  "SVG/More/Nintendo_GameCube_Jet_frontale.svg": "dad04395d9e5",
+  "SVG/More/Nintendo_GameCube_Jet_gamepad.svg": "37b8244ab838",
+  "SVG/More/Nintendo_GameCube_Jet_pannello.svg": "2b2bb0f41e52",
+  "SVG/More/Nintendo_GameCube_Pearl_console.svg": "9d7b48a5483e",
+  "SVG/More/Nintendo_GameCube_Pearl_frontale.svg": "477a9e743bdf",
+  "SVG/More/Nintendo_GameCube_Pearl_gamepad.svg": "5e4881129a8b",
+  "SVG/More/Nintendo_GameCube_Pearl_pannello.svg": "6685f862e11a",
+  "SVG/More/Nintendo_GameCube_Platinum_console.svg": "8db798753488",
+  "SVG/More/Nintendo_GameCube_Platinum_frontale.svg": "06acb6f856b7",
+  "SVG/More/Nintendo_GameCube_Platinum_gamepad.svg": "e473f4613d60",
+  "SVG/More/Nintendo_GameCube_Platinum_pannello.svg": "dda0f573c1eb",
+  "SVG/More/Nintendo_GameCube_Player_console.svg": "16ff50e91ba9",
+  "SVG/More/Nintendo_GameCube_Player_frontale.svg": "2d1be0dbcdbf",
+  "SVG/More/Nintendo_GameCube_Player_gamepad.svg": "4fab86870ee8",
+  "SVG/More/Nintendo_GameCube_Player_gbplayer.svg": "25fb1cae447c",
+  "SVG/More/Nintendo_GameCube_Player_pannello.svg": "1a9265143637",
+  "SVG/More/Nintendo_GameCube_Q_console.svg": "93212d0c8a5d",
+  "SVG/More/Nintendo_GameCube_Q_frontale.svg": "eb8d451b0c5a",
+  "SVG/More/Nintendo_GameCube_Q_gamepad.svg": "6275c316051c",
+  "SVG/More/Nintendo_GameCube_Q_pannello.svg": "8a9993dbf109",
+  "SVG/More/Nintendo_GameCube_Spice_console.svg": "165d8efef006",
+  "SVG/More/Nintendo_GameCube_Spice_frontale.svg": "cf5ff5e396d8",
+  "SVG/More/Nintendo_GameCube_Spice_gamepad.svg": "e3f19df5bdf0",
+  "SVG/More/Nintendo_GameCube_Spice_pannello.svg": "30487b31a367",
   "SVG/More/Nintendo_GameCube_console.svg": "5d4478508064",
   "SVG/More/Nintendo_GameCube_frontale.svg": "59d80090d2a0",
   "SVG/More/Nintendo_GameCube_gamepad.svg": "f6165510887b",
   "SVG/More/Nintendo_GameCube_pannello.svg": "ac6e4db1b762",
+  "SVG/More/Nintendo_Game_Boy_Black_comandi.svg": "3bb06c4c5e77",
+  "SVG/More/Nintendo_Game_Boy_Black_logo.svg": "45ab2b0650c5",
+  "SVG/More/Nintendo_Game_Boy_Black_schermo.svg": "afe12ebecc72",
+  "SVG/More/Nintendo_Game_Boy_Blue_comandi.svg": "503a597921fa",
+  "SVG/More/Nintendo_Game_Boy_Blue_logo.svg": "9ae9a9297d63",
+  "SVG/More/Nintendo_Game_Boy_Blue_schermo.svg": "661b6616a647",
+  "SVG/More/Nintendo_Game_Boy_Clear_comandi.svg": "d1f564bc1e12",
+  "SVG/More/Nintendo_Game_Boy_Clear_logo.svg": "d4ffdb327531",
+  "SVG/More/Nintendo_Game_Boy_Clear_schermo.svg": "5a3627d10d48",
+  "SVG/More/Nintendo_Game_Boy_Green_comandi.svg": "759b9280bf07",
+  "SVG/More/Nintendo_Game_Boy_Green_logo.svg": "6e4b2e2e7eee",
+  "SVG/More/Nintendo_Game_Boy_Green_schermo.svg": "3b26bec47c5d",
+  "SVG/More/Nintendo_Game_Boy_Red_comandi.svg": "40100d8957b2",
+  "SVG/More/Nintendo_Game_Boy_Red_logo.svg": "41a2a34f411a",
+  "SVG/More/Nintendo_Game_Boy_Red_schermo.svg": "2c235e02693b",
+  "SVG/More/Nintendo_Game_Boy_Yellow_comandi.svg": "1b11300c9c8a",
+  "SVG/More/Nintendo_Game_Boy_Yellow_logo.svg": "8219d2672971",
+  "SVG/More/Nintendo_Game_Boy_Yellow_schermo.svg": "f6c53be43220",
   "SVG/More/Nintendo_Game_Boy_comandi.svg": "15490c76addc",
   "SVG/More/Nintendo_Game_Boy_logo.svg": "0577ab1627d8",
   "SVG/More/Nintendo_Game_Boy_schermo.svg": "6fbee6330d1d",
+  "SVG/More/Nintendo_Micro_Black_comandi.svg": "6d3d478c8387",
+  "SVG/More/Nintendo_Micro_Black_schermo.svg": "73b4d6b4b8fb",
+  "SVG/More/Nintendo_Micro_FC_comandi.svg": "c6ccf105ebb4",
+  "SVG/More/Nintendo_Micro_FC_schermo.svg": "1625e66d76c6",
+  "SVG/More/Nintendo_Micro_Pink_comandi.svg": "3a3dccdc0d37",
+  "SVG/More/Nintendo_Micro_Pink_schermo.svg": "a15b4118a56d",
+  "SVG/More/Nintendo_Micro_Silver_comandi.svg": "a3b3f53f8b80",
+  "SVG/More/Nintendo_Micro_Silver_schermo.svg": "73eedfb994c6",
+  "SVG/More/Nintendo_NES101_console.svg": "f441de16d138",
+  "SVG/More/Nintendo_NES101_frontale.svg": "66e4f88170a0",
+  "SVG/More/Nintendo_NES101_gamepad.svg": "14b6b94e714c",
+  "SVG/More/Nintendo_NES101_pannello.svg": "4041a35a326f",
+  "SVG/More/Nintendo_NESMini_console.svg": "c182ddb5a3a8",
+  "SVG/More/Nintendo_NESMini_frontale.svg": "0fbf9fc5384c",
+  "SVG/More/Nintendo_NESMini_gamepad.svg": "2bba38ccba6e",
   "SVG/More/Nintendo_NES_console.svg": "e0a0ea4be5af",
   "SVG/More/Nintendo_NES_frontale.svg": "06c419864b40",
   "SVG/More/Nintendo_NES_gamepad.svg": "90976b67a7ba",
+  "SVG/More/Nintendo_New2DSXL_Black_chiusa.svg": "d874f7945f5b",
+  "SVG/More/Nintendo_New2DSXL_Black_comandi.svg": "a92f415c93d5",
+  "SVG/More/Nintendo_New2DSXL_Black_penna.svg": "610712e96dd7",
+  "SVG/More/Nintendo_New2DSXL_Black_schermo.svg": "0c0d23ae94a0",
+  "SVG/More/Nintendo_New2DSXL_Black_superiore.svg": "729e796131de",
+  "SVG/More/Nintendo_New2DSXL_Black_touch.svg": "b2bee0898085",
+  "SVG/More/Nintendo_New2DSXL_White_chiusa.svg": "49a758674f21",
+  "SVG/More/Nintendo_New2DSXL_White_comandi.svg": "c43fddf5db0a",
+  "SVG/More/Nintendo_New2DSXL_White_penna.svg": "6e73bbe55d9e",
+  "SVG/More/Nintendo_New2DSXL_White_schermo.svg": "1ac3770e41d0",
+  "SVG/More/Nintendo_New2DSXL_White_superiore.svg": "4c75906a3081",
+  "SVG/More/Nintendo_New2DSXL_White_touch.svg": "92a90170378f",
+  "SVG/More/Nintendo_New3DSXL_Black_chiusa.svg": "f25ac0fc0ea4",
+  "SVG/More/Nintendo_New3DSXL_Black_comandi.svg": "7de3eaa56e58",
+  "SVG/More/Nintendo_New3DSXL_Black_penna.svg": "a1dd373e7c9f",
+  "SVG/More/Nintendo_New3DSXL_Black_schermo.svg": "d36e5a08bcf5",
+  "SVG/More/Nintendo_New3DSXL_Black_superiore.svg": "4234095384e7",
+  "SVG/More/Nintendo_New3DSXL_Black_touch.svg": "a8aa3c3bfe30",
+  "SVG/More/Nintendo_New3DSXL_Blue_chiusa.svg": "b72af24b8885",
+  "SVG/More/Nintendo_New3DSXL_Blue_comandi.svg": "8c7dd5307686",
+  "SVG/More/Nintendo_New3DSXL_Blue_penna.svg": "21fb6b5fd97c",
+  "SVG/More/Nintendo_New3DSXL_Blue_schermo.svg": "881c71e03c85",
+  "SVG/More/Nintendo_New3DSXL_Blue_superiore.svg": "be4585185d3f",
+  "SVG/More/Nintendo_New3DSXL_Blue_touch.svg": "e0801736b9c8",
+  "SVG/More/Nintendo_New3DS_Black_chiusa.svg": "fb3fac5e1d58",
+  "SVG/More/Nintendo_New3DS_Black_comandi.svg": "681c55632616",
+  "SVG/More/Nintendo_New3DS_Black_penna.svg": "8abc21efd014",
+  "SVG/More/Nintendo_New3DS_Black_schermo.svg": "a24f7015e47b",
+  "SVG/More/Nintendo_New3DS_Black_superiore.svg": "dce473a3a365",
+  "SVG/More/Nintendo_New3DS_Black_touch.svg": "1009960590ae",
+  "SVG/More/Nintendo_New3DS_White_chiusa.svg": "4e8819730bbf",
+  "SVG/More/Nintendo_New3DS_White_comandi.svg": "c8d276fe33d2",
+  "SVG/More/Nintendo_New3DS_White_penna.svg": "7483cb5f5c04",
+  "SVG/More/Nintendo_New3DS_White_schermo.svg": "b26eccf2c651",
+  "SVG/More/Nintendo_New3DS_White_superiore.svg": "7a0270ae9298",
+  "SVG/More/Nintendo_New3DS_White_touch.svg": "9920eb83d62b",
+  "SVG/More/Nintendo_PokemonMini_Blue_comandi.svg": "b8f436c00ee2",
+  "SVG/More/Nintendo_PokemonMini_Blue_schermo.svg": "c88a09446119",
+  "SVG/More/Nintendo_PokemonMini_Green_comandi.svg": "077ea7296b9b",
+  "SVG/More/Nintendo_PokemonMini_Green_schermo.svg": "0b8e0e62fecd",
+  "SVG/More/Nintendo_PokemonMini_Purple_comandi.svg": "281b22f19b6b",
+  "SVG/More/Nintendo_PokemonMini_Purple_schermo.svg": "a80ef2ad714e",
   "SVG/More/Nintendo_Racing_112_logo.svg": "5f85d779f4eb",
   "SVG/More/Nintendo_Racing_112_pannello.svg": "9f298c67e9ea",
   "SVG/More/Nintendo_Racing_112_volante.svg": "33afc59f70c4",
+  "SVG/More/Nintendo_SFCJr_console.svg": "4483cbd47167",
+  "SVG/More/Nintendo_SFCJr_frontale.svg": "1055048a1822",
+  "SVG/More/Nintendo_SFCJr_gamepad.svg": "64eec0b14fc6",
+  "SVG/More/Nintendo_SFCJr_pannello.svg": "0616109ab3d3",
+  "SVG/More/Nintendo_SFCMini_console.svg": "d910c1d0ae3e",
+  "SVG/More/Nintendo_SFCMini_frontale.svg": "585e4cf9e6a0",
+  "SVG/More/Nintendo_SFCMini_gamepad.svg": "c8707c723530",
+  "SVG/More/Nintendo_SFCMini_logo.svg": "b2cc903c8a48",
+  "SVG/More/Nintendo_SFC_console.svg": "1f2f3cc79edd",
+  "SVG/More/Nintendo_SFC_frontale.svg": "8b502fde9250",
+  "SVG/More/Nintendo_SFC_gamepad.svg": "85902d7b9a0c",
+  "SVG/More/Nintendo_SFC_logo.svg": "0bdb20433a20",
+  "SVG/More/Nintendo_SNES101_console.svg": "6f5a8a25087f",
+  "SVG/More/Nintendo_SNES101_frontale.svg": "261910dccf33",
+  "SVG/More/Nintendo_SNES101_gamepad.svg": "84ebbf257b04",
+  "SVG/More/Nintendo_SNES101_pannello.svg": "99b69347e048",
+  "SVG/More/Nintendo_SNESMiniUS_console.svg": "17eb41bc49f6",
+  "SVG/More/Nintendo_SNESMiniUS_frontale.svg": "df03f60e5dbe",
+  "SVG/More/Nintendo_SNESMiniUS_gamepad.svg": "8c1c634ec52b",
+  "SVG/More/Nintendo_SNESMiniUS_pannello.svg": "c4baf72702ac",
+  "SVG/More/Nintendo_SNESMini_console.svg": "bb1518236685",
+  "SVG/More/Nintendo_SNESMini_frontale.svg": "748daf8d9548",
+  "SVG/More/Nintendo_SNESMini_gamepad.svg": "e8019c1b5f9b",
+  "SVG/More/Nintendo_SNESMini_logo.svg": "7c720601d50a",
+  "SVG/More/Nintendo_SNESUS_console.svg": "d0157ac2c72a",
+  "SVG/More/Nintendo_SNESUS_frontale.svg": "8d4bdf02f2f9",
+  "SVG/More/Nintendo_SNESUS_gamepad.svg": "9ad6c07dded5",
+  "SVG/More/Nintendo_SNESUS_pannello.svg": "2a124277c28d",
   "SVG/More/Nintendo_SNES_cartuccia.svg": "872b48579c11",
   "SVG/More/Nintendo_SNES_console.svg": "8eaf0c69ddf2",
   "SVG/More/Nintendo_SNES_frontale.svg": "a6b40a6fdc5e",
   "SVG/More/Nintendo_SNES_gamepad.svg": "54568b6a256f",
+  "SVG/More/Nintendo_Satellaview_console.svg": "c40dbe9c2648",
+  "SVG/More/Nintendo_Satellaview_frontale.svg": "17cb6a0cdd0c",
+  "SVG/More/Nintendo_Satellaview_gamepad.svg": "ef8c321970ba",
+  "SVG/More/Nintendo_Satellaview_modulo.svg": "4ff68d20c107",
+  "SVG/More/Nintendo_Satellaview_satellaview.svg": "90ffd9fee50f",
+  "SVG/More/Nintendo_Switch2_Deep_base.svg": "fd40b46695ff",
+  "SVG/More/Nintendo_Switch2_Deep_comandi.svg": "cc775f6548ec",
+  "SVG/More/Nintendo_Switch2_Deep_dock.svg": "4c99797e9de2",
+  "SVG/More/Nintendo_Switch2_Deep_gamepad.svg": "3de4acfd0f33",
+  "SVG/More/Nintendo_Switch2_Deep_joycon2.svg": "4e34a6ec4098",
+  "SVG/More/Nintendo_Switch2_Deep_schermo.svg": "348cabf95c0a",
+  "SVG/More/Nintendo_Switch2_Launch_base.svg": "38f6bc23a840",
+  "SVG/More/Nintendo_Switch2_Launch_comandi.svg": "3376b0ba4e80",
+  "SVG/More/Nintendo_Switch2_Launch_dock.svg": "dedd7d23e9b6",
+  "SVG/More/Nintendo_Switch2_Launch_gamepad.svg": "52c04f116594",
+  "SVG/More/Nintendo_Switch2_Launch_joycon2.svg": "768dcc19a166",
+  "SVG/More/Nintendo_Switch2_Launch_pro.svg": "fd6386b08b21",
+  "SVG/More/Nintendo_Switch2_Launch_schermo.svg": "43413d99aff4",
+  "SVG/More/Nintendo_Switch2_Pastel_base.svg": "32599ab375eb",
+  "SVG/More/Nintendo_Switch2_Pastel_comandi.svg": "6bf7baece345",
+  "SVG/More/Nintendo_Switch2_Pastel_dock.svg": "79f91253802b",
+  "SVG/More/Nintendo_Switch2_Pastel_gamepad.svg": "71e36bf74a51",
+  "SVG/More/Nintendo_Switch2_Pastel_joycon2.svg": "c94d816bea16",
+  "SVG/More/Nintendo_Switch2_Pastel_schermo.svg": "7d2211d72265",
+  "SVG/More/Nintendo_Switch2_Zelda_base.svg": "37cb03b1e168",
+  "SVG/More/Nintendo_Switch2_Zelda_comandi.svg": "a241570ec30a",
+  "SVG/More/Nintendo_Switch2_Zelda_dock.svg": "d79e347e7552",
+  "SVG/More/Nintendo_Switch2_Zelda_gamepad.svg": "7d6bcb17ff39",
+  "SVG/More/Nintendo_Switch2_Zelda_joycon2.svg": "75fdf01bfe91",
+  "SVG/More/Nintendo_Switch2_Zelda_schermo.svg": "1efbbac5f168",
+  "SVG/More/Nintendo_SwitchLite_Blue_comandi.svg": "5cff4bd3ac43",
+  "SVG/More/Nintendo_SwitchLite_Blue_schermo.svg": "b3aecf0fd74d",
+  "SVG/More/Nintendo_SwitchLite_Coral_comandi.svg": "dc84ce28386d",
+  "SVG/More/Nintendo_SwitchLite_Coral_schermo.svg": "c08afc341991",
+  "SVG/More/Nintendo_SwitchLite_Grey_comandi.svg": "8bea438c4346",
+  "SVG/More/Nintendo_SwitchLite_Grey_schermo.svg": "39093511e915",
+  "SVG/More/Nintendo_SwitchLite_Hyrule_comandi.svg": "d91d098fc925",
+  "SVG/More/Nintendo_SwitchLite_Hyrule_schermo.svg": "02f10487fc87",
+  "SVG/More/Nintendo_SwitchLite_Turquoise_comandi.svg": "d1d4f27c2ddc",
+  "SVG/More/Nintendo_SwitchLite_Turquoise_schermo.svg": "cff79d9547cf",
+  "SVG/More/Nintendo_SwitchLite_Yellow_comandi.svg": "13116d458c06",
+  "SVG/More/Nintendo_SwitchLite_Yellow_schermo.svg": "b7175428845c",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_base.svg": "7864e6e91704",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_comandi.svg": "43a37ff8acf6",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_dock.svg": "7c18346b70b0",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_gamepad.svg": "340948c5b89d",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_joycon.svg": "52d6a042bf07",
+  "SVG/More/Nintendo_SwitchOLED_Kingdom_schermo.svg": "c5aa20bd3fa3",
+  "SVG/More/Nintendo_SwitchOLED_Mario_base.svg": "99a0fa03609a",
+  "SVG/More/Nintendo_SwitchOLED_Mario_comandi.svg": "2e477544a790",
+  "SVG/More/Nintendo_SwitchOLED_Mario_dock.svg": "11db2cdefe3a",
+  "SVG/More/Nintendo_SwitchOLED_Mario_gamepad.svg": "a462238f786d",
+  "SVG/More/Nintendo_SwitchOLED_Mario_joycon.svg": "af5056a6d273",
+  "SVG/More/Nintendo_SwitchOLED_Mario_schermo.svg": "e82ff0dfdd45",
+  "SVG/More/Nintendo_SwitchOLED_Neon_base.svg": "7ec050f3034c",
+  "SVG/More/Nintendo_SwitchOLED_Neon_comandi.svg": "5b23eb7d370f",
+  "SVG/More/Nintendo_SwitchOLED_Neon_dock.svg": "4209a859f156",
+  "SVG/More/Nintendo_SwitchOLED_Neon_gamepad.svg": "2d59c10e42b9",
+  "SVG/More/Nintendo_SwitchOLED_Neon_joycon.svg": "9ddeb43216e9",
+  "SVG/More/Nintendo_SwitchOLED_Neon_pro.svg": "62e7b1d77ca2",
+  "SVG/More/Nintendo_SwitchOLED_Neon_schermo.svg": "079506b9c9a5",
+  "SVG/More/Nintendo_SwitchOLED_White_base.svg": "c294a6b95939",
+  "SVG/More/Nintendo_SwitchOLED_White_comandi.svg": "ea113a4d4955",
+  "SVG/More/Nintendo_SwitchOLED_White_dock.svg": "468fefa72fe7",
+  "SVG/More/Nintendo_SwitchOLED_White_gamepad.svg": "db1958f79ed2",
+  "SVG/More/Nintendo_SwitchOLED_White_joycon.svg": "2ae2d4ca6499",
+  "SVG/More/Nintendo_SwitchOLED_White_schermo.svg": "a624a6b63d05",
+  "SVG/More/Nintendo_Switch_Grey_base.svg": "f81a5bf6c212",
+  "SVG/More/Nintendo_Switch_Grey_comandi.svg": "83c00f31bb13",
+  "SVG/More/Nintendo_Switch_Grey_dock.svg": "c546830c8b64",
+  "SVG/More/Nintendo_Switch_Grey_gamepad.svg": "53c3a3b80b7e",
+  "SVG/More/Nintendo_Switch_Grey_joycon.svg": "6dc601f25d6b",
+  "SVG/More/Nintendo_Switch_Grey_schermo.svg": "745786df0f20",
+  "SVG/More/Nintendo_Switch_Island_base.svg": "dcd35caec84e",
+  "SVG/More/Nintendo_Switch_Island_comandi.svg": "4a3ab1138d1f",
+  "SVG/More/Nintendo_Switch_Island_dock.svg": "45db8c5db6c1",
+  "SVG/More/Nintendo_Switch_Island_gamepad.svg": "dd34559e763b",
+  "SVG/More/Nintendo_Switch_Island_joycon.svg": "868c43594e99",
+  "SVG/More/Nintendo_Switch_Island_schermo.svg": "bd152003b5c2",
+  "SVG/More/Nintendo_Switch_Neon_base.svg": "dcfaf45079a3",
+  "SVG/More/Nintendo_Switch_Neon_comandi.svg": "d29086df114b",
+  "SVG/More/Nintendo_Switch_Neon_dock.svg": "75335d30e7f8",
+  "SVG/More/Nintendo_Switch_Neon_gamepad.svg": "33bd7f4abec6",
+  "SVG/More/Nintendo_Switch_Neon_joycon.svg": "bf221d360c0f",
+  "SVG/More/Nintendo_Switch_Neon_pro.svg": "d51193b4e65c",
+  "SVG/More/Nintendo_Switch_Neon_schermo.svg": "0eef7e4c326b",
   "SVG/More/Nintendo_Virtual_Boy_gamepad.svg": "704a0c9f8370",
   "SVG/More/Nintendo_Virtual_Boy_schermo.svg": "aa5b5cb5e7d9",
   "SVG/More/Nintendo_Virtual_Boy_visore.svg": "e9f16b5ba2d4",
+  "SVG/More/Nintendo_WiiU_Basic_comandi.svg": "1179929e2681",
+  "SVG/More/Nintendo_WiiU_Basic_console.svg": "c9a18aa8a784",
+  "SVG/More/Nintendo_WiiU_Basic_frontale.svg": "7bc00dedc909",
+  "SVG/More/Nintendo_WiiU_Basic_schermo.svg": "c0c358df0942",
+  "SVG/More/Nintendo_WiiU_Basic_wiipad.svg": "1e5e47cf2217",
+  "SVG/More/Nintendo_WiiU_Premium_comandi.svg": "fc780bdadf1d",
+  "SVG/More/Nintendo_WiiU_Premium_console.svg": "b7192ade7a46",
+  "SVG/More/Nintendo_WiiU_Premium_frontale.svg": "c4be2c0cfede",
+  "SVG/More/Nintendo_WiiU_Premium_schermo.svg": "cad1f2952970",
+  "SVG/More/Nintendo_WiiU_Premium_wiipad.svg": "035088e55803",
+  "SVG/More/Nintendo_Wii_Black_base.svg": "eff718d4556b",
+  "SVG/More/Nintendo_Wii_Black_console.svg": "6eec3ae91582",
+  "SVG/More/Nintendo_Wii_Black_frontale.svg": "4d639c301913",
+  "SVG/More/Nintendo_Wii_Black_gamepad.svg": "ef3f213693fe",
+  "SVG/More/Nintendo_Wii_Black_nunchuk.svg": "631483b14f50",
+  "SVG/More/Nintendo_Wii_Black_telecomando.svg": "f577b8a6c919",
+  "SVG/More/Nintendo_Wii_Blue_console.svg": "6dede91881ad",
+  "SVG/More/Nintendo_Wii_Blue_frontale.svg": "8a186667f662",
+  "SVG/More/Nintendo_Wii_Blue_gamepad.svg": "930766b374a7",
+  "SVG/More/Nintendo_Wii_Blue_nunchuk.svg": "af05d079f981",
+  "SVG/More/Nintendo_Wii_Blue_pannello.svg": "e2bd7561f2ae",
+  "SVG/More/Nintendo_Wii_Blue_telecomando.svg": "215f7abb29e5",
+  "SVG/More/Nintendo_Wii_Family_console.svg": "a1167f14b946",
+  "SVG/More/Nintendo_Wii_Family_frontale.svg": "ffe827b0a347",
+  "SVG/More/Nintendo_Wii_Family_gamepad.svg": "06f04dbd3c48",
+  "SVG/More/Nintendo_Wii_Family_nunchuk.svg": "801848a0c4e8",
+  "SVG/More/Nintendo_Wii_Family_pannello.svg": "b2f989b8e7b9",
+  "SVG/More/Nintendo_Wii_Family_telecomando.svg": "fa944f6f1275",
+  "SVG/More/Nintendo_Wii_Mini_console.svg": "df3d92d48f2f",
+  "SVG/More/Nintendo_Wii_Mini_frontale.svg": "3d19012f53e4",
+  "SVG/More/Nintendo_Wii_Mini_gamepad.svg": "b8fc5a071a14",
+  "SVG/More/Nintendo_Wii_Mini_nunchuk.svg": "ed365ac53c61",
+  "SVG/More/Nintendo_Wii_Mini_pannello.svg": "27fba5a3909b",
+  "SVG/More/Nintendo_Wii_Mini_telecomando.svg": "76f427ed8eae",
+  "SVG/More/Nintendo_Wii_Red_base.svg": "58499d53bdd5",
+  "SVG/More/Nintendo_Wii_Red_console.svg": "7941edc4de21",
+  "SVG/More/Nintendo_Wii_Red_frontale.svg": "423eee0eaaa9",
+  "SVG/More/Nintendo_Wii_Red_gamepad.svg": "e53573370782",
+  "SVG/More/Nintendo_Wii_Red_nunchuk.svg": "378cd25119c9",
+  "SVG/More/Nintendo_Wii_Red_telecomando.svg": "ad73aa6aa84a",
+  "SVG/More/Nintendo_Wii_White_base.svg": "488eedcd2dbb",
+  "SVG/More/Nintendo_Wii_White_console.svg": "850bf162e269",
+  "SVG/More/Nintendo_Wii_White_frontale.svg": "47a41c4cb318",
+  "SVG/More/Nintendo_Wii_White_gamepad.svg": "e410ef6985c8",
+  "SVG/More/Nintendo_Wii_White_nunchuk.svg": "0ca7b0f1a6f5",
+  "SVG/More/Nintendo_Wii_White_telecomando.svg": "ba2886916b27",
+  "SVG/More/Nintendo_iQue_comandi.svg": "80347732fc2c",
+  "SVG/More/Nintendo_iQue_gamepad.svg": "c41cdf154546",
   "SVG/More/Olivetti_M10_monitor.svg": "8b91ab5a335d",
   "SVG/More/Olivetti_M10_targhetta.svg": "f7e7c433d876",
   "SVG/More/Olivetti_M10_tastiera.svg": "f7e0782f53ed",
@@ -18924,6 +22144,50 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Panasonic_FSA1WX_monitor.webp": "de35c6f0c49b",
   "SVG/Monitor/Panasonic_FSA1GT_monitor.svg": "33a1b3ade1fd",
   "gallery/thumbs/Monitor/Panasonic_FSA1GT_monitor.webp": "15319cf1be97",
+  "SVG/Monitor/Nintendo_Wii_Mini_monitor.svg": "31700d3754d6",
+  "gallery/thumbs/Monitor/Nintendo_Wii_Mini_monitor.webp": "65e7396a8680",
+  "SVG/Monitor/Nintendo_SFC_monitor.svg": "67326828efd5",
+  "gallery/thumbs/Monitor/Nintendo_SFC_monitor.webp": "ed2e8aceaad6",
+  "SVG/Monitor/Nintendo_SNESUS_monitor.svg": "5471729782fe",
+  "gallery/thumbs/Monitor/Nintendo_SNESUS_monitor.webp": "a56226687ead",
+  "SVG/Monitor/Nintendo_SFCJr_monitor.svg": "c44d2f63e19b",
+  "gallery/thumbs/Monitor/Nintendo_SFCJr_monitor.webp": "9ee965eba089",
+  "SVG/Monitor/Nintendo_SNES101_monitor.svg": "8987bc96d2a6",
+  "gallery/thumbs/Monitor/Nintendo_SNES101_monitor.webp": "7b7dcc0f46bc",
+  "SVG/Monitor/Nintendo_64_Ice_monitor.svg": "931a866d8bc8",
+  "gallery/thumbs/Monitor/Nintendo_64_Ice_monitor.webp": "355f36f1acc9",
+  "SVG/Monitor/Nintendo_64_Grape_monitor.svg": "a962b93b5108",
+  "gallery/thumbs/Monitor/Nintendo_64_Grape_monitor.webp": "477221f18ac9",
+  "SVG/Monitor/Nintendo_64_Jungle_monitor.svg": "23987a1a74d2",
+  "gallery/thumbs/Monitor/Nintendo_64_Jungle_monitor.webp": "376b49902523",
+  "SVG/Monitor/Nintendo_64_Smoke_monitor.svg": "72d2f08fa583",
+  "gallery/thumbs/Monitor/Nintendo_64_Smoke_monitor.webp": "d79950b2ee5e",
+  "SVG/Monitor/Nintendo_64_Fire_monitor.svg": "85d47811caec",
+  "gallery/thumbs/Monitor/Nintendo_64_Fire_monitor.webp": "982c7ec487c7",
+  "SVG/Monitor/Nintendo_64_Watermelon_monitor.svg": "ec762393bf3b",
+  "gallery/thumbs/Monitor/Nintendo_64_Watermelon_monitor.webp": "32917cd1f19b",
+  "SVG/Monitor/Nintendo_64_DD_monitor.svg": "9067338dfe97",
+  "gallery/thumbs/Monitor/Nintendo_64_DD_monitor.webp": "7f6af655186f",
+  "SVG/Monitor/Nintendo_iQue_monitor.svg": "4b5268020d7e",
+  "gallery/thumbs/Monitor/Nintendo_iQue_monitor.webp": "0c67fd873ea9",
+  "SVG/Monitor/Nintendo_GameCube_Jet_monitor.svg": "15edc72f7fda",
+  "gallery/thumbs/Monitor/Nintendo_GameCube_Jet_monitor.webp": "5261bede5fc1",
+  "SVG/Monitor/Nintendo_GameCube_Spice_monitor.svg": "c6292c7cf598",
+  "gallery/thumbs/Monitor/Nintendo_GameCube_Spice_monitor.webp": "f32d2b27bf18",
+  "SVG/Monitor/Nintendo_GameCube_Platinum_monitor.svg": "f0c78a323823",
+  "gallery/thumbs/Monitor/Nintendo_GameCube_Platinum_monitor.webp": "a5e38df48dd3",
+  "SVG/Monitor/Nintendo_GameCube_Pearl_monitor.svg": "33d3be30830b",
+  "gallery/thumbs/Monitor/Nintendo_GameCube_Pearl_monitor.webp": "e21de3cc64b6",
+  "SVG/Monitor/Nintendo_GameCube_Player_monitor.svg": "dd2a99c534d4",
+  "gallery/thumbs/Monitor/Nintendo_GameCube_Player_monitor.webp": "90ec0edd0823",
+  "SVG/Monitor/Nintendo_GameCube_Q_monitor.svg": "eb2734fc5247",
+  "gallery/thumbs/Monitor/Nintendo_GameCube_Q_monitor.webp": "992602aa98f0",
+  "SVG/Monitor/Nintendo_Satellaview_monitor.svg": "5db997bd04d0",
+  "gallery/thumbs/Monitor/Nintendo_Satellaview_monitor.webp": "56e9169f2caf",
+  "SVG/Monitor/Nintendo_64_PikaBlue_monitor.svg": "b6b0e468a72e",
+  "gallery/thumbs/Monitor/Nintendo_64_PikaBlue_monitor.webp": "c9e6eccee6a9",
+  "SVG/Monitor/Nintendo_64_PikaOrange_monitor.svg": "491f5a8d9d80",
+  "gallery/thumbs/Monitor/Nintendo_64_PikaOrange_monitor.webp": "6e3ad25b361c",
   "SVG/Monitor/Microsoft_Xbox_Skeleton_monitor.svg": "6c1e6795c262",
   "gallery/thumbs/Monitor/Microsoft_Xbox_Skeleton_monitor.webp": "1509526cedbc",
   "SVG/Monitor/Microsoft_Xbox_Crystal_monitor.svg": "d3a98b05447d",
@@ -19232,6 +22496,22 @@ const assetVersions = {
   "gallery/thumbs/Monitor/TRS-80_MC10_monitor.webp": "dc7960260635",
   "SVG/Monitor/Timex_Sinclair_2068_monitor.svg": "ac0b586dc35b",
   "gallery/thumbs/Monitor/Timex_Sinclair_2068_monitor.webp": "22d2f72a7b09",
+  "SVG/Monitor/Nintendo_DiskSystem_monitor.svg": "206392b11423",
+  "gallery/thumbs/Monitor/Nintendo_DiskSystem_monitor.webp": "eca3a3fea955",
+  "SVG/Monitor/Nintendo_AVFamicom_monitor.svg": "99febb142843",
+  "gallery/thumbs/Monitor/Nintendo_AVFamicom_monitor.webp": "2772da413c1e",
+  "SVG/Monitor/Nintendo_NES101_monitor.svg": "a4c0de673c69",
+  "gallery/thumbs/Monitor/Nintendo_NES101_monitor.webp": "d42af5accbd8",
+  "SVG/Monitor/Nintendo_CTG6_S_monitor.svg": "9bf9d79c4eb4",
+  "gallery/thumbs/Monitor/Nintendo_CTG6_S_monitor.webp": "20dba16aa1ac",
+  "SVG/Monitor/Nintendo_CTG6_V_monitor.svg": "d78fc9a8c873",
+  "gallery/thumbs/Monitor/Nintendo_CTG6_V_monitor.webp": "26cbbedc0c4a",
+  "SVG/Monitor/Nintendo_CTG15_monitor.svg": "14493ad6dbb1",
+  "gallery/thumbs/Monitor/Nintendo_CTG15_monitor.webp": "3a4b49a1c587",
+  "SVG/Monitor/Nintendo_Block_monitor.svg": "646d56031414",
+  "gallery/thumbs/Monitor/Nintendo_Block_monitor.webp": "9d579980ccdb",
+  "SVG/Monitor/Nintendo_ComputerTV_monitor.svg": "70f65c90fe08",
+  "gallery/thumbs/Monitor/Nintendo_ComputerTV_monitor.webp": "fdcf4d49920f",
   "SVG/Monitor/RCA_Studio_II_monitor.svg": "51708cc82edd",
   "gallery/thumbs/Monitor/RCA_Studio_II_monitor.webp": "2c735e8230f2",
   "SVG/Monitor/Bally_Arcade_Professional_monitor.svg": "5f2e712d134b",
@@ -19376,6 +22656,52 @@ const assetVersions = {
   "gallery/thumbs/Monitor/NeXTstationTurboColor_monitor.webp": "c3e335c69095",
   "SVG/Monitor/TRS-80_CoCo3_monitor.svg": "95eac3022e77",
   "gallery/thumbs/Monitor/TRS-80_CoCo3_monitor.webp": "3b6cebb0986a",
+  "SVG/Monitor/Nintendo_Switch_Neon_monitor.svg": "c38d3d168be3",
+  "gallery/thumbs/Monitor/Nintendo_Switch_Neon_monitor.webp": "1f4ddbd0bd9e",
+  "SVG/Monitor/Nintendo_Switch_Grey_monitor.svg": "89ab7c7bf72e",
+  "gallery/thumbs/Monitor/Nintendo_Switch_Grey_monitor.webp": "73d752e0b9fe",
+  "SVG/Monitor/Nintendo_Switch_Island_monitor.svg": "3c181fca56f5",
+  "gallery/thumbs/Monitor/Nintendo_Switch_Island_monitor.webp": "01a15514d830",
+  "SVG/Monitor/Nintendo_SwitchOLED_White_monitor.svg": "21874144eba0",
+  "gallery/thumbs/Monitor/Nintendo_SwitchOLED_White_monitor.webp": "cd916f3d54c6",
+  "SVG/Monitor/Nintendo_SwitchOLED_Neon_monitor.svg": "69ffc08aa4e0",
+  "gallery/thumbs/Monitor/Nintendo_SwitchOLED_Neon_monitor.webp": "c96c1e9c65d1",
+  "SVG/Monitor/Nintendo_SwitchOLED_Kingdom_monitor.svg": "981aa33e5ff7",
+  "gallery/thumbs/Monitor/Nintendo_SwitchOLED_Kingdom_monitor.webp": "d1a7fa1fe3ee",
+  "SVG/Monitor/Nintendo_SwitchOLED_Mario_monitor.svg": "65de7d11fcb2",
+  "gallery/thumbs/Monitor/Nintendo_SwitchOLED_Mario_monitor.webp": "9899697809f8",
+  "SVG/Monitor/Nintendo_Switch2_Launch_monitor.svg": "7376a2872030",
+  "gallery/thumbs/Monitor/Nintendo_Switch2_Launch_monitor.webp": "2f7cf7dff6ab",
+  "SVG/Monitor/Nintendo_Switch2_Pastel_monitor.svg": "b2eeb8a495bb",
+  "gallery/thumbs/Monitor/Nintendo_Switch2_Pastel_monitor.webp": "e69b0137546c",
+  "SVG/Monitor/Nintendo_Switch2_Deep_monitor.svg": "81a8bc82d7ef",
+  "gallery/thumbs/Monitor/Nintendo_Switch2_Deep_monitor.webp": "67da53fca560",
+  "SVG/Monitor/Nintendo_Switch2_Zelda_monitor.svg": "45edf33c1bdd",
+  "gallery/thumbs/Monitor/Nintendo_Switch2_Zelda_monitor.webp": "2dd55b2266cc",
+  "SVG/Monitor/Nintendo_Wii_White_monitor.svg": "f0a18556da7b",
+  "gallery/thumbs/Monitor/Nintendo_Wii_White_monitor.webp": "d75d5f8fd417",
+  "SVG/Monitor/Nintendo_Wii_Black_monitor.svg": "256ca27290d4",
+  "gallery/thumbs/Monitor/Nintendo_Wii_Black_monitor.webp": "5870900cbec2",
+  "SVG/Monitor/Nintendo_Wii_Red_monitor.svg": "6acfd2154c97",
+  "gallery/thumbs/Monitor/Nintendo_Wii_Red_monitor.webp": "80a2313b11e6",
+  "SVG/Monitor/Nintendo_Wii_Family_monitor.svg": "aaf716d0530d",
+  "gallery/thumbs/Monitor/Nintendo_Wii_Family_monitor.webp": "924fa10f30ca",
+  "SVG/Monitor/Nintendo_Wii_Blue_monitor.svg": "ac9bd02532f8",
+  "gallery/thumbs/Monitor/Nintendo_Wii_Blue_monitor.webp": "794ee0ab2199",
+  "SVG/Monitor/Nintendo_WiiU_Basic_monitor.svg": "b44943ec6bc8",
+  "gallery/thumbs/Monitor/Nintendo_WiiU_Basic_monitor.webp": "f6c7060a2b6f",
+  "SVG/Monitor/Nintendo_WiiU_Premium_monitor.svg": "e917708d2ece",
+  "gallery/thumbs/Monitor/Nintendo_WiiU_Premium_monitor.webp": "9c3b187d518d",
+  "SVG/Monitor/Nintendo_FamicomMini_monitor.svg": "a0667c7fef4b",
+  "gallery/thumbs/Monitor/Nintendo_FamicomMini_monitor.webp": "fa2311d0e5ac",
+  "SVG/Monitor/Nintendo_NESMini_monitor.svg": "449ee0bd3ba0",
+  "gallery/thumbs/Monitor/Nintendo_NESMini_monitor.webp": "f1e003f54ff8",
+  "SVG/Monitor/Nintendo_SNESMini_monitor.svg": "afd050d71dbb",
+  "gallery/thumbs/Monitor/Nintendo_SNESMini_monitor.webp": "f2278f5322de",
+  "SVG/Monitor/Nintendo_SNESMiniUS_monitor.svg": "3f0eb19496c6",
+  "gallery/thumbs/Monitor/Nintendo_SNESMiniUS_monitor.webp": "07a1cc531242",
+  "SVG/Monitor/Nintendo_SFCMini_monitor.svg": "fed1b38cffe0",
+  "gallery/thumbs/Monitor/Nintendo_SFCMini_monitor.webp": "799e272e15d6",
   "SVG/Monitor/Microsoft_Xbox360_Core_monitor.svg": "8d9d1011fb04",
   "gallery/thumbs/Monitor/Microsoft_Xbox360_Core_monitor.webp": "a9d750fd143c",
   "SVG/Monitor/Microsoft_Xbox360_Pro_monitor.svg": "12e29ac8900b",
@@ -21384,6 +24710,571 @@ const assetVersions = {
   "SVG/Accesi/TRS-80_4D_monitor_acceso.svg": "c938db7eb6c2",
   "SVG/Accesi/TRS-80_CoCo3_monitor_acceso.svg": "0018d7ec6351",
   "gallery/thumbs/Accesi/TRS-80_CoCo3_monitor_acceso.webp": "fb9139277501",
+  "SVG/Accesi/Nintendo_Switch_Neon_acceso.svg": "6cfe009031b7",
+  "gallery/thumbs/Accesi/Nintendo_Switch_Neon_acceso.webp": "1f3d70c382e9",
+  "SVG/Accesi/Nintendo_Switch_Neon_monitor_acceso.svg": "a059d5ebbc80",
+  "gallery/thumbs/Accesi/Nintendo_Switch_Neon_monitor_acceso.webp": "91f6fe174905",
+  "SVG/Accesi/Nintendo_Switch_Neon_base_acceso.svg": "1c6914c8f665",
+  "SVG/Accesi/Nintendo_Switch_Neon_dock_acceso.svg": "3a52b8770973",
+  "SVG/Accesi/Nintendo_Switch_Neon_schermo_acceso.svg": "04595e7a3ef5",
+  "SVG/Accesi/Nintendo_Switch_Grey_acceso.svg": "12aa3c00ae19",
+  "gallery/thumbs/Accesi/Nintendo_Switch_Grey_acceso.webp": "3ecdb4d94f29",
+  "SVG/Accesi/Nintendo_Switch_Grey_monitor_acceso.svg": "4fc73fcbd162",
+  "gallery/thumbs/Accesi/Nintendo_Switch_Grey_monitor_acceso.webp": "3e13ccd6d4a7",
+  "SVG/Accesi/Nintendo_Switch_Grey_base_acceso.svg": "94287273366d",
+  "SVG/Accesi/Nintendo_Switch_Grey_dock_acceso.svg": "cdcae1688f93",
+  "SVG/Accesi/Nintendo_Switch_Grey_schermo_acceso.svg": "cef51ea2eece",
+  "SVG/Accesi/Nintendo_Switch_Island_acceso.svg": "d7716caea51c",
+  "gallery/thumbs/Accesi/Nintendo_Switch_Island_acceso.webp": "50d2db27c144",
+  "SVG/Accesi/Nintendo_Switch_Island_monitor_acceso.svg": "cd3c1562b950",
+  "gallery/thumbs/Accesi/Nintendo_Switch_Island_monitor_acceso.webp": "2620e8ea8bde",
+  "SVG/Accesi/Nintendo_Switch_Island_base_acceso.svg": "9d0cab3d218a",
+  "SVG/Accesi/Nintendo_Switch_Island_dock_acceso.svg": "39361330af48",
+  "SVG/Accesi/Nintendo_Switch_Island_schermo_acceso.svg": "5b540dedfa60",
+  "SVG/Accesi/Nintendo_SwitchLite_Turquoise_acceso.svg": "acb29dd9c3ef",
+  "gallery/thumbs/Accesi/Nintendo_SwitchLite_Turquoise_acceso.webp": "adde6d49d8ad",
+  "SVG/Accesi/Nintendo_SwitchLite_Turquoise_schermo_acceso.svg": "d88db1609a05",
+  "SVG/Accesi/Nintendo_SwitchLite_Grey_acceso.svg": "be19db425ea8",
+  "gallery/thumbs/Accesi/Nintendo_SwitchLite_Grey_acceso.webp": "95a982f2c0d9",
+  "SVG/Accesi/Nintendo_SwitchLite_Grey_schermo_acceso.svg": "caf694fd081e",
+  "SVG/Accesi/Nintendo_SwitchLite_Yellow_acceso.svg": "f7f47d163e97",
+  "gallery/thumbs/Accesi/Nintendo_SwitchLite_Yellow_acceso.webp": "bc5760605b38",
+  "SVG/Accesi/Nintendo_SwitchLite_Yellow_schermo_acceso.svg": "90b9082d03a3",
+  "SVG/Accesi/Nintendo_SwitchLite_Coral_acceso.svg": "7d5eee38f50d",
+  "gallery/thumbs/Accesi/Nintendo_SwitchLite_Coral_acceso.webp": "5bbe8a2c2102",
+  "SVG/Accesi/Nintendo_SwitchLite_Coral_schermo_acceso.svg": "d2891c53a96e",
+  "SVG/Accesi/Nintendo_SwitchLite_Blue_acceso.svg": "0629f9bc20f4",
+  "gallery/thumbs/Accesi/Nintendo_SwitchLite_Blue_acceso.webp": "9176009188e9",
+  "SVG/Accesi/Nintendo_SwitchLite_Blue_schermo_acceso.svg": "4b075e6822d1",
+  "SVG/Accesi/Nintendo_SwitchLite_Hyrule_acceso.svg": "ba625a5c386e",
+  "gallery/thumbs/Accesi/Nintendo_SwitchLite_Hyrule_acceso.webp": "39fae5bd82f9",
+  "SVG/Accesi/Nintendo_SwitchLite_Hyrule_schermo_acceso.svg": "7e327c377a8c",
+  "SVG/Accesi/Nintendo_SwitchOLED_White_acceso.svg": "d6a9abeced22",
+  "gallery/thumbs/Accesi/Nintendo_SwitchOLED_White_acceso.webp": "c1deb1b822df",
+  "SVG/Accesi/Nintendo_SwitchOLED_White_monitor_acceso.svg": "a02ee7cfc86d",
+  "gallery/thumbs/Accesi/Nintendo_SwitchOLED_White_monitor_acceso.webp": "8344e67c1c9e",
+  "SVG/Accesi/Nintendo_SwitchOLED_White_base_acceso.svg": "d4441c91f16e",
+  "SVG/Accesi/Nintendo_SwitchOLED_White_dock_acceso.svg": "2626a07c9f6d",
+  "SVG/Accesi/Nintendo_SwitchOLED_White_schermo_acceso.svg": "2cdc3d0f400b",
+  "SVG/Accesi/Nintendo_SwitchOLED_Neon_acceso.svg": "2f6feaaf6bf7",
+  "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Neon_acceso.webp": "c74ad4cf59ba",
+  "SVG/Accesi/Nintendo_SwitchOLED_Neon_monitor_acceso.svg": "b399a169f158",
+  "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Neon_monitor_acceso.webp": "aec4e9923023",
+  "SVG/Accesi/Nintendo_SwitchOLED_Neon_base_acceso.svg": "72a43d4a7466",
+  "SVG/Accesi/Nintendo_SwitchOLED_Neon_dock_acceso.svg": "9abfbb8adbb7",
+  "SVG/Accesi/Nintendo_SwitchOLED_Neon_schermo_acceso.svg": "040a5e99c9a9",
+  "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_acceso.svg": "fef5281b204b",
+  "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Kingdom_acceso.webp": "f269ebd92479",
+  "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_monitor_acceso.svg": "5007cf3d56e2",
+  "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Kingdom_monitor_acceso.webp": "c909cd0a7457",
+  "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_base_acceso.svg": "e289b03be8fb",
+  "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_dock_acceso.svg": "cdf3cd2d20f8",
+  "SVG/Accesi/Nintendo_SwitchOLED_Kingdom_schermo_acceso.svg": "88f5709e4801",
+  "SVG/Accesi/Nintendo_SwitchOLED_Mario_acceso.svg": "078bad98618f",
+  "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Mario_acceso.webp": "fec3933a6fc0",
+  "SVG/Accesi/Nintendo_SwitchOLED_Mario_monitor_acceso.svg": "3c1660e3f932",
+  "gallery/thumbs/Accesi/Nintendo_SwitchOLED_Mario_monitor_acceso.webp": "d9451fa2742a",
+  "SVG/Accesi/Nintendo_SwitchOLED_Mario_base_acceso.svg": "2840807ba42e",
+  "SVG/Accesi/Nintendo_SwitchOLED_Mario_dock_acceso.svg": "3051ca4d0bb3",
+  "SVG/Accesi/Nintendo_SwitchOLED_Mario_schermo_acceso.svg": "511d34b264ce",
+  "SVG/Accesi/Nintendo_Switch2_Launch_acceso.svg": "15ab3493b195",
+  "gallery/thumbs/Accesi/Nintendo_Switch2_Launch_acceso.webp": "c2b6299e2961",
+  "SVG/Accesi/Nintendo_Switch2_Launch_monitor_acceso.svg": "66f47549edcf",
+  "gallery/thumbs/Accesi/Nintendo_Switch2_Launch_monitor_acceso.webp": "941801cf5619",
+  "SVG/Accesi/Nintendo_Switch2_Launch_base_acceso.svg": "525cd6caee02",
+  "SVG/Accesi/Nintendo_Switch2_Launch_dock_acceso.svg": "d5bc74709cc2",
+  "SVG/Accesi/Nintendo_Switch2_Launch_schermo_acceso.svg": "4521f8a77f60",
+  "SVG/Accesi/Nintendo_Switch2_Pastel_acceso.svg": "99033842254b",
+  "gallery/thumbs/Accesi/Nintendo_Switch2_Pastel_acceso.webp": "d4e02132db83",
+  "SVG/Accesi/Nintendo_Switch2_Pastel_monitor_acceso.svg": "37075c494985",
+  "gallery/thumbs/Accesi/Nintendo_Switch2_Pastel_monitor_acceso.webp": "75c5a2f44514",
+  "SVG/Accesi/Nintendo_Switch2_Pastel_base_acceso.svg": "33c2285037f2",
+  "SVG/Accesi/Nintendo_Switch2_Pastel_dock_acceso.svg": "17c41a87f390",
+  "SVG/Accesi/Nintendo_Switch2_Pastel_schermo_acceso.svg": "17db375779f1",
+  "SVG/Accesi/Nintendo_Switch2_Deep_acceso.svg": "701f2dd83a20",
+  "gallery/thumbs/Accesi/Nintendo_Switch2_Deep_acceso.webp": "f2812647c88c",
+  "SVG/Accesi/Nintendo_Switch2_Deep_monitor_acceso.svg": "ba7d1d6a6e3a",
+  "gallery/thumbs/Accesi/Nintendo_Switch2_Deep_monitor_acceso.webp": "0242ba4aa729",
+  "SVG/Accesi/Nintendo_Switch2_Deep_base_acceso.svg": "1539131e9e93",
+  "SVG/Accesi/Nintendo_Switch2_Deep_dock_acceso.svg": "d445bf4db6fb",
+  "SVG/Accesi/Nintendo_Switch2_Deep_schermo_acceso.svg": "dd0e4f94733d",
+  "SVG/Accesi/Nintendo_Switch2_Zelda_acceso.svg": "253be48a6003",
+  "gallery/thumbs/Accesi/Nintendo_Switch2_Zelda_acceso.webp": "d34866ce2224",
+  "SVG/Accesi/Nintendo_Switch2_Zelda_monitor_acceso.svg": "10c5f42fc97d",
+  "gallery/thumbs/Accesi/Nintendo_Switch2_Zelda_monitor_acceso.webp": "54b4451d0f60",
+  "SVG/Accesi/Nintendo_Switch2_Zelda_base_acceso.svg": "6961c7c9c507",
+  "SVG/Accesi/Nintendo_Switch2_Zelda_dock_acceso.svg": "151c123ac669",
+  "SVG/Accesi/Nintendo_Switch2_Zelda_schermo_acceso.svg": "156a5d69d3b6",
+  "SVG/Accesi/Nintendo_DS_Silver_acceso.svg": "5b0c663ecf7c",
+  "gallery/thumbs/Accesi/Nintendo_DS_Silver_acceso.webp": "12444bea1e2f",
+  "SVG/Accesi/Nintendo_DS_Silver_comandi_acceso.svg": "0493bc99a6a5",
+  "SVG/Accesi/Nintendo_DS_Silver_schermo_acceso.svg": "7e45d2bae58b",
+  "SVG/Accesi/Nintendo_DS_Silver_superiore_acceso.svg": "a259f7edf5d2",
+  "SVG/Accesi/Nintendo_DS_Silver_touch_acceso.svg": "b60f5be73d6f",
+  "SVG/Accesi/Nintendo_DS_Blue_acceso.svg": "4608d6669e2d",
+  "gallery/thumbs/Accesi/Nintendo_DS_Blue_acceso.webp": "fbe47860e695",
+  "SVG/Accesi/Nintendo_DS_Blue_comandi_acceso.svg": "31108d02d00c",
+  "SVG/Accesi/Nintendo_DS_Blue_schermo_acceso.svg": "2d7c90983b25",
+  "SVG/Accesi/Nintendo_DS_Blue_superiore_acceso.svg": "af5c9f14c9c9",
+  "SVG/Accesi/Nintendo_DS_Blue_touch_acceso.svg": "8e9a8503b7c8",
+  "SVG/Accesi/Nintendo_DSLite_White_acceso.svg": "03dd8205f25b",
+  "gallery/thumbs/Accesi/Nintendo_DSLite_White_acceso.webp": "c2a6db836e7e",
+  "SVG/Accesi/Nintendo_DSLite_White_schermo_acceso.svg": "6fba32dbfd33",
+  "SVG/Accesi/Nintendo_DSLite_White_superiore_acceso.svg": "bf2bbae0c491",
+  "SVG/Accesi/Nintendo_DSLite_White_touch_acceso.svg": "044a137e8938",
+  "SVG/Accesi/Nintendo_DSLite_Black_acceso.svg": "c1f2208cca26",
+  "gallery/thumbs/Accesi/Nintendo_DSLite_Black_acceso.webp": "cf5d72bff9a2",
+  "SVG/Accesi/Nintendo_DSLite_Black_schermo_acceso.svg": "bfe5ac4fd12a",
+  "SVG/Accesi/Nintendo_DSLite_Black_superiore_acceso.svg": "dfd6016db6a3",
+  "SVG/Accesi/Nintendo_DSLite_Black_touch_acceso.svg": "812bc68b75df",
+  "SVG/Accesi/Nintendo_DSLite_Pink_acceso.svg": "2adbaabbebe3",
+  "gallery/thumbs/Accesi/Nintendo_DSLite_Pink_acceso.webp": "a211704d7402",
+  "SVG/Accesi/Nintendo_DSLite_Pink_schermo_acceso.svg": "ce4ffe194771",
+  "SVG/Accesi/Nintendo_DSLite_Pink_superiore_acceso.svg": "590c01b22694",
+  "SVG/Accesi/Nintendo_DSLite_Pink_touch_acceso.svg": "fa0154798069",
+  "SVG/Accesi/Nintendo_DSi_Black_acceso.svg": "389f134a8688",
+  "gallery/thumbs/Accesi/Nintendo_DSi_Black_acceso.webp": "e01dceeda1b8",
+  "SVG/Accesi/Nintendo_DSi_Black_schermo_acceso.svg": "cffc8247f4b8",
+  "SVG/Accesi/Nintendo_DSi_Black_superiore_acceso.svg": "6db9ffd99832",
+  "SVG/Accesi/Nintendo_DSi_Black_touch_acceso.svg": "08da186c4879",
+  "SVG/Accesi/Nintendo_DSi_White_acceso.svg": "53110f876b9d",
+  "gallery/thumbs/Accesi/Nintendo_DSi_White_acceso.webp": "9205e50c7482",
+  "SVG/Accesi/Nintendo_DSi_White_schermo_acceso.svg": "3811d37be544",
+  "SVG/Accesi/Nintendo_DSi_White_superiore_acceso.svg": "bc44105f9944",
+  "SVG/Accesi/Nintendo_DSi_White_touch_acceso.svg": "d3ed50d9150e",
+  "SVG/Accesi/Nintendo_DSi_Blue_acceso.svg": "e5c3973054e5",
+  "gallery/thumbs/Accesi/Nintendo_DSi_Blue_acceso.webp": "b31652ed10c3",
+  "SVG/Accesi/Nintendo_DSi_Blue_schermo_acceso.svg": "e313fa892b7a",
+  "SVG/Accesi/Nintendo_DSi_Blue_superiore_acceso.svg": "fe5b690ca0de",
+  "SVG/Accesi/Nintendo_DSi_Blue_touch_acceso.svg": "fa7512f2f11b",
+  "SVG/Accesi/Nintendo_DSiXL_Wine_acceso.svg": "f12a0b835448",
+  "gallery/thumbs/Accesi/Nintendo_DSiXL_Wine_acceso.webp": "1c03ffdcc0be",
+  "SVG/Accesi/Nintendo_DSiXL_Wine_schermo_acceso.svg": "30a05c64c4ce",
+  "SVG/Accesi/Nintendo_DSiXL_Wine_superiore_acceso.svg": "5e792c6265f1",
+  "SVG/Accesi/Nintendo_DSiXL_Wine_touch_acceso.svg": "9a744f97bdd8",
+  "SVG/Accesi/Nintendo_DSiXL_Brown_acceso.svg": "1be3d7503e5b",
+  "gallery/thumbs/Accesi/Nintendo_DSiXL_Brown_acceso.webp": "6e0fc5966430",
+  "SVG/Accesi/Nintendo_DSiXL_Brown_schermo_acceso.svg": "352ea35164ce",
+  "SVG/Accesi/Nintendo_DSiXL_Brown_superiore_acceso.svg": "07aea7cb7a32",
+  "SVG/Accesi/Nintendo_DSiXL_Brown_touch_acceso.svg": "f486bf0208b9",
+  "SVG/Accesi/Nintendo_3DS_Aqua_acceso.svg": "e403e2ca09e6",
+  "gallery/thumbs/Accesi/Nintendo_3DS_Aqua_acceso.webp": "c90e7213a3bc",
+  "SVG/Accesi/Nintendo_3DS_Aqua_comandi_acceso.svg": "f41f1e73079b",
+  "SVG/Accesi/Nintendo_3DS_Aqua_schermo_acceso.svg": "692dd91bcc13",
+  "SVG/Accesi/Nintendo_3DS_Aqua_superiore_acceso.svg": "e87ae05b9292",
+  "SVG/Accesi/Nintendo_3DS_Aqua_touch_acceso.svg": "6e19b57a0e2b",
+  "SVG/Accesi/Nintendo_3DS_Black_acceso.svg": "8a7b86e84094",
+  "gallery/thumbs/Accesi/Nintendo_3DS_Black_acceso.webp": "c95894464f76",
+  "SVG/Accesi/Nintendo_3DS_Black_comandi_acceso.svg": "ddc67a283251",
+  "SVG/Accesi/Nintendo_3DS_Black_schermo_acceso.svg": "e57ff366b00c",
+  "SVG/Accesi/Nintendo_3DS_Black_superiore_acceso.svg": "51fe5aae840e",
+  "SVG/Accesi/Nintendo_3DS_Black_touch_acceso.svg": "c62b86e67732",
+  "SVG/Accesi/Nintendo_3DSXL_Red_acceso.svg": "be62d3a2a2de",
+  "gallery/thumbs/Accesi/Nintendo_3DSXL_Red_acceso.webp": "8102a9cdeae9",
+  "SVG/Accesi/Nintendo_3DSXL_Red_comandi_acceso.svg": "7d34ea6cc154",
+  "SVG/Accesi/Nintendo_3DSXL_Red_schermo_acceso.svg": "04328a437bac",
+  "SVG/Accesi/Nintendo_3DSXL_Red_superiore_acceso.svg": "5276c58cd3bb",
+  "SVG/Accesi/Nintendo_3DSXL_Red_touch_acceso.svg": "58780c7eb665",
+  "SVG/Accesi/Nintendo_3DSXL_Blue_acceso.svg": "d15221d5bf09",
+  "gallery/thumbs/Accesi/Nintendo_3DSXL_Blue_acceso.webp": "4498e712d61e",
+  "SVG/Accesi/Nintendo_3DSXL_Blue_comandi_acceso.svg": "4c9cdcd4ee2a",
+  "SVG/Accesi/Nintendo_3DSXL_Blue_schermo_acceso.svg": "62958d869274",
+  "SVG/Accesi/Nintendo_3DSXL_Blue_superiore_acceso.svg": "502751e17bf2",
+  "SVG/Accesi/Nintendo_3DSXL_Blue_touch_acceso.svg": "cd429d00f2a8",
+  "SVG/Accesi/Nintendo_2DS_Blue_acceso.svg": "c3e3365afb23",
+  "gallery/thumbs/Accesi/Nintendo_2DS_Blue_acceso.webp": "a8c75d836665",
+  "SVG/Accesi/Nintendo_2DS_Blue_comandi_acceso.svg": "b5a85194777d",
+  "SVG/Accesi/Nintendo_2DS_Blue_schermo_acceso.svg": "c2ea30e1dca2",
+  "SVG/Accesi/Nintendo_2DS_Blue_superiore_acceso.svg": "ab8091dab864",
+  "SVG/Accesi/Nintendo_2DS_Blue_touch_acceso.svg": "322dd80bac68",
+  "SVG/Accesi/Nintendo_2DS_Red_acceso.svg": "30dbae9d6d45",
+  "gallery/thumbs/Accesi/Nintendo_2DS_Red_acceso.webp": "189a3e137d83",
+  "SVG/Accesi/Nintendo_2DS_Red_comandi_acceso.svg": "3c4ec2751ad4",
+  "SVG/Accesi/Nintendo_2DS_Red_schermo_acceso.svg": "b452f32bae57",
+  "SVG/Accesi/Nintendo_2DS_Red_superiore_acceso.svg": "463ed628442c",
+  "SVG/Accesi/Nintendo_2DS_Red_touch_acceso.svg": "bd30b9e1c140",
+  "SVG/Accesi/Nintendo_New3DS_White_acceso.svg": "7cb8879e9c1c",
+  "gallery/thumbs/Accesi/Nintendo_New3DS_White_acceso.webp": "9815e79fd798",
+  "SVG/Accesi/Nintendo_New3DS_White_comandi_acceso.svg": "09e09b7c6623",
+  "SVG/Accesi/Nintendo_New3DS_White_schermo_acceso.svg": "0ea37281f67d",
+  "SVG/Accesi/Nintendo_New3DS_White_superiore_acceso.svg": "f54c75501bb9",
+  "SVG/Accesi/Nintendo_New3DS_White_touch_acceso.svg": "8d064d2e1b96",
+  "SVG/Accesi/Nintendo_New3DS_Black_acceso.svg": "062539a80090",
+  "gallery/thumbs/Accesi/Nintendo_New3DS_Black_acceso.webp": "c5ab9155626c",
+  "SVG/Accesi/Nintendo_New3DS_Black_comandi_acceso.svg": "1ad1c0da7d0e",
+  "SVG/Accesi/Nintendo_New3DS_Black_schermo_acceso.svg": "2a71a7795668",
+  "SVG/Accesi/Nintendo_New3DS_Black_superiore_acceso.svg": "4ca7639fbbd1",
+  "SVG/Accesi/Nintendo_New3DS_Black_touch_acceso.svg": "2133886a4535",
+  "SVG/Accesi/Nintendo_New3DSXL_Blue_acceso.svg": "a79948bb198b",
+  "gallery/thumbs/Accesi/Nintendo_New3DSXL_Blue_acceso.webp": "1d63e4fa2bbc",
+  "SVG/Accesi/Nintendo_New3DSXL_Blue_comandi_acceso.svg": "490c0747f7b7",
+  "SVG/Accesi/Nintendo_New3DSXL_Blue_schermo_acceso.svg": "a68e07f5dda2",
+  "SVG/Accesi/Nintendo_New3DSXL_Blue_superiore_acceso.svg": "addfd5ae74b0",
+  "SVG/Accesi/Nintendo_New3DSXL_Blue_touch_acceso.svg": "19ddf9a0babf",
+  "SVG/Accesi/Nintendo_New3DSXL_Black_acceso.svg": "e48fd2c4118e",
+  "gallery/thumbs/Accesi/Nintendo_New3DSXL_Black_acceso.webp": "fb11b21b9d22",
+  "SVG/Accesi/Nintendo_New3DSXL_Black_comandi_acceso.svg": "56fc73f5e394",
+  "SVG/Accesi/Nintendo_New3DSXL_Black_schermo_acceso.svg": "d67a8da0c337",
+  "SVG/Accesi/Nintendo_New3DSXL_Black_superiore_acceso.svg": "b7c00dcd4ab7",
+  "SVG/Accesi/Nintendo_New3DSXL_Black_touch_acceso.svg": "6d403a887afb",
+  "SVG/Accesi/Nintendo_New2DSXL_Black_acceso.svg": "8b81d3287ae5",
+  "gallery/thumbs/Accesi/Nintendo_New2DSXL_Black_acceso.webp": "93639bcc9852",
+  "SVG/Accesi/Nintendo_New2DSXL_Black_comandi_acceso.svg": "ecb92039c2bc",
+  "SVG/Accesi/Nintendo_New2DSXL_Black_schermo_acceso.svg": "5043c253beb7",
+  "SVG/Accesi/Nintendo_New2DSXL_Black_superiore_acceso.svg": "42286aa8769e",
+  "SVG/Accesi/Nintendo_New2DSXL_Black_touch_acceso.svg": "ff4a9a6dc0d5",
+  "SVG/Accesi/Nintendo_New2DSXL_White_acceso.svg": "7d4561422f68",
+  "gallery/thumbs/Accesi/Nintendo_New2DSXL_White_acceso.webp": "c90485162852",
+  "SVG/Accesi/Nintendo_New2DSXL_White_comandi_acceso.svg": "15351ff6eae6",
+  "SVG/Accesi/Nintendo_New2DSXL_White_schermo_acceso.svg": "30684f56f8bb",
+  "SVG/Accesi/Nintendo_New2DSXL_White_superiore_acceso.svg": "3b5e0e55af0a",
+  "SVG/Accesi/Nintendo_New2DSXL_White_touch_acceso.svg": "3e54edafecd3",
+  "SVG/Accesi/Nintendo_Game_Boy_Red_acceso.svg": "2179122cbbcb",
+  "gallery/thumbs/Accesi/Nintendo_Game_Boy_Red_acceso.webp": "16ffbff85a31",
+  "SVG/Accesi/Nintendo_Game_Boy_Red_schermo_acceso.svg": "78d4082fd036",
+  "SVG/Accesi/Nintendo_Game_Boy_Yellow_acceso.svg": "9eafffe585b7",
+  "gallery/thumbs/Accesi/Nintendo_Game_Boy_Yellow_acceso.webp": "96a232ec45a6",
+  "SVG/Accesi/Nintendo_Game_Boy_Yellow_schermo_acceso.svg": "8058c6f08384",
+  "SVG/Accesi/Nintendo_Game_Boy_Black_acceso.svg": "b7fc61222513",
+  "gallery/thumbs/Accesi/Nintendo_Game_Boy_Black_acceso.webp": "e7c5eb5ba7cc",
+  "SVG/Accesi/Nintendo_Game_Boy_Black_schermo_acceso.svg": "a1348e2a89ac",
+  "SVG/Accesi/Nintendo_Game_Boy_Green_acceso.svg": "5351e8a16b93",
+  "gallery/thumbs/Accesi/Nintendo_Game_Boy_Green_acceso.webp": "1ab4687215ed",
+  "SVG/Accesi/Nintendo_Game_Boy_Green_schermo_acceso.svg": "967c6ed88fad",
+  "SVG/Accesi/Nintendo_Game_Boy_Blue_acceso.svg": "3f8a7e59a87a",
+  "gallery/thumbs/Accesi/Nintendo_Game_Boy_Blue_acceso.webp": "b33fff37814a",
+  "SVG/Accesi/Nintendo_Game_Boy_Blue_schermo_acceso.svg": "a888e29ea2c9",
+  "SVG/Accesi/Nintendo_Game_Boy_Clear_acceso.svg": "b5627637d8c2",
+  "gallery/thumbs/Accesi/Nintendo_Game_Boy_Clear_acceso.webp": "03a6d8afd074",
+  "SVG/Accesi/Nintendo_Game_Boy_Clear_comandi_acceso.svg": "b7be4876590b",
+  "SVG/Accesi/Nintendo_Game_Boy_Clear_schermo_acceso.svg": "f73bce98eac0",
+  "SVG/Accesi/Nintendo_GameBoyPocket_Silver_acceso.svg": "d8d628889421",
+  "gallery/thumbs/Accesi/Nintendo_GameBoyPocket_Silver_acceso.webp": "3b0d504cb766",
+  "SVG/Accesi/Nintendo_GameBoyPocket_Silver_schermo_acceso.svg": "2b2559bd4176",
+  "SVG/Accesi/Nintendo_GameBoyPocket_Red_acceso.svg": "65e9ea933722",
+  "gallery/thumbs/Accesi/Nintendo_GameBoyPocket_Red_acceso.webp": "7fbfa59af6d4",
+  "SVG/Accesi/Nintendo_GameBoyPocket_Red_schermo_acceso.svg": "7f0e2eda4c16",
+  "SVG/Accesi/Nintendo_GameBoyPocket_Black_acceso.svg": "caf9aa6442d3",
+  "gallery/thumbs/Accesi/Nintendo_GameBoyPocket_Black_acceso.webp": "0f82096740d4",
+  "SVG/Accesi/Nintendo_GameBoyPocket_Black_schermo_acceso.svg": "aa157678774e",
+  "SVG/Accesi/Nintendo_GameBoyLight_Gold_acceso.svg": "93b5d5b689c2",
+  "gallery/thumbs/Accesi/Nintendo_GameBoyLight_Gold_acceso.webp": "5b982b984305",
+  "SVG/Accesi/Nintendo_GameBoyLight_Gold_schermo_acceso.svg": "6d4890dad9bb",
+  "SVG/Accesi/Nintendo_GameBoyLight_SilverLight_acceso.svg": "2c5c0f48ba57",
+  "gallery/thumbs/Accesi/Nintendo_GameBoyLight_SilverLight_acceso.webp": "aae87be44fc4",
+  "SVG/Accesi/Nintendo_GameBoyLight_SilverLight_schermo_acceso.svg": "1795bbc4dce0",
+  "SVG/Accesi/Nintendo_GBA_Glacier_acceso.svg": "fc68d4c0ce6e",
+  "gallery/thumbs/Accesi/Nintendo_GBA_Glacier_acceso.webp": "e615b02ee3c8",
+  "SVG/Accesi/Nintendo_GBA_Glacier_comandi_acceso.svg": "41f1007dde9d",
+  "SVG/Accesi/Nintendo_GBA_Glacier_schermo_acceso.svg": "cb088ba15cbc",
+  "SVG/Accesi/Nintendo_GBA_White_acceso.svg": "07026b98ccc7",
+  "gallery/thumbs/Accesi/Nintendo_GBA_White_acceso.webp": "c77551d388fa",
+  "SVG/Accesi/Nintendo_GBA_White_comandi_acceso.svg": "619102c9d6cb",
+  "SVG/Accesi/Nintendo_GBA_White_schermo_acceso.svg": "4a31a9a88923",
+  "SVG/Accesi/Nintendo_GBA_Black_acceso.svg": "96eaad80182e",
+  "gallery/thumbs/Accesi/Nintendo_GBA_Black_acceso.webp": "1236f96edd0e",
+  "SVG/Accesi/Nintendo_GBA_Black_comandi_acceso.svg": "7f46ab4c24c2",
+  "SVG/Accesi/Nintendo_GBA_Black_schermo_acceso.svg": "cf5746eaa759",
+  "SVG/Accesi/Nintendo_GBASP_Cobalt_acceso.svg": "fc81e3ff9c0b",
+  "gallery/thumbs/Accesi/Nintendo_GBASP_Cobalt_acceso.webp": "f7d3ed0879ac",
+  "SVG/Accesi/Nintendo_GBASP_Cobalt_comandi_acceso.svg": "b76d2a616a84",
+  "SVG/Accesi/Nintendo_GBASP_Cobalt_schermo_acceso.svg": "076fbdb4935d",
+  "SVG/Accesi/Nintendo_GBASP_Silver_acceso.svg": "8fb3c4607bda",
+  "gallery/thumbs/Accesi/Nintendo_GBASP_Silver_acceso.webp": "683d49119282",
+  "SVG/Accesi/Nintendo_GBASP_Silver_comandi_acceso.svg": "d775260c6941",
+  "SVG/Accesi/Nintendo_GBASP_Silver_schermo_acceso.svg": "73c9da2ecb69",
+  "SVG/Accesi/Nintendo_GBASP_Classic_acceso.svg": "36c46d72cb3d",
+  "gallery/thumbs/Accesi/Nintendo_GBASP_Classic_acceso.webp": "fceefb7e39f2",
+  "SVG/Accesi/Nintendo_GBASP_Classic_comandi_acceso.svg": "7027db73bd7a",
+  "SVG/Accesi/Nintendo_GBASP_Classic_schermo_acceso.svg": "ca5247e0af0e",
+  "SVG/Accesi/Nintendo_GBASP_Pearl_acceso.svg": "9a58a8f4c269",
+  "gallery/thumbs/Accesi/Nintendo_GBASP_Pearl_acceso.webp": "6340305f206e",
+  "SVG/Accesi/Nintendo_GBASP_Pearl_comandi_acceso.svg": "43435efe8a0f",
+  "SVG/Accesi/Nintendo_GBASP_Pearl_schermo_acceso.svg": "4e90d54d1810",
+  "SVG/Accesi/Nintendo_GBASP_Graphite_acceso.svg": "31a9b79ca3f5",
+  "gallery/thumbs/Accesi/Nintendo_GBASP_Graphite_acceso.webp": "f345e76aa670",
+  "SVG/Accesi/Nintendo_GBASP_Graphite_comandi_acceso.svg": "e2029e8a6423",
+  "SVG/Accesi/Nintendo_GBASP_Graphite_schermo_acceso.svg": "8bb84ee3a158",
+  "SVG/Accesi/Nintendo_Micro_Silver_acceso.svg": "2a9a40dc7526",
+  "gallery/thumbs/Accesi/Nintendo_Micro_Silver_acceso.webp": "2045c62c6c11",
+  "SVG/Accesi/Nintendo_Micro_Silver_schermo_acceso.svg": "334e64626de6",
+  "SVG/Accesi/Nintendo_Micro_Black_acceso.svg": "8933878a97db",
+  "gallery/thumbs/Accesi/Nintendo_Micro_Black_acceso.webp": "db0d57b45dd8",
+  "SVG/Accesi/Nintendo_Micro_Black_schermo_acceso.svg": "0d4941f1d777",
+  "SVG/Accesi/Nintendo_Micro_Pink_acceso.svg": "83fa13cce7c7",
+  "gallery/thumbs/Accesi/Nintendo_Micro_Pink_acceso.webp": "49bdf5ea8f93",
+  "SVG/Accesi/Nintendo_Micro_Pink_schermo_acceso.svg": "16f4d8cbf6b3",
+  "SVG/Accesi/Nintendo_Micro_FC_acceso.svg": "350880290b7a",
+  "gallery/thumbs/Accesi/Nintendo_Micro_FC_acceso.webp": "5f58a51e5b55",
+  "SVG/Accesi/Nintendo_Micro_FC_schermo_acceso.svg": "e02ce8d5d260",
+  "SVG/Accesi/Nintendo_Wii_White_acceso.svg": "379d1e4ce30a",
+  "gallery/thumbs/Accesi/Nintendo_Wii_White_acceso.webp": "1304f4284ed5",
+  "SVG/Accesi/Nintendo_Wii_White_monitor_acceso.svg": "e7a1b07c65fe",
+  "gallery/thumbs/Accesi/Nintendo_Wii_White_monitor_acceso.webp": "2fbed416105e",
+  "SVG/Accesi/Nintendo_Wii_White_console_acceso.svg": "8856f85c38de",
+  "SVG/Accesi/Nintendo_Wii_White_frontale_acceso.svg": "99c588f3dfba",
+  "SVG/Accesi/Nintendo_Wii_White_gamepad_acceso.svg": "7077b7f6b68b",
+  "SVG/Accesi/Nintendo_Wii_White_telecomando_acceso.svg": "cfe29f0ecd29",
+  "SVG/Accesi/Nintendo_Wii_Black_acceso.svg": "edd137733fce",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Black_acceso.webp": "8cb43762b804",
+  "SVG/Accesi/Nintendo_Wii_Black_monitor_acceso.svg": "ea950b9b956a",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Black_monitor_acceso.webp": "b7d05cff323a",
+  "SVG/Accesi/Nintendo_Wii_Black_console_acceso.svg": "6d20313b7928",
+  "SVG/Accesi/Nintendo_Wii_Black_frontale_acceso.svg": "4ac870e3ac82",
+  "SVG/Accesi/Nintendo_Wii_Black_gamepad_acceso.svg": "ed502415b442",
+  "SVG/Accesi/Nintendo_Wii_Black_telecomando_acceso.svg": "1195ff61cb41",
+  "SVG/Accesi/Nintendo_Wii_Red_acceso.svg": "c58f048de50b",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Red_acceso.webp": "327fdf2c4b05",
+  "SVG/Accesi/Nintendo_Wii_Red_monitor_acceso.svg": "1a9445eec0e1",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Red_monitor_acceso.webp": "253264ce0c21",
+  "SVG/Accesi/Nintendo_Wii_Red_console_acceso.svg": "f62c44b7de93",
+  "SVG/Accesi/Nintendo_Wii_Red_frontale_acceso.svg": "7a63ee388619",
+  "SVG/Accesi/Nintendo_Wii_Red_gamepad_acceso.svg": "9f63a190f753",
+  "SVG/Accesi/Nintendo_Wii_Red_telecomando_acceso.svg": "3807104b2b58",
+  "SVG/Accesi/Nintendo_Wii_Family_acceso.svg": "accfc8f7e087",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Family_acceso.webp": "dc88503b04c9",
+  "SVG/Accesi/Nintendo_Wii_Family_monitor_acceso.svg": "5721e46cd0ab",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Family_monitor_acceso.webp": "61cc2a87e0cf",
+  "SVG/Accesi/Nintendo_Wii_Family_console_acceso.svg": "fdfd416d14b5",
+  "SVG/Accesi/Nintendo_Wii_Family_frontale_acceso.svg": "d33f215da96b",
+  "SVG/Accesi/Nintendo_Wii_Family_gamepad_acceso.svg": "56f67d74ae1a",
+  "SVG/Accesi/Nintendo_Wii_Family_telecomando_acceso.svg": "0cffc90bde76",
+  "SVG/Accesi/Nintendo_Wii_Blue_acceso.svg": "ee45e825f53d",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Blue_acceso.webp": "f3d7b206ea32",
+  "SVG/Accesi/Nintendo_Wii_Blue_monitor_acceso.svg": "ab2f8febed49",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Blue_monitor_acceso.webp": "6319f9b6bc7d",
+  "SVG/Accesi/Nintendo_Wii_Blue_console_acceso.svg": "7cda4bdc06c9",
+  "SVG/Accesi/Nintendo_Wii_Blue_frontale_acceso.svg": "41c8e8390868",
+  "SVG/Accesi/Nintendo_Wii_Blue_gamepad_acceso.svg": "37082b0fcac0",
+  "SVG/Accesi/Nintendo_Wii_Blue_telecomando_acceso.svg": "149129e05248",
+  "SVG/Accesi/Nintendo_Wii_Mini_acceso.svg": "f16be4e72eae",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Mini_acceso.webp": "ff0f4f84ad61",
+  "SVG/Accesi/Nintendo_Wii_Mini_monitor_acceso.svg": "580e02e5f5ad",
+  "gallery/thumbs/Accesi/Nintendo_Wii_Mini_monitor_acceso.webp": "c52829a65f19",
+  "SVG/Accesi/Nintendo_Wii_Mini_console_acceso.svg": "c58702e6d3cd",
+  "SVG/Accesi/Nintendo_Wii_Mini_frontale_acceso.svg": "33e10d0ae22d",
+  "SVG/Accesi/Nintendo_Wii_Mini_gamepad_acceso.svg": "014bf9cdc812",
+  "SVG/Accesi/Nintendo_Wii_Mini_telecomando_acceso.svg": "71300b14a9d5",
+  "SVG/Accesi/Nintendo_WiiU_Basic_acceso.svg": "dea29a419afc",
+  "gallery/thumbs/Accesi/Nintendo_WiiU_Basic_acceso.webp": "7714639095dc",
+  "SVG/Accesi/Nintendo_WiiU_Basic_monitor_acceso.svg": "85a0f1909c49",
+  "gallery/thumbs/Accesi/Nintendo_WiiU_Basic_monitor_acceso.webp": "d05708228098",
+  "SVG/Accesi/Nintendo_WiiU_Basic_comandi_acceso.svg": "7d1d6b5579c9",
+  "SVG/Accesi/Nintendo_WiiU_Basic_console_acceso.svg": "377ab1e24ce2",
+  "SVG/Accesi/Nintendo_WiiU_Basic_frontale_acceso.svg": "95ff35960507",
+  "SVG/Accesi/Nintendo_WiiU_Basic_schermo_acceso.svg": "91ff63e87906",
+  "SVG/Accesi/Nintendo_WiiU_Basic_wiipad_acceso.svg": "a53dbde527f1",
+  "SVG/Accesi/Nintendo_WiiU_Premium_acceso.svg": "b8b9073ab7b8",
+  "gallery/thumbs/Accesi/Nintendo_WiiU_Premium_acceso.webp": "5e7303e41476",
+  "SVG/Accesi/Nintendo_WiiU_Premium_monitor_acceso.svg": "e9038f16d340",
+  "gallery/thumbs/Accesi/Nintendo_WiiU_Premium_monitor_acceso.webp": "0381876a9afe",
+  "SVG/Accesi/Nintendo_WiiU_Premium_comandi_acceso.svg": "14095c1ede9c",
+  "SVG/Accesi/Nintendo_WiiU_Premium_console_acceso.svg": "a6107d0047cd",
+  "SVG/Accesi/Nintendo_WiiU_Premium_frontale_acceso.svg": "94e8d2e2aa99",
+  "SVG/Accesi/Nintendo_WiiU_Premium_schermo_acceso.svg": "0b9b6fe0e109",
+  "SVG/Accesi/Nintendo_WiiU_Premium_wiipad_acceso.svg": "50021e97a804",
+  "SVG/Accesi/Nintendo_DiskSystem_acceso.svg": "18a9bc8defcf",
+  "gallery/thumbs/Accesi/Nintendo_DiskSystem_acceso.webp": "07ea775054e4",
+  "SVG/Accesi/Nintendo_DiskSystem_monitor_acceso.svg": "85a505d7182c",
+  "gallery/thumbs/Accesi/Nintendo_DiskSystem_monitor_acceso.webp": "40c52844ec6f",
+  "SVG/Accesi/Nintendo_DiskSystem_console_acceso.svg": "2f50e2012e8b",
+  "SVG/Accesi/Nintendo_DiskSystem_lettore_acceso.svg": "a62e7ac65267",
+  "SVG/Accesi/Nintendo_FamicomMini_acceso.svg": "55ea754ea5c0",
+  "gallery/thumbs/Accesi/Nintendo_FamicomMini_acceso.webp": "d90a8ac486f0",
+  "SVG/Accesi/Nintendo_FamicomMini_monitor_acceso.svg": "8228ec80c852",
+  "gallery/thumbs/Accesi/Nintendo_FamicomMini_monitor_acceso.webp": "e5ba2b3e373c",
+  "SVG/Accesi/Nintendo_FamicomMini_console_acceso.svg": "4f19565ff512",
+  "SVG/Accesi/Nintendo_NESMini_acceso.svg": "05fa63bd9b84",
+  "gallery/thumbs/Accesi/Nintendo_NESMini_acceso.webp": "a3b62c4b8b28",
+  "SVG/Accesi/Nintendo_NESMini_monitor_acceso.svg": "553de0031fcb",
+  "gallery/thumbs/Accesi/Nintendo_NESMini_monitor_acceso.webp": "3d77a5d7d686",
+  "SVG/Accesi/Nintendo_NESMini_console_acceso.svg": "5a40ef800132",
+  "SVG/Accesi/Nintendo_NESMini_frontale_acceso.svg": "1508962eee3c",
+  "SVG/Accesi/Nintendo_AVFamicom_acceso.svg": "7a053d9ee063",
+  "gallery/thumbs/Accesi/Nintendo_AVFamicom_acceso.webp": "bc35117f6001",
+  "SVG/Accesi/Nintendo_AVFamicom_monitor_acceso.svg": "2f4f95d1ac2d",
+  "gallery/thumbs/Accesi/Nintendo_AVFamicom_monitor_acceso.webp": "d313c7384031",
+  "SVG/Accesi/Nintendo_AVFamicom_console_acceso.svg": "8845219d6417",
+  "SVG/Accesi/Nintendo_AVFamicom_pannello_acceso.svg": "216ed36cb34d",
+  "SVG/Accesi/Nintendo_NES101_acceso.svg": "580c11017cbb",
+  "gallery/thumbs/Accesi/Nintendo_NES101_acceso.webp": "b24941895e74",
+  "SVG/Accesi/Nintendo_NES101_monitor_acceso.svg": "49dde6e9f7f9",
+  "gallery/thumbs/Accesi/Nintendo_NES101_monitor_acceso.webp": "54f65d0030b4",
+  "SVG/Accesi/Nintendo_NES101_console_acceso.svg": "bf87113b9236",
+  "SVG/Accesi/Nintendo_NES101_pannello_acceso.svg": "ad09bff234a4",
+  "SVG/Accesi/Nintendo_SFC_acceso.svg": "53c0a88473da",
+  "gallery/thumbs/Accesi/Nintendo_SFC_acceso.webp": "5fb046288059",
+  "SVG/Accesi/Nintendo_SFC_monitor_acceso.svg": "df328bd80bbd",
+  "gallery/thumbs/Accesi/Nintendo_SFC_monitor_acceso.webp": "6c7933766ed8",
+  "SVG/Accesi/Nintendo_SFC_console_acceso.svg": "94e1c54e66db",
+  "SVG/Accesi/Nintendo_SFC_logo_acceso.svg": "2c3c1e858f1c",
+  "SVG/Accesi/Nintendo_SNESUS_acceso.svg": "1971aa6ee2c4",
+  "gallery/thumbs/Accesi/Nintendo_SNESUS_acceso.webp": "17a9d65954d8",
+  "SVG/Accesi/Nintendo_SNESUS_monitor_acceso.svg": "8e1d6815f931",
+  "gallery/thumbs/Accesi/Nintendo_SNESUS_monitor_acceso.webp": "f075e0f7fc0d",
+  "SVG/Accesi/Nintendo_SNESUS_console_acceso.svg": "b59944c9c2b8",
+  "SVG/Accesi/Nintendo_SNESUS_pannello_acceso.svg": "6fc1460c314c",
+  "SVG/Accesi/Nintendo_SFCJr_monitor_acceso.svg": "5129fd22ea49",
+  "gallery/thumbs/Accesi/Nintendo_SFCJr_monitor_acceso.webp": "103f60ad42ae",
+  "SVG/Accesi/Nintendo_SNES101_monitor_acceso.svg": "a2f10d12aeca",
+  "gallery/thumbs/Accesi/Nintendo_SNES101_monitor_acceso.webp": "7ead652ade2a",
+  "SVG/Accesi/Nintendo_SNESMini_acceso.svg": "c839f7491050",
+  "gallery/thumbs/Accesi/Nintendo_SNESMini_acceso.webp": "b1f73faf9766",
+  "SVG/Accesi/Nintendo_SNESMini_monitor_acceso.svg": "188dab540561",
+  "gallery/thumbs/Accesi/Nintendo_SNESMini_monitor_acceso.webp": "e015b9109087",
+  "SVG/Accesi/Nintendo_SNESMini_console_acceso.svg": "64ac0740b936",
+  "SVG/Accesi/Nintendo_SNESMini_logo_acceso.svg": "7e05e8c05aab",
+  "SVG/Accesi/Nintendo_SNESMiniUS_acceso.svg": "3f87037abdb3",
+  "gallery/thumbs/Accesi/Nintendo_SNESMiniUS_acceso.webp": "af29b8ab488a",
+  "SVG/Accesi/Nintendo_SNESMiniUS_monitor_acceso.svg": "d6ef31eb4b4e",
+  "gallery/thumbs/Accesi/Nintendo_SNESMiniUS_monitor_acceso.webp": "496e87788f5c",
+  "SVG/Accesi/Nintendo_SNESMiniUS_console_acceso.svg": "e558271a141e",
+  "SVG/Accesi/Nintendo_SNESMiniUS_pannello_acceso.svg": "f697a9855cc1",
+  "SVG/Accesi/Nintendo_SFCMini_acceso.svg": "7318681569a1",
+  "gallery/thumbs/Accesi/Nintendo_SFCMini_acceso.webp": "670ebaa579a6",
+  "SVG/Accesi/Nintendo_SFCMini_monitor_acceso.svg": "a1dbd1114ee9",
+  "gallery/thumbs/Accesi/Nintendo_SFCMini_monitor_acceso.webp": "2fc429807c2f",
+  "SVG/Accesi/Nintendo_SFCMini_console_acceso.svg": "f5a2f20e6af8",
+  "SVG/Accesi/Nintendo_SFCMini_logo_acceso.svg": "1d41c65ce883",
+  "SVG/Accesi/Nintendo_64_Ice_acceso.svg": "cb42e48b385a",
+  "gallery/thumbs/Accesi/Nintendo_64_Ice_acceso.webp": "f2fa240bb1c7",
+  "SVG/Accesi/Nintendo_64_Ice_monitor_acceso.svg": "84a2773509a7",
+  "gallery/thumbs/Accesi/Nintendo_64_Ice_monitor_acceso.webp": "6567d618920b",
+  "SVG/Accesi/Nintendo_64_Ice_console_acceso.svg": "b55de361a590",
+  "SVG/Accesi/Nintendo_64_Grape_acceso.svg": "ff737417c8b1",
+  "gallery/thumbs/Accesi/Nintendo_64_Grape_acceso.webp": "ab8670996b55",
+  "SVG/Accesi/Nintendo_64_Grape_monitor_acceso.svg": "3a198418138f",
+  "gallery/thumbs/Accesi/Nintendo_64_Grape_monitor_acceso.webp": "d7fc28416247",
+  "SVG/Accesi/Nintendo_64_Grape_console_acceso.svg": "ecf97610b54d",
+  "SVG/Accesi/Nintendo_64_Jungle_acceso.svg": "4b2f9f563996",
+  "gallery/thumbs/Accesi/Nintendo_64_Jungle_acceso.webp": "11c4f0e3231f",
+  "SVG/Accesi/Nintendo_64_Jungle_monitor_acceso.svg": "7314f0417f86",
+  "gallery/thumbs/Accesi/Nintendo_64_Jungle_monitor_acceso.webp": "b7ea0520d74e",
+  "SVG/Accesi/Nintendo_64_Jungle_console_acceso.svg": "f749b5d67b40",
+  "SVG/Accesi/Nintendo_64_Smoke_acceso.svg": "4701a2e08a86",
+  "gallery/thumbs/Accesi/Nintendo_64_Smoke_acceso.webp": "d811eaa56bdd",
+  "SVG/Accesi/Nintendo_64_Smoke_monitor_acceso.svg": "021e45ede844",
+  "gallery/thumbs/Accesi/Nintendo_64_Smoke_monitor_acceso.webp": "0bf50584b552",
+  "SVG/Accesi/Nintendo_64_Smoke_console_acceso.svg": "ec9bd05f3348",
+  "SVG/Accesi/Nintendo_64_Fire_acceso.svg": "9ca5bbd1315b",
+  "gallery/thumbs/Accesi/Nintendo_64_Fire_acceso.webp": "c0a37adf1178",
+  "SVG/Accesi/Nintendo_64_Fire_monitor_acceso.svg": "41a57433d02c",
+  "gallery/thumbs/Accesi/Nintendo_64_Fire_monitor_acceso.webp": "83ddf27c5fc8",
+  "SVG/Accesi/Nintendo_64_Fire_console_acceso.svg": "ebced857507f",
+  "SVG/Accesi/Nintendo_64_Watermelon_acceso.svg": "ec0de9609763",
+  "gallery/thumbs/Accesi/Nintendo_64_Watermelon_acceso.webp": "a877a5f560b3",
+  "SVG/Accesi/Nintendo_64_Watermelon_monitor_acceso.svg": "3f8650cd7fe1",
+  "gallery/thumbs/Accesi/Nintendo_64_Watermelon_monitor_acceso.webp": "5940a86d991c",
+  "SVG/Accesi/Nintendo_64_Watermelon_console_acceso.svg": "51db66c3a833",
+  "SVG/Accesi/Nintendo_64_DD_acceso.svg": "0c82661939e3",
+  "gallery/thumbs/Accesi/Nintendo_64_DD_acceso.webp": "1aaff156a048",
+  "SVG/Accesi/Nintendo_64_DD_monitor_acceso.svg": "3e945783d51d",
+  "gallery/thumbs/Accesi/Nintendo_64_DD_monitor_acceso.webp": "a07591e95a01",
+  "SVG/Accesi/Nintendo_64_DD_console_acceso.svg": "ba02c3ffef1d",
+  "SVG/Accesi/Nintendo_64_DD_dd64_acceso.svg": "5d0955e1abb1",
+  "SVG/Accesi/Nintendo_iQue_acceso.svg": "8b5102a6f180",
+  "gallery/thumbs/Accesi/Nintendo_iQue_acceso.webp": "370e278a7ef1",
+  "SVG/Accesi/Nintendo_iQue_monitor_acceso.svg": "d5e4798e3d67",
+  "gallery/thumbs/Accesi/Nintendo_iQue_monitor_acceso.webp": "c528a8928216",
+  "SVG/Accesi/Nintendo_iQue_comandi_acceso.svg": "2cbb0bf66606",
+  "SVG/Accesi/Nintendo_iQue_gamepad_acceso.svg": "e214f1bac399",
+  "SVG/Accesi/Nintendo_GameCube_Jet_acceso.svg": "48cbeb598455",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Jet_acceso.webp": "9677445defa5",
+  "SVG/Accesi/Nintendo_GameCube_Jet_monitor_acceso.svg": "5f8397d009b3",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Jet_monitor_acceso.webp": "74218888403f",
+  "SVG/Accesi/Nintendo_GameCube_Jet_console_acceso.svg": "c29f856f0b37",
+  "SVG/Accesi/Nintendo_GameCube_Jet_pannello_acceso.svg": "f826f1ff65c1",
+  "SVG/Accesi/Nintendo_GameCube_Spice_acceso.svg": "16cdbe65de6c",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Spice_acceso.webp": "8afb8e758c2c",
+  "SVG/Accesi/Nintendo_GameCube_Spice_monitor_acceso.svg": "999523d01591",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Spice_monitor_acceso.webp": "77732cab4f35",
+  "SVG/Accesi/Nintendo_GameCube_Spice_console_acceso.svg": "be3517f29640",
+  "SVG/Accesi/Nintendo_GameCube_Spice_pannello_acceso.svg": "6fd3ad102187",
+  "SVG/Accesi/Nintendo_GameCube_Platinum_acceso.svg": "cb23c6675ec2",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Platinum_acceso.webp": "7f4a92b077cb",
+  "SVG/Accesi/Nintendo_GameCube_Platinum_monitor_acceso.svg": "544942d7db00",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Platinum_monitor_acceso.webp": "cc41dd34d3a8",
+  "SVG/Accesi/Nintendo_GameCube_Platinum_console_acceso.svg": "159ae01f0c4d",
+  "SVG/Accesi/Nintendo_GameCube_Platinum_pannello_acceso.svg": "5f888f084dda",
+  "SVG/Accesi/Nintendo_GameCube_Pearl_acceso.svg": "5f3c8f8d073f",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Pearl_acceso.webp": "06ffe35c575a",
+  "SVG/Accesi/Nintendo_GameCube_Pearl_monitor_acceso.svg": "72cafeedf615",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Pearl_monitor_acceso.webp": "dd422b27f7cf",
+  "SVG/Accesi/Nintendo_GameCube_Pearl_console_acceso.svg": "e517bd4a7cf8",
+  "SVG/Accesi/Nintendo_GameCube_Pearl_pannello_acceso.svg": "2fe3e338f69a",
+  "SVG/Accesi/Nintendo_GameCube_Player_acceso.svg": "e44600c5ef36",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Player_acceso.webp": "dbf063522412",
+  "SVG/Accesi/Nintendo_GameCube_Player_monitor_acceso.svg": "85c280a1f0d5",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Player_monitor_acceso.webp": "0b0746444930",
+  "SVG/Accesi/Nintendo_GameCube_Player_console_acceso.svg": "523641551e35",
+  "SVG/Accesi/Nintendo_GameCube_Player_pannello_acceso.svg": "f4a284ba7985",
+  "SVG/Accesi/Nintendo_GameCube_Q_acceso.svg": "c71defe34e21",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Q_acceso.webp": "90ad13364248",
+  "SVG/Accesi/Nintendo_GameCube_Q_monitor_acceso.svg": "14fb634b27df",
+  "gallery/thumbs/Accesi/Nintendo_GameCube_Q_monitor_acceso.webp": "8278a73d4e55",
+  "SVG/Accesi/Nintendo_GameCube_Q_console_acceso.svg": "941d6dcdf0f8",
+  "SVG/Accesi/Nintendo_GameCube_Q_frontale_acceso.svg": "eb8f3e7335ce",
+  "SVG/Accesi/Nintendo_GameCube_Q_pannello_acceso.svg": "d3a46a947784",
+  "SVG/Accesi/Nintendo_CTG6_S_monitor_acceso.svg": "b9b094fb177d",
+  "gallery/thumbs/Accesi/Nintendo_CTG6_S_monitor_acceso.webp": "bd9497da3f44",
+  "SVG/Accesi/Nintendo_CTG6_V_monitor_acceso.svg": "b06fdac3d9e4",
+  "gallery/thumbs/Accesi/Nintendo_CTG6_V_monitor_acceso.webp": "a522d70dec04",
+  "SVG/Accesi/Nintendo_CTG15_monitor_acceso.svg": "93217c121e77",
+  "gallery/thumbs/Accesi/Nintendo_CTG15_monitor_acceso.webp": "c627d870396a",
+  "SVG/Accesi/Nintendo_Block_monitor_acceso.svg": "ee8cf2ad768f",
+  "gallery/thumbs/Accesi/Nintendo_Block_monitor_acceso.webp": "31458cf65b1f",
+  "SVG/Accesi/Nintendo_ComputerTV_monitor_acceso.svg": "1173774608dd",
+  "gallery/thumbs/Accesi/Nintendo_ComputerTV_monitor_acceso.webp": "7330f719591b",
+  "SVG/Accesi/Nintendo_GWBall_acceso.svg": "a39eb7e46eaf",
+  "gallery/thumbs/Accesi/Nintendo_GWBall_acceso.webp": "c0029bf53c1a",
+  "SVG/Accesi/Nintendo_GWBall_schermo_acceso.svg": "d06907492e90",
+  "SVG/Accesi/Nintendo_GWOctopus_acceso.svg": "975815ecb4c8",
+  "gallery/thumbs/Accesi/Nintendo_GWOctopus_acceso.webp": "0486c35004e9",
+  "SVG/Accesi/Nintendo_GWOctopus_schermo_acceso.svg": "6df7e4ea01fc",
+  "SVG/Accesi/Nintendo_GWMario_acceso.svg": "1dde03b8d347",
+  "gallery/thumbs/Accesi/Nintendo_GWMario_acceso.webp": "016a1120d1ff",
+  "SVG/Accesi/Nintendo_GWMario_schermo_acceso.svg": "199973e39480",
+  "SVG/Accesi/Nintendo_GWZelda_acceso.svg": "e46c6f5728a3",
+  "gallery/thumbs/Accesi/Nintendo_GWZelda_acceso.webp": "c1bf93a06d66",
+  "SVG/Accesi/Nintendo_GWZelda_schermo_acceso.svg": "1730e483bbdc",
+  "SVG/Accesi/Nintendo_GWBros_acceso.svg": "ddca181b1d7e",
+  "gallery/thumbs/Accesi/Nintendo_GWBros_acceso.webp": "1835f0b7535f",
+  "SVG/Accesi/Nintendo_GWBros_destro_acceso.svg": "c653ca001df2",
+  "SVG/Accesi/Nintendo_GWBros_schermo_acceso.svg": "e9ad38a92e83",
+  "SVG/Accesi/Nintendo_GWBros_sinistro_acceso.svg": "b394c5221518",
+  "SVG/Accesi/Nintendo_GWBoxing_acceso.svg": "b2cbd10044a3",
+  "gallery/thumbs/Accesi/Nintendo_GWBoxing_acceso.webp": "53d70a32d8bb",
+  "SVG/Accesi/Nintendo_GWBoxing_schermo_acceso.svg": "a85fc8ecac01",
+  "SVG/Accesi/Nintendo_PokemonMini_Blue_acceso.svg": "1cb100c275d6",
+  "gallery/thumbs/Accesi/Nintendo_PokemonMini_Blue_acceso.webp": "083d9b3860d3",
+  "SVG/Accesi/Nintendo_PokemonMini_Blue_comandi_acceso.svg": "fe286d93c89e",
+  "SVG/Accesi/Nintendo_PokemonMini_Blue_schermo_acceso.svg": "c63de2553f59",
+  "SVG/Accesi/Nintendo_PokemonMini_Purple_acceso.svg": "a086682c5da4",
+  "gallery/thumbs/Accesi/Nintendo_PokemonMini_Purple_acceso.webp": "92e35e481a7c",
+  "SVG/Accesi/Nintendo_PokemonMini_Purple_comandi_acceso.svg": "bdbcd726f5e9",
+  "SVG/Accesi/Nintendo_PokemonMini_Purple_schermo_acceso.svg": "8261516e641a",
+  "SVG/Accesi/Nintendo_PokemonMini_Green_acceso.svg": "109f7375ec44",
+  "gallery/thumbs/Accesi/Nintendo_PokemonMini_Green_acceso.webp": "76fc7687debc",
+  "SVG/Accesi/Nintendo_PokemonMini_Green_comandi_acceso.svg": "b8b254416954",
+  "SVG/Accesi/Nintendo_PokemonMini_Green_schermo_acceso.svg": "d134e52aa2aa",
+  "SVG/Accesi/Nintendo_Satellaview_acceso.svg": "4b60e0d3b20b",
+  "gallery/thumbs/Accesi/Nintendo_Satellaview_acceso.webp": "cca7b3e938cf",
+  "SVG/Accesi/Nintendo_Satellaview_monitor_acceso.svg": "fc9a9524ab60",
+  "gallery/thumbs/Accesi/Nintendo_Satellaview_monitor_acceso.webp": "4adbe6e1d326",
+  "SVG/Accesi/Nintendo_Satellaview_console_acceso.svg": "6c7eda044221",
+  "SVG/Accesi/Nintendo_Satellaview_satellaview_acceso.svg": "e79278064599",
+  "SVG/Accesi/Nintendo_64_PikaBlue_acceso.svg": "30f705623143",
+  "gallery/thumbs/Accesi/Nintendo_64_PikaBlue_acceso.webp": "0cc4f75cd777",
+  "SVG/Accesi/Nintendo_64_PikaBlue_monitor_acceso.svg": "3252cdb0896e",
+  "gallery/thumbs/Accesi/Nintendo_64_PikaBlue_monitor_acceso.webp": "17cf5ced3c42",
+  "SVG/Accesi/Nintendo_64_PikaBlue_console_acceso.svg": "4cbdf2bdee9f",
+  "SVG/Accesi/Nintendo_64_PikaBlue_pannello_acceso.svg": "8c2ff01a0906",
+  "SVG/Accesi/Nintendo_64_PikaOrange_acceso.svg": "046efbf7f4f9",
+  "gallery/thumbs/Accesi/Nintendo_64_PikaOrange_acceso.webp": "9177f5fc4e5d",
+  "SVG/Accesi/Nintendo_64_PikaOrange_monitor_acceso.svg": "8933b3a02cfc",
+  "gallery/thumbs/Accesi/Nintendo_64_PikaOrange_monitor_acceso.webp": "62c85269c010",
+  "SVG/Accesi/Nintendo_64_PikaOrange_console_acceso.svg": "b10d1dee54ef",
+  "SVG/Accesi/Nintendo_64_PikaOrange_pannello_acceso.svg": "98df2cd7d195",
   "SVG/Accesi/Microsoft_Xbox_Skeleton_acceso.svg": "525fc2f891ff",
   "gallery/thumbs/Accesi/Microsoft_Xbox_Skeleton_acceso.webp": "9d25191cb090",
   "SVG/Accesi/Microsoft_Xbox_Skeleton_monitor_acceso.svg": "3beea450d100",
@@ -22682,22 +26573,135 @@ const assetVersions = {
   "gallery/thumbs/NeXTstationColor.webp": "3f23cb96d738",
   "gallery/thumbs/NeXTstationTurbo.webp": "918fa6fbc4d2",
   "gallery/thumbs/NeXTstationTurboColor.webp": "5c991c314511",
+  "gallery/thumbs/Nintendo_2DS_Blue.webp": "538ad2a731d7",
+  "gallery/thumbs/Nintendo_2DS_Red.webp": "4c976cb7f8b1",
+  "gallery/thumbs/Nintendo_3DSXL_Blue.webp": "b3d70c381db0",
+  "gallery/thumbs/Nintendo_3DSXL_Red.webp": "ce1c2524ed4d",
+  "gallery/thumbs/Nintendo_3DS_Aqua.webp": "ebb242bad360",
+  "gallery/thumbs/Nintendo_3DS_Black.webp": "9a4154c73a7b",
   "gallery/thumbs/Nintendo_64.webp": "7e38f07525a3",
+  "gallery/thumbs/Nintendo_64_DD.webp": "b089b5363cf7",
+  "gallery/thumbs/Nintendo_64_Fire.webp": "986e857ce2d0",
+  "gallery/thumbs/Nintendo_64_Grape.webp": "22393d2c5163",
+  "gallery/thumbs/Nintendo_64_Ice.webp": "22556b0467bc",
+  "gallery/thumbs/Nintendo_64_Jungle.webp": "27c3558a71c8",
+  "gallery/thumbs/Nintendo_64_PikaBlue.webp": "e64e4c4160ec",
+  "gallery/thumbs/Nintendo_64_PikaOrange.webp": "20b88cb749a1",
+  "gallery/thumbs/Nintendo_64_Smoke.webp": "9496f66f245a",
+  "gallery/thumbs/Nintendo_64_Watermelon.webp": "d903a464be13",
+  "gallery/thumbs/Nintendo_AVFamicom.webp": "9d7d8516fa2c",
+  "gallery/thumbs/Nintendo_Block.webp": "c6c2dc5024a4",
+  "gallery/thumbs/Nintendo_CTG15.webp": "cf44cf429f96",
+  "gallery/thumbs/Nintendo_CTG6_S.webp": "4031d4524b03",
+  "gallery/thumbs/Nintendo_CTG6_V.webp": "5d476624e02f",
+  "gallery/thumbs/Nintendo_ComputerTV.webp": "ac3484ed18ca",
+  "gallery/thumbs/Nintendo_DSLite_Black.webp": "fd7f82e7f32d",
+  "gallery/thumbs/Nintendo_DSLite_Pink.webp": "c33b52cea187",
+  "gallery/thumbs/Nintendo_DSLite_White.webp": "90770010a2eb",
+  "gallery/thumbs/Nintendo_DS_Blue.webp": "9409017d4994",
+  "gallery/thumbs/Nintendo_DS_Silver.webp": "eb0b32cec4c5",
+  "gallery/thumbs/Nintendo_DSiXL_Brown.webp": "1fd1a651f9d7",
+  "gallery/thumbs/Nintendo_DSiXL_Wine.webp": "bc7a3ba2895c",
+  "gallery/thumbs/Nintendo_DSi_Black.webp": "22c3d93d0458",
+  "gallery/thumbs/Nintendo_DSi_Blue.webp": "3140dba5216d",
+  "gallery/thumbs/Nintendo_DSi_White.webp": "71a85ef090e5",
+  "gallery/thumbs/Nintendo_DiskSystem.webp": "ef62b3968e6c",
   "gallery/thumbs/Nintendo_Famicom.webp": "2cd59fffb158",
+  "gallery/thumbs/Nintendo_FamicomMini.webp": "2cd59fffb158",
   "gallery/thumbs/Nintendo_GBA.webp": "d57a0217f2d1",
+  "gallery/thumbs/Nintendo_GBASP_Classic.webp": "3cef6b322af6",
+  "gallery/thumbs/Nintendo_GBASP_Cobalt.webp": "3c5621626836",
+  "gallery/thumbs/Nintendo_GBASP_Graphite.webp": "6ba7414c03be",
+  "gallery/thumbs/Nintendo_GBASP_Pearl.webp": "34a9a0179172",
+  "gallery/thumbs/Nintendo_GBASP_Silver.webp": "ffe359cba703",
+  "gallery/thumbs/Nintendo_GBA_Black.webp": "bb28ed760686",
+  "gallery/thumbs/Nintendo_GBA_Glacier.webp": "19dbfec0d75f",
+  "gallery/thumbs/Nintendo_GBA_White.webp": "b3612608054a",
   "gallery/thumbs/Nintendo_GBC_Atomic.webp": "a5d54012185c",
   "gallery/thumbs/Nintendo_GBC_Berry.webp": "65cbf4c42786",
   "gallery/thumbs/Nintendo_GBC_Dandelion.webp": "d62d53d15efd",
   "gallery/thumbs/Nintendo_GBC_Grape.webp": "e29c8d893924",
   "gallery/thumbs/Nintendo_GBC_Kiwi.webp": "a3f54277e536",
   "gallery/thumbs/Nintendo_GBC_Teal.webp": "ab456ab40610",
+  "gallery/thumbs/Nintendo_GWBall.webp": "c09778d32968",
+  "gallery/thumbs/Nintendo_GWBoxing.webp": "1c6e735e11a9",
+  "gallery/thumbs/Nintendo_GWBros.webp": "00fdb8f16759",
+  "gallery/thumbs/Nintendo_GWMario.webp": "dcb83ad5969f",
+  "gallery/thumbs/Nintendo_GWOctopus.webp": "f79e41291e7e",
+  "gallery/thumbs/Nintendo_GWZelda.webp": "33cfc88f2d7f",
   "gallery/thumbs/Nintendo_GW_DK52.webp": "9ffc789092e8",
+  "gallery/thumbs/Nintendo_GameBoyLight_Gold.webp": "c36ac7d7cc93",
+  "gallery/thumbs/Nintendo_GameBoyLight_SilverLight.webp": "5a6f2842cdda",
+  "gallery/thumbs/Nintendo_GameBoyPocket_Black.webp": "39a037843d45",
+  "gallery/thumbs/Nintendo_GameBoyPocket_Red.webp": "e10e0a5363b2",
+  "gallery/thumbs/Nintendo_GameBoyPocket_Silver.webp": "8bffcab36ce6",
   "gallery/thumbs/Nintendo_GameCube.webp": "9f298ac03ba4",
+  "gallery/thumbs/Nintendo_GameCube_Jet.webp": "fcdac28e27cb",
+  "gallery/thumbs/Nintendo_GameCube_Pearl.webp": "19de7d145497",
+  "gallery/thumbs/Nintendo_GameCube_Platinum.webp": "b54df394d96b",
+  "gallery/thumbs/Nintendo_GameCube_Player.webp": "952d07b232e7",
+  "gallery/thumbs/Nintendo_GameCube_Q.webp": "fb91d76ceae5",
+  "gallery/thumbs/Nintendo_GameCube_Spice.webp": "da2549662e0c",
   "gallery/thumbs/Nintendo_Game_Boy.webp": "8b5904c94b52",
+  "gallery/thumbs/Nintendo_Game_Boy_Black.webp": "7f02c0b6a373",
+  "gallery/thumbs/Nintendo_Game_Boy_Blue.webp": "205e271c01a9",
+  "gallery/thumbs/Nintendo_Game_Boy_Clear.webp": "57e730c08de9",
+  "gallery/thumbs/Nintendo_Game_Boy_Green.webp": "64548c670034",
+  "gallery/thumbs/Nintendo_Game_Boy_Red.webp": "282042ddbacf",
+  "gallery/thumbs/Nintendo_Game_Boy_Yellow.webp": "283057c37210",
+  "gallery/thumbs/Nintendo_Micro_Black.webp": "016f11018d14",
+  "gallery/thumbs/Nintendo_Micro_FC.webp": "b9210a33fcc0",
+  "gallery/thumbs/Nintendo_Micro_Pink.webp": "c7c14b9b3a68",
+  "gallery/thumbs/Nintendo_Micro_Silver.webp": "7d8b1dee775b",
   "gallery/thumbs/Nintendo_NES.webp": "4913ae48c566",
+  "gallery/thumbs/Nintendo_NES101.webp": "0074e1df8858",
+  "gallery/thumbs/Nintendo_NESMini.webp": "1ce133a50aff",
+  "gallery/thumbs/Nintendo_New2DSXL_Black.webp": "386404903e5c",
+  "gallery/thumbs/Nintendo_New2DSXL_White.webp": "f26ca3728cf6",
+  "gallery/thumbs/Nintendo_New3DSXL_Black.webp": "1f9f1200037c",
+  "gallery/thumbs/Nintendo_New3DSXL_Blue.webp": "b7ad4cbaf2d9",
+  "gallery/thumbs/Nintendo_New3DS_Black.webp": "a7822bbe383a",
+  "gallery/thumbs/Nintendo_New3DS_White.webp": "9f562b4f0907",
+  "gallery/thumbs/Nintendo_PokemonMini_Blue.webp": "bab417dcc5fd",
+  "gallery/thumbs/Nintendo_PokemonMini_Green.webp": "b7622612dbb3",
+  "gallery/thumbs/Nintendo_PokemonMini_Purple.webp": "372113a59a1a",
   "gallery/thumbs/Nintendo_Racing_112.webp": "5444acc5fe66",
+  "gallery/thumbs/Nintendo_SFC.webp": "198ec7713a3a",
+  "gallery/thumbs/Nintendo_SFCJr.webp": "1e5e8168caa2",
+  "gallery/thumbs/Nintendo_SFCMini.webp": "f6cb71bf0f98",
   "gallery/thumbs/Nintendo_SNES.webp": "ff04b33b204e",
+  "gallery/thumbs/Nintendo_SNES101.webp": "16dbb053f712",
+  "gallery/thumbs/Nintendo_SNESMini.webp": "0080c2d78618",
+  "gallery/thumbs/Nintendo_SNESMiniUS.webp": "f55100081adc",
+  "gallery/thumbs/Nintendo_SNESUS.webp": "a36851a78784",
+  "gallery/thumbs/Nintendo_Satellaview.webp": "872471e43413",
+  "gallery/thumbs/Nintendo_Switch2_Deep.webp": "638782f3c329",
+  "gallery/thumbs/Nintendo_Switch2_Launch.webp": "cbb2418e2771",
+  "gallery/thumbs/Nintendo_Switch2_Pastel.webp": "569dd5addda5",
+  "gallery/thumbs/Nintendo_Switch2_Zelda.webp": "1cd6a4472107",
+  "gallery/thumbs/Nintendo_SwitchLite_Blue.webp": "cce546f9af78",
+  "gallery/thumbs/Nintendo_SwitchLite_Coral.webp": "87411ebaf1f3",
+  "gallery/thumbs/Nintendo_SwitchLite_Grey.webp": "12abb157653a",
+  "gallery/thumbs/Nintendo_SwitchLite_Hyrule.webp": "4c48c57dada9",
+  "gallery/thumbs/Nintendo_SwitchLite_Turquoise.webp": "be3c5aaef867",
+  "gallery/thumbs/Nintendo_SwitchLite_Yellow.webp": "15ab0eeadec1",
+  "gallery/thumbs/Nintendo_SwitchOLED_Kingdom.webp": "eee24f41fcd4",
+  "gallery/thumbs/Nintendo_SwitchOLED_Mario.webp": "328980dc3ae9",
+  "gallery/thumbs/Nintendo_SwitchOLED_Neon.webp": "16218d88b280",
+  "gallery/thumbs/Nintendo_SwitchOLED_White.webp": "05fb5364e20f",
+  "gallery/thumbs/Nintendo_Switch_Grey.webp": "5fab57838b43",
+  "gallery/thumbs/Nintendo_Switch_Island.webp": "eef0db265dd0",
+  "gallery/thumbs/Nintendo_Switch_Neon.webp": "97b6661d3397",
   "gallery/thumbs/Nintendo_Virtual_Boy.webp": "a4efe644355d",
+  "gallery/thumbs/Nintendo_WiiU_Basic.webp": "17fcd44eeb56",
+  "gallery/thumbs/Nintendo_WiiU_Premium.webp": "98d10a210659",
+  "gallery/thumbs/Nintendo_Wii_Black.webp": "e56ea59ef912",
+  "gallery/thumbs/Nintendo_Wii_Blue.webp": "00ba6645c0d6",
+  "gallery/thumbs/Nintendo_Wii_Family.webp": "94c8bb19d6f0",
+  "gallery/thumbs/Nintendo_Wii_Mini.webp": "bab37593e681",
+  "gallery/thumbs/Nintendo_Wii_Red.webp": "a94110f35092",
+  "gallery/thumbs/Nintendo_Wii_White.webp": "42ca1903dec4",
+  "gallery/thumbs/Nintendo_iQue.webp": "4ad7ebbb9681",
   "gallery/thumbs/Olivetti_M10.webp": "920cd5f55f7e",
   "gallery/thumbs/Olivetti_M15.webp": "fffc1c1c8f15",
   "gallery/thumbs/Olivetti_M15Plus.webp": "0c0c4bdb5d68",
