@@ -1,5 +1,20 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Sony_XperiaPlay", "Sony", "Sony Ericsson Xperia PLAY", "#4a4650", "", "", "Console PlayStation Xperia Play R800i Android Xperia telefono PlayStation Certified"],
+  ["Sony_PocketStation", "Sony", "Sony PocketStation", "#afbad7", "", "", "Console PlayStation PS1 Pocket Station SCPH-4000 memoria accessorio portatile"],
+  ["Sony_Portal", "Sony", "Sony PlayStation Portal", "#b6c1d5", "", "", "Console PlayStation PS Portal Remote Player PS5 streaming 30th Midnight Black"],
+  ["Sony_VitaTV", "Sony", "Sony PlayStation Vita TV / PlayStation TV", "#aaafbf", "", "", "Console PlayStation PS TV PSTV Vita TV VTE-1000 VTE-1001"],
+  ["Sony_Vita", "Sony", "Sony PlayStation Vita", "#3f4454", "", "", "Console PlayStation PSVita PlayStation Vita Slim OLED PCH-1100 Wi-Fi 3G"],
+  ["Sony_PSPgo", "Sony", "Sony PSP go", "#3f4454", "", "", "Console PlayStation PlayStation Portable PSP go N1000 slider"],
+  ["Sony_PSP", "Sony", "Sony PlayStation Portable", "#3f4454", "", "", "Console PlayStation PSP Portable UMD Street Slim Lite E1000"],
+  ["Sony_PlayStation5", "Sony", "Sony PlayStation 5", "#708bca", "", "", "Console PlayStation PS5 CFI 1000 2000 7000 Digital Slim Pro Disc Drive 30th DualSense Edge"],
+  ["Sony_PlayStation4", "Sony", "Sony PlayStation 4", "#474855", "", "", "Console PlayStation PS4 Slim Pro CUH DualShock 4 20th 500 Million"],
+  ["Sony_PlayStation3", "Sony", "Sony PlayStation 3", "#45455c", "", "", "Console PlayStation PS3 CECHA CECHB CECHH Slim Super Slim SIXAXIS DualShock 3"],
+  ["Sony_Bravia", "Sony", "Sony BRAVIA KDL-22PX300", "#393949", "", "", "Console PlayStation PS2 PlayStation 2 TV 22 PX300"],
+  ["Sony_PSX", "Sony", "Sony PSX DESR-5000", "#aab5cd", "", "", "Console PlayStation PlayStation 2 PS2 DVR HDD DESR PSX Giappone"],
+  ["Sony_Classic", "Sony", "Sony PlayStation Classic", "#93949c", "", "", "Console PlayStation PS1 mini Classic USB"],
+  ["Sony_OneLCD", "Sony", "Sony PS one con schermo LCD", "#93949c", "", "", "Console PlayStation PS1 PSone combo LCD 5 pollici"],
+  ["Sony_One", "Sony", "Sony PS one", "#93949c", "", "", "Console PlayStation PS1 PS one PSone SCPH-100"],
   ["Tiger_GameCom", "Tiger Electronics", "Tiger game.com", "#4ccccb", "", "", "Console Tiger Electronics gamecom Pocket Pro"],
   ["Casio_Loopy", "Casio", "Casio Loopy", "#9c9ad9", "", "", "Console SV-100 My Seal Computer"],
   ["Sega_MultiMega", "Sega", "Sega Multi-Mega / Genesis CDX", "#ed674b", "", "", "Console Mega Drive CDX Sega CD"],
@@ -423,6 +438,120 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Sony_PlayStation: {
+    pageId: 'Sony_PlayStation_varianti',
+    cover: "", comparison: "console",
+    variants: [
+      ["", "SCPH-1000 · Giappone", "#6c8493", "Prima serie giapponese grigia con controller digitale."],
+      ["Yaroze", "Net Yaroze · DTL-H3000", "#434249", "Kit nero per programmare in casa, con controller digitale coordinato."],
+      ["DualShock", "PAL · DualShock", "#93949c", "Serie PAL grigia con doppia leva analogica e vibrazione."],
+    ]
+  },
+  Sony_PlayStation2: {
+    pageId: 'Sony_PlayStation2_varianti',
+    cover: "", comparison: "console",
+    variants: [
+      ["", "SCPH-30001 · USA", "#324b8c", "Modello statunitense con DualShock 2."],
+      ["JP", "SCPH-10000 · Giappone", "#39405a", "Prima serie giapponese con porta i.LINK e due USB, qui in orizzontale."],
+      ["Silver", "SCPH-50004 · Satin Silver", "#acb8cc", "Finitura argentata, ricevitore a infrarossi e DualShock 2 coordinato."],
+      ["Slim", "Slim · SCPH-70000", "#39405a", "Prima Slim con sottile fascia lucida e sportello superiore per i dischi."],
+      ["Slim90000", "Slim · SCPH-90000 Ceramic White", "#acb8cc", "Ultima scocca Slim, fascia lucida allargata a sinistra e alimentatore integrato."],
+    ]
+  },
+  Sony_PlayStation3: {
+    cover: "60GB", comparison: "console",
+    variants: [
+      ["60GB", "60 GB · CECHA", "#45455c", "Piano Black, cornice cromata, quattro USB, sportello per le schede e SIXAXIS."],
+      ["20GB", "20 GB · CECHB", "#45455c", "Prima serie con fascia nera, quattro USB e SIXAXIS."],
+      ["White", "40 GB · Ceramic White", "#ccd1da", "Scocca bianca CECHH a due USB, qui con DualShock 3 coordinato."],
+      ["Slim", "Slim · CECH-2000", "#45455c", "Finitura opaca, marchio corto in rilievo e lettore a fessura."],
+      ["SuperSlim", "Super Slim · CECH-4000", "#45455c", "Coperchio scorrevole rigato con carica dall’alto e fasce lucide."],
+      ["Garnet", "Super Slim · Garnet Red", "#ae2139", "Super Slim rosso granato con DualShock 3 abbinato."],
+    ]
+  },
+  Sony_PlayStation4: {
+    cover: "Original", comparison: "console",
+    variants: [
+      ["Original", "CUH-1000 · Jet Black", "#474855", "Pannello rigido lucido a sinistra, barra di stato superiore e DualShock 4."],
+      ["Matte", "CUH-1200 · opaca", "#474855", "Scocca interamente opaca e pulsanti meccanici."],
+      ["Anniversary", "20º anniversario", "#9799a9", "Grigio della prima PlayStation, simbolo a colori e DualShock 4 coordinato."],
+      ["Slim", "Slim · CUH-2000", "#474855", "Due piani con angoli arrotondati, USB distanziate e DualShock 4 con luce sul touchpad."],
+      ["Glacier", "Slim · Glacier White", "#9799a9", "Versione bianca della Slim con controller bicolore."],
+      ["Pro", "Pro · CUH-7000", "#474855", "Tre strati sovrapposti, lettore nella gola superiore e USB nella gola inferiore."],
+      ["Million", "Pro · 500 Million", "#174b8f", "Edizione blu traslucido con marchio rame, placca numerata e controller coordinato."],
+    ]
+  },
+  Sony_PlayStation5: {
+    cover: "Disc", comparison: "console",
+    variants: [
+      ["Disc", "PS5 · lettore Ultra HD Blu-ray", "#708bca", "Scocca originale a due vele continue, lettore integrato e base nera."],
+      ["Digital", "PS5 · Digital Edition", "#708bca", "Prima Digital Edition con fianchi simmetrici, USB-A e USB-C frontali."],
+      ["Slim", "Slim · lettore rimovibile", "#708bca", "Quattro pannelli, lettore montato, due USB-C e supporto verticale opzionale."],
+      ["SlimDigital", "Slim · Digital Edition", "#708bca", "Profilo sottile e quattro pannelli senza lettore, sul supporto ad anello."],
+      ["Matte", "Slim · Digital 825 GB opaca", "#708bca", "Revisione europea della Digital Edition con quattro pannelli opachi."],
+      ["Slim30", "Slim · Digital 30º anniversario", "#91939f", "Digital Edition grigia con simbolo classico e DualSense coordinato."],
+      ["Pro", "PS5 Pro", "#708bca", "Tre fasce nere per lato e pannelli bianchi, qui senza unità ottica."],
+      ["ProDrive", "Pro · con lettore", "#708bca", "Configurazione della Pro con lettore Ultra HD Blu-ray opzionale montato."],
+      ["Pro30", "Pro · 30º anniversario", "#91939f", "Grigio classico, fasce nere e simbolo a colori. In dettaglio anche il DualSense Edge."],
+    ]
+  },
+  Sony_PSP: {
+    cover: "1000", comparison: null,
+    variants: [
+      ["1000", "PSP-1000 · Piano Black", "#3f4454", "Prima PSP con altoparlanti bassi, tasto HOME e ampio anello UMD sul retro."],
+      ["2000", "PSP-2000 · Ceramic White", "#b6c1d5", "Slim e Lite con altoparlanti accanto allo schermo e scocca ridotta."],
+      ["3000", "PSP-3000 · Piano Black", "#3f4454", "Microfono, tasto PS e anello posteriore più sottile."],
+      ["Red", "PSP-3000 · Radiant Red", "#bb233b", "Serie dai colori brillanti, finitura rossa, frontalino e tasti coordinati."],
+      ["Blue", "PSP-3000 · Vibrant Blue", "#318fd5", "Serie blu con microfono sotto lo schermo e retro UMD."],
+      ["Street", "PSP Street · E1000", "#3f4454", "Versione europea opaca, altoparlante mono e fascia inferiore a membrana."],
+      ["Ice", "PSP Street · Ice White", "#b6c1d5", "Street bianca con fascia di comando continua e pannello posteriore ampio."],
+    ]
+  },
+  Sony_PSPgo: {
+    cover: "Black", comparison: null,
+    variants: [
+      ["Black", "Piano Black", "#3f4454", "PSP-N1000 a scorrimento, senza lettore UMD. Il dettaglio mostra la console richiusa."],
+      ["White", "Pearl White", "#b6c1d5", "PSP-N1000 a scorrimento, senza lettore UMD. Il dettaglio mostra la console richiusa."],
+    ]
+  },
+  Sony_Vita: {
+    cover: "OLED", comparison: null,
+    variants: [
+      ["OLED", "OLED · PCH-1000 Wi-Fi", "#3f4454", "Prima Vita con schermo OLED, pulsante PS ovale e leve gemelle."],
+      ["3G", "OLED · PCH-1100 3G Crystal White", "#b6c1d5", "Versione giapponese 3G e Wi-Fi bianca con cornice cromata."],
+      ["Slim", "Slim · PCH-2000", "#3f4454", "Seconda serie più sottile con LCD, pulsanti circolari e nuovo profilo."],
+      ["Aqua", "Slim · Aqua Blue", "#318fd5", "Edizione nordamericana della PCH-2000 in blu con cornice dello schermo nera."],
+    ]
+  },
+  Sony_VitaTV: {
+    cover: "JP", comparison: "console",
+    variants: [
+      ["JP", "Vita TV · Giappone", "#aaafbf", "Microconsole bianca giapponese con uscita HDMI e DualShock 3."],
+      ["TV", "PlayStation TV · USA", "#293251", "Edizione nera occidentale senza schermo integrato, con DualShock 3."],
+    ]
+  },
+  Sony_Portal: {
+    cover: "White", comparison: null,
+    variants: [
+      ["White", "Bianco", "#b6c1d5", "Lettore per la riproduzione remota e lo streaming con schermo da 8 pollici e comandi di tipo DualSense."],
+      ["Anniversary", "30º anniversario", "#8e98aa", "Lettore per la riproduzione remota e lo streaming con schermo da 8 pollici e comandi di tipo DualSense."],
+      ["Black", "Midnight Black", "#3f4454", "Lettore per la riproduzione remota e lo streaming con schermo da 8 pollici e comandi di tipo DualSense."],
+    ]
+  },
+  Sony_PocketStation: {
+    cover: "White", comparison: null,
+    variants: [
+      ["White", "Bianca", "#afbad7", "Memory card SCPH-4000 con LCD monocromatico da 32 × 32 e cinque pulsanti."],
+      ["Crystal", "Crystal", "#80938b", "Memory card SCPH-4000 con LCD monocromatico da 32 × 32 e cinque pulsanti. Circuiti interni indicativi."],
+    ]
+  },
+  Sony_XperiaPlay: {
+    cover: "Black", comparison: null,
+    variants: [
+      ["Black", "Black", "#4a4650", "Smartphone Sony Ericsson certificato PlayStation con gamepad a scorrimento e superfici tattili analogiche."],
+      ["White", "White", "#acb8c2", "Smartphone Sony Ericsson certificato PlayStation con gamepad a scorrimento e superfici tattili analogiche."],
+    ]
+  },
   Bally_Arcade: {
     cover: "Professional", comparison: "console",
     variants: [
@@ -811,6 +940,56 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Sony_PlayStation_Yaroze: '1996',
+  Sony_PlayStation_DualShock: '1998',
+  Sony_One: '2000-07',
+  Sony_OneLCD: '2001',
+  Sony_Classic: '2018-12',
+  Sony_PlayStation2_JP: '2000-03',
+  Sony_PlayStation2_Silver: '2003-09',
+  Sony_PlayStation2_Slim: '2004-11',
+  Sony_PlayStation2_Slim90000: '2007-11',
+  Sony_PSX: '2003-12',
+  Sony_Bravia: '2010-12',
+  Sony_PlayStation3: '2006-11',
+  Sony_PlayStation3_White: '2007-11',
+  Sony_PlayStation3_Slim: '2009-09',
+  Sony_PlayStation3_SuperSlim: '2012-09',
+  Sony_PlayStation3_Garnet: '2013',
+  Sony_PlayStation4: '2013-11',
+  Sony_PlayStation4_Matte: '2015-06',
+  Sony_PlayStation4_Anniversary: '2014-12',
+  Sony_PlayStation4_Slim: '2016-09',
+  Sony_PlayStation4_Glacier: '2017-01',
+  Sony_PlayStation4_Pro: '2016-11',
+  Sony_PlayStation4_Million: '2018-08',
+  Sony_PlayStation5: '2020-11',
+  Sony_PlayStation5_Slim: '2023-11',
+  Sony_PlayStation5_SlimDigital: '2023-11',
+  Sony_PlayStation5_Matte: '2025',
+  Sony_PlayStation5_Slim30: '2024-11',
+  Sony_PlayStation5_Pro: '2024-11',
+  Sony_PlayStation5_ProDrive: '2024-11',
+  Sony_PlayStation5_Pro30: '2024-11',
+  Sony_PSP: '2004-12',
+  Sony_PSP_2000: '2007-09',
+  Sony_PSP_3000: '2008-10',
+  Sony_PSP_Red: '2009-03',
+  Sony_PSP_Blue: '2009-03',
+  Sony_PSP_Street: '2011',
+  Sony_PSP_Ice: '2012-07',
+  Sony_PSPgo: '2009-10',
+  Sony_Vita: '2011-12',
+  Sony_Vita_3G: '2012-06',
+  Sony_Vita_Slim: '2013-10',
+  Sony_Vita_Aqua: '2015-11',
+  Sony_VitaTV: '2013-11',
+  Sony_VitaTV_TV: '2014-10',
+  Sony_Portal: '2023-11',
+  Sony_Portal_Anniversary: '2024-11',
+  Sony_Portal_Black: '2025-02',
+  Sony_PocketStation: '1999-01',
+  Sony_XperiaPlay: '2011-04',
   RCA_Studio_II: '1977-01',
   Bally_Arcade: '1978',
   Bally_Arcade_Astrocade: '1982',
@@ -1362,6 +1541,21 @@ function compareModels(a,b,mode) {
 // Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
 // CD32 e Aquarius mantengono anche la scheda in Computer.
 const consoleFamilies = new Set([
+  'Sony_One',
+  'Sony_OneLCD',
+  'Sony_Classic',
+  'Sony_PSX',
+  'Sony_Bravia',
+  'Sony_PlayStation3',
+  'Sony_PlayStation4',
+  'Sony_PlayStation5',
+  'Sony_PSP',
+  'Sony_PSPgo',
+  'Sony_Vita',
+  'Sony_VitaTV',
+  'Sony_Portal',
+  'Sony_PocketStation',
+  'Sony_XperiaPlay',
   'RCA_Studio_II',
   'Bally_Arcade',
   'Interton_VC4000',
@@ -1422,13 +1616,14 @@ const consoleFamilies = new Set([
   'Nintendo_Game_Boy',
   'Sega_Game_Gear',
   'GCE_Vectrex',
-  'Sony_PlayStation',
-  'Sony_PlayStation2',
+  'Sony_PlayStation_varianti',
+  'Sony_PlayStation2_varianti',
   'Nintendo_64',
   'Sega_Saturn',
   'Sega_Dreamcast',
 ]);
 const controllerLabels = {
+  telecomando: 'Telecomando', edge: 'DualSense Edge',
   pulsantiera: 'Pulsantiera',
   volante: 'Volante',
   paddle: 'Comando a manopole', disco: 'Comando a disco', secondo: 'Controller II',
@@ -1436,6 +1631,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  base: 'Base',
   inclinata: 'Schermo inclinato', modulo: 'Modulo', stampa: 'Stampante', penna: 'Pennino', libro: 'Libro',
   chiusa: 'Console chiusa', verticale: 'In verticale', visore: 'Visore',
   interruttori: 'Interruttori', indicatori: 'Indicatori',

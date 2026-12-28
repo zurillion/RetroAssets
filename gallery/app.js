@@ -840,6 +840,12 @@ bindSwitch('side',sideSwitch,viewerSide);
 bindSwitch('mouse',mouseSwitch,viewerMouse);
 bindSwitch('monitor',monitorSwitch,viewerSwitch);
 bindSwitch('power',powerSwitch,viewerPower);
-split.checked = prefs.read('split') === 'true';
+const startParams = new URLSearchParams(location.search);
+split.checked = startParams.has('split') ? startParams.get('split')==='1' : prefs.read('split') === 'true';
 render();
+const requestedBrand = startParams.get('marca');
+if (requestedBrand && [...brand.options].some(option=>option.value===requestedBrand)) {
+  brand.value = requestedBrand;
+  filter();
+}
 openHash();

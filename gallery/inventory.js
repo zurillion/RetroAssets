@@ -437,10 +437,65 @@ const inventory = [
   "SVG/Sharp_X1.svg",
   "SVG/Sharp_X68000.svg",
   "SVG/Sinclair_QL.svg",
+  "SVG/Sony_Bravia.svg",
+  "SVG/Sony_Classic.svg",
   "SVG/Sony_HB75P.svg",
   "SVG/Sony_HBF1XD.svg",
+  "SVG/Sony_One.svg",
+  "SVG/Sony_OneLCD.svg",
+  "SVG/Sony_PSP_1000.svg",
+  "SVG/Sony_PSP_2000.svg",
+  "SVG/Sony_PSP_3000.svg",
+  "SVG/Sony_PSP_Blue.svg",
+  "SVG/Sony_PSP_Ice.svg",
+  "SVG/Sony_PSP_Red.svg",
+  "SVG/Sony_PSP_Street.svg",
+  "SVG/Sony_PSPgo_Black.svg",
+  "SVG/Sony_PSPgo_White.svg",
+  "SVG/Sony_PSX.svg",
   "SVG/Sony_PlayStation.svg",
   "SVG/Sony_PlayStation2.svg",
+  "SVG/Sony_PlayStation2_JP.svg",
+  "SVG/Sony_PlayStation2_Silver.svg",
+  "SVG/Sony_PlayStation2_Slim.svg",
+  "SVG/Sony_PlayStation2_Slim90000.svg",
+  "SVG/Sony_PlayStation3_20GB.svg",
+  "SVG/Sony_PlayStation3_60GB.svg",
+  "SVG/Sony_PlayStation3_Garnet.svg",
+  "SVG/Sony_PlayStation3_Slim.svg",
+  "SVG/Sony_PlayStation3_SuperSlim.svg",
+  "SVG/Sony_PlayStation3_White.svg",
+  "SVG/Sony_PlayStation4_Anniversary.svg",
+  "SVG/Sony_PlayStation4_Glacier.svg",
+  "SVG/Sony_PlayStation4_Matte.svg",
+  "SVG/Sony_PlayStation4_Million.svg",
+  "SVG/Sony_PlayStation4_Original.svg",
+  "SVG/Sony_PlayStation4_Pro.svg",
+  "SVG/Sony_PlayStation4_Slim.svg",
+  "SVG/Sony_PlayStation5_Digital.svg",
+  "SVG/Sony_PlayStation5_Disc.svg",
+  "SVG/Sony_PlayStation5_Matte.svg",
+  "SVG/Sony_PlayStation5_Pro.svg",
+  "SVG/Sony_PlayStation5_Pro30.svg",
+  "SVG/Sony_PlayStation5_ProDrive.svg",
+  "SVG/Sony_PlayStation5_Slim.svg",
+  "SVG/Sony_PlayStation5_Slim30.svg",
+  "SVG/Sony_PlayStation5_SlimDigital.svg",
+  "SVG/Sony_PlayStation_DualShock.svg",
+  "SVG/Sony_PlayStation_Yaroze.svg",
+  "SVG/Sony_PocketStation_Crystal.svg",
+  "SVG/Sony_PocketStation_White.svg",
+  "SVG/Sony_Portal_Anniversary.svg",
+  "SVG/Sony_Portal_Black.svg",
+  "SVG/Sony_Portal_White.svg",
+  "SVG/Sony_VitaTV_JP.svg",
+  "SVG/Sony_VitaTV_TV.svg",
+  "SVG/Sony_Vita_3G.svg",
+  "SVG/Sony_Vita_Aqua.svg",
+  "SVG/Sony_Vita_OLED.svg",
+  "SVG/Sony_Vita_Slim.svg",
+  "SVG/Sony_XperiaPlay_Black.svg",
+  "SVG/Sony_XperiaPlay_White.svg",
   "SVG/Sun_3_60.svg",
   "SVG/Sun_SPARCstation_1.svg",
   "SVG/Sun_SPARCstation_10.svg",
@@ -2786,18 +2841,242 @@ const inventory = [
   "SVG/More/Sinclair_QL_logo.svg",
   "SVG/More/Sinclair_QL_microdrive.svg",
   "SVG/More/Sinclair_QL_tastiera.svg",
+  "SVG/More/Sony_Bravia_base.svg",
+  "SVG/More/Sony_Bravia_comandi.svg",
+  "SVG/More/Sony_Bravia_gamepad.svg",
+  "SVG/More/Sony_Bravia_schermo.svg",
+  "SVG/More/Sony_Classic_console.svg",
+  "SVG/More/Sony_Classic_frontale.svg",
+  "SVG/More/Sony_Classic_gamepad.svg",
+  "SVG/More/Sony_Classic_logo.svg",
   "SVG/More/Sony_HB75P_targhetta.svg",
   "SVG/More/Sony_HB75P_tastiera.svg",
   "SVG/More/Sony_HBF1XD_targhetta.svg",
   "SVG/More/Sony_HBF1XD_tastiera.svg",
+  "SVG/More/Sony_OneLCD_comandi.svg",
+  "SVG/More/Sony_OneLCD_console.svg",
+  "SVG/More/Sony_OneLCD_frontale.svg",
+  "SVG/More/Sony_OneLCD_gamepad.svg",
+  "SVG/More/Sony_OneLCD_logo.svg",
+  "SVG/More/Sony_OneLCD_schermo.svg",
+  "SVG/More/Sony_One_console.svg",
+  "SVG/More/Sony_One_frontale.svg",
+  "SVG/More/Sony_One_gamepad.svg",
+  "SVG/More/Sony_One_logo.svg",
+  "SVG/More/Sony_PSP_1000_comandi.svg",
+  "SVG/More/Sony_PSP_1000_logo.svg",
+  "SVG/More/Sony_PSP_1000_retro.svg",
+  "SVG/More/Sony_PSP_1000_schermo.svg",
+  "SVG/More/Sony_PSP_2000_comandi.svg",
+  "SVG/More/Sony_PSP_2000_logo.svg",
+  "SVG/More/Sony_PSP_2000_retro.svg",
+  "SVG/More/Sony_PSP_2000_schermo.svg",
+  "SVG/More/Sony_PSP_3000_comandi.svg",
+  "SVG/More/Sony_PSP_3000_logo.svg",
+  "SVG/More/Sony_PSP_3000_retro.svg",
+  "SVG/More/Sony_PSP_3000_schermo.svg",
+  "SVG/More/Sony_PSP_Blue_comandi.svg",
+  "SVG/More/Sony_PSP_Blue_logo.svg",
+  "SVG/More/Sony_PSP_Blue_retro.svg",
+  "SVG/More/Sony_PSP_Blue_schermo.svg",
+  "SVG/More/Sony_PSP_Ice_comandi.svg",
+  "SVG/More/Sony_PSP_Ice_logo.svg",
+  "SVG/More/Sony_PSP_Ice_retro.svg",
+  "SVG/More/Sony_PSP_Ice_schermo.svg",
+  "SVG/More/Sony_PSP_Red_comandi.svg",
+  "SVG/More/Sony_PSP_Red_logo.svg",
+  "SVG/More/Sony_PSP_Red_retro.svg",
+  "SVG/More/Sony_PSP_Red_schermo.svg",
+  "SVG/More/Sony_PSP_Street_comandi.svg",
+  "SVG/More/Sony_PSP_Street_logo.svg",
+  "SVG/More/Sony_PSP_Street_retro.svg",
+  "SVG/More/Sony_PSP_Street_schermo.svg",
+  "SVG/More/Sony_PSPgo_Black_chiusa.svg",
+  "SVG/More/Sony_PSPgo_Black_comandi.svg",
+  "SVG/More/Sony_PSPgo_Black_logo.svg",
+  "SVG/More/Sony_PSPgo_Black_schermo.svg",
+  "SVG/More/Sony_PSPgo_White_chiusa.svg",
+  "SVG/More/Sony_PSPgo_White_comandi.svg",
+  "SVG/More/Sony_PSPgo_White_logo.svg",
+  "SVG/More/Sony_PSPgo_White_schermo.svg",
+  "SVG/More/Sony_PSX_console.svg",
+  "SVG/More/Sony_PSX_frontale.svg",
+  "SVG/More/Sony_PSX_gamepad.svg",
+  "SVG/More/Sony_PSX_logo.svg",
+  "SVG/More/Sony_PSX_telecomando.svg",
+  "SVG/More/Sony_PlayStation2_JP_console.svg",
+  "SVG/More/Sony_PlayStation2_JP_frontale.svg",
+  "SVG/More/Sony_PlayStation2_JP_gamepad.svg",
+  "SVG/More/Sony_PlayStation2_JP_logo.svg",
+  "SVG/More/Sony_PlayStation2_Silver_console.svg",
+  "SVG/More/Sony_PlayStation2_Silver_frontale.svg",
+  "SVG/More/Sony_PlayStation2_Silver_gamepad.svg",
+  "SVG/More/Sony_PlayStation2_Silver_logo.svg",
+  "SVG/More/Sony_PlayStation2_Slim90000_console.svg",
+  "SVG/More/Sony_PlayStation2_Slim90000_frontale.svg",
+  "SVG/More/Sony_PlayStation2_Slim90000_gamepad.svg",
+  "SVG/More/Sony_PlayStation2_Slim90000_logo.svg",
+  "SVG/More/Sony_PlayStation2_Slim_console.svg",
+  "SVG/More/Sony_PlayStation2_Slim_frontale.svg",
+  "SVG/More/Sony_PlayStation2_Slim_gamepad.svg",
+  "SVG/More/Sony_PlayStation2_Slim_logo.svg",
   "SVG/More/Sony_PlayStation2_console.svg",
   "SVG/More/Sony_PlayStation2_frontale.svg",
   "SVG/More/Sony_PlayStation2_gamepad.svg",
   "SVG/More/Sony_PlayStation2_logo.svg",
+  "SVG/More/Sony_PlayStation3_20GB_console.svg",
+  "SVG/More/Sony_PlayStation3_20GB_frontale.svg",
+  "SVG/More/Sony_PlayStation3_20GB_gamepad.svg",
+  "SVG/More/Sony_PlayStation3_20GB_logo.svg",
+  "SVG/More/Sony_PlayStation3_60GB_console.svg",
+  "SVG/More/Sony_PlayStation3_60GB_frontale.svg",
+  "SVG/More/Sony_PlayStation3_60GB_gamepad.svg",
+  "SVG/More/Sony_PlayStation3_60GB_logo.svg",
+  "SVG/More/Sony_PlayStation3_Garnet_console.svg",
+  "SVG/More/Sony_PlayStation3_Garnet_frontale.svg",
+  "SVG/More/Sony_PlayStation3_Garnet_gamepad.svg",
+  "SVG/More/Sony_PlayStation3_Garnet_logo.svg",
+  "SVG/More/Sony_PlayStation3_Slim_console.svg",
+  "SVG/More/Sony_PlayStation3_Slim_frontale.svg",
+  "SVG/More/Sony_PlayStation3_Slim_gamepad.svg",
+  "SVG/More/Sony_PlayStation3_Slim_logo.svg",
+  "SVG/More/Sony_PlayStation3_SuperSlim_console.svg",
+  "SVG/More/Sony_PlayStation3_SuperSlim_frontale.svg",
+  "SVG/More/Sony_PlayStation3_SuperSlim_gamepad.svg",
+  "SVG/More/Sony_PlayStation3_SuperSlim_logo.svg",
+  "SVG/More/Sony_PlayStation3_White_console.svg",
+  "SVG/More/Sony_PlayStation3_White_frontale.svg",
+  "SVG/More/Sony_PlayStation3_White_gamepad.svg",
+  "SVG/More/Sony_PlayStation3_White_logo.svg",
+  "SVG/More/Sony_PlayStation4_Anniversary_console.svg",
+  "SVG/More/Sony_PlayStation4_Anniversary_frontale.svg",
+  "SVG/More/Sony_PlayStation4_Anniversary_gamepad.svg",
+  "SVG/More/Sony_PlayStation4_Anniversary_logo.svg",
+  "SVG/More/Sony_PlayStation4_Glacier_console.svg",
+  "SVG/More/Sony_PlayStation4_Glacier_frontale.svg",
+  "SVG/More/Sony_PlayStation4_Glacier_gamepad.svg",
+  "SVG/More/Sony_PlayStation4_Glacier_logo.svg",
+  "SVG/More/Sony_PlayStation4_Matte_console.svg",
+  "SVG/More/Sony_PlayStation4_Matte_frontale.svg",
+  "SVG/More/Sony_PlayStation4_Matte_gamepad.svg",
+  "SVG/More/Sony_PlayStation4_Matte_logo.svg",
+  "SVG/More/Sony_PlayStation4_Million_console.svg",
+  "SVG/More/Sony_PlayStation4_Million_frontale.svg",
+  "SVG/More/Sony_PlayStation4_Million_gamepad.svg",
+  "SVG/More/Sony_PlayStation4_Million_logo.svg",
+  "SVG/More/Sony_PlayStation4_Original_console.svg",
+  "SVG/More/Sony_PlayStation4_Original_frontale.svg",
+  "SVG/More/Sony_PlayStation4_Original_gamepad.svg",
+  "SVG/More/Sony_PlayStation4_Original_logo.svg",
+  "SVG/More/Sony_PlayStation4_Pro_console.svg",
+  "SVG/More/Sony_PlayStation4_Pro_frontale.svg",
+  "SVG/More/Sony_PlayStation4_Pro_gamepad.svg",
+  "SVG/More/Sony_PlayStation4_Pro_logo.svg",
+  "SVG/More/Sony_PlayStation4_Slim_console.svg",
+  "SVG/More/Sony_PlayStation4_Slim_frontale.svg",
+  "SVG/More/Sony_PlayStation4_Slim_gamepad.svg",
+  "SVG/More/Sony_PlayStation4_Slim_logo.svg",
+  "SVG/More/Sony_PlayStation5_Digital_base.svg",
+  "SVG/More/Sony_PlayStation5_Digital_console.svg",
+  "SVG/More/Sony_PlayStation5_Digital_frontale.svg",
+  "SVG/More/Sony_PlayStation5_Digital_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_Digital_logo.svg",
+  "SVG/More/Sony_PlayStation5_Disc_base.svg",
+  "SVG/More/Sony_PlayStation5_Disc_cdrom.svg",
+  "SVG/More/Sony_PlayStation5_Disc_console.svg",
+  "SVG/More/Sony_PlayStation5_Disc_frontale.svg",
+  "SVG/More/Sony_PlayStation5_Disc_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_Disc_logo.svg",
+  "SVG/More/Sony_PlayStation5_Matte_base.svg",
+  "SVG/More/Sony_PlayStation5_Matte_console.svg",
+  "SVG/More/Sony_PlayStation5_Matte_frontale.svg",
+  "SVG/More/Sony_PlayStation5_Matte_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_Matte_logo.svg",
+  "SVG/More/Sony_PlayStation5_Pro30_base.svg",
+  "SVG/More/Sony_PlayStation5_Pro30_console.svg",
+  "SVG/More/Sony_PlayStation5_Pro30_edge.svg",
+  "SVG/More/Sony_PlayStation5_Pro30_frontale.svg",
+  "SVG/More/Sony_PlayStation5_Pro30_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_Pro30_logo.svg",
+  "SVG/More/Sony_PlayStation5_ProDrive_base.svg",
+  "SVG/More/Sony_PlayStation5_ProDrive_cdrom.svg",
+  "SVG/More/Sony_PlayStation5_ProDrive_console.svg",
+  "SVG/More/Sony_PlayStation5_ProDrive_frontale.svg",
+  "SVG/More/Sony_PlayStation5_ProDrive_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_ProDrive_logo.svg",
+  "SVG/More/Sony_PlayStation5_Pro_base.svg",
+  "SVG/More/Sony_PlayStation5_Pro_console.svg",
+  "SVG/More/Sony_PlayStation5_Pro_frontale.svg",
+  "SVG/More/Sony_PlayStation5_Pro_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_Pro_logo.svg",
+  "SVG/More/Sony_PlayStation5_Slim30_base.svg",
+  "SVG/More/Sony_PlayStation5_Slim30_console.svg",
+  "SVG/More/Sony_PlayStation5_Slim30_frontale.svg",
+  "SVG/More/Sony_PlayStation5_Slim30_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_Slim30_logo.svg",
+  "SVG/More/Sony_PlayStation5_SlimDigital_base.svg",
+  "SVG/More/Sony_PlayStation5_SlimDigital_console.svg",
+  "SVG/More/Sony_PlayStation5_SlimDigital_frontale.svg",
+  "SVG/More/Sony_PlayStation5_SlimDigital_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_SlimDigital_logo.svg",
+  "SVG/More/Sony_PlayStation5_Slim_base.svg",
+  "SVG/More/Sony_PlayStation5_Slim_cdrom.svg",
+  "SVG/More/Sony_PlayStation5_Slim_console.svg",
+  "SVG/More/Sony_PlayStation5_Slim_frontale.svg",
+  "SVG/More/Sony_PlayStation5_Slim_gamepad.svg",
+  "SVG/More/Sony_PlayStation5_Slim_logo.svg",
+  "SVG/More/Sony_PlayStation_DualShock_console.svg",
+  "SVG/More/Sony_PlayStation_DualShock_frontale.svg",
+  "SVG/More/Sony_PlayStation_DualShock_gamepad.svg",
+  "SVG/More/Sony_PlayStation_DualShock_logo.svg",
+  "SVG/More/Sony_PlayStation_Yaroze_console.svg",
+  "SVG/More/Sony_PlayStation_Yaroze_frontale.svg",
+  "SVG/More/Sony_PlayStation_Yaroze_gamepad.svg",
+  "SVG/More/Sony_PlayStation_Yaroze_logo.svg",
   "SVG/More/Sony_PlayStation_console.svg",
   "SVG/More/Sony_PlayStation_frontale.svg",
   "SVG/More/Sony_PlayStation_gamepad.svg",
   "SVG/More/Sony_PlayStation_logo.svg",
+  "SVG/More/Sony_PocketStation_Crystal_comandi.svg",
+  "SVG/More/Sony_PocketStation_Crystal_logo.svg",
+  "SVG/More/Sony_PocketStation_Crystal_schermo.svg",
+  "SVG/More/Sony_PocketStation_White_comandi.svg",
+  "SVG/More/Sony_PocketStation_White_logo.svg",
+  "SVG/More/Sony_PocketStation_White_schermo.svg",
+  "SVG/More/Sony_Portal_Anniversary_comandi.svg",
+  "SVG/More/Sony_Portal_Anniversary_schermo.svg",
+  "SVG/More/Sony_Portal_Black_comandi.svg",
+  "SVG/More/Sony_Portal_Black_schermo.svg",
+  "SVG/More/Sony_Portal_White_comandi.svg",
+  "SVG/More/Sony_Portal_White_schermo.svg",
+  "SVG/More/Sony_VitaTV_JP_console.svg",
+  "SVG/More/Sony_VitaTV_JP_frontale.svg",
+  "SVG/More/Sony_VitaTV_JP_gamepad.svg",
+  "SVG/More/Sony_VitaTV_JP_logo.svg",
+  "SVG/More/Sony_VitaTV_JP_retro.svg",
+  "SVG/More/Sony_VitaTV_TV_console.svg",
+  "SVG/More/Sony_VitaTV_TV_frontale.svg",
+  "SVG/More/Sony_VitaTV_TV_gamepad.svg",
+  "SVG/More/Sony_VitaTV_TV_logo.svg",
+  "SVG/More/Sony_VitaTV_TV_retro.svg",
+  "SVG/More/Sony_Vita_3G_comandi.svg",
+  "SVG/More/Sony_Vita_3G_logo.svg",
+  "SVG/More/Sony_Vita_3G_schermo.svg",
+  "SVG/More/Sony_Vita_Aqua_comandi.svg",
+  "SVG/More/Sony_Vita_Aqua_logo.svg",
+  "SVG/More/Sony_Vita_Aqua_schermo.svg",
+  "SVG/More/Sony_Vita_OLED_comandi.svg",
+  "SVG/More/Sony_Vita_OLED_logo.svg",
+  "SVG/More/Sony_Vita_OLED_schermo.svg",
+  "SVG/More/Sony_Vita_Slim_comandi.svg",
+  "SVG/More/Sony_Vita_Slim_logo.svg",
+  "SVG/More/Sony_Vita_Slim_schermo.svg",
+  "SVG/More/Sony_XperiaPlay_Black_chiusa.svg",
+  "SVG/More/Sony_XperiaPlay_Black_comandi.svg",
+  "SVG/More/Sony_XperiaPlay_Black_schermo.svg",
+  "SVG/More/Sony_XperiaPlay_White_chiusa.svg",
+  "SVG/More/Sony_XperiaPlay_White_comandi.svg",
+  "SVG/More/Sony_XperiaPlay_White_schermo.svg",
   "SVG/More/Sun_3_60_frontale.svg",
   "SVG/More/Sun_3_60_mouse.svg",
   "SVG/More/Sun_3_60_tastiera.svg",
@@ -3825,10 +4104,65 @@ const previewIds = [
   "Sharp_X1",
   "Sharp_X68000",
   "Sinclair_QL",
+  "Sony_Bravia",
+  "Sony_Classic",
   "Sony_HB75P",
   "Sony_HBF1XD",
+  "Sony_One",
+  "Sony_OneLCD",
+  "Sony_PSP_1000",
+  "Sony_PSP_2000",
+  "Sony_PSP_3000",
+  "Sony_PSP_Blue",
+  "Sony_PSP_Ice",
+  "Sony_PSP_Red",
+  "Sony_PSP_Street",
+  "Sony_PSPgo_Black",
+  "Sony_PSPgo_White",
+  "Sony_PSX",
   "Sony_PlayStation",
   "Sony_PlayStation2",
+  "Sony_PlayStation2_JP",
+  "Sony_PlayStation2_Silver",
+  "Sony_PlayStation2_Slim",
+  "Sony_PlayStation2_Slim90000",
+  "Sony_PlayStation3_20GB",
+  "Sony_PlayStation3_60GB",
+  "Sony_PlayStation3_Garnet",
+  "Sony_PlayStation3_Slim",
+  "Sony_PlayStation3_SuperSlim",
+  "Sony_PlayStation3_White",
+  "Sony_PlayStation4_Anniversary",
+  "Sony_PlayStation4_Glacier",
+  "Sony_PlayStation4_Matte",
+  "Sony_PlayStation4_Million",
+  "Sony_PlayStation4_Original",
+  "Sony_PlayStation4_Pro",
+  "Sony_PlayStation4_Slim",
+  "Sony_PlayStation5_Digital",
+  "Sony_PlayStation5_Disc",
+  "Sony_PlayStation5_Matte",
+  "Sony_PlayStation5_Pro",
+  "Sony_PlayStation5_Pro30",
+  "Sony_PlayStation5_ProDrive",
+  "Sony_PlayStation5_Slim",
+  "Sony_PlayStation5_Slim30",
+  "Sony_PlayStation5_SlimDigital",
+  "Sony_PlayStation_DualShock",
+  "Sony_PlayStation_Yaroze",
+  "Sony_PocketStation_Crystal",
+  "Sony_PocketStation_White",
+  "Sony_Portal_Anniversary",
+  "Sony_Portal_Black",
+  "Sony_Portal_White",
+  "Sony_VitaTV_JP",
+  "Sony_VitaTV_TV",
+  "Sony_Vita_3G",
+  "Sony_Vita_Aqua",
+  "Sony_Vita_OLED",
+  "Sony_Vita_Slim",
+  "Sony_XperiaPlay_Black",
+  "Sony_XperiaPlay_White",
   "Sun_3_60",
   "Sun_SPARCstation_1",
   "Sun_SPARCstation_10",
@@ -4917,6 +5251,54 @@ const monitorViews = {
     "name": "Sony KX-14CP1",
     "path": "SVG/Monitor/Panasonic_FSA1GT_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Panasonic_FSA1GT_monitor.webp"
+  },
+  "Sony_PlayStation_Yaroze": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PlayStation_Yaroze_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation_Yaroze_monitor.webp"
+  },
+  "Sony_PlayStation_DualShock": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PlayStation_DualShock_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation_DualShock_monitor.webp"
+  },
+  "Sony_One": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_One_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_One_monitor.webp"
+  },
+  "Sony_PlayStation2_JP": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PlayStation2_JP_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation2_JP_monitor.webp"
+  },
+  "Sony_PlayStation2_Silver": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PlayStation2_Silver_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation2_Silver_monitor.webp"
+  },
+  "Sony_PlayStation2_Slim": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PlayStation2_Slim_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation2_Slim_monitor.webp"
+  },
+  "Sony_PlayStation2_Slim90000": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PlayStation2_Slim90000_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation2_Slim90000_monitor.webp"
+  },
+  "Sony_PSX": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sony_PSX_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PSX_monitor.webp"
   },
   "Fujitsu_FM_Towns_Marty": {
     "display": "KX14",
@@ -6201,6 +6583,156 @@ const monitorViews = {
     "name": "Tandy CM-8",
     "path": "SVG/Monitor/TRS-80_CoCo3_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/TRS-80_CoCo3_monitor.webp"
+  },
+  "Sony_Classic": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_Classic_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_Classic_monitor.webp"
+  },
+  "Sony_PlayStation3_60GB": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation3_60GB_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation3_60GB_monitor.webp"
+  },
+  "Sony_PlayStation3_20GB": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation3_20GB_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation3_20GB_monitor.webp"
+  },
+  "Sony_PlayStation3_White": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation3_White_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation3_White_monitor.webp"
+  },
+  "Sony_PlayStation3_Slim": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation3_Slim_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation3_Slim_monitor.webp"
+  },
+  "Sony_PlayStation3_SuperSlim": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation3_SuperSlim_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation3_SuperSlim_monitor.webp"
+  },
+  "Sony_PlayStation3_Garnet": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation3_Garnet_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation3_Garnet_monitor.webp"
+  },
+  "Sony_PlayStation4_Original": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation4_Original_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation4_Original_monitor.webp"
+  },
+  "Sony_PlayStation4_Matte": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation4_Matte_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation4_Matte_monitor.webp"
+  },
+  "Sony_PlayStation4_Anniversary": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation4_Anniversary_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation4_Anniversary_monitor.webp"
+  },
+  "Sony_PlayStation4_Slim": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation4_Slim_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation4_Slim_monitor.webp"
+  },
+  "Sony_PlayStation4_Glacier": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation4_Glacier_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation4_Glacier_monitor.webp"
+  },
+  "Sony_PlayStation4_Pro": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation4_Pro_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation4_Pro_monitor.webp"
+  },
+  "Sony_PlayStation4_Million": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation4_Million_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation4_Million_monitor.webp"
+  },
+  "Sony_PlayStation5_Disc": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_Disc_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_Disc_monitor.webp"
+  },
+  "Sony_PlayStation5_Digital": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_Digital_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_Digital_monitor.webp"
+  },
+  "Sony_PlayStation5_Slim": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_Slim_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_Slim_monitor.webp"
+  },
+  "Sony_PlayStation5_SlimDigital": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_SlimDigital_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_SlimDigital_monitor.webp"
+  },
+  "Sony_PlayStation5_Matte": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_Matte_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_Matte_monitor.webp"
+  },
+  "Sony_PlayStation5_Slim30": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_Slim30_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_Slim30_monitor.webp"
+  },
+  "Sony_PlayStation5_Pro": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_Pro_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_Pro_monitor.webp"
+  },
+  "Sony_PlayStation5_ProDrive": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_ProDrive_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_ProDrive_monitor.webp"
+  },
+  "Sony_PlayStation5_Pro30": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_PlayStation5_Pro30_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_PlayStation5_Pro30_monitor.webp"
+  },
+  "Sony_VitaTV_JP": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_VitaTV_JP_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_VitaTV_JP_monitor.webp"
+  },
+  "Sony_VitaTV_TV": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sony_VitaTV_TV_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sony_VitaTV_TV_monitor.webp"
   }
 };
 const powerViews = {
@@ -11191,6 +11723,796 @@ const powerViews = {
     "label": "Extended Color BASIC 2.0 · 256 × 192",
     "thumb": "gallery/thumbs/Accesi/TRS-80_CoCo3_monitor_acceso.webp"
   },
+  "SVG/Sony_PlayStation_Yaroze.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_Yaroze_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation_Yaroze_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation_Yaroze_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_Yaroze_monitor_acceso.svg",
+    "label": "PlayStation · Sony Computer Entertainment · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation_Yaroze_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation_Yaroze_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_Yaroze_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation_Yaroze_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_Yaroze_frontale_acceso.svg"
+  },
+  "SVG/Sony_PlayStation_DualShock.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_DualShock_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation_DualShock_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation_DualShock_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_DualShock_monitor_acceso.svg",
+    "label": "PlayStation · Sony Computer Entertainment · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation_DualShock_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation_DualShock_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_DualShock_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation_DualShock_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation_DualShock_frontale_acceso.svg"
+  },
+  "SVG/Sony_One.svg": {
+    "path": "SVG/Accesi/Sony_One_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_One_acceso.webp"
+  },
+  "SVG/Monitor/Sony_One_monitor.svg": {
+    "path": "SVG/Accesi/Sony_One_monitor_acceso.svg",
+    "label": "PlayStation · Sony Computer Entertainment · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sony_One_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_One_console.svg": {
+    "path": "SVG/Accesi/Sony_One_console_acceso.svg"
+  },
+  "SVG/More/Sony_One_frontale.svg": {
+    "path": "SVG/Accesi/Sony_One_frontale_acceso.svg"
+  },
+  "SVG/Sony_OneLCD.svg": {
+    "path": "SVG/Accesi/Sony_OneLCD_acceso.svg",
+    "label": "PlayStation · Sony Computer Entertainment · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sony_OneLCD_acceso.webp"
+  },
+  "SVG/More/Sony_OneLCD_console.svg": {
+    "path": "SVG/Accesi/Sony_OneLCD_console_acceso.svg"
+  },
+  "SVG/More/Sony_OneLCD_frontale.svg": {
+    "path": "SVG/Accesi/Sony_OneLCD_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_OneLCD_schermo.svg": {
+    "path": "SVG/Accesi/Sony_OneLCD_schermo_acceso.svg",
+    "label": "PlayStation · Sony Computer Entertainment · 640 × 480"
+  },
+  "SVG/Sony_Classic.svg": {
+    "path": "SVG/Accesi/Sony_Classic_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_Classic_acceso.webp"
+  },
+  "SVG/Monitor/Sony_Classic_monitor.svg": {
+    "path": "SVG/Accesi/Sony_Classic_monitor_acceso.svg",
+    "label": "PlayStation Classic · selezione · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_Classic_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_Classic_console.svg": {
+    "path": "SVG/Accesi/Sony_Classic_console_acceso.svg"
+  },
+  "SVG/More/Sony_Classic_frontale.svg": {
+    "path": "SVG/Accesi/Sony_Classic_frontale_acceso.svg"
+  },
+  "SVG/Sony_PlayStation2_JP.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_JP_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_JP_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation2_JP_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_JP_monitor_acceso.svg",
+    "label": "PlayStation 2 · Browser · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_JP_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation2_JP_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_JP_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation2_JP_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_JP_frontale_acceso.svg"
+  },
+  "SVG/Sony_PlayStation2_Silver.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Silver_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_Silver_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation2_Silver_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Silver_monitor_acceso.svg",
+    "label": "PlayStation 2 · Browser · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_Silver_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation2_Silver_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Silver_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation2_Silver_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Silver_frontale_acceso.svg"
+  },
+  "SVG/Sony_PlayStation2_Slim.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Slim_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_Slim_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation2_Slim_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Slim_monitor_acceso.svg",
+    "label": "PlayStation 2 · Browser · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_Slim_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation2_Slim_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Slim_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation2_Slim_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Slim_frontale_acceso.svg"
+  },
+  "SVG/Sony_PlayStation2_Slim90000.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Slim90000_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_Slim90000_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation2_Slim90000_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Slim90000_monitor_acceso.svg",
+    "label": "PlayStation 2 · Browser · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation2_Slim90000_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation2_Slim90000_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Slim90000_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation2_Slim90000_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation2_Slim90000_frontale_acceso.svg"
+  },
+  "SVG/Sony_PSX.svg": {
+    "path": "SVG/Accesi/Sony_PSX_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSX_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PSX_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PSX_monitor_acceso.svg",
+    "label": "PSX · videoregistratore · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSX_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PSX_console.svg": {
+    "path": "SVG/Accesi/Sony_PSX_console_acceso.svg"
+  },
+  "SVG/More/Sony_PSX_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PSX_frontale_acceso.svg"
+  },
+  "SVG/Sony_Bravia.svg": {
+    "path": "SVG/Accesi/Sony_Bravia_acceso.svg",
+    "label": "BRAVIA · ingresso PlayStation 2 · 1366 × 768",
+    "thumb": "gallery/thumbs/Accesi/Sony_Bravia_acceso.webp"
+  },
+  "SVG/More/Sony_Bravia_base.svg": {
+    "path": "SVG/Accesi/Sony_Bravia_base_acceso.svg"
+  },
+  "SVG/More/Sony_Bravia_comandi.svg": {
+    "path": "SVG/Accesi/Sony_Bravia_comandi_acceso.svg"
+  },
+  "SVG/More/Sony_Bravia_schermo.svg": {
+    "path": "SVG/Accesi/Sony_Bravia_schermo_acceso.svg",
+    "label": "BRAVIA · ingresso PlayStation 2 · 1366 × 768"
+  },
+  "SVG/Sony_PlayStation3_60GB.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_60GB_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_60GB_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation3_60GB_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_60GB_monitor_acceso.svg",
+    "label": "PS3 · menu a croce · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_60GB_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation3_60GB_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_60GB_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_60GB_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_60GB_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_60GB_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_60GB_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation3_20GB.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_20GB_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_20GB_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation3_20GB_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_20GB_monitor_acceso.svg",
+    "label": "PS3 · menu a croce · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_20GB_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation3_20GB_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_20GB_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_20GB_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_20GB_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_20GB_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_20GB_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation3_White.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_White_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_White_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation3_White_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_White_monitor_acceso.svg",
+    "label": "PS3 · menu a croce · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_White_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation3_White_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_White_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_White_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_White_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_White_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_White_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation3_Slim.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Slim_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_Slim_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation3_Slim_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Slim_monitor_acceso.svg",
+    "label": "PS3 · menu a croce · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_Slim_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation3_Slim_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Slim_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_Slim_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Slim_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_Slim_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Slim_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation3_SuperSlim.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_SuperSlim_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_SuperSlim_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation3_SuperSlim_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_SuperSlim_monitor_acceso.svg",
+    "label": "PS3 · menu a croce · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_SuperSlim_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation3_SuperSlim_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_SuperSlim_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_SuperSlim_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_SuperSlim_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_SuperSlim_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_SuperSlim_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation3_Garnet.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Garnet_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_Garnet_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation3_Garnet_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Garnet_monitor_acceso.svg",
+    "label": "PS3 · menu a croce · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation3_Garnet_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation3_Garnet_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Garnet_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_Garnet_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Garnet_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation3_Garnet_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation3_Garnet_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation4_Original.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Original_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Original_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation4_Original_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Original_monitor_acceso.svg",
+    "label": "PS4 · schermata principale · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Original_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation4_Original_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Original_console_acceso.svg"
+  },
+  "SVG/Sony_PlayStation4_Matte.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Matte_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Matte_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation4_Matte_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Matte_monitor_acceso.svg",
+    "label": "PS4 · schermata principale · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Matte_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation4_Matte_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Matte_console_acceso.svg"
+  },
+  "SVG/Sony_PlayStation4_Anniversary.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Anniversary_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Anniversary_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation4_Anniversary_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Anniversary_monitor_acceso.svg",
+    "label": "PS4 · schermata principale · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Anniversary_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation4_Anniversary_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Anniversary_console_acceso.svg"
+  },
+  "SVG/Sony_PlayStation4_Slim.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Slim_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Slim_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation4_Slim_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Slim_monitor_acceso.svg",
+    "label": "PS4 · schermata principale · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Slim_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation4_Slim_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Slim_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation4_Slim_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Slim_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation4_Slim_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Slim_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation4_Glacier.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Glacier_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Glacier_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation4_Glacier_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Glacier_monitor_acceso.svg",
+    "label": "PS4 · schermata principale · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Glacier_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation4_Glacier_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Glacier_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation4_Glacier_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Glacier_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation4_Glacier_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Glacier_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation4_Pro.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Pro_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Pro_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation4_Pro_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Pro_monitor_acceso.svg",
+    "label": "PS4 · schermata principale · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Pro_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation4_Pro_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Pro_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation4_Pro_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Pro_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation4_Pro_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Pro_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation4_Million.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Million_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Million_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation4_Million_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Million_monitor_acceso.svg",
+    "label": "PS4 · schermata principale · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation4_Million_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation4_Million_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Million_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation4_Million_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Million_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation4_Million_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation4_Million_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_Disc.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Disc_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Disc_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_Disc_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Disc_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Disc_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_Disc_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Disc_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Disc_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Disc_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Disc_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Disc_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_Digital.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Digital_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Digital_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_Digital_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Digital_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Digital_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_Digital_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Digital_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Digital_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Digital_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Digital_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Digital_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_Slim.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Slim_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_Slim_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Slim_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_Slim_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Slim_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Slim_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_SlimDigital.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_SlimDigital_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_SlimDigital_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_SlimDigital_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_SlimDigital_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_SlimDigital_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_SlimDigital_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_SlimDigital_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_SlimDigital_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_SlimDigital_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_SlimDigital_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_SlimDigital_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_Matte.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Matte_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Matte_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_Matte_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Matte_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Matte_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_Matte_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Matte_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Matte_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Matte_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Matte_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Matte_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_Slim30.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim30_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Slim30_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_Slim30_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim30_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Slim30_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_Slim30_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim30_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Slim30_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim30_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Slim30_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Slim30_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_Pro.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Pro_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_Pro_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Pro_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_Pro_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Pro_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Pro_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_ProDrive.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_ProDrive_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_ProDrive_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_ProDrive_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_ProDrive_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_ProDrive_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_ProDrive_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_ProDrive_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_ProDrive_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_ProDrive_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_ProDrive_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_ProDrive_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PlayStation5_Pro30.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro30_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Pro30_acceso.webp"
+  },
+  "SVG/Monitor/Sony_PlayStation5_Pro30_monitor.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro30_monitor_acceso.svg",
+    "label": "PS5 · raccolta · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_PlayStation5_Pro30_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_PlayStation5_Pro30_console.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro30_console_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Pro30_edge.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro30_edge_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Pro30_frontale.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro30_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_PlayStation5_Pro30_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_PlayStation5_Pro30_gamepad_acceso.svg"
+  },
+  "SVG/Sony_PSP_1000.svg": {
+    "path": "SVG/Accesi/Sony_PSP_1000_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSP_1000_acceso.webp"
+  },
+  "SVG/More/Sony_PSP_1000_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSP_1000_schermo_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_PSP_2000.svg": {
+    "path": "SVG/Accesi/Sony_PSP_2000_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSP_2000_acceso.webp"
+  },
+  "SVG/More/Sony_PSP_2000_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSP_2000_schermo_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_PSP_3000.svg": {
+    "path": "SVG/Accesi/Sony_PSP_3000_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSP_3000_acceso.webp"
+  },
+  "SVG/More/Sony_PSP_3000_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSP_3000_schermo_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_PSP_Red.svg": {
+    "path": "SVG/Accesi/Sony_PSP_Red_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSP_Red_acceso.webp"
+  },
+  "SVG/More/Sony_PSP_Red_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSP_Red_schermo_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_PSP_Blue.svg": {
+    "path": "SVG/Accesi/Sony_PSP_Blue_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSP_Blue_acceso.webp"
+  },
+  "SVG/More/Sony_PSP_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSP_Blue_schermo_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_PSP_Street.svg": {
+    "path": "SVG/Accesi/Sony_PSP_Street_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSP_Street_acceso.webp"
+  },
+  "SVG/More/Sony_PSP_Street_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSP_Street_schermo_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_PSP_Ice.svg": {
+    "path": "SVG/Accesi/Sony_PSP_Ice_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSP_Ice_acceso.webp"
+  },
+  "SVG/More/Sony_PSP_Ice_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSP_Ice_schermo_acceso.svg",
+    "label": "PSP · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_PSPgo_Black.svg": {
+    "path": "SVG/Accesi/Sony_PSPgo_Black_acceso.svg",
+    "label": "PSP go · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSPgo_Black_acceso.webp"
+  },
+  "SVG/More/Sony_PSPgo_Black_chiusa.svg": {
+    "path": "SVG/Accesi/Sony_PSPgo_Black_chiusa_acceso.svg",
+    "label": "PSP go · menu a croce · 480 × 272"
+  },
+  "SVG/More/Sony_PSPgo_Black_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSPgo_Black_schermo_acceso.svg",
+    "label": "PSP go · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_PSPgo_White.svg": {
+    "path": "SVG/Accesi/Sony_PSPgo_White_acceso.svg",
+    "label": "PSP go · menu a croce · 480 × 272",
+    "thumb": "gallery/thumbs/Accesi/Sony_PSPgo_White_acceso.webp"
+  },
+  "SVG/More/Sony_PSPgo_White_chiusa.svg": {
+    "path": "SVG/Accesi/Sony_PSPgo_White_chiusa_acceso.svg",
+    "label": "PSP go · menu a croce · 480 × 272"
+  },
+  "SVG/More/Sony_PSPgo_White_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PSPgo_White_schermo_acceso.svg",
+    "label": "PSP go · menu a croce · 480 × 272"
+  },
+  "SVG/Sony_Vita_OLED.svg": {
+    "path": "SVG/Accesi/Sony_Vita_OLED_acceso.svg",
+    "label": "PS Vita · applicazioni · 960 × 544",
+    "thumb": "gallery/thumbs/Accesi/Sony_Vita_OLED_acceso.webp"
+  },
+  "SVG/More/Sony_Vita_OLED_comandi.svg": {
+    "path": "SVG/Accesi/Sony_Vita_OLED_comandi_acceso.svg"
+  },
+  "SVG/More/Sony_Vita_OLED_schermo.svg": {
+    "path": "SVG/Accesi/Sony_Vita_OLED_schermo_acceso.svg",
+    "label": "PS Vita · applicazioni · 960 × 544"
+  },
+  "SVG/Sony_Vita_3G.svg": {
+    "path": "SVG/Accesi/Sony_Vita_3G_acceso.svg",
+    "label": "PS Vita · applicazioni · 960 × 544",
+    "thumb": "gallery/thumbs/Accesi/Sony_Vita_3G_acceso.webp"
+  },
+  "SVG/More/Sony_Vita_3G_comandi.svg": {
+    "path": "SVG/Accesi/Sony_Vita_3G_comandi_acceso.svg"
+  },
+  "SVG/More/Sony_Vita_3G_schermo.svg": {
+    "path": "SVG/Accesi/Sony_Vita_3G_schermo_acceso.svg",
+    "label": "PS Vita · applicazioni · 960 × 544"
+  },
+  "SVG/Sony_Vita_Slim.svg": {
+    "path": "SVG/Accesi/Sony_Vita_Slim_acceso.svg",
+    "label": "PS Vita · applicazioni · 960 × 544",
+    "thumb": "gallery/thumbs/Accesi/Sony_Vita_Slim_acceso.webp"
+  },
+  "SVG/More/Sony_Vita_Slim_comandi.svg": {
+    "path": "SVG/Accesi/Sony_Vita_Slim_comandi_acceso.svg"
+  },
+  "SVG/More/Sony_Vita_Slim_schermo.svg": {
+    "path": "SVG/Accesi/Sony_Vita_Slim_schermo_acceso.svg",
+    "label": "PS Vita · applicazioni · 960 × 544"
+  },
+  "SVG/Sony_Vita_Aqua.svg": {
+    "path": "SVG/Accesi/Sony_Vita_Aqua_acceso.svg",
+    "label": "PS Vita · applicazioni · 960 × 544",
+    "thumb": "gallery/thumbs/Accesi/Sony_Vita_Aqua_acceso.webp"
+  },
+  "SVG/More/Sony_Vita_Aqua_comandi.svg": {
+    "path": "SVG/Accesi/Sony_Vita_Aqua_comandi_acceso.svg"
+  },
+  "SVG/More/Sony_Vita_Aqua_schermo.svg": {
+    "path": "SVG/Accesi/Sony_Vita_Aqua_schermo_acceso.svg",
+    "label": "PS Vita · applicazioni · 960 × 544"
+  },
+  "SVG/Sony_VitaTV_JP.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_JP_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_VitaTV_JP_acceso.webp"
+  },
+  "SVG/Monitor/Sony_VitaTV_JP_monitor.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_JP_monitor_acceso.svg",
+    "label": "PlayStation TV · applicazioni · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_VitaTV_JP_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_VitaTV_JP_console.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_JP_console_acceso.svg"
+  },
+  "SVG/More/Sony_VitaTV_JP_frontale.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_JP_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_VitaTV_JP_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_JP_gamepad_acceso.svg"
+  },
+  "SVG/Sony_VitaTV_TV.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_TV_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sony_VitaTV_TV_acceso.webp"
+  },
+  "SVG/Monitor/Sony_VitaTV_TV_monitor.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_TV_monitor_acceso.svg",
+    "label": "PlayStation TV · applicazioni · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sony_VitaTV_TV_monitor_acceso.webp"
+  },
+  "SVG/More/Sony_VitaTV_TV_console.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_TV_console_acceso.svg"
+  },
+  "SVG/More/Sony_VitaTV_TV_frontale.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_TV_frontale_acceso.svg"
+  },
+  "SVG/More/Sony_VitaTV_TV_gamepad.svg": {
+    "path": "SVG/Accesi/Sony_VitaTV_TV_gamepad_acceso.svg"
+  },
+  "SVG/Sony_Portal_White.svg": {
+    "path": "SVG/Accesi/Sony_Portal_White_acceso.svg",
+    "label": "PS Portal · riproduzione remota · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_Portal_White_acceso.webp"
+  },
+  "SVG/More/Sony_Portal_White_schermo.svg": {
+    "path": "SVG/Accesi/Sony_Portal_White_schermo_acceso.svg",
+    "label": "PS Portal · riproduzione remota · 1920 × 1080"
+  },
+  "SVG/Sony_Portal_Anniversary.svg": {
+    "path": "SVG/Accesi/Sony_Portal_Anniversary_acceso.svg",
+    "label": "PS Portal · riproduzione remota · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_Portal_Anniversary_acceso.webp"
+  },
+  "SVG/More/Sony_Portal_Anniversary_schermo.svg": {
+    "path": "SVG/Accesi/Sony_Portal_Anniversary_schermo_acceso.svg",
+    "label": "PS Portal · riproduzione remota · 1920 × 1080"
+  },
+  "SVG/Sony_Portal_Black.svg": {
+    "path": "SVG/Accesi/Sony_Portal_Black_acceso.svg",
+    "label": "PS Portal · riproduzione remota · 1920 × 1080",
+    "thumb": "gallery/thumbs/Accesi/Sony_Portal_Black_acceso.webp"
+  },
+  "SVG/More/Sony_Portal_Black_schermo.svg": {
+    "path": "SVG/Accesi/Sony_Portal_Black_schermo_acceso.svg",
+    "label": "PS Portal · riproduzione remota · 1920 × 1080"
+  },
+  "SVG/Sony_PocketStation_White.svg": {
+    "path": "SVG/Accesi/Sony_PocketStation_White_acceso.svg",
+    "label": "PocketStation · orologio · 32 × 32",
+    "thumb": "gallery/thumbs/Accesi/Sony_PocketStation_White_acceso.webp"
+  },
+  "SVG/More/Sony_PocketStation_White_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PocketStation_White_schermo_acceso.svg",
+    "label": "PocketStation · orologio · 32 × 32"
+  },
+  "SVG/Sony_PocketStation_Crystal.svg": {
+    "path": "SVG/Accesi/Sony_PocketStation_Crystal_acceso.svg",
+    "label": "PocketStation · orologio · 32 × 32",
+    "thumb": "gallery/thumbs/Accesi/Sony_PocketStation_Crystal_acceso.webp"
+  },
+  "SVG/More/Sony_PocketStation_Crystal_schermo.svg": {
+    "path": "SVG/Accesi/Sony_PocketStation_Crystal_schermo_acceso.svg",
+    "label": "PocketStation · orologio · 32 × 32"
+  },
+  "SVG/Sony_XperiaPlay_Black.svg": {
+    "path": "SVG/Accesi/Sony_XperiaPlay_Black_acceso.svg",
+    "label": "Xperia PLAY · applicazioni · 854 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sony_XperiaPlay_Black_acceso.webp"
+  },
+  "SVG/More/Sony_XperiaPlay_Black_chiusa.svg": {
+    "path": "SVG/Accesi/Sony_XperiaPlay_Black_chiusa_acceso.svg",
+    "label": "Xperia PLAY · applicazioni · 854 × 480"
+  },
+  "SVG/More/Sony_XperiaPlay_Black_schermo.svg": {
+    "path": "SVG/Accesi/Sony_XperiaPlay_Black_schermo_acceso.svg",
+    "label": "Xperia PLAY · applicazioni · 854 × 480"
+  },
+  "SVG/Sony_XperiaPlay_White.svg": {
+    "path": "SVG/Accesi/Sony_XperiaPlay_White_acceso.svg",
+    "label": "Xperia PLAY · applicazioni · 854 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sony_XperiaPlay_White_acceso.webp"
+  },
+  "SVG/More/Sony_XperiaPlay_White_chiusa.svg": {
+    "path": "SVG/Accesi/Sony_XperiaPlay_White_chiusa_acceso.svg",
+    "label": "Xperia PLAY · applicazioni · 854 × 480"
+  },
+  "SVG/More/Sony_XperiaPlay_White_schermo.svg": {
+    "path": "SVG/Accesi/Sony_XperiaPlay_White_schermo_acceso.svg",
+    "label": "Xperia PLAY · applicazioni · 854 × 480"
+  },
   "SVG/RCA_Studio_II.svg": {
     "path": "SVG/Accesi/RCA_Studio_II_acceso.svg",
     "thumb": "gallery/thumbs/Accesi/RCA_Studio_II_acceso.webp"
@@ -12668,10 +13990,65 @@ const assetVersions = {
   "SVG/Sharp_X1.svg": "5b894bff858e",
   "SVG/Sharp_X68000.svg": "c6762aeb9255",
   "SVG/Sinclair_QL.svg": "dd5e58da1233",
+  "SVG/Sony_Bravia.svg": "d70ecf0eddfe",
+  "SVG/Sony_Classic.svg": "0acab821dbc9",
   "SVG/Sony_HB75P.svg": "6e6a759b6f26",
   "SVG/Sony_HBF1XD.svg": "b75de9bae069",
+  "SVG/Sony_One.svg": "58cb34a16b7b",
+  "SVG/Sony_OneLCD.svg": "a19f20639101",
+  "SVG/Sony_PSP_1000.svg": "6cae63737de5",
+  "SVG/Sony_PSP_2000.svg": "41691203eead",
+  "SVG/Sony_PSP_3000.svg": "b82ad10dd4e0",
+  "SVG/Sony_PSP_Blue.svg": "6eba39dc5374",
+  "SVG/Sony_PSP_Ice.svg": "596f3230cf4b",
+  "SVG/Sony_PSP_Red.svg": "75b2656a1a1d",
+  "SVG/Sony_PSP_Street.svg": "257c4773a7ad",
+  "SVG/Sony_PSPgo_Black.svg": "710ecda0c041",
+  "SVG/Sony_PSPgo_White.svg": "a2108d449db1",
+  "SVG/Sony_PSX.svg": "5533d101c4a7",
   "SVG/Sony_PlayStation.svg": "91956cba6d9d",
   "SVG/Sony_PlayStation2.svg": "fb091d40188c",
+  "SVG/Sony_PlayStation2_JP.svg": "d2857556d064",
+  "SVG/Sony_PlayStation2_Silver.svg": "de5d2ee179da",
+  "SVG/Sony_PlayStation2_Slim.svg": "d2d4d0a87b32",
+  "SVG/Sony_PlayStation2_Slim90000.svg": "4fa49d27e0df",
+  "SVG/Sony_PlayStation3_20GB.svg": "299100e17a50",
+  "SVG/Sony_PlayStation3_60GB.svg": "2b430e693fad",
+  "SVG/Sony_PlayStation3_Garnet.svg": "31c9046a1d39",
+  "SVG/Sony_PlayStation3_Slim.svg": "4ba8ba62f311",
+  "SVG/Sony_PlayStation3_SuperSlim.svg": "fd04091025f9",
+  "SVG/Sony_PlayStation3_White.svg": "210f4dbdc911",
+  "SVG/Sony_PlayStation4_Anniversary.svg": "d1b4add8962b",
+  "SVG/Sony_PlayStation4_Glacier.svg": "395ce56a856c",
+  "SVG/Sony_PlayStation4_Matte.svg": "21aa632dfce2",
+  "SVG/Sony_PlayStation4_Million.svg": "6d1a02ab9aba",
+  "SVG/Sony_PlayStation4_Original.svg": "0dd9a828402b",
+  "SVG/Sony_PlayStation4_Pro.svg": "4f972b027b4d",
+  "SVG/Sony_PlayStation4_Slim.svg": "681b7901e4a9",
+  "SVG/Sony_PlayStation5_Digital.svg": "f1e15db6c1c7",
+  "SVG/Sony_PlayStation5_Disc.svg": "6b1fbcf68b19",
+  "SVG/Sony_PlayStation5_Matte.svg": "07a9b5c7541e",
+  "SVG/Sony_PlayStation5_Pro.svg": "23f71bba9ebc",
+  "SVG/Sony_PlayStation5_Pro30.svg": "23ece6b6ea92",
+  "SVG/Sony_PlayStation5_ProDrive.svg": "d02d7cddb2a0",
+  "SVG/Sony_PlayStation5_Slim.svg": "fdbac6e96b54",
+  "SVG/Sony_PlayStation5_Slim30.svg": "7acc77ef8bf8",
+  "SVG/Sony_PlayStation5_SlimDigital.svg": "e7a2a53d52e1",
+  "SVG/Sony_PlayStation_DualShock.svg": "c21ea45991cb",
+  "SVG/Sony_PlayStation_Yaroze.svg": "6f5212c40fb4",
+  "SVG/Sony_PocketStation_Crystal.svg": "4d0fb56e3a27",
+  "SVG/Sony_PocketStation_White.svg": "64dc1e2f69f3",
+  "SVG/Sony_Portal_Anniversary.svg": "fbb1a6356c89",
+  "SVG/Sony_Portal_Black.svg": "1b21bd7bb9fc",
+  "SVG/Sony_Portal_White.svg": "ec3dd679fec9",
+  "SVG/Sony_VitaTV_JP.svg": "5929c32c00fe",
+  "SVG/Sony_VitaTV_TV.svg": "71ee5aadd39e",
+  "SVG/Sony_Vita_3G.svg": "b8bcb5f5bc41",
+  "SVG/Sony_Vita_Aqua.svg": "e73062efc0ae",
+  "SVG/Sony_Vita_OLED.svg": "1885eb45a0e0",
+  "SVG/Sony_Vita_Slim.svg": "f290ff5a63c7",
+  "SVG/Sony_XperiaPlay_Black.svg": "c4c22f60d63b",
+  "SVG/Sony_XperiaPlay_White.svg": "94d4a03f8af6",
   "SVG/Sun_3_60.svg": "b138ab33c6b9",
   "SVG/Sun_SPARCstation_1.svg": "6d2b53a9e21e",
   "SVG/Sun_SPARCstation_10.svg": "3553ff4f517d",
@@ -15017,18 +16394,242 @@ const assetVersions = {
   "SVG/More/Sinclair_QL_logo.svg": "1cb429acb9eb",
   "SVG/More/Sinclair_QL_microdrive.svg": "5d3834965eff",
   "SVG/More/Sinclair_QL_tastiera.svg": "cef5b5f7db34",
+  "SVG/More/Sony_Bravia_base.svg": "a1afb0477276",
+  "SVG/More/Sony_Bravia_comandi.svg": "358621a2ccaa",
+  "SVG/More/Sony_Bravia_gamepad.svg": "20f72b333873",
+  "SVG/More/Sony_Bravia_schermo.svg": "eadead7329c9",
+  "SVG/More/Sony_Classic_console.svg": "ef80567b016d",
+  "SVG/More/Sony_Classic_frontale.svg": "d2fbed484329",
+  "SVG/More/Sony_Classic_gamepad.svg": "f6d9ecc458d4",
+  "SVG/More/Sony_Classic_logo.svg": "9a12f33efdd9",
   "SVG/More/Sony_HB75P_targhetta.svg": "39e9d82108c2",
   "SVG/More/Sony_HB75P_tastiera.svg": "a3f7dacdcdcc",
   "SVG/More/Sony_HBF1XD_targhetta.svg": "45bc822047a2",
   "SVG/More/Sony_HBF1XD_tastiera.svg": "50822089cb08",
+  "SVG/More/Sony_OneLCD_comandi.svg": "2214801caca6",
+  "SVG/More/Sony_OneLCD_console.svg": "487bffee946b",
+  "SVG/More/Sony_OneLCD_frontale.svg": "ea9010a952fd",
+  "SVG/More/Sony_OneLCD_gamepad.svg": "3a586e5fa39a",
+  "SVG/More/Sony_OneLCD_logo.svg": "b756684b0906",
+  "SVG/More/Sony_OneLCD_schermo.svg": "b533aed46255",
+  "SVG/More/Sony_One_console.svg": "fd982482e5be",
+  "SVG/More/Sony_One_frontale.svg": "d06eb968a794",
+  "SVG/More/Sony_One_gamepad.svg": "11d8251fe733",
+  "SVG/More/Sony_One_logo.svg": "1537b17e528d",
+  "SVG/More/Sony_PSP_1000_comandi.svg": "33cf8bbd3607",
+  "SVG/More/Sony_PSP_1000_logo.svg": "6d300c4fef69",
+  "SVG/More/Sony_PSP_1000_retro.svg": "987e7ab72801",
+  "SVG/More/Sony_PSP_1000_schermo.svg": "9fff10f61c74",
+  "SVG/More/Sony_PSP_2000_comandi.svg": "44339a2c76bf",
+  "SVG/More/Sony_PSP_2000_logo.svg": "1e8ed21a3ae6",
+  "SVG/More/Sony_PSP_2000_retro.svg": "c460e4bf8848",
+  "SVG/More/Sony_PSP_2000_schermo.svg": "00f77c956de0",
+  "SVG/More/Sony_PSP_3000_comandi.svg": "6a9de049d7e6",
+  "SVG/More/Sony_PSP_3000_logo.svg": "c0f154dd2537",
+  "SVG/More/Sony_PSP_3000_retro.svg": "eb750eb16bc0",
+  "SVG/More/Sony_PSP_3000_schermo.svg": "aff0de07cba9",
+  "SVG/More/Sony_PSP_Blue_comandi.svg": "716533425955",
+  "SVG/More/Sony_PSP_Blue_logo.svg": "ef1fe62ff000",
+  "SVG/More/Sony_PSP_Blue_retro.svg": "49de226aec4a",
+  "SVG/More/Sony_PSP_Blue_schermo.svg": "9953f76b3113",
+  "SVG/More/Sony_PSP_Ice_comandi.svg": "8ecef212fb69",
+  "SVG/More/Sony_PSP_Ice_logo.svg": "b0930ecebaaf",
+  "SVG/More/Sony_PSP_Ice_retro.svg": "a1bd07f9874e",
+  "SVG/More/Sony_PSP_Ice_schermo.svg": "23fd1faec10c",
+  "SVG/More/Sony_PSP_Red_comandi.svg": "30bb399ee9e1",
+  "SVG/More/Sony_PSP_Red_logo.svg": "0d4657c29449",
+  "SVG/More/Sony_PSP_Red_retro.svg": "1e92e4aadb13",
+  "SVG/More/Sony_PSP_Red_schermo.svg": "de6fb9ba0e38",
+  "SVG/More/Sony_PSP_Street_comandi.svg": "ec6bc86a9885",
+  "SVG/More/Sony_PSP_Street_logo.svg": "9687b766890f",
+  "SVG/More/Sony_PSP_Street_retro.svg": "5905358f81d8",
+  "SVG/More/Sony_PSP_Street_schermo.svg": "a3e6ba65fc9c",
+  "SVG/More/Sony_PSPgo_Black_chiusa.svg": "c9df42de4fa2",
+  "SVG/More/Sony_PSPgo_Black_comandi.svg": "757ac691b33f",
+  "SVG/More/Sony_PSPgo_Black_logo.svg": "6f6bf90f2f74",
+  "SVG/More/Sony_PSPgo_Black_schermo.svg": "169c491bd203",
+  "SVG/More/Sony_PSPgo_White_chiusa.svg": "1344d44a7ab2",
+  "SVG/More/Sony_PSPgo_White_comandi.svg": "b8d0b9121e66",
+  "SVG/More/Sony_PSPgo_White_logo.svg": "9c797f43d520",
+  "SVG/More/Sony_PSPgo_White_schermo.svg": "cd89a2d06093",
+  "SVG/More/Sony_PSX_console.svg": "10ec5f56d971",
+  "SVG/More/Sony_PSX_frontale.svg": "94d20896ef24",
+  "SVG/More/Sony_PSX_gamepad.svg": "fd1b6881d152",
+  "SVG/More/Sony_PSX_logo.svg": "0d4ce175bea9",
+  "SVG/More/Sony_PSX_telecomando.svg": "1f016545a344",
+  "SVG/More/Sony_PlayStation2_JP_console.svg": "5023fdc5f4b9",
+  "SVG/More/Sony_PlayStation2_JP_frontale.svg": "7846dc203906",
+  "SVG/More/Sony_PlayStation2_JP_gamepad.svg": "14ce21890830",
+  "SVG/More/Sony_PlayStation2_JP_logo.svg": "b8fb58bcba79",
+  "SVG/More/Sony_PlayStation2_Silver_console.svg": "115a41d40183",
+  "SVG/More/Sony_PlayStation2_Silver_frontale.svg": "27dcf41c7dfd",
+  "SVG/More/Sony_PlayStation2_Silver_gamepad.svg": "e3571de6d2ba",
+  "SVG/More/Sony_PlayStation2_Silver_logo.svg": "ddda95dedda0",
+  "SVG/More/Sony_PlayStation2_Slim90000_console.svg": "e4218ca81137",
+  "SVG/More/Sony_PlayStation2_Slim90000_frontale.svg": "e441ec91b26b",
+  "SVG/More/Sony_PlayStation2_Slim90000_gamepad.svg": "8d0e124c8baf",
+  "SVG/More/Sony_PlayStation2_Slim90000_logo.svg": "cc3b0fbc02f8",
+  "SVG/More/Sony_PlayStation2_Slim_console.svg": "d652823b380c",
+  "SVG/More/Sony_PlayStation2_Slim_frontale.svg": "1baa188b11fa",
+  "SVG/More/Sony_PlayStation2_Slim_gamepad.svg": "124df2aba334",
+  "SVG/More/Sony_PlayStation2_Slim_logo.svg": "e8fa5fd64b64",
   "SVG/More/Sony_PlayStation2_console.svg": "3fbee6970de8",
   "SVG/More/Sony_PlayStation2_frontale.svg": "00048a383523",
   "SVG/More/Sony_PlayStation2_gamepad.svg": "0c58b7e1f150",
   "SVG/More/Sony_PlayStation2_logo.svg": "7601eac97c67",
+  "SVG/More/Sony_PlayStation3_20GB_console.svg": "ee03f0fb7d30",
+  "SVG/More/Sony_PlayStation3_20GB_frontale.svg": "82f1c99296c5",
+  "SVG/More/Sony_PlayStation3_20GB_gamepad.svg": "74f58b42281a",
+  "SVG/More/Sony_PlayStation3_20GB_logo.svg": "a74a16b973ef",
+  "SVG/More/Sony_PlayStation3_60GB_console.svg": "f2833adfeb23",
+  "SVG/More/Sony_PlayStation3_60GB_frontale.svg": "103fb6fc36d3",
+  "SVG/More/Sony_PlayStation3_60GB_gamepad.svg": "7dfc31b2f5dc",
+  "SVG/More/Sony_PlayStation3_60GB_logo.svg": "5827bc381853",
+  "SVG/More/Sony_PlayStation3_Garnet_console.svg": "cb6071de963f",
+  "SVG/More/Sony_PlayStation3_Garnet_frontale.svg": "686a4fe6ff20",
+  "SVG/More/Sony_PlayStation3_Garnet_gamepad.svg": "118ec194672d",
+  "SVG/More/Sony_PlayStation3_Garnet_logo.svg": "bf5061002501",
+  "SVG/More/Sony_PlayStation3_Slim_console.svg": "390d7470564c",
+  "SVG/More/Sony_PlayStation3_Slim_frontale.svg": "eec1c0950478",
+  "SVG/More/Sony_PlayStation3_Slim_gamepad.svg": "7f4fe55c6c52",
+  "SVG/More/Sony_PlayStation3_Slim_logo.svg": "e01b49e7f7be",
+  "SVG/More/Sony_PlayStation3_SuperSlim_console.svg": "87de68c5712e",
+  "SVG/More/Sony_PlayStation3_SuperSlim_frontale.svg": "72c7d7328f2e",
+  "SVG/More/Sony_PlayStation3_SuperSlim_gamepad.svg": "a7ffdbd64fa0",
+  "SVG/More/Sony_PlayStation3_SuperSlim_logo.svg": "eac067547762",
+  "SVG/More/Sony_PlayStation3_White_console.svg": "faa3ad70f559",
+  "SVG/More/Sony_PlayStation3_White_frontale.svg": "ec8d8711774b",
+  "SVG/More/Sony_PlayStation3_White_gamepad.svg": "110e7f14b791",
+  "SVG/More/Sony_PlayStation3_White_logo.svg": "b6310e830eb8",
+  "SVG/More/Sony_PlayStation4_Anniversary_console.svg": "570b5a7c8c68",
+  "SVG/More/Sony_PlayStation4_Anniversary_frontale.svg": "0a6912ed348a",
+  "SVG/More/Sony_PlayStation4_Anniversary_gamepad.svg": "ed35ffe555df",
+  "SVG/More/Sony_PlayStation4_Anniversary_logo.svg": "5b7baeaf4927",
+  "SVG/More/Sony_PlayStation4_Glacier_console.svg": "eaa5f4b71cd5",
+  "SVG/More/Sony_PlayStation4_Glacier_frontale.svg": "21172f2b44ff",
+  "SVG/More/Sony_PlayStation4_Glacier_gamepad.svg": "252bc1b822fd",
+  "SVG/More/Sony_PlayStation4_Glacier_logo.svg": "a603cffb20f6",
+  "SVG/More/Sony_PlayStation4_Matte_console.svg": "20926b39abf2",
+  "SVG/More/Sony_PlayStation4_Matte_frontale.svg": "b018ef1ab6ee",
+  "SVG/More/Sony_PlayStation4_Matte_gamepad.svg": "cc406a5cfdb6",
+  "SVG/More/Sony_PlayStation4_Matte_logo.svg": "f724fc1d0ed4",
+  "SVG/More/Sony_PlayStation4_Million_console.svg": "546780e5d7e7",
+  "SVG/More/Sony_PlayStation4_Million_frontale.svg": "05a93b67397f",
+  "SVG/More/Sony_PlayStation4_Million_gamepad.svg": "598f14d9a9e2",
+  "SVG/More/Sony_PlayStation4_Million_logo.svg": "67f5e706dffd",
+  "SVG/More/Sony_PlayStation4_Original_console.svg": "3530928aab99",
+  "SVG/More/Sony_PlayStation4_Original_frontale.svg": "754acfe82862",
+  "SVG/More/Sony_PlayStation4_Original_gamepad.svg": "5f7175ed9b8a",
+  "SVG/More/Sony_PlayStation4_Original_logo.svg": "e06fc8bd36a4",
+  "SVG/More/Sony_PlayStation4_Pro_console.svg": "761dea1e2253",
+  "SVG/More/Sony_PlayStation4_Pro_frontale.svg": "60025a9a8226",
+  "SVG/More/Sony_PlayStation4_Pro_gamepad.svg": "becafa633a03",
+  "SVG/More/Sony_PlayStation4_Pro_logo.svg": "6ce9b0a49103",
+  "SVG/More/Sony_PlayStation4_Slim_console.svg": "07f28f312973",
+  "SVG/More/Sony_PlayStation4_Slim_frontale.svg": "d368f2feaf41",
+  "SVG/More/Sony_PlayStation4_Slim_gamepad.svg": "17d895fea0b3",
+  "SVG/More/Sony_PlayStation4_Slim_logo.svg": "ed55581feaa0",
+  "SVG/More/Sony_PlayStation5_Digital_base.svg": "b64253f546fc",
+  "SVG/More/Sony_PlayStation5_Digital_console.svg": "63095624fb03",
+  "SVG/More/Sony_PlayStation5_Digital_frontale.svg": "8a32770ef8c7",
+  "SVG/More/Sony_PlayStation5_Digital_gamepad.svg": "382a8b2e69f5",
+  "SVG/More/Sony_PlayStation5_Digital_logo.svg": "40af0cf34010",
+  "SVG/More/Sony_PlayStation5_Disc_base.svg": "aadda75c6b2c",
+  "SVG/More/Sony_PlayStation5_Disc_cdrom.svg": "e1d34fdeebfd",
+  "SVG/More/Sony_PlayStation5_Disc_console.svg": "cb828e68e650",
+  "SVG/More/Sony_PlayStation5_Disc_frontale.svg": "87532f5f301c",
+  "SVG/More/Sony_PlayStation5_Disc_gamepad.svg": "a0b30a174bba",
+  "SVG/More/Sony_PlayStation5_Disc_logo.svg": "f5c00eeaa527",
+  "SVG/More/Sony_PlayStation5_Matte_base.svg": "aa407f184dc7",
+  "SVG/More/Sony_PlayStation5_Matte_console.svg": "5d1219ec82c3",
+  "SVG/More/Sony_PlayStation5_Matte_frontale.svg": "fef846a45b72",
+  "SVG/More/Sony_PlayStation5_Matte_gamepad.svg": "b13216df268d",
+  "SVG/More/Sony_PlayStation5_Matte_logo.svg": "2ff331e99487",
+  "SVG/More/Sony_PlayStation5_Pro30_base.svg": "7b3543e8a9ee",
+  "SVG/More/Sony_PlayStation5_Pro30_console.svg": "51f6b06d26e9",
+  "SVG/More/Sony_PlayStation5_Pro30_edge.svg": "b5d6542215d2",
+  "SVG/More/Sony_PlayStation5_Pro30_frontale.svg": "707980c946db",
+  "SVG/More/Sony_PlayStation5_Pro30_gamepad.svg": "0af3a5e887a6",
+  "SVG/More/Sony_PlayStation5_Pro30_logo.svg": "d5f76b6c9238",
+  "SVG/More/Sony_PlayStation5_ProDrive_base.svg": "89519ef0c3fd",
+  "SVG/More/Sony_PlayStation5_ProDrive_cdrom.svg": "4add808fd2be",
+  "SVG/More/Sony_PlayStation5_ProDrive_console.svg": "a744b8ae8695",
+  "SVG/More/Sony_PlayStation5_ProDrive_frontale.svg": "2d0e499acd90",
+  "SVG/More/Sony_PlayStation5_ProDrive_gamepad.svg": "626dbbfef650",
+  "SVG/More/Sony_PlayStation5_ProDrive_logo.svg": "9b1be2d1a437",
+  "SVG/More/Sony_PlayStation5_Pro_base.svg": "fb9de532cc90",
+  "SVG/More/Sony_PlayStation5_Pro_console.svg": "b1f9775656f8",
+  "SVG/More/Sony_PlayStation5_Pro_frontale.svg": "ba59a2e4909e",
+  "SVG/More/Sony_PlayStation5_Pro_gamepad.svg": "6e10022ebfba",
+  "SVG/More/Sony_PlayStation5_Pro_logo.svg": "7b37421d116b",
+  "SVG/More/Sony_PlayStation5_Slim30_base.svg": "ef1ec78bbcce",
+  "SVG/More/Sony_PlayStation5_Slim30_console.svg": "81529552ba7d",
+  "SVG/More/Sony_PlayStation5_Slim30_frontale.svg": "7eb4f4f78900",
+  "SVG/More/Sony_PlayStation5_Slim30_gamepad.svg": "b4350e8b56fd",
+  "SVG/More/Sony_PlayStation5_Slim30_logo.svg": "0cdad6df7052",
+  "SVG/More/Sony_PlayStation5_SlimDigital_base.svg": "2cf46713532a",
+  "SVG/More/Sony_PlayStation5_SlimDigital_console.svg": "09cc9ce27168",
+  "SVG/More/Sony_PlayStation5_SlimDigital_frontale.svg": "8f9a754aa20e",
+  "SVG/More/Sony_PlayStation5_SlimDigital_gamepad.svg": "9b2877c098c4",
+  "SVG/More/Sony_PlayStation5_SlimDigital_logo.svg": "49e6cbf20de6",
+  "SVG/More/Sony_PlayStation5_Slim_base.svg": "67ca4b526e7e",
+  "SVG/More/Sony_PlayStation5_Slim_cdrom.svg": "acf3b8b467c7",
+  "SVG/More/Sony_PlayStation5_Slim_console.svg": "58cf1c15b794",
+  "SVG/More/Sony_PlayStation5_Slim_frontale.svg": "4452dd69b21d",
+  "SVG/More/Sony_PlayStation5_Slim_gamepad.svg": "c8d3b032f84c",
+  "SVG/More/Sony_PlayStation5_Slim_logo.svg": "0b10e2d0eb05",
+  "SVG/More/Sony_PlayStation_DualShock_console.svg": "fa619b1a7b23",
+  "SVG/More/Sony_PlayStation_DualShock_frontale.svg": "5c69e63d3c13",
+  "SVG/More/Sony_PlayStation_DualShock_gamepad.svg": "4c7b036fecc4",
+  "SVG/More/Sony_PlayStation_DualShock_logo.svg": "32e207e9c54c",
+  "SVG/More/Sony_PlayStation_Yaroze_console.svg": "37d66db903ef",
+  "SVG/More/Sony_PlayStation_Yaroze_frontale.svg": "0f0a847652ca",
+  "SVG/More/Sony_PlayStation_Yaroze_gamepad.svg": "230cdbe9434a",
+  "SVG/More/Sony_PlayStation_Yaroze_logo.svg": "e6811c93e956",
   "SVG/More/Sony_PlayStation_console.svg": "ed151b05a0b1",
   "SVG/More/Sony_PlayStation_frontale.svg": "4997a096f4b3",
   "SVG/More/Sony_PlayStation_gamepad.svg": "29fa1ec528a9",
   "SVG/More/Sony_PlayStation_logo.svg": "98d6339d6817",
+  "SVG/More/Sony_PocketStation_Crystal_comandi.svg": "9e752303eb6b",
+  "SVG/More/Sony_PocketStation_Crystal_logo.svg": "1be80a89124f",
+  "SVG/More/Sony_PocketStation_Crystal_schermo.svg": "4334257e435c",
+  "SVG/More/Sony_PocketStation_White_comandi.svg": "3fe4226e402f",
+  "SVG/More/Sony_PocketStation_White_logo.svg": "d00d5858ae8c",
+  "SVG/More/Sony_PocketStation_White_schermo.svg": "18aca1144067",
+  "SVG/More/Sony_Portal_Anniversary_comandi.svg": "4884555e4ed0",
+  "SVG/More/Sony_Portal_Anniversary_schermo.svg": "40d3d0b98c4c",
+  "SVG/More/Sony_Portal_Black_comandi.svg": "3f404c65d58f",
+  "SVG/More/Sony_Portal_Black_schermo.svg": "11246ebcee06",
+  "SVG/More/Sony_Portal_White_comandi.svg": "5c708932b472",
+  "SVG/More/Sony_Portal_White_schermo.svg": "d4ffb4fff565",
+  "SVG/More/Sony_VitaTV_JP_console.svg": "6b87cd330a31",
+  "SVG/More/Sony_VitaTV_JP_frontale.svg": "ad95e73293dd",
+  "SVG/More/Sony_VitaTV_JP_gamepad.svg": "a95f0a3baeb7",
+  "SVG/More/Sony_VitaTV_JP_logo.svg": "07ec560eaad1",
+  "SVG/More/Sony_VitaTV_JP_retro.svg": "2e9b22bc5f15",
+  "SVG/More/Sony_VitaTV_TV_console.svg": "3f35a35f7705",
+  "SVG/More/Sony_VitaTV_TV_frontale.svg": "31ac6788e4d3",
+  "SVG/More/Sony_VitaTV_TV_gamepad.svg": "70c8b43c605f",
+  "SVG/More/Sony_VitaTV_TV_logo.svg": "4f2d25601fec",
+  "SVG/More/Sony_VitaTV_TV_retro.svg": "46d3b0a1db93",
+  "SVG/More/Sony_Vita_3G_comandi.svg": "413fc0846258",
+  "SVG/More/Sony_Vita_3G_logo.svg": "0a4c9ac1ec5b",
+  "SVG/More/Sony_Vita_3G_schermo.svg": "9d7de3883f44",
+  "SVG/More/Sony_Vita_Aqua_comandi.svg": "276e93d56071",
+  "SVG/More/Sony_Vita_Aqua_logo.svg": "a7028eb3bdeb",
+  "SVG/More/Sony_Vita_Aqua_schermo.svg": "2349acb76184",
+  "SVG/More/Sony_Vita_OLED_comandi.svg": "b554079a5852",
+  "SVG/More/Sony_Vita_OLED_logo.svg": "cef0dcd7e26e",
+  "SVG/More/Sony_Vita_OLED_schermo.svg": "5851b204e006",
+  "SVG/More/Sony_Vita_Slim_comandi.svg": "ac4bcb8973b6",
+  "SVG/More/Sony_Vita_Slim_logo.svg": "c2a20edff69f",
+  "SVG/More/Sony_Vita_Slim_schermo.svg": "cfff05e60098",
+  "SVG/More/Sony_XperiaPlay_Black_chiusa.svg": "cc2f13fb9765",
+  "SVG/More/Sony_XperiaPlay_Black_comandi.svg": "98af07d345d2",
+  "SVG/More/Sony_XperiaPlay_Black_schermo.svg": "417657edf717",
+  "SVG/More/Sony_XperiaPlay_White_chiusa.svg": "2ccfe8cfc80f",
+  "SVG/More/Sony_XperiaPlay_White_comandi.svg": "373eef482bdb",
+  "SVG/More/Sony_XperiaPlay_White_schermo.svg": "4da7dd7642b5",
   "SVG/More/Sun_3_60_frontale.svg": "4a2b120dbe53",
   "SVG/More/Sun_3_60_mouse.svg": "8703d729cb94",
   "SVG/More/Sun_3_60_tastiera.svg": "7b30f0c02006",
@@ -15875,6 +17476,22 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Panasonic_FSA1WX_monitor.webp": "de35c6f0c49b",
   "SVG/Monitor/Panasonic_FSA1GT_monitor.svg": "33a1b3ade1fd",
   "gallery/thumbs/Monitor/Panasonic_FSA1GT_monitor.webp": "15319cf1be97",
+  "SVG/Monitor/Sony_PlayStation_Yaroze_monitor.svg": "6ef903692ad2",
+  "gallery/thumbs/Monitor/Sony_PlayStation_Yaroze_monitor.webp": "508f6a9493f2",
+  "SVG/Monitor/Sony_PlayStation_DualShock_monitor.svg": "24d26fe7ccac",
+  "gallery/thumbs/Monitor/Sony_PlayStation_DualShock_monitor.webp": "9ae92ce4e313",
+  "SVG/Monitor/Sony_One_monitor.svg": "de7f040ce89e",
+  "gallery/thumbs/Monitor/Sony_One_monitor.webp": "385a971f612b",
+  "SVG/Monitor/Sony_PlayStation2_JP_monitor.svg": "1c7b2715069b",
+  "gallery/thumbs/Monitor/Sony_PlayStation2_JP_monitor.webp": "c2e18b0f3aa9",
+  "SVG/Monitor/Sony_PlayStation2_Silver_monitor.svg": "3599d3652afa",
+  "gallery/thumbs/Monitor/Sony_PlayStation2_Silver_monitor.webp": "a8ee4a2b65de",
+  "SVG/Monitor/Sony_PlayStation2_Slim_monitor.svg": "d67cf8c26334",
+  "gallery/thumbs/Monitor/Sony_PlayStation2_Slim_monitor.webp": "bce3774e3a67",
+  "SVG/Monitor/Sony_PlayStation2_Slim90000_monitor.svg": "ee3c87fbc2a5",
+  "gallery/thumbs/Monitor/Sony_PlayStation2_Slim90000_monitor.webp": "120208b7a884",
+  "SVG/Monitor/Sony_PSX_monitor.svg": "ae983a7d24fe",
+  "gallery/thumbs/Monitor/Sony_PSX_monitor.webp": "7768add47657",
   "SVG/Monitor/Fujitsu_FM_Towns_Marty_monitor.svg": "94c56d467347",
   "gallery/thumbs/Monitor/Fujitsu_FM_Towns_Marty_monitor.webp": "3fd139127203",
   "SVG/Monitor/Sega_Pico_monitor.svg": "99b714182b0d",
@@ -16303,6 +17920,56 @@ const assetVersions = {
   "gallery/thumbs/Monitor/NeXTstationTurboColor_monitor.webp": "c3e335c69095",
   "SVG/Monitor/TRS-80_CoCo3_monitor.svg": "95eac3022e77",
   "gallery/thumbs/Monitor/TRS-80_CoCo3_monitor.webp": "3b6cebb0986a",
+  "SVG/Monitor/Sony_Classic_monitor.svg": "f98f8b36023e",
+  "gallery/thumbs/Monitor/Sony_Classic_monitor.webp": "006f660b6a44",
+  "SVG/Monitor/Sony_PlayStation3_60GB_monitor.svg": "23d545fa95db",
+  "gallery/thumbs/Monitor/Sony_PlayStation3_60GB_monitor.webp": "3b826137be43",
+  "SVG/Monitor/Sony_PlayStation3_20GB_monitor.svg": "84778ec12abb",
+  "gallery/thumbs/Monitor/Sony_PlayStation3_20GB_monitor.webp": "31c0449708fb",
+  "SVG/Monitor/Sony_PlayStation3_White_monitor.svg": "af7040a320c1",
+  "gallery/thumbs/Monitor/Sony_PlayStation3_White_monitor.webp": "6af02c02212c",
+  "SVG/Monitor/Sony_PlayStation3_Slim_monitor.svg": "00d5abaabc20",
+  "gallery/thumbs/Monitor/Sony_PlayStation3_Slim_monitor.webp": "3c1d97a18730",
+  "SVG/Monitor/Sony_PlayStation3_SuperSlim_monitor.svg": "e27f41d07575",
+  "gallery/thumbs/Monitor/Sony_PlayStation3_SuperSlim_monitor.webp": "2adaf89481d1",
+  "SVG/Monitor/Sony_PlayStation3_Garnet_monitor.svg": "1993260e8370",
+  "gallery/thumbs/Monitor/Sony_PlayStation3_Garnet_monitor.webp": "ddc699d12277",
+  "SVG/Monitor/Sony_PlayStation4_Original_monitor.svg": "5646f1aeebe2",
+  "gallery/thumbs/Monitor/Sony_PlayStation4_Original_monitor.webp": "3201557cf1a7",
+  "SVG/Monitor/Sony_PlayStation4_Matte_monitor.svg": "d5ce6c8a604b",
+  "gallery/thumbs/Monitor/Sony_PlayStation4_Matte_monitor.webp": "ac2f2cace629",
+  "SVG/Monitor/Sony_PlayStation4_Anniversary_monitor.svg": "660d8c743ae0",
+  "gallery/thumbs/Monitor/Sony_PlayStation4_Anniversary_monitor.webp": "8fee2568d323",
+  "SVG/Monitor/Sony_PlayStation4_Slim_monitor.svg": "009220f9b044",
+  "gallery/thumbs/Monitor/Sony_PlayStation4_Slim_monitor.webp": "032639c1a44d",
+  "SVG/Monitor/Sony_PlayStation4_Glacier_monitor.svg": "9fb97f81f541",
+  "gallery/thumbs/Monitor/Sony_PlayStation4_Glacier_monitor.webp": "3abd6f9c5587",
+  "SVG/Monitor/Sony_PlayStation4_Pro_monitor.svg": "073369ba4ced",
+  "gallery/thumbs/Monitor/Sony_PlayStation4_Pro_monitor.webp": "4147ee3f0446",
+  "SVG/Monitor/Sony_PlayStation4_Million_monitor.svg": "0cdcee91669d",
+  "gallery/thumbs/Monitor/Sony_PlayStation4_Million_monitor.webp": "0f1aab3abd00",
+  "SVG/Monitor/Sony_PlayStation5_Disc_monitor.svg": "c233e873d081",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_Disc_monitor.webp": "f6ac79b0b0f7",
+  "SVG/Monitor/Sony_PlayStation5_Digital_monitor.svg": "4941fb4a5d59",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_Digital_monitor.webp": "0cd9f9700591",
+  "SVG/Monitor/Sony_PlayStation5_Slim_monitor.svg": "e27466970a79",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_Slim_monitor.webp": "e27935ff8052",
+  "SVG/Monitor/Sony_PlayStation5_SlimDigital_monitor.svg": "5537f0348644",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_SlimDigital_monitor.webp": "4f067ac393de",
+  "SVG/Monitor/Sony_PlayStation5_Matte_monitor.svg": "dac2c0969b84",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_Matte_monitor.webp": "1207580d27ce",
+  "SVG/Monitor/Sony_PlayStation5_Slim30_monitor.svg": "5514bc381c7e",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_Slim30_monitor.webp": "1148a536ab07",
+  "SVG/Monitor/Sony_PlayStation5_Pro_monitor.svg": "3a0277a29292",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_Pro_monitor.webp": "4d5e1409d473",
+  "SVG/Monitor/Sony_PlayStation5_ProDrive_monitor.svg": "f925b01d44c8",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_ProDrive_monitor.webp": "768f09054e13",
+  "SVG/Monitor/Sony_PlayStation5_Pro30_monitor.svg": "97c74ffe7719",
+  "gallery/thumbs/Monitor/Sony_PlayStation5_Pro30_monitor.webp": "63d4390253fe",
+  "SVG/Monitor/Sony_VitaTV_JP_monitor.svg": "02e4e2e376ed",
+  "gallery/thumbs/Monitor/Sony_VitaTV_JP_monitor.webp": "bc4fe481d79f",
+  "SVG/Monitor/Sony_VitaTV_TV_monitor.svg": "df0557b8a3e5",
+  "gallery/thumbs/Monitor/Sony_VitaTV_TV_monitor.webp": "9413b271416e",
   "SVG/Accesi/PowerBook_DuoDockII_280c_acceso.svg": "079935955a61",
   "gallery/thumbs/Accesi/PowerBook_DuoDockII_280c_acceso.webp": "f36213ce749c",
   "SVG/Accesi/PowerBook_DuoDockII_280c_monitor_acceso.svg": "10f2848bfc30",
@@ -18195,6 +19862,301 @@ const assetVersions = {
   "SVG/Accesi/TRS-80_4D_monitor_acceso.svg": "c938db7eb6c2",
   "SVG/Accesi/TRS-80_CoCo3_monitor_acceso.svg": "0018d7ec6351",
   "gallery/thumbs/Accesi/TRS-80_CoCo3_monitor_acceso.webp": "fb9139277501",
+  "SVG/Accesi/Sony_PlayStation_Yaroze_acceso.svg": "5d3742d08a74",
+  "gallery/thumbs/Accesi/Sony_PlayStation_Yaroze_acceso.webp": "53f669827982",
+  "SVG/Accesi/Sony_PlayStation_Yaroze_monitor_acceso.svg": "58785378c325",
+  "gallery/thumbs/Accesi/Sony_PlayStation_Yaroze_monitor_acceso.webp": "306adb2b9d52",
+  "SVG/Accesi/Sony_PlayStation_Yaroze_console_acceso.svg": "85a364486b04",
+  "SVG/Accesi/Sony_PlayStation_Yaroze_frontale_acceso.svg": "2de60040e848",
+  "SVG/Accesi/Sony_PlayStation_DualShock_acceso.svg": "72c197c5d7b7",
+  "gallery/thumbs/Accesi/Sony_PlayStation_DualShock_acceso.webp": "b2b846f1387a",
+  "SVG/Accesi/Sony_PlayStation_DualShock_monitor_acceso.svg": "94bbd3fa7a1b",
+  "gallery/thumbs/Accesi/Sony_PlayStation_DualShock_monitor_acceso.webp": "c17591765078",
+  "SVG/Accesi/Sony_PlayStation_DualShock_console_acceso.svg": "a4c68b391cdc",
+  "SVG/Accesi/Sony_PlayStation_DualShock_frontale_acceso.svg": "6c8ee47f3186",
+  "SVG/Accesi/Sony_One_acceso.svg": "dba677d7fc93",
+  "gallery/thumbs/Accesi/Sony_One_acceso.webp": "0905421e6051",
+  "SVG/Accesi/Sony_One_monitor_acceso.svg": "f204cdc52412",
+  "gallery/thumbs/Accesi/Sony_One_monitor_acceso.webp": "f57390395e3e",
+  "SVG/Accesi/Sony_One_console_acceso.svg": "441479b13175",
+  "SVG/Accesi/Sony_One_frontale_acceso.svg": "a7e9d02a7a0e",
+  "SVG/Accesi/Sony_OneLCD_acceso.svg": "73aaa49ce149",
+  "gallery/thumbs/Accesi/Sony_OneLCD_acceso.webp": "583120dab2e2",
+  "SVG/Accesi/Sony_OneLCD_console_acceso.svg": "1378821bf37d",
+  "SVG/Accesi/Sony_OneLCD_frontale_acceso.svg": "07aa38a826b3",
+  "SVG/Accesi/Sony_OneLCD_schermo_acceso.svg": "0f843eb4c614",
+  "SVG/Accesi/Sony_Classic_acceso.svg": "a5f94d876471",
+  "gallery/thumbs/Accesi/Sony_Classic_acceso.webp": "46ec1cfc4b56",
+  "SVG/Accesi/Sony_Classic_monitor_acceso.svg": "3eb3a816930f",
+  "gallery/thumbs/Accesi/Sony_Classic_monitor_acceso.webp": "1c846aaf4e99",
+  "SVG/Accesi/Sony_Classic_console_acceso.svg": "6933500ef902",
+  "SVG/Accesi/Sony_Classic_frontale_acceso.svg": "82e1eeeb2c63",
+  "SVG/Accesi/Sony_PlayStation2_JP_acceso.svg": "cfb4a90c8e8c",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_JP_acceso.webp": "5a42023b7e2c",
+  "SVG/Accesi/Sony_PlayStation2_JP_monitor_acceso.svg": "35004d7f3f4e",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_JP_monitor_acceso.webp": "fefbd78811d0",
+  "SVG/Accesi/Sony_PlayStation2_JP_console_acceso.svg": "089515b890c4",
+  "SVG/Accesi/Sony_PlayStation2_JP_frontale_acceso.svg": "8bfa5a7b11fe",
+  "SVG/Accesi/Sony_PlayStation2_Silver_acceso.svg": "1e04c76069d3",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_Silver_acceso.webp": "b36aa9f8f08b",
+  "SVG/Accesi/Sony_PlayStation2_Silver_monitor_acceso.svg": "01b844e4aa62",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_Silver_monitor_acceso.webp": "a06e30ea47d5",
+  "SVG/Accesi/Sony_PlayStation2_Silver_console_acceso.svg": "196f100f26df",
+  "SVG/Accesi/Sony_PlayStation2_Silver_frontale_acceso.svg": "c6565c834a6a",
+  "SVG/Accesi/Sony_PlayStation2_Slim_acceso.svg": "bdbe2f032950",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_Slim_acceso.webp": "3cbbbc9f7aed",
+  "SVG/Accesi/Sony_PlayStation2_Slim_monitor_acceso.svg": "830a7daeb8e4",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_Slim_monitor_acceso.webp": "871ffeccd3fc",
+  "SVG/Accesi/Sony_PlayStation2_Slim_console_acceso.svg": "31b5227a3ce2",
+  "SVG/Accesi/Sony_PlayStation2_Slim_frontale_acceso.svg": "7c5638d42ae0",
+  "SVG/Accesi/Sony_PlayStation2_Slim90000_acceso.svg": "944d3e353ec7",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_Slim90000_acceso.webp": "59b162d255c0",
+  "SVG/Accesi/Sony_PlayStation2_Slim90000_monitor_acceso.svg": "8404d55b6daf",
+  "gallery/thumbs/Accesi/Sony_PlayStation2_Slim90000_monitor_acceso.webp": "c52da536ad2a",
+  "SVG/Accesi/Sony_PlayStation2_Slim90000_console_acceso.svg": "a565c7925107",
+  "SVG/Accesi/Sony_PlayStation2_Slim90000_frontale_acceso.svg": "2cad8a1e6f33",
+  "SVG/Accesi/Sony_PSX_acceso.svg": "e990c3e37540",
+  "gallery/thumbs/Accesi/Sony_PSX_acceso.webp": "8541f0076b18",
+  "SVG/Accesi/Sony_PSX_monitor_acceso.svg": "327f4bf2abfe",
+  "gallery/thumbs/Accesi/Sony_PSX_monitor_acceso.webp": "c90e6782419f",
+  "SVG/Accesi/Sony_PSX_console_acceso.svg": "2f0bfef6a21b",
+  "SVG/Accesi/Sony_PSX_frontale_acceso.svg": "5289fff052df",
+  "SVG/Accesi/Sony_Bravia_acceso.svg": "d0d052da9638",
+  "gallery/thumbs/Accesi/Sony_Bravia_acceso.webp": "3f090f63cc59",
+  "SVG/Accesi/Sony_Bravia_base_acceso.svg": "3dca633fe2d2",
+  "SVG/Accesi/Sony_Bravia_comandi_acceso.svg": "31ff62a93c4c",
+  "SVG/Accesi/Sony_Bravia_schermo_acceso.svg": "7b010266454b",
+  "SVG/Accesi/Sony_PlayStation3_60GB_acceso.svg": "a7d22e17cf18",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_60GB_acceso.webp": "2209e31395b2",
+  "SVG/Accesi/Sony_PlayStation3_60GB_monitor_acceso.svg": "3c24c39f7580",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_60GB_monitor_acceso.webp": "15df46e2bb95",
+  "SVG/Accesi/Sony_PlayStation3_60GB_console_acceso.svg": "3bf433f31c84",
+  "SVG/Accesi/Sony_PlayStation3_60GB_frontale_acceso.svg": "577d973bd1f4",
+  "SVG/Accesi/Sony_PlayStation3_60GB_gamepad_acceso.svg": "38120508078f",
+  "SVG/Accesi/Sony_PlayStation3_20GB_acceso.svg": "c0d51cc3f32e",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_20GB_acceso.webp": "4b405de9f51b",
+  "SVG/Accesi/Sony_PlayStation3_20GB_monitor_acceso.svg": "24bd5f06e8d9",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_20GB_monitor_acceso.webp": "fe691662b377",
+  "SVG/Accesi/Sony_PlayStation3_20GB_console_acceso.svg": "72e3e165e2c9",
+  "SVG/Accesi/Sony_PlayStation3_20GB_frontale_acceso.svg": "8d70a8413099",
+  "SVG/Accesi/Sony_PlayStation3_20GB_gamepad_acceso.svg": "549f616e425c",
+  "SVG/Accesi/Sony_PlayStation3_White_acceso.svg": "879a8ecc3660",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_White_acceso.webp": "ccd427ff0fbb",
+  "SVG/Accesi/Sony_PlayStation3_White_monitor_acceso.svg": "a6d56bb49454",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_White_monitor_acceso.webp": "8abc9c1e49e6",
+  "SVG/Accesi/Sony_PlayStation3_White_console_acceso.svg": "b76399a2c4c4",
+  "SVG/Accesi/Sony_PlayStation3_White_frontale_acceso.svg": "cf26c334ed7b",
+  "SVG/Accesi/Sony_PlayStation3_White_gamepad_acceso.svg": "261171f92f7b",
+  "SVG/Accesi/Sony_PlayStation3_Slim_acceso.svg": "dfb6d68249a4",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_Slim_acceso.webp": "027dfa6f7b39",
+  "SVG/Accesi/Sony_PlayStation3_Slim_monitor_acceso.svg": "992ad0a461d2",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_Slim_monitor_acceso.webp": "4c55bcf705f2",
+  "SVG/Accesi/Sony_PlayStation3_Slim_console_acceso.svg": "ac3fe927b11a",
+  "SVG/Accesi/Sony_PlayStation3_Slim_frontale_acceso.svg": "3b1e06b6f0e8",
+  "SVG/Accesi/Sony_PlayStation3_Slim_gamepad_acceso.svg": "8e18f5848bad",
+  "SVG/Accesi/Sony_PlayStation3_SuperSlim_acceso.svg": "e5539b5e86b9",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_SuperSlim_acceso.webp": "61f89b71b138",
+  "SVG/Accesi/Sony_PlayStation3_SuperSlim_monitor_acceso.svg": "c59d14346452",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_SuperSlim_monitor_acceso.webp": "22734d556cef",
+  "SVG/Accesi/Sony_PlayStation3_SuperSlim_console_acceso.svg": "6b60df145e28",
+  "SVG/Accesi/Sony_PlayStation3_SuperSlim_frontale_acceso.svg": "41f77be120a4",
+  "SVG/Accesi/Sony_PlayStation3_SuperSlim_gamepad_acceso.svg": "14db8ded84e0",
+  "SVG/Accesi/Sony_PlayStation3_Garnet_acceso.svg": "7cf1c3d980c2",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_Garnet_acceso.webp": "bcc095585f34",
+  "SVG/Accesi/Sony_PlayStation3_Garnet_monitor_acceso.svg": "ec92b8b17e29",
+  "gallery/thumbs/Accesi/Sony_PlayStation3_Garnet_monitor_acceso.webp": "44d9f75b517f",
+  "SVG/Accesi/Sony_PlayStation3_Garnet_console_acceso.svg": "af0cf96f198f",
+  "SVG/Accesi/Sony_PlayStation3_Garnet_frontale_acceso.svg": "91231fa92de7",
+  "SVG/Accesi/Sony_PlayStation3_Garnet_gamepad_acceso.svg": "b7c2e0bea73a",
+  "SVG/Accesi/Sony_PlayStation4_Original_acceso.svg": "67700bafa8f8",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Original_acceso.webp": "4d71ea1da787",
+  "SVG/Accesi/Sony_PlayStation4_Original_monitor_acceso.svg": "436150455470",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Original_monitor_acceso.webp": "e3205b604dc9",
+  "SVG/Accesi/Sony_PlayStation4_Original_console_acceso.svg": "00efc30230d2",
+  "SVG/Accesi/Sony_PlayStation4_Matte_acceso.svg": "a6431d0c3b3c",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Matte_acceso.webp": "3b3ca6b89457",
+  "SVG/Accesi/Sony_PlayStation4_Matte_monitor_acceso.svg": "f61ff7f061c0",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Matte_monitor_acceso.webp": "13354b70def0",
+  "SVG/Accesi/Sony_PlayStation4_Matte_console_acceso.svg": "af33a8f88e70",
+  "SVG/Accesi/Sony_PlayStation4_Anniversary_acceso.svg": "8758442905b9",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Anniversary_acceso.webp": "6291f586aed1",
+  "SVG/Accesi/Sony_PlayStation4_Anniversary_monitor_acceso.svg": "dad268e52eef",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Anniversary_monitor_acceso.webp": "3e85f0df96cf",
+  "SVG/Accesi/Sony_PlayStation4_Anniversary_console_acceso.svg": "045b7edc5b5c",
+  "SVG/Accesi/Sony_PlayStation4_Slim_acceso.svg": "9e8b7c53ba0a",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Slim_acceso.webp": "da868593c073",
+  "SVG/Accesi/Sony_PlayStation4_Slim_monitor_acceso.svg": "55109f3a6c1d",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Slim_monitor_acceso.webp": "8d8ba9fbfa7d",
+  "SVG/Accesi/Sony_PlayStation4_Slim_console_acceso.svg": "1465dd5bb757",
+  "SVG/Accesi/Sony_PlayStation4_Slim_frontale_acceso.svg": "15cac8c9ac5d",
+  "SVG/Accesi/Sony_PlayStation4_Slim_gamepad_acceso.svg": "0782b50d6fff",
+  "SVG/Accesi/Sony_PlayStation4_Glacier_acceso.svg": "1685fc080acf",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Glacier_acceso.webp": "b1084024fe03",
+  "SVG/Accesi/Sony_PlayStation4_Glacier_monitor_acceso.svg": "7bf3e997ec1e",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Glacier_monitor_acceso.webp": "ea93e806dcd6",
+  "SVG/Accesi/Sony_PlayStation4_Glacier_console_acceso.svg": "1efc4dd4f0cc",
+  "SVG/Accesi/Sony_PlayStation4_Glacier_frontale_acceso.svg": "fbc4c984a9ba",
+  "SVG/Accesi/Sony_PlayStation4_Glacier_gamepad_acceso.svg": "996630ea19a7",
+  "SVG/Accesi/Sony_PlayStation4_Pro_acceso.svg": "06cd894c6777",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Pro_acceso.webp": "acce96884f3a",
+  "SVG/Accesi/Sony_PlayStation4_Pro_monitor_acceso.svg": "2a8f00f128be",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Pro_monitor_acceso.webp": "74e506bd53ba",
+  "SVG/Accesi/Sony_PlayStation4_Pro_console_acceso.svg": "5f47eedc8563",
+  "SVG/Accesi/Sony_PlayStation4_Pro_frontale_acceso.svg": "3f75d3904bd1",
+  "SVG/Accesi/Sony_PlayStation4_Pro_gamepad_acceso.svg": "305a35b6662f",
+  "SVG/Accesi/Sony_PlayStation4_Million_acceso.svg": "1cea8f15f1e0",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Million_acceso.webp": "6772a36f40bb",
+  "SVG/Accesi/Sony_PlayStation4_Million_monitor_acceso.svg": "d30302b476e9",
+  "gallery/thumbs/Accesi/Sony_PlayStation4_Million_monitor_acceso.webp": "39b7223f5460",
+  "SVG/Accesi/Sony_PlayStation4_Million_console_acceso.svg": "8a54e630e5e4",
+  "SVG/Accesi/Sony_PlayStation4_Million_frontale_acceso.svg": "cc7e7ffecca6",
+  "SVG/Accesi/Sony_PlayStation4_Million_gamepad_acceso.svg": "9aec00144727",
+  "SVG/Accesi/Sony_PlayStation5_Disc_acceso.svg": "01bd09c470e6",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Disc_acceso.webp": "eee7581a0ef4",
+  "SVG/Accesi/Sony_PlayStation5_Disc_monitor_acceso.svg": "d2faecfdd0fe",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Disc_monitor_acceso.webp": "814ed58b6737",
+  "SVG/Accesi/Sony_PlayStation5_Disc_console_acceso.svg": "96cd52d623f4",
+  "SVG/Accesi/Sony_PlayStation5_Disc_frontale_acceso.svg": "067c4dee738f",
+  "SVG/Accesi/Sony_PlayStation5_Disc_gamepad_acceso.svg": "c21a7a7a22c1",
+  "SVG/Accesi/Sony_PlayStation5_Digital_acceso.svg": "9c6d184a47c7",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Digital_acceso.webp": "10382b84715a",
+  "SVG/Accesi/Sony_PlayStation5_Digital_monitor_acceso.svg": "408b30b62ca9",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Digital_monitor_acceso.webp": "cb4c2f3a2ebf",
+  "SVG/Accesi/Sony_PlayStation5_Digital_console_acceso.svg": "21f8de6e9ef5",
+  "SVG/Accesi/Sony_PlayStation5_Digital_frontale_acceso.svg": "7016b3bcdaf8",
+  "SVG/Accesi/Sony_PlayStation5_Digital_gamepad_acceso.svg": "971aa55e5b55",
+  "SVG/Accesi/Sony_PlayStation5_Slim_acceso.svg": "3af0f58a6387",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Slim_acceso.webp": "b6c019a1f654",
+  "SVG/Accesi/Sony_PlayStation5_Slim_monitor_acceso.svg": "78c6c3b2aedd",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Slim_monitor_acceso.webp": "2557d45d5fb5",
+  "SVG/Accesi/Sony_PlayStation5_Slim_console_acceso.svg": "731dc7adf70c",
+  "SVG/Accesi/Sony_PlayStation5_Slim_frontale_acceso.svg": "72fef8d35291",
+  "SVG/Accesi/Sony_PlayStation5_Slim_gamepad_acceso.svg": "8591dbb435f2",
+  "SVG/Accesi/Sony_PlayStation5_SlimDigital_acceso.svg": "cac73f23aef9",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_SlimDigital_acceso.webp": "c4c9061953b5",
+  "SVG/Accesi/Sony_PlayStation5_SlimDigital_monitor_acceso.svg": "07828a8b4525",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_SlimDigital_monitor_acceso.webp": "24ce00f74dcb",
+  "SVG/Accesi/Sony_PlayStation5_SlimDigital_console_acceso.svg": "7eee313b83c3",
+  "SVG/Accesi/Sony_PlayStation5_SlimDigital_frontale_acceso.svg": "f11414c96ed8",
+  "SVG/Accesi/Sony_PlayStation5_SlimDigital_gamepad_acceso.svg": "66df39a15054",
+  "SVG/Accesi/Sony_PlayStation5_Matte_acceso.svg": "73c56f81d386",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Matte_acceso.webp": "5b55a85fb835",
+  "SVG/Accesi/Sony_PlayStation5_Matte_monitor_acceso.svg": "0e7471e6edfc",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Matte_monitor_acceso.webp": "fad13f69b1ba",
+  "SVG/Accesi/Sony_PlayStation5_Matte_console_acceso.svg": "e9a4b642976d",
+  "SVG/Accesi/Sony_PlayStation5_Matte_frontale_acceso.svg": "c1156c72fce9",
+  "SVG/Accesi/Sony_PlayStation5_Matte_gamepad_acceso.svg": "cc9698e2a01d",
+  "SVG/Accesi/Sony_PlayStation5_Slim30_acceso.svg": "9cd7ab91a2e0",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Slim30_acceso.webp": "c5b43de2b7b2",
+  "SVG/Accesi/Sony_PlayStation5_Slim30_monitor_acceso.svg": "487b8189cc8b",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Slim30_monitor_acceso.webp": "a0219bc5f8c4",
+  "SVG/Accesi/Sony_PlayStation5_Slim30_console_acceso.svg": "7b663525e561",
+  "SVG/Accesi/Sony_PlayStation5_Slim30_frontale_acceso.svg": "0678b3625100",
+  "SVG/Accesi/Sony_PlayStation5_Slim30_gamepad_acceso.svg": "44af88ffdbcd",
+  "SVG/Accesi/Sony_PlayStation5_Pro_acceso.svg": "2b6b3831fd81",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Pro_acceso.webp": "fef11945f7f2",
+  "SVG/Accesi/Sony_PlayStation5_Pro_monitor_acceso.svg": "bb0621f0782c",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Pro_monitor_acceso.webp": "ddaa642f2c56",
+  "SVG/Accesi/Sony_PlayStation5_Pro_console_acceso.svg": "7e4b30613f76",
+  "SVG/Accesi/Sony_PlayStation5_Pro_frontale_acceso.svg": "de9655e820ba",
+  "SVG/Accesi/Sony_PlayStation5_Pro_gamepad_acceso.svg": "2bd6fff728d0",
+  "SVG/Accesi/Sony_PlayStation5_ProDrive_acceso.svg": "82b9d6886185",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_ProDrive_acceso.webp": "f6192663d7e8",
+  "SVG/Accesi/Sony_PlayStation5_ProDrive_monitor_acceso.svg": "0734655cf8af",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_ProDrive_monitor_acceso.webp": "28fcc323c026",
+  "SVG/Accesi/Sony_PlayStation5_ProDrive_console_acceso.svg": "6098abc13bfb",
+  "SVG/Accesi/Sony_PlayStation5_ProDrive_frontale_acceso.svg": "5a48bf1a09e6",
+  "SVG/Accesi/Sony_PlayStation5_ProDrive_gamepad_acceso.svg": "26ce9f4ded2a",
+  "SVG/Accesi/Sony_PlayStation5_Pro30_acceso.svg": "428d644f8812",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Pro30_acceso.webp": "d18c9275b5b7",
+  "SVG/Accesi/Sony_PlayStation5_Pro30_monitor_acceso.svg": "55a1f250b287",
+  "gallery/thumbs/Accesi/Sony_PlayStation5_Pro30_monitor_acceso.webp": "1fdb22e3c88b",
+  "SVG/Accesi/Sony_PlayStation5_Pro30_console_acceso.svg": "52e36ca312f4",
+  "SVG/Accesi/Sony_PlayStation5_Pro30_edge_acceso.svg": "162479dbccd4",
+  "SVG/Accesi/Sony_PlayStation5_Pro30_frontale_acceso.svg": "c7752c2babbd",
+  "SVG/Accesi/Sony_PlayStation5_Pro30_gamepad_acceso.svg": "5d1189ec89da",
+  "SVG/Accesi/Sony_PSP_1000_acceso.svg": "f13d51bbb4a6",
+  "gallery/thumbs/Accesi/Sony_PSP_1000_acceso.webp": "a87f868a2d35",
+  "SVG/Accesi/Sony_PSP_1000_schermo_acceso.svg": "38c030eb1935",
+  "SVG/Accesi/Sony_PSP_2000_acceso.svg": "f58653d0558b",
+  "gallery/thumbs/Accesi/Sony_PSP_2000_acceso.webp": "4643b0992605",
+  "SVG/Accesi/Sony_PSP_2000_schermo_acceso.svg": "03210f1afeda",
+  "SVG/Accesi/Sony_PSP_3000_acceso.svg": "244bc73fb8a8",
+  "gallery/thumbs/Accesi/Sony_PSP_3000_acceso.webp": "5ffa19ca92d0",
+  "SVG/Accesi/Sony_PSP_3000_schermo_acceso.svg": "849e46eaff21",
+  "SVG/Accesi/Sony_PSP_Red_acceso.svg": "092eb05144fc",
+  "gallery/thumbs/Accesi/Sony_PSP_Red_acceso.webp": "f564d836f8f7",
+  "SVG/Accesi/Sony_PSP_Red_schermo_acceso.svg": "27ad5accc326",
+  "SVG/Accesi/Sony_PSP_Blue_acceso.svg": "050f6fa8d2d8",
+  "gallery/thumbs/Accesi/Sony_PSP_Blue_acceso.webp": "eb6e721119c3",
+  "SVG/Accesi/Sony_PSP_Blue_schermo_acceso.svg": "684150cae00a",
+  "SVG/Accesi/Sony_PSP_Street_acceso.svg": "c92d7a487b9d",
+  "gallery/thumbs/Accesi/Sony_PSP_Street_acceso.webp": "8ac13adfd962",
+  "SVG/Accesi/Sony_PSP_Street_schermo_acceso.svg": "e7ff4fa9cc44",
+  "SVG/Accesi/Sony_PSP_Ice_acceso.svg": "cfe2466dee07",
+  "gallery/thumbs/Accesi/Sony_PSP_Ice_acceso.webp": "252e5e8cee07",
+  "SVG/Accesi/Sony_PSP_Ice_schermo_acceso.svg": "2aace1561747",
+  "SVG/Accesi/Sony_PSPgo_Black_acceso.svg": "4b8d8913d347",
+  "gallery/thumbs/Accesi/Sony_PSPgo_Black_acceso.webp": "2a2a82756013",
+  "SVG/Accesi/Sony_PSPgo_Black_chiusa_acceso.svg": "7d3450fc73a0",
+  "SVG/Accesi/Sony_PSPgo_Black_schermo_acceso.svg": "85d8bed63d6e",
+  "SVG/Accesi/Sony_PSPgo_White_acceso.svg": "9dd200c9cbfe",
+  "gallery/thumbs/Accesi/Sony_PSPgo_White_acceso.webp": "ee21ccb05e8b",
+  "SVG/Accesi/Sony_PSPgo_White_chiusa_acceso.svg": "a3cb24357964",
+  "SVG/Accesi/Sony_PSPgo_White_schermo_acceso.svg": "92233237ca03",
+  "SVG/Accesi/Sony_Vita_OLED_acceso.svg": "56b0701ceb25",
+  "gallery/thumbs/Accesi/Sony_Vita_OLED_acceso.webp": "9136d741212f",
+  "SVG/Accesi/Sony_Vita_OLED_comandi_acceso.svg": "71bc1a6488e4",
+  "SVG/Accesi/Sony_Vita_OLED_schermo_acceso.svg": "e43802854803",
+  "SVG/Accesi/Sony_Vita_3G_acceso.svg": "14f871fe8b49",
+  "gallery/thumbs/Accesi/Sony_Vita_3G_acceso.webp": "e54f8051425b",
+  "SVG/Accesi/Sony_Vita_3G_comandi_acceso.svg": "094cfc3b60eb",
+  "SVG/Accesi/Sony_Vita_3G_schermo_acceso.svg": "8b3b96f1680b",
+  "SVG/Accesi/Sony_Vita_Slim_acceso.svg": "692af6fb5bcc",
+  "gallery/thumbs/Accesi/Sony_Vita_Slim_acceso.webp": "31452874ef72",
+  "SVG/Accesi/Sony_Vita_Slim_comandi_acceso.svg": "4b00f539cf87",
+  "SVG/Accesi/Sony_Vita_Slim_schermo_acceso.svg": "ee022fd690c5",
+  "SVG/Accesi/Sony_Vita_Aqua_acceso.svg": "bf889a69593d",
+  "gallery/thumbs/Accesi/Sony_Vita_Aqua_acceso.webp": "d7acaa1e2bcd",
+  "SVG/Accesi/Sony_Vita_Aqua_comandi_acceso.svg": "ae12a514482a",
+  "SVG/Accesi/Sony_Vita_Aqua_schermo_acceso.svg": "c3237fcbe94e",
+  "SVG/Accesi/Sony_VitaTV_JP_acceso.svg": "0ebbd2cf2fd0",
+  "gallery/thumbs/Accesi/Sony_VitaTV_JP_acceso.webp": "1efba39420ec",
+  "SVG/Accesi/Sony_VitaTV_JP_monitor_acceso.svg": "a1e2e9edba77",
+  "gallery/thumbs/Accesi/Sony_VitaTV_JP_monitor_acceso.webp": "47c1008d57b8",
+  "SVG/Accesi/Sony_VitaTV_JP_console_acceso.svg": "76f217e42aca",
+  "SVG/Accesi/Sony_VitaTV_JP_frontale_acceso.svg": "43fa761a43b5",
+  "SVG/Accesi/Sony_VitaTV_JP_gamepad_acceso.svg": "30922588c963",
+  "SVG/Accesi/Sony_VitaTV_TV_acceso.svg": "c751bb636922",
+  "gallery/thumbs/Accesi/Sony_VitaTV_TV_acceso.webp": "756202672b10",
+  "SVG/Accesi/Sony_VitaTV_TV_monitor_acceso.svg": "b8992ce1909b",
+  "gallery/thumbs/Accesi/Sony_VitaTV_TV_monitor_acceso.webp": "9e95ad1aba35",
+  "SVG/Accesi/Sony_VitaTV_TV_console_acceso.svg": "0368c272a3aa",
+  "SVG/Accesi/Sony_VitaTV_TV_frontale_acceso.svg": "d19c60e8d59e",
+  "SVG/Accesi/Sony_VitaTV_TV_gamepad_acceso.svg": "1161d0cab9b9",
+  "SVG/Accesi/Sony_Portal_White_acceso.svg": "fd70eabd5b05",
+  "gallery/thumbs/Accesi/Sony_Portal_White_acceso.webp": "9ea2bd10548a",
+  "SVG/Accesi/Sony_Portal_White_schermo_acceso.svg": "0f66d5eb2450",
+  "SVG/Accesi/Sony_Portal_Anniversary_acceso.svg": "d00a51b635e9",
+  "gallery/thumbs/Accesi/Sony_Portal_Anniversary_acceso.webp": "d50035db7cb1",
+  "SVG/Accesi/Sony_Portal_Anniversary_schermo_acceso.svg": "d2453e31c63c",
+  "SVG/Accesi/Sony_Portal_Black_acceso.svg": "5f45d60e2c42",
+  "gallery/thumbs/Accesi/Sony_Portal_Black_acceso.webp": "fd0b040a9ffb",
+  "SVG/Accesi/Sony_Portal_Black_schermo_acceso.svg": "10e9126df257",
+  "SVG/Accesi/Sony_PocketStation_White_acceso.svg": "abc6f2e54214",
+  "gallery/thumbs/Accesi/Sony_PocketStation_White_acceso.webp": "f6aa3b8527fa",
+  "SVG/Accesi/Sony_PocketStation_White_schermo_acceso.svg": "59212c44da5d",
+  "SVG/Accesi/Sony_PocketStation_Crystal_acceso.svg": "97d800460de7",
+  "gallery/thumbs/Accesi/Sony_PocketStation_Crystal_acceso.webp": "05d05d5c6531",
+  "SVG/Accesi/Sony_PocketStation_Crystal_schermo_acceso.svg": "c6cafc2e1f5c",
+  "SVG/Accesi/Sony_XperiaPlay_Black_acceso.svg": "0f4b8e3fc52c",
+  "gallery/thumbs/Accesi/Sony_XperiaPlay_Black_acceso.webp": "1feb28c0d505",
+  "SVG/Accesi/Sony_XperiaPlay_Black_chiusa_acceso.svg": "f35fc43ec0e9",
+  "SVG/Accesi/Sony_XperiaPlay_Black_schermo_acceso.svg": "bd07258e7453",
+  "SVG/Accesi/Sony_XperiaPlay_White_acceso.svg": "344f545463c9",
+  "gallery/thumbs/Accesi/Sony_XperiaPlay_White_acceso.webp": "03da7726de2e",
+  "SVG/Accesi/Sony_XperiaPlay_White_chiusa_acceso.svg": "901d51c443c2",
+  "SVG/Accesi/Sony_XperiaPlay_White_schermo_acceso.svg": "f0381c258857",
   "SVG/Accesi/RCA_Studio_II_acceso.svg": "5642505e99e3",
   "gallery/thumbs/Accesi/RCA_Studio_II_acceso.webp": "50579e74543e",
   "SVG/Accesi/RCA_Studio_II_monitor_acceso.svg": "eb990549e48d",
@@ -19034,10 +20996,65 @@ const assetVersions = {
   "gallery/thumbs/Sharp_X1.webp": "35a5baa5cea7",
   "gallery/thumbs/Sharp_X68000.webp": "0aecd8df1fcf",
   "gallery/thumbs/Sinclair_QL.webp": "e734bf702b03",
+  "gallery/thumbs/Sony_Bravia.webp": "3ed9015bf9b2",
+  "gallery/thumbs/Sony_Classic.webp": "952421ff0b03",
   "gallery/thumbs/Sony_HB75P.webp": "d03c077126fd",
   "gallery/thumbs/Sony_HBF1XD.webp": "04ce58503d92",
+  "gallery/thumbs/Sony_One.webp": "22020644fcfa",
+  "gallery/thumbs/Sony_OneLCD.webp": "275ab792cafa",
+  "gallery/thumbs/Sony_PSP_1000.webp": "a6d6b5229ed5",
+  "gallery/thumbs/Sony_PSP_2000.webp": "be9ec2bda26b",
+  "gallery/thumbs/Sony_PSP_3000.webp": "30045ad7a9b1",
+  "gallery/thumbs/Sony_PSP_Blue.webp": "1d12b40262f3",
+  "gallery/thumbs/Sony_PSP_Ice.webp": "28990d33c54d",
+  "gallery/thumbs/Sony_PSP_Red.webp": "eab31f00bc61",
+  "gallery/thumbs/Sony_PSP_Street.webp": "1a5095687fec",
+  "gallery/thumbs/Sony_PSPgo_Black.webp": "ee7ec0837c3b",
+  "gallery/thumbs/Sony_PSPgo_White.webp": "31471a72db38",
+  "gallery/thumbs/Sony_PSX.webp": "9f3b103a2270",
   "gallery/thumbs/Sony_PlayStation.webp": "d89219f99312",
   "gallery/thumbs/Sony_PlayStation2.webp": "422aaccefa0b",
+  "gallery/thumbs/Sony_PlayStation2_JP.webp": "205b8133d0da",
+  "gallery/thumbs/Sony_PlayStation2_Silver.webp": "5d5b8a0b140f",
+  "gallery/thumbs/Sony_PlayStation2_Slim.webp": "6e5a09581841",
+  "gallery/thumbs/Sony_PlayStation2_Slim90000.webp": "791041eb121b",
+  "gallery/thumbs/Sony_PlayStation3_20GB.webp": "412796eeb9aa",
+  "gallery/thumbs/Sony_PlayStation3_60GB.webp": "1a514fef0302",
+  "gallery/thumbs/Sony_PlayStation3_Garnet.webp": "ee79b7cd46fd",
+  "gallery/thumbs/Sony_PlayStation3_Slim.webp": "7f048a635d94",
+  "gallery/thumbs/Sony_PlayStation3_SuperSlim.webp": "16036b62b065",
+  "gallery/thumbs/Sony_PlayStation3_White.webp": "00cd455615de",
+  "gallery/thumbs/Sony_PlayStation4_Anniversary.webp": "007708424483",
+  "gallery/thumbs/Sony_PlayStation4_Glacier.webp": "f7a94f554901",
+  "gallery/thumbs/Sony_PlayStation4_Matte.webp": "cb6cef4acb32",
+  "gallery/thumbs/Sony_PlayStation4_Million.webp": "32c28c2a47e0",
+  "gallery/thumbs/Sony_PlayStation4_Original.webp": "8e87ee221457",
+  "gallery/thumbs/Sony_PlayStation4_Pro.webp": "4da835b35b87",
+  "gallery/thumbs/Sony_PlayStation4_Slim.webp": "b3f1a2df7254",
+  "gallery/thumbs/Sony_PlayStation5_Digital.webp": "affbfc079525",
+  "gallery/thumbs/Sony_PlayStation5_Disc.webp": "3b7a8b7c530b",
+  "gallery/thumbs/Sony_PlayStation5_Matte.webp": "62e847b66c87",
+  "gallery/thumbs/Sony_PlayStation5_Pro.webp": "b4b1fd54c3ac",
+  "gallery/thumbs/Sony_PlayStation5_Pro30.webp": "1b6cb77603ed",
+  "gallery/thumbs/Sony_PlayStation5_ProDrive.webp": "e146c12836f4",
+  "gallery/thumbs/Sony_PlayStation5_Slim.webp": "9fce5d4ee150",
+  "gallery/thumbs/Sony_PlayStation5_Slim30.webp": "01086cbaa2e6",
+  "gallery/thumbs/Sony_PlayStation5_SlimDigital.webp": "b253a0186587",
+  "gallery/thumbs/Sony_PlayStation_DualShock.webp": "f0e5185cc91f",
+  "gallery/thumbs/Sony_PlayStation_Yaroze.webp": "b40d90498a67",
+  "gallery/thumbs/Sony_PocketStation_Crystal.webp": "e7c6d4620b07",
+  "gallery/thumbs/Sony_PocketStation_White.webp": "28c6c9ea28da",
+  "gallery/thumbs/Sony_Portal_Anniversary.webp": "7d1d06683075",
+  "gallery/thumbs/Sony_Portal_Black.webp": "13bd69db39c2",
+  "gallery/thumbs/Sony_Portal_White.webp": "88bfc02c7a42",
+  "gallery/thumbs/Sony_VitaTV_JP.webp": "07c63804f5f6",
+  "gallery/thumbs/Sony_VitaTV_TV.webp": "610b39e1cefb",
+  "gallery/thumbs/Sony_Vita_3G.webp": "faa025605eb9",
+  "gallery/thumbs/Sony_Vita_Aqua.webp": "de4cde85bf21",
+  "gallery/thumbs/Sony_Vita_OLED.webp": "c369769b3192",
+  "gallery/thumbs/Sony_Vita_Slim.webp": "cd2574cad5c7",
+  "gallery/thumbs/Sony_XperiaPlay_Black.webp": "7883b37e73d2",
+  "gallery/thumbs/Sony_XperiaPlay_White.webp": "1b531cfa9006",
   "gallery/thumbs/Sun_3_60.webp": "17e75e42108c",
   "gallery/thumbs/Sun_SPARCstation_1.webp": "abdd32483ce5",
   "gallery/thumbs/Sun_SPARCstation_10.webp": "a55a683aa0ec",

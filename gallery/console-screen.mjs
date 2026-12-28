@@ -4,6 +4,19 @@ import {fixed} from './screen-type.mjs';
 // Le dimensioni degli schermi analogici, a segmenti e dei giochi a coordinate indicative definiscono coordinate di disegno.
 // Le altre sono le matrici della singola scena prima della correzione sul CRT.
 const modes={
+  psclassic:[1280,720,'PlayStation Classic · selezione'],
+  psx:[640,480,'PSX · videoregistratore'],
+  bravia:[1366,768,'BRAVIA · ingresso PlayStation 2'],
+  ps3:[1280,720,'PS3 · menu a croce'],
+  ps4:[1920,1080,'PS4 · schermata principale'],
+  ps5:[1920,1080,'PS5 · raccolta'],
+  psp:[480,272,'PSP · menu a croce'],
+  pspgo:[480,272,'PSP go · menu a croce'],
+  vita:[960,544,'PS Vita · applicazioni'],
+  vitatv:[1280,720,'PlayStation TV · applicazioni'],
+  portal:[1920,1080,'PS Portal · riproduzione remota'],
+  pocketps:[32,32,'PocketStation · orologio'],
+  xplay:[854,480,'Xperia PLAY · applicazioni'],
   rca:[64,32,'Studio II · calcetto'],
   bally:[160,102,'Bally Arcade · fortezza'],
   ivc:[128,104,'VC 4000 · duello'],
@@ -91,6 +104,122 @@ export function consoleScreen(key,internal) {
   };
   const text=(s,y,c=white,size=1,x=w/2,center=true)=>{art+=type.text(s,x,y,size,c,center)};
   switch(key) {
+    case 'pocketps': {
+      bg='#b6bea1';
+      const ink='#28332c';
+      for(let i=0;i<60;i++){
+        const a=i*Math.PI/30;
+        box(15+Math.round(14*Math.sin(a)),15+Math.round(14*Math.cos(a)),i%5?1:2,i%5?1:2,ink);
+      }
+      for(let i=0;i<=10;i++) {
+        box(15+i,15-Math.round(i*.6),2,2,ink);
+        if(i<8) box(14-i,15-Math.round(i*.6),3,2,ink);
+      }
+      box(14,14,4,4,ink);
+      break;
+    }
+    case 'psx': case 'psp': case 'pspgo': case 'ps3':
+    case 'psclassic': case 'bravia': case 'ps4': case 'ps5':
+    case 'vita': case 'vitatv': case 'portal': case 'xplay': {
+      // Scena originale in uno spazio di lavoro comune. La PSX è l’unica in 4:3.
+      const legacy=key==='psx';
+      const height=legacy?720:540;
+      const panel=['vita','vitatv','xplay'].includes(key);
+      const tiles=['ps4','ps5','portal','psclassic','bravia'].includes(key);
+      const newUI=key==='ps5'||key==='portal';
+      const palette={
+        psx:['#473254','#938ca7'],ps3:['#131727','#665d76'],psp:['#572188','#ab67b8'],
+        pspgo:['#08538e','#1bb1c4'],ps4:['#01218b','#0a7af9'],ps5:['#101724','#203e57'],
+        portal:['#081831','#134470'],psclassic:['#c9cbde','#ebebf3'],bravia:['#182341','#070a11'],
+        xplay:['#080c28','#1177c3'],vita:['#0851ce','#70caff'],vitatv:['#122a73','#0f91cd']
+      };
+      const [dark,light]=palette[key];
+      const circle=(x,y,r,c)=>{art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';};
+      const round=(x,y,a,b,r,c,edge='none',sw=1)=>{
+        art+='<rect x="'+x+'" y="'+y+'" width="'+a+'" height="'+b+'" rx="'+r+'" fill="'+c+'" stroke="'+edge+'" stroke-width="'+sw+'"/>';
+      };
+      const icons=[
+        'M-23 -4L0 -22L23 -4H17V18H5V2H-5V18H-17V-4Z',
+        'M-22 -13H-10L-7 -19H8L12 -13H22V15H-22ZM-8 0A8 8 0 1 0 8 0A8 8 0 1 0 -8 0',
+        'M-9 -14L18 -20V11C18 22 1 23 1 14Q1 7 12 7V-11L-4 -7V14C-4 23 -21 26 -21 17Q-21 9 -9 10Z',
+        'M-22 -17H22V18H-22ZM-7 -10V11L10 0Z',
+        'M-29 13L-24 -9Q-19 -22 -8 -15H8Q19 -22 24 -9L29 13Q26 22 18 15L10 6H-10L-18 15Q-26 22 -29 13ZM-16 -10V-6H-20V-2H-16V2H-12V-2H-8V-6H-12V-10ZM11 -4H15V0H11ZM16 -10H20V-6H16Z',
+        'M-20 1A20 20 0 1 0 20 1A20 20 0 1 0 -20 1M-15 -1H-7V-12Q-14 -9 -15 -1M15 -1H7V-12Q14 -9 15 -1M-15 3H-7V13Q-14 10 -15 3M15 3H7V13Q14 10 15 3M-3 -13H3V-1H-3ZM-3 3H3V14H-3Z',
+        'M-19 -20H19Q26 -7 18 1L4 10V14H14V19H-14V14H-4V10L-18 1Q-26 -7 -19 -20Z',
+        'M-19 -14H19V12H-19ZM-14 -9V7H14V-9ZM-5 12H5V17H14V20H-14V17H-5Z'
+      ];
+      const icon=(i,x,y,s=1,c=white)=>{
+        art+='<path d="'+icons[i%icons.length]+'" fill-rule="evenodd" transform="translate('+x+' '+y+') scale('+s+')" fill="'+c+'"/>';
+      };
+      bg=dark;
+      art+='<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="'+dark+'"/><stop offset="1" stop-color="'+light+'"/></linearGradient>'+
+        '<radialGradient id="aura"><stop stop-color="#88ccfa" stop-opacity=".85"/><stop offset="1" stop-color="#358aff" stop-opacity="0"/></radialGradient>'+
+        '<linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".65"/><stop offset=".65" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>'+
+        '<g transform="scale('+w/960+' '+h/height+')">';
+      box(0,0,960,height,'url(#sky)');
+      if(newUI) {
+        circle(714,326,436,'url(#aura)');
+        circle(757,330,162,'#163452');
+        circle(737,317,169,'#0d2338');
+        path('M347 484Q757 325 975 173Q838 300 347 484Z','#b9efff');
+        for(let i=1;i<72;i++)circle((i*437)%957,(i*67)%537,i%3*.65,'#dfeefd');
+        path('M0 512L212 473L500 510L665 452L708 465L830 416L960 431V540H0Z','#08111e');
+      }else if(key!=='psclassic'){
+        art+='<g opacity=".11">';
+        for(let i=0;i<20;i++)path('M-10 '+(height*.58+i*4)+'C270 '+(75+i*11)+' 585 '+(614-i*8)+' 978 '+(126+i*7),'none',white,1.8);
+        art+='</g>';
+      }
+      const classic=key==='psclassic',fg=classic?'#262640':white;
+      text('10:10',30,fg,2,897);
+      if(panel) {
+        box(0,0,960,49,'#072c5d');
+        text('10:10',31,white,2,880);
+        text(key==='xplay'?'XPERIA':key==='vita'?'PS VITA':'PLAYSTATION TV',31,white,2,53,false);
+        round(920,18,24,12,2,'none',white,2);
+        box(923,21,17,6);
+        for(let i=0;i<10;i++){
+          const cx=i<3?249+231*i:i<7?136+(i-3)*230:249+(i-7)*231;
+          const cy=i<3?137:i<7?286:432;
+          const color=['#49ba6b','#278af2','#e13e73','#e3b03c','#613dc0','#e64e28','#2e569d'][i%7];
+          if(key==='xplay')round(cx-47,cy-47,94,94,18,color,white);
+          else {
+            circle(cx,cy+4,62,'#1c5390');
+            circle(cx,cy,62,white);
+            circle(cx,cy,60,color);
+            circle(cx,cy-4,56,'url(#shine)');
+          }
+          icon(i+1,cx,cy,1.5);
+        }
+        for(let i=0;i<3;i++)circle(31,233+i*32,7,i?'#829efa':white);
+      }else if(tiles) {
+        text(classic?'PlayStation Classic':key==='bravia'?'BRAVIA    /    PlayStation 2':key==='portal'?'Remote Play':newUI?'Games     Media':'Home',32,fg,2,57,false);
+        const size=classic?166:newUI?56:101;
+        for(let i=0;i<(classic?5:8);i++){
+          const x=58+(size+12)*i,y=classic?171:newUI?70:141;
+          if(i===1)round(x-6,y-6,size+12,size+12,6,'none',fg,3);
+          round(x,y,size,size,newUI?7:2,['#1278e3','#263754','#df6044','#1aa898','#5934ac','#2786ab','#ea9a3e','#113a86'][i],'#b8ccf8',1);
+          if(i===1) {
+            circle(x+size*.7,y+size*.32,size*.16,'#f1bc72');
+            path('M'+x+' '+(y+size)+'l'+size*.45+' -'+size*.6+'l'+size*.32+' '+size*.36+'l'+size*.23+' -'+size*.28+'V'+(y+size)+'Z','#3f9acc');
+          }else icon(i+3,x+size/2,y+size/2,size/87);
+        }
+        text('H O R I Z O N S',newUI?280:390,fg,newUI?4:3,classic?480:77,classic);
+        if(!classic){
+          round(76,newUI?331:435,170,41,20,white);
+          text('Start',newUI?358:462,dark,2,162);
+        }
+      }else{
+        const y=height*.36;
+        for(let i=0;i<8;i++)icon(legacy&&i===4?3:legacy&&i===3?4:i,53+114*i,y,i===4?1.74:1.04);
+        text(key==='psx'?'VIDEO':'GAME',y+60,white,2,509);
+        icon(7,507,y+128,.92);
+        text(legacy?'HDD':key==='ps3'?'Game Data':key==='pspgo'?'System Storage':'Memory Stick',y+136,white,2,563,false);
+        icon(3,507,y+198,.8,'#bbc7db');
+        icon(6,507,y-94,.75,'#bdc9db');
+      }
+      art+='</g>';
+      break;
+    }
     case 'rca':
       bg='#18191c';
       box(2,2,60,1); box(2,29,60,1);

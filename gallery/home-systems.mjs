@@ -127,6 +127,7 @@ pair(null,null,{"trs3": "TRS-80_M3_Cassette TRS-80_M3_Disk TRS-80_M3_Dual TRS-80
 
 pair('CM8','Tandy CM-8',{"coco3": "TRS-80_CoCo3"});
 
+homeDisplays.Wide={name:'TV LCD 16:9',models:[]};
 for (const [id,[scene,display]] of Object.entries(gameSystems)) {
   if (home[id]) throw Error('Profilo duplicato · '+id);
   home[id]=scene;

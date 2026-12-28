@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 500 320" role="img" aria-labelledby="titolo">
+<title id="titolo">Televisore LCD panoramico 16:9</title>
+<defs>
+  <linearGradient id="frame" x2="0" y2="1"><stop stop-color="#424649"/><stop offset=".04" stop-color="#1b1b20"/><stop offset=".94" stop-color="#121319"/><stop offset="1" stop-color="#383840"/></linearGradient>
+  <linearGradient id="stand"><stop stop-color="#111217"/><stop offset=".38" stop-color="#3b3c44"/><stop offset=".79" stop-color="#161618"/><stop offset="1" stop-color="#24252a"/></linearGradient>
+  <clipPath id="window"><rect x="-235" y="-174" width="470" height="348"/></clipPath>
+</defs>
+<path d="M75 270H94L60 315H32ZM425 270H406L440 315H468Z" fill="url(#stand)"/>
+<rect x="4" y="2" width="492" height="285" rx="3" fill="url(#frame)" stroke="#141417"/>
+<rect x="14" y="10" width="472" height="266.375" fill="#22252a" stroke="#131419"/>
+<g transform="translate(250 143.1875) scale(1 .759698275862069)" clip-path="url(#window)"><g id="raster"/></g>
+<path d="M15 11H354L113 275H15Z" fill="#ffffff" opacity=".025"/>
+<path d="M5 285H495" stroke="#575862" stroke-width=".75"/>
+<rect id="lamp" x="246" y="281" width="8" height="1" rx=".5" fill="#651525"/>
+</svg>

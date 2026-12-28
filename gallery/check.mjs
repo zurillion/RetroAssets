@@ -130,6 +130,26 @@ for (const {source,view,svg} of poweredAssets()) {
   check(read(view.path).toString() === svg,'Vista accesa da aggiornare · '+source);
 }
 check(JSON.stringify(powerViews) === JSON.stringify(powered),'Viste accese da aggiornare');
+// Conserva i link ai primi due disegni anche nelle schede con varianti.
+for (const id of ['Sony_PlayStation','Sony_PlayStation2']) {
+  const family=consoles.find(card=>card.id===id+'_varianti');
+  check(family?.cover?.id===id && family.variants.some(v=>v.id===id),'Indirizzo storico · '+id);
+}
+for (const [id,[scene,tv]] of Object.entries(gameSystems)) {
+  if (!id.startsWith('Sony_')) continue;
+  const game=computers.find(item=>item.id===id);
+  for (const view of game?.views.slice(1) || [])
+    check(view.path==='SVG/More/'+id+'_'+view.key+'.svg','Dettaglio PlayStation · '+view.path);
+  if (['ps3','ps4','ps5','vitatv','psclassic'].includes(scene)) {
+    check(tv==='Wide','Formato panoramico · '+id);
+    const source=expectedViews[id]?.path;
+    check(source && read(source).toString().includes('id="crt-raster"'),'Schermo panoramico · '+id);
+  }
+  if (['xplay','pspgo'].includes(scene)) {
+    const path='SVG/More/'+id+'_chiusa.svg';
+    check(powered[path]?.label && powered[path].label===powered['SVG/'+id+'.svg']?.label,'Schermo a scorrimento · '+id);
+  }
+}
 for (const id of mice) {
   const file = 'gallery/bare/'+id+'.js';
   check(version(file) === bareVersions[id],'Versione senza mouse · '+id);
@@ -206,6 +226,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = ["Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
+      'Sony_PlayStation_Yaroze', 'Sony_PlayStation_DualShock', 'Sony_OneLCD', 'Sony_PlayStation3_Garnet', 'Sony_PlayStation5_Matte', 'Sony_PSP_Street',
       'Bally_Arcade', 'Bally_Arcade_Professional', 'Bally_Arcade_Astrocade', 'Interton_VC4000',
       'MB_Microvision', 'Arcadia', 'Arcadia_Leonardo', 'Arcadia_Emerson',
       'Entex_Adventure_Vision', 'NEC_Handheld', 'NEC_Handheld_Express', 'Watara_Supervision',
