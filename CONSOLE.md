@@ -494,7 +494,7 @@ Il telecomando Wii e il Nunchuk si possono osservare separatamente. La Family Ed
 
 ### Switch e Switch 2
 
-La vista completa mostra il dispositivo portatile. **Mostra monitor** colloca la console nella base TV e sposta il menu sul televisore. La Lite mostra solo lo schermo integrato. Le coppie di Joy-Con 2 vendute separatamente illustrano abbinamenti possibili con la console standard. Il [controller Pro](<https://www.nintendo.com/en-gb/Hardware/Nintendo-Switch-2/Nintendo-Switch-2-accessories/Nintendo-Switch-2-Accessories-2785629.html>) è fra i dettagli dei modelli di lancio.
+La vista completa mostra la console portatile con i comandi ai lati dello schermo. **Mostra monitor** inserisce il tablet nella base e mostra i Joy-Con sull’impugnatura accanto alla base. Con **Accendi** il menu appare solo sul televisore. I dettagli distinguono la base vuota da quella con il tablet inserito. La Lite mostra solo lo schermo integrato. Le coppie di Joy-Con 2 vendute separatamente illustrano abbinamenti possibili con la console standard. Il [controller Pro](<https://www.nintendo.com/en-gb/Hardware/Nintendo-Switch-2/Nintendo-Switch-2-accessories/Nintendo-Switch-2-Accessories-2785629.html>) è fra i dettagli dei modelli di lancio.
 
 | Scheda | Configurazione | Accendi | Riferimenti |
 |---|---|---|---|

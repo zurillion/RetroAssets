@@ -493,7 +493,7 @@ const models = [
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
   Nintendo_Switch: {
-    cover: "Neon", comparison: "dock",
+    cover: "Neon", comparison: null,
     variants: [
       ["Neon", "Blu e rosso neon", "#82ddeb", "HAC-001 con Joy-Con neon e base antracite."],
       ["Grey", "Grigio", "#a2a4a7", "Versione di lancio con entrambi i Joy-Con grigi."],
@@ -501,7 +501,7 @@ const groups = {
     ]
   },
   Nintendo_SwitchLite: {
-    cover: "Turquoise", comparison: "comandi",
+    cover: "Turquoise", comparison: null,
     variants: [
       ["Turquoise", "Turchese", "#90dcdc", "HDH-001 con croce direzionale e comandi integrati, senza uscita TV."],
       ["Grey", "Grigio", "#b1b2b5", "HDH-001 con croce direzionale e comandi integrati, senza uscita TV."],
@@ -512,7 +512,7 @@ const groups = {
     ]
   },
   Nintendo_SwitchOLED: {
-    cover: "White", comparison: "dock",
+    cover: "White", comparison: null,
     variants: [
       ["White", "Bianco", "#f4f4f3", "HEG-001 con cornice più sottile, pannello OLED da 7 pollici e base dagli angoli arrotondati."],
       ["Neon", "Neon", "#81dbed", "HEG-001 con cornice più sottile, pannello OLED da 7 pollici e base dagli angoli arrotondati."],
@@ -521,7 +521,7 @@ const groups = {
     ]
   },
   Nintendo_Switch2: {
-    cover: "Launch", comparison: "dock",
+    cover: "Launch", comparison: null,
     variants: [
       ["Launch", "Blu e rosso", "#98999b", "Joy-Con 2 con innesto magnetico, tasto C e schermo da 7,9 pollici."],
       ["Pastel", "Viola chiaro e verde chiaro", "#98999b", "Joy-Con 2 con innesto magnetico, tasto C e schermo da 7,9 pollici. Coppia di controller venduta separatamente."],
@@ -2281,6 +2281,12 @@ function deviceKey(item,view) {
 }
 
 function viewLabel(item,view) {
+  if (/^Nintendo_Switch(?:OLED|2)?_/.test(item.id)) {
+    if (view.key==='base') return 'Base TV vuota';
+    if (view.key==='dock') return 'Console nella base TV';
+    if (view.key==='gamepad') return (item.id.startsWith('Nintendo_Switch2_') ? 'Joy-Con 2' : 'Joy-Con')+' sull’impugnatura';
+  }
+  if (item.id==='Sega_Pico' && view.key==='lightpen') return 'Penna Pico';
   if (item.brand==='Thomson' && view.key==='lightpen') return 'Penna ottica';
   if (item.id==='BBC_Master_AIV' && view.key==='mouse') return 'Trackerball';
   if (view.key==='targhetta' && /^Power_Macintosh_(G3_Blue_and_White|G4_Graphite|G4_Quicksilver)$/.test(item.id)) return 'Altoparlante';
@@ -2297,7 +2303,7 @@ function peripheralItems(computers, mode) {
       const profile = keyboardProfiles[computer.id];
       const type = keyboard ? profile?.type || 'Tastiera' : controllerLabels[key];
       const mouse = key==='mouse' && mouseSizes[computer.id];
-      const label = mouse ? mouseNames[computer.id] : keyboard ? computer.keyboardLabel : key==='lightpen' ? 'Penna ottica · Crayon optique' : type;
+      const label = mouse ? mouseNames[computer.id] : keyboard ? computer.keyboardLabel : key==='lightpen' && computer.brand==='Thomson' ? 'Penna ottica · Crayon optique' : viewLabel(computer,view);
       const measure = mouse ? (mouse.estimated ? '≈ ' : '') + mouse.w+' × '+mouse.h+' mm' : profile?.ratio;
       const summary = keyboard ? [type,measure,label] : [label,mouse && measure];
       result.push({...computer, number:result.length+1, deviceType:type, focusPart:view,

@@ -146,7 +146,20 @@ for (const [id,[scene,tv]] of Object.entries(gameSystems)) {
     const lite=id.startsWith('Nintendo_SwitchLite_');
     check(Boolean(display)===!lite && Boolean(tv)===!lite,'Modalità TV · '+id);
     check(powered[full]?.label && powered[part+'schermo.svg']?.label===powered[full].label,'LCD portatile · '+id);
-    if (!lite) check(powered[part+'dock.svg'] && !read(display).toString().includes('data-lcd='),'Base TV · '+id);
+    const portable=read(full).toString();
+    check((portable.match(/data-lcd=/g)||[]).length===1 && !portable.includes('id="base-tv"'),'Modalità portatile · '+id);
+    check(!computers.find(item=>item.id===id)?.comparison,'Anteprima singola · '+id);
+    if (lite) {
+      check(!paths.has(part+'dock.svg') && !paths.has(part+'base.svg'),'Lite senza base · '+id);
+    } else {
+      const dock=read(part+'dock.svg').toString(), empty=read(part+'base.svg').toString();
+      const station=read(display).toString();
+      const tablet=dock.indexOf('id="tablet-inserito"');
+      check(tablet>=0 && tablet<dock.indexOf('id="fronte-base"') && !dock.includes('data-lcd='),'Tablet dietro la base · '+id);
+      check(empty.includes('id="base-vuota"') && !empty.includes('tablet-inserito'),'Base vuota · '+id);
+      check(powered[part+'dock.svg'] && !station.includes('data-lcd=') &&
+        station.includes('id="pc-base-tv"') && station.includes('id="grip-'),'Base e impugnatura · '+id);
+    }
   }
   if (['nds','dsi','ctr','wiiu','gwleft'].includes(scene)) {
     const dual=scene==='wiiu'?display:full;

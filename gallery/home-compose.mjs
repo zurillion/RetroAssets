@@ -205,10 +205,19 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
     /CPC|XEGS|128|Apple_IIe|BBC|Atari_1200|QL/.test(id)?944:784);
   const tv=device('gallery/monitors/'+view.display,'crt',view.display==='Wide'?1100:view.display==='Soundcolor'?940:/Ferguson|Trinitron|RadioShack/.test(view.display)?800:/Portable|AppleIIc|TIColor/.test(view.display)?560:700);
   const docked=/^Nintendo_Switch(?:OLED|2)?_/.test(id);
-  const pc=device(docked?'SVG/More/'+id+'_dock':separate?'SVG/More/'+id+'_frontale':'SVG/'+id,'pc',width);
+  const pc=device(docked?'SVG/More/'+id+'_dock':separate?'SVG/More/'+id+'_frontale':'SVG/'+id,'pc',docked ? width*.72 : width);
   const y=tv.h+(separate?-4:24);
   let body=pc.at(y)+tv.at(0), h=y+pc.h;
   let span=width;
+  if (docked) {
+    // Il tablet è nella base, i due Joy-Con sono sull’impugnatura.
+    const grip=device('SVG/More/'+id+'_gamepad','grip',width*.72);
+    const offset=width*.40;
+    h=y+Math.max(pc.h,grip.h);
+    const beside=(part,x)=>`<g transform="translate(${x} 0)">${part.at(h-part.h)}</g>`;
+    body=tv.at(0)+beside(pc,-offset)+beside(grip,offset);
+    span=width*1.52;
+  }
   if(separate) {
     // I due dettagli hanno lo stesso margine e usano le stesse unità di disegno.
     const file='SVG/More/'+id+'_tastiera';
