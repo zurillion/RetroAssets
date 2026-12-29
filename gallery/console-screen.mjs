@@ -766,7 +766,10 @@ export function consoleScreen(key,internal) {
       break;
     case 'g7':
       bg='#101218';
-      text('SELECT GAME',96,white);
+      // Un fotogramma del messaggio multicolore del Videopac.
+      [...'SELECT GAME'].forEach((letter,i)=>{
+        if(letter!==' ') text(letter,96,['#74faff',white,'#ffa6de','#ddff94'][i%4],1,36+i*8,false);
+      });
       break;
     case 'intv':
       bg='#46883a';
