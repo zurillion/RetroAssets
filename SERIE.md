@@ -131,3 +131,25 @@ Senza monitor, i desktop con tastiera separata mostrano il coperchio in pianta (
 Il gruppo comprende 49 disegni. Per IBM sono inclusi sia PC, XT e AT con le due diramazioni PCjr e Portable, sia cinque PS/2 del 1987–88. Per MSX la selezione segue le quattro generazioni dello standard. Per Olivetti integra i due Prodest PC 128 già presenti. Per Sharp, Silicon Graphics e Sun si arriva al massimo al 1995.
 
 Rimangono da esaminare, fra gli altri, i produttori MSX Casio, Sanyo e Toshiba, i tascabili Sharp, SGI Crimson, SPARCstation 2, IPX, Classic e LX. Queste voci sono piste di ricerca e non schede del catalogo.
+
+## Philips NMS 9100
+
+Le [tre tavole XT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_XT) e le [due AT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT) raggruppano le configurazioni olandesi per frontale e tastiera. La data in galleria si riferisce alla prima configurazione con quel disegno. Le sigle commerciali sono ricercabili anche quando cambia solo il disco interno.
+
+| Modello | RAM nel listino 1988 | Floppy | Disco fisso |
+|---|---:|---|---:|
+| XT 9105 | 512 KB | 3½″ | — |
+| XT 9110 | 768 KB | 2 × 3½″ | — |
+| XT 9111 | 768 KB | 3½″ e 5¼″ | — |
+| XT 9115 | 768 KB | 3½″ | 20 MB |
+| XT 9116 | 768 KB | 3½″ e 5¼″ | 20 MB |
+| AT 9120 | 640 KB | 3½″ | — |
+| AT 9125 | 640 KB | 3½″ | 20 MB |
+| AT 9126 | 640 KB | 3½″ e 5¼″ | 20 MB |
+| AT 9130 | 1 MB | 3½″ | 40 MB |
+
+[PTC Print dell’agosto 1987](https://download.file-hunter.com/magazines/NL/PTC%20Print/PTC%20Print%20198708%2013.pdf#page=12) annuncia per settembre i modelli 9105, 9110 e 9115. Indica ancora 640 KB per gli ultimi due. Per la gamma estesa seguiamo il [riepilogo della prova del 9116](https://msxcomputermagazine.nl/archief/bladen/ms%28x%29dos_computer_magazine_22.pdf#page=76). La [brochure XT](https://classic.technology/wp-content/uploads/2021/05/philipsnms9100.pdf) descrive l’8088-2 a 4,77 o 8 MHz, la tastiera da 83 tasti, le unità da 720 KB e MS-DOS 3.21.
+
+La [pubblicità Philips](https://msxcomputermagazine.nl/archief/bladen/ms%28x%29dos_computer_magazine_22.pdf#page=52) indica giugno 1988 per 9120, 9125 e 9126, settembre per 9130. Gli AT montano un 80286 da 10 MHz, tastiera da 101 tasti e unità da 1,44 MB. Il 9126 aggiunge il lettore da 1,2 MB. [MSX Club Magazine](https://www.msxflash.nl/downloads/mcmclub/1989/msxclubmag20.pdf#page=76) conferma MS-DOS 3.3.
+
+La cassa XT usa le quote 365 × 400 × 140 mm di PTC Print. La stessa sagoma per gli AT, le tastiere QWERTY da circa 455 e 480 mm, la posizione del cavo e il meccanismo da 5¼″ sono ricostruzioni. Il CM8833, illustrato con il 9116 nella [rassegna di abbinamenti Philips](https://www.worldradiohistory.com/INTERNATIONAL/Radio-Bulletin-NL/80s/88/Radio-Bulletin-1988-06.pdf#page=3), è una scelta esemplificativa. Accendi mostra il comando VER da dischetto.

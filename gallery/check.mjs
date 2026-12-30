@@ -710,6 +710,11 @@ for(const id of others){
       check(/translate\(0 -10\) " id="(?:pc-)?leva-ps2"/.test(on) && on.includes('#62ff5a'),'Interruttore e spia PS/2 · '+path);
     }
   }
+  if (id.startsWith('Philips_NMS9100_')) {
+    const expected = id.includes('_XT_') ? 83 : 101;
+    const keys = read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g);
+    check(keys?.length === expected, 'Numero tasti Philips · '+id);
+  }
   const ibmKeys={IBM_PS2_30:101,IBM_PS2_50:101,IBM_PS2_60:101,IBM_PS2_70:101,IBM_PS2_80:101,IBM_5150:83,IBM_5160:83,IBM_5155:83,IBM_PCjr_4860:62,IBM_5170:84};
   if (ibmKeys[id]) check((read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g)||[]).length===ibmKeys[id],'Numero tasti IBM · '+id);
   if (/^Sun_(SPARCstation_(10|20)|Ultra_1)$/.test(id))

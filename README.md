@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 754 disegni, varianti comprese. Su 466 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 286 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 759 disegni, varianti comprese. Su 471 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 286 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -463,11 +463,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1987 | [Acorn Archimedes A310](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A310) · 1 MB, dischetto e tastiera BBC. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A300.html). |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
 | Fine estate 1987 | [Commodore 64 Aldi](https://retroport.de/aldi-verkaufsversion/) · distribuzione tedesca |
+| Settembre 1987 | [Philips NMS 9100 XT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_XT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
 | Settembre 1987 | [Atari MEGA ST2 e ST4](https://www.atarimuseum.de/megast.htm) · uscita USA secondo la cronologia narrativa del museo, dopo il lancio europeo. La scheda tecnica riporta ottobre |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | 1987 | [ZX Spectrum +2A](https://www.computinghistory.org.uk/det/32520/Sinclair-ZX-Spectrum-2A/) · Mese incerto. [Simboli sopra i pulsanti](https://oldcomputer.info/8bit/zxplus2/index.htm). Vista superiore britannica condivisa con il [+2B](https://www.computinghistory.org.uk/det/48441/Sinclair-ZX-Spectrum-2B/). La sigla sul coperchio resta +2. |
 | Ottobre 1987 | [NEC PC Engine](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PC_Engine) · [Configurazione e fonti](CONSOLE.md) |
+| Giugno 1988 | [Philips NMS 9100 AT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Giugno 1988 | [IBM PS/2 Model 70 · annuncio del 2 giugno](SERIE.md#ibm--personal-system2) |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |
 | 1988 | [Olivetti M15 Plus](SERIE.md#olivetti--dieci-configurazioni) · LCD retroilluminato, due floppy. Anno del [catalogo Olivetti](https://www.museotecnologicamente.it/wp-content/uploads/M15_Depliant_inglese.pdf#page=4). |

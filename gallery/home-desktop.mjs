@@ -7,6 +7,8 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  nmsXT:['MS-DOS 3.21 · Philips XT',80,25,'#cccccc',black,black,8,8],
+  nmsAT:['MS-DOS 3.30 · Philips AT',80,25,'#cccccc',black,black,8,8],
   mz80b:['Sharp SB-1510 · BASIC SB-5510',40,25,'#79f8bd','#0d1915','#0d1915'],
   mz2500:['Super MZ · IPL',80,25,white,'#050519','#050519',8,16],
   mz80:['Sharp SP-1002',40,25,'#b7f4ff','#090f15','#090f15'],
@@ -222,6 +224,9 @@ export function raster(id,internal) {
       lines(0,0,'The IBM Personal Computer DOS','Version 3.30','','C:>VER','','IBM Personal Computer DOS Version 3.30','','C:>');
       rect(3*cw,126,cw,2,fg);break;
     }
+    case 'nmsXT':case 'nmsAT':
+      lines(0,0,'A>VER','','MS-DOS Version '+(key==='nmsXT'?'3.21':'3.30'),'','A>');
+      rect(2*cw,5*ch-2,cw,2,fg);break;
     case 'iPC':case 'iXT':case 'iPT':case 'iAT': {
       const drv=is('iXT','iAT')?'C':'A',ver={iPC:'1.10',iXT:'2.00',iPT:'2.10',iAT:'3.00'}[key];
       lines(0,0,'The IBM Personal Computer DOS','Version '+ver,'',drv+'>');

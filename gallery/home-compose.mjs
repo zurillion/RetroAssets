@@ -35,6 +35,8 @@ const desks={
   IBM_PS2_60:[329,true,true], IBM_PS2_70:[329,false,true],
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   Philips_NMS8250:[372],
+  Philips_NMS9100_XT_9105:[372], Philips_NMS9100_XT_9110:[372], Philips_NMS9100_XT_9111:[372],
+  Philips_NMS9100_AT_9120:[372], Philips_NMS9100_AT_9126:[372],
   Olivetti_M24:[335], Olivetti_M240:[340],
 };
 // Tratto di cavo visibile tra la scocca e il bordo posteriore della tastiera.

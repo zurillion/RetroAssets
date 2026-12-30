@@ -68,6 +68,11 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [IBM PS/2 Model 80](https://zurillion.github.io/RetroAssets/#IBM_PS2_80/tastiera) | 492 | 165 | 298,2% |
 | [IBM PS/2 Model 50](https://zurillion.github.io/RetroAssets/#IBM_PS2_50/tastiera) | 492 | 360 | 136,7% |
 | [IBM PS/2 Model 30](https://zurillion.github.io/RetroAssets/#IBM_PS2_30/tastiera) | 492 | 406 | 121,2% |
+| [Philips NMS 9105 / 9115](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_XT_9105/tastiera) | 455 | 365 | 124,7% |
+| [Philips NMS 9110](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_XT_9110/tastiera) | 455 | 365 | 124,7% |
+| [Philips NMS 9111 / 9116](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_XT_9111/tastiera) | 455 | 365 | 124,7% |
+| [Philips NMS 9120 / 9125 / 9130](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT_9120/tastiera) | 480 | 365 | 131,5% |
+| [Philips NMS 9126](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT_9126/tastiera) | 480 | 365 | 131,5% |
 | [IBM PC AT 5170](https://zurillion.github.io/RetroAssets/#IBM_5170/tastiera) | 495 | 540 | 91,7% |
 | [IBM Portable PC 5155](https://zurillion.github.io/RetroAssets/#IBM_5155/tastiera) | 508 | 508 | 100,0% |
 | [IBM PCjr 4860](https://zurillion.github.io/RetroAssets/#IBM_PCjr_4860/tastiera) | 352 | 356 | 98,9% |

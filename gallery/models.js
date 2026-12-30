@@ -169,6 +169,8 @@ const models = [
   ["Panasonic_FSA1GT", "Panasonic", "Panasonic FS-A1GT", "#959aa0", "", "", "MSX turbo R R800", "Giappone"],
   ["Panasonic_FSA1WX", "Panasonic", "Panasonic FS-A1WX", "#ac8d42", "", "", "MSX2+", "Giappone"],
   ["Sony_HBF1XD", "Sony", "Sony Hit Bit HB-F1XD", "#da2532", "", "", "MSX2 FDD", "Giappone"],
+  ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
+  ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_NMS8250", "Philips", "Philips NMS 8250", "#373941", "", "", "MSX2", "Internazionale"],
   ["Yamaha_CX5M", "Yamaha", "Yamaha CX5M", "#557e7d", "", "", "MSX1 Music Computer SFG-01", "Internazionale"],
   ["Sony_HB75P", "Sony", "Sony Hit Bit HB-75P", "#373941", "", "", "MSX1 HB75P", "Internazionale"],
@@ -1250,6 +1252,21 @@ const groups = {
       ['4', 'STacy 4', '#bdd9bf', '4 MB', 'Tastiera USA']
     ]
   },
+  Philips_NMS9100_XT: {
+    cover: '9105', comparison: 'frontale',
+    variants: [
+      ['9105', 'NMS 9105 / 9115', '#b2cbd8', '3½″ · HD da 20 MB sul 9115', 'XT · 83 tasti'],
+      ['9110', 'NMS 9110', '#b2cfcf', 'Due unità da 3½″', 'XT · 83 tasti'],
+      ['9111', 'NMS 9111 / 9116', '#c4c6dc', '3½″ e 5¼″ · HD da 20 MB sul 9116', 'XT · 83 tasti']
+    ]
+  },
+  Philips_NMS9100_AT: {
+    cover: '9120', comparison: 'frontale',
+    variants: [
+      ['9120', 'NMS 9120 / 9125 / 9130', '#bfcbb9', '3½″ · HD da 20 MB sul 9125 e 40 MB sul 9130 (settembre 1988)', 'AT · 101 tasti'],
+      ['9126', 'NMS 9126', '#d2c3ad', '3½″ e 5¼″ · HD da 20 MB', 'AT · 101 tasti']
+    ]
+  },
   Atari_Mega_ST: {
     cover: 'ST2',
     comparison: 'frontale',
@@ -1608,6 +1625,9 @@ const releases = {
   'Panasonic_FSA1WX': '1988-10',
   'Sony_HBF1XD': '1987',
   'Philips_NMS8250': '1986',
+  Philips_NMS9100_XT: '1987-09',
+  Philips_NMS9100_XT_9111: '1988-06',
+  Philips_NMS9100_AT: '1988-06',
   'Yamaha_CX5M': '1984',
   'Sony_HB75P': '1984',
   'Olivetti_Prodest_PC1': '1988',
@@ -2022,6 +2042,7 @@ const releases = {
 };
 
 const releasePeriods = {
+  Philips_NMS9100_XT_9111: 'entro giugno 1988',
   "TRS-80_CoCo2_US_Full": 'serie successiva al debutto del 1983',
   "TRS-80_CoCo2_US_Tandy": 'serie successiva al debutto del 1983',
   Commodore_128_DCR: 'seconda metà 1986',
