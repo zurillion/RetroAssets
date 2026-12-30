@@ -296,6 +296,7 @@ for (const card of list) {
       'Atari_Lynx_I', 'Atari_Lynx_II',
       'Enterprise_64', 'Enterprise_128', 'Olivetti_M10', 'Olivetti_M24',
       'Olivetti_M240', 'Olivetti_Quaderno', 'Olivetti_M21', 'Olivetti_M15', 'Olivetti_M15Plus', 'Olivetti_Prodest_PC1', 'Sony_HB75P',
+      'Philips_P2000T',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -710,8 +711,14 @@ for(const id of others){
       check(/translate\(0 -10\) " id="(?:pc-)?leva-ps2"/.test(on) && on.includes('#62ff5a'),'Interruttore e spia PS/2 · '+path);
     }
   }
-  if (id.startsWith('Philips_NMS9100_')) {
-    const expected = id.includes('_XT_') ? 83 : 101;
+  const philipsKeys = {
+    'Philips_P2000T': 74,
+    'Philips_P2000M': 74,
+    'Philips_P2000C': 93,
+    'Philips_YES': 93,
+  };
+  if (id.startsWith('Philips_NMS9100_') || philipsKeys[id]) {
+    const expected = philipsKeys[id] || (id.includes('_XT_') ? 83 : 101);
     const keys = read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g);
     check(keys?.length === expected, 'Numero tasti Philips · '+id);
   }
@@ -770,7 +777,7 @@ for(const id of others){
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
-  const integrated=gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const integrated=gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155','Philips_P2000C'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);

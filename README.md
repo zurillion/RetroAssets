@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 759 disegni, varianti comprese. Su 471 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 286 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 763 disegni, varianti comprese. Su 474 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 287 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -290,8 +290,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1979 | [Apple II Plus](APPLE-CLASSICI.md) · Applesoft in ROM. |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
 | 1980 | [Atari 2600 · Woody](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Woody) · [Configurazione e fonti](CONSOLE.md) |
+| Marzo 1980 | [Philips P2000M](https://zurillion.github.io/RetroAssets/#Philips_P2000M) · [Fonti](PHILIPS.md) |
 | Aprile 1980 | [Nintendo Game & Watch Ball](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBall) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Dicembre 1980 | [Nintendo Computer TV-Game](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_ComputerTV) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| 1981 | [Philips P2000T](https://zurillion.github.io/RetroAssets/#Philips_P2000T) · [Fonti](PHILIPS.md) |
 | 1981 | [Sharp MZ-80B · aprile in Giappone](SERIE.md#sharp--mz-x1-e-x68000) |
 | 1981 | [IBM 5150 · agosto](SERIE.md) |
 | 1980–1981 | [CBM 4008, 4016, 4032, 4032B e PET 4016](PET.md) · versioni da 9″ e 12″. |
@@ -360,6 +362,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1983 | [Timex Sinclair 2068](https://www.timexsinclair.com/computers/timex-sinclair-2068/) · [Versione americana](https://loadzx.com/timexcomputerworld/ts2068/). |
 | Novembre 1983 | [Atari 600XL](https://www.atarimuseum.de/600xl.htm) · presentato al Summer CES di giugno. Per il mercato statunitense si segue il mese indicato dal museo, mentre [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta ottobre o novembre |
 | Novembre 1983 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P) · Trasportabile con CRT da 9″ e tastiera staccabile. [Fonti](RADIOSHACK.md). |
+| Dicembre 1983 | [Philips P2000C](https://zurillion.github.io/RetroAssets/#Philips_P2000C) · [Fonti](PHILIPS.md) |
 | Dicembre 1983 | [Apple III Plus](APPLE-CLASSICI.md) · Tastiera rivista. |
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
 | 1984 | [Sharp MZ-821 · ottobre](SERIE.md) |
@@ -390,6 +393,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | Novembre 1984 | [Osborne 4 Vixen](OSBORNE.md) · Data del Centre for Computing History. |
+| Aprile 1985 | [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES) · [Fonti](PHILIPS.md) |
 | 1985 | [Sharp MZ-2500 · MZ-2521, ottobre](SERIE.md#sharp--mz-x1-e-x68000) |
 | 1985 | [Enterprise 64 e 128](SERIE.md) |
 | 1985 | [TRS-80 Model 4D](https://zurillion.github.io/RetroAssets/#TRS-80_4D) · Ultima serie, fine 1985 senza mese certo. [Fonti](RADIOSHACK.md). |

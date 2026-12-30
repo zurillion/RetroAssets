@@ -7,6 +7,10 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
+  p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
+  p2c:['P2000C · CP/M',80,24,'#72ffce','#03241f','#03241f',8,12],
+  pYes:['DOS Plus · Philips :YES',80,25,'#ededed','#121720','#121720',8,10],
   nmsXT:['MS-DOS 3.21 · Philips XT',80,25,'#cccccc',black,black,8,8],
   nmsAT:['MS-DOS 3.30 · Philips AT',80,25,'#cccccc',black,black,8,8],
   mz80b:['Sharp SB-1510 · BASIC SB-5510',40,25,'#79f8bd','#0d1915','#0d1915'],
@@ -224,6 +228,15 @@ export function raster(id,internal) {
       lines(0,0,'The IBM Personal Computer DOS','Version 3.30','','C:>VER','','IBM Personal Computer DOS Version 3.30','','C:>');
       rect(3*cw,126,cw,2,fg);break;
     }
+    case 'p2t':
+      line(2,0,'PHILIPS CASSETTE BASIC','#00ffff');
+      line(2,2,'Versie 1.1 NL','#ffff00');
+      line(2,5,'14966','#00ffff');line(8,5,'bytes vrij','#ffff00');
+      line(1,8,'Ok','#00ffff');rect(cw,9*ch,cw,ch,fg);break;
+    case 'p2m':case 'p2c':
+      lines(0,0,'CP/M 2.2','','A>');rect(2*cw,3*ch-2,cw,2,fg);break;
+    case 'pYes':
+      lines(0,0,'DOS Plus','','A>');rect(2*cw,3*ch-2,cw,2,fg);break;
     case 'nmsXT':case 'nmsAT':
       lines(0,0,'A>VER','','MS-DOS Version '+(key==='nmsXT'?'3.21':'3.30'),'','A>');
       rect(2*cw,5*ch-2,cw,2,fg);break;

@@ -34,6 +34,7 @@ const desks={
   IBM_PS2_30:[329,false,true], IBM_PS2_50:[329,false,true], IBM_PS2_80:[425,true,true],
   IBM_PS2_60:[329,true,true], IBM_PS2_70:[329,false,true],
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
+  Philips_YES:[354],
   Philips_NMS8250:[372],
   Philips_NMS9100_XT_9105:[372], Philips_NMS9100_XT_9110:[372], Philips_NMS9100_XT_9111:[372],
   Philips_NMS9100_AT_9120:[372], Philips_NMS9100_AT_9126:[372],
@@ -193,6 +194,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+    Philips_P2000T:860, Philips_P2000M:860,
     Enterprise_64:786, Enterprise_128:786,
     Olivetti_Prodest_PC1:780,
     Sony_HB75P:810, Yamaha_CX5M:830, Sony_HBF1XD:800, Panasonic_FSA1WX:760, Panasonic_FSA1GT:780,

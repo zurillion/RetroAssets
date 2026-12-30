@@ -78,6 +78,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [IBM PCjr 4860](https://zurillion.github.io/RetroAssets/#IBM_PCjr_4860/tastiera) | 352 | 356 | 98,9% |
 | [IBM PC XT 5160](https://zurillion.github.io/RetroAssets/#IBM_5160/tastiera) | 495 | 505 | 98,0% |
 | [IBM PC 5150](https://zurillion.github.io/RetroAssets/#IBM_5150/tastiera) | 495 | 505 | 98,0% |
+| [Philips P2000C](https://zurillion.github.io/RetroAssets/#Philips_P2000C/tastiera) | 530 | 540 | 98,1% |
+| [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES/tastiera) | 402 | 436 | 92,2% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -417,6 +419,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Dragon 32](https://zurillion.github.io/RetroAssets/#Dragon_32/tastiera) | 1354 | 1610 | 84,1% |
 | [Oric-1](https://zurillion.github.io/RetroAssets/#Oric-1/tastiera) | 664 | 696 | 95,4% |
 | [Oric Atmos](https://zurillion.github.io/RetroAssets/#Oric_Atmos/tastiera) | 1396 | 1428 | 97,8% |
+| [Philips P2000T](https://zurillion.github.io/RetroAssets/#Philips_P2000T/tastiera) | 390 | 430 | 90,7% |
+| [Philips P2000M](https://zurillion.github.io/RetroAssets/#Philips_P2000M/tastiera) | 390 | 430 | 90,7% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |
