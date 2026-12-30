@@ -80,6 +80,10 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [IBM PC 5150](https://zurillion.github.io/RetroAssets/#IBM_5150/tastiera) | 495 | 505 | 98,0% |
 | [Philips P2000C](https://zurillion.github.io/RetroAssets/#Philips_P2000C/tastiera) | 530 | 540 | 98,1% |
 | [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES/tastiera) | 402 | 436 | 92,2% |
+| [Philips NMS 8255](https://zurillion.github.io/RetroAssets/#Philips_NMS8250_8255/tastiera) | 443 | 410 | 108,0% |
+| [Philips NMS 8280](https://zurillion.github.io/RetroAssets/#Philips_NMS8280_Philips/tastiera) | 443 | 410 | 108,0% |
+| [Phonola NMS 8280](https://zurillion.github.io/RetroAssets/#Philips_NMS8280_Phonola/tastiera) | 443 | 410 | 108,0% |
+| [Philips NMS 8280 · Prima serie](https://zurillion.github.io/RetroAssets/#Philips_NMS8280_Singolo/tastiera) | 443 | 410 | 108,0% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -424,6 +428,17 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Philips VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000_Philips/tastiera) | 248 | 280 | 88,6% |
 | [Radiola VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000_Radiola/tastiera) | 248 | 280 | 88,6% |
 | [Schneider VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000_Schneider/tastiera) | 248 | 280 | 88,6% |
+| [Philips VG-8000](https://zurillion.github.io/RetroAssets/#Philips_VG-8000_Philips/tastiera) | 400 | 400 | 100,0% |
+| [Phonola VG-8000](https://zurillion.github.io/RetroAssets/#Philips_VG-8000_Phonola/tastiera) | 400 | 400 | 100,0% |
+| [Philips VG-8010](https://zurillion.github.io/RetroAssets/#Philips_VG-8010_Philips/tastiera) | 400 | 400 | 100,0% |
+| [Phonola VG-8010](https://zurillion.github.io/RetroAssets/#Philips_VG-8010_Phonola/tastiera) | 400 | 400 | 100,0% |
+| [Philips VG-8010/19](https://zurillion.github.io/RetroAssets/#Philips_VG-8010_FR/tastiera) | 400 | 400 | 100,0% |
+| [Phonola VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020_Phonola/tastiera) | 363 | 400 | 90,8% |
+| [Philips NMS 8220](https://zurillion.github.io/RetroAssets/#Philips_NMS8220/tastiera) | 363 | 400 | 90,8% |
+| [Philips VG-8235](https://zurillion.github.io/RetroAssets/#Philips_VG-8235_Philips/tastiera) | 361 | 425 | 84,9% |
+| [Phonola VG-8235](https://zurillion.github.io/RetroAssets/#Philips_VG-8235_Phonola/tastiera) | 361 | 425 | 84,9% |
+| [Philips NMS 8245](https://zurillion.github.io/RetroAssets/#Philips_NMS8245_Philips/tastiera) | 360 | 390 | 92,3% |
+| [Phonola NMS 8245](https://zurillion.github.io/RetroAssets/#Philips_NMS8245_Phonola/tastiera) | 360 | 390 | 92,3% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

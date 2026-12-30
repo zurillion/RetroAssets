@@ -97,11 +97,13 @@ pair('Soundcolor','TV a colori Soundcolor',{pc128:'Olivetti_Prodest_PC_128'});
 pair('Prodest12','Olivetti Prodest 12″ monocromatico',{prodest:'Olivetti_Prodest_PC_128S'});
 pair('Cub','Microvitec Cub',{dosplus:'BBC_Master_512',usbasic:'BBC_Export_US',bbc:'BBC_Export_DE BBC_Master_Compact BBC_Master_ET BBC_Master_Turbo BBC_Master_128 BBC_Bplus_128 BBC_Bplus_64 BBC_Model_A BBC_Micro',electron:'Acorn_Elk_Plus3 Acorn_Elk_Plus1 Acorn_Electron'});
 pair(null,null,{p2c:'Philips_P2000C'});
-pair('CM8500','Philips CM 8500',{vg5:'Philips_VG5000_Philips Philips_VG5000_Radiola Philips_VG5000_Schneider',p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020'});
+pair('CM8500','Philips CM 8500',{vg5:'Philips_VG5000_Philips Philips_VG5000_Radiola Philips_VG5000_Schneider',p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020 Philips_VG-8020_Phonola Philips_VG-8010_Philips Philips_VG-8010_Phonola Philips_VG-8010_FR',
+  mx16:'Philips_VG-8000_Philips Philips_VG-8000_Phonola'});
 pair('CM8833','Philips CM8833',{
   nmsXT:'Philips_NMS9100_XT_9105 Philips_NMS9100_XT_9110 Philips_NMS9100_XT_9111',
   nmsAT:'Philips_NMS9100_AT_9120 Philips_NMS9100_AT_9126',
-  mxnl:'Philips_NMS8250',ab:'ZX_Spectrum_Plus2_AB',disk:'ZX_Spectrum_Plus3',atari:'Atari_65XE Atari_130XE Atari_800XE'});
+  mxplain:'Philips_NMS8220',mxjp:'Philips_VG-8235_Philips Philips_VG-8235_Phonola',
+  mxnl:'Philips_NMS8245_Philips Philips_NMS8245_Phonola Philips_NMS8250 Philips_NMS8250_8255 Philips_NMS8280_Philips Philips_NMS8280_Phonola Philips_NMS8280_Singolo',ab:'ZX_Spectrum_Plus2_AB',disk:'ZX_Spectrum_Plus3',atari:'Atari_65XE Atari_130XE Atari_800XE'});
 pair('Vision','Sinclair Vision QL',{ql:'Sinclair_QL'});
 pair('Ferguson','Ferguson TX',{p2t:'Philips_P2000T',mz721:'Sharp_MZ721',mz821:'Sharp_MZ821',ep64:'Enterprise_64',ep128:'Enterprise_128',oric:'Oric-1',atmos:'Oric_Atmos',dragon:'Dragon_32 Dragon_64',ace:'Jupiter_Ace',uk:'ZX_Spectrum_48K ZX_Spectrum_Issue_1 ZX_Spectrum_Plus ZX_Spectrum_Portogallo DK_Tronics Timex_Computer_2048',menu:'ZX_Spectrum_128K ZX_Spectrum_128K_Colori_48K',tape:'ZX_Spectrum_Plus2',timex:'Timex_Computer_2068_Black Timex_Computer_2068_Silver'});
 pair('RadioShack','Radio Shack TRS-80 Video Display',{level1:'TRS-80_Model_I',level2:'TRS-80_Model_I_Keypad TRS-80_Expanded'});

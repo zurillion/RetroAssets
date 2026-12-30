@@ -33,6 +33,8 @@ const profiles={
   iAT:['PC DOS 3.00 · EGA',80,25,'#aaaaaa',black,black,8,14],
   mxsony:['MSX BASIC 1.0',40,24,white,'#2525d4','#2525d4',6],
   mxyam:['MSX BASIC 1.0',40,24,white,'#2525d4','#2525d4',6],
+  mxplain:['MSX BASIC 2.0',40,24,white,'#2525d4','#2525d4',6],
+  mx16:['MSX BASIC 1.0',40,24,white,'#2525d4','#2525d4',6],
   mxnl:['MSX BASIC 2.1',40,24,white,'#2525d4','#2525d4',6],
   mxjp:['MSX BASIC 2.0',40,24,white,'#2525d4','#2525d4',6],
   mxwx:['MSX BASIC 3.0',40,24,white,'#2525d4','#2525d4',6],
@@ -252,8 +254,10 @@ export function raster(id,internal) {
       lines(0,0,'10 PRINT "IBM PCjr"','RUN','IBM PCjr','Ok');
       block(0,4);
       ['LIST','RUN','LOAD','SAVE','CONT'].forEach((s,i)=>{rect(i*64+8,192,55,8,fg);line(i*8,24,String(i+1));line(i*8+1,24,s,bg);});break;
+    case 'mxplain':
     case 'mxsony':case 'mxyam':case 'mxnl':case 'mxjp':case 'mxwx':case 'mxgt': {
       const [version,year,disk]={
+        mxplain:['2.0',1985],
         mxsony:['1.0',1983],mxyam:['1.0',1983],mxnl:['2.1',1986,'1.0'],
         mxjp:['2.0',1985,'1.0'],mxwx:['3.0',1988,'1.0'],mxgt:['4.1',1990,'2.01']
       }[key];
@@ -653,6 +657,9 @@ export function raster(id,internal) {
       art+='<path d="M121 40h9v5h8l4 7-6 4-5 8-7-5-3-6-4 3-6-8h10Z" fill="'+fg+'"/>';
       line(15,6,'ti',bg);center(9,'TEXAS INSTRUMENTS');center(11,'HOME COMPUTER');
       center(17,'READY-PRESS ANY KEY TO BEGIN');center(23,'©1981 TEXAS INSTRUMENTS');break;
+    case 'mx16':
+      lines(0,0,'Ok','10 PRINT "MSX"','RUN','MSX','Ok');block(0,5);
+      ['color','auto','goto','list','run'].forEach((s,i)=>line(i*8,23,s));break;
     case 'msx':
       lines(0,0,'MSX BASIC version 1.0','Copyright 1983 by Microsoft','28815 Bytes free','Ok');block(0,4);
       ['color','auto','goto','list','run'].forEach((s,i)=>line(i*8,23,s));break;

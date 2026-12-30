@@ -176,7 +176,13 @@ const models = [
   ["Philips_P2000C", "Philips", "Philips P2000C", "#b7cfbf", "", "", "P 2000 C portatile trasportabile CP/M Z80A", "QWERTY · NL"],
   ["Philips_YES", "Philips", "Philips :YES", "#dabab0", "", "", "P2056 80186 DOS Plus YES", "QWERTY"],
   ["Philips_VG5000", "Philips", "Philips VG 5000 µ", "#e1b779", "", "", "VG5000 VG-5000 VG5K Schneider Radiola France", "AZERTY · FR"],
-  ["Philips_NMS8250", "Philips", "Philips NMS 8250", "#373941", "", "", "MSX2", "Internazionale"],
+  ["Philips_VG-8000", "Philips", "Philips VG-8000", "#d8b695", "", "", "MSX MSX1 VG8000 Phonola", "QWERTY"],
+  ["Philips_VG-8010", "Philips", "Philips VG-8010", "#a5c9d6", "", "", "MSX MSX1 VG8010 Phonola", "QWERTY"],
+  ["Philips_NMS8220", "Philips", "Philips NMS 8220", "#b6bedd", "", "", "MSX2 NMS8220", "QWERTY"],
+  ["Philips_VG-8235", "Philips", "Philips VG-8235", "#c89d86", "", "", "MSX2 VG8235 Phonola", "QWERTY"],
+  ["Philips_NMS8245", "Philips", "Philips NMS 8245", "#acc7c2", "", "", "MSX2 NMS8245 Phonola", "QWERTY"],
+  ["Philips_NMS8280", "Philips", "Philips NMS 8280", "#d7b79a", "", "", "MSX2 NMS8280 Phonola", "QWERTY"],
+  ["Philips_NMS8250", "Philips", "Philips NMS 8250 / 8255", "#abbbd4", "", "", "MSX2 NMS8250 NMS8255", "Internazionale"],
   ["Yamaha_CX5M", "Yamaha", "Yamaha CX5M", "#557e7d", "", "", "MSX1 Music Computer SFG-01", "Internazionale"],
   ["Sony_HB75P", "Sony", "Sony Hit Bit HB-75P", "#373941", "", "", "MSX1 HB75P", "Internazionale"],
   ["Olivetti_Prodest_PC1", "Olivetti", "Olivetti Prodest PC1", "#dbac49", "", "", "PC 1 PC-1 NEC V40", "Internazionale"],
@@ -454,7 +460,7 @@ const models = [
   ['TRS-80_Model_I_Keypad', 'Radio Shack', 'TRS-80 Model I', '#f4d396', 'Con tastierino numerico', 'TRS-80_Model_I', 'Tandy'],
   ['TRS-80_Color_Computer_1_Logo_SX', 'Radio Shack', 'TRS-80 Color Computer 1', '#efc3b0', 'Logo a sinistra', 'TRS-80_Color_Computer_1', 'Tandy CoCo 1'],
   ['TRS-80_Color_Computer_2_64K', 'Radio Shack', 'TRS-80 Colour Computer 2', '#cfc8e6', '64K', 'TRS-80_Color_Computer_2', 'Tandy CoCo 2 Color PAL'],
-  ['Philips_VG-8020', 'Philips', 'VG-8020', '#acd7d2', '', '', 'MSX MSX1 VG8020 Philips MSX VG 8020'],
+  ['Philips_VG-8020', 'Philips', 'Philips VG-8020', '#acd7d2', '', '', 'MSX MSX1 VG8020 Philips MSX VG 8020'],
   ['Acorn_Electron', 'Acorn', 'Electron', '#b9cde7', '', '', 'Elk BBC BASIC Electron tedesco Germania German GLA01'],
   ['ZX81', 'Sinclair', 'ZX81', '#e8c0af', '', '', 'ZX 81 ZX-81'],
   ['Commodore_MAX_Machine', 'Commodore', 'Commodore MAX Machine', '#e8b6ae', '', '', 'CBM Ultimax VC-10 VICKEY'],
@@ -1265,6 +1271,59 @@ const groups = {
       ['Schneider', 'Schneider VG 5000 µ', '#c4bfdc', 'Bianco', 'AZERTY · FR']
     ]
   },
+  'Philips_VG-8000': {
+    cover: 'Philips', comparison: 'pannello',
+    variants: [
+      ['Philips', 'Philips VG-8000', '#d8b695', '16 KB · MSX', 'QWERTY'],
+      ['Phonola', 'Phonola VG-8000', '#c7c3a9', '16 KB · MSX · Italia', 'QWERTY']
+    ]
+  },
+  'Philips_VG-8010': {
+    cover: 'Philips', comparison: 'pannello',
+    variants: [
+      ['Philips', 'Philips VG-8010', '#a5c9d6', '32 KB · MSX', 'QWERTY'],
+      ['Phonola', 'Phonola VG-8010', '#c7c3a9', '32 KB · MSX · Italia', 'QWERTY'],
+      ['FR', 'Philips VG-8010/19', '#d5a39a', '32 KB · Francia', 'AZERTY · FR']
+    ]
+  },
+  'Philips_VG-8020': {
+    pageId: 'Philips_VG-8020_varianti',
+    cover: '', comparison: 'pannello',
+    variants: [
+      ['', 'Philips VG-8020', '#acd7d2', '64 KB · MSX', 'QWERTY'],
+      ['Phonola', 'Phonola VG-8020', '#c7c3a9', '64 KB · MSX · Italia', 'QWERTY']
+    ]
+  },
+  'Philips_VG-8235': {
+    cover: 'Philips', comparison: 'pannello',
+    variants: [
+      ['Philips', 'Philips VG-8235', '#c89d86', 'Tastiera regolabile · 360 KB', 'QWERTY'],
+      ['Phonola', 'Phonola VG-8235', '#c7c3a9', 'Tastiera regolabile · 360 KB · Italia', 'QWERTY']
+    ]
+  },
+  'Philips_NMS8245': {
+    cover: 'Philips', comparison: 'pannello',
+    variants: [
+      ['Philips', 'Philips NMS 8245', '#acc7c2', 'Tastiera fissa · 720 KB', 'QWERTY'],
+      ['Phonola', 'Phonola NMS 8245', '#c7c3a9', 'Tastiera fissa · 720 KB · Italia', 'QWERTY']
+    ]
+  },
+  'Philips_NMS8250': {
+    pageId: 'Philips_NMS8250_varianti',
+    cover: '', comparison: 'frontale',
+    variants: [
+      ['', 'Philips NMS 8250', '#abbbd4', 'Un lettore · 720 KB', 'QWERTY'],
+      ['8255', 'Philips NMS 8255', '#d3b694', 'Due lettori · 720 KB', 'QWERTY']
+    ]
+  },
+  'Philips_NMS8280': {
+    cover: 'Philips', comparison: 'frontale',
+    variants: [
+      ['Philips', 'Philips NMS 8280', '#d7b79a', 'Due lettori · Video', 'QWERTY'],
+      ['Phonola', 'Phonola NMS 8280', '#c7c3a9', 'Due lettori · Video · Italia', 'QWERTY'],
+      ['Singolo', 'Philips NMS 8280 · Prima serie', '#acbddd', 'Un lettore · Video', 'QWERTY']
+    ]
+  },
   Philips_NMS9100_XT: {
     cover: '9105', comparison: 'frontale',
     variants: [
@@ -1645,6 +1704,26 @@ const releases = {
   'Philips_VG5000_Philips': '1984-10',
   'Philips_VG5000_Radiola': '1984-10',
   'Philips_VG5000_Schneider': '1984-10',
+  'Philips_VG-8000': '1984',
+  'Philips_VG-8000_Philips': '1984',
+  'Philips_VG-8000_Phonola': '1984',
+  'Philips_VG-8010': '1985',
+  'Philips_VG-8010_Philips': '1985',
+  'Philips_VG-8010_Phonola': '1985',
+  'Philips_VG-8010_FR': '1985',
+  'Philips_VG-8020_Phonola': '1985',
+  'Philips_NMS8220': '1987',
+  'Philips_VG-8235': '1986',
+  'Philips_VG-8235_Philips': '1986',
+  'Philips_VG-8235_Phonola': '1986',
+  'Philips_NMS8245': '1987-09',
+  'Philips_NMS8245_Philips': '1987-09',
+  'Philips_NMS8245_Phonola': '1987',
+  'Philips_NMS8250_8255': '1987',
+  'Philips_NMS8280': '1987-04',
+  'Philips_NMS8280_Philips': '1987-04',
+  'Philips_NMS8280_Phonola': '1987',
+  'Philips_NMS8280_Singolo': '1987-04',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',

@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 766 disegni, varianti comprese. Su 477 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 287 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 781 disegni, varianti comprese. Su 492 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 287 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -391,10 +391,12 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1984 | [Nintendo Game & Watch Boxing](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBoxing) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Settembre 1984 | [Acorn Electron + Plus 1](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus1) · Espansione posteriore con due vani cartuccia. [Fonte](https://www.acornelectron.co.uk/info/electron/acorn_computers/Acorn-Electron-Plus-1.html). |
 | Ottobre 1984 | [Philips, Radiola e Schneider VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000) · [Foto e datazione](PHILIPS.md) |
+| 1984 | [Philips e Phonola VG-8000](https://zurillion.github.io/RetroAssets/#Philips_VG-8000) · [MSX e MSX2](PHILIPS.md#msx-e-msx2) |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | Novembre 1984 | [Osborne 4 Vixen](OSBORNE.md) · Data del Centre for Computing History. |
 | Aprile 1985 | [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES) · [Fonti](PHILIPS.md) |
+| 1985 | [VG-8010 e Phonola VG-8020](PHILIPS.md#msx-e-msx2) |
 | 1985 | [Sharp MZ-2500 · MZ-2521, ottobre](SERIE.md#sharp--mz-x1-e-x68000) |
 | 1985 | [Enterprise 64 e 128](SERIE.md) |
 | 1985 | [TRS-80 Model 4D](https://zurillion.github.io/RetroAssets/#TRS-80_4D) · Ultima serie, fine 1985 senza mese certo. [Fonti](RADIOSHACK.md). |
@@ -420,6 +422,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Atari 2600 · Jr.](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Jr) · [Configurazione e fonti](CONSOLE.md) |
 | 1986 | [Atari 7800 ProSystem](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_7800) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
+| 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
 | Febbraio 1986 | [Nintendo Famicom Disk System](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_DiskSystem) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Aprile 1986 | [Oric Telestrat](OTTO-BIT.md) · Disponibilità prevista in Francia a fine mese. |
@@ -446,6 +449,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1986 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact) · Unità disco da 3½″ separata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/MasterCompact.html). |
 | Novembre 1986 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV) · Postazione Domesday, Philips VP415 e trackerball. [Fonte](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html). |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
+| 1987 | [Philips NMS 8220, NMS 8255 e versioni Phonola degli NMS 8245 e 8280](PHILIPS.md#msx-e-msx2) |
 | 1987 | [Sun-3/60 · luglio](SERIE.md) |
 | 1987 | [Sharp X68000 · marzo](SERIE.md) |
 | 1987 | [IBM PS/2 Model 30, 50, 60 e 80 · 2 aprile](SERIE.md) |
@@ -462,12 +466,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1987 | [Apple Macintosh SE](https://zurillion.github.io/RetroAssets/#Macintosh_SE) · [Due lettori da 800 KB o un lettore e disco rigido](https://macdat.net/macintosh/compactmac/se.php). Per SE e SE/30 è stata scelta la tastiera ADB statunitense [Apple M0116](https://commons.wikimedia.org/wiki/File:Apple_(Standard)_Keyboard_M0116.jpg). Tinte, proporzioni, caratteri e percorso del cavo sono stimati dalle foto. |
 | Marzo 1987 | [Apple Macintosh II](https://zurillion.github.io/RetroAssets/#Macintosh_II) · [Presentato il 2 marzo](https://support.apple.com/en-euro/112188). Cabinet largo con due lettori da 800 KB. Per la serie II le viste mostrano scocca e tastiera USA collegate, con il frontale riportato in basso alla stessa scala. Dimensioni del cabinet dalle schede Apple, tinte, scanalature, scritte e percorso del cavo ADB stimati dalle fotografie. Tastiera Apple M0116 fino al IIfx incluso. |
 | Marzo 1987 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000_varianti) · La famiglia comprende [A2500](https://www.esocop.org/model.php?id=156) (1989 secondo ESOCOP, dopo la presentazione del 1988) e [A1500](https://www.esocop.org/model.php?id=305) (1990). Mese incerto per entrambi. Per confrontare i tre frontali si usa la stessa tastiera USA, anche sul modello britannico, come ricostruzione. [Fonte](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-2000/) |
+| Aprile 1987 | [Philips NMS 8280](PHILIPS.md#msx-e-msx2) |
 | Maggio 1987 | [ZX Spectrum +3](https://sinclair.wiki.zxnet.co.uk/wiki/ZX_Spectrum_%2B2A/2B%2C_%2B3/3B) · Lancio del 16 maggio. [Lettore da 3″ e frontale](https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus3.jpeg). La revisione +3B del 1988 mantiene il medesimo involucro. |
 | Giugno 1987 | [Cambridge Computer Z88](https://zurillion.github.io/RetroAssets/#Cambridge_Z88) · Prime spedizioni britanniche a fine giugno, vendita nei negozi a settembre. [Cronologia e riferimenti a Popular Computing Weekly](https://nosher.net/archives/computers/camb_z88_percw_apr87). [Manuale, specifiche](https://cambridgez88.jira.com/wiki/spaces/UG/pages/35913799/Appendix%2BF%2B-%2BSpecification) · 294 × 210 × 23 mm, 64 tasti. [Tastiera UK](https://zurillion.github.io/RetroAssets/#Cambridge_Z88/tastiera) e [promemoria](https://zurillion.github.io/RetroAssets/#Cambridge_Z88/promemoria) ricostruiti dalle foto. |
 | Giugno 1987 | [Acorn Archimedes A305](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A305) · 512 KB, dischetto e tastiera BBC. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A300.html). |
 | Giugno 1987 | [Acorn Archimedes A310](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A310) · 1 MB, dischetto e tastiera BBC. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A300.html). |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
 | Fine estate 1987 | [Commodore 64 Aldi](https://retroport.de/aldi-verkaufsversion/) · distribuzione tedesca |
+| Settembre 1987 | [Philips NMS 8245](PHILIPS.md#msx-e-msx2) |
 | Settembre 1987 | [Philips NMS 9100 XT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_XT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
 | Settembre 1987 | [Atari MEGA ST2 e ST4](https://www.atarimuseum.de/megast.htm) · uscita USA secondo la cronologia narrativa del museo, dopo il lancio europeo. La scheda tecnica riporta ottobre |

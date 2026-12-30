@@ -482,7 +482,14 @@ const inventory = [
   "SVG/Panasonic_FSA1WX.svg",
   "SVG/Philips_CDi_450.svg",
   "SVG/Philips_G7000.svg",
+  "SVG/Philips_NMS8220.svg",
+  "SVG/Philips_NMS8245_Philips.svg",
+  "SVG/Philips_NMS8245_Phonola.svg",
   "SVG/Philips_NMS8250.svg",
+  "SVG/Philips_NMS8250_8255.svg",
+  "SVG/Philips_NMS8280_Philips.svg",
+  "SVG/Philips_NMS8280_Phonola.svg",
+  "SVG/Philips_NMS8280_Singolo.svg",
   "SVG/Philips_NMS9100_AT_9120.svg",
   "SVG/Philips_NMS9100_AT_9126.svg",
   "SVG/Philips_NMS9100_XT_9105.svg",
@@ -491,7 +498,15 @@ const inventory = [
   "SVG/Philips_P2000C.svg",
   "SVG/Philips_P2000M.svg",
   "SVG/Philips_P2000T.svg",
+  "SVG/Philips_VG-8000_Philips.svg",
+  "SVG/Philips_VG-8000_Phonola.svg",
+  "SVG/Philips_VG-8010_FR.svg",
+  "SVG/Philips_VG-8010_Philips.svg",
+  "SVG/Philips_VG-8010_Phonola.svg",
   "SVG/Philips_VG-8020.svg",
+  "SVG/Philips_VG-8020_Phonola.svg",
+  "SVG/Philips_VG-8235_Philips.svg",
+  "SVG/Philips_VG-8235_Phonola.svg",
   "SVG/Philips_VG5000_Philips.svg",
   "SVG/Philips_VG5000_Radiola.svg",
   "SVG/Philips_VG5000_Schneider.svg",
@@ -2999,8 +3014,54 @@ const inventory = [
   "SVG/More/Philips_G7000_joystick.svg",
   "SVG/More/Philips_G7000_pannello.svg",
   "SVG/More/Philips_G7000_tastiera.svg",
+  "SVG/More/Philips_NMS8220_cursori.svg",
+  "SVG/More/Philips_NMS8220_pannello.svg",
+  "SVG/More/Philips_NMS8220_tastiera.svg",
+  "SVG/More/Philips_NMS8245_Philips_cartuccia.svg",
+  "SVG/More/Philips_NMS8245_Philips_cursori.svg",
+  "SVG/More/Philips_NMS8245_Philips_pannello.svg",
+  "SVG/More/Philips_NMS8245_Philips_spie.svg",
+  "SVG/More/Philips_NMS8245_Philips_tastiera.svg",
+  "SVG/More/Philips_NMS8245_Phonola_cartuccia.svg",
+  "SVG/More/Philips_NMS8245_Phonola_cursori.svg",
+  "SVG/More/Philips_NMS8245_Phonola_pannello.svg",
+  "SVG/More/Philips_NMS8245_Phonola_spie.svg",
+  "SVG/More/Philips_NMS8245_Phonola_tastiera.svg",
+  "SVG/More/Philips_NMS8250_8255_comandi.svg",
+  "SVG/More/Philips_NMS8250_8255_frontale.svg",
+  "SVG/More/Philips_NMS8250_8255_lettore.svg",
+  "SVG/More/Philips_NMS8250_8255_targhetta.svg",
+  "SVG/More/Philips_NMS8250_8255_tastiera.svg",
+  "SVG/More/Philips_NMS8250_8255_tastierino.svg",
+  "SVG/More/Philips_NMS8250_8255_unita.svg",
+  "SVG/More/Philips_NMS8250_comandi.svg",
   "SVG/More/Philips_NMS8250_frontale.svg",
+  "SVG/More/Philips_NMS8250_lettore.svg",
+  "SVG/More/Philips_NMS8250_targhetta.svg",
   "SVG/More/Philips_NMS8250_tastiera.svg",
+  "SVG/More/Philips_NMS8250_tastierino.svg",
+  "SVG/More/Philips_NMS8250_unita.svg",
+  "SVG/More/Philips_NMS8280_Philips_comandi.svg",
+  "SVG/More/Philips_NMS8280_Philips_frontale.svg",
+  "SVG/More/Philips_NMS8280_Philips_lettore.svg",
+  "SVG/More/Philips_NMS8280_Philips_targhetta.svg",
+  "SVG/More/Philips_NMS8280_Philips_tastiera.svg",
+  "SVG/More/Philips_NMS8280_Philips_tastierino.svg",
+  "SVG/More/Philips_NMS8280_Philips_unita.svg",
+  "SVG/More/Philips_NMS8280_Phonola_comandi.svg",
+  "SVG/More/Philips_NMS8280_Phonola_frontale.svg",
+  "SVG/More/Philips_NMS8280_Phonola_lettore.svg",
+  "SVG/More/Philips_NMS8280_Phonola_targhetta.svg",
+  "SVG/More/Philips_NMS8280_Phonola_tastiera.svg",
+  "SVG/More/Philips_NMS8280_Phonola_tastierino.svg",
+  "SVG/More/Philips_NMS8280_Phonola_unita.svg",
+  "SVG/More/Philips_NMS8280_Singolo_comandi.svg",
+  "SVG/More/Philips_NMS8280_Singolo_frontale.svg",
+  "SVG/More/Philips_NMS8280_Singolo_lettore.svg",
+  "SVG/More/Philips_NMS8280_Singolo_targhetta.svg",
+  "SVG/More/Philips_NMS8280_Singolo_tastiera.svg",
+  "SVG/More/Philips_NMS8280_Singolo_tastierino.svg",
+  "SVG/More/Philips_NMS8280_Singolo_unita.svg",
   "SVG/More/Philips_NMS9100_AT_9120_frontale.svg",
   "SVG/More/Philips_NMS9100_AT_9120_targhetta.svg",
   "SVG/More/Philips_NMS9100_AT_9120_tastiera.svg",
@@ -3034,9 +3095,37 @@ const inventory = [
   "SVG/More/Philips_P2000T_modello.svg",
   "SVG/More/Philips_P2000T_registratore.svg",
   "SVG/More/Philips_P2000T_tastiera.svg",
+  "SVG/More/Philips_VG-8000_Philips_pannello.svg",
+  "SVG/More/Philips_VG-8000_Philips_spie.svg",
+  "SVG/More/Philips_VG-8000_Philips_tastiera.svg",
+  "SVG/More/Philips_VG-8000_Phonola_pannello.svg",
+  "SVG/More/Philips_VG-8000_Phonola_spie.svg",
+  "SVG/More/Philips_VG-8000_Phonola_tastiera.svg",
+  "SVG/More/Philips_VG-8010_FR_pannello.svg",
+  "SVG/More/Philips_VG-8010_FR_spie.svg",
+  "SVG/More/Philips_VG-8010_FR_tastiera.svg",
+  "SVG/More/Philips_VG-8010_Philips_pannello.svg",
+  "SVG/More/Philips_VG-8010_Philips_spie.svg",
+  "SVG/More/Philips_VG-8010_Philips_tastiera.svg",
+  "SVG/More/Philips_VG-8010_Phonola_pannello.svg",
+  "SVG/More/Philips_VG-8010_Phonola_spie.svg",
+  "SVG/More/Philips_VG-8010_Phonola_tastiera.svg",
+  "SVG/More/Philips_VG-8020_Phonola_cursori.svg",
+  "SVG/More/Philips_VG-8020_Phonola_pannello.svg",
+  "SVG/More/Philips_VG-8020_Phonola_tastiera.svg",
   "SVG/More/Philips_VG-8020_cursori.svg",
   "SVG/More/Philips_VG-8020_pannello.svg",
   "SVG/More/Philips_VG-8020_tastiera.svg",
+  "SVG/More/Philips_VG-8235_Philips_cartuccia.svg",
+  "SVG/More/Philips_VG-8235_Philips_cursori.svg",
+  "SVG/More/Philips_VG-8235_Philips_pannello.svg",
+  "SVG/More/Philips_VG-8235_Philips_spie.svg",
+  "SVG/More/Philips_VG-8235_Philips_tastiera.svg",
+  "SVG/More/Philips_VG-8235_Phonola_cartuccia.svg",
+  "SVG/More/Philips_VG-8235_Phonola_cursori.svg",
+  "SVG/More/Philips_VG-8235_Phonola_pannello.svg",
+  "SVG/More/Philips_VG-8235_Phonola_spie.svg",
+  "SVG/More/Philips_VG-8235_Phonola_tastiera.svg",
   "SVG/More/Philips_VG5000_Philips_targhetta.svg",
   "SVG/More/Philips_VG5000_Philips_tastiera.svg",
   "SVG/More/Philips_VG5000_Radiola_targhetta.svg",
@@ -5026,7 +5115,14 @@ const previewIds = [
   "Panasonic_FSA1WX",
   "Philips_CDi_450",
   "Philips_G7000",
+  "Philips_NMS8220",
+  "Philips_NMS8245_Philips",
+  "Philips_NMS8245_Phonola",
   "Philips_NMS8250",
+  "Philips_NMS8250_8255",
+  "Philips_NMS8280_Philips",
+  "Philips_NMS8280_Phonola",
+  "Philips_NMS8280_Singolo",
   "Philips_NMS9100_AT_9120",
   "Philips_NMS9100_AT_9126",
   "Philips_NMS9100_XT_9105",
@@ -5035,7 +5131,15 @@ const previewIds = [
   "Philips_P2000C",
   "Philips_P2000M",
   "Philips_P2000T",
+  "Philips_VG-8000_Philips",
+  "Philips_VG-8000_Phonola",
+  "Philips_VG-8010_FR",
+  "Philips_VG-8010_Philips",
+  "Philips_VG-8010_Phonola",
   "Philips_VG-8020",
+  "Philips_VG-8020_Phonola",
+  "Philips_VG-8235_Philips",
+  "Philips_VG-8235_Phonola",
   "Philips_VG5000_Philips",
   "Philips_VG5000_Radiola",
   "Philips_VG5000_Schneider",
@@ -5517,7 +5621,7 @@ const mouseNames = {
   "NeXTstationColor": "NeXT Mouse · due pulsanti",
   "NeXTstationTurboColor": "NeXT ADB Mouse"
 };
-const keyboardProfiles = {"Sharp_MZ2500":{"type":"Separata","ratio":"117,1%"},"IBM_PS2_70":{"type":"Separata","ratio":"136,7%"},"IBM_PS2_60":{"type":"Separata","ratio":"298,2%"},"Olivetti_M240":{"type":"Separata","ratio":"130,0%"},"Olivetti_M28":{"type":"Separata","ratio":"119,2%"},"Sun_Ultra_1":{"type":"Separata","ratio":"122,3%"},"Sun_SPARCstation_20":{"type":"Separata","ratio":"124,7%"},"Sun_SPARCstation_10":{"type":"Separata","ratio":"124,7%"},"Sun_SPARCstation_IPC":{"type":"Separata","ratio":"196,3%"},"Sun_SPARCstation_1":{"type":"Separata","ratio":"117,4%"},"Sun_3_60":{"type":"Separata","ratio":"74,7%"},"SGI_Indigo2Impact":{"type":"Separata","ratio":"100,0%"},"SGI_Indy":{"type":"Separata","ratio":"115,8%"},"SGI_Indigo2":{"type":"Separata","ratio":"100,0%"},"SGI_Indigo":{"type":"Separata","ratio":"188,0%"},"SGI_Personal_IRIS_4D35":{"type":"Separata","ratio":"200,0%"},"Sharp_CompactXVI":{"type":"Separata","ratio":"487,2%"},"Sharp_X68000":{"type":"Separata","ratio":"298,7%"},"Sharp_X1":{"type":"Separata","ratio":"100,0%"},"IBM_PS2_80":{"type":"Separata","ratio":"298,2%"},"IBM_PS2_50":{"type":"Separata","ratio":"136,7%"},"IBM_PS2_30":{"type":"Separata","ratio":"121,2%"},"Philips_NMS9100_XT_9105":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_XT_9110":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_XT_9111":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_AT_9120":{"type":"Separata","ratio":"131,5%"},"Philips_NMS9100_AT_9126":{"type":"Separata","ratio":"131,5%"},"IBM_5170":{"type":"Separata","ratio":"91,7%"},"IBM_5155":{"type":"Separata","ratio":"100,0%"},"IBM_PCjr_4860":{"type":"Separata","ratio":"98,9%"},"IBM_5160":{"type":"Separata","ratio":"98,0%"},"IBM_5150":{"type":"Separata","ratio":"98,0%"},"Philips_P2000C":{"type":"Separata","ratio":"98,1%"},"Philips_YES":{"type":"Separata","ratio":"92,2%"},"Philips_NMS8250":{"type":"Separata","ratio":"108,0%"},"Olivetti_M15":{"type":"Separata","ratio":"96,6%"},"Olivetti_M15Plus":{"type":"Separata","ratio":"96,6%"},"Olivetti_M21":{"type":"Separata","ratio":"100,0%"},"Olivetti_M24":{"type":"Separata","ratio":"117,6%"},"Apple_IIGS":{"type":"Separata","ratio":"133,8%"},"Apple_1":{"type":"Separata","ratio":"77,4%"},"Osborne_Executive":{"type":"Separata","ratio":"100,0%"},"Osborne_1_A":{"type":"Separata","ratio":"100,0%"},"Osborne_1_Beige":{"type":"Separata","ratio":"100,0%"},"Commodore_CBM_256_80":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_128_80":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8096SK_CBM":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8096SK_Filetti":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_720":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_710":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8296D":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8296":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8032SK":{"type":"Separata","ratio":"100,4%"},"Amstrad_PCW_9512":{"type":"Separata","ratio":"134,1%"},"Amstrad_PCW_8256":{"type":"Separata","ratio":"105,7%"},"TRS-80_4P":{"type":"Separata","ratio":"100,0%"},"NeXTstationTurboColor":{"type":"Separata","ratio":"112,6%"},"NeXTstationTurbo":{"type":"Separata","ratio":"112,6%"},"NeXTstationColor":{"type":"Separata","ratio":"112,6%"},"NeXTstation":{"type":"Separata","ratio":"112,6%"},"NeXTcubeTurbo":{"type":"Separata","ratio":"146,9%"},"NeXTcube":{"type":"Separata","ratio":"146,9%"},"NeXT_Computer":{"type":"Separata","ratio":"146,9%"},"Thomson_TO9plus":{"type":"Separata","ratio":"102,0%"},"Thomson_TO9":{"type":"Separata","ratio":"102,0%"},"Macintosh_Centris_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Centris_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Centris_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_630":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_400":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_450":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_460":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_600":{"type":"Separata","ratio":"122,7%"},"Macintosh_Performa_630":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6200":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6300":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6360":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6400":{"type":"Separata","ratio":"237,5%"},"Power_Macintosh_6100":{"type":"Separata","ratio":"114,7%"},"Power_Macintosh_7100":{"type":"Separata","ratio":"143,9%"},"Power_Macintosh_8100":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_7200":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7500":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7600":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7300":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_8500":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_9500":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_8600":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_9600":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_4400":{"type":"Separata","ratio":"108,0%"},"Power_Macintosh_6500":{"type":"Separata","ratio":"237,5%"},"Power_Macintosh_G3_Desktop":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_G3_Minitower":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_G3_Blue_and_White":{"type":"Separata","ratio":"172,6%"},"Power_Macintosh_G4_Graphite":{"type":"Separata","ratio":"172,6%"},"Power_Macintosh_G4_Cube":{"type":"Separata","ratio":"235,9%"},"Power_Macintosh_G4_Quicksilver":{"type":"Separata","ratio":"203,5%"},"Power_Macintosh_G4_Mirrored_Drive_Doors":{"type":"Separata","ratio":"203,5%"},"Power_Macintosh_G5":{"type":"Separata","ratio":"211,2%"},"iMac_G3_Bondi_Blue":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Blueberry":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Lime":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Tangerine":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Strawberry":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Grape":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Slot_Blueberry":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Lime":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Tangerine":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Strawberry":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Grape":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Graphite":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Indigo":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Ruby":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Sage":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Snow":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Flower_Power":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Blue_Dalmatian":{"type":"Separata","ratio":"121,1%"},"iMac_G4_15":{"type":"Separata","ratio":"120,1%"},"iMac_G4_17":{"type":"Separata","ratio":"108,7%"},"iMac_G4_20":{"type":"Separata","ratio":"88,6%"},"eMac_700":{"type":"Separata","ratio":"113,3%"},"eMac_1420":{"type":"Separata","ratio":"107,1%"},"iMac_G5_17":{"type":"Separata","ratio":"102,1%"},"iMac_G5_20":{"type":"Separata","ratio":"88,2%"},"iMac_G5_iSight_17":{"type":"Separata","ratio":"102,1%"},"iMac_G5_iSight_20":{"type":"Separata","ratio":"88,2%"},"Mac_mini_G4":{"type":"Separata","ratio":"263,6%"},"Lisa_1":{"type":"Separata","ratio":"100,8%"},"Lisa_2":{"type":"Separata","ratio":"100,8%"},"Lisa_2_5":{"type":"Separata","ratio":"100,8%"},"Lisa_2_10":{"type":"Separata","ratio":"100,8%"},"Macintosh_XL":{"type":"Separata","ratio":"100,8%"},"PowerBook_DuoDock_230":{"type":"Separata","ratio":"152,0%"},"PowerBook_DuoDockII_280c":{"type":"Separata","ratio":"152,0%"},"Acorn_Archimedes_A305":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A310":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A440":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A410rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A420rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A440rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A540":{"type":"Separata","ratio":"98,6%"},"Acorn_A5000":{"type":"Separata","ratio":"98,6%"},"Acorn_A4000":{"type":"Separata","ratio":"98,6%"},"Acorn_RiscPC_600":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_Duo600":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_700":{"type":"Separata","ratio":"118,0%"},"Acorn_A7000":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_StrongARM":{"type":"Separata","ratio":"118,0%"},"Acorn_A7000plus":{"type":"Separata","ratio":"118,0%"},"Amiga_1000":{"type":"Separata","ratio":"89,9%"},"Amiga_2000":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_1500":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_2500":{"type":"Separata","ratio":"103,6%"},"Amiga_3000":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_UX":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000":{"type":"Separata","ratio":"123,4%"},"Amiga_4000_030":{"type":"Separata","ratio":"123,4%"},"Atari_ATW800":{"type":"Separata","ratio":"276,5%"},"Atari_Mega_STE":{"type":"Separata","ratio":"101,0%"},"Atari_Mega_ST_1":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_4":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST4":{"type":"Separata","ratio":"138,9%"},"Atari_TT030":{"type":"Separata","ratio":"100,6%"},"Atari_XEGS":{"type":"Separata","ratio":"107,7%"},"Commodore_128_D":{"type":"Separata","ratio":"103,7%"},"Commodore_128_DCR":{"type":"Separata","ratio":"103,7%"},"Commodore_CDTV":{"type":"Separata","ratio":"110,8%"},"Commodore_SX-64":{"type":"Separata","ratio":"96,0%"},"Macintosh_128K":{"type":"Separata","ratio":"136,6%"},"Macintosh_512Ke":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Beige":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Platino":{"type":"Separata","ratio":"160,6%"},"Macintosh_Classic":{"type":"Separata","ratio":"164,3%"},"Macintosh_ClassicII":{"type":"Separata","ratio":"164,3%"},"Macintosh_Color_Classic":{"type":"Separata","ratio":"161,0%"},"Macintosh_Color_ClassicII":{"type":"Separata","ratio":"161,0%"},"Macintosh_II":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIfx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIci":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIcx":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIsi":{"type":"Separata","ratio":"128,6%"},"Macintosh_IIvi":{"type":"Separata","ratio":"122,7%"},"Macintosh_IIvx":{"type":"Separata","ratio":"122,7%"},"Macintosh_LC_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_II":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_III":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_IIIPlus":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_originale":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_520":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_550":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_575":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_580":{"type":"Separata","ratio":"118,1%"},"Macintosh_TV":{"type":"Separata","ratio":"118,1%"},"Macintosh_Performa_5400_180":{"type":"Separata","ratio":"123,9%"},"Macintosh_Quadra_605":{"type":"Separata","ratio":"153,2%"},"Macintosh_Quadra_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Quadra_700":{"type":"Separata","ratio":"340,5%"},"Macintosh_Quadra_800":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_840AV":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_900":{"type":"Separata","ratio":"210,2%"},"Macintosh_Quadra_950":{"type":"Separata","ratio":"210,2%"},"Macintosh_SE30":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_Dual":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_FDHD":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_HD":{"type":"Separata","ratio":"170,0%"},"Power_Macintosh_5200":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5300":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_120":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_180":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_225":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_275":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_G3_AIO":{"type":"Separata","ratio":"116,4%"},"Twentieth_Anniversary_Macintosh":{"type":"Separata","ratio":"69,2%"},"Philips_G7000":{"type":"Integrata","ratio":"69,7%"},"Mattel_Aquarius":{"type":"Integrata","ratio":"59,5%"},"Cambridge_Z88":{"type":"Integrata","ratio":"96,9%"},"Sharp_MZ80B":{"type":"Integrata","ratio":"86,2%"},"Olivetti_Quaderno":{"type":"Integrata","ratio":"93,8%"},"Sharp_MZ821":{"type":"Integrata","ratio":"86,4%"},"Sharp_MZ721":{"type":"Integrata","ratio":"86,4%"},"Sharp_MZ80K":{"type":"Integrata","ratio":"74,9%"},"Panasonic_FSA1GT":{"type":"Integrata","ratio":"91,8%"},"Panasonic_FSA1WX":{"type":"Integrata","ratio":"91,6%"},"Sony_HBF1XD":{"type":"Integrata","ratio":"92,0%"},"Yamaha_CX5M":{"type":"Integrata","ratio":"92,3%"},"Sony_HB75P":{"type":"Integrata","ratio":"92,1%"},"Olivetti_Prodest_PC1":{"type":"Integrata","ratio":"92,6%"},"Olivetti_M10":{"type":"Integrata","ratio":"90,0%"},"Olivetti_M20":{"type":"Integrata","ratio":"88,4%"},"Enterprise_128":{"type":"Integrata","ratio":"86,0%"},"Enterprise_64":{"type":"Integrata","ratio":"86,0%"},"Apple_IIIPlus":{"type":"Integrata","ratio":"79,2%"},"Apple_III":{"type":"Integrata","ratio":"79,2%"},"Apple_IIPlus":{"type":"Integrata","ratio":"66,8%"},"Apple_II":{"type":"Integrata","ratio":"66,8%"},"Osborne_Vixen":{"type":"Integrata","ratio":"100,0%"},"Oric_Telestrat":{"type":"Integrata","ratio":"75,9%"},"Dragon_64":{"type":"Integrata","ratio":"84,1%"},"Jupiter_Ace":{"type":"Integrata","ratio":"90,2%"},"Commodore_MMF_9000":{"type":"Integrata","ratio":"89,2%"},"Commodore_SuperPET":{"type":"Integrata","ratio":"89,2%"},"Commodore_PET_4016":{"type":"Integrata","ratio":"84,8%"},"Commodore_CBM_4032B":{"type":"Integrata","ratio":"87,7%"},"Commodore_CBM_4032":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_4016":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_4008":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3032":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3016":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3008":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001B":{"type":"Integrata","ratio":"87,7%"},"Commodore_PET_2001N_32N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001N_16N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001N_8N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001_JP":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Black":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Blue":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Sanyo":{"type":"Integrata","ratio":"54,4%"},"Commodore_B128":{"type":"Integrata","ratio":"86,9%"},"Commodore_CBM_610":{"type":"Integrata","ratio":"86,9%"},"Commodore_CBM_8096":{"type":"Integrata","ratio":"89,2%"},"Commodore_CBM_8032":{"type":"Integrata","ratio":"89,2%"},"Commodore_PET_4032":{"type":"Integrata","ratio":"84,8%"},"Amstrad_CPC_6128Plus":{"type":"Integrata","ratio":"86,8%"},"Amstrad_CPC_464Plus":{"type":"Integrata","ratio":"86,8%"},"Amstrad_CPC_6128":{"type":"Integrata","ratio":"67,1%"},"Amstrad_CPC_664":{"type":"Integrata","ratio":"66,5%"},"TRS-80_CoCo3":{"type":"Integrata","ratio":"74,7%"},"TRS-80_CoCo2_US_Melted":{"type":"Integrata","ratio":"71,5%"},"TRS-80_CoCo2_US_Full":{"type":"Integrata","ratio":"72,0%"},"TRS-80_CoCo2_US_Tandy":{"type":"Integrata","ratio":"72,0%"},"TRS-80_MC10":{"type":"Integrata","ratio":"78,5%"},"TRS-80_White":{"type":"Integrata","ratio":"71,8%"},"TRS-80_TDP100":{"type":"Integrata","ratio":"70,1%"},"TRS-80_4D":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Cassette":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Disk":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Dual":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Cassette":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Disk":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Dual":{"type":"Integrata","ratio":"76,8%"},"TRS-80_Expanded":{"type":"Integrata","ratio":"64,6%"},"Thomson_TO8D":{"type":"Integrata","ratio":"88,9%"},"Thomson_TO8":{"type":"Integrata","ratio":"88,9%"},"Thomson_MO6":{"type":"Integrata","ratio":"89,5%"},"Thomson_MO5NR":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5E_Etendu":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5E_Export":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5_Platini":{"type":"Integrata","ratio":"91,4%"},"Thomson_MO5_Meccanico":{"type":"Integrata","ratio":"91,4%"},"Thomson_MO5_Gomma":{"type":"Integrata","ratio":"91,4%"},"Thomson_TO770_Meccanico":{"type":"Integrata","ratio":"71,5%"},"Thomson_TO770_Gomma":{"type":"Integrata","ratio":"71,5%"},"Thomson_TO7":{"type":"Integrata","ratio":"71,5%"},"Macintosh_Portable_M5120":{"type":"Integrata","ratio":"72,4%"},"Macintosh_Portable_M5126":{"type":"Integrata","ratio":"72,4%"},"PowerBook_100":{"type":"Integrata","ratio":"93,6%"},"PowerBook_140":{"type":"Integrata","ratio":"90,1%"},"PowerBook_170":{"type":"Integrata","ratio":"90,1%"},"PowerBook_145":{"type":"Integrata","ratio":"90,1%"},"PowerBook_145B":{"type":"Integrata","ratio":"90,1%"},"PowerBook_150":{"type":"Integrata","ratio":"90,1%"},"PowerBook_160":{"type":"Integrata","ratio":"90,1%"},"PowerBook_165":{"type":"Integrata","ratio":"90,1%"},"PowerBook_165c":{"type":"Integrata","ratio":"90,1%"},"PowerBook_180":{"type":"Integrata","ratio":"90,1%"},"PowerBook_180c":{"type":"Integrata","ratio":"90,1%"},"PowerBook_Duo_210":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_230":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_250":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_270c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_280":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_280c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_520":{"type":"Integrata","ratio":"90,4%"},"PowerBook_520c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_540":{"type":"Integrata","ratio":"90,4%"},"PowerBook_540c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_550c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_Duo_2300c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_190":{"type":"Integrata","ratio":"91,9%"},"PowerBook_190cs":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300cs":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300c":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300ce":{"type":"Integrata","ratio":"91,9%"},"PowerBook_1400cs":{"type":"Integrata","ratio":"88,0%"},"PowerBook_1400c":{"type":"Integrata","ratio":"88,0%"},"PowerBook_2400c":{"type":"Integrata","ratio":"88,4%"},"PowerBook_3400c":{"type":"Integrata","ratio":"84,4%"},"PowerBook_G3_Kanga":{"type":"Integrata","ratio":"84,4%"},"PowerBook_G3_Wallstreet":{"type":"Integrata","ratio":"79,9%"},"PowerBook_G3_Lombard":{"type":"Integrata","ratio":"81,9%"},"PowerBook_G3_Pismo":{"type":"Integrata","ratio":"81,9%"},"PowerBook_G4_Titanium":{"type":"Integrata","ratio":"82,9%"},"PowerBook_G4_Aluminium_12":{"type":"Integrata","ratio":"97,1%"},"PowerBook_G4_Aluminium_15":{"type":"Integrata","ratio":"80,9%"},"PowerBook_G4_Aluminium_17":{"type":"Integrata","ratio":"71,9%"},"iBook_Clamshell_Blueberry":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_Tangerine":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_SE_Graphite":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_Indigo":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_Key_Lime":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_SE_Graphite":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_SE_Key_Lime":{"type":"Integrata","ratio":"78,0%"},"iBook_G3_12":{"type":"Integrata","ratio":"94,2%"},"iBook_G3_14":{"type":"Integrata","ratio":"83,1%"},"iBook_G4_12":{"type":"Integrata","ratio":"94,2%"},"iBook_G4_14":{"type":"Integrata","ratio":"83,1%"},"PowerBook_JLPGA_170":{"type":"Integrata","ratio":"90,1%"},"Acorn_Atom":{"type":"Integrata","ratio":"77,3%"},"BBC_Model_A":{"type":"Integrata","ratio":"77,8%"},"BBC_Bplus_64":{"type":"Integrata","ratio":"77,8%"},"BBC_Bplus_128":{"type":"Integrata","ratio":"77,8%"},"BBC_Master_128":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_Turbo":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_ET":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_512":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_Compact":{"type":"Integrata","ratio":"92,7%"},"Olivetti_Prodest_PC_128":{"type":"Integrata","ratio":"89,5%"},"Olivetti_Prodest_PC_128S":{"type":"Integrata","ratio":"92,7%"},"BBC_Master_AIV":{"type":"Integrata","ratio":"87,9%"},"Acorn_Elk_Plus1":{"type":"Integrata","ratio":"83,9%"},"Acorn_Elk_Plus3":{"type":"Integrata","ratio":"61,6%"},"BBC_Export_DE":{"type":"Integrata","ratio":"77,8%"},"BBC_Export_US":{"type":"Integrata","ratio":"77,8%"},"Acorn_A3000":{"type":"Integrata","ratio":"88,2%"},"Acorn_A4":{"type":"Integrata","ratio":"97,0%"},"Acorn_A3010":{"type":"Integrata","ratio":"88,2%"},"Acorn_A3020":{"type":"Integrata","ratio":"88,2%"},"Acorn_Electron":{"type":"Integrata","ratio":"83,9%"},"Amiga_1200":{"type":"Integrata","ratio":"95,8%"},"Amiga_1200_HD":{"type":"Integrata","ratio":"95,8%"},"Amiga_500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_A500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Plus":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Prima_serie":{"type":"Integrata","ratio":"95,8%"},"Amiga_600":{"type":"Integrata","ratio":"93,2%"},"Amiga_600_HD":{"type":"Integrata","ratio":"93,2%"},"Amstrad_CPC_464":{"type":"Integrata","ratio":"65,6%"},"Apple_IIc":{"type":"Integrata","ratio":"95,9%"},"Apple_IIc_Plus":{"type":"Integrata","ratio":"96,1%"},"Apple_IIe":{"type":"Integrata","ratio":"77,3%"},"Atari_1200XL":{"type":"Integrata","ratio":"76,1%"},"Atari_130XE":{"type":"Integrata","ratio":"82,1%"},"Atari_65XE":{"type":"Integrata","ratio":"82,1%"},"Atari_800XE":{"type":"Integrata","ratio":"82,1%"},"Atari_400":{"type":"Integrata","ratio":"70,2%"},"Atari_600XL":{"type":"Integrata","ratio":"77,1%"},"Atari_800":{"type":"Integrata","ratio":"70,2%"},"Atari_800XL":{"type":"Integrata","ratio":"77,9%"},"Atari_Falcon030":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_260ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STplus":{"type":"Integrata","ratio":"92,5%"},"Atari_Portfolio":{"type":"Integrata","ratio":"84,7%"},"Atari_ST_Book":{"type":"Integrata","ratio":"94,5%"},"Atari_STacy_1":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_2":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_4":{"type":"Integrata","ratio":"93,3%"},"BBC_Micro":{"type":"Integrata","ratio":"77,8%"},"Commodore_116":{"type":"Integrata","ratio":"89,3%"},"Commodore_128":{"type":"Integrata","ratio":"91,8%"},"Commodore_16":{"type":"Integrata","ratio":"90,2%"},"Commodore_64":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Aldi":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_G":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Silver_Label":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Computer":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Eurostile":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VIC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_C":{"type":"Integrata","ratio":"90,3%"},"Commodore_64_C_seconda_serie":{"type":"Integrata","ratio":"90,3%"},"Commodore_Educator_64":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_4064":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_PET":{"type":"Integrata","ratio":"89,7%"},"Commodore_MAX_Machine":{"type":"Integrata","ratio":"78,3%"},"Commodore_Plus_4":{"type":"Integrata","ratio":"90,1%"},"Commodore_VIC-20_1001":{"type":"Integrata","ratio":"90,4%"},"Commodore_VIC-20_PET":{"type":"Integrata","ratio":"90,4%"},"DK_Tronics":{"type":"Integrata","ratio":"83,2%"},"Dragon_32":{"type":"Integrata","ratio":"84,1%"},"Oric-1":{"type":"Integrata","ratio":"95,4%"},"Oric_Atmos":{"type":"Integrata","ratio":"97,8%"},"Philips_P2000T":{"type":"Integrata","ratio":"90,7%"},"Philips_P2000M":{"type":"Integrata","ratio":"90,7%"},"Philips_VG5000_Philips":{"type":"Integrata","ratio":"88,6%"},"Philips_VG5000_Radiola":{"type":"Integrata","ratio":"88,6%"},"Philips_VG5000_Schneider":{"type":"Integrata","ratio":"88,6%"},"Philips_VG-8020":{"type":"Integrata","ratio":"89,6%"},"Sinclair_QL":{"type":"Integrata","ratio":"67,1%"},"TI-99_4A":{"type":"Integrata","ratio":"59,1%"},"TRS-80_Color_Computer_1":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_1_Logo_SX":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_2":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Color_Computer_2_64K":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Model_I":{"type":"Integrata","ratio":"64,6%"},"TRS-80_Model_I_Keypad":{"type":"Integrata","ratio":"83,2%"},"Timex_Computer_2048":{"type":"Integrata","ratio":"85,2%"},"Timex_Computer_2068_Black":{"type":"Integrata","ratio":"62,7%"},"Timex_Computer_2068_Silver":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_2068":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_1000":{"type":"Integrata","ratio":"88,0%"},"Timex_Sinclair_1500":{"type":"Integrata","ratio":"90,5%"},"ZX80":{"type":"Integrata","ratio":"83,9%"},"ZX81":{"type":"Integrata","ratio":"88,0%"},"ZX_Spectrum_128K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_128K_Colori_48K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_48K":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Issue_1":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Portogallo":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Plus":{"type":"Integrata","ratio":"81,1%"},"ZX_Spectrum_Plus2":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus2_AB":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus3":{"type":"Integrata","ratio":"62,2%"}};
+const keyboardProfiles = {"Sharp_MZ2500":{"type":"Separata","ratio":"117,1%"},"IBM_PS2_70":{"type":"Separata","ratio":"136,7%"},"IBM_PS2_60":{"type":"Separata","ratio":"298,2%"},"Olivetti_M240":{"type":"Separata","ratio":"130,0%"},"Olivetti_M28":{"type":"Separata","ratio":"119,2%"},"Sun_Ultra_1":{"type":"Separata","ratio":"122,3%"},"Sun_SPARCstation_20":{"type":"Separata","ratio":"124,7%"},"Sun_SPARCstation_10":{"type":"Separata","ratio":"124,7%"},"Sun_SPARCstation_IPC":{"type":"Separata","ratio":"196,3%"},"Sun_SPARCstation_1":{"type":"Separata","ratio":"117,4%"},"Sun_3_60":{"type":"Separata","ratio":"74,7%"},"SGI_Indigo2Impact":{"type":"Separata","ratio":"100,0%"},"SGI_Indy":{"type":"Separata","ratio":"115,8%"},"SGI_Indigo2":{"type":"Separata","ratio":"100,0%"},"SGI_Indigo":{"type":"Separata","ratio":"188,0%"},"SGI_Personal_IRIS_4D35":{"type":"Separata","ratio":"200,0%"},"Sharp_CompactXVI":{"type":"Separata","ratio":"487,2%"},"Sharp_X68000":{"type":"Separata","ratio":"298,7%"},"Sharp_X1":{"type":"Separata","ratio":"100,0%"},"IBM_PS2_80":{"type":"Separata","ratio":"298,2%"},"IBM_PS2_50":{"type":"Separata","ratio":"136,7%"},"IBM_PS2_30":{"type":"Separata","ratio":"121,2%"},"Philips_NMS9100_XT_9105":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_XT_9110":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_XT_9111":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_AT_9120":{"type":"Separata","ratio":"131,5%"},"Philips_NMS9100_AT_9126":{"type":"Separata","ratio":"131,5%"},"IBM_5170":{"type":"Separata","ratio":"91,7%"},"IBM_5155":{"type":"Separata","ratio":"100,0%"},"IBM_PCjr_4860":{"type":"Separata","ratio":"98,9%"},"IBM_5160":{"type":"Separata","ratio":"98,0%"},"IBM_5150":{"type":"Separata","ratio":"98,0%"},"Philips_P2000C":{"type":"Separata","ratio":"98,1%"},"Philips_YES":{"type":"Separata","ratio":"92,2%"},"Philips_NMS8250_8255":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Philips":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Phonola":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Singolo":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8250":{"type":"Separata","ratio":"108,0%"},"Olivetti_M15":{"type":"Separata","ratio":"96,6%"},"Olivetti_M15Plus":{"type":"Separata","ratio":"96,6%"},"Olivetti_M21":{"type":"Separata","ratio":"100,0%"},"Olivetti_M24":{"type":"Separata","ratio":"117,6%"},"Apple_IIGS":{"type":"Separata","ratio":"133,8%"},"Apple_1":{"type":"Separata","ratio":"77,4%"},"Osborne_Executive":{"type":"Separata","ratio":"100,0%"},"Osborne_1_A":{"type":"Separata","ratio":"100,0%"},"Osborne_1_Beige":{"type":"Separata","ratio":"100,0%"},"Commodore_CBM_256_80":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_128_80":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8096SK_CBM":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8096SK_Filetti":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_720":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_710":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8296D":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8296":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8032SK":{"type":"Separata","ratio":"100,4%"},"Amstrad_PCW_9512":{"type":"Separata","ratio":"134,1%"},"Amstrad_PCW_8256":{"type":"Separata","ratio":"105,7%"},"TRS-80_4P":{"type":"Separata","ratio":"100,0%"},"NeXTstationTurboColor":{"type":"Separata","ratio":"112,6%"},"NeXTstationTurbo":{"type":"Separata","ratio":"112,6%"},"NeXTstationColor":{"type":"Separata","ratio":"112,6%"},"NeXTstation":{"type":"Separata","ratio":"112,6%"},"NeXTcubeTurbo":{"type":"Separata","ratio":"146,9%"},"NeXTcube":{"type":"Separata","ratio":"146,9%"},"NeXT_Computer":{"type":"Separata","ratio":"146,9%"},"Thomson_TO9plus":{"type":"Separata","ratio":"102,0%"},"Thomson_TO9":{"type":"Separata","ratio":"102,0%"},"Macintosh_Centris_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Centris_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Centris_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_630":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_400":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_450":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_460":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_600":{"type":"Separata","ratio":"122,7%"},"Macintosh_Performa_630":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6200":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6300":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6360":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6400":{"type":"Separata","ratio":"237,5%"},"Power_Macintosh_6100":{"type":"Separata","ratio":"114,7%"},"Power_Macintosh_7100":{"type":"Separata","ratio":"143,9%"},"Power_Macintosh_8100":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_7200":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7500":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7600":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7300":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_8500":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_9500":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_8600":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_9600":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_4400":{"type":"Separata","ratio":"108,0%"},"Power_Macintosh_6500":{"type":"Separata","ratio":"237,5%"},"Power_Macintosh_G3_Desktop":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_G3_Minitower":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_G3_Blue_and_White":{"type":"Separata","ratio":"172,6%"},"Power_Macintosh_G4_Graphite":{"type":"Separata","ratio":"172,6%"},"Power_Macintosh_G4_Cube":{"type":"Separata","ratio":"235,9%"},"Power_Macintosh_G4_Quicksilver":{"type":"Separata","ratio":"203,5%"},"Power_Macintosh_G4_Mirrored_Drive_Doors":{"type":"Separata","ratio":"203,5%"},"Power_Macintosh_G5":{"type":"Separata","ratio":"211,2%"},"iMac_G3_Bondi_Blue":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Blueberry":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Lime":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Tangerine":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Strawberry":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Grape":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Slot_Blueberry":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Lime":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Tangerine":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Strawberry":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Grape":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Graphite":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Indigo":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Ruby":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Sage":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Snow":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Flower_Power":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Blue_Dalmatian":{"type":"Separata","ratio":"121,1%"},"iMac_G4_15":{"type":"Separata","ratio":"120,1%"},"iMac_G4_17":{"type":"Separata","ratio":"108,7%"},"iMac_G4_20":{"type":"Separata","ratio":"88,6%"},"eMac_700":{"type":"Separata","ratio":"113,3%"},"eMac_1420":{"type":"Separata","ratio":"107,1%"},"iMac_G5_17":{"type":"Separata","ratio":"102,1%"},"iMac_G5_20":{"type":"Separata","ratio":"88,2%"},"iMac_G5_iSight_17":{"type":"Separata","ratio":"102,1%"},"iMac_G5_iSight_20":{"type":"Separata","ratio":"88,2%"},"Mac_mini_G4":{"type":"Separata","ratio":"263,6%"},"Lisa_1":{"type":"Separata","ratio":"100,8%"},"Lisa_2":{"type":"Separata","ratio":"100,8%"},"Lisa_2_5":{"type":"Separata","ratio":"100,8%"},"Lisa_2_10":{"type":"Separata","ratio":"100,8%"},"Macintosh_XL":{"type":"Separata","ratio":"100,8%"},"PowerBook_DuoDock_230":{"type":"Separata","ratio":"152,0%"},"PowerBook_DuoDockII_280c":{"type":"Separata","ratio":"152,0%"},"Acorn_Archimedes_A305":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A310":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A440":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A410rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A420rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A440rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A540":{"type":"Separata","ratio":"98,6%"},"Acorn_A5000":{"type":"Separata","ratio":"98,6%"},"Acorn_A4000":{"type":"Separata","ratio":"98,6%"},"Acorn_RiscPC_600":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_Duo600":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_700":{"type":"Separata","ratio":"118,0%"},"Acorn_A7000":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_StrongARM":{"type":"Separata","ratio":"118,0%"},"Acorn_A7000plus":{"type":"Separata","ratio":"118,0%"},"Amiga_1000":{"type":"Separata","ratio":"89,9%"},"Amiga_2000":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_1500":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_2500":{"type":"Separata","ratio":"103,6%"},"Amiga_3000":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_UX":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000":{"type":"Separata","ratio":"123,4%"},"Amiga_4000_030":{"type":"Separata","ratio":"123,4%"},"Atari_ATW800":{"type":"Separata","ratio":"276,5%"},"Atari_Mega_STE":{"type":"Separata","ratio":"101,0%"},"Atari_Mega_ST_1":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_4":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST4":{"type":"Separata","ratio":"138,9%"},"Atari_TT030":{"type":"Separata","ratio":"100,6%"},"Atari_XEGS":{"type":"Separata","ratio":"107,7%"},"Commodore_128_D":{"type":"Separata","ratio":"103,7%"},"Commodore_128_DCR":{"type":"Separata","ratio":"103,7%"},"Commodore_CDTV":{"type":"Separata","ratio":"110,8%"},"Commodore_SX-64":{"type":"Separata","ratio":"96,0%"},"Macintosh_128K":{"type":"Separata","ratio":"136,6%"},"Macintosh_512Ke":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Beige":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Platino":{"type":"Separata","ratio":"160,6%"},"Macintosh_Classic":{"type":"Separata","ratio":"164,3%"},"Macintosh_ClassicII":{"type":"Separata","ratio":"164,3%"},"Macintosh_Color_Classic":{"type":"Separata","ratio":"161,0%"},"Macintosh_Color_ClassicII":{"type":"Separata","ratio":"161,0%"},"Macintosh_II":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIfx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIci":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIcx":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIsi":{"type":"Separata","ratio":"128,6%"},"Macintosh_IIvi":{"type":"Separata","ratio":"122,7%"},"Macintosh_IIvx":{"type":"Separata","ratio":"122,7%"},"Macintosh_LC_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_II":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_III":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_IIIPlus":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_originale":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_520":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_550":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_575":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_580":{"type":"Separata","ratio":"118,1%"},"Macintosh_TV":{"type":"Separata","ratio":"118,1%"},"Macintosh_Performa_5400_180":{"type":"Separata","ratio":"123,9%"},"Macintosh_Quadra_605":{"type":"Separata","ratio":"153,2%"},"Macintosh_Quadra_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Quadra_700":{"type":"Separata","ratio":"340,5%"},"Macintosh_Quadra_800":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_840AV":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_900":{"type":"Separata","ratio":"210,2%"},"Macintosh_Quadra_950":{"type":"Separata","ratio":"210,2%"},"Macintosh_SE30":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_Dual":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_FDHD":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_HD":{"type":"Separata","ratio":"170,0%"},"Power_Macintosh_5200":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5300":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_120":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_180":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_225":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_275":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_G3_AIO":{"type":"Separata","ratio":"116,4%"},"Twentieth_Anniversary_Macintosh":{"type":"Separata","ratio":"69,2%"},"Philips_G7000":{"type":"Integrata","ratio":"69,7%"},"Mattel_Aquarius":{"type":"Integrata","ratio":"59,5%"},"Cambridge_Z88":{"type":"Integrata","ratio":"96,9%"},"Sharp_MZ80B":{"type":"Integrata","ratio":"86,2%"},"Olivetti_Quaderno":{"type":"Integrata","ratio":"93,8%"},"Sharp_MZ821":{"type":"Integrata","ratio":"86,4%"},"Sharp_MZ721":{"type":"Integrata","ratio":"86,4%"},"Sharp_MZ80K":{"type":"Integrata","ratio":"74,9%"},"Panasonic_FSA1GT":{"type":"Integrata","ratio":"91,8%"},"Panasonic_FSA1WX":{"type":"Integrata","ratio":"91,6%"},"Sony_HBF1XD":{"type":"Integrata","ratio":"92,0%"},"Yamaha_CX5M":{"type":"Integrata","ratio":"92,3%"},"Sony_HB75P":{"type":"Integrata","ratio":"92,1%"},"Olivetti_Prodest_PC1":{"type":"Integrata","ratio":"92,6%"},"Olivetti_M10":{"type":"Integrata","ratio":"90,0%"},"Olivetti_M20":{"type":"Integrata","ratio":"88,4%"},"Enterprise_128":{"type":"Integrata","ratio":"86,0%"},"Enterprise_64":{"type":"Integrata","ratio":"86,0%"},"Apple_IIIPlus":{"type":"Integrata","ratio":"79,2%"},"Apple_III":{"type":"Integrata","ratio":"79,2%"},"Apple_IIPlus":{"type":"Integrata","ratio":"66,8%"},"Apple_II":{"type":"Integrata","ratio":"66,8%"},"Osborne_Vixen":{"type":"Integrata","ratio":"100,0%"},"Oric_Telestrat":{"type":"Integrata","ratio":"75,9%"},"Dragon_64":{"type":"Integrata","ratio":"84,1%"},"Jupiter_Ace":{"type":"Integrata","ratio":"90,2%"},"Commodore_MMF_9000":{"type":"Integrata","ratio":"89,2%"},"Commodore_SuperPET":{"type":"Integrata","ratio":"89,2%"},"Commodore_PET_4016":{"type":"Integrata","ratio":"84,8%"},"Commodore_CBM_4032B":{"type":"Integrata","ratio":"87,7%"},"Commodore_CBM_4032":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_4016":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_4008":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3032":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3016":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3008":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001B":{"type":"Integrata","ratio":"87,7%"},"Commodore_PET_2001N_32N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001N_16N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001N_8N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001_JP":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Black":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Blue":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Sanyo":{"type":"Integrata","ratio":"54,4%"},"Commodore_B128":{"type":"Integrata","ratio":"86,9%"},"Commodore_CBM_610":{"type":"Integrata","ratio":"86,9%"},"Commodore_CBM_8096":{"type":"Integrata","ratio":"89,2%"},"Commodore_CBM_8032":{"type":"Integrata","ratio":"89,2%"},"Commodore_PET_4032":{"type":"Integrata","ratio":"84,8%"},"Amstrad_CPC_6128Plus":{"type":"Integrata","ratio":"86,8%"},"Amstrad_CPC_464Plus":{"type":"Integrata","ratio":"86,8%"},"Amstrad_CPC_6128":{"type":"Integrata","ratio":"67,1%"},"Amstrad_CPC_664":{"type":"Integrata","ratio":"66,5%"},"TRS-80_CoCo3":{"type":"Integrata","ratio":"74,7%"},"TRS-80_CoCo2_US_Melted":{"type":"Integrata","ratio":"71,5%"},"TRS-80_CoCo2_US_Full":{"type":"Integrata","ratio":"72,0%"},"TRS-80_CoCo2_US_Tandy":{"type":"Integrata","ratio":"72,0%"},"TRS-80_MC10":{"type":"Integrata","ratio":"78,5%"},"TRS-80_White":{"type":"Integrata","ratio":"71,8%"},"TRS-80_TDP100":{"type":"Integrata","ratio":"70,1%"},"TRS-80_4D":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Cassette":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Disk":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Dual":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Cassette":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Disk":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Dual":{"type":"Integrata","ratio":"76,8%"},"TRS-80_Expanded":{"type":"Integrata","ratio":"64,6%"},"Thomson_TO8D":{"type":"Integrata","ratio":"88,9%"},"Thomson_TO8":{"type":"Integrata","ratio":"88,9%"},"Thomson_MO6":{"type":"Integrata","ratio":"89,5%"},"Thomson_MO5NR":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5E_Etendu":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5E_Export":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5_Platini":{"type":"Integrata","ratio":"91,4%"},"Thomson_MO5_Meccanico":{"type":"Integrata","ratio":"91,4%"},"Thomson_MO5_Gomma":{"type":"Integrata","ratio":"91,4%"},"Thomson_TO770_Meccanico":{"type":"Integrata","ratio":"71,5%"},"Thomson_TO770_Gomma":{"type":"Integrata","ratio":"71,5%"},"Thomson_TO7":{"type":"Integrata","ratio":"71,5%"},"Macintosh_Portable_M5120":{"type":"Integrata","ratio":"72,4%"},"Macintosh_Portable_M5126":{"type":"Integrata","ratio":"72,4%"},"PowerBook_100":{"type":"Integrata","ratio":"93,6%"},"PowerBook_140":{"type":"Integrata","ratio":"90,1%"},"PowerBook_170":{"type":"Integrata","ratio":"90,1%"},"PowerBook_145":{"type":"Integrata","ratio":"90,1%"},"PowerBook_145B":{"type":"Integrata","ratio":"90,1%"},"PowerBook_150":{"type":"Integrata","ratio":"90,1%"},"PowerBook_160":{"type":"Integrata","ratio":"90,1%"},"PowerBook_165":{"type":"Integrata","ratio":"90,1%"},"PowerBook_165c":{"type":"Integrata","ratio":"90,1%"},"PowerBook_180":{"type":"Integrata","ratio":"90,1%"},"PowerBook_180c":{"type":"Integrata","ratio":"90,1%"},"PowerBook_Duo_210":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_230":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_250":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_270c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_280":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_280c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_520":{"type":"Integrata","ratio":"90,4%"},"PowerBook_520c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_540":{"type":"Integrata","ratio":"90,4%"},"PowerBook_540c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_550c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_Duo_2300c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_190":{"type":"Integrata","ratio":"91,9%"},"PowerBook_190cs":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300cs":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300c":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300ce":{"type":"Integrata","ratio":"91,9%"},"PowerBook_1400cs":{"type":"Integrata","ratio":"88,0%"},"PowerBook_1400c":{"type":"Integrata","ratio":"88,0%"},"PowerBook_2400c":{"type":"Integrata","ratio":"88,4%"},"PowerBook_3400c":{"type":"Integrata","ratio":"84,4%"},"PowerBook_G3_Kanga":{"type":"Integrata","ratio":"84,4%"},"PowerBook_G3_Wallstreet":{"type":"Integrata","ratio":"79,9%"},"PowerBook_G3_Lombard":{"type":"Integrata","ratio":"81,9%"},"PowerBook_G3_Pismo":{"type":"Integrata","ratio":"81,9%"},"PowerBook_G4_Titanium":{"type":"Integrata","ratio":"82,9%"},"PowerBook_G4_Aluminium_12":{"type":"Integrata","ratio":"97,1%"},"PowerBook_G4_Aluminium_15":{"type":"Integrata","ratio":"80,9%"},"PowerBook_G4_Aluminium_17":{"type":"Integrata","ratio":"71,9%"},"iBook_Clamshell_Blueberry":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_Tangerine":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_SE_Graphite":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_Indigo":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_Key_Lime":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_SE_Graphite":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_SE_Key_Lime":{"type":"Integrata","ratio":"78,0%"},"iBook_G3_12":{"type":"Integrata","ratio":"94,2%"},"iBook_G3_14":{"type":"Integrata","ratio":"83,1%"},"iBook_G4_12":{"type":"Integrata","ratio":"94,2%"},"iBook_G4_14":{"type":"Integrata","ratio":"83,1%"},"PowerBook_JLPGA_170":{"type":"Integrata","ratio":"90,1%"},"Acorn_Atom":{"type":"Integrata","ratio":"77,3%"},"BBC_Model_A":{"type":"Integrata","ratio":"77,8%"},"BBC_Bplus_64":{"type":"Integrata","ratio":"77,8%"},"BBC_Bplus_128":{"type":"Integrata","ratio":"77,8%"},"BBC_Master_128":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_Turbo":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_ET":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_512":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_Compact":{"type":"Integrata","ratio":"92,7%"},"Olivetti_Prodest_PC_128":{"type":"Integrata","ratio":"89,5%"},"Olivetti_Prodest_PC_128S":{"type":"Integrata","ratio":"92,7%"},"BBC_Master_AIV":{"type":"Integrata","ratio":"87,9%"},"Acorn_Elk_Plus1":{"type":"Integrata","ratio":"83,9%"},"Acorn_Elk_Plus3":{"type":"Integrata","ratio":"61,6%"},"BBC_Export_DE":{"type":"Integrata","ratio":"77,8%"},"BBC_Export_US":{"type":"Integrata","ratio":"77,8%"},"Acorn_A3000":{"type":"Integrata","ratio":"88,2%"},"Acorn_A4":{"type":"Integrata","ratio":"97,0%"},"Acorn_A3010":{"type":"Integrata","ratio":"88,2%"},"Acorn_A3020":{"type":"Integrata","ratio":"88,2%"},"Acorn_Electron":{"type":"Integrata","ratio":"83,9%"},"Amiga_1200":{"type":"Integrata","ratio":"95,8%"},"Amiga_1200_HD":{"type":"Integrata","ratio":"95,8%"},"Amiga_500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_A500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Plus":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Prima_serie":{"type":"Integrata","ratio":"95,8%"},"Amiga_600":{"type":"Integrata","ratio":"93,2%"},"Amiga_600_HD":{"type":"Integrata","ratio":"93,2%"},"Amstrad_CPC_464":{"type":"Integrata","ratio":"65,6%"},"Apple_IIc":{"type":"Integrata","ratio":"95,9%"},"Apple_IIc_Plus":{"type":"Integrata","ratio":"96,1%"},"Apple_IIe":{"type":"Integrata","ratio":"77,3%"},"Atari_1200XL":{"type":"Integrata","ratio":"76,1%"},"Atari_130XE":{"type":"Integrata","ratio":"82,1%"},"Atari_65XE":{"type":"Integrata","ratio":"82,1%"},"Atari_800XE":{"type":"Integrata","ratio":"82,1%"},"Atari_400":{"type":"Integrata","ratio":"70,2%"},"Atari_600XL":{"type":"Integrata","ratio":"77,1%"},"Atari_800":{"type":"Integrata","ratio":"70,2%"},"Atari_800XL":{"type":"Integrata","ratio":"77,9%"},"Atari_Falcon030":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_260ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STplus":{"type":"Integrata","ratio":"92,5%"},"Atari_Portfolio":{"type":"Integrata","ratio":"84,7%"},"Atari_ST_Book":{"type":"Integrata","ratio":"94,5%"},"Atari_STacy_1":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_2":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_4":{"type":"Integrata","ratio":"93,3%"},"BBC_Micro":{"type":"Integrata","ratio":"77,8%"},"Commodore_116":{"type":"Integrata","ratio":"89,3%"},"Commodore_128":{"type":"Integrata","ratio":"91,8%"},"Commodore_16":{"type":"Integrata","ratio":"90,2%"},"Commodore_64":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Aldi":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_G":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Silver_Label":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Computer":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Eurostile":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VIC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_C":{"type":"Integrata","ratio":"90,3%"},"Commodore_64_C_seconda_serie":{"type":"Integrata","ratio":"90,3%"},"Commodore_Educator_64":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_4064":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_PET":{"type":"Integrata","ratio":"89,7%"},"Commodore_MAX_Machine":{"type":"Integrata","ratio":"78,3%"},"Commodore_Plus_4":{"type":"Integrata","ratio":"90,1%"},"Commodore_VIC-20_1001":{"type":"Integrata","ratio":"90,4%"},"Commodore_VIC-20_PET":{"type":"Integrata","ratio":"90,4%"},"DK_Tronics":{"type":"Integrata","ratio":"83,2%"},"Dragon_32":{"type":"Integrata","ratio":"84,1%"},"Oric-1":{"type":"Integrata","ratio":"95,4%"},"Oric_Atmos":{"type":"Integrata","ratio":"97,8%"},"Philips_P2000T":{"type":"Integrata","ratio":"90,7%"},"Philips_P2000M":{"type":"Integrata","ratio":"90,7%"},"Philips_VG5000_Philips":{"type":"Integrata","ratio":"88,6%"},"Philips_VG5000_Radiola":{"type":"Integrata","ratio":"88,6%"},"Philips_VG5000_Schneider":{"type":"Integrata","ratio":"88,6%"},"Philips_VG-8000_Philips":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8000_Phonola":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_Philips":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_Phonola":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_FR":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8020_Phonola":{"type":"Integrata","ratio":"90,8%"},"Philips_NMS8220":{"type":"Integrata","ratio":"90,8%"},"Philips_VG-8235_Philips":{"type":"Integrata","ratio":"84,9%"},"Philips_VG-8235_Phonola":{"type":"Integrata","ratio":"84,9%"},"Philips_NMS8245_Philips":{"type":"Integrata","ratio":"92,3%"},"Philips_NMS8245_Phonola":{"type":"Integrata","ratio":"92,3%"},"Philips_VG-8020":{"type":"Integrata","ratio":"89,6%"},"Sinclair_QL":{"type":"Integrata","ratio":"67,1%"},"TI-99_4A":{"type":"Integrata","ratio":"59,1%"},"TRS-80_Color_Computer_1":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_1_Logo_SX":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_2":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Color_Computer_2_64K":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Model_I":{"type":"Integrata","ratio":"64,6%"},"TRS-80_Model_I_Keypad":{"type":"Integrata","ratio":"83,2%"},"Timex_Computer_2048":{"type":"Integrata","ratio":"85,2%"},"Timex_Computer_2068_Black":{"type":"Integrata","ratio":"62,7%"},"Timex_Computer_2068_Silver":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_2068":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_1000":{"type":"Integrata","ratio":"88,0%"},"Timex_Sinclair_1500":{"type":"Integrata","ratio":"90,5%"},"ZX80":{"type":"Integrata","ratio":"83,9%"},"ZX81":{"type":"Integrata","ratio":"88,0%"},"ZX_Spectrum_128K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_128K_Colori_48K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_48K":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Issue_1":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Portogallo":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Plus":{"type":"Integrata","ratio":"81,1%"},"ZX_Spectrum_Plus2":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus2_AB":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus3":{"type":"Integrata","ratio":"62,2%"}};
 const mouseSizes = {"PowerBook_DuoDockII_280c":{"w":62,"h":106,"estimated":false},"PowerBook_DuoDock_230":{"w":53,"h":97,"estimated":false},"Macintosh_XL":{"w":68,"h":88,"estimated":true},"Lisa_2_10":{"w":68,"h":88,"estimated":true},"Lisa_2_5":{"w":68,"h":88,"estimated":true},"Lisa_2":{"w":68,"h":88,"estimated":true},"Lisa_1":{"w":68,"h":88,"estimated":true},"Mac_mini_G4":{"w":59,"h":114,"estimated":true},"iMac_G5_iSight_20":{"w":59,"h":114,"estimated":true},"iMac_G5_iSight_17":{"w":59,"h":114,"estimated":true},"iMac_G5_20":{"w":59,"h":114,"estimated":true},"iMac_G5_17":{"w":59,"h":114,"estimated":true},"eMac_1420":{"w":59,"h":114,"estimated":true},"eMac_700":{"w":59,"h":114,"estimated":true},"iMac_G4_20":{"w":59,"h":114,"estimated":true},"iMac_G4_17":{"w":59,"h":114,"estimated":true},"iMac_G4_15":{"w":59,"h":114,"estimated":true},"iMac_G3_Blue_Dalmatian":{"w":59,"h":114,"estimated":true},"iMac_G3_Flower_Power":{"w":59,"h":114,"estimated":true},"iMac_G3_Snow":{"w":59,"h":114,"estimated":true},"iMac_G3_Sage":{"w":59,"h":114,"estimated":true},"iMac_G3_Ruby":{"w":59,"h":114,"estimated":true},"iMac_G3_Indigo":{"w":59,"h":114,"estimated":true},"iMac_G3_Graphite":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Grape":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Strawberry":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Tangerine":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Lime":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Blueberry":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Grape":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Strawberry":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Tangerine":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Lime":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Blueberry":{"w":75,"h":75,"estimated":false},"iMac_G3_Bondi_Blue":{"w":75,"h":75,"estimated":false},"Power_Macintosh_G5":{"w":59,"h":114,"estimated":true},"Power_Macintosh_G4_Mirrored_Drive_Doors":{"w":59,"h":114,"estimated":true},"Power_Macintosh_G4_Quicksilver":{"w":59,"h":114,"estimated":true},"Power_Macintosh_G4_Cube":{"w":59,"h":114,"estimated":true},"Power_Macintosh_G4_Graphite":{"w":75,"h":75,"estimated":false},"Power_Macintosh_G3_Blue_and_White":{"w":75,"h":75,"estimated":false},"Power_Macintosh_G3_Minitower":{"w":62,"h":106,"estimated":false},"Power_Macintosh_G3_Desktop":{"w":62,"h":106,"estimated":false},"Power_Macintosh_6500":{"w":62,"h":106,"estimated":false},"Power_Macintosh_4400":{"w":62,"h":106,"estimated":false},"Power_Macintosh_9600":{"w":62,"h":106,"estimated":false},"Power_Macintosh_8600":{"w":62,"h":106,"estimated":false},"Power_Macintosh_9500":{"w":62,"h":106,"estimated":false},"Power_Macintosh_8500":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7300":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7600":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7500":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7200":{"w":62,"h":106,"estimated":false},"Power_Macintosh_8100":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7100":{"w":62,"h":106,"estimated":false},"Power_Macintosh_6100":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_6400":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_6360":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_6300":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_6200":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_630":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_600":{"w":53,"h":97,"estimated":false},"Macintosh_Performa_475":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_460":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_450":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_400":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_630":{"w":62,"h":106,"estimated":false},"Macintosh_Centris_660AV":{"w":62,"h":106,"estimated":false},"Macintosh_Centris_650":{"w":62,"h":106,"estimated":false},"Macintosh_Centris_610":{"w":62,"h":106,"estimated":false},"Macintosh_128K":{"w":62,"h":97,"estimated":false},"Macintosh_Plus_Beige":{"w":62,"h":97,"estimated":false},"Macintosh_512Ke":{"w":62,"h":97,"estimated":false},"Macintosh_Plus_Platino":{"w":62,"h":97,"estimated":false},"Macintosh_SE_Dual":{"w":53,"h":97,"estimated":false},"Macintosh_SE_HD":{"w":53,"h":97,"estimated":false},"Macintosh_SE30":{"w":53,"h":97,"estimated":false},"Macintosh_SE_FDHD":{"w":53,"h":97,"estimated":false},"Macintosh_Classic":{"w":53,"h":97,"estimated":false},"Macintosh_ClassicII":{"w":53,"h":97,"estimated":false},"Macintosh_II":{"w":53,"h":97,"estimated":false},"Macintosh_IIx":{"w":53,"h":97,"estimated":false},"Macintosh_IIcx":{"w":53,"h":97,"estimated":false},"Macintosh_IIci":{"w":53,"h":97,"estimated":false},"Macintosh_IIfx":{"w":53,"h":97,"estimated":false},"Macintosh_IIsi":{"w":53,"h":97,"estimated":false},"Macintosh_LC_originale":{"w":53,"h":97,"estimated":false},"Macintosh_LC_II":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_700":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_900":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_950":{"w":53,"h":97,"estimated":false},"Macintosh_IIvi":{"w":53,"h":97,"estimated":false},"Macintosh_IIvx":{"w":53,"h":97,"estimated":false},"Macintosh_LC_III":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_800":{"w":62,"h":106,"estimated":false},"Macintosh_Color_Classic":{"w":62,"h":106,"estimated":false},"Macintosh_LC_520":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_840AV":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_660AV":{"w":62,"h":106,"estimated":false},"Macintosh_LC_IIIPlus":{"w":62,"h":106,"estimated":false},"Macintosh_LC_475":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_605":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_610":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_650":{"w":62,"h":106,"estimated":false},"Macintosh_Color_ClassicII":{"w":62,"h":106,"estimated":false},"Macintosh_TV":{"w":62,"h":106,"estimated":false},"Macintosh_LC_550":{"w":62,"h":106,"estimated":false},"Macintosh_LC_575":{"w":62,"h":106,"estimated":false},"Macintosh_LC_580":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5200":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5300":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5400_120":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_5400_180":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5400_180":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5500_225":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5500_275":{"w":62,"h":106,"estimated":false},"Power_Macintosh_G3_AIO":{"w":62,"h":106,"estimated":false},"Amiga_1000":{"w":67,"h":108,"estimated":true},"Amiga_500_Prima_serie":{"w":67,"h":108,"estimated":true},"Amiga_500":{"w":67,"h":108,"estimated":true},"Amiga_500_A500":{"w":67,"h":108,"estimated":true},"Amiga_500_Plus":{"w":67,"h":108,"estimated":true},"Amiga_2000":{"w":67,"h":108,"estimated":true},"Amiga_2000_1500":{"w":67,"h":108,"estimated":true},"Amiga_2000_2500":{"w":67,"h":108,"estimated":true},"Amiga_3000":{"w":65,"h":103,"estimated":true},"Amiga_3000_T":{"w":65,"h":103,"estimated":true},"Amiga_3000_UX":{"w":65,"h":103,"estimated":true},"Amiga_600":{"w":67,"h":108,"estimated":true},"Amiga_600_HD":{"w":67,"h":108,"estimated":true},"Amiga_1200":{"w":60,"h":105,"estimated":true},"Amiga_1200_HD":{"w":60,"h":105,"estimated":true},"Amiga_4000":{"w":60,"h":105,"estimated":true},"Amiga_4000_030":{"w":60,"h":105,"estimated":true},"Amiga_4000_T":{"w":60,"h":105,"estimated":true},"Commodore_CDTV":{"w":60,"h":105,"estimated":true},"Atari_ST_520ST":{"w":62,"h":99,"estimated":false},"Atari_ST_260ST":{"w":62,"h":99,"estimated":false},"Atari_ST_520STplus":{"w":62,"h":99,"estimated":false},"Atari_ST_520STM":{"w":62,"h":99,"estimated":false},"Atari_ST_520STF":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STF":{"w":62,"h":99,"estimated":false},"Atari_ST_520STFM":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STFM":{"w":62,"h":99,"estimated":false},"Atari_ST_520STE":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STE":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_ST2":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_ST4":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_1":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_2":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_4":{"w":62,"h":99,"estimated":false},"Atari_Mega_STE":{"w":62,"h":99,"estimated":false},"Atari_TT030":{"w":62,"h":99,"estimated":false},"Atari_Falcon030":{"w":62,"h":99,"estimated":false},"Atari_ATW800":{"w":62,"h":99,"estimated":false},"IBM_PS2_30":{"w":62,"h":103,"estimated":true},"IBM_PS2_50":{"w":62,"h":103,"estimated":true},"IBM_PS2_60":{"w":62,"h":103,"estimated":true},"IBM_PS2_70":{"w":62,"h":103,"estimated":true},"IBM_PS2_80":{"w":62,"h":103,"estimated":true},"Sharp_X68000":{"w":73,"h":105,"estimated":true},"Sharp_CompactXVI":{"w":63,"h":97,"estimated":true},"SGI_Personal_IRIS_4D35":{"w":66,"h":104,"estimated":true},"SGI_Indigo":{"w":65,"h":103,"estimated":true},"SGI_Indy":{"w":64,"h":111,"estimated":true},"SGI_Indigo2":{"w":64,"h":111,"estimated":true},"SGI_Indigo2Impact":{"w":64,"h":111,"estimated":true},"Sun_3_60":{"w":70,"h":101,"estimated":true},"Sun_SPARCstation_1":{"w":70,"h":101,"estimated":true},"Sun_SPARCstation_IPC":{"w":70,"h":101,"estimated":true},"Sun_SPARCstation_10":{"w":68,"h":100,"estimated":true},"Sun_SPARCstation_20":{"w":68,"h":100,"estimated":true},"Sun_Ultra_1":{"w":68,"h":100,"estimated":true},"Apple_IIGS":{"w":53,"h":97,"estimated":false},"BBC_Master_AIV":{"w":104,"h":178,"estimated":true},"Acorn_Archimedes_A305":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A310":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A440":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A410rev1":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A420rev1":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A440rev1":{"w":64,"h":101,"estimated":true},"Acorn_A3000":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A540":{"w":64,"h":101,"estimated":true},"Acorn_A5000":{"w":64,"h":101,"estimated":true},"Acorn_A4":{"w":64,"h":101,"estimated":true},"Acorn_A3010":{"w":64,"h":101,"estimated":true},"Acorn_A3020":{"w":64,"h":101,"estimated":true},"Acorn_A4000":{"w":64,"h":101,"estimated":true},"Acorn_RiscPC_600":{"w":65,"h":108,"estimated":true},"Acorn_RiscPC_Duo600":{"w":65,"h":108,"estimated":true},"Acorn_RiscPC_700":{"w":65,"h":108,"estimated":true},"Acorn_A7000":{"w":65,"h":108,"estimated":true},"Acorn_RiscPC_StrongARM":{"w":65,"h":108,"estimated":true},"Acorn_A7000plus":{"w":65,"h":108,"estimated":true},"Thomson_TO9":{"w":60,"h":98,"estimated":true},"Thomson_TO9plus":{"w":62,"h":100,"estimated":true},"NeXT_Computer":{"w":60,"h":86,"estimated":false},"NeXTcube":{"w":60,"h":86,"estimated":false},"NeXTstation":{"w":60,"h":86,"estimated":false},"NeXTcubeTurbo":{"w":60,"h":86,"estimated":false},"NeXTstationTurbo":{"w":68,"h":84,"estimated":true},"NeXTstationColor":{"w":60,"h":86,"estimated":false},"NeXTstationTurboColor":{"w":68,"h":84,"estimated":true}};
 const monitorViews = {
   "Mac_mini_G4": {
@@ -7032,6 +7136,42 @@ const monitorViews = {
     "path": "SVG/Monitor/Philips_VG-8020_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Philips_VG-8020_monitor.webp"
   },
+  "Philips_VG-8020_Phonola": {
+    "display": "CM8500",
+    "name": "Philips CM 8500",
+    "path": "SVG/Monitor/Philips_VG-8020_Phonola_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_VG-8020_Phonola_monitor.webp"
+  },
+  "Philips_VG-8010_Philips": {
+    "display": "CM8500",
+    "name": "Philips CM 8500",
+    "path": "SVG/Monitor/Philips_VG-8010_Philips_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_VG-8010_Philips_monitor.webp"
+  },
+  "Philips_VG-8010_Phonola": {
+    "display": "CM8500",
+    "name": "Philips CM 8500",
+    "path": "SVG/Monitor/Philips_VG-8010_Phonola_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_VG-8010_Phonola_monitor.webp"
+  },
+  "Philips_VG-8010_FR": {
+    "display": "CM8500",
+    "name": "Philips CM 8500",
+    "path": "SVG/Monitor/Philips_VG-8010_FR_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_VG-8010_FR_monitor.webp"
+  },
+  "Philips_VG-8000_Philips": {
+    "display": "CM8500",
+    "name": "Philips CM 8500",
+    "path": "SVG/Monitor/Philips_VG-8000_Philips_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_VG-8000_Philips_monitor.webp"
+  },
+  "Philips_VG-8000_Phonola": {
+    "display": "CM8500",
+    "name": "Philips CM 8500",
+    "path": "SVG/Monitor/Philips_VG-8000_Phonola_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_VG-8000_Phonola_monitor.webp"
+  },
   "Philips_NMS9100_XT_9105": {
     "display": "CM8833",
     "name": "Philips CM8833",
@@ -7062,11 +7202,65 @@ const monitorViews = {
     "path": "SVG/Monitor/Philips_NMS9100_AT_9126_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Philips_NMS9100_AT_9126_monitor.webp"
   },
+  "Philips_NMS8220": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_NMS8220_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_NMS8220_monitor.webp"
+  },
+  "Philips_VG-8235_Philips": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_VG-8235_Philips_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_VG-8235_Philips_monitor.webp"
+  },
+  "Philips_VG-8235_Phonola": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_VG-8235_Phonola_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_VG-8235_Phonola_monitor.webp"
+  },
+  "Philips_NMS8245_Philips": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_NMS8245_Philips_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_NMS8245_Philips_monitor.webp"
+  },
+  "Philips_NMS8245_Phonola": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_NMS8245_Phonola_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_NMS8245_Phonola_monitor.webp"
+  },
   "Philips_NMS8250": {
     "display": "CM8833",
     "name": "Philips CM8833",
     "path": "SVG/Monitor/Philips_NMS8250_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Philips_NMS8250_monitor.webp"
+  },
+  "Philips_NMS8250_8255": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_NMS8250_8255_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_NMS8250_8255_monitor.webp"
+  },
+  "Philips_NMS8280_Philips": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_NMS8280_Philips_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_NMS8280_Philips_monitor.webp"
+  },
+  "Philips_NMS8280_Phonola": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_NMS8280_Phonola_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_NMS8280_Phonola_monitor.webp"
+  },
+  "Philips_NMS8280_Singolo": {
+    "display": "CM8833",
+    "name": "Philips CM8833",
+    "path": "SVG/Monitor/Philips_NMS8280_Singolo_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Philips_NMS8280_Singolo_monitor.webp"
   },
   "ZX_Spectrum_Plus2_AB": {
     "display": "CM8833",
@@ -12466,6 +12660,93 @@ const powerViews = {
   "SVG/More/Philips_VG-8020_pannello.svg": {
     "path": "SVG/Accesi/Philips_VG-8020_pannello_acceso.svg"
   },
+  "SVG/Philips_VG-8020_Phonola.svg": {
+    "path": "SVG/Accesi/Philips_VG-8020_Phonola_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8020_Phonola_acceso.webp"
+  },
+  "SVG/Monitor/Philips_VG-8020_Phonola_monitor.svg": {
+    "path": "SVG/Accesi/Philips_VG-8020_Phonola_monitor_acceso.svg",
+    "label": "MSX BASIC 1.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8020_Phonola_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_VG-8020_Phonola_pannello.svg": {
+    "path": "SVG/Accesi/Philips_VG-8020_Phonola_pannello_acceso.svg"
+  },
+  "SVG/Philips_VG-8010_Philips.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_Philips_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8010_Philips_acceso.webp"
+  },
+  "SVG/Monitor/Philips_VG-8010_Philips_monitor.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_Philips_monitor_acceso.svg",
+    "label": "MSX BASIC 1.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8010_Philips_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_VG-8010_Philips_spie.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_Philips_spie_acceso.svg"
+  },
+  "SVG/More/Philips_VG-8010_Philips_tastiera.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_Philips_tastiera_acceso.svg"
+  },
+  "SVG/Philips_VG-8010_Phonola.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_Phonola_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8010_Phonola_acceso.webp"
+  },
+  "SVG/Monitor/Philips_VG-8010_Phonola_monitor.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_Phonola_monitor_acceso.svg",
+    "label": "MSX BASIC 1.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8010_Phonola_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_VG-8010_Phonola_spie.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_Phonola_spie_acceso.svg"
+  },
+  "SVG/More/Philips_VG-8010_Phonola_tastiera.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_Phonola_tastiera_acceso.svg"
+  },
+  "SVG/Philips_VG-8010_FR.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_FR_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8010_FR_acceso.webp"
+  },
+  "SVG/Monitor/Philips_VG-8010_FR_monitor.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_FR_monitor_acceso.svg",
+    "label": "MSX BASIC 1.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8010_FR_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_VG-8010_FR_spie.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_FR_spie_acceso.svg"
+  },
+  "SVG/More/Philips_VG-8010_FR_tastiera.svg": {
+    "path": "SVG/Accesi/Philips_VG-8010_FR_tastiera_acceso.svg"
+  },
+  "SVG/Philips_VG-8000_Philips.svg": {
+    "path": "SVG/Accesi/Philips_VG-8000_Philips_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8000_Philips_acceso.webp"
+  },
+  "SVG/Monitor/Philips_VG-8000_Philips_monitor.svg": {
+    "path": "SVG/Accesi/Philips_VG-8000_Philips_monitor_acceso.svg",
+    "label": "MSX BASIC 1.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8000_Philips_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_VG-8000_Philips_spie.svg": {
+    "path": "SVG/Accesi/Philips_VG-8000_Philips_spie_acceso.svg"
+  },
+  "SVG/More/Philips_VG-8000_Philips_tastiera.svg": {
+    "path": "SVG/Accesi/Philips_VG-8000_Philips_tastiera_acceso.svg"
+  },
+  "SVG/Philips_VG-8000_Phonola.svg": {
+    "path": "SVG/Accesi/Philips_VG-8000_Phonola_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8000_Phonola_acceso.webp"
+  },
+  "SVG/Monitor/Philips_VG-8000_Phonola_monitor.svg": {
+    "path": "SVG/Accesi/Philips_VG-8000_Phonola_monitor_acceso.svg",
+    "label": "MSX BASIC 1.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8000_Phonola_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_VG-8000_Phonola_spie.svg": {
+    "path": "SVG/Accesi/Philips_VG-8000_Phonola_spie_acceso.svg"
+  },
+  "SVG/More/Philips_VG-8000_Phonola_tastiera.svg": {
+    "path": "SVG/Accesi/Philips_VG-8000_Phonola_tastiera_acceso.svg"
+  },
   "SVG/Philips_NMS9100_XT_9105.svg": {
     "path": "SVG/Accesi/Philips_NMS9100_XT_9105_acceso.svg",
     "thumb": "gallery/thumbs/Accesi/Philips_NMS9100_XT_9105_acceso.webp"
@@ -12541,6 +12822,78 @@ const powerViews = {
   "SVG/More/Philips_NMS9100_AT_9126_tastiera.svg": {
     "path": "SVG/Accesi/Philips_NMS9100_AT_9126_tastiera_acceso.svg"
   },
+  "SVG/Philips_NMS8220.svg": {
+    "path": "SVG/Accesi/Philips_NMS8220_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8220_acceso.webp"
+  },
+  "SVG/Monitor/Philips_NMS8220_monitor.svg": {
+    "path": "SVG/Accesi/Philips_NMS8220_monitor_acceso.svg",
+    "label": "MSX BASIC 2.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8220_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_NMS8220_pannello.svg": {
+    "path": "SVG/Accesi/Philips_NMS8220_pannello_acceso.svg"
+  },
+  "SVG/Philips_VG-8235_Philips.svg": {
+    "path": "SVG/Accesi/Philips_VG-8235_Philips_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8235_Philips_acceso.webp"
+  },
+  "SVG/Monitor/Philips_VG-8235_Philips_monitor.svg": {
+    "path": "SVG/Accesi/Philips_VG-8235_Philips_monitor_acceso.svg",
+    "label": "MSX BASIC 2.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8235_Philips_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_VG-8235_Philips_pannello.svg": {
+    "path": "SVG/Accesi/Philips_VG-8235_Philips_pannello_acceso.svg"
+  },
+  "SVG/More/Philips_VG-8235_Philips_spie.svg": {
+    "path": "SVG/Accesi/Philips_VG-8235_Philips_spie_acceso.svg"
+  },
+  "SVG/Philips_VG-8235_Phonola.svg": {
+    "path": "SVG/Accesi/Philips_VG-8235_Phonola_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8235_Phonola_acceso.webp"
+  },
+  "SVG/Monitor/Philips_VG-8235_Phonola_monitor.svg": {
+    "path": "SVG/Accesi/Philips_VG-8235_Phonola_monitor_acceso.svg",
+    "label": "MSX BASIC 2.0 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_VG-8235_Phonola_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_VG-8235_Phonola_pannello.svg": {
+    "path": "SVG/Accesi/Philips_VG-8235_Phonola_pannello_acceso.svg"
+  },
+  "SVG/More/Philips_VG-8235_Phonola_spie.svg": {
+    "path": "SVG/Accesi/Philips_VG-8235_Phonola_spie_acceso.svg"
+  },
+  "SVG/Philips_NMS8245_Philips.svg": {
+    "path": "SVG/Accesi/Philips_NMS8245_Philips_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8245_Philips_acceso.webp"
+  },
+  "SVG/Monitor/Philips_NMS8245_Philips_monitor.svg": {
+    "path": "SVG/Accesi/Philips_NMS8245_Philips_monitor_acceso.svg",
+    "label": "MSX BASIC 2.1 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8245_Philips_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_NMS8245_Philips_pannello.svg": {
+    "path": "SVG/Accesi/Philips_NMS8245_Philips_pannello_acceso.svg"
+  },
+  "SVG/More/Philips_NMS8245_Philips_spie.svg": {
+    "path": "SVG/Accesi/Philips_NMS8245_Philips_spie_acceso.svg"
+  },
+  "SVG/Philips_NMS8245_Phonola.svg": {
+    "path": "SVG/Accesi/Philips_NMS8245_Phonola_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8245_Phonola_acceso.webp"
+  },
+  "SVG/Monitor/Philips_NMS8245_Phonola_monitor.svg": {
+    "path": "SVG/Accesi/Philips_NMS8245_Phonola_monitor_acceso.svg",
+    "label": "MSX BASIC 2.1 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8245_Phonola_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_NMS8245_Phonola_pannello.svg": {
+    "path": "SVG/Accesi/Philips_NMS8245_Phonola_pannello_acceso.svg"
+  },
+  "SVG/More/Philips_NMS8245_Phonola_spie.svg": {
+    "path": "SVG/Accesi/Philips_NMS8245_Phonola_spie_acceso.svg"
+  },
   "SVG/Philips_NMS8250.svg": {
     "path": "SVG/Accesi/Philips_NMS8250_acceso.svg",
     "thumb": "gallery/thumbs/Accesi/Philips_NMS8250_acceso.webp"
@@ -12550,8 +12903,71 @@ const powerViews = {
     "label": "MSX BASIC 2.1 · 240 × 192",
     "thumb": "gallery/thumbs/Accesi/Philips_NMS8250_monitor_acceso.webp"
   },
+  "SVG/More/Philips_NMS8250_comandi.svg": {
+    "path": "SVG/Accesi/Philips_NMS8250_comandi_acceso.svg"
+  },
   "SVG/More/Philips_NMS8250_frontale.svg": {
     "path": "SVG/Accesi/Philips_NMS8250_frontale_acceso.svg"
+  },
+  "SVG/Philips_NMS8250_8255.svg": {
+    "path": "SVG/Accesi/Philips_NMS8250_8255_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8250_8255_acceso.webp"
+  },
+  "SVG/Monitor/Philips_NMS8250_8255_monitor.svg": {
+    "path": "SVG/Accesi/Philips_NMS8250_8255_monitor_acceso.svg",
+    "label": "MSX BASIC 2.1 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8250_8255_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_NMS8250_8255_comandi.svg": {
+    "path": "SVG/Accesi/Philips_NMS8250_8255_comandi_acceso.svg"
+  },
+  "SVG/More/Philips_NMS8250_8255_frontale.svg": {
+    "path": "SVG/Accesi/Philips_NMS8250_8255_frontale_acceso.svg"
+  },
+  "SVG/Philips_NMS8280_Philips.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Philips_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8280_Philips_acceso.webp"
+  },
+  "SVG/Monitor/Philips_NMS8280_Philips_monitor.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Philips_monitor_acceso.svg",
+    "label": "MSX BASIC 2.1 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8280_Philips_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_NMS8280_Philips_comandi.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Philips_comandi_acceso.svg"
+  },
+  "SVG/More/Philips_NMS8280_Philips_frontale.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Philips_frontale_acceso.svg"
+  },
+  "SVG/Philips_NMS8280_Phonola.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Phonola_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8280_Phonola_acceso.webp"
+  },
+  "SVG/Monitor/Philips_NMS8280_Phonola_monitor.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Phonola_monitor_acceso.svg",
+    "label": "MSX BASIC 2.1 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8280_Phonola_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_NMS8280_Phonola_comandi.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Phonola_comandi_acceso.svg"
+  },
+  "SVG/More/Philips_NMS8280_Phonola_frontale.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Phonola_frontale_acceso.svg"
+  },
+  "SVG/Philips_NMS8280_Singolo.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Singolo_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8280_Singolo_acceso.webp"
+  },
+  "SVG/Monitor/Philips_NMS8280_Singolo_monitor.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Singolo_monitor_acceso.svg",
+    "label": "MSX BASIC 2.1 · 240 × 192",
+    "thumb": "gallery/thumbs/Accesi/Philips_NMS8280_Singolo_monitor_acceso.webp"
+  },
+  "SVG/More/Philips_NMS8280_Singolo_comandi.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Singolo_comandi_acceso.svg"
+  },
+  "SVG/More/Philips_NMS8280_Singolo_frontale.svg": {
+    "path": "SVG/Accesi/Philips_NMS8280_Singolo_frontale_acceso.svg"
   },
   "SVG/ZX_Spectrum_Plus2_AB.svg": {
     "path": "SVG/Accesi/ZX_Spectrum_Plus2_AB_acceso.svg",
@@ -18167,16 +18583,31 @@ const assetVersions = {
   "SVG/Panasonic_FSA1WX.svg": "9272c5dbcf73",
   "SVG/Philips_CDi_450.svg": "e402e9b12a1f",
   "SVG/Philips_G7000.svg": "b989f527cc62",
-  "SVG/Philips_NMS8250.svg": "da5e62fa8086",
+  "SVG/Philips_NMS8220.svg": "e4afd21ef66a",
+  "SVG/Philips_NMS8245_Philips.svg": "892d355818da",
+  "SVG/Philips_NMS8245_Phonola.svg": "c496e8f759b5",
+  "SVG/Philips_NMS8250.svg": "a77f24daf1d5",
+  "SVG/Philips_NMS8250_8255.svg": "029c8316d472",
+  "SVG/Philips_NMS8280_Philips.svg": "38cf0c08c506",
+  "SVG/Philips_NMS8280_Phonola.svg": "0068948cbabd",
+  "SVG/Philips_NMS8280_Singolo.svg": "16342f4a35b1",
   "SVG/Philips_NMS9100_AT_9120.svg": "66832cfc5a1c",
   "SVG/Philips_NMS9100_AT_9126.svg": "6f8040ba47ac",
   "SVG/Philips_NMS9100_XT_9105.svg": "ddf32a9ad84f",
   "SVG/Philips_NMS9100_XT_9110.svg": "c73631a95e34",
   "SVG/Philips_NMS9100_XT_9111.svg": "f440576be2df",
-  "SVG/Philips_P2000C.svg": "46b9c46a6b28",
+  "SVG/Philips_P2000C.svg": "05ca33ef84d3",
   "SVG/Philips_P2000M.svg": "daa5f935644e",
   "SVG/Philips_P2000T.svg": "e30661341d5b",
+  "SVG/Philips_VG-8000_Philips.svg": "944640f34c03",
+  "SVG/Philips_VG-8000_Phonola.svg": "f500747e74fa",
+  "SVG/Philips_VG-8010_FR.svg": "00ec2415a1a4",
+  "SVG/Philips_VG-8010_Philips.svg": "28bbcf856643",
+  "SVG/Philips_VG-8010_Phonola.svg": "2d7153e6211a",
   "SVG/Philips_VG-8020.svg": "53292c987720",
+  "SVG/Philips_VG-8020_Phonola.svg": "21f5e0a337d3",
+  "SVG/Philips_VG-8235_Philips.svg": "e8214b091e4c",
+  "SVG/Philips_VG-8235_Phonola.svg": "9debf3b61374",
   "SVG/Philips_VG5000_Philips.svg": "96bae85fe21a",
   "SVG/Philips_VG5000_Radiola.svg": "bd9912932890",
   "SVG/Philips_VG5000_Schneider.svg": "5744e1e84b53",
@@ -20684,8 +21115,54 @@ const assetVersions = {
   "SVG/More/Philips_G7000_joystick.svg": "1f51d8bf2b46",
   "SVG/More/Philips_G7000_pannello.svg": "f85bfe2d57f7",
   "SVG/More/Philips_G7000_tastiera.svg": "42fbeafbec75",
-  "SVG/More/Philips_NMS8250_frontale.svg": "5d2feec88a0f",
-  "SVG/More/Philips_NMS8250_tastiera.svg": "e2aa75e46129",
+  "SVG/More/Philips_NMS8220_cursori.svg": "31e36995b9c2",
+  "SVG/More/Philips_NMS8220_pannello.svg": "14ea3817a5a6",
+  "SVG/More/Philips_NMS8220_tastiera.svg": "53bd73a3375d",
+  "SVG/More/Philips_NMS8245_Philips_cartuccia.svg": "8d29f53b7882",
+  "SVG/More/Philips_NMS8245_Philips_cursori.svg": "8fb04049493e",
+  "SVG/More/Philips_NMS8245_Philips_pannello.svg": "59c76f526398",
+  "SVG/More/Philips_NMS8245_Philips_spie.svg": "f38d9f8aa1c9",
+  "SVG/More/Philips_NMS8245_Philips_tastiera.svg": "1da6e0374ae0",
+  "SVG/More/Philips_NMS8245_Phonola_cartuccia.svg": "3181055ab09c",
+  "SVG/More/Philips_NMS8245_Phonola_cursori.svg": "0a3eae42c171",
+  "SVG/More/Philips_NMS8245_Phonola_pannello.svg": "2edd8ee26625",
+  "SVG/More/Philips_NMS8245_Phonola_spie.svg": "9db9bcb197eb",
+  "SVG/More/Philips_NMS8245_Phonola_tastiera.svg": "615d201cd65e",
+  "SVG/More/Philips_NMS8250_8255_comandi.svg": "3eafe0503928",
+  "SVG/More/Philips_NMS8250_8255_frontale.svg": "41f8cc5f8b10",
+  "SVG/More/Philips_NMS8250_8255_lettore.svg": "d2362db04ad9",
+  "SVG/More/Philips_NMS8250_8255_targhetta.svg": "2a18e191a12c",
+  "SVG/More/Philips_NMS8250_8255_tastiera.svg": "8d4dfea0caca",
+  "SVG/More/Philips_NMS8250_8255_tastierino.svg": "37f2f1f4aaa3",
+  "SVG/More/Philips_NMS8250_8255_unita.svg": "c2daebb9d82b",
+  "SVG/More/Philips_NMS8250_comandi.svg": "46cfa9fd5807",
+  "SVG/More/Philips_NMS8250_frontale.svg": "2b1465b39fe6",
+  "SVG/More/Philips_NMS8250_lettore.svg": "af25f2e3f582",
+  "SVG/More/Philips_NMS8250_targhetta.svg": "e76565b0b404",
+  "SVG/More/Philips_NMS8250_tastiera.svg": "06d175226282",
+  "SVG/More/Philips_NMS8250_tastierino.svg": "43851ccae3d5",
+  "SVG/More/Philips_NMS8250_unita.svg": "7141f0a8f107",
+  "SVG/More/Philips_NMS8280_Philips_comandi.svg": "dc90b37d4ce8",
+  "SVG/More/Philips_NMS8280_Philips_frontale.svg": "d4c8e4a01a3f",
+  "SVG/More/Philips_NMS8280_Philips_lettore.svg": "d9e38342ac96",
+  "SVG/More/Philips_NMS8280_Philips_targhetta.svg": "3c59d778d7cc",
+  "SVG/More/Philips_NMS8280_Philips_tastiera.svg": "c59b7ed8685e",
+  "SVG/More/Philips_NMS8280_Philips_tastierino.svg": "8c9f074fe1c3",
+  "SVG/More/Philips_NMS8280_Philips_unita.svg": "33e96fdebfa0",
+  "SVG/More/Philips_NMS8280_Phonola_comandi.svg": "bd1bcdfc99ea",
+  "SVG/More/Philips_NMS8280_Phonola_frontale.svg": "d8baef1761c2",
+  "SVG/More/Philips_NMS8280_Phonola_lettore.svg": "1aad5dc4537f",
+  "SVG/More/Philips_NMS8280_Phonola_targhetta.svg": "d62707ceb41b",
+  "SVG/More/Philips_NMS8280_Phonola_tastiera.svg": "e1e1e495fdec",
+  "SVG/More/Philips_NMS8280_Phonola_tastierino.svg": "4eac35351648",
+  "SVG/More/Philips_NMS8280_Phonola_unita.svg": "5cc47c4b831e",
+  "SVG/More/Philips_NMS8280_Singolo_comandi.svg": "dc90b37d4ce8",
+  "SVG/More/Philips_NMS8280_Singolo_frontale.svg": "e6d671074326",
+  "SVG/More/Philips_NMS8280_Singolo_lettore.svg": "d9e38342ac96",
+  "SVG/More/Philips_NMS8280_Singolo_targhetta.svg": "3c59d778d7cc",
+  "SVG/More/Philips_NMS8280_Singolo_tastiera.svg": "c59b7ed8685e",
+  "SVG/More/Philips_NMS8280_Singolo_tastierino.svg": "8c9f074fe1c3",
+  "SVG/More/Philips_NMS8280_Singolo_unita.svg": "33e96fdebfa0",
   "SVG/More/Philips_NMS9100_AT_9120_frontale.svg": "6245f52dd034",
   "SVG/More/Philips_NMS9100_AT_9120_targhetta.svg": "e3aecda21514",
   "SVG/More/Philips_NMS9100_AT_9120_tastiera.svg": "d3067644e4cd",
@@ -20707,9 +21184,9 @@ const assetVersions = {
   "SVG/More/Philips_NMS9100_XT_9111_tastiera.svg": "8d238467efba",
   "SVG/More/Philips_NMS9100_XT_9111_unita.svg": "278c9615d474",
   "SVG/More/Philips_P2000C_chiuso.svg": "8810af30dea9",
-  "SVG/More/Philips_P2000C_frontale.svg": "34f9b73cada1",
-  "SVG/More/Philips_P2000C_lettore.svg": "34c93784ab8b",
-  "SVG/More/Philips_P2000C_monitor.svg": "d7263bdafc21",
+  "SVG/More/Philips_P2000C_frontale.svg": "1a8fb936ccbd",
+  "SVG/More/Philips_P2000C_lettore.svg": "c7e9e93d759a",
+  "SVG/More/Philips_P2000C_monitor.svg": "2ab971d14555",
   "SVG/More/Philips_P2000C_tastiera.svg": "b3ddf3a6964d",
   "SVG/More/Philips_P2000M_cartuccia.svg": "6c742d8f0201",
   "SVG/More/Philips_P2000M_modello.svg": "fb1a970c7d46",
@@ -20719,9 +21196,37 @@ const assetVersions = {
   "SVG/More/Philips_P2000T_modello.svg": "ed5c220a204a",
   "SVG/More/Philips_P2000T_registratore.svg": "dc0b3cef3da1",
   "SVG/More/Philips_P2000T_tastiera.svg": "c3f97c4d241d",
+  "SVG/More/Philips_VG-8000_Philips_pannello.svg": "8f5bf50cc0f4",
+  "SVG/More/Philips_VG-8000_Philips_spie.svg": "00f43d37c009",
+  "SVG/More/Philips_VG-8000_Philips_tastiera.svg": "fc1976325102",
+  "SVG/More/Philips_VG-8000_Phonola_pannello.svg": "220f88995cf8",
+  "SVG/More/Philips_VG-8000_Phonola_spie.svg": "44a6ee4eb42e",
+  "SVG/More/Philips_VG-8000_Phonola_tastiera.svg": "9c96c93eaa8e",
+  "SVG/More/Philips_VG-8010_FR_pannello.svg": "d092a37e74b4",
+  "SVG/More/Philips_VG-8010_FR_spie.svg": "53bf28a90853",
+  "SVG/More/Philips_VG-8010_FR_tastiera.svg": "ff71f77dcf63",
+  "SVG/More/Philips_VG-8010_Philips_pannello.svg": "c699381ccaf7",
+  "SVG/More/Philips_VG-8010_Philips_spie.svg": "7ef065d14ec5",
+  "SVG/More/Philips_VG-8010_Philips_tastiera.svg": "d5261f2e7666",
+  "SVG/More/Philips_VG-8010_Phonola_pannello.svg": "9819237c0410",
+  "SVG/More/Philips_VG-8010_Phonola_spie.svg": "f263060da448",
+  "SVG/More/Philips_VG-8010_Phonola_tastiera.svg": "45c2cd2bc0bd",
+  "SVG/More/Philips_VG-8020_Phonola_cursori.svg": "b35a126e36ed",
+  "SVG/More/Philips_VG-8020_Phonola_pannello.svg": "995bb90c4903",
+  "SVG/More/Philips_VG-8020_Phonola_tastiera.svg": "99d62e936da9",
   "SVG/More/Philips_VG-8020_cursori.svg": "d67d444132b3",
   "SVG/More/Philips_VG-8020_pannello.svg": "1b80c041930d",
   "SVG/More/Philips_VG-8020_tastiera.svg": "e21f35375f8c",
+  "SVG/More/Philips_VG-8235_Philips_cartuccia.svg": "e753956d069a",
+  "SVG/More/Philips_VG-8235_Philips_cursori.svg": "9ab7713ceec9",
+  "SVG/More/Philips_VG-8235_Philips_pannello.svg": "29e2db5e00a8",
+  "SVG/More/Philips_VG-8235_Philips_spie.svg": "140f04c9ab47",
+  "SVG/More/Philips_VG-8235_Philips_tastiera.svg": "0c70565a7fb0",
+  "SVG/More/Philips_VG-8235_Phonola_cartuccia.svg": "580021e90a83",
+  "SVG/More/Philips_VG-8235_Phonola_cursori.svg": "a89424683ccb",
+  "SVG/More/Philips_VG-8235_Phonola_pannello.svg": "0bfd9ebeeaea",
+  "SVG/More/Philips_VG-8235_Phonola_spie.svg": "703a4c8ecf59",
+  "SVG/More/Philips_VG-8235_Phonola_tastiera.svg": "5a82ba60a29c",
   "SVG/More/Philips_VG5000_Philips_targhetta.svg": "63308e0cac3a",
   "SVG/More/Philips_VG5000_Philips_tastiera.svg": "a0f0a3911dd6",
   "SVG/More/Philips_VG5000_Radiola_targhetta.svg": "99d6e5010da4",
@@ -22731,6 +23236,18 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Philips_YES_monitor.webp": "641613b02052",
   "SVG/Monitor/Philips_VG-8020_monitor.svg": "a24b666e0d64",
   "gallery/thumbs/Monitor/Philips_VG-8020_monitor.webp": "e9580ae272ed",
+  "SVG/Monitor/Philips_VG-8020_Phonola_monitor.svg": "4a275c580e5b",
+  "gallery/thumbs/Monitor/Philips_VG-8020_Phonola_monitor.webp": "904362725aa7",
+  "SVG/Monitor/Philips_VG-8010_Philips_monitor.svg": "7925985a6a85",
+  "gallery/thumbs/Monitor/Philips_VG-8010_Philips_monitor.webp": "d515f35ac72a",
+  "SVG/Monitor/Philips_VG-8010_Phonola_monitor.svg": "d7a5052fbfd8",
+  "gallery/thumbs/Monitor/Philips_VG-8010_Phonola_monitor.webp": "21b4d43c0ddd",
+  "SVG/Monitor/Philips_VG-8010_FR_monitor.svg": "8bb8ca48b23c",
+  "gallery/thumbs/Monitor/Philips_VG-8010_FR_monitor.webp": "76619e9859f4",
+  "SVG/Monitor/Philips_VG-8000_Philips_monitor.svg": "6088b0c4c1b6",
+  "gallery/thumbs/Monitor/Philips_VG-8000_Philips_monitor.webp": "20563e209e47",
+  "SVG/Monitor/Philips_VG-8000_Phonola_monitor.svg": "6ddbee48570d",
+  "gallery/thumbs/Monitor/Philips_VG-8000_Phonola_monitor.webp": "9adade64c0bb",
   "SVG/Monitor/Philips_NMS9100_XT_9105_monitor.svg": "d3f8e007a86e",
   "gallery/thumbs/Monitor/Philips_NMS9100_XT_9105_monitor.webp": "30eb85598a89",
   "SVG/Monitor/Philips_NMS9100_XT_9110_monitor.svg": "c5c41a7bd489",
@@ -22741,8 +23258,26 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Philips_NMS9100_AT_9120_monitor.webp": "5bc02fb8eacc",
   "SVG/Monitor/Philips_NMS9100_AT_9126_monitor.svg": "9cdb561edc90",
   "gallery/thumbs/Monitor/Philips_NMS9100_AT_9126_monitor.webp": "828cf9e6936d",
-  "SVG/Monitor/Philips_NMS8250_monitor.svg": "2cc3e333d561",
-  "gallery/thumbs/Monitor/Philips_NMS8250_monitor.webp": "3ad1653dce76",
+  "SVG/Monitor/Philips_NMS8220_monitor.svg": "1b67179eafe0",
+  "gallery/thumbs/Monitor/Philips_NMS8220_monitor.webp": "428edf9f39f1",
+  "SVG/Monitor/Philips_VG-8235_Philips_monitor.svg": "fefa0ae04364",
+  "gallery/thumbs/Monitor/Philips_VG-8235_Philips_monitor.webp": "be6a7c6a7325",
+  "SVG/Monitor/Philips_VG-8235_Phonola_monitor.svg": "33a604fd43fa",
+  "gallery/thumbs/Monitor/Philips_VG-8235_Phonola_monitor.webp": "4256844c2a05",
+  "SVG/Monitor/Philips_NMS8245_Philips_monitor.svg": "fecf5d34fa91",
+  "gallery/thumbs/Monitor/Philips_NMS8245_Philips_monitor.webp": "06bdf6d78d5e",
+  "SVG/Monitor/Philips_NMS8245_Phonola_monitor.svg": "77ee3572c5ba",
+  "gallery/thumbs/Monitor/Philips_NMS8245_Phonola_monitor.webp": "9c7dcc1d0ec4",
+  "SVG/Monitor/Philips_NMS8250_monitor.svg": "d989b16401ac",
+  "gallery/thumbs/Monitor/Philips_NMS8250_monitor.webp": "fabacb56a3d2",
+  "SVG/Monitor/Philips_NMS8250_8255_monitor.svg": "98fabb5acb4b",
+  "gallery/thumbs/Monitor/Philips_NMS8250_8255_monitor.webp": "93be99d365eb",
+  "SVG/Monitor/Philips_NMS8280_Philips_monitor.svg": "11eadd8a5ad0",
+  "gallery/thumbs/Monitor/Philips_NMS8280_Philips_monitor.webp": "7d879134aaba",
+  "SVG/Monitor/Philips_NMS8280_Phonola_monitor.svg": "4d79e562230d",
+  "gallery/thumbs/Monitor/Philips_NMS8280_Phonola_monitor.webp": "07a2fe13c265",
+  "SVG/Monitor/Philips_NMS8280_Singolo_monitor.svg": "b584f9e70666",
+  "gallery/thumbs/Monitor/Philips_NMS8280_Singolo_monitor.webp": "9a14d1585695",
   "SVG/Monitor/ZX_Spectrum_Plus2_AB_monitor.svg": "1c1b50ad42f7",
   "gallery/thumbs/Monitor/ZX_Spectrum_Plus2_AB_monitor.webp": "725077b2e934",
   "SVG/Monitor/ZX_Spectrum_Plus3_monitor.svg": "4fe9b2d5bbc6",
@@ -24680,10 +25215,10 @@ const assetVersions = {
   "gallery/thumbs/Accesi/Acorn_Elk_Plus1_monitor_acceso.webp": "547f47739b7f",
   "SVG/Accesi/Acorn_Electron_monitor_acceso.svg": "8b5f2144e1fc",
   "gallery/thumbs/Accesi/Acorn_Electron_monitor_acceso.webp": "60d38efa5681",
-  "SVG/Accesi/Philips_P2000C_acceso.svg": "4f65067f6df1",
-  "gallery/thumbs/Accesi/Philips_P2000C_acceso.webp": "481f431eb933",
-  "SVG/Accesi/Philips_P2000C_frontale_acceso.svg": "9efc7b0707e1",
-  "SVG/Accesi/Philips_P2000C_monitor_acceso.svg": "e68898cb8833",
+  "SVG/Accesi/Philips_P2000C_acceso.svg": "c00fbe4a9aad",
+  "gallery/thumbs/Accesi/Philips_P2000C_acceso.webp": "5868c71a1a85",
+  "SVG/Accesi/Philips_P2000C_frontale_acceso.svg": "a0b8efd4dd3b",
+  "SVG/Accesi/Philips_P2000C_monitor_acceso.svg": "18a6698beefc",
   "SVG/Accesi/Philips_VG5000_Philips_acceso.svg": "11f4520b6d4c",
   "gallery/thumbs/Accesi/Philips_VG5000_Philips_acceso.webp": "c42bf8b1571b",
   "SVG/Accesi/Philips_VG5000_Philips_monitor_acceso.svg": "ad33f1eb575e",
@@ -24711,6 +25246,41 @@ const assetVersions = {
   "SVG/Accesi/Philips_VG-8020_monitor_acceso.svg": "f966a4f1aae0",
   "gallery/thumbs/Accesi/Philips_VG-8020_monitor_acceso.webp": "fa366f79df82",
   "SVG/Accesi/Philips_VG-8020_pannello_acceso.svg": "924bd9f0f125",
+  "SVG/Accesi/Philips_VG-8020_Phonola_acceso.svg": "7dd57f6f3c5e",
+  "gallery/thumbs/Accesi/Philips_VG-8020_Phonola_acceso.webp": "a9ef0f30d59a",
+  "SVG/Accesi/Philips_VG-8020_Phonola_monitor_acceso.svg": "6443e6b02983",
+  "gallery/thumbs/Accesi/Philips_VG-8020_Phonola_monitor_acceso.webp": "3e4d4f6d6a13",
+  "SVG/Accesi/Philips_VG-8020_Phonola_pannello_acceso.svg": "8731f0cf08a8",
+  "SVG/Accesi/Philips_VG-8010_Philips_acceso.svg": "4a0d2859c95b",
+  "gallery/thumbs/Accesi/Philips_VG-8010_Philips_acceso.webp": "d529c1f71fc5",
+  "SVG/Accesi/Philips_VG-8010_Philips_monitor_acceso.svg": "620d15ee78e3",
+  "gallery/thumbs/Accesi/Philips_VG-8010_Philips_monitor_acceso.webp": "d099a83de76a",
+  "SVG/Accesi/Philips_VG-8010_Philips_spie_acceso.svg": "193c20b8155e",
+  "SVG/Accesi/Philips_VG-8010_Philips_tastiera_acceso.svg": "86db8a10642c",
+  "SVG/Accesi/Philips_VG-8010_Phonola_acceso.svg": "73312ac26949",
+  "gallery/thumbs/Accesi/Philips_VG-8010_Phonola_acceso.webp": "b0c34632b4f2",
+  "SVG/Accesi/Philips_VG-8010_Phonola_monitor_acceso.svg": "237723df811f",
+  "gallery/thumbs/Accesi/Philips_VG-8010_Phonola_monitor_acceso.webp": "e1668dbf40c9",
+  "SVG/Accesi/Philips_VG-8010_Phonola_spie_acceso.svg": "e5c328dfc98a",
+  "SVG/Accesi/Philips_VG-8010_Phonola_tastiera_acceso.svg": "9b6f79a14f32",
+  "SVG/Accesi/Philips_VG-8010_FR_acceso.svg": "321e02611ec7",
+  "gallery/thumbs/Accesi/Philips_VG-8010_FR_acceso.webp": "d64a42cce778",
+  "SVG/Accesi/Philips_VG-8010_FR_monitor_acceso.svg": "8656d13e63a9",
+  "gallery/thumbs/Accesi/Philips_VG-8010_FR_monitor_acceso.webp": "a3b00f206834",
+  "SVG/Accesi/Philips_VG-8010_FR_spie_acceso.svg": "08e60ee0592f",
+  "SVG/Accesi/Philips_VG-8010_FR_tastiera_acceso.svg": "6e8637fc2ff8",
+  "SVG/Accesi/Philips_VG-8000_Philips_acceso.svg": "f6c7b8e4ebeb",
+  "gallery/thumbs/Accesi/Philips_VG-8000_Philips_acceso.webp": "41bcdbc68e1c",
+  "SVG/Accesi/Philips_VG-8000_Philips_monitor_acceso.svg": "4b3232c93a49",
+  "gallery/thumbs/Accesi/Philips_VG-8000_Philips_monitor_acceso.webp": "a34005660dbb",
+  "SVG/Accesi/Philips_VG-8000_Philips_spie_acceso.svg": "0aca65599a5b",
+  "SVG/Accesi/Philips_VG-8000_Philips_tastiera_acceso.svg": "6aaed8d5bc00",
+  "SVG/Accesi/Philips_VG-8000_Phonola_acceso.svg": "dc7b72b54de9",
+  "gallery/thumbs/Accesi/Philips_VG-8000_Phonola_acceso.webp": "923962941391",
+  "SVG/Accesi/Philips_VG-8000_Phonola_monitor_acceso.svg": "cc2b4a939e1b",
+  "gallery/thumbs/Accesi/Philips_VG-8000_Phonola_monitor_acceso.webp": "8193aa9e6d2c",
+  "SVG/Accesi/Philips_VG-8000_Phonola_spie_acceso.svg": "4a4eac336d92",
+  "SVG/Accesi/Philips_VG-8000_Phonola_tastiera_acceso.svg": "310186376b7f",
   "SVG/Accesi/Philips_NMS9100_XT_9105_acceso.svg": "ab5a90a6b895",
   "gallery/thumbs/Accesi/Philips_NMS9100_XT_9105_acceso.webp": "636ec93883bb",
   "SVG/Accesi/Philips_NMS9100_XT_9105_monitor_acceso.svg": "2ced848b14b4",
@@ -24741,11 +25311,65 @@ const assetVersions = {
   "gallery/thumbs/Accesi/Philips_NMS9100_AT_9126_monitor_acceso.webp": "24f708d1bd9c",
   "SVG/Accesi/Philips_NMS9100_AT_9126_frontale_acceso.svg": "bb147fb0503c",
   "SVG/Accesi/Philips_NMS9100_AT_9126_tastiera_acceso.svg": "9725ae0b480f",
-  "SVG/Accesi/Philips_NMS8250_acceso.svg": "5634fe4131db",
-  "gallery/thumbs/Accesi/Philips_NMS8250_acceso.webp": "d6193da72c49",
-  "SVG/Accesi/Philips_NMS8250_monitor_acceso.svg": "0ef180b9c16e",
-  "gallery/thumbs/Accesi/Philips_NMS8250_monitor_acceso.webp": "62d2d2c98fd3",
-  "SVG/Accesi/Philips_NMS8250_frontale_acceso.svg": "28e48ce5ea16",
+  "SVG/Accesi/Philips_NMS8220_acceso.svg": "047d9cd5b1ed",
+  "gallery/thumbs/Accesi/Philips_NMS8220_acceso.webp": "3306b6113a13",
+  "SVG/Accesi/Philips_NMS8220_monitor_acceso.svg": "15375f254bf3",
+  "gallery/thumbs/Accesi/Philips_NMS8220_monitor_acceso.webp": "3747215a3161",
+  "SVG/Accesi/Philips_NMS8220_pannello_acceso.svg": "3b459b4215f4",
+  "SVG/Accesi/Philips_VG-8235_Philips_acceso.svg": "d84e52904a44",
+  "gallery/thumbs/Accesi/Philips_VG-8235_Philips_acceso.webp": "93974409cad3",
+  "SVG/Accesi/Philips_VG-8235_Philips_monitor_acceso.svg": "2b0ae3094c66",
+  "gallery/thumbs/Accesi/Philips_VG-8235_Philips_monitor_acceso.webp": "d2c2dd150b58",
+  "SVG/Accesi/Philips_VG-8235_Philips_pannello_acceso.svg": "05fbf7efc71a",
+  "SVG/Accesi/Philips_VG-8235_Philips_spie_acceso.svg": "0fe0d1553fdf",
+  "SVG/Accesi/Philips_VG-8235_Phonola_acceso.svg": "d2b3ebf8241c",
+  "gallery/thumbs/Accesi/Philips_VG-8235_Phonola_acceso.webp": "5d8ce5a72aca",
+  "SVG/Accesi/Philips_VG-8235_Phonola_monitor_acceso.svg": "3fc6c2803bda",
+  "gallery/thumbs/Accesi/Philips_VG-8235_Phonola_monitor_acceso.webp": "c7f3991f9b2d",
+  "SVG/Accesi/Philips_VG-8235_Phonola_pannello_acceso.svg": "e85064cf6e88",
+  "SVG/Accesi/Philips_VG-8235_Phonola_spie_acceso.svg": "2ca1dd150789",
+  "SVG/Accesi/Philips_NMS8245_Philips_acceso.svg": "13cf32bd5f50",
+  "gallery/thumbs/Accesi/Philips_NMS8245_Philips_acceso.webp": "c7cd7f2e61b9",
+  "SVG/Accesi/Philips_NMS8245_Philips_monitor_acceso.svg": "b0aa1dbdc742",
+  "gallery/thumbs/Accesi/Philips_NMS8245_Philips_monitor_acceso.webp": "822314dce6f8",
+  "SVG/Accesi/Philips_NMS8245_Philips_pannello_acceso.svg": "9820d89c0e10",
+  "SVG/Accesi/Philips_NMS8245_Philips_spie_acceso.svg": "16236d4dc27d",
+  "SVG/Accesi/Philips_NMS8245_Phonola_acceso.svg": "00d479b5a71f",
+  "gallery/thumbs/Accesi/Philips_NMS8245_Phonola_acceso.webp": "853c7e580988",
+  "SVG/Accesi/Philips_NMS8245_Phonola_monitor_acceso.svg": "b4ed1271d006",
+  "gallery/thumbs/Accesi/Philips_NMS8245_Phonola_monitor_acceso.webp": "8fdcd97be85c",
+  "SVG/Accesi/Philips_NMS8245_Phonola_pannello_acceso.svg": "1c90f6a8d41f",
+  "SVG/Accesi/Philips_NMS8245_Phonola_spie_acceso.svg": "816fed555156",
+  "SVG/Accesi/Philips_NMS8250_acceso.svg": "a7b8f8a56007",
+  "gallery/thumbs/Accesi/Philips_NMS8250_acceso.webp": "40d418dd4d98",
+  "SVG/Accesi/Philips_NMS8250_monitor_acceso.svg": "f2f0e1bb1eee",
+  "gallery/thumbs/Accesi/Philips_NMS8250_monitor_acceso.webp": "02dbcdf79c03",
+  "SVG/Accesi/Philips_NMS8250_comandi_acceso.svg": "53a84b89ffa5",
+  "SVG/Accesi/Philips_NMS8250_frontale_acceso.svg": "1ce56219a78b",
+  "SVG/Accesi/Philips_NMS8250_8255_acceso.svg": "852b99949cf1",
+  "gallery/thumbs/Accesi/Philips_NMS8250_8255_acceso.webp": "c7c123667393",
+  "SVG/Accesi/Philips_NMS8250_8255_monitor_acceso.svg": "2c2c2433843a",
+  "gallery/thumbs/Accesi/Philips_NMS8250_8255_monitor_acceso.webp": "63136fb581fb",
+  "SVG/Accesi/Philips_NMS8250_8255_comandi_acceso.svg": "c075e1a7f91e",
+  "SVG/Accesi/Philips_NMS8250_8255_frontale_acceso.svg": "8965f8dd69ff",
+  "SVG/Accesi/Philips_NMS8280_Philips_acceso.svg": "1d5d25799f12",
+  "gallery/thumbs/Accesi/Philips_NMS8280_Philips_acceso.webp": "6c12f7c4f783",
+  "SVG/Accesi/Philips_NMS8280_Philips_monitor_acceso.svg": "3f62c7c3ca97",
+  "gallery/thumbs/Accesi/Philips_NMS8280_Philips_monitor_acceso.webp": "ccdbac92feb9",
+  "SVG/Accesi/Philips_NMS8280_Philips_comandi_acceso.svg": "d1c24aeb3c03",
+  "SVG/Accesi/Philips_NMS8280_Philips_frontale_acceso.svg": "22b021ec323b",
+  "SVG/Accesi/Philips_NMS8280_Phonola_acceso.svg": "39fd9c757e35",
+  "gallery/thumbs/Accesi/Philips_NMS8280_Phonola_acceso.webp": "900e8370afe3",
+  "SVG/Accesi/Philips_NMS8280_Phonola_monitor_acceso.svg": "360b51e2bb54",
+  "gallery/thumbs/Accesi/Philips_NMS8280_Phonola_monitor_acceso.webp": "ec77f0262758",
+  "SVG/Accesi/Philips_NMS8280_Phonola_comandi_acceso.svg": "834beb423abf",
+  "SVG/Accesi/Philips_NMS8280_Phonola_frontale_acceso.svg": "83ecdf857e57",
+  "SVG/Accesi/Philips_NMS8280_Singolo_acceso.svg": "0d3ebdd1e7e9",
+  "gallery/thumbs/Accesi/Philips_NMS8280_Singolo_acceso.webp": "526a0103b04b",
+  "SVG/Accesi/Philips_NMS8280_Singolo_monitor_acceso.svg": "fb3331794940",
+  "gallery/thumbs/Accesi/Philips_NMS8280_Singolo_monitor_acceso.webp": "a763d0a00d6f",
+  "SVG/Accesi/Philips_NMS8280_Singolo_comandi_acceso.svg": "d1c24aeb3c03",
+  "SVG/Accesi/Philips_NMS8280_Singolo_frontale_acceso.svg": "34a164c31c52",
   "SVG/Accesi/ZX_Spectrum_Plus2_AB_acceso.svg": "fe204edbd158",
   "gallery/thumbs/Accesi/ZX_Spectrum_Plus2_AB_acceso.webp": "47d090b18a9c",
   "SVG/Accesi/ZX_Spectrum_Plus2_AB_monitor_acceso.svg": "e42b83a3287c",
@@ -27151,16 +27775,31 @@ const assetVersions = {
   "gallery/thumbs/Panasonic_FSA1WX.webp": "e11080619f48",
   "gallery/thumbs/Philips_CDi_450.webp": "56464f96811d",
   "gallery/thumbs/Philips_G7000.webp": "390962f32d10",
-  "gallery/thumbs/Philips_NMS8250.webp": "2ef162a57dfc",
+  "gallery/thumbs/Philips_NMS8220.webp": "0df163670897",
+  "gallery/thumbs/Philips_NMS8245_Philips.webp": "2e1d56e147cb",
+  "gallery/thumbs/Philips_NMS8245_Phonola.webp": "9cac95324e84",
+  "gallery/thumbs/Philips_NMS8250.webp": "d4fbaa38d4ae",
+  "gallery/thumbs/Philips_NMS8250_8255.webp": "298396c61f54",
+  "gallery/thumbs/Philips_NMS8280_Philips.webp": "5b6a48793ec5",
+  "gallery/thumbs/Philips_NMS8280_Phonola.webp": "3b349a22be1c",
+  "gallery/thumbs/Philips_NMS8280_Singolo.webp": "03e8d2239746",
   "gallery/thumbs/Philips_NMS9100_AT_9120.webp": "71bb4161efb4",
   "gallery/thumbs/Philips_NMS9100_AT_9126.webp": "890e658c682c",
   "gallery/thumbs/Philips_NMS9100_XT_9105.webp": "04471edaecaf",
   "gallery/thumbs/Philips_NMS9100_XT_9110.webp": "873bac1e27f0",
   "gallery/thumbs/Philips_NMS9100_XT_9111.webp": "56a8438fb0ff",
-  "gallery/thumbs/Philips_P2000C.webp": "430a136f9bfc",
+  "gallery/thumbs/Philips_P2000C.webp": "ea39cc394912",
   "gallery/thumbs/Philips_P2000M.webp": "8576c5c1cff0",
   "gallery/thumbs/Philips_P2000T.webp": "7a1b372392b8",
+  "gallery/thumbs/Philips_VG-8000_Philips.webp": "c8f942787f81",
+  "gallery/thumbs/Philips_VG-8000_Phonola.webp": "93a8a60394b0",
+  "gallery/thumbs/Philips_VG-8010_FR.webp": "1f6d2919836d",
+  "gallery/thumbs/Philips_VG-8010_Philips.webp": "97be0e8cfaea",
+  "gallery/thumbs/Philips_VG-8010_Phonola.webp": "91b5bcbbe8a3",
   "gallery/thumbs/Philips_VG-8020.webp": "20b15a68fdf4",
+  "gallery/thumbs/Philips_VG-8020_Phonola.webp": "99a870a67584",
+  "gallery/thumbs/Philips_VG-8235_Philips.webp": "be9a34446dff",
+  "gallery/thumbs/Philips_VG-8235_Phonola.webp": "25a52cacce81",
   "gallery/thumbs/Philips_VG5000_Philips.webp": "b1ab531228ff",
   "gallery/thumbs/Philips_VG5000_Radiola.webp": "c97a8ab7b7e7",
   "gallery/thumbs/Philips_VG5000_Schneider.webp": "bdfe46db1d0b",

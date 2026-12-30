@@ -35,7 +35,8 @@ const desks={
   IBM_PS2_60:[329,true,true], IBM_PS2_70:[329,false,true],
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   Philips_YES:[354],
-  Philips_NMS8250:[372],
+  Philips_NMS8250:[372], Philips_NMS8250_8255:[372],
+  Philips_NMS8280_Philips:[372], Philips_NMS8280_Phonola:[372], Philips_NMS8280_Singolo:[372],
   Philips_NMS9100_XT_9105:[372], Philips_NMS9100_XT_9110:[372], Philips_NMS9100_XT_9111:[372],
   Philips_NMS9100_AT_9120:[372], Philips_NMS9100_AT_9126:[372],
   Olivetti_M24:[335], Olivetti_M240:[340],
@@ -194,6 +195,11 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+    'Philips_VG-8000_Philips':800, 'Philips_VG-8000_Phonola':800,
+    'Philips_VG-8010_Philips':800, 'Philips_VG-8010_Phonola':800, 'Philips_VG-8010_FR':800,
+    'Philips_VG-8020_Phonola':800, Philips_NMS8220:800,
+    'Philips_VG-8235_Philips':850, 'Philips_VG-8235_Phonola':850,
+    Philips_NMS8245_Philips:780, Philips_NMS8245_Phonola:780,
     Philips_VG5000_Philips:560, Philips_VG5000_Radiola:560, Philips_VG5000_Schneider:560,
     Philips_P2000T:860, Philips_P2000M:860,
     Enterprise_64:786, Enterprise_128:786,
