@@ -12,3 +12,9 @@
 Le schermate accese illustrano una sessione possibile. Il TV Ferguson e il Philips CM 8500 sono abbinamenti della galleria. Le tastiere e le scocche sono proporzionate a vista salvo le quote documentate del P2000C.
 
 Per i PC XT e AT vedi [NMS 9100](SERIE.md#philips-nms-9100).
+
+## VG 5000 µ
+
+Le tre versioni francesi condividono la tastiera AZERTY a 63 tasti. La scocca antracite e le due finiture chiare sono riprese dalle foto del [Philips](https://20thcenturyvideogames.com/sistemas/Philips-VG5000/modelos/PhilipsVG5000.jpg), del [Radiola](https://www.computinghistory.org.uk/userdata/images/large/97/46/product-119746.jpg) e dello [Schneider](https://www.system-cfg.com/photos/schneider_vg5000_2.jpg). Il marchio Schneider compare sotto il filetto lungo. La sigla µ, i tasti color miele, i due tasti gialli di comando, le frecce e le indicazioni sopra la matrice sono riprodotti in vettoriale.
+
+Per la cronologia seguono tutti il [debutto di ottobre 1984](https://www.computinghistory.org.uk/det/57878/Philips-releases-the-VG5000/). La sessione BASIC sul CM 8500 mostra un esempio di PRINT. Il [manuale tecnico](https://www.valoroso.it/file-share/documenti-manuali/Philips-VG-5000-technical-manual.pdf#page=14) documenta il prompt OK.

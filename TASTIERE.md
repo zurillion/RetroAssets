@@ -421,6 +421,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Oric Atmos](https://zurillion.github.io/RetroAssets/#Oric_Atmos/tastiera) | 1396 | 1428 | 97,8% |
 | [Philips P2000T](https://zurillion.github.io/RetroAssets/#Philips_P2000T/tastiera) | 390 | 430 | 90,7% |
 | [Philips P2000M](https://zurillion.github.io/RetroAssets/#Philips_P2000M/tastiera) | 390 | 430 | 90,7% |
+| [Philips VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000_Philips/tastiera) | 248 | 280 | 88,6% |
+| [Radiola VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000_Radiola/tastiera) | 248 | 280 | 88,6% |
+| [Schneider VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000_Schneider/tastiera) | 248 | 280 | 88,6% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

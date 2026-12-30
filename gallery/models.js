@@ -175,6 +175,7 @@ const models = [
   ["Philips_P2000M", "Philips", "Philips P2000M", "#b7c1bc", "", "", "P 2000 M P2033 Z80 CP/M monitor 80 colonne", "QWERTY · NL"],
   ["Philips_P2000C", "Philips", "Philips P2000C", "#b7cfbf", "", "", "P 2000 C portatile trasportabile CP/M Z80A", "QWERTY · NL"],
   ["Philips_YES", "Philips", "Philips :YES", "#dabab0", "", "", "P2056 80186 DOS Plus YES", "QWERTY"],
+  ["Philips_VG5000", "Philips", "Philips VG 5000 µ", "#e1b779", "", "", "VG5000 VG-5000 VG5K Schneider Radiola France", "AZERTY · FR"],
   ["Philips_NMS8250", "Philips", "Philips NMS 8250", "#373941", "", "", "MSX2", "Internazionale"],
   ["Yamaha_CX5M", "Yamaha", "Yamaha CX5M", "#557e7d", "", "", "MSX1 Music Computer SFG-01", "Internazionale"],
   ["Sony_HB75P", "Sony", "Sony Hit Bit HB-75P", "#373941", "", "", "MSX1 HB75P", "Internazionale"],
@@ -1256,6 +1257,14 @@ const groups = {
       ['4', 'STacy 4', '#bdd9bf', '4 MB', 'Tastiera USA']
     ]
   },
+  Philips_VG5000: {
+    cover: 'Philips', comparison: 'targhetta',
+    variants: [
+      ['Philips', 'Philips VG 5000 µ', '#e1b779', 'Antracite', 'AZERTY · FR'],
+      ['Radiola', 'Radiola VG 5000 µ', '#a7cdc7', 'Avorio', 'AZERTY · FR'],
+      ['Schneider', 'Schneider VG 5000 µ', '#c4bfdc', 'Bianco', 'AZERTY · FR']
+    ]
+  },
   Philips_NMS9100_XT: {
     cover: '9105', comparison: 'frontale',
     variants: [
@@ -1632,6 +1641,10 @@ const releases = {
   'Philips_P2000M': '1980-03',
   'Philips_P2000C': '1983-12',
   'Philips_YES': '1985-04',
+  'Philips_VG5000': '1984-10',
+  'Philips_VG5000_Philips': '1984-10',
+  'Philips_VG5000_Radiola': '1984-10',
+  'Philips_VG5000_Schneider': '1984-10',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',

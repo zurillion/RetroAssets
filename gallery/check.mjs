@@ -715,6 +715,9 @@ for(const id of others){
     'Philips_P2000T': 74,
     'Philips_P2000M': 74,
     'Philips_P2000C': 93,
+    'Philips_VG5000_Philips': 63,
+    'Philips_VG5000_Radiola': 63,
+    'Philips_VG5000_Schneider': 63,
     'Philips_YES': 93,
   };
   if (id.startsWith('Philips_NMS9100_') || philipsKeys[id]) {

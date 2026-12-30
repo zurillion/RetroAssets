@@ -7,6 +7,7 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
   p2c:['P2000C · CP/M',80,24,'#72ffce','#03241f','#03241f',8,12],
@@ -228,6 +229,8 @@ export function raster(id,internal) {
       lines(0,0,'The IBM Personal Computer DOS','Version 3.30','','C:>VER','','IBM Personal Computer DOS Version 3.30','','C:>');
       rect(3*cw,126,cw,2,fg);break;
     }
+    case 'vg5':
+      lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
     case 'p2t':
       line(2,0,'PHILIPS CASSETTE BASIC','#00ffff');
       line(2,2,'Versie 1.1 NL','#ffff00');

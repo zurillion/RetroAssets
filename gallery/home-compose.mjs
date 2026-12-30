@@ -194,6 +194,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+    Philips_VG5000_Philips:560, Philips_VG5000_Radiola:560, Philips_VG5000_Schneider:560,
     Philips_P2000T:860, Philips_P2000M:860,
     Enterprise_64:786, Enterprise_128:786,
     Olivetti_Prodest_PC1:780,

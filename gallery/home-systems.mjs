@@ -97,7 +97,7 @@ pair('Soundcolor','TV a colori Soundcolor',{pc128:'Olivetti_Prodest_PC_128'});
 pair('Prodest12','Olivetti Prodest 12″ monocromatico',{prodest:'Olivetti_Prodest_PC_128S'});
 pair('Cub','Microvitec Cub',{dosplus:'BBC_Master_512',usbasic:'BBC_Export_US',bbc:'BBC_Export_DE BBC_Master_Compact BBC_Master_ET BBC_Master_Turbo BBC_Master_128 BBC_Bplus_128 BBC_Bplus_64 BBC_Model_A BBC_Micro',electron:'Acorn_Elk_Plus3 Acorn_Elk_Plus1 Acorn_Electron'});
 pair(null,null,{p2c:'Philips_P2000C'});
-pair('CM8500','Philips CM 8500',{p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020'});
+pair('CM8500','Philips CM 8500',{vg5:'Philips_VG5000_Philips Philips_VG5000_Radiola Philips_VG5000_Schneider',p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020'});
 pair('CM8833','Philips CM8833',{
   nmsXT:'Philips_NMS9100_XT_9105 Philips_NMS9100_XT_9110 Philips_NMS9100_XT_9111',
   nmsAT:'Philips_NMS9100_AT_9120 Philips_NMS9100_AT_9126',
