@@ -93,7 +93,7 @@ pair(null,null,{pet40:'Commodore_PET_4032',pet80:'Commodore_CBM_8032 Commodore_C
 pair(null,null,{pcw8256:'Amstrad_PCW_8256',pcw9512:'Amstrad_PCW_9512'});
 pair('CM14','Amstrad CM14',{cpcplus:'Amstrad_CPC_464Plus Amstrad_CPC_6128Plus'});
 pair('CTM644','Amstrad CTM 644',{cpc664:'Amstrad_CPC_664',cpc6128:'Amstrad_CPC_6128'});
-pair('CTM640','Amstrad CTM 640',{cpc:'Amstrad_CPC_464'});
+pair('CTM640','Amstrad CTM 640',{cpc:'Amstrad_CPC_464 Amstrad_CPC_472_ES',cpc664:'Amstrad_CPC_472_UK'});
 pair('Domesday','BBC Colour Monitor',{domesday:'BBC_Master_AIV'});
 pair('Soundcolor','TV a colori Soundcolor',{pc128:'Olivetti_Prodest_PC_128'});
 pair('Prodest12','Olivetti Prodest 12″ monocromatico',{prodest:'Olivetti_Prodest_PC_128S'});
@@ -112,6 +112,8 @@ pair('AmstradVGA','Amstrad · VGA',{amVga:'Sinclair_APC386SX'});
 pair('AmstradColour','Amstrad · RGB a colori',{am20:'Sinclair_PC200 Amstrad_PC20'});
 pair('AmstradEGA','Amstrad · PC-ECD',{amEga:'Amstrad_PC1640_SD Amstrad_PC1640_DD',amHD640:'Amstrad_PC1640_HD20 Amstrad_PC1640_HD30'});
 pair(null,null,{ppc:'Amstrad_PPC512_S Amstrad_PPC512_D Amstrad_PPC640_S Amstrad_PPC640_D'});
+pair(null,null,{pcw8512:'Amstrad_PCW_8512',pcw9256:'Amstrad_PCW_9256',
+  pcw9512:'Amstrad_PCW_9512Plus Amstrad_PCW_10',anne:'Amstrad_PCW_16'});
 pair('CM8500','Philips CM 8500',{vg5:'Philips_VG5000_Philips Philips_VG5000_Radiola Philips_VG5000_Schneider',p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020 Philips_VG-8020_Phonola Philips_VG-8010_Philips Philips_VG-8010_Phonola Philips_VG-8010_FR',
   mx16:'Philips_VG-8000_Philips Philips_VG-8000_Phonola'});
 pair('CM8833','Philips CM8833',{

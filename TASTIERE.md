@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 244 computer con tastiera separata e 276 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 249 computer con tastiera separata e 278 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -103,6 +103,11 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Amstrad PC1640 DD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1640_DD/tastiera) | 456 | 372 | 122,6% |
 | [Amstrad PC1640 HD20](https://zurillion.github.io/RetroAssets/#Amstrad_PC1640_HD20/tastiera) | 456 | 372 | 122,6% |
 | [Amstrad PC1640 HD30](https://zurillion.github.io/RetroAssets/#Amstrad_PC1640_HD30/tastiera) | 456 | 372 | 122,6% |
+| [Amstrad PCW 8512](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_8512/tastiera) | 405 | 383 | 105,7% |
+| [Amstrad PcW 9256](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9256/tastiera) | 405 | 340 | 119,1% |
+| [Amstrad PcW 9512+](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9512Plus/tastiera) | 456 | 340 | 134,1% |
+| [Amstrad PcW 10](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_10/tastiera) | 405 | 340 | 119,1% |
+| [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16/tastiera) | 487 | 337 | 144,5% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -473,6 +478,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Amstrad PPC512D](https://zurillion.github.io/RetroAssets/#Amstrad_PPC512_D/tastiera) | 437 | 462 | 94,6% |
 | [Amstrad PPC640S](https://zurillion.github.io/RetroAssets/#Amstrad_PPC640_S/tastiera) | 437 | 462 | 94,6% |
 | [Amstrad PPC640D](https://zurillion.github.io/RetroAssets/#Amstrad_PPC640_D/tastiera) | 437 | 462 | 94,6% |
+| [Amstrad CPC 472 senza Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_UK/tastiera) | 758 | 1156 | 65,6% |
+| [Amstrad CPC 472 con Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_ES/tastiera) | 758 | 1156 | 65,6% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

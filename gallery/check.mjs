@@ -322,6 +322,8 @@ for (const card of list) {
       'Amstrad_PPC512',
       'Amstrad_PPC640',
       'Amstrad_PC1512DD_SD', 'Amstrad_PC1512DD_HD10', 'Amstrad_PC1512DD_HD20', 'Amstrad_PC1640_SD', 'Amstrad_PC1640_DD', 'Amstrad_PC1640_HD20', 'Amstrad_PC1640_HD30', 'Amstrad_PPC512_S', 'Amstrad_PPC512_D', 'Amstrad_PPC640_S', 'Amstrad_PPC640_D',
+      'Amstrad_CPC_472',
+      'Amstrad_CPC_472_UK', 'Amstrad_CPC_472_ES', 'Amstrad_PCW_8512', 'Amstrad_PCW_9256', 'Amstrad_PCW_9512Plus', 'Amstrad_PCW_16',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -784,6 +786,13 @@ for(const id of others){
     'Amstrad_PPC512_D': 102,
     'Amstrad_PPC640_S': 102,
     'Amstrad_PPC640_D': 102,
+    'Amstrad_CPC_472_UK': 74,
+    'Amstrad_CPC_472_ES': 74,
+    'Amstrad_PCW_8512': 82,
+    'Amstrad_PCW_9256': 82,
+    'Amstrad_PCW_9512Plus': 82,
+    'Amstrad_PCW_10': 82,
+    'Amstrad_PCW_16': 102,
     // fine percorsi
   };
   if (seriesKeys[id]) {

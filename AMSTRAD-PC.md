@@ -65,3 +65,33 @@ Scocca grigio scuro e modem incorporato. Un lettore da 3½″ sul fianco. La vis
 ### [Amstrad PPC640D](https://zurillion.github.io/RetroAssets/#Amstrad_PPC640_D) · 1988
 
 Scocca grigio scuro e modem incorporato. Due lettori da 3½″ sul fianco. La vista aperta mostra il pannello LCD sollevato, la cerniera a pettine e la tastiera ribaltata. Le viste di fianco e da chiuso documentano il trasporto. [Documentazione](https://www.worldradiohistory.com/UK/Personal-Computer-World/80s/PCW-1988-03-S-OCR.pdf#page=22) · [Riferimento 1](https://www.mi.sanu.ac.rs/novi_sajt/muzej/images/Amstrad_PPC640.jpg) · [Riferimento 2](https://content.easyliveauction.com/auctions/images_lots/B354C8AB30EEB16D7468E5722791395F_cot02/1100242331_PREVIEW.JPG)
+
+## CPC spagnoli e videoscrittura
+
+### [Amstrad CPC 472 senza Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_UK) · 1985
+
+Prima serie per il mercato spagnolo. Tastiera britannica, targhetta e schema dei collegamenti in spagnolo, BASIC 1.1. Gli 8 KB supplementari della scheda non erano utilizzabili. [Documentazione](https://auamstrad.es/hardware/mundo-cpc/amstrad-cpc-472/) · [Riferimento 1](https://auamstrad.es/wp-content/uploads/2020/03/472_es-1024x427.jpg) · [Riferimento 2](https://upload.wikimedia.org/wikipedia/commons/c/cb/472_es.jpg)
+
+### [Amstrad CPC 472 con Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_ES) · 1986
+
+Seconda tastiera con Ñ, Pts, FIJA MAYS, MAYS e simboli ridisposti. ROM BASIC 1.0. [Documentazione](https://auamstrad.es/hardware/mundo-cpc/amstrad-cpc-472/) · [Riferimento 1](https://auamstrad.es/wp-content/uploads/2020/03/cpc472-1.jpg) · [Riferimento 2](https://www.cpcwiki.eu/imgs/3/3a/S968ap12.pdf#page=13)
+
+### [Amstrad PCW 8512](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_8512) · 1985
+
+Due lettori verticali da 3″ sul lato destro del CRT verde. Le capacità formattate delle due unità sono rispettivamente 180 e 720 KB. Alcuni mercati lo presentarono nel 1986. [Documentazione](https://iser.wisski.data.fau.de/wisski/navigate/3044/view) · [Riferimento 1](https://www.retro-computing.org/exhibit-photos/186/lg__MG_5614.jpg) · [Riferimento 2](https://3.bp.blogspot.com/-pOTU-kRjf80/VudbIXoeTzI/AAAAAAAAGNw/ELIwJwoLYL8WpJx6xKic4yA0nWJlr7_Ng/w1200-h630-p-k-no-nu/amstrad%2Bpcw8512%2Bcompleto.jpg) · [Riferimento 3](https://www.cvxmelody.net/PC86%20Show%20Catalogue%20%28June%201986%20Melbourne%29.pdf#page=74)
+
+### [Amstrad PcW 9256](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9256) · 1991
+
+La base presenta il drive a destra e la targhetta a sinistra. Tastiera arrotondata con marchio sotto la barra spaziatrice. [Documentazione](https://www.fvempel.nl/9256.html) · [Riferimento 1](https://coimages.sciencemuseumgroup.org.uk/208/596/large_cd0508_014_090220_2004_39_5_1_28b_amstrad_computer.jpg) · [Riferimento 2](https://coimages.sciencemuseumgroup.org.uk/208/597/large_cd0508_015_090220_2004_39_5_2_28b_keyboard.jpg)
+
+### [Amstrad PcW 9512+](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9512Plus) · 1991
+
+Stesso impianto a due corpi del 9512 con lettore da 3½″ a sinistra e tastiera estesa. [Documentazione](https://www.fvempel.nl/9512plus.html) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/66/25/product-136625.jpg) · [Riferimento 2](https://coimages.sciencemuseumgroup.org.uk/479/657/large_smg00249764.jpg)
+
+### [Amstrad PcW 10](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_10) · Agosto 1993
+
+Derivato del 9256 da 512 KB. Proporzioni e plastica riprendono la stessa famiglia. La targhetta del 10 è ricostruita. [Documentazione](https://ithistory.org/hardware/amstrad-pcw-10) · [Riferimento 1](https://www.fvempel.nl/pcw10.html) · [Riferimento 2](https://coimages.sciencemuseumgroup.org.uk/208/596/large_cd0508_014_090220_2004_39_5_1_28b_amstrad_computer.jpg)
+
+### [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16) · 1995
+
+Il frontale integra il lettore da 3½″. I tasti magenta e il gruppo a quattro colori seguono la foto di riferimento. Schermata Rosanne illustrativa. [Documentazione](https://seasip.info/Cpm/pcw16.html) · [Riferimento 1](https://portal-images.azureedge.net/auctions-2024/icp-au10012/images/f7cef88d-35fc-4c0b-8759-b17f010d9dcd.jpg?h=1920&mode=max&w=1920) · [Riferimento 2](https://toastytech.com/guis/pcwsetup.png)

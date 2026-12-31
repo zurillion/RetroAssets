@@ -30,6 +30,9 @@ const profiles={
   amHD:['Amstrad PC1512 · MS-DOS',80,25,'#cccccc',black,black,8,8],
   amEga:['Amstrad PC1640 · EGA',80,25,'#cccccc',black,black,8,14],
   amHD640:['Amstrad PC1640 · EGA',80,25,'#cccccc',black,black,8,14],
+  pcw8512:['CP/M Plus · 90 × 32 · due unità',90,32,'#7bfab0','none','none'],
+  pcw9256:['CP/M Plus · 90 × 32 · bianco',90,32,'#f3f5ef','none','none'],
+  anne:['PcW 16 · Rosanne',80,60,black,'#eceee9','#eceee9',8,8],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -194,7 +197,7 @@ export function raster(id,internal) {
   const is=(...keys)=>keys.includes(key);
   const style=key==='mz80b'?'mz80b':is('woz','integer','a2plus')?'appleEarly':is('b710','b720')?'cbmHigh':(key.startsWith('pet') && key!=='pet' || is('b128','b610'))?'petBusiness':is('cbm','green','pet','sx','ted','plus','max','c128','vdc')?'commodore':
     is('memo','cart','test','atari')?'atari':is('ace','uk','menu','tape','ab','disk','timex','zx80','zx81')?'spectrum':
-    id.startsWith('Thomson_')?'thomson':is('pc128','pcw8256','pcw9512')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
+    id.startsWith('Thomson_')?'thomson':is('pc128','pcw8256','pcw9512','pcw8512','pcw9256')?'terminal':key.startsWith('cpc')?'cpc':is('vic')?key:is('electron','prodest')?'acorn':'narrow';
   const teletext=key==='bbc',type=fixed(style,key==='domesday'?8:teletext?6:cw);
   let art='';
   function rect(x,y,a,b,color) {
@@ -332,6 +335,22 @@ export function raster(id,internal) {
       const boot=key.startsWith('amHD')?'C>':'A>';
       lines(0,0,boot+'VER','','MS-DOS Version '+(key==='ppc'?'3.30':'3.20'),'',boot);
       rect(16,5*ch-2,8,2,fg); break;
+    }
+    case 'pcw8512':case 'pcw9256':
+      lines(0,0,'CP/M Plus   Amstrad plc','',key==='pcw8512'?'61K TPA, 2 disc drives, 368K drive M:':'61K TPA, 1 disc drive, 112K drive M:','','A>');
+      block(2,4);break;
+    case 'anne': {
+      line(1,1,'Tasks  Setup');
+      rect(0,19,w,2,fg);
+      line(8,6,'A M S T R A D'); line(60,6,'P c W  1 6');
+      for (const [j,app] of ['Write','Paint','Spreadsheet','Address book','Diary','Calculator'].entries()) {
+        const a=6+j%2*35, b=12+Math.floor(j/2)*14;
+        rect(a*8,b*8,250,86,fg); rect(a*8+3,b*8+3,244,80,bg);
+        rect(a*8+12,b*8+12,49,60,fg); rect(a*8+14,b*8+14,45,56,bg);
+        for (let i=0;i<5;i++) rect(a*8+21,b*8+22+8*i,29-(i+j)%3*4,2,fg);
+        line(a+11,b+5,app);
+      }
+      rect(0,447,w,2,fg); line(4,58,'Ready'); break;
     }
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;

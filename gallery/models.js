@@ -196,6 +196,12 @@ const models = [
   ["Amstrad_PC1640", "Amstrad", "Amstrad PC1640", "#c1cfe5", "", "", "PC 1640 PC6400 EGA"],
   ["Amstrad_PPC512", "Amstrad", "Amstrad PPC512", "#c6d4bb", "", "", "PPC 512 Portable Personal Computer"],
   ["Amstrad_PPC640", "Amstrad", "Amstrad PPC640", "#bccbe0", "", "", "PPC 640 Portable Personal Computer"],
+  ["Amstrad_CPC_472", "Amstrad", "CPC 472", "#a8c9cd", "", "", "CPC472 Indescomp Spagna Espana España ñ 72K"],
+  ["Amstrad_PCW_8512", "Amstrad", "Amstrad PCW 8512", "#c8caba", "", "", "PCW8512 Joyce 512 CP/M LocoScript", "Regno Unito · 82 tasti"],
+  ["Amstrad_PCW_9256", "Amstrad", "Amstrad PcW 9256", "#d3d5bf", "", "", "PcW9256 LocoScript CP/M", "Regno Unito · 82 tasti"],
+  ["Amstrad_PCW_9512Plus", "Amstrad", "Amstrad PcW 9512+", "#d3d5bf", "", "", "PcW9512+ LocoScript CP/M", "Regno Unito · 82 tasti"],
+  ["Amstrad_PCW_10", "Amstrad", "Amstrad PcW 10", "#d3d5bf", "", "", "PcW10 LocoScript CP/M", "Regno Unito · 82 tasti"],
+  ["Amstrad_PCW_16", "Amstrad", "Amstrad PcW 16", "#d2bac8", "", "", "PcW16 Rosanne Anne", "Regno Unito · 102 tasti"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1383,6 +1389,13 @@ const groups = {
       ["D", "PPC640D", "#bccbe0", "Due lettori da 3½″ e modem", "Regno Unito · 102 tasti"]
     ]
   },
+  Amstrad_CPC_472: {
+    cover: 'ES', comparison: 'tastiera',
+    variants: [
+      ["UK", "CPC 472 senza Ñ", "#b1ccbb", "Prima serie · BASIC 1.1", "Regno Unito · QWERTY"],
+      ["ES", "CPC 472 con Ñ", "#a8c9cd", "Seconda serie · BASIC 1.0", "Spagna · Ñ"]
+    ]
+  },
   Philips_NMS9100_XT: {
     cover: '9105', comparison: 'frontale',
     variants: [
@@ -1818,6 +1831,13 @@ const releases = {
   'Amstrad_PPC512_D': '1988',
   'Amstrad_PPC640_S': '1988',
   'Amstrad_PPC640_D': '1988',
+  'Amstrad_CPC_472_UK': '1985',
+  'Amstrad_CPC_472_ES': '1986',
+  'Amstrad_PCW_8512': '1985',
+  'Amstrad_PCW_9256': '1991',
+  'Amstrad_PCW_9512Plus': '1991',
+  'Amstrad_PCW_10': '1993-08',
+  'Amstrad_PCW_16': '1995',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',

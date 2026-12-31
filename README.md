@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 816 disegni, varianti comprese. Su 512 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 300 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 823 disegni, varianti comprese. Su 514 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 305 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -409,6 +409,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1984 | [Osborne 4 Vixen](OSBORNE.md) · Data del Centre for Computing History. |
 | 1985 | [Gradiente Expert XP-800](https://zurillion.github.io/RetroAssets/#Gradiente_Expert_XP800) · [Tavola e fonti](PERCORSI.md) |
 | 1985 | [Microbee PC85](https://zurillion.github.io/RetroAssets/#Microbee_PC85) · [Tavola e fonti](PERCORSI.md) |
+| 1985 | [Amstrad CPC 472 senza Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_UK) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1985 | [Amstrad PCW 8512](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_8512) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1985 | [NEC PC-8801mkIISR](https://zurillion.github.io/RetroAssets/#NEC_PC8801mkIISR) · [Tavola e fonti](PERCORSI.md) |
 | Aprile 1985 | [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES) · [Fonti](PHILIPS.md) |
 | 1985 | [VG-8010 e Phonola VG-8020](PHILIPS.md#msx-e-msx2) |
@@ -442,6 +444,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Amstrad PC1512 SD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD_SD) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1986 | [Amstrad PC1512 HD10](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD_HD10) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1986 | [Amstrad PC1512 HD20](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD_HD20) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1986 | [Amstrad CPC 472 con Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_ES) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
@@ -564,6 +567,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1991 | [Panasonic FS-A1GT · dicembre](SERIE.md) |
 | 1991 | [Neo Geo AES](https://zurillion.github.io/RetroAssets/?catalogo=console#SNK_Neo_Geo_AES) · [Configurazione e fonti](CONSOLE.md) |
 | 1991 | [Atari Lynx II](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Lynx_II) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| 1991 | [Amstrad PcW 9256](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9256) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1991 | [Amstrad PcW 9512+](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9512Plus) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Febbraio 1991 | [Macintosh Portable Backlit](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5126) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable_bl.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 6.0.7, trackball. |
 | Marzo 1991 | [NeXTstation Color](https://zurillion.github.io/RetroAssets/#NeXTstationColor) · Prime consegne il 12 marzo, 4096 colori e Sound Box. [Fonti](NEXT.md). |
 | Maggio 1991 | [Commodore CDTV](https://zurillion.github.io/RetroAssets/#Commodore_CDTV) · Prime spedizioni nei negozi californiani, dopo la [presentazione di marzo](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-amiga-cdtv/). Tastiera USA opzionale, frontale separato con orario illustrativo. [Fonte](https://commodore.international/2021/11/21/gail-wellington-far-more-than-just-a-herder-of-cats-and-mother-of-cdtv/) |
@@ -625,6 +630,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1993 | [Apple Macintosh Quadra 840AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_840AV) · [Presentato il 29 luglio](https://support.apple.com/en-us/112220). CD-ROM sopra il floppy e pulsante di accensione sotto la spia. Per 950, 800 e 840AV le dimensioni delle torri seguono le schede Apple. Scala della tastiera Apple Extended Keyboard II M3501 USA, vani, comandi, scritte, tinte e percorso del cavo ADB stimati dalle fotografie. |
 | Luglio 1993 | [Macintosh Centris 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_660AV) · [Scheda tecnica](https://everymac.com/systems/apple/mac_centris/specs/mac_centris_660av.html) · Apple AudioVision 14 Display, 7.1 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Agosto 1993 | [PowerBook 165](https://zurillion.github.io/RetroAssets/#PowerBook_165) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook165.html) · LCD 9,8″ 16 grigi passivo, 640 × 400, System 7.1, trackball. |
+| Agosto 1993 | [Amstrad PcW 10](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_10) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1993 | [Amiga CD32](https://zurillion.github.io/RetroAssets/#Amiga_CD32) · Uscita europea dopo l’annuncio di luglio. [Vista superiore](https://upload.wikimedia.org/wikipedia/commons/e/e3/Amiga-CD32-Top-Flat.jpg) con controller, senza tastiera. Il percorso del cavo e le proporzioni del controller sono stimati. [Fonte](https://www.computinghistory.org.uk/det/4583/Commodore-Amiga-CD32/) |
 | Ottobre 1993 | [Apple Macintosh Quadra 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_660AV) · [Apple indica il 1° ottobre](https://support.apple.com/en-us/112216) per la versione Quadra, successiva al [Centris 660AV](https://support.apple.com/en-us/112214). Il frontale con CD-ROM centrale e la targhetta sono ricostruiti per analogia con il 610. |
 | Ottobre 1993 | [Apple Macintosh LC III+](https://zurillion.github.io/RetroAssets/#Macintosh_LC_IIIPlus) · [Presentato il 18 ottobre](https://support.apple.com/en-us/112202). Versione a 33 MHz con [frontale curvo e doppio incavo del floppy](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_iii_plus.html). La scheda usa il nome Apple LC III+, la targhetta riporta [LC III senza il segno più](https://groups.google.com/g/comp.sys.apple2/c/MOXN_VAvIPA). |
@@ -673,6 +679,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1994 | [Sony PlayStation](https://zurillion.github.io/RetroAssets/?catalogo=console#Sony_PlayStation) · [Configurazione e fonti](CONSOLE.md) |
 | 1995 | [Ultra 1 Creator · novembre](SERIE.md) |
 | 1995 | [Indigo² IMPACT](SERIE.md) |
+| 1995 | [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Rosso](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Red) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Giallo](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Yellow) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Nero](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Black) · [Configurazione e fonti](CONSOLE.md#nintendo) |
