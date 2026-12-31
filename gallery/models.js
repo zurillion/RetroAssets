@@ -493,16 +493,17 @@ const models = [
   ["Power_Macintosh_8100", "Apple", "Power Macintosh 8100", "#b3d4cf", "", "", "Power Macintosh 8100 Mac Apple M3501 Studio", "Apple Extended Keyboard II M3501 USA"],
   ["Power_Macintosh_7100", "Apple", "Power Macintosh 7100", "#c5d4de", "", "", "Power Macintosh 7100 Mac Apple M3501 Voice Memo", "Apple Extended Keyboard II M3501 USA"],
   ["Power_Macintosh_6100", "Apple", "Power Macintosh 6100", "#d9d4c7", "", "", "Power Macintosh 6100 Mac Apple M3501 PowerPC", "Apple Extended Keyboard II M3501 USA"],
-  ["Macintosh_Performa_6400", "Apple", "Macintosh Performa 6400", "#c8cede", "", "", "Performa 6400 Mac Apple M2980 Garage Band", "AppleDesign Keyboard M2980 USA"],
-  ["Macintosh_Performa_6360", "Apple", "Macintosh Performa 6360", "#e6cebc", "", "", "Performa 6360 Mac Apple M2980 Homework", "AppleDesign Keyboard M2980 USA"],
-  ["Macintosh_Performa_6300", "Apple", "Macintosh Performa 6300", "#b3d4cf", "", "", "Performa 6300 Mac Apple M2980 Family", "AppleDesign Keyboard M2980 USA"],
-  ["Macintosh_Performa_6200", "Apple", "Macintosh Performa 6200", "#c5d4de", "", "", "Performa 6200 Mac Apple M2980 Sunrise", "AppleDesign Keyboard M2980 USA"],
-  ["Macintosh_Performa_630", "Apple", "Macintosh Performa 630", "#d9d4c7", "", "", "Performa 630 Mac Apple M2980 Vacation", "AppleDesign Keyboard M2980 USA"],
-  ["Macintosh_Performa_600", "Apple", "Macintosh Performa 600", "#c8cede", "", "", "Performa 600 Mac Apple M0487 CD-ROM", "Apple Keyboard II M0487 USA"],
-  ["Macintosh_Performa_475", "Apple", "Macintosh Performa 475", "#e6cebc", "", "", "Performa 475 Mac Apple M0487 Savings", "Apple Keyboard II M0487 USA"],
-  ["Macintosh_Performa_460", "Apple", "Macintosh Performa 460", "#b3d4cf", "", "", "Performa 460 Mac Apple M0487 Garden", "Apple Keyboard II M0487 USA"],
-  ["Macintosh_Performa_450", "Apple", "Macintosh Performa 450", "#c5d4de", "", "", "Performa 450 Mac Apple M0487 Budget", "Apple Keyboard II M0487 USA"],
-  ["Macintosh_Performa_400", "Apple", "Macintosh Performa 400", "#d9d4c7", "", "", "Performa 400 Mac Apple M0487 Letter", "Apple Keyboard II M0487 USA"],
+  ["Macintosh_Performa_serie_200", "Apple", "Macintosh Performa · Serie 200", "#c5d4de", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_400", "Apple", "Macintosh Performa · Serie 400", "#b3d4cf", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_500", "Apple", "Macintosh Performa · Serie 500", "#e6cebc", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_600", "Apple", "Macintosh Performa · Serie 600", "#c8cede", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_5200", "Apple", "Macintosh Performa · Serie 5200", "#d9d4c7", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_5300", "Apple", "Macintosh Performa · Serie 5300", "#c4b8df", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_5400", "Apple", "Macintosh Performa · Serie 5400", "#e3c9b5", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_6100", "Apple", "Macintosh Performa · Serie 6100", "#b4cfe6", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_6200", "Apple", "Macintosh Performa · Serie 6200", "#dfbbbd", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_6300", "Apple", "Macintosh Performa · Serie 6300", "#c7d7b6", "", "Macintosh_Performa"],
+  ["Macintosh_Performa_serie_6400", "Apple", "Macintosh Performa · Serie 6400", "#b6dadd", "", "Macintosh_Performa"],
   ["Macintosh_Quadra_630", "Apple", "Macintosh Quadra 630", "#d9d4c7", "", "", "Quadra 630 Mac Apple M2980 Orchard", "AppleDesign Keyboard M2980 USA"],
   ["Macintosh_Centris_660AV", "Apple", "Macintosh Centris 660AV", "#b3d4cf", "", "", "Centris 660AV Mac Apple M3501 Movie Capture", "Apple Extended Keyboard II M3501 USA"],
   ["Macintosh_Centris_650", "Apple", "Macintosh Centris 650", "#c5d4de", "", "", "Centris 650 Mac Apple M3501 Sales", "Apple Extended Keyboard II M3501 USA"],
@@ -532,7 +533,6 @@ const models = [
   ['Power_Macintosh_G3_AIO', 'Apple', 'Power Macintosh G3 All-in-One', '#bfcfda', '', '', 'Molar Mac G3 AIO PowerMac Zip M2980', 'AppleDesign Keyboard M2980 · Layout USA'],
   ['Twentieth_Anniversary_Macintosh', 'Apple', 'Twentieth Anniversary Macintosh', '#dac19a', '', '', 'TAM 20th Spartacus Bose trackpad', 'Tastiera TAM con trackpad estraibile · Layout USA'],
   ['Power_Macintosh_5500', 'Apple', 'Power Macintosh 5500', '#b9daca', '', '', 'PowerMac Power Mac 5500/225 5500/275 PowerPC 603ev M2980'],
-  ['Macintosh_Performa_5400_180', 'Apple', 'Macintosh Performa 5400/180', '#c4b8df', '', '', 'Performa 5400 nero black PPC 603e M2980', 'AppleDesign Keyboard nera · Layout USA'],
   ['Power_Macintosh_5400', 'Apple', 'Power Macintosh 5400', '#c4d5e6', '', '', 'PowerMac Power Mac 5400/120 5400/180 PowerPC 603e M2980'],
   ['Power_Macintosh_5300', 'Apple', 'Power Macintosh 5300/100 LC', '#dfcba9', '', '', 'PowerMac Power Mac 5300 LC PowerPC 603e M2980', 'AppleDesign Keyboard · Layout USA'],
   ['Power_Macintosh_5200', 'Apple', 'Power Macintosh 5200/75 LC', '#b9daca', '', '', 'PowerMac Power Mac 5200 LC PowerPC 603 M2980', 'AppleDesign Keyboard · Layout USA'],
@@ -619,6 +619,105 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Macintosh_Performa_serie_200: {cover:"200", comparison:['targhetta','logo'], modelPrefix:"Macintosh Performa", variants:[
+    ["200", "200", "#c5d4de", "Classic II · CRT monocromatico da 9″", "Apple Keyboard II M0487 USA", ""],
+    ["250", "250", "#b3d4cf", "Color Classic · Trinitron da 10″", "Apple Keyboard II M0487 USA", ""],
+    ["275", "275", "#e6cebc", "Color Classic II · Giappone", "Apple Keyboard II JIS", ""],
+  ]},
+  Macintosh_Performa_serie_400: {cover:"400", comparison:['targhetta','logo'], modelPrefix:"Macintosh Performa", variants:[
+    ["400", "400", "#b3d4cf", "LC II · 80 MB e 512 KB di VRAM", "Apple Keyboard II M0487 USA", ""],
+    ["405", "405", "#e6cebc", "LC II · 256 KB di VRAM e monitor incluso", "Apple Keyboard II M0487 USA", ""],
+    ["410", "410", "#c8cede", "LC II · Con monitor da 14″", "Apple Keyboard II M0487 USA", ""],
+    ["430", "430", "#d9d4c7", "LC II · 120 MB e modem esterno", "Apple Keyboard II M0487 USA", ""],
+    ["450", "450", "#c4b8df", "LC III · 25 MHz", "Apple Keyboard II M0487 USA", ""],
+    ["460", "460", "#e3c9b5", "LC III+ · 33 MHz", "Apple Keyboard II M0487 USA", ""],
+    ["466", "466", "#b4cfe6", "LC III+ · Disco da 160 MB", "Apple Keyboard II M0487 USA", ""],
+    ["467", "467", "#dfbbbd", "LC III+ · Software per l’ufficio", "Apple Keyboard II M0487 USA", ""],
+    ["475", "475", "#c7d7b6", "LC 475 · Disco da 160 MB", "Apple Keyboard II M0487 USA", ""],
+    ["476", "476", "#b6dadd", "LC 475 · Disco da 230 MB", "Apple Keyboard II M0487 USA", ""],
+  ]},
+  Macintosh_Performa_serie_500: {cover:"520", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["520", "520", "#e6cebc", "Trinitron da 14″ · CD a caddy", "Apple Keyboard II JIS", ""],
+    ["550", "550", "#c8cede", "68030 a 33 MHz · CD a vassoio", "Apple Keyboard II M0487 USA", ""],
+    ["560", "560", "#d9d4c7", "Money Edition · Gestione finanziaria", "Apple Keyboard II M0487 USA", "560 Money Edition"],
+    ["575", "575", "#c4b8df", "5 MB · Disco da 250 MB", "Apple Keyboard II M0487 USA", ""],
+    ["576", "576", "#e3c9b5", "Serie 570 · Targhetta ricostruita", "Apple Keyboard II M0487 USA", ""],
+    ["577", "577", "#b4cfe6", "5 MB · Configurazione da 320 MB", "Apple Keyboard II M0487 USA", ""],
+    ["578", "578", "#dfbbbd", "8 MB · Disco da 320 MB", "Apple Keyboard II M0487 USA", ""],
+    ["580CD", "580CD", "#c7d7b6", "CRT a maschera forata · Disco IDE", "Apple Keyboard II M0487 USA", ""],
+    ["588CD", "588CD", "#b6dadd", "Disco IDE · Edizione giapponese", "Apple Keyboard II JIS", ""],
+  ]},
+  Macintosh_Performa_serie_600: {cover:"630", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["600_base", "600", "#c8cede", "68030 a 32 MHz · Vano chiuso", "Apple Keyboard II M0487 USA", ""],
+    ["600", "600CD", "#d9d4c7", "68030 a 32 MHz · Lettore CD a caddy", "Apple Keyboard II M0487 USA", ""],
+    ["630_base", "630", "#c4b8df", "68LC040 · Vano chiuso", "AppleDesign Keyboard M2980 USA", ""],
+    ["630", "630CD", "#e3c9b5", "68LC040 · CD a vassoio", "AppleDesign Keyboard M2980 USA", ""],
+    ["630CD_DOS", "630CD DOS Compatible", "#b4cfe6", "Scheda 486DX2 a 66 MHz", "AppleDesign Keyboard M2980 USA", "630 DOS 630 CD DOS Compatible"],
+    ["631CD", "631CD", "#dfbbbd", "8 MB · Disco da 500 MB", "AppleDesign Keyboard M2980 USA", ""],
+    ["635CD", "635CD", "#c7d7b6", "Multiple Scan 15 · Modem", "AppleDesign Keyboard M2980 USA", ""],
+    ["636", "636", "#b6dadd", "Disco IDE · Vano chiuso", "AppleDesign Keyboard M2980 USA", ""],
+    ["636CD", "636CD", "#d9cfb8", "Disco IDE · CD a vassoio", "AppleDesign Keyboard M2980 USA", ""],
+    ["637CD", "637CD", "#c5d4de", "8 MB · Disco da 350 MB", "AppleDesign Keyboard M2980 USA", ""],
+    ["638CD", "638CD", "#b3d4cf", "Sintonizzatore TV e ingresso video", "AppleDesign Keyboard M2980 USA", ""],
+    ["640CD_DOS", "640CD DOS Compatible", "#e6cebc", "Scheda 486DX2 a 66 MHz · 500 MB", "AppleDesign Keyboard M2980 USA", "640 DOS 640 CD DOS Compatible"],
+  ]},
+  Macintosh_Performa_serie_5200: {cover:"5200CD", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["5200CD", "5200CD", "#d9d4c7", "PowerPC 603 · 75 MHz", "AppleDesign Keyboard M2980 USA", ""],
+    ["5210CD", "5210CD", "#c4b8df", "75 MHz · Disco da 500 MB", "Apple Keyboard II JIS", ""],
+    ["5215CD", "5215CD", "#e3c9b5", "75 MHz · Disco da 1 GB", "AppleDesign Keyboard M2980 USA", ""],
+    ["5220CD", "5220CD", "#b4cfe6", "75 MHz · TV e video", "Apple Keyboard II JIS", ""],
+    ["5260CD", "5260CD", "#dfbbbd", "PowerPC 603e · 100 MHz", "AppleDesign Keyboard M2980 USA", ""],
+    ["5260_120", "5260/120", "#c7d7b6", "120 MHz · Disco da 1,2 GB", "AppleDesign Keyboard M2980 USA", ""],
+    ["5270CD", "5270CD", "#b6dadd", "100 MHz · Disco da 1,2 GB", "Apple Keyboard II JIS", ""],
+    ["5280_120", "5280/120", "#d9cfb8", "120 MHz · Giappone", "Apple Keyboard II JIS", ""],
+  ]},
+  Macintosh_Performa_serie_5300: {cover:"5300CD", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["5300CD", "5300CD", "#c4b8df", "PowerPC 603e · 100 MHz", "AppleDesign Keyboard M2980 USA", ""],
+    ["5300CD_DE", "5300CD DE", "#e3c9b5", "Director’s Edition · Acquisizione video", "AppleDesign Keyboard M2980 USA", "5300CD Director’s Edition 5300 DE"],
+    ["5320CD", "5320CD", "#b4cfe6", "120 MHz · TV e video", "Apple Keyboard II JIS", ""],
+  ]},
+  Macintosh_Performa_serie_5400: {cover:"5400_180", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["5400CD", "5400CD", "#e3c9b5", "120 MHz · Platino", "AppleDesign Keyboard M2980 USA", ""],
+    ["5400_160", "5400/160", "#b4cfe6", "160 MHz · Platino", "AppleDesign Keyboard M2980 USA", ""],
+    ["5400_180", "5400/180", "#dfbbbd", "Director’s Edition · Nero", "AppleDesign Keyboard nera · Layout USA", "5400/180 DE 5400 Director’s Edition black"],
+    ["5410CD", "5410CD", "#c7d7b6", "120 MHz · Platino", "Apple Keyboard II JIS", ""],
+    ["5420CD", "5420CD", "#b6dadd", "120 MHz · Nero", "AppleDesign Keyboard nera · Layout USA", ""],
+    ["5430CD", "5430CD", "#d9cfb8", "160 MHz · 16 MB in Giappone", "Apple Keyboard II JIS", ""],
+    ["5440CD", "5440CD", "#c5d4de", "180 MHz · Giappone · Nero con TV e FM", "Apple Keyboard II JIS nera", ""],
+  ]},
+  Macintosh_Performa_serie_6100: {cover:"6115CD", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["6110CD", "6110CD", "#b4cfe6", "PowerPC 601 · 250 MB · Ufficio", "AppleDesign Keyboard M2980 USA", ""],
+    ["6112CD", "6112CD", "#dfbbbd", "250 MB · Software educativo", "AppleDesign Keyboard M2980 USA", ""],
+    ["6115CD", "6115CD", "#c7d7b6", "350 MB · Uso domestico", "AppleDesign Keyboard M2980 USA", ""],
+    ["6116CD", "6116CD", "#b6dadd", "700 MB · System 7.5.1", "AppleDesign Keyboard M2980 USA", ""],
+    ["6117CD", "6117CD", "#d9cfb8", "350 MB · Software per l’ufficio", "AppleDesign Keyboard M2980 USA", ""],
+    ["6118CD", "6118CD", "#c5d4de", "500 MB · Casa e ufficio", "AppleDesign Keyboard M2980 USA", ""],
+  ]},
+  Macintosh_Performa_serie_6200: {cover:"6200", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["6200", "6200CD", "#dfbbbd", "PowerPC 603 · 75 MHz", "AppleDesign Keyboard M2980 USA", ""],
+    ["6205CD", "6205CD", "#c7d7b6", "75 MHz · Modem da 28,8 kbit/s", "AppleDesign Keyboard M2980 USA", ""],
+    ["6210CD", "6210CD", "#b6dadd", "75 MHz · 16 MB", "Apple Keyboard II JIS", ""],
+    ["6214CD", "6214CD", "#d9cfb8", "75 MHz · Software per studenti", "AppleDesign Keyboard M2980 USA", ""],
+    ["6216CD", "6216CD", "#c5d4de", "8 MB · Venduto senza monitor", "AppleDesign Keyboard M2980 USA", ""],
+    ["6218CD", "6218CD", "#b3d4cf", "16 MB · Disco da 1 GB", "AppleDesign Keyboard M2980 USA", ""],
+    ["6220CD", "6220CD", "#e6cebc", "16 MB · TV e video", "AppleDesign Keyboard M2980 USA", ""],
+    ["6230CD", "6230CD", "#c8cede", "16 MB · Decodifica MPEG", "AppleDesign Keyboard M2980 USA", ""],
+    ["6260CD", "6260CD", "#d9d4c7", "PowerPC 603e · 100 MHz · 800 MB", "Apple Keyboard II JIS", ""],
+    ["6290CD", "6290CD", "#c4b8df", "100 MHz · Disco da 1,2 GB", "AppleDesign Keyboard M2980 USA", ""],
+  ]},
+  Macintosh_Performa_serie_6300: {cover:"6300", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["6300", "6300CD", "#c7d7b6", "100 MHz · 16 MB", "AppleDesign Keyboard M2980 USA", ""],
+    ["6310CD", "6310CD", "#b6dadd", "100 MHz · Versione internazionale", "Apple Keyboard II JIS", ""],
+    ["6320CD", "6320CD", "#d9cfb8", "120 MHz · Sintonizzatore TV", "AppleDesign Keyboard M2980 USA", ""],
+    ["6360", "6360", "#c5d4de", "160 MHz · Slot PCI", "AppleDesign Keyboard M2980 USA", ""],
+  ]},
+  Macintosh_Performa_serie_6400: {cover:"6400", comparison:'targhetta', modelPrefix:"Macintosh Performa", variants:[
+    ["6400", "6400/180", "#b6dadd", "180 MHz · Disco da 1,6 GB", "AppleDesign Keyboard M2980 USA", ""],
+    ["6400_200", "6400/200", "#d9cfb8", "200 MHz · Disco da 2,4 GB", "AppleDesign Keyboard M2980 USA", ""],
+    ["6400_200_VEE", "6400/200 VEE", "#c5d4de", "Video Editing Edition · 32 MB", "AppleDesign Keyboard M2980 USA", "6400/200 Video Editing Edition Avid Cinema"],
+    ["6410", "6410", "#b3d4cf", "180 MHz · Versione internazionale", "Apple Keyboard II JIS", ""],
+    ["6420", "6420", "#e6cebc", "200 MHz · 24 MB", "AppleDesign Keyboard M2980 USA", ""],
+  ]},
   Nintendo_Switch: {
     cover: "Neon", comparison: null,
     variants: [
@@ -2512,16 +2611,83 @@ const releases = {
   Power_Macintosh_8100: '1994-03',
   Power_Macintosh_7100: '1994-03',
   Power_Macintosh_6100: '1994-03',
-  Macintosh_Performa_6400: '1996-08',
-  Macintosh_Performa_6360: '1996-10',
-  Macintosh_Performa_6300: '1996-01',
-  Macintosh_Performa_6200: '1995-07',
-  Macintosh_Performa_630: '1994-07',
-  Macintosh_Performa_600: '1992-09',
-  Macintosh_Performa_475: '1993-10',
-  Macintosh_Performa_460: '1993-10',
-  Macintosh_Performa_450: '1993-04',
+  Macintosh_Performa_200: '1992-09',
+  Macintosh_Performa_250: '1993-02',
+  Macintosh_Performa_275: '1993-10',
   Macintosh_Performa_400: '1992-09',
+  Macintosh_Performa_405: '1993-04',
+  Macintosh_Performa_410: '1993-10',
+  Macintosh_Performa_430: '1993-04',
+  Macintosh_Performa_450: '1993-04',
+  Macintosh_Performa_460: '1993-10',
+  Macintosh_Performa_466: '1993-10',
+  Macintosh_Performa_467: '1993-10',
+  Macintosh_Performa_475: '1993-10',
+  Macintosh_Performa_476: '1993-10',
+  Macintosh_Performa_520: '1993-06',
+  Macintosh_Performa_550: '1993-10',
+  Macintosh_Performa_560: '1994-01',
+  Macintosh_Performa_575: '1994-02',
+  Macintosh_Performa_576: '1994',
+  Macintosh_Performa_577: '1994-02',
+  Macintosh_Performa_578: '1994-02',
+  Macintosh_Performa_580CD: '1995-05',
+  Macintosh_Performa_588CD: '1995-04',
+  Macintosh_Performa_600_base: '1992-09',
+  Macintosh_Performa_600: '1992-09',
+  Macintosh_Performa_630_base: '1994-07',
+  Macintosh_Performa_630: '1994-07',
+  Macintosh_Performa_630CD_DOS: '1995-05',
+  Macintosh_Performa_631CD: '1995-07',
+  Macintosh_Performa_635CD: '1994-07',
+  Macintosh_Performa_636: '1994-07',
+  Macintosh_Performa_636CD: '1994-07',
+  Macintosh_Performa_637CD: '1994-07',
+  Macintosh_Performa_638CD: '1994-07',
+  Macintosh_Performa_640CD_DOS: '1995-05',
+  Macintosh_Performa_5200CD: '1995-05',
+  Macintosh_Performa_5210CD: '1995-05',
+  Macintosh_Performa_5215CD: '1995-07',
+  Macintosh_Performa_5220CD: '1995-05',
+  Macintosh_Performa_5260CD: '1996-04',
+  Macintosh_Performa_5260_120: '1996-10',
+  Macintosh_Performa_5270CD: '1996-04',
+  Macintosh_Performa_5280_120: '1996-11',
+  Macintosh_Performa_5300CD: '1995-10',
+  Macintosh_Performa_5300CD_DE: '1995',
+  Macintosh_Performa_5320CD: '1995-11',
+  Macintosh_Performa_5400CD: '1996-04',
+  Macintosh_Performa_5400_160: '1996-08',
+  Macintosh_Performa_5400_180: '1996-08',
+  Macintosh_Performa_5410CD: '1996-04',
+  Macintosh_Performa_5420CD: '1996-04',
+  Macintosh_Performa_5430CD: '1996-11',
+  Macintosh_Performa_5440CD: '1996-11',
+  Macintosh_Performa_6110CD: '1994-11',
+  Macintosh_Performa_6112CD: '1994-11',
+  Macintosh_Performa_6115CD: '1994-11',
+  Macintosh_Performa_6116CD: '1995-07',
+  Macintosh_Performa_6117CD: '1994-11',
+  Macintosh_Performa_6118CD: '1994-11',
+  Macintosh_Performa_6200: '1995-05',
+  Macintosh_Performa_6205CD: '1995-08',
+  Macintosh_Performa_6210CD: '1995-10',
+  Macintosh_Performa_6214CD: '1995-08',
+  Macintosh_Performa_6216CD: '1995-07',
+  Macintosh_Performa_6218CD: '1995-07',
+  Macintosh_Performa_6220CD: '1995-07',
+  Macintosh_Performa_6230CD: '1995-07',
+  Macintosh_Performa_6260CD: '1996-06',
+  Macintosh_Performa_6290CD: '1996-01',
+  Macintosh_Performa_6300: '1995-10',
+  Macintosh_Performa_6310CD: '1996-02',
+  Macintosh_Performa_6320CD: '1996-04',
+  Macintosh_Performa_6360: '1996-10',
+  Macintosh_Performa_6400: '1996-08',
+  Macintosh_Performa_6400_200: '1996-08',
+  Macintosh_Performa_6400_200_VEE: '1996-10',
+  Macintosh_Performa_6410: '1996-11',
+  Macintosh_Performa_6420: '1996-11',
   Macintosh_Quadra_630: '1994-07',
   Macintosh_Centris_660AV: '1993-07',
   Macintosh_Centris_650: '1993-02',
@@ -2554,7 +2720,6 @@ const releases = {
   Power_Macintosh_5300: '1995-08',
   Power_Macintosh_5400: '1996-04',
   Power_Macintosh_5400_180: '1996-10',
-  Macintosh_Performa_5400_180: '1996-08',
   Power_Macintosh_5500: '1997-02',
   Power_Macintosh_5500_275: '1997-03',
   Macintosh_TV: '1993-10',
@@ -2670,6 +2835,7 @@ const releases = {
 };
 
 const releasePeriods = {
+  Macintosh_Performa_576: 'circa 1994',
   Philips_NMS9100_XT_9111: 'entro giugno 1988',
   "TRS-80_CoCo2_US_Full": 'serie successiva al debutto del 1983',
   "TRS-80_CoCo2_US_Tandy": 'serie successiva al debutto del 1983',
@@ -2897,7 +3063,9 @@ function catalogue(paths) {
   const members = new Set();
   const available = new Map();
   for (const [id, group] of Object.entries(groups)) {
-    const present = group.variants.map(([suffix, ...rest]) => [suffix ? id+'_'+suffix : id, ...rest])
+    // Le serie che condividono un prefisso mantengono gli indirizzi dei singoli modelli.
+    const stem = known.get(id)?.[5] || id;
+    const present = group.variants.map(([suffix, ...rest]) => [suffix ? stem+'_'+suffix : id, ...rest])
       .filter(([key]) => bases.includes(key));
     if (present.length) available.set(id, present);
     for (const [key] of present) members.add(key);
@@ -2913,15 +3081,19 @@ function catalogue(paths) {
     const dateLabel = root === 'DK_Tronics' ? 'entro '+month : month;
     const prefix = root + '_';
     if (available.has(id)) {
-      const {pageId = id, comparison = 'logo', cover: suffix} = groups[id];
-      const variants = available.get(id).map(([key, variation, hue, description, keyboardLabel], j) => {
+      const {pageId = id, comparison = 'logo', cover: suffix, modelPrefix} = groups[id];
+      const variants = available.get(id).map(([key, variation, hue, description, keyboardLabel, extraAliases], j) => {
         const debut = releases[key] || release;
         const views = [{label:'Vista completa', path:'SVG/'+key+'.svg', key:''}];
         for (const part of order) {
           const file = [key+'_'+part, prefix+part].find(f=>parts.includes(f));
           if (file) views.push({label:partLabel(key,part), path:'SVG/More/'+file+'.svg', key:part});
         }
-        return {id:key, group:pageId, comparison, brand, name, hue, variation, keyboardLabel, number:j+1,
+        return {id:key, group:pageId, brand, hue, keyboardLabel, number:j+1,
+          comparison:Array.isArray(comparison) ? comparison.find(part=>views.some(v=>v.key===part)) : comparison,
+          name:modelPrefix ? modelPrefix+' '+variation : name,
+          variantTitle:modelPrefix ? variation : undefined,
+          variation:modelPrefix ? description : variation, aliases:extraAliases,
           description:[description, keyboardLabel].filter(Boolean).join(' · '),
           release:debut, year:debut.slice(0,4), views,
           dateLabel:releasePeriods[key] || (debut === release ? dateLabel :
@@ -2932,7 +3104,8 @@ function catalogue(paths) {
       const first = variants.reduce((a,b) => b.release < a.release ? b : a);
       return {id:pageId, brand, name, hue, variation, release:first.release,
         dateLabel:first.dateLabel, year:first.year, variants, cover, views:cover.views,
-        aliases:[aliases, ...variants.map(v=>v.variation)].join(' ')};
+        aliases:[aliases, ...variants.map(v=>modelPrefix
+          ? [v.name,v.aliases,v.description].join(' ') : v.variation)].join(' ')};
     }
     const details = parts.filter(f => f.startsWith(prefix)).map(f => f.slice(prefix.length))
       .filter(s => {

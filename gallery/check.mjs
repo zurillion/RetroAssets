@@ -331,7 +331,7 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = ["Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
+    const yearOnly = ["Macintosh_Performa_576", "Macintosh_Performa_5300CD_DE", "Macintosh_Performa_serie_5300", "Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
       'Sony_PlayStation_Yaroze', 'Sony_PlayStation_DualShock', 'Sony_OneLCD', 'Sony_PlayStation3_Garnet', 'Sony_PlayStation5_Matte', 'Sony_PSP_Street',
       'Bally_Arcade', 'Bally_Arcade_Professional', 'Bally_Arcade_Astrocade', 'Interton_VC4000',
       'MB_Microvision', 'Arcadia', 'Arcadia_Leonardo', 'Arcadia_Emerson',
@@ -522,7 +522,7 @@ for (const [id,,,,,base] of models) {
   const page = group?.pageId ?? id;
   const card = list.find(m => m.id === page);
   check(card, 'Scheda assente · ' + page);
-  const key = suffix => suffix ? id + '_' + suffix : id;
+  const key = suffix => suffix ? (base || id) + '_' + suffix : id;
   if (group) {
     route(page);
     check(card?.cover?.id === key(group.cover), 'Copertina errata · ' + page);
@@ -551,6 +551,17 @@ for (const [id,,,,,base] of models) {
       details.set(view.key, view.path);
       usedParts.add(view.path);
     }
+    if (name.startsWith('Macintosh_Performa_')) {
+      const blank = ['Macintosh_Performa_600_base','Macintosh_Performa_630_base','Macintosh_Performa_636'].includes(name);
+      const front = read(details.get('frontale') || details.get('unita')).toString();
+      check(front.includes('id="vano"') === blank, 'Copertura del vano CD · '+name);
+      check(front.includes('id="cdrom"') === details.has('cdrom'), 'Lettore CD e dettaglio · '+name);
+      check(front.includes('id="compatibilita-dos"') === name.endsWith('_DOS'), 'Marchio DOS · '+name);
+      if (item.keyboardLabel.includes('JIS')) {
+        const keys = read(details.get('tastiera')).toString().match(/id="tasto-\d+"/g);
+        check(new Set(keys).size===85, 'Tastiera JIS · '+name);
+      }
+    }
     checkKeyboard(name, details.get('tastiera'));
     const mouse = details.get('mouse');
     const full = read('SVG/'+name+'.svg').toString();
@@ -575,6 +586,11 @@ for (const [id,,,,,base] of models) {
   }
 }
 for (const id of Object.keys(groups)) check(models.some(row => row[0] === id), 'Gruppo senza scheda · ' + id);
+// I collegamenti dei Performa precedono la suddivisione in serie commerciali.
+for (const [key,label] of Object.entries({600:'600CD',630:'630CD',6200:'6200CD',6300:'6300CD',6400:'6400/180'})) {
+  const item = computers.find(v => v.id==='Macintosh_Performa_'+key);
+  check(item?.name==='Macintosh Performa '+label, 'Modello Performa storico · '+key);
+}
 function checkScreen(source, p) {
   const view = powered[source];
   if (!view) return;
@@ -602,7 +618,7 @@ for (const id of macs) {
     if (p.lcd.control) check(paths.has('SVG/More/'+id+'_'+p.lcd.control+'.svg'),'Puntatore integrato assente · '+id);
   } else if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
 }
-const modular = [...drawings].filter(id => /^(PowerBook_DuoDock|Mac_mini_|Macintosh_(II|Centris_|Quadra_|LC_(originale|II|475)|Performa_(?!5400))|Power_Macintosh_(?!5[2345]00|G3_AIO))/.test(id));
+const modular = [...drawings].filter(id => /^(PowerBook_DuoDock|Mac_mini_|Macintosh_(II|Centris_|Quadra_|LC_(originale|II|475)|Performa_[46])|Power_Macintosh_(?!5[2345]00|G3_AIO))/.test(id));
 const retro = [...drawings].filter(id => /^(Amiga_|Commodore_CDTV|Atari_(ATW|Falcon|Mega|Portfolio|ST|TT))/.test(id));
 compare(Object.keys(stations).sort(),retro.sort(),'Profilo Amiga o Atari');
 for (const id of retro) {

@@ -21,7 +21,7 @@
   },
   "Color_14": {
     "name": "Apple Macintosh Color Display 14″",
-    "models": ["PowerBook_DuoDock_230", "Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630", "Macintosh_Performa_400", "Macintosh_Performa_450", "Macintosh_Performa_460", "Macintosh_Performa_475", "Macintosh_Performa_600", "Power_Macintosh_6100"]
+    "models": ["PowerBook_DuoDock_230", "Macintosh_IIvi", "Macintosh_IIvx", "Macintosh_LC_III", "Macintosh_LC_IIIPlus", "Macintosh_LC_475", "Macintosh_Quadra_605", "Macintosh_Quadra_610", "Macintosh_Centris_610", "Macintosh_Quadra_630", "Power_Macintosh_6100", "Macintosh_Performa_400", "Macintosh_Performa_405", "Macintosh_Performa_410", "Macintosh_Performa_430", "Macintosh_Performa_450", "Macintosh_Performa_460", "Macintosh_Performa_466", "Macintosh_Performa_467", "Macintosh_Performa_475", "Macintosh_Performa_476", "Macintosh_Performa_600_base", "Macintosh_Performa_600"]
   },
   "Color_16": {
     "name": "Apple Macintosh 16″ Color Display",
@@ -33,7 +33,7 @@
   },
   "Scan15": {
     "name": "Apple Multiple Scan 15 Display",
-    "models": ["Macintosh_Performa_630", "Macintosh_Performa_6200", "Macintosh_Performa_6300", "Macintosh_Performa_6360", "Macintosh_Performa_6400", "Power_Macintosh_7200", "Power_Macintosh_4400", "Power_Macintosh_6500"]
+    "models": ["Power_Macintosh_7200", "Power_Macintosh_4400", "Power_Macintosh_6500", "Macintosh_Performa_630_base", "Macintosh_Performa_630", "Macintosh_Performa_630CD_DOS", "Macintosh_Performa_631CD", "Macintosh_Performa_635CD", "Macintosh_Performa_636", "Macintosh_Performa_636CD", "Macintosh_Performa_637CD", "Macintosh_Performa_638CD", "Macintosh_Performa_640CD_DOS", "Macintosh_Performa_6110CD", "Macintosh_Performa_6112CD", "Macintosh_Performa_6115CD", "Macintosh_Performa_6116CD", "Macintosh_Performa_6117CD", "Macintosh_Performa_6118CD", "Macintosh_Performa_6200", "Macintosh_Performa_6205CD", "Macintosh_Performa_6210CD", "Macintosh_Performa_6214CD", "Macintosh_Performa_6216CD", "Macintosh_Performa_6218CD", "Macintosh_Performa_6220CD", "Macintosh_Performa_6230CD", "Macintosh_Performa_6260CD", "Macintosh_Performa_6290CD", "Macintosh_Performa_6300", "Macintosh_Performa_6310CD", "Macintosh_Performa_6320CD", "Macintosh_Performa_6360", "Macintosh_Performa_6400", "Macintosh_Performa_6400_200", "Macintosh_Performa_6400_200_VEE", "Macintosh_Performa_6410", "Macintosh_Performa_6420"]
   },
   "Scan17": {
     "name": "Apple Multiple Scan 17 Display",

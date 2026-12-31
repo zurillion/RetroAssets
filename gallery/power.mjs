@@ -18,7 +18,9 @@ const tubes = {
 };
 function aperture(id) {
   if (monitorViews[id]) return tubes[monitorViews[id].display];
-  if (id.includes('Color_Classic')) return [251.5,236,346];
+  if (id==='Macintosh_Performa_200') return [246.5,216,342];
+  if (/^Macintosh_Performa_5\d\d(CD)?$/.test(id)) return [343,294,490];
+  if (/^Macintosh_Performa_2/.test(id) || id.includes('Color_Classic')) return [251.5,236,346];
   if (id.includes('_Classic')) return [246.5,216,342];
   if (id.includes('_SE')) return [250,221,350];
   if (/128K|512Ke|Plus/.test(id)) return [250,219,358];
@@ -64,9 +66,9 @@ const lenses = ['#41493a','#50573b','#60694c','#41483a','#282d23','#35392c','#33
   '#b5cb51','#515743','#272b23','#5d6052','#424d3c'];
 function illuminate(rect,id) {
   const fill = rect.match(/ fill="([^"]+)"/)?.[1];
-  const slot = /^(Macintosh_(IIvi|IIvx|Performa_600)|Power_Macintosh_7100|(Macintosh_(Centris|Quadra)_650))$/.test(id)
+  const slot = /^(Macintosh_(IIvi|IIvx|Performa_600(?:_base)?)|Power_Macintosh_7100|(Macintosh_(Centris|Quadra)_650))$/.test(id)
     ? 'x="569" y="271" width="6" height="12"' : 'x="31" y="119" width="5" height="5"';
-  const powerSlot = /IIvi|IIvx|Performa_600|Power_Macintosh_[67]100|Centris_|Quadra_(650|610|660AV)/.test(id) && rect.includes(slot);
+  const powerSlot = /IIvi|IIvx|Performa_600|Performa_611|Power_Macintosh_[67]100|Centris_|Quadra_(650|610|660AV)/.test(id) && rect.includes(slot);
   if (!powerSlot && !lenses.includes(fill) && !(fill==='#272b24' && id!=='Macintosh_TV')) return rect;
   const white = /^(iMac_G[45]|eMac|Mac_mini)/.test(id) || /^Power_Macintosh_(G3_Blue|G4|G5)/.test(id);
   const amber = fill==='#272b23';

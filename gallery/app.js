@@ -398,7 +398,7 @@ function makeTile(item, inFamily = false) {
   showDate(tile.querySelector('time'),item);
   tile.querySelector('h2').textContent = item.name;
   if (inFamily) {
-    tile.querySelector('h2').textContent = item.variation;
+    tile.querySelector('h2').textContent = item.variantTitle || item.variation;
     tile.querySelector('.producer').textContent = 'Variante';
     const comparison = item.views.find(v=>v.key===item.comparison);
     if (comparison) {
@@ -840,6 +840,7 @@ bindSwitch('mouse',mouseSwitch,viewerMouse);
 bindSwitch('monitor',monitorSwitch,viewerSwitch);
 bindSwitch('power',powerSwitch,viewerPower);
 const startParams = new URLSearchParams(location.search);
+if (startParams.has('q')) query.value = startParams.get('q');
 split.checked = startParams.has('split') ? startParams.get('split')==='1' : prefs.read('split') === 'true';
 render();
 const requestedBrand = startParams.get('marca');

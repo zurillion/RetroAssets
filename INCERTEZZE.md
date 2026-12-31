@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Macintosh Performa](PERFORMA.md) · Apple cita il 576 tra i modelli compatibili con Macintosh Processor Upgrade. La sua targhetta e il 1994 sono ricostruzioni basate sulla serie 570. La brochure australiana del 5300 Director’s Edition permette di attribuirgli il 1995, ma il mese di distribuzione resta incerto. Le date del 6200CD e del 6300CD seguono le rispettive schede Apple. Il documento dedicato distingue date, dotazioni dei singoli mercati e tastiere rappresentative.
+
 - [Pionieri e postazioni Xerox](PERCORSI2.md) · Anno Olivetti riferito alle fonti aziendali. Piste di MK14 e KIM-1 e display a segmenti sono rappresentazioni illustrative. L’Alto, già presente nel catalogo, mantiene l’anno e l’identificativo originali. Quote, didascalie e scrivania Star sono in parte ricostruite.
 
 - [Home computer internazionali](PERCORSI2.md) · Per lo SC-3000H e l’MTX512 si conserva il solo anno. Le legende secondarie dei tasti sono in parte semplificate. Su ADAM è mostrato il secondo vano coperto, con stampante e un controller. I TV e i CRT sono abbinamenti dimostrativi.
@@ -128,7 +130,7 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Date senza mese certo
 
-La galleria indica solo l’anno o un periodo per queste 101 configurazioni. La [cronologia](README.md) riporta i riferimenti. Aggiornare questa tabella e il controllo delle date in [check.mjs](gallery/check.mjs) quando si trova una prova più precisa.
+La galleria indica solo l’anno o un periodo per queste 103 configurazioni. La [cronologia](README.md) riporta i riferimenti. Aggiornare questa tabella e il controllo delle date in [check.mjs](gallery/check.mjs) quando si trova una prova più precisa.
 
 | Anno | Esemplari e varianti |
 |---|---|
@@ -149,5 +151,5 @@ La galleria indica solo l’anno o un periodo per queste 101 configurazioni. La 
 | 1991 | [IRIS Indigo](https://zurillion.github.io/RetroAssets/#SGI_Indigo), [Personal IRIS 4D/35](https://zurillion.github.io/RetroAssets/#SGI_Personal_IRIS_4D35) |
 | 1992 | [Olivetti Quaderno](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno), [NeXTcube Turbo](https://zurillion.github.io/RetroAssets/#NeXTcubeTurbo), [PowerBook 170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170) |
 | 1993 | [Indigo²](https://zurillion.github.io/RetroAssets/#SGI_Indigo2) |
-| 1994 | [Amiga 4000 · A4000T](https://zurillion.github.io/RetroAssets/#Amiga_4000_T) |
-| 1995 | [Indigo² IMPACT](https://zurillion.github.io/RetroAssets/#SGI_Indigo2Impact) |
+| 1994 | [Amiga 4000 · A4000T](https://zurillion.github.io/RetroAssets/#Amiga_4000_T), [Macintosh Performa 576](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_576) |
+| 1995 | [Indigo² IMPACT](https://zurillion.github.io/RetroAssets/#SGI_Indigo2Impact), [Macintosh Performa 5300CD DE](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5300CD_DE) |

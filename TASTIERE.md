@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 278 computer con tastiera separata e 342 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 344 computer con tastiera separata e 342 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -20,6 +20,8 @@ Le dimensioni sono in millimetri, nell’ordine larghezza × profondità. La per
 La stessa periferica può accompagnare chassis diversi. Le misure usate per le tastiere ADB sono 418 × 142 per la [Standard M0116](https://www.dimensioncupertino.com/producto/index.php?id=apple-standard-keyboard-1987&lang=en), 405 × 151 per la [Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf), 475 × 195 per la [Extended Keyboard II M3501](https://savagetaylor.com/til/TIL05214.pdf#page=2) e 475 × 175 per la [AppleDesign M2980](https://savagetaylor.com/TIL/TIL15984.pdf#page=1). Per il TT030 il riferimento è la tastiera da 498 × 170 rilevata dall’[Atari Museum](https://atarimuseum.de/st_peri.htm). Le dimensioni rilevate su un esemplare possono differire dalle quote arrotondate dei produttori.
 
 Il tasto Command delle M0110 e M0110A riporta il solo ⌘. Sulla [Apple Standard Keyboard M0116](https://deskthority.net/wiki/images/7/75/Apple_M0116_full.jpg) e sulle successive tastiere Apple qui rappresentate compare anche la mela a contorno. La [USB Keyboard M2452](https://www.mercari.com/us/item/m88496138964/) ha il pulsante di accensione incassato nella fascia rigata sopra la separazione fra tastiera e tastierino. Le legende sono tracciati vettoriali. Caratteri, spaziature e dimensioni sono ricostruzioni da fotografie, con varianti per serie e layout.
+
+Sui [Performa](PERFORMA.md) giapponesi la Keyboard II JIS usa lo stesso ingombro della versione USA. Cambiano la geometria di Return, le legende kana, i tasti di conversione e la spaziatrice. Le quote nella tabella delle tavole sono espresse in unità SVG.
 
 Per le tastiere USB le larghezze sono stime arrotondate. La M2452 compatta misura circa 390 mm, la Pro Keyboard M7803 circa 460 mm e la [A1048](https://www.karedalga.com/apple-usb-keyboard-a1048) circa 435 mm. Le tavole usano la disposizione statunitense.
 
@@ -172,16 +174,83 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Macintosh Centris 650](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_650/tastiera) | 950 | 660 | 143,9% |
 | [Macintosh Centris 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_660AV/tastiera) | 950 | 828 | 114,7% |
 | [Macintosh Quadra 630](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_630/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_200/tastiera) | 810 | 493 | 164,3% |
+| [Macintosh Performa 250](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_250/tastiera) | 810 | 503 | 161,0% |
+| [Macintosh Performa 275](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_275/tastiera) | 810 | 503 | 161,0% |
 | [Macintosh Performa 400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_400/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 405](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_405/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 410](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_410/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 430](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_430/tastiera) | 810 | 620 | 130,6% |
 | [Macintosh Performa 450](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_450/tastiera) | 810 | 620 | 130,6% |
 | [Macintosh Performa 460](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_460/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 466](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_466/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 467](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_467/tastiera) | 810 | 620 | 130,6% |
 | [Macintosh Performa 475](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_475/tastiera) | 810 | 620 | 130,6% |
-| [Macintosh Performa 600](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_600/tastiera) | 810 | 660 | 122,7% |
-| [Macintosh Performa 630](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630/tastiera) | 950 | 640 | 148,4% |
-| [Macintosh Performa 6200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6200/tastiera) | 950 | 640 | 148,4% |
-| [Macintosh Performa 6300](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6300/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 476](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_476/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh Performa 520](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_520/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 550](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_550/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 560](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_560/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 575](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_575/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 576](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_576/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 577](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_577/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 578](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_578/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 580CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_580CD/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 588CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_588CD/tastiera) | 810 | 686 | 118,1% |
+| [Macintosh Performa 600](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_600_base/tastiera) | 810 | 660 | 122,7% |
+| [Macintosh Performa 600CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_600/tastiera) | 810 | 660 | 122,7% |
+| [Macintosh Performa 630](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630_base/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 630CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 630CD DOS Compatible](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630CD_DOS/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 631CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_631CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 635CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_635CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 636](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_636/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 636CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_636CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 637CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_637CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 638CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_638CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 640CD DOS Compatible](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_640CD_DOS/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 5200CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5200CD/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5210CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5210CD/tastiera) | 810 | 767 | 105,6% |
+| [Macintosh Performa 5215CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5215CD/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5220CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5220CD/tastiera) | 810 | 767 | 105,6% |
+| [Macintosh Performa 5260CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5260CD/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5260/120](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5260_120/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5270CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5270CD/tastiera) | 810 | 767 | 105,6% |
+| [Macintosh Performa 5280/120](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5280_120/tastiera) | 810 | 767 | 105,6% |
+| [Macintosh Performa 5300CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5300CD/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5300CD DE](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5300CD_DE/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5320CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5320CD/tastiera) | 810 | 767 | 105,6% |
+| [Macintosh Performa 5400CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400CD/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5400/160](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_160/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5400/180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_180/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5410CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5410CD/tastiera) | 810 | 767 | 105,6% |
+| [Macintosh Performa 5420CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5420CD/tastiera) | 950 | 767 | 123,9% |
+| [Macintosh Performa 5430CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5430CD/tastiera) | 810 | 767 | 105,6% |
+| [Macintosh Performa 5440CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5440CD/tastiera) | 810 | 767 | 105,6% |
+| [Macintosh Performa 6110CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6110CD/tastiera) | 950 | 828 | 114,7% |
+| [Macintosh Performa 6112CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6112CD/tastiera) | 950 | 828 | 114,7% |
+| [Macintosh Performa 6115CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6115CD/tastiera) | 950 | 828 | 114,7% |
+| [Macintosh Performa 6116CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6116CD/tastiera) | 950 | 828 | 114,7% |
+| [Macintosh Performa 6117CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6117CD/tastiera) | 950 | 828 | 114,7% |
+| [Macintosh Performa 6118CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6118CD/tastiera) | 950 | 828 | 114,7% |
+| [Macintosh Performa 6200CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6200/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6205CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6205CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6210CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6210CD/tastiera) | 810 | 640 | 126,6% |
+| [Macintosh Performa 6214CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6214CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6216CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6216CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6218CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6218CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6220CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6220CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6230CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6230CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6260CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6260CD/tastiera) | 810 | 640 | 126,6% |
+| [Macintosh Performa 6290CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6290CD/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6300CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6300/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Performa 6310CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6310CD/tastiera) | 810 | 640 | 126,6% |
+| [Macintosh Performa 6320CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6320CD/tastiera) | 950 | 640 | 148,4% |
 | [Macintosh Performa 6360](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6360/tastiera) | 950 | 640 | 148,4% |
-| [Macintosh Performa 6400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400/tastiera) | 950 | 400 | 237,5% |
+| [Macintosh Performa 6400/180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400/tastiera) | 950 | 400 | 237,5% |
+| [Macintosh Performa 6400/200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400_200/tastiera) | 950 | 400 | 237,5% |
+| [Macintosh Performa 6400/200 VEE](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400_200_VEE/tastiera) | 950 | 400 | 237,5% |
+| [Macintosh Performa 6410](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6410/tastiera) | 810 | 400 | 202,5% |
+| [Macintosh Performa 6420](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6420/tastiera) | 950 | 400 | 237,5% |
 | [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100/tastiera) | 950 | 828 | 114,7% |
 | [Power Macintosh 7100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100/tastiera) | 950 | 660 | 143,9% |
 | [Power Macintosh 8100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100/tastiera) | 950 | 392 | 242,3% |
@@ -276,7 +345,6 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Macintosh IIvi](https://zurillion.github.io/RetroAssets/#Macintosh_IIvi/tastiera) · [Macintosh IIvx](https://zurillion.github.io/RetroAssets/#Macintosh_IIvx/tastiera) | 810 | 660 | 122,7% |
 | [Macintosh LC 475](https://zurillion.github.io/RetroAssets/#Macintosh_LC_475/tastiera) · [Macintosh LC II](https://zurillion.github.io/RetroAssets/#Macintosh_LC_II/tastiera) · [Macintosh LC III](https://zurillion.github.io/RetroAssets/#Macintosh_LC_III/tastiera) · [Macintosh LC IIIPlus](https://zurillion.github.io/RetroAssets/#Macintosh_LC_IIIPlus/tastiera) · [Macintosh LC originale](https://zurillion.github.io/RetroAssets/#Macintosh_LC_originale/tastiera) | 810 | 620 | 130,6% |
 | [Macintosh LC 520](https://zurillion.github.io/RetroAssets/#Macintosh_LC_520/tastiera) · [Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550/tastiera) · [Macintosh LC 575](https://zurillion.github.io/RetroAssets/#Macintosh_LC_575/tastiera) · [Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580/tastiera) · [Macintosh TV](https://zurillion.github.io/RetroAssets/#Macintosh_TV/tastiera) | 810 | 686 | 118,1% |
-| [Macintosh Performa 5400 180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_180/tastiera) | 950 | 767 | 123,9% |
 | [Macintosh Quadra 605](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_605/tastiera) | 950 | 620 | 153,2% |
 | [Macintosh Quadra 610](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_610/tastiera) · [Macintosh Quadra 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_660AV/tastiera) | 950 | 828 | 114,7% |
 | [Macintosh Quadra 650](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_650/tastiera) | 950 | 660 | 143,9% |

@@ -37,8 +37,14 @@ function cable(tower, unitX, unitWidth, base, left, keyboard) {
     const d = unitWidth===330 ? 'M'+x+' '+(base-32)+'v88' : 'M'+(unitX+unitWidth/2)+' '+(base-40)+' v42 q0 20 -20 20 H'+(x+20)+' q-20 0 -20 22 v12';
     return '<g id="usb" fill="none"><path d="'+d+'" stroke="#919ca1" stroke-width="8"/><path d="'+d+'" stroke="#e0e6ea" stroke-width="5"/></g>';
   }
+  if (/Performa .*M2980/.test(keyboard.title)) {
+    const x = left + 384.75;
+    const start = tower ? unitX+100 : unitX+unitWidth-18;
+    const d = 'M'+start+' '+(base-25)+' v27 q0 20 -20 20 H'+(x+20)+' q-20 0 -20 20 v10';
+    return '<g id="adb" fill="none"><path d="'+d+'" stroke="#72726d" stroke-width="8"/><path d="'+d+'" stroke="#d2d1cc" stroke-width="5.6"/><path d="M'+x+' '+(base+37)+'v14" stroke="#aeada6" stroke-width="13"/></g>';
+  }
   const right = keyboard.title.includes('M0116');
-  const inset = keyboard.title.includes('M0487');
+  const inset = /M0487|JIS/.test(keyboard.title);
   const end = right ? left + keyboard.w : left + (inset ? 95 : 0);
   const y = base + 48 + (right ? 117 : inset ? 29 : 90);
   const sign = right ? 1 : -1;
@@ -60,7 +66,7 @@ export function compose(id) {
   const view = monitorViews[id];
   if (home[id]) return homeStation(id,view);
   if (stations[id]) return workstation(id,view);
-  const tower = /^Power_Macintosh_(6500|8100|8500|9500|8600|9600|G3_(Minitower|Blue)|G4|G5)|^Macintosh_Performa_6400$|^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
+  const tower = /^Power_Macintosh_(6500|8100|8500|9500|8600|9600|G3_(Minitower|Blue)|G4|G5)|^Macintosh_Performa_64\d\d|^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
   const monitor = component('gallery/monitors/' + view.display + '.svg','monitor');
   const unit = component('SVG/More/' + id + (tower ? '_unita.svg' : '_frontale.svg'),'computer');
   const keyboard = component('SVG/More/' + id + '_tastiera.svg','tastiera');

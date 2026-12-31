@@ -18,6 +18,8 @@ Ricostruzioni vettoriali di home computer e console. Scegli un modello, ingrandi
 
 [Pionieri, home computer e design](PERCORSI2.md) raccoglie i riferimenti fotografici, le configurazioni e le approssimazioni.
 
+[Macintosh Performa](PERFORMA.md) raccoglie 77 configurazioni. Apri le [11 serie](https://zurillion.github.io/RetroAssets/?q=Performa&split=0) o la [cronologia dei singoli modelli](https://zurillion.github.io/RetroAssets/?q=Performa&split=1&power=1&monitor=1).
+
 ## Consultazione
 
 La barra in alto apre i cataloghi [Computer](https://zurillion.github.io/RetroAssets/), [Console](https://zurillion.github.io/RetroAssets/?catalogo=console), [Tastiere](https://zurillion.github.io/RetroAssets/?catalogo=tastiere) e [Controller](https://zurillion.github.io/RetroAssets/?catalogo=controller). Ogni scheda di periferica corrisponde a un abbinamento con un sistema. Filtra per tipo, marchio o anno del sistema. Con **Mostra sistema** passi dalla periferica alla tavola completa.
@@ -60,7 +62,7 @@ Per 203 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 620 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 686 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -72,7 +74,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 955 disegni, varianti comprese. Su 548 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 402 hanno il display integrato. Su Programma 101, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1021 disegni, varianti comprese. Su 585 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 431 hanno il display integrato. Su Programma 101, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -123,11 +125,11 @@ Le [34 nuove configurazioni](ACORN.md) includono il Prodest italiano. Prova il [
 
 ### Apple · Viste e varianti
 
-[Stato della serie e lavoro da riprendere](APPLE-ROADMAP.md). Con **Mostra fianco** puoi affiancare il profilo a 52 configurazioni, dal [Lisa](https://zurillion.github.io/RetroAssets/?side=1&power=1#Lisa_1) al [Power Mac G5 con monitor](https://zurillion.github.io/RetroAssets/?monitor=1&power=1&side=1#Power_Macintosh_G5). Per i 55 portatili apri **Pannello superiore** per il coperchio chiuso, ad esempio sul [170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170/pannello). Profondità, raggi e particolari dei gusci sono stimati dalle fotografie.
+[Stato della serie e lavoro da riprendere](APPLE-ROADMAP.md). Con **Mostra fianco** puoi affiancare il profilo a 55 configurazioni, dal [Lisa](https://zurillion.github.io/RetroAssets/?side=1&power=1#Lisa_1) al [Power Mac G5 con monitor](https://zurillion.github.io/RetroAssets/?monitor=1&power=1&side=1#Power_Macintosh_G5). Per i 55 portatili apri **Pannello superiore** per il coperchio chiuso, ad esempio sul [170 JLPGA](https://zurillion.github.io/RetroAssets/#PowerBook_JLPGA_170/pannello). Profondità, raggi e particolari dei gusci sono stimati dalle fotografie.
 
 ### [Accendi i Macintosh](https://zurillion.github.io/RetroAssets/?monitor=1&power=1)
 
-**Accendi** si applica a 169 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
+**Accendi** si applica a 235 disegni Macintosh, incluse le varianti. Sugli all-in-one e sui portatili la scrivania compare nel display integrato. Per i modulari puoi accendere le spie del computer anche senza mostrare il monitor. Se lo chassis non ha spie visibili, per vedere la differenza attiva anche **Mostra monitor**. Anteprime, dettagli e download seguono la selezione. I due comandi sono indipendenti e la galleria ricorda le preferenze nel browser. Nei link puoi impostare `power=1` o `power=0`.
 
 Le scene sono ricostruzioni vettoriali originali. Menu, icone, caratteri e applicazioni sono semplificati. La scelta del sistema operativo e della scena è fatta [per singolo disegno](gallery/systems.mjs). Come riferimento ho usato la [cronologia dei primi Macintosh](https://www.earlymacintosh.org/), le [compatibilità Apple per System 7](https://www.savagetaylor.com/TIL/KB008970.html) e le schede Apple della cronologia qui sotto. Per le macchine che accettano più risoluzioni la scena usa una modalità disponibile all’epoca. Il [G3 All-in-One](https://support.apple.com/en-tm/112283) mostra Mac OS 8.1, disponibile al debutto, anche se la scheda Apple indica 8.0 come sistema originale.
 
@@ -186,10 +188,10 @@ Gli abbinamenti sono scelte illustrative fra monitor Apple dell’epoca. Le conf
 | [Macintosh Portrait Display](https://support.apple.com/en-us/112401) | IIci, Quadra 700 |
 | [Macintosh Two-Page Monochrome Display](https://support.apple.com/en-am/112405) | IIfx |
 | [Macintosh 12″ RGB Display](https://support.apple.com/en-us/112397) | LC, LC II |
-| [Macintosh Color Display 14″](https://support.apple.com/en-us/112398) | IIvi, IIvx, LC III, LC III+, LC 475, Quadra 605 e 610, Centris 610, Quadra 630, Performa 400, 450, 460, 475 e 600, Power Macintosh 6100, Duo Dock |
+| [Macintosh Color Display 14″](https://support.apple.com/en-us/112398) | IIvi, IIvx, LC III, LC III+, LC 475, Quadra 605 e 610, Centris 610, Quadra 630, Performa serie 400, 600 e 600CD, Power Macintosh 6100, Duo Dock |
 | [Macintosh 16″ Color Display](https://support.apple.com/en-us/112042) | Quadra 650, 800, 900 e 950, Centris 650, Duo Dock II |
 | [AudioVision 14 Display](https://support.apple.com/en-qa/112392) | Quadra 660AV e 840AV, Centris 660AV, Power Macintosh 7100 e 8100 |
-| Multiple Scan 15 Display | Performa 630, 6200, 6300, 6360 e 6400, Power Macintosh 4400, 6500 e 7200 |
+| Multiple Scan 15 Display | Performa dal 630 al 640CD, serie 6100, 6200, 6300 e 6400, Power Macintosh 4400, 6500 e 7200 |
 | Multiple Scan 17 Display | Power Macintosh 7300, 7500, 7600, 8500, 8600, 9500, 9600 e G3 beige |
 | [Studio Display 17″ CRT](https://support.apple.com/en-ca/112292) | Power Macintosh G3 Blue & White e Power Mac G4 Graphite |
 | [Studio Display 15″ ADC](https://everymac.com/monitors/apple/studio_cinema/specs/apple_studio_display_15.html) | [Power Mac G4 Cube](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Power_Macintosh_G4_Cube) |
@@ -658,14 +660,16 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1992 | [Acorn A4](https://zurillion.github.io/RetroAssets/#Acorn_A4) · Portatile con LCD 640 × 480 a 16 grigi. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4.html). |
 | Agosto 1992 | [PowerBook 145](https://zurillion.github.io/RetroAssets/#PowerBook_145) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook145.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
 | Settembre 1992 | [Amiga 4000](https://zurillion.github.io/RetroAssets/#Amiga_4000_varianti) · Debutto del 4000/040. [4000/030](https://www.esocop.org/90/model.php?id=9) da aprile 1993. La [torre Commodore](https://amiga.resource.cx/mod/a4000t.html) del [1994](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-4000t/) ha la targhetta in alto e la griglia inferiore corta. Mese di vendita incerto. [Fonte](https://amigaland.com/dataz/press_magazine/CU_AMIGA/PDF_TXT/CU_AMIGA_Issue_032_1992_Oct.pdf#page=7) |
-| Settembre 1992 | [Macintosh Performa 400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_400) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_400.html) · Apple Macintosh Color Display 14″, 7.0.1P a 640 × 480, Apple Keyboard II M0487 USA. |
-| Settembre 1992 | [Macintosh Performa 600](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_600) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_600.html) · Apple Macintosh Color Display 14″, 7.0.1P a 640 × 480, Apple Keyboard II M0487 USA. |
 | Settembre 1992 | [Acorn A3010](https://zurillion.github.io/RetroAssets/#Acorn_A3010) · Tasti funzione verdi e monitor della configurazione Learning Curve. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A3010.html). |
 | Settembre 1992 | [Acorn A3020](https://zurillion.github.io/RetroAssets/#Acorn_A3020) · Tasti funzione rossi e disco rigido. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A3020.html). |
 | Settembre 1992 | [Acorn A4000](https://zurillion.github.io/RetroAssets/#Acorn_A4000) · Desktop ribassato con ARM250. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4000.html). |
 | Settembre 1992 | [Amstrad NC100](https://zurillion.github.io/RetroAssets/#Amstrad_NC100) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1992 | [Amstrad PC7286](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7286) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1992 | [Amstrad PC7386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7386SX) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1992 | [Macintosh Performa 200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_200) · [Scheda e fonti](PERFORMA.md#serie-200) · Classic II · CRT monocromatico da 9″. |
+| Settembre 1992 | [Macintosh Performa 400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_400) · [Scheda e fonti](PERFORMA.md#serie-400) · LC II · 80 MB e 512 KB di VRAM. |
+| Settembre 1992 | [Macintosh Performa 600](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_600_base) · [Scheda e fonti](PERFORMA.md#serie-600) · 68030 a 32 MHz · Vano chiuso. |
+| Settembre 1992 | [Macintosh Performa 600CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_600) · [Scheda e fonti](PERFORMA.md#serie-600) · 68030 a 32 MHz · Lettore CD a caddy. |
 | Ottobre 1992 | [Apple Macintosh IIvi](https://zurillion.github.io/RetroAssets/#Macintosh_IIvi) · [Presentato il 19 ottobre](https://support.apple.com/en-me/112194). Modello destinato ai mercati fuori dagli Stati Uniti. Vano ottico chiuso e Apple Keyboard II M0487 USA scelta per confronto con il IIsi e il IIvx. |
 | Ottobre 1992 | [Apple Macintosh IIvx](https://zurillion.github.io/RetroAssets/#Macintosh_IIvx) · [Presentato il 19 ottobre](https://support.apple.com/en-euro/112197). Configurazione con [CD-ROM interno opzionale a doppia velocità](https://everymac.com/systems/apple/mac_ii/specs/mac_iivx.html). Per IIvi e IIvx il cabinet segue le dimensioni Apple, con il frontale in scala sotto la tastiera. Tinte, griglie, scritte e percorso del cavo ADB stimati dalle foto. |
 | Ottobre 1992 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200_varianti) · Lancio del modello base. La [configurazione HD](https://bigbookofamigahardware.com/bboah/product.aspx?id=15) eredita la data della famiglia. La spia accesa illustra l’attività del disco interno, la scocca e la targhetta restano uguali. [Fonte](https://www.computinghistory.org.uk/det/7798/Commodore-Amiga-1200/) |
@@ -686,15 +690,19 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1993 | [Macintosh Centris 610](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_610) · [Scheda tecnica](https://everymac.com/systems/apple/mac_centris/specs/mac_centris_610.html) · Apple Macintosh Color Display 14″, 7.1 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Febbraio 1993 | [Macintosh Centris 650](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_650) · [Scheda tecnica](https://everymac.com/systems/apple/mac_centris/specs/mac_centris_650.html) · Apple Macintosh 16″ Color Display, 7.1 a 832 × 624, Apple Extended Keyboard II M3501 USA. |
 | Febbraio 1993 | [PowerBook 165c](https://zurillion.github.io/RetroAssets/#PowerBook_165c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook165c.html) · LCD 8,9″ colore passivo, 640 × 400, System 7.1, trackball. |
-| Aprile 1993 | [Macintosh Performa 450](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_450) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_450.html) · Apple Macintosh Color Display 14″, 7.1P a 640 × 480, Apple Keyboard II M0487 USA. |
+| Febbraio 1993 | [Macintosh Performa 250](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_250) · [Scheda e fonti](PERFORMA.md#serie-200) · Color Classic · Trinitron da 10″. |
 | Aprile 1993 | [Amstrad NC150](https://zurillion.github.io/RetroAssets/#Amstrad_NC150) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Aprile 1993 | [EO Personal Communicator 440](https://zurillion.github.io/RetroAssets/#EO_Communicator_440) · [Tavola e fonti](MOBILI.md) |
+| Aprile 1993 | [Macintosh Performa 405](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_405) · [Scheda e fonti](PERFORMA.md#serie-400) · LC II · 256 KB di VRAM e monitor incluso. |
+| Aprile 1993 | [Macintosh Performa 430](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_430) · [Scheda e fonti](PERFORMA.md#serie-400) · LC II · 120 MB e modem esterno. |
+| Aprile 1993 | [Macintosh Performa 450](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_450) · [Scheda e fonti](PERFORMA.md#serie-400) · LC III · 25 MHz. |
 | Maggio 1993 | [HP 100LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_100LX) · [Tavola e fonti](MOBILI.md) |
 | Giugno 1993 | [Atari Falcon030](https://www.atarimuseum.de/falcon030.htm) · uscita statunitense, dopo il debutto tedesco di novembre 1992. Il disegno riprende la scocca profonda del 1040STE con tastiera USA e tasti grigi. I colori della [targhetta](https://oldmachinery.blogspot.com/2019/08/atari-falcon-030.html) sono stimati dalle fotografie. |
 | Giugno 1993 | [Apple Macintosh LC 520](https://zurillion.github.io/RetroAssets/#Macintosh_LC_520) · [Presentato il 28 giugno](https://support.apple.com/en-us/112203). Configurazione con lettore CD-ROM a caddy. La [tastiera era venduta separatamente](https://savagetaylor.com/TIL/TA30362.html). Per confrontare i tre LC si usa la stessa Apple Keyboard II M0487 USA. Le misure generali seguono le schede Apple. Tinte, curvature, scritte e percorso del cavo sono stimati dalle foto. |
 | Giugno 1993 | [PowerBook 145B](https://zurillion.github.io/RetroAssets/#PowerBook_145B) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook145b.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.1, trackball. |
 | Giugno 1993 | [PowerBook 180c](https://zurillion.github.io/RetroAssets/#PowerBook_180c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook180c.html) · LCD 8,4″ colore attivo, 640 × 480, System 7.1, trackball. |
 | Giugno 1993 | [Sega Pico](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_Pico) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| Giugno 1993 | [Macintosh Performa 520](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_520) · [Scheda e fonti](PERFORMA.md#serie-500) · Trinitron da 14″ · CD a caddy. |
 | Luglio 1993 | [Apple Macintosh Quadra 840AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_840AV) · [Presentato il 29 luglio](https://support.apple.com/en-us/112220). CD-ROM sopra il floppy e pulsante di accensione sotto la spia. Per 950, 800 e 840AV le dimensioni delle torri seguono le schede Apple. Scala della tastiera Apple Extended Keyboard II M3501 USA, vani, comandi, scritte, tinte e percorso del cavo ADB stimati dalle fotografie. |
 | Luglio 1993 | [Macintosh Centris 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_660AV) · [Scheda tecnica](https://everymac.com/systems/apple/mac_centris/specs/mac_centris_660av.html) · Apple AudioVision 14 Display, 7.1 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Agosto 1993 | [PowerBook 165](https://zurillion.github.io/RetroAssets/#PowerBook_165) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook165.html) · LCD 9,8″ 16 grigi passivo, 640 × 400, System 7.1, trackball. |
@@ -711,8 +719,6 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1993 | [Apple Macintosh Quadra 610](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_610) · [Presentato il 21 ottobre](https://support.apple.com/en-us/112209). Configurazione con CD-ROM centrale e pulsante di accensione sotto il floppy. |
 | Ottobre 1993 | [Apple Macintosh Quadra 650](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_650) · [Presentato il 21 ottobre](https://support.apple.com/en-us/112213). Scocca alta con griglia anteriore a sinistra e CD-ROM sotto il floppy. Per i quattro Quadra desktop le dimensioni delle unità seguono le schede Apple. Frontale in scala sotto la tastiera Apple Extended Keyboard II M3501 USA. Tinte, feritoie, scritte, scala della tastiera e percorso del cavo ADB stimati dalle fotografie. |
 | Ottobre 1993 | [Apple Macintosh TV](https://zurillion.github.io/RetroAssets/#Macintosh_TV) · [Presentato il 25 ottobre](https://support.apple.com/en-us/112205). Scocca e tastiera nere, [sportellino del CD-ROM color platino](https://tidbits.com/1993/11/22/macintosh-tv-redux/), mela senza scritta e targhetta Macintosh TV. Disegno con monitor spento e tastiera USA, senza mouse e telecomando. |
-| Ottobre 1993 | [Macintosh Performa 460](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_460) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_460.html) · Apple Macintosh Color Display 14″, 7.1P a 640 × 480, Apple Keyboard II M0487 USA. |
-| Ottobre 1993 | [Macintosh Performa 475](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_475) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_475.html) · Apple Macintosh Color Display 14″, 7.1P a 640 × 480, Apple Keyboard II M0487 USA. |
 | Ottobre 1993 | [PowerBook Duo 250](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_250) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo250.html) · LCD 9,1″ 16 grigi attivo, 640 × 400, System 7.1, trackball. |
 | Ottobre 1993 | [PowerBook Duo 270c](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_270c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo270c.html) · LCD 8,4″ colore attivo, 640 × 480, System 7.1, trackball. |
 | Ottobre 1993 | [Panasonic 3DO REAL · FZ-1](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Panasonic_3DO_FZ1) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
@@ -720,6 +726,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1993 | [Pioneer LaserActive · NEC · PAC-N10](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Pioneer_LaserActive_NEC) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Ottobre 1993 | [Nintendo NES Top Loader](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_NES101) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Ottobre 1993 | [Amstrad NC200](https://zurillion.github.io/RetroAssets/#Amstrad_NC200) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Ottobre 1993 | [Macintosh Performa 275](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_275) · [Scheda e fonti](PERFORMA.md#serie-200) · Color Classic II · Giappone. |
+| Ottobre 1993 | [Macintosh Performa 410](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_410) · [Scheda e fonti](PERFORMA.md#serie-400) · LC II · Con monitor da 14″. |
+| Ottobre 1993 | [Macintosh Performa 460](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_460) · [Scheda e fonti](PERFORMA.md#serie-400) · LC III+ · 33 MHz. |
+| Ottobre 1993 | [Macintosh Performa 466](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_466) · [Scheda e fonti](PERFORMA.md#serie-400) · LC III+ · Disco da 160 MB. |
+| Ottobre 1993 | [Macintosh Performa 467](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_467) · [Scheda e fonti](PERFORMA.md#serie-400) · LC III+ · Software per l’ufficio. |
+| Ottobre 1993 | [Macintosh Performa 475](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_475) · [Scheda e fonti](PERFORMA.md#serie-400) · LC 475 · Disco da 160 MB. |
+| Ottobre 1993 | [Macintosh Performa 476](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_476) · [Scheda e fonti](PERFORMA.md#serie-400) · LC 475 · Disco da 230 MB. |
+| Ottobre 1993 | [Macintosh Performa 550](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_550) · [Scheda e fonti](PERFORMA.md#serie-500) · 68030 a 33 MHz · CD a vassoio. |
 | Novembre 1993 | [Atari Jaguar](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Jaguar_Base) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Dicembre 1993 | [Nintendo AV Famicom](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_AVFamicom) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | 1994 | [SPARCstation 20 · marzo](SERIE.md) |
@@ -730,9 +744,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1994 | [Sega Multi-Mega · PAL](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_MultiMega_PAL) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1994 | [Sega Genesis CDX · USA](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_MultiMega_CDX) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1994 | [Apple Newton MessagePad 110 Developer Edition](https://zurillion.github.io/RetroAssets/#Apple_Newton_Clear) · [Tavola e fonti](MOBILI.md) |
+| 1994 | [Macintosh Performa 576](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_576) · [Scheda e fonti](PERFORMA.md#serie-500) · anno stimato dalla serie 570, targhetta ricostruita. |
 | Gennaio 1994 | [Amstrad PC9486](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Gennaio 1994 | [Macintosh Performa 560](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_560) · [Scheda e fonti](PERFORMA.md#serie-500) · Money Edition · Gestione finanziaria. |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |
 | Febbraio 1994 | [Apple Macintosh LC 575](https://zurillion.github.io/RetroAssets/#Macintosh_LC_575) · Lettore CD-ROM a cassetto. La [scheda Apple](https://support.apple.com/en-ca/112222) riporta novembre, ma il [Los Angeles Times del 3 febbraio](https://www.latimes.com/archives/la-xpm-1994-02-03-fi-18731-story.html) indicava già i prezzi dei due LC e la [descrizione tecnica Apple](https://savagetaylor.com/TIL/TIL14671.pdf) risale al 17 febbraio. |
+| Febbraio 1994 | [Macintosh Performa 575](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_575) · [Scheda e fonti](PERFORMA.md#serie-500) · 5 MB · Disco da 250 MB. |
+| Febbraio 1994 | [Macintosh Performa 577](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_577) · [Scheda e fonti](PERFORMA.md#serie-500) · 5 MB · Configurazione da 320 MB. |
+| Febbraio 1994 | [Macintosh Performa 578](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_578) · [Scheda e fonti](PERFORMA.md#serie-500) · 8 MB · Disco da 320 MB. |
 | Marzo 1994 | [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6100_60.html) · Apple Macintosh Color Display 14″, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Marzo 1994 | [Power Macintosh 7100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7100_66.html) · Apple AudioVision 14 Display, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Marzo 1994 | [Power Macintosh 8100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_8100_80.html) · Apple AudioVision 14 Display, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
@@ -749,18 +768,30 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Maggio 1994 | [PowerBook 540c](https://zurillion.github.io/RetroAssets/#PowerBook_540c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook540c.html) · LCD 9,5″ colore attivo, 640 × 480, System 7.1.1, trackpad. |
 | Maggio 1994 | [PowerBook Duo 280c con Duo Dock II](https://zurillion.github.io/RetroAssets/#PowerBook_DuoDockII_280c) · Postazione ADB con Macintosh 16″ Color Display. [Fonte](https://support.apple.com/en-me/112179). |
 | Luglio 1994 | [Macintosh Quadra 630](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_quadra/specs/mac_quadra_630.html) · Apple Macintosh Color Display 14″, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
-| Luglio 1994 | [Macintosh Performa 630](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_630.html) · Apple Multiple Scan 15 Display, 7.1.2P a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Luglio 1994 | [PowerBook 150](https://zurillion.github.io/RetroAssets/#PowerBook_150) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook150.html) · LCD 9,5″ 4 grigi passivo, 640 × 480, System 7.1.1, trackball. |
+| Luglio 1994 | [Macintosh Performa 630](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630_base) · [Scheda e fonti](PERFORMA.md#serie-600) · 68LC040 · Vano chiuso. |
+| Luglio 1994 | [Macintosh Performa 630CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630) · [Scheda e fonti](PERFORMA.md#serie-600) · 68LC040 · CD a vassoio. |
+| Luglio 1994 | [Macintosh Performa 635CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_635CD) · [Scheda e fonti](PERFORMA.md#serie-600) · Multiple Scan 15 · Modem. |
+| Luglio 1994 | [Macintosh Performa 636](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_636) · [Scheda e fonti](PERFORMA.md#serie-600) · Disco IDE · Vano chiuso. |
+| Luglio 1994 | [Macintosh Performa 636CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_636CD) · [Scheda e fonti](PERFORMA.md#serie-600) · Disco IDE · CD a vassoio. |
+| Luglio 1994 | [Macintosh Performa 637CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_637CD) · [Scheda e fonti](PERFORMA.md#serie-600) · 8 MB · Disco da 350 MB. |
+| Luglio 1994 | [Macintosh Performa 638CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_638CD) · [Scheda e fonti](PERFORMA.md#serie-600) · Sintonizzatore TV e ingresso video. |
 | Agosto 1994 | [HP 200LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_200LX) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1994 | [Bandai Playdia](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_Playdia) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Settembre 1994 | [Sony Magic Link PIC-1000](https://zurillion.github.io/RetroAssets/#Sony_MagicLink_PIC1000) · [Tavola e fonti](MOBILI.md) |
 | Novembre 1994 | [Sega Saturn](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Saturn) · [Configurazione e fonti](CONSOLE.md) |
+| Novembre 1994 | [Macintosh Performa 6110CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6110CD) · [Scheda e fonti](PERFORMA.md#serie-6100) · PowerPC 601 · 250 MB · Ufficio. |
+| Novembre 1994 | [Macintosh Performa 6112CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6112CD) · [Scheda e fonti](PERFORMA.md#serie-6100) · 250 MB · Software educativo. |
+| Novembre 1994 | [Macintosh Performa 6115CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6115CD) · [Scheda e fonti](PERFORMA.md#serie-6100) · 350 MB · Uso domestico. |
+| Novembre 1994 | [Macintosh Performa 6117CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6117CD) · [Scheda e fonti](PERFORMA.md#serie-6100) · 350 MB · Software per l’ufficio. |
+| Novembre 1994 | [Macintosh Performa 6118CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6118CD) · [Scheda e fonti](PERFORMA.md#serie-6100) · 500 MB · Casa e ufficio. |
 | Dicembre 1994 | [Sony PlayStation](https://zurillion.github.io/RetroAssets/?catalogo=console#Sony_PlayStation) · [Configurazione e fonti](CONSOLE.md) |
 | Dicembre 1994 | [Motorola Envoy](https://zurillion.github.io/RetroAssets/#Motorola_Envoy) · [Tavola e fonti](MOBILI.md) |
 | 1995 | [Ultra 1 Creator · novembre](SERIE.md) |
 | 1995 | [Indigo² IMPACT](SERIE.md) |
 | 1995 | [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1995 | [Olivetti Envision P75](https://zurillion.github.io/RetroAssets/#Olivetti_Envision_P75) · [Tavola e fonti](PERCORSI2.md) |
+| 1995 | [Macintosh Performa 5300CD DE](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5300CD_DE) · [Scheda e fonti](PERFORMA.md#serie-5300) · Director’s Edition australiana, mese da confermare. |
 | Gennaio 1995 | [Apple Newton MessagePad 120](https://zurillion.github.io/RetroAssets/#Apple_Newton_120) · [Tavola e fonti](MOBILI.md) |
 | Gennaio 1995 | [Motorola Marco](https://zurillion.github.io/RetroAssets/#Motorola_Marco) · [Tavola e fonti](MOBILI.md) |
 | Febbraio 1995 | [Acorn Pocket Book II](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_II) · [Tavola e fonti](MOBILI.md) |
@@ -776,12 +807,26 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1995 | [Apple Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580) · [Presentato il 3 aprile](https://support.apple.com/en-us/112226). Configurazione con lettore CD-ROM a cassetto e Apple Keyboard II M0487 USA, scelta per il confronto con gli altri LC. Il [monitor differisce da quello del 575](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_580.html). Per LC 580 e Macintosh TV la scala segue le dimensioni Apple. Curvature, tinte, scritte e percorso del cavo sono stimati dalle foto. |
 | Aprile 1995 | [Power Macintosh 5200/75 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5200) · [Scheda Apple](https://support.apple.com/en-us/112109). Per gli all-in-one della serie 5000 la scala del computer segue le misure Apple. Ho usato la [AppleDesign Keyboard](https://i0.wp.com/applerescueofdenver.com/wp-content/uploads/apple-design-kybd-A-1.jpg) USA come riferimento comune, anche per le finiture nere. Curvature, fori delle griglie, caratteri, tinte e percorso del cavo sono stimati dalle fotografie. |
 | Aprile 1995 | [Nintendo Super Famicom con Satellaview](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Satellaview) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Aprile 1995 | [Macintosh Performa 588CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_588CD) · [Scheda e fonti](PERFORMA.md#serie-500) · Disco IDE · Edizione giapponese. |
 | Maggio 1995 | [PowerBook 550c](https://zurillion.github.io/RetroAssets/#PowerBook_550c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook550c.html) · LCD 10,4″ colore attivo, 640 × 480, System 7.5.1, trackpad. |
+| Maggio 1995 | [Macintosh Performa 580CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_580CD) · [Scheda e fonti](PERFORMA.md#serie-500) · CRT a maschera forata · Disco IDE. |
+| Maggio 1995 | [Macintosh Performa 630CD DOS Compatible](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_630CD_DOS) · [Scheda e fonti](PERFORMA.md#serie-600) · Scheda 486DX2 a 66 MHz. |
+| Maggio 1995 | [Macintosh Performa 640CD DOS Compatible](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_640CD_DOS) · [Scheda e fonti](PERFORMA.md#serie-600) · Scheda 486DX2 a 66 MHz · 500 MB. |
+| Maggio 1995 | [Macintosh Performa 5200CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5200CD) · [Scheda e fonti](PERFORMA.md#serie-5200) · PowerPC 603 · 75 MHz. |
+| Maggio 1995 | [Macintosh Performa 5210CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5210CD) · [Scheda e fonti](PERFORMA.md#serie-5200) · 75 MHz · Disco da 500 MB. |
+| Maggio 1995 | [Macintosh Performa 5220CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5220CD) · [Scheda e fonti](PERFORMA.md#serie-5200) · 75 MHz · TV e video. |
+| Maggio 1995 | [Macintosh Performa 6200CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6200) · [Scheda e fonti](PERFORMA.md#serie-6200) · PowerPC 603 · 75 MHz. |
 | Giugno 1995 | [Power Macintosh 9500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_9500_120.html) · Apple Multiple Scan 17 Display, 7.5.2 a 832 × 624, AppleDesign Keyboard M2980 USA. |
-| Luglio 1995 | [Macintosh Performa 6200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6200) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6200cd.html) · Apple Multiple Scan 15 Display, 7.5.1 a 640 × 480, AppleDesign Keyboard M2980 USA. |
 | Luglio 1995 | [Acorn Risc PC 700](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_700) · ARM710 e due moduli. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/RiscPC700.html). |
 | Luglio 1995 | [Acorn A7000](https://zurillion.github.io/RetroAssets/#Acorn_A7000) · Desktop compatto con ARM7500. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A7000.html). |
 | Luglio 1995 | [Nintendo Virtual Boy](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_Virtual_Boy) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| Luglio 1995 | [Macintosh Performa 631CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_631CD) · [Scheda e fonti](PERFORMA.md#serie-600) · 8 MB · Disco da 500 MB. |
+| Luglio 1995 | [Macintosh Performa 5215CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5215CD) · [Scheda e fonti](PERFORMA.md#serie-5200) · 75 MHz · Disco da 1 GB. |
+| Luglio 1995 | [Macintosh Performa 6116CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6116CD) · [Scheda e fonti](PERFORMA.md#serie-6100) · 700 MB · System 7.5.1. |
+| Luglio 1995 | [Macintosh Performa 6216CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6216CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 8 MB · Venduto senza monitor. |
+| Luglio 1995 | [Macintosh Performa 6218CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6218CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 16 MB · Disco da 1 GB. |
+| Luglio 1995 | [Macintosh Performa 6220CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6220CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 16 MB · TV e video. |
+| Luglio 1995 | [Macintosh Performa 6230CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6230CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 16 MB · Decodifica MPEG. |
 | Agosto 1995 | [Power Macintosh 5300/100 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5300) · [Scheda Apple](https://support.apple.com/en-us/112106). |
 | Agosto 1995 | [Power Macintosh 7200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7200_75.html) · Apple Multiple Scan 15 Display, 7.5.2 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Agosto 1995 | [Power Macintosh 7500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7500_100.html) · Apple Multiple Scan 17 Display, 7.5.2 a 832 × 624, AppleDesign Keyboard M2980 USA. |
@@ -793,15 +838,22 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1995 | [PowerBook 5300cs](https://zurillion.github.io/RetroAssets/#PowerBook_5300cs) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook5300cs_100.html) · LCD 10,4″ colore passivo, 640 × 480, System 7.5.2, trackpad. |
 | Agosto 1995 | [PowerBook 5300c](https://zurillion.github.io/RetroAssets/#PowerBook_5300c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook5300c_100.html) · LCD 10,4″ colore attivo, 640 × 480, System 7.5.2, trackpad. |
 | Agosto 1995 | [PowerBook 5300ce](https://zurillion.github.io/RetroAssets/#PowerBook_5300ce) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook5300ce_117.html) · LCD 10,4″ colore attivo, 800 × 600, System 7.5.2, trackpad. |
+| Agosto 1995 | [Macintosh Performa 6205CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6205CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 75 MHz · Modem da 28,8 kbit/s. |
+| Agosto 1995 | [Macintosh Performa 6214CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6214CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 75 MHz · Software per studenti. |
 | Settembre 1995 | [Atari Jaguar CD](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Jaguar_CD) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Ottobre 1995 | [Sega Nomad](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_Nomad) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Ottobre 1995 | [Casio Loopy](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Casio_Loopy) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Ottobre 1995 | [HP OmniGo 100](https://zurillion.github.io/RetroAssets/#HP_OmniGo_100) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1995 | [BeBox Dual603-66](https://zurillion.github.io/RetroAssets/#Be_BeBox) · [Tavola e fonti](PERCORSI2.md) |
+| Ottobre 1995 | [Macintosh Performa 5300CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5300CD) · [Scheda e fonti](PERFORMA.md#serie-5300) · PowerPC 603e · 100 MHz. |
+| Ottobre 1995 | [Macintosh Performa 6210CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6210CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 75 MHz · 16 MB. |
+| Ottobre 1995 | [Macintosh Performa 6300CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6300) · [Scheda e fonti](PERFORMA.md#serie-6300) · 100 MHz · 16 MB. |
+| Novembre 1995 | [Macintosh Performa 5320CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5320CD) · [Scheda e fonti](PERFORMA.md#serie-5300) · 120 MHz · TV e video. |
 | Dicembre 1995 | [Neo Geo CD · CDZ](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#SNK_Neo_Geo_CD_CDZ) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1996 | [Sony PlayStation · Net Yaroze · DTL-H3000](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&monitor=0#Sony_PlayStation_Yaroze) · [Configurazione e fonti](CONSOLE.md#playstation) |
 | 1996 | [Amstrad Integra PC/TV](https://zurillion.github.io/RetroAssets/#Amstrad_Integra) · [Tavola e fonti](AMSTRAD-PC.md) |
-| Gennaio 1996 | [Macintosh Performa 6300](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6300) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6300cd.html) · Apple Multiple Scan 15 Display, 7.5.1 a 800 × 600, AppleDesign Keyboard M2980 USA. |
+| Gennaio 1996 | [Macintosh Performa 6290CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6290CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 100 MHz · Disco da 1,2 GB. |
+| Febbraio 1996 | [Macintosh Performa 6310CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6310CD) · [Scheda e fonti](PERFORMA.md#serie-6300) · 100 MHz · Versione internazionale. |
 | Marzo 1996 | [Bandai Pippin · Atmark](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_Pippin_Atmark) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Marzo 1996 | [Apple Newton MessagePad 130](https://zurillion.github.io/RetroAssets/#Apple_Newton_130) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1996 | [Power Macintosh 5400/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_120) · [Scheda Apple](https://support.apple.com/en-us/112104). |
@@ -809,11 +861,20 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1996 | [Pilot 1000](https://zurillion.github.io/RetroAssets/#Palm_Pilot_1000) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1996 | [Pilot 5000](https://zurillion.github.io/RetroAssets/#Palm_Pilot_5000) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1996 | [Toshiba Libretto 20](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_20) · [Tavola e fonti](MOBILI.md) |
+| Aprile 1996 | [Macintosh Performa 5260CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5260CD) · [Scheda e fonti](PERFORMA.md#serie-5200) · PowerPC 603e · 100 MHz. |
+| Aprile 1996 | [Macintosh Performa 5270CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5270CD) · [Scheda e fonti](PERFORMA.md#serie-5200) · 100 MHz · Disco da 1,2 GB. |
+| Aprile 1996 | [Macintosh Performa 5400CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400CD) · [Scheda e fonti](PERFORMA.md#serie-5400) · 120 MHz · Platino. |
+| Aprile 1996 | [Macintosh Performa 5410CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5410CD) · [Scheda e fonti](PERFORMA.md#serie-5400) · 120 MHz · Platino. |
+| Aprile 1996 | [Macintosh Performa 5420CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5420CD) · [Scheda e fonti](PERFORMA.md#serie-5400) · 120 MHz · Nero. |
+| Aprile 1996 | [Macintosh Performa 6320CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6320CD) · [Scheda e fonti](PERFORMA.md#serie-6300) · 120 MHz · Sintonizzatore TV. |
 | Giugno 1996 | [Nintendo 64](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_64) · [Configurazione e fonti](CONSOLE.md) |
+| Giugno 1996 | [Macintosh Performa 6260CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6260CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · PowerPC 603e · 100 MHz · 800 MB. |
 | Luglio 1996 | [Nintendo Game Boy Pocket · Argento · prima serie](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GameBoyPocket_Silver) · [Configurazione e fonti](CONSOLE.md#nintendo) |
-| Agosto 1996 | [Macintosh Performa 5400/180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_180) · [Data Apple](https://support.apple.com/en-la/112357) e [finitura nera documentata dal Centre for Computing History](https://www.computinghistory.org.uk/det/3416/Apple-Macintosh-Performa-5400-180/). La targhetta Performa lo distingue dal Power Macintosh. |
-| Agosto 1996 | [Macintosh Performa 6400](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6400_180.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Agosto 1996 | [Nokia 9000 Communicator](https://zurillion.github.io/RetroAssets/#Nokia_9000) · [Tavola e fonti](PERCORSI2.md) |
+| Agosto 1996 | [Macintosh Performa 5400/160](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_160) · [Scheda e fonti](PERFORMA.md#serie-5400) · 160 MHz · Platino. |
+| Agosto 1996 | [Macintosh Performa 5400/180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_180) · [Scheda e fonti](PERFORMA.md#serie-5400) · Director’s Edition · Nero. |
+| Agosto 1996 | [Macintosh Performa 6400/180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400) · [Scheda e fonti](PERFORMA.md#serie-6400) · 180 MHz · Disco da 1,6 GB. |
+| Agosto 1996 | [Macintosh Performa 6400/200](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400_200) · [Scheda e fonti](PERFORMA.md#serie-6400) · 200 MHz · Disco da 2,4 GB. |
 | Settembre 1996 | [Acorn StrongARM Risc PC](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_StrongARM) · Un modulo sopra la base, come negli esemplari SRP26. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/SARiscPC.html). |
 | Settembre 1996 | [Bandai Pippin · @WORLD](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_Pippin_World) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Settembre 1996 | [Nintendo Game Boy Pocket · Rosso](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GameBoyPocket_Red) · [Configurazione e fonti](CONSOLE.md#nintendo) |
@@ -822,11 +883,18 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1996 | [Psion Siena](https://zurillion.github.io/RetroAssets/#Psion_Siena) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1996 | [HP OmniGo 120](https://zurillion.github.io/RetroAssets/#HP_OmniGo_120) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1996 | [Power Macintosh 5400/180](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_180) · [Scheda Apple](https://support.apple.com/en-us/112103), versione platino. |
-| Ottobre 1996 | [Macintosh Performa 6360](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6360) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6360_160.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Ottobre 1996 | [Silicon Graphics O2](https://zurillion.github.io/RetroAssets/#SGI_O2) · [Tavola e fonti](PERCORSI2.md) |
+| Ottobre 1996 | [Macintosh Performa 5260/120](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5260_120) · [Scheda e fonti](PERFORMA.md#serie-5200) · 120 MHz · Disco da 1,2 GB. |
+| Ottobre 1996 | [Macintosh Performa 6360](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6360) · [Scheda e fonti](PERFORMA.md#serie-6300) · 160 MHz · Slot PCI. |
+| Ottobre 1996 | [Macintosh Performa 6400/200 VEE](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400_200_VEE) · [Scheda e fonti](PERFORMA.md#serie-6400) · Video Editing Edition · 32 MB. |
 | Novembre 1996 | [Power Macintosh 4400](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_4400_160.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Novembre 1996 | [PowerBook 1400cs](https://zurillion.github.io/RetroAssets/#PowerBook_1400cs) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook1400cs_117.html) · LCD 11,3″ colore passivo, 800 × 600, System 7.5.3, trackpad. |
 | Novembre 1996 | [PowerBook 1400c](https://zurillion.github.io/RetroAssets/#PowerBook_1400c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook1400c_117.html) · LCD 11,3″ colore attivo, 800 × 600, System 7.5.3, trackpad. |
+| Novembre 1996 | [Macintosh Performa 5280/120](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5280_120) · [Scheda e fonti](PERFORMA.md#serie-5200) · 120 MHz · Giappone. |
+| Novembre 1996 | [Macintosh Performa 5430CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5430CD) · [Scheda e fonti](PERFORMA.md#serie-5400) · 160 MHz · 16 MB in Giappone. |
+| Novembre 1996 | [Macintosh Performa 5440CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5440CD) · [Scheda e fonti](PERFORMA.md#serie-5400) · 180 MHz · Giappone · Nero con TV e FM. |
+| Novembre 1996 | [Macintosh Performa 6410](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6410) · [Scheda e fonti](PERFORMA.md#serie-6400) · 180 MHz · Versione internazionale. |
+| Novembre 1996 | [Macintosh Performa 6420](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6420) · [Scheda e fonti](PERFORMA.md#serie-6400) · 200 MHz · 24 MB. |
 | 1997 | [Tiger game.com · Originale](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Tiger_GameCom_Original) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1997 | [Psion Series 5 · Special Edition verde](https://zurillion.github.io/RetroAssets/#Psion_Series5_5Green) · [Tavola e fonti](MOBILI.md) |
 | Febbraio 1997 | [Power Macintosh 5500/225](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_225) · [Scheda Apple](https://support.apple.com/en-us/112099), versione platino. |

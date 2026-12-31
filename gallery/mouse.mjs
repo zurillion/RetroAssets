@@ -103,6 +103,46 @@ function mouseName(id) {
   if (/^(iMac_G4_20|iMac_G5_(17|20)|eMac_1420|Mac_mini_)/.test(id)) return 'Apple Mouse · bianco';
   return fruit[id] ? "Apple USB Mouse M4848 · "+fruit[id][1] : models[type(id)][0];
 }
+// Il connettore ADB delle Apple Keyboard II JIS è arretrato come sulle M0487.
+const compactPerforma = new Set([
+  "Macintosh_Performa_200",
+  "Macintosh_Performa_250",
+  "Macintosh_Performa_275",
+  "Macintosh_Performa_400",
+  "Macintosh_Performa_405",
+  "Macintosh_Performa_410",
+  "Macintosh_Performa_430",
+  "Macintosh_Performa_450",
+  "Macintosh_Performa_460",
+  "Macintosh_Performa_466",
+  "Macintosh_Performa_467",
+  "Macintosh_Performa_475",
+  "Macintosh_Performa_476",
+  "Macintosh_Performa_520",
+  "Macintosh_Performa_550",
+  "Macintosh_Performa_560",
+  "Macintosh_Performa_575",
+  "Macintosh_Performa_576",
+  "Macintosh_Performa_577",
+  "Macintosh_Performa_578",
+  "Macintosh_Performa_580CD",
+  "Macintosh_Performa_588CD",
+  "Macintosh_Performa_600_base",
+  "Macintosh_Performa_600",
+  "Macintosh_Performa_5210CD",
+  "Macintosh_Performa_5220CD",
+  "Macintosh_Performa_5270CD",
+  "Macintosh_Performa_5280_120",
+  "Macintosh_Performa_5320CD",
+  "Macintosh_Performa_5410CD",
+  "Macintosh_Performa_5430CD",
+  "Macintosh_Performa_5440CD",
+  "Macintosh_Performa_6210CD",
+  "Macintosh_Performa_6260CD",
+  "Macintosh_Performa_6310CD",
+  "Macintosh_Performa_6410",
+]);
+
 function type(id) {
   if (['Sun_3_60','Sun_SPARCstation_1','Sun_SPARCstation_IPC'].includes(id)) return 'sun4';
   if (id.startsWith('Sun_')) return 'sun5';
@@ -126,7 +166,7 @@ function type(id) {
     if (id.startsWith('iMac_G3_')) return 'pro';
     if (id.startsWith('iMac_G5_iSight_')) return 'mighty';
     if (/^(iMac_G[45]|Mac_mini|eMac)/.test(id)) return 'snow';
-    if (/^Macintosh_Performa_(400|600)$/.test(id)) return 'adb';
+    if (/^Macintosh_Performa_(200|400|405|410|430|600(?:_base)?)$/.test(id)) return 'adb';
     if (id.endsWith('G3_Blue_and_White')) return 'puck';
     if (id.endsWith('G4_Graphite')) return 'graphite';
     if (/G4_(Cube|Quicksilver)/.test(id)) return 'pro';
@@ -135,7 +175,7 @@ function type(id) {
     if (/^(Twentieth|Macintosh_Portable_|PowerBook_)/.test(id)) return;
     if (/_(128K|Plus_Beige)$/.test(id)) return 'beige';
     if (id==='Macintosh_512Ke' || id.endsWith('Plus_Platino')) return 'platinum';
-    if (['Macintosh_TV','Macintosh_Performa_5400_180','Power_Macintosh_5500_275'].includes(id)) return 'tv';
+    if (['Macintosh_TV','Macintosh_Performa_5400_180','Macintosh_Performa_5420CD','Macintosh_Performa_5440CD','Power_Macintosh_5500_275'].includes(id)) return 'tv';
     if (/^Power_|_Centris|_Performa|_Quadra_630|_LC_(III|475|5)|_Color_Classic|_Quadra_(800|605|610|650|660AV|840AV)/.test(id)) return 'adb2';
     return 'adb';
   }
@@ -371,7 +411,7 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
     if (/^(puck|graphite|pro|snow|mighty)$/.test(kind)) {
       target=right-10*s;
       ty=bottom-125*s;
-    } else if (/_Performa_(4[0-9][0-9]|600)$|_LC_|_Classic|_II(vx|vi|si)|_TV/.test(id)) {
+    } else if (compactPerforma.has(id) || /_LC_|_Classic|_II(vx|vi|si)|_TV/.test(id)) {
       target=right-56*s;
       ty=bottom-137*s;
     } else if (/Quadra|Centris|^Power_Macintosh_[678]100/.test(id)) {
