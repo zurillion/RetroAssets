@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 786 disegni, varianti comprese. Su 492 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 290 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 789 disegni, varianti comprese. Su 495 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 290 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -337,6 +337,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
 | Agosto 1982 | [ColecoVision](https://zurillion.github.io/RetroAssets/?catalogo=console#ColecoVision) · [Configurazione e fonti](CONSOLE.md) |
 | Settembre 1982 | [Jupiter ACE](OTTO-BIT.md) · Annuncio della vendita per corrispondenza. |
+| Ottobre 1982 | [NEC PC-9801](https://zurillion.github.io/RetroAssets/#NEC_PC9801) · [Tavola e fonti](PERCORSI.md) |
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
 | Novembre 1982 | [Atari 5200 SuperSystem](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_5200) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1983 | [Sharp MZ-721 · ottobre nel Regno Unito](SERIE.md) |
@@ -400,6 +401,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | Novembre 1984 | [Osborne 4 Vixen](OSBORNE.md) · Data del Centre for Computing History. |
+| Gennaio 1985 | [NEC PC-8801mkIISR](https://zurillion.github.io/RetroAssets/#NEC_PC8801mkIISR) · [Tavola e fonti](PERCORSI.md) |
 | Aprile 1985 | [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES) · [Fonti](PHILIPS.md) |
 | 1985 | [VG-8010 e Phonola VG-8020](PHILIPS.md#msx-e-msx2) |
 | 1985 | [Sharp MZ-2500 · MZ-2521, ottobre](SERIE.md#sharp--mz-x1-e-x68000) |
@@ -497,6 +499,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1989 | [SPARCstation 1 · aprile](SERIE.md) |
 | 1989 | [Atari Lynx I](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Lynx_I) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Gennaio 1989 | [Apple Macintosh SE/30](https://zurillion.github.io/RetroAssets/#Macintosh_SE30) · [Presentato il 19 gennaio](https://everymac.com/systems/apple/mac_classic/specs/mac_se30.html). Cinque feritoie sopra il lettore e sigla accanto alla mela. |
+| Febbraio 1989 | [Fujitsu FM TOWNS](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989) · [Tavola e fonti](PERCORSI.md) |
 | Marzo 1989 | [Apple Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx) · [Presentato il 7 marzo](https://support.apple.com/en-us/112192). Cabinet a tre slot in posizione orizzontale, cinque scanalature sul frontale. |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
 | Aprile 1989 | [Nintendo Game Boy](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_Game_Boy) · [Configurazione e fonti](CONSOLE.md) |

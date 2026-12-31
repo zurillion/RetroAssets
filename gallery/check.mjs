@@ -736,6 +736,9 @@ for(const id of others){
     'Xerox_Alto': 57,
     'IBM_5100': 71,
     'HP_85': 92,
+    'NEC_PC8801mkIISR': 92,
+    'NEC_PC9801': 100,
+    'Fujitsu_FMTowns_1989': 91,
     // fine percorsi
   };
   if (seriesKeys[id]) {

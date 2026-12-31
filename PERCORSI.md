@@ -23,3 +23,17 @@ Versione con selettore BASIC/APL, CRT a sinistra, pannello interruttori e vano p
 ### [Hewlett-Packard HP-85](https://zurillion.github.io/RetroAssets/#HP_85) · 1980
 
 Versione chiara con stampante termica e lettore a nastro. Testata vista di fronte e tastiera inclinata, con il tastierino distinto dal blocco alfanumerico. [Documentazione](https://www.hpmuseum.net/display_item.php?hw=33) · [Foto 1](https://www.computinghistory.org.uk/userdata/images/large/53/53/product-95353.jpg) · [Foto 2](https://vintagecomputer.net/hp/hp85.jpg)
+
+## Il Giappone
+
+### [NEC PC-8801mkIISR](https://zurillion.github.io/RetroAssets/#NEC_PC8801mkIISR) · Gennaio 1985
+
+Il model 20 impiega un’unità da 5¼ pollici a sinistra. Il secondo vano è chiuso come nel riquadro delle configurazioni in catalogo. La scheda NEC riporta gennaio 1985 e 406,5 × 345 × 127 mm. [Documentazione](https://support.nec-lavie.jp/support/product/data/spec/cpu/b044-1.html) · [Foto 1](https://s.pacn.ws/1/p/13s/pc8801-perfect-catalogue-716355.2.jpg?v=rb3ctx&width=1536) · [Foto 2](https://asset.watch.impress.co.jp/img/ah/docs/1646/741/8_s.jpg) · [Foto 3](https://akiba-pc.watch.impress.co.jp/img/ah/list/1646/741/0.jpg)
+
+### [NEC PC-9801](https://zurillion.github.io/RetroAssets/#NEC_PC9801) · Ottobre 1982
+
+Primo modello annunciato nell’ottobre 1982. Due coppie di griglie parallele, interruttore in alto a destra e presa sul davanti. L’unità floppy esterna resta fuori tavola. [Documentazione](https://museum.ipsj.or.jp/en/heritage/pc9801.html) · [Foto 1](https://upload.wikimedia.org/wikipedia/commons/4/4f/PC-9801-1st-001.jpg) · [Foto 2](https://nkmm.org/yagura/kbd/9801.jpg)
+
+### [Fujitsu FM TOWNS](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989) · Febbraio 1989
+
+Prima generazione annunciata a febbraio 1989. CRT a sinistra della torre nella vista con monitor, lettore ottico verticale, tastiera corta con comandi di conversione e cursori a destra. La schermata riprende il motivo del disco inclinato. [Documentazione](https://museum.ipsj.or.jp/en/computer/personal/0029.html) · [Foto 1](https://www.fccl-recruit.com/freshers/about/history/images/img07.jpg) · [Foto 2](https://tepatti.com/assets/fmtowns/keyboards/fmt-kb101.jpg)

@@ -10,6 +10,9 @@ const profiles={
   alto:['Xerox Alto · Executive',76,101,black,'#eceee3','#eceee3',8,8],
   ibm5100:['IBM 5100 · BASIC',64,16,'#c8e9ff','#111818','#111818',8,12],
   hp85:['HP-85 · BASIC',32,16,'#d7f0ff','#10151b','#10151b',8,12],
+  pc88:['N88-BASIC',80,25,white,black,black,8,8],
+  pc98:['N88-BASIC(86)',80,25,white,black,black,8,16],
+  fmt:['FM TOWNS · CD-ROM',80,30,white,'#112978','#112978',8,16],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -243,6 +246,22 @@ export function raster(id,internal) {
       lines(0,0,'10 PRINT 5100','RUN','5100','READY');block(0,4);break;
     case 'hp85':
       lines(0,0,'10 FOR I=1 TO 5','20 PRINT I,I*I','30 NEXT I','RUN',' 1         1',' 2         4',' 3         9',' 4         16',' 5         25');block(0,9);break;
+    case 'pc88':case 'pc98':
+      lines(0,0,key==='pc88'?'N88-BASIC':'N88-BASIC(86)','','Ok','10 PRINT "NEC"','RUN','NEC','Ok');
+      block(0,7);
+      ['LIST','RUN','AUTO','DELETE','LOAD'].forEach((cmd,i)=>{
+        rect(i*128,24*ch,60,ch,white);
+        line(i*16,24,cmd,black);
+      });
+      break;
+    case 'fmt':
+      for(let j=0;j<90;j++) rect(0,60+4*j,640,4,'rgb(15,48,'+(140+Math.round(42*Math.sin(j/29)))+')');
+      art+='<g transform="translate(331 183) rotate(-23) scale(1 .48)">'+
+        '<circle r="149" fill="#bad4ef"/><circle r="139" fill="#8caede"/>'+
+        '<path fill="#ffffff" d="M0 0L-140 -48A149 149 0 0 0 -140 48L140 -48A149 149 0 0 0 140 48Z"/>'+
+        '<circle r="53" fill="#2851a2"/><circle r="16" stroke="#92cadd" stroke-width="4" fill="none"/></g>';
+      art+='<g transform="translate(118 286) scale(6.5 4)">'+type.text('FM TOWNS',0,0,1,'#80e2df')+'</g>';
+      break;
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
     case 'p2t':

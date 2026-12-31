@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Il Giappone](PERCORSI.md) · Le legende kana, i piccoli comandi e la spaziatura dei gruppi sono ricavati dalle foto. Le dimensioni del PC-8801mkIISR sono documentate. I due CRT sono ricostruzioni illustrative senza attribuzione a uno specifico codice di monitor.
+
 - [I pionieri](PERCORSI.md) · Le tinte della Programma 101 e dell’HP-85 variano tra gli esemplari. Per l’Alto l’anno si riferisce alla ricerca al PARC. Le serigrafie minori, le proporzioni del mobile e i collegamenti sono stimati dalle fotografie.
 
 - [PET e CBM](PET.md) · 8032-SK e 8096-SK datati con esemplari museali. Verificare inizio vendite e successione delle fasce. Per i CBM 128-80 e 256-80 il 1983 è la produzione, distinta dalla liquidazione americana del 1986. SuperPET e MMF 9000 mostrano due modalità d’uso, senza mascherina APL. Le sigle 8N, 16N e 32N distinguono la memoria.

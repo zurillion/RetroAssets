@@ -34,6 +34,7 @@ const desks={
   IBM_PS2_30:[329,false,true], IBM_PS2_50:[329,false,true], IBM_PS2_80:[425,true,true],
   IBM_PS2_60:[329,true,true], IBM_PS2_70:[329,false,true],
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
+  NEC_PC8801mkIISR:[345], NEC_PC9801:[345], Fujitsu_FMTowns_1989:[367,true],
   Philips_YES:[354],
   Philips_NMS8250:[372], Philips_NMS8250_8255:[372],
   Philips_NMS8280_Philips:[372], Philips_NMS8280_Phonola:[372], Philips_NMS8280_Singolo:[372],
@@ -57,6 +58,17 @@ function keyboardCable(id,h,kw,cw,offset) {
       '<ellipse cx="'+(i*1.1)+'" cy="'+(i*2.7)+'" rx="8.2" ry="3.6" fill="none" stroke="#181716" stroke-width="2.9"/>'+
       '<path d="M'+(i*1.1-7)+' '+(i*2.7-1.6)+'q3 -2 9 -1.5" fill="none" stroke="#8f8e89" stroke-width=".66"/>').join('');
     return '<g id="spirale-'+id.slice(4)+'" transform="translate(-173 '+(h-5)+')">'+turns+'</g>';
+  }
+  if (id==='NEC_PC9801' || id==='NEC_PC8801mkIISR' || id==='Fujitsu_FMTowns_1989') {
+    const [x,y,end,base,glint] = id==='NEC_PC9801'
+      ? [177,h-24,126,'#19191e','#48474c']
+      : id==='NEC_PC8801mkIISR'
+        ? [87.75,h-23,159,'#6e6a62','#dcdad1']
+        : [offset+17,h-29,109,'#171720','#55565e'];
+    const d='M'+x+' '+y+' C'+x+' '+(h+29)+' '+end+' '+(h-10)+' '+end+' '+(h+16);
+    return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="'+base+'" stroke-width="4"/>'+
+      '<path d="'+d+'" stroke="'+glint+'" stroke-width="2.2"/>'+
+      '<circle cx="'+x+'" cy="'+y+'" r="3" fill="'+base+'"/></g>';
   }
   if (id==='Sharp_MZ2500') {
     // Connettore accanto alla presa mouse, sul frontale del Model 30.
@@ -92,7 +104,7 @@ function desktopStation(id,view) {
   const half=Math.ceil(Math.max(span,kb.width)/2)+6;
   const offset=side?(pc.width+18)/2:0;
   const wire=keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
-  const frontPort=id.startsWith('Sharp_');
+  const frontPort=id.startsWith('Sharp_') || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
   let body=frontPort?'':wire;
   body+='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
   body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+(frontPort?wire:'')+kb.at(h+15);

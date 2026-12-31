@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 226 computer con tastiera separata e 264 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 229 computer con tastiera separata e 264 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -85,6 +85,9 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Phonola NMS 8280](https://zurillion.github.io/RetroAssets/#Philips_NMS8280_Phonola/tastiera) | 443 | 410 | 108,0% |
 | [Philips NMS 8280 · Prima serie](https://zurillion.github.io/RetroAssets/#Philips_NMS8280_Singolo/tastiera) | 443 | 410 | 108,0% |
 | [Xerox Alto](https://zurillion.github.io/RetroAssets/#Xerox_Alto/tastiera) | 418 | 500 | 83,6% |
+| [NEC PC-8801mkIISR](https://zurillion.github.io/RetroAssets/#NEC_PC8801mkIISR/tastiera) | 408 | 406,5 | 100,4% |
+| [NEC PC-9801](https://zurillion.github.io/RetroAssets/#NEC_PC9801/tastiera) | 450 | 420 | 107,1% |
+| [Fujitsu FM TOWNS](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989/tastiera) | 366 | 158 | 231,6% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
