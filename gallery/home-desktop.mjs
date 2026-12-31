@@ -13,6 +13,10 @@ const profiles={
   pc88:['N88-BASIC',80,25,white,black,black,8,8],
   pc98:['N88-BASIC(86)',80,25,white,black,black,8,16],
   fmt:['FM TOWNS · CD-ROM',80,30,white,'#112978','#112978',8,16],
+  cpPort:['Compaq Portable · MS-DOS',80,25,phosphor,'#101810','#101810',8,14],
+  cp386:['Compaq Deskpro · MS-DOS',80,25,'#cccccc',black,black,8,14],
+  ta1000:['Tandy 1000 · MS-DOS',80,25,'#cccccc',black,black,8,8],
+  am1512:['Amstrad PC1512 · MS-DOS',80,25,'#cccccc',black,black,8,8],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -262,6 +266,12 @@ export function raster(id,internal) {
         '<circle r="53" fill="#2851a2"/><circle r="16" stroke="#92cadd" stroke-width="4" fill="none"/></g>';
       art+='<g transform="translate(118 286) scale(6.5 4)">'+type.text('FM TOWNS',0,0,1,'#80e2df')+'</g>';
       break;
+    case 'cpPort':case 'cp386':case 'ta1000':case 'am1512': {
+      const version={cpPort:'1.10',cp386:'3.20',ta1000:'2.11',am1512:'3.20'}[key];
+      const prompt=key==='cp386'?'C>':'A>';
+      lines(0,0,prompt+'VER','','MS-DOS Version '+version,'',prompt);
+      rect(16,5*ch-2,8,2,fg); break;
+    }
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
     case 'p2t':

@@ -37,3 +37,21 @@ Primo modello annunciato nell’ottobre 1982. Due coppie di griglie parallele, i
 ### [Fujitsu FM TOWNS](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989) · Febbraio 1989
 
 Prima generazione annunciata a febbraio 1989. CRT a sinistra della torre nella vista con monitor, lettore ottico verticale, tastiera corta con comandi di conversione e cursori a destra. La schermata riprende il motivo del disco inclinato. [Documentazione](https://museum.ipsj.or.jp/en/computer/personal/0029.html) · [Foto 1](https://www.fccl-recruit.com/freshers/about/history/images/img07.jpg) · [Foto 2](https://tepatti.com/assets/fmtowns/keyboards/fmt-kb101.jpg)
+
+## I PC compatibili
+
+### [Compaq Portable](https://zurillion.github.io/RetroAssets/#Compaq_Portable) · 1983
+
+Portable delle prime consegne del 1983. Due lettori verticali, CRT monocromatico e tastiera a 83 tasti che fungeva da coperchio. La vista completa mostra il cavo spiralato in uso. [Documentazione](https://www.computerhistory.org/timeline/1983/) · [Foto 1](https://habrastorage.org/getpro/habr/upload_files/30c/7ac/8b1/30c7ac8b1f7d6c655681e34a3ea9fb1d.jpg) · [Foto 2](https://oldsilicon.com/portables/compaq-portable-1/images/compaqi-07.png) · [Foto 3](https://www.digibarn.com/collections/systems/compaq/DSC06451.JPG)
+
+### [Compaq Deskpro 386](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386) · 1986
+
+Il Deskpro con processore 386 è rappresentato con frontale scuro a tre settori e tastiera estesa a 101 tasti. La configurazione dei drive variava tra gli esemplari. [Documentazione](https://www.computerhistory.org/timeline/1986/) · [Foto 1](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/20158347/image/medium-d9cf4088c00b32baec39814523b3e7c2.png) · [Foto 2](https://telcontar.net/KBK/KAref/Compaq_Enhanced_Keyboard_AID/top.jpg) · [Foto 3](https://telcontar.net/KBK/KAref/Compaq_Enhanced_Keyboard_AID/front_left.jpg)
+
+### [Tandy 1000](https://zurillion.github.io/RetroAssets/#Tandy_1000) · 1984
+
+Serie iniziale, con due unità frontali, connettori sotto il bordo della scocca e funzioni in alto sulla tastiera a 90 tasti. La testata comprende le tre sedi per le mascherine dei programmi. [Documentazione](https://vintageapple.org/byte/pdf/198412_Byte_Magazine_Vol_09-13_Communications.pdf#page=113) · [Foto 1](https://upload.wikimedia.org/wikipedia/commons/d/d4/Tandy_1000_computer_original.jpg) · [Foto 2](https://cdn.shopify.com/s/files/1/0653/6917/8326/products/374084680958-0.jpg?v=1653945117)
+
+### [Amstrad PC1512 DD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD) · 1986
+
+DD con due unità da 5¼ pollici affiancate e incavo per il monitor. Per la tastiera britannica ho confrontato la disposizione dei [tasti del PC1512](https://www.seasip.info/AmstradXT/pc1512kbd.html) con la scocca Schneider. La variante tedesca non determina le legende. [Documentazione](https://www.computinghistory.org.uk/det/1288/Amstrad-PC1512DD/) · [Foto 1](https://cdn.aukro.cz/images/sk1691312238055/pc-schneider-by-amstrad-pc1512-dd-klavesnice-mys-krabice-nec-d3126-166367861.jpeg) · [Foto 2](https://www.discdepotdundee.co.uk/files/2014/10/amstrad-pc-1512-mono-picture.jpg) · [Foto 3](https://www.njuskalo.hr/image-xlsize/tipkovnica-mis/rijetka-amstrad-schneider-pc1512-tipkovnica-pc-1512-slika-165046011.jpg)

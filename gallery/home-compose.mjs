@@ -35,6 +35,7 @@ const desks={
   IBM_PS2_60:[329,true,true], IBM_PS2_70:[329,false,true],
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   NEC_PC8801mkIISR:[345], NEC_PC9801:[345], Fujitsu_FMTowns_1989:[367,true],
+  Compaq_Deskpro_386:[376], Tandy_1000:[365], Amstrad_PC1512DD:[368],
   Philips_YES:[354],
   Philips_NMS8250:[372], Philips_NMS8250_8255:[372],
   Philips_NMS8280_Philips:[372], Philips_NMS8280_Phonola:[372], Philips_NMS8280_Singolo:[372],

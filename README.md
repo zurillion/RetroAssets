@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 789 disegni, varianti comprese. Su 495 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 290 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 793 disegni, varianti comprese. Su 498 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 291 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -349,6 +349,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1983 | [TRS-80 MC-10](https://zurillion.github.io/RetroAssets/#TRS-80_MC10) · Micro Color Computer da 4 KB. [Fonti](RADIOSHACK.md). |
 | 1983 | [TRS-80 Color Computer 1 · Bianco](https://zurillion.github.io/RetroAssets/#TRS-80_White) · 64K con tasti sagomati, data indicativa. [Fonti](RADIOSHACK.md). |
 | 1983 | [Educator 64, PET 64 e CBM 4064](https://zurillion.github.io/RetroAssets/#Commodore_Educator_64_varianti) · Tre allestimenti scolastici distinti per la fascia identificativa. [Educator e PET 64](https://zimmers.net/cbmpics/ced64s.html) e [Model 4064](https://www.esocop.org/model.php?id=518). Anno di famiglia, mese e successione delle targhette incerti. Vista frontale in prospettiva, con [tastiera inclinata e promemoria BASIC](https://www.zimmers.net/cbmpics/cbm/64n128s/ed64.gif). Il dettaglio della tastiera USA conserva la vista dall’alto. Proporzioni stimate e promemoria BASIC ricostruiti, con testi semplificati nelle parti poco leggibili. |
+| 1983 | [Compaq Portable](https://zurillion.github.io/RetroAssets/#Compaq_Portable) · [Tavola e fonti](PERCORSI.md) |
 | Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
 | Gennaio 1983 | [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1) · Due lettori Twiggy e ProFile esterno. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
@@ -385,6 +386,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1984 | [Acorn Electron + Plus 3](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus3) · Lettore da 3½″ sul fianco e ADFS. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_Plus3UG.pdf#page=15). |
 | 1984 | [Acorn BBC Micro Model B · Germania](https://zurillion.github.io/RetroAssets/#BBC_Export_DE) · Anno indicativo. Econet e avvio Acorn OS. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCBDE.html). |
 | 1984 | [Acorn BBC Micro Model B · USA](https://zurillion.github.io/RetroAssets/#BBC_Export_US) · UNB09 con sintesi vocale e BASIC III. [Fonte](https://www.computinghistory.org.uk/det/33658/Acorn-BBC-Micro-%28US-Model-UNB09%29/). |
+| 1984 | [Tandy 1000](https://zurillion.github.io/RetroAssets/#Tandy_1000) · [Tavola e fonti](PERCORSI.md) |
 | Gennaio 1984 | [Apple Macintosh](https://zurillion.github.io/RetroAssets/#Macintosh_128K) · Il disegno del 128K vale anche per il 512K di settembre 1984 e il 512Ke beige di aprile 1986. I tre modelli USA hanno la stessa vista frontale con mela incassata e tastiera M0110. La data in galleria indica il debutto del primo. [Cronologia e varianti hardware](https://earlymacintosh.org/). |
 | Gennaio 1984 | [Commodore SX-64](https://zurillion.github.io/RetroAssets/#Commodore_SX-64) · [CES con il nome SX-64](https://www.commodore.ca/gallery/magazines/gazette/Compute-Gazette-Issue-79.pdf#page=20). [Unità frontale sul sostegno](https://www.zimmers.net/cbmpics/csx64s.html) con CRT a colori da 5″ spento, vano superiore e floppy da 5¼″. [Tastiera USA](https://commons.wikimedia.org/wiki/File:Commodore_SX-64.jpg) vista dall’alto. Scala e cavo stimati. |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
@@ -428,6 +430,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1985 | [Commodore 128D](https://www.computinghistory.org.uk/det/7652/Commodore-128D/) · versione europea con scocca in plastica e maniglia |
 | 1986 | [Atari 2600 · Jr.](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Jr) · [Configurazione e fonti](CONSOLE.md) |
 | 1986 | [Atari 7800 ProSystem](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_7800) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| 1986 | [Compaq Deskpro 386](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386) · [Tavola e fonti](PERCORSI.md) |
+| 1986 | [Amstrad PC1512 DD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD) · [Tavola e fonti](PERCORSI.md) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
