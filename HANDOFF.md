@@ -20,6 +20,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 - **[Hewlett-Packard](MOBILI.md)** · HP 95LX, HP 100LX, HP 200LX, HP OmniGo 100, HP OmniGo 120, HP Palmtop PC 620LX, HP Jornada 680, HP Jornada 720. Riferimenti, scelte di rappresentazione e limiti nella nota collegata.
 
+- **Tastiere Psion** · Series 5 e Revo hanno 53 tasti. Conserva sul 5mx le icone Contacts, Email e Jotter, sul 5 le icone Data, Time e Sketch. Per la tastiera Cherry del modello MC400 considera 61 tasti e mantieni gli otto comandi nella vista con il touchpad.
+
 - **[Psion e Acorn Pocket Book](MOBILI.md)** · Psion Organiser I, Psion Organiser II CM, Psion Organiser II XP, Psion Organiser II LZ, Psion Series 3, Psion Series 3a, Psion Series 3c, Psion Series 3mx, Acorn Pocket Book, Acorn Pocket Book II, Psion Siena, Psion Series 5, Psion Series 5 · Special Edition verde, Psion Series 5mx, Psion Revo, Psion Revo Plus, Psion Series 7, Psion netBook, Psion MC400, Psion Workabout mx. Riferimenti, scelte di rappresentazione e limiti nella nota collegata.
 
 - **[Apple Newton ed eMate](MOBILI.md)** · Apple Newton MessagePad Originale, Apple Newton MessagePad 100, Apple Newton MessagePad 110, Apple Newton MessagePad 110 Developer Edition, Apple Newton MessagePad 120, Apple Newton MessagePad 130, Apple Newton MessagePad 2000, Apple Newton MessagePad 2100, Apple eMate 300. Riferimenti, scelte di rappresentazione e limiti nella nota collegata.

@@ -284,6 +284,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 ### Tastiere integrate
 
+I [61 tasti Cherry del Psion MC400](https://zedstarr.com/2022/06/20/repurposing-an-old-psion-mc400-laptop-keyboard-with-teensyduino-usb/) costituiscono la matrice principale. Gli otto pulsanti ausiliari restano a destra del touchpad nel [dettaglio dei comandi](https://zurillion.github.io/RetroAssets/#Psion_MC400/comandi). Sui Series 5, 5mx, Revo e Revo Plus ci sono 53 tasti, compreso Invio su due file.
+
 Sul [ThinkPad 701C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C/apertura) la larghezza comprende entrambe le sezioni della TrackWrite aperta. I 292 mm sporgono dalla base da 246 mm di circa 23 mm per lato. Le misure arrotondano i 9,7″ e 11,5″ della [scheda IBM](https://www.infania.net/misc/psref/twbook.pdf#page=53).
 
 Per lo Z88 il passo stimato di 19 mm per 15 posizioni dà 285 mm, compresi gli spazi delle celle in gomma. La larghezza di 294 mm è quella del [manuale](https://cambridgez88.jira.com/wiki/spaces/UG/pages/35913799/Appendix%2BF%2B-%2BSpecification).
@@ -523,7 +525,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Psion Series 3mx](https://zurillion.github.io/RetroAssets/#Psion_Series3_3mx/tastiera) | 151 | 165 | 91,5% |
 | [Acorn Pocket Book](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_I/tastiera) | 151 | 165 | 91,5% |
 | [Acorn Pocket Book II](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_II/tastiera) | 151 | 165 | 91,5% |
-| [Psion Siena](https://zurillion.github.io/RetroAssets/#Psion_Siena/tastiera) | 136 | 150 | 90,7% |
+| [Psion Siena](https://zurillion.github.io/RetroAssets/#Psion_Siena/tastiera) | 140 | 150 | 93,3% |
 | [Psion Series 5](https://zurillion.github.io/RetroAssets/#Psion_Series5_5/tastiera) | 164 | 170 | 96,5% |
 | [Psion Series 5 · Special Edition verde](https://zurillion.github.io/RetroAssets/#Psion_Series5_5Green/tastiera) | 164 | 170 | 96,5% |
 | [Psion Series 5mx](https://zurillion.github.io/RetroAssets/#Psion_Series5_5mx/tastiera) | 164 | 170 | 96,5% |

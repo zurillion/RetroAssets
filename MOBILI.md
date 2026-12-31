@@ -88,23 +88,23 @@ Il tastierino numerico è accanto al display. La tastiera separata riprende la d
 
 ### [Psion Series 5](https://zurillion.github.io/RetroAssets/#Psion_Series5_5) · Giugno 1997
 
-La tastiera avanza sulla slitta e il display è sostenuto dalla base. Il profilo illustra il meccanismo e ha angolo stimato.  [Documentazione](https://pdamuseum.eu/pda/psion-5/) · [Riferimento 1](https://www.iser.fau.de/files/2025/05/psion.jpg) · [Riferimento 2](https://i.ebayimg.com/images/g/kOwAAeSwy6tp2Tw7/s-l1200.jpg)
+La tastiera da 53 tasti avanza sulla slitta. La base sostiene il display. Il profilo illustra il meccanismo e ha angolo stimato.  [Documentazione](https://pdamuseum.eu/pda/psion-5/) · [Riferimento 1](https://www.iser.fau.de/files/2025/05/psion.jpg) · [Riferimento 2](https://i.ebayimg.com/images/g/kOwAAeSwy6tp2Tw7/s-l1200.jpg)
 
 ### [Psion Series 5 · Special Edition verde](https://zurillion.github.io/RetroAssets/#Psion_Series5_5Green) · 1997
 
-La tastiera avanza sulla slitta e il display è sostenuto dalla base. Il profilo illustra il meccanismo e ha angolo stimato. Anno attribuito alla generazione, manca un mese di commercializzazione certo per la finitura verde. [Documentazione](https://www.computinghistory.org.uk/det/19788/Psion-Series-5-Special-Edition-%28Green%29/) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/56/80/product-85680.jpg) · [Riferimento 2](https://www.watch.impress.co.jp/mobile/column/psion/2000/03/28/psion01.jpg)
+La tastiera da 53 tasti avanza sulla slitta. La base sostiene il display. Il profilo illustra il meccanismo e ha angolo stimato. Anno attribuito alla generazione, manca un mese di commercializzazione certo per la finitura verde. [Documentazione](https://www.computinghistory.org.uk/det/19788/Psion-Series-5-Special-Edition-%28Green%29/) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/56/80/product-85680.jpg) · [Riferimento 2](https://www.watch.impress.co.jp/mobile/column/psion/2000/03/28/psion01.jpg)
 
 ### [Psion Series 5mx](https://zurillion.github.io/RetroAssets/#Psion_Series5_5mx) · Giugno 1999
 
-La tastiera avanza sulla slitta e il display è sostenuto dalla base. Il profilo illustra il meccanismo e ha angolo stimato.  [Documentazione](https://www.theregister.com/on-prem/1999/06/15/psion-launches-series-5mx-the-5-second-edition/613177) · [Riferimento 1](https://images.squarespace-cdn.com/content/v1/5019271be4b0807297e8f404/0bad10f3-7bdd-4bf9-ae13-fff7e320d528/trs80-1-2.jpg) · [Riferimento 2](https://wuffs.org/user/pages/02.blog/building-a-psion-emulator/Psion_5mx_17o06.jpg)
+La tastiera da 53 tasti avanza sulla slitta. La base sostiene il display. Il profilo illustra il meccanismo e ha angolo stimato.  [Specifiche e tastiera](https://www.enfour.co.jp/news/psion-5mx-release/) · [Documentazione](https://www.theregister.com/on-prem/1999/06/15/psion-launches-series-5mx-the-5-second-edition/613177) · [Riferimento 1](https://images.squarespace-cdn.com/content/v1/5019271be4b0807297e8f404/0bad10f3-7bdd-4bf9-ae13-fff7e320d528/trs80-1-2.jpg) · [Riferimento 2](https://wuffs.org/user/pages/02.blog/building-a-psion-emulator/Psion_5mx_17o06.jpg)
 
 ### [Psion Revo](https://zurillion.github.io/RetroAssets/#Psion_Revo_8MB) · Ottobre 1999
 
-Cerniera articolata, base di sincronizzazione e pannello di chiusura bicolore. Le proporzioni della base sono indicative. [Documentazione](https://pdamuseum.eu/pda/psion-revo/) · [Riferimento 1](https://i.ebayimg.com/images/g/pWcAAOSwYjxhnn4F/s-l640.jpg) · [Riferimento 2](https://i.ebayimg.com/images/g/kjYAAeSwfmJoPuOc/s-l400.jpg)
+[Tastiera da 53 tasti](https://www.pencomputing.com/frames/textblock_psion_revo.html), cerniera articolata, base di sincronizzazione e pannello di chiusura bicolore. Le proporzioni della base sono indicative. [Documentazione](https://pdamuseum.eu/pda/psion-revo/) · [Riferimento 1](https://i.ebayimg.com/images/g/pWcAAOSwYjxhnn4F/s-l640.jpg) · [Riferimento 2](https://i.ebayimg.com/images/g/kjYAAeSwfmJoPuOc/s-l400.jpg)
 
 ### [Psion Revo Plus](https://zurillion.github.io/RetroAssets/#Psion_Revo_Plus) · Settembre 2000
 
-Cerniera articolata, base di sincronizzazione e pannello di chiusura bicolore. Le proporzioni della base sono indicative. [Documentazione](https://psion.tornadodesign.co.uk/psion/bioeddie/models/psion-revoplus.html) · [Riferimento 1](https://www.filesaveas.com/images/psionrevo.jpg) · [Riferimento 2](https://cs14.pikabu.ru/post_img/big/2022/11/06/9/166774398117870748.jpg)
+[Tastiera da 53 tasti](https://www.pencomputing.com/frames/textblock_psion_revo.html), cerniera articolata, base di sincronizzazione e pannello di chiusura bicolore. Le proporzioni della base sono indicative. [Documentazione](https://psion.tornadodesign.co.uk/psion/bioeddie/models/psion-revoplus.html) · [Riferimento 1](https://www.filesaveas.com/images/psionrevo.jpg) · [Riferimento 2](https://cs14.pikabu.ru/post_img/big/2022/11/06/9/166774398117870748.jpg)
 
 ### [Psion Series 7](https://zurillion.github.io/RetroAssets/#Psion_Series7) · Settembre 1999
 
@@ -116,7 +116,7 @@ Finitura esterna in pelle nera, pannello a colori, tastiera UK. La datazione si 
 
 ### [Psion MC400](https://zurillion.github.io/RetroAssets/#Psion_MC400) · Settembre 1989
 
-Touchpad sopra la matrice tasti, griglia a sinistra e comandi applicativi a destra. Posizione delle legende di servizio e dettagli del coperchio sono stimati. [Documentazione](https://psion.tornadodesign.co.uk/psion/bioeddie/Psion/main/models/psion400mc_word.html) · [Riferimento 1](https://www.timexsinclair.com/article/psion-mc400-laptop-a-hands-on-review/index.html) · [Riferimento 2](https://regmedia.co.uk/2013/04/22/mc400.jpg) · [Riferimento 3](https://www.computinghistory.org.uk/userdata/images/large/82/13/product-78213.jpg)
+Il touchpad è sopra la [tastiera Cherry da 61 tasti](https://zedstarr.com/2022/06/20/repurposing-an-old-psion-mc400-laptop-keyboard-with-teensyduino-usb/), con la griglia orizzontale a sinistra e otto pulsanti separati a destra. Posizione delle legende di servizio e dettagli del coperchio sono stimati. [Documentazione](https://psion.tornadodesign.co.uk/psion/bioeddie/Psion/main/models/psion400mc_word.html) · [Riferimento 1](https://www.timexsinclair.com/article/psion-mc400-laptop-a-hands-on-review/index.html) · [Riferimento 2](https://regmedia.co.uk/2013/04/22/mc400.jpg) · [Riferimento 3](https://www.computinghistory.org.uk/userdata/images/large/82/13/product-78213.jpg)
 
 ### [Psion Workabout mx](https://zurillion.github.io/RetroAssets/#Psion_WorkaboutMX) · Ottobre 1998
 

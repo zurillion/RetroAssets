@@ -25,7 +25,7 @@ export const pocket = {
   Psion_Siena: ["sibo", 240, 160, "Siena · System", "#adb48a", "Siena"],
   Psion_Series5_5: ["epoc", 640, 240, "EPOC · System", "#b0bca1", "5"],
   Psion_Series5_5Green: ["epoc", 640, 240, "EPOC · System", "#b0bca1", "5"],
-  Psion_Series5_5mx: ["epoc", 640, 240, "EPOC · System", "#b0bca1", "5"],
+  Psion_Series5_5mx: ["epoc", 640, 240, "EPOC · System", "#b0bca1", "5mx"],
   Psion_Revo_8MB: ["epoc", 480, 160, "EPOC · Agenda", "#b0bca1", "revo"],
   Psion_Revo_Plus: ["epoc", 480, 160, "EPOC · Agenda", "#b0bca1", "revo"],
   Psion_Series7: ["epoc", 640, 480, "EPOC · System", "#aabfd5", "color"],
@@ -169,6 +169,18 @@ export function pocketScreen(id) {
       break;
     }
     case 'sibo': {
+      if(id==='Acorn_PocketBook_I') {
+        ['Cards','Write','Abacus','Time','Calc','Spell'].forEach((s,i)=>{
+          const x=20+i*40;
+          icon(x-11,4,[0,6,2,7,5,8][i],1.28);
+          if(!i)rect(x-18,29,36,11,ink,1);
+          center(s,x,31,1,i?ink:paper);
+        });
+        center('Acorn',106,55,2.1);
+        rect(146,50,13,16,ink,6);rect(145,60,15,1,paper);
+        move(152,64,'q1 7 11 7',ink,2);
+        break;
+      }
       const big=w>300,acorn=variant==='Acorn',work=variant==='work',n=big?6:4,side=big?74:46;
       const names=work?['Data','Files','Comms','Run']:acorn?['Cards','Write','Abacus','Time','Calc','Draw']:['Data','Word','Agenda','Time','World','Calc'];
       rect(w-side,0,1,h);
@@ -194,6 +206,23 @@ export function pocketScreen(id) {
       break;
     }
     case 'epoc': {
+      if(variant==='5') {
+        txt('C:\\Documents',51,6,1.66);rect(0,0,33,h);rect(34,21,485,2);rect(518,0,2,h);
+        for(let i=0;i<4;i++)icon(4,17+53*i,[2,6,0,1][i],1.37,paper);
+        const names=['Word','Sheet','Data','Agenda','Calc','Sketch','Time','Comms'];
+        names.forEach((s,i)=>{
+          const x=50+(i>>2)*236,y=30+(i%4)*52;
+          icon(x,y,[6,2,0,1,5,6,7,4][i],2.08);
+          if(!i)rect(x+53,y+6,91,28,ink,2);
+          txt(s,x+61,y+12,2.31,i?ink:paper);
+        });
+        ['System','Open','Sort','Show'].forEach((s,i)=>{
+          border(526,4+i*35,109,31,ink,4,2);
+          center(s,580,13+i*35,1.85);
+        });
+        icon(543,148,7,4.27);center('10:20 am',581,224,1.27);
+        break;
+      }
       if(variant==='revo'){
         txt('Agenda',7,4,1.42);txt('Week view',w-94,5,1.23);
         rect(0,20,w,2);
