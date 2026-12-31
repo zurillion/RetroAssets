@@ -867,6 +867,14 @@ for(const id of others){
     'Psion_netBook': 58,
     'Psion_MC400': 62,
     'Psion_WorkaboutMX': 57,
+    'HP_Palmtop_95LX': 80,
+    'HP_Palmtop_100LX': 80,
+    'HP_Palmtop_200LX': 80,
+    'HP_OmniGo_100': 68,
+    'HP_OmniGo_120': 68,
+    'HP_620LX': 75,
+    'HP_Jornada_680': 73,
+    'HP_Jornada_720': 73,
     // fine percorsi
   };
   if (seriesKeys[id]) {

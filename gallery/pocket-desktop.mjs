@@ -32,6 +32,14 @@ export const pocket = {
   Psion_netBook: ["epoc", 640, 480, "EPOC · System", "#aabfd5", "color"],
   Psion_MC400: ["epoc", 640, 400, "MC400 · Desktop", "#aeb497", "mc"],
   Psion_WorkaboutMX: ["sibo", 240, 100, "Workabout mx · SIBO", "#acbc9a", "work"],
+  HP_Palmtop_95LX: ["lx", 240, 128, "95LX · Filer", "#adb596", "95LX"],
+  HP_Palmtop_100LX: ["lx", 640, 200, "System Manager", "#b0b88e", "100LX"],
+  HP_Palmtop_200LX: ["lx", 640, 200, "System Manager", "#b0b88e", "200LX"],
+  HP_OmniGo_100: ["omni", 240, 240, "GEOS · Home", "#9db19b", "100"],
+  HP_OmniGo_120: ["omni", 240, 240, "GEOS · Home", "#b9c499", "120"],
+  HP_620LX: ["hpc", 640, 240, "Windows CE 2.0", "#dee5e5", "620LX"],
+  HP_Jornada_680: ["hpc", 640, 240, "Handheld PC Pro", "#dee5e5", "680"],
+  HP_Jornada_720: ["hpc", 640, 240, "Handheld PC 2000", "#dee5e5", "720"],
   // profili
 };
 
@@ -181,6 +189,66 @@ export function pocketScreen(id) {
       break;
     }
     // fine 32
+    // inizio 33
+    case 'lx': {
+      const first=w===240;
+      rect(0,0,w,first?11:15);
+      txt(first?'Filer':'Application Manager',5,2,first?1:1.55,paper);
+      txt('10:20 am',w-(first?56:90),2,first?1:1.6,paper);
+      if(first) {
+        txt('C:\\_DAT\\*.*',6,16);rect(0,26,w,1);
+        ['..             <DIR>','APPT     ABK    3096   04-23-91','PHONE    PBK    1268   04-23-91','MEMO     TXT     545   04-22-91','TRAVEL   WK1    1467   04-18-91'].forEach((s,i)=>{
+          if(i===1)rect(3,28+i*11,w-6,10);
+          txt(s,6,30+i*11,1,i===1?paper:ink);
+        });
+        rect(0,94,w,1);txt('4 files                 6,376 bytes',5,99);
+      } else {
+        const apps='Filer Appointment Phone Memo Quicken Lotus Calculator More WorldTime Notes Database Setup DOS System'.split(' ');
+        apps.forEach((s,i)=>{
+          const x=45+(i%7)*91,y=25+Math.floor(i/7)*73;
+          icon(x-19,y,[2,1,0,6,5,7,5,2,7,6,0,9,2,6][i],2.14);
+          if(!i)rect(x-34,y+40,68,16);
+          center(s,x,y+43,1.39,i?ink:paper);
+        });
+        move(0,171,'H640');txt('Available:  452 K',5,174,1.18);
+      }
+      'Help Info View Copy Move Del Sort Find Path Quit'.split(' ').forEach((s,i)=>{
+        rect(i*w/10,h-14,w/10-1,14);
+        center(s,(i+.5)*w/10,h-11,first?.9:1.45,paper);
+      });
+      break;
+    }
+    case 'omni': {
+      rect(0,0,w,19);txt('Home',7,4,1.5,paper);txt('10:20 am',157,4,1.32,paper);
+      border(3,22,233,193,ink,3);
+      'Address Appts Phone Jotter Notes Sheet Finance Clock Calc Setup Games Data'.split(' ').forEach((s,i)=>{
+        const x=43+i%3*77,y=28+47*Math.floor(i/3);
+        icon(x-14,y,[0,1,0,6,6,2,5,7,5,9,3,2][i],1.53);
+        center(s,x,y+31,1.27);
+      });
+      ['Menu','Edit','View','Info','Help'].forEach((s,i)=>{border(1+i*48,219,45,19,ink,3);center(s,23+i*48,225,1.15);});
+      break;
+    }
+    case 'hpc': {
+      const pc=variant==='720',back=pc?'#146c86':'#087b86',blue='#102d70',gray='#c5c6bf';
+      rect(0,0,w,h,back);
+      ['My Handheld PC','Recycle Bin','Inbox'].forEach((s,i)=>{icon(34,12+i*69,[2,6,4][i],1.6,paper);center(s,50,45+i*69,1.09,paper);});
+      rect(115,17,478,184,ink);rect(112,14,478,184,gray);rect(115,17,471,178,'#fcfcf6');
+      rect(115,16,471,19,blue);txt('My Handheld PC',122,20,1.52,'#fff');
+      rect(565,18,18,14,gray);center('X',574,20,1.3);
+      rect(115,35,471,21,gray);txt('File   Edit   View   Go   Help',124,40,1.32);
+      ['Control Panel','My Documents','Program Files','Windows','Temp','Recycled','Storage Card','Welcome'].forEach((s,i)=>{
+        const x=171+i%4*116,y=66+54*Math.floor(i/4);
+        rect(x-16,y+7,31,20,i===0?'#99c9e6':'#f7d568',3);
+        icon(x-16,y,[5,2,2,2,2,6,6,0][i],1.71,blue);center(s,x,y+32,1.26);
+      });
+      rect(115,178,471,17,gray);txt('8 object(s)',122,182,1.25);
+      rect(0,215,w,25,gray);border(3,217,76,21);
+      ['#b52e19','#3c8237','#2755ad','#edbd17'].forEach((c,i)=>rect(9+i%2*8,221+7*(i>>1),7,6,c));
+      txt('Start',30,222,1.44);border(85,217,166,21);txt('My Handheld PC',95,222,1.34);txt('10:20 AM',560,222,1.38);
+      break;
+    }
+    // fine 33
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }

@@ -235,6 +235,10 @@ const models = [
   ["Psion_netBook", "Psion", "Psion netBook", "#c3c0d3", "", "", "EPOC Symbian touch screen", "Tastiera UK · Stilo"],
   ["Psion_MC400", "Psion", "Psion MC400", "#c2cec9", "", "", "MC 400 Mobile Computer", "Tastiera UK"],
   ["Psion_WorkaboutMX", "Psion", "Psion Workabout mx", "#ced8da", "", "", "Workabout Work about industriale", "ABC · 57 tasti"],
+  ["HP_Palmtop", "HP", "HP Palmtop LX", "#b0d1cb", "", "", "Hewlett Packard Lotus 123 Palmtop PC"],
+  ["HP_OmniGo", "HP", "HP OmniGo", "#c9d8bd", "", "", "Hewlett Packard GEOS Organizer"],
+  ["HP_Jornada", "HP", "HP Jornada", "#c5c6e4", "", "", "Hewlett Packard Windows CE Handheld PC"],
+  ["HP_620LX", "HP", "HP Palmtop PC 620LX", "#c5d0c8", "", "", "Hewlett Packard Windows CE Handheld PC", "QWERTY USA"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1442,6 +1446,28 @@ const groups = {
       ["Plus", "Plus", "#c7d6e1", "16 MB", "Tastiera UK · Stilo"],
     ]
   },
+  HP_Palmtop: {
+    cover: "200LX", comparison: null,
+    variants: [
+      ["95LX", "95LX", "#bdcbd5", "MS-DOS", "QWERTY USA"],
+      ["100LX", "100LX", "#d8c6a9", "MS-DOS", "QWERTY USA"],
+      ["200LX", "200LX", "#b0d1cb", "MS-DOS", "QWERTY USA"],
+    ]
+  },
+  HP_OmniGo: {
+    cover: "100", comparison: null,
+    variants: [
+      ["100", "100", "#c9d8bd", "Organizer", "QWERTY USA"],
+      ["120", "120", "#c9d8bd", "Organizer Plus", "QWERTY USA"],
+    ]
+  },
+  HP_Jornada: {
+    cover: "680", comparison: null,
+    variants: [
+      ["680", "680", "#c5c6e4", "H/PC Pro", "QWERTY USA"],
+      ["720", "720", "#b9d1c6", "H/PC 2000", "QWERTY USA"],
+    ]
+  },
   Amstrad_PC1512DD: {
     pageId: 'Amstrad_PC1512', cover: '', comparison: 'frontale',
     variants: [
@@ -2030,6 +2056,14 @@ const releases = {
   'Psion_netBook': '1999',
   'Psion_MC400': '1989-09',
   'Psion_WorkaboutMX': '1998-10',
+  'HP_Palmtop_95LX': '1991-04',
+  'HP_Palmtop_100LX': '1993-05',
+  'HP_Palmtop_200LX': '1994-08',
+  'HP_OmniGo_100': '1995-10',
+  'HP_OmniGo_120': '1996-09',
+  'HP_620LX': '1998-03',
+  'HP_Jornada_680': '1999-03',
+  'HP_Jornada_720': '2000-09',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',

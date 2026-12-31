@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 272 computer con tastiera separata e 306 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 272 computer con tastiera separata e 314 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -531,6 +531,14 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Psion netBook](https://zurillion.github.io/RetroAssets/#Psion_netBook/tastiera) | 222 | 234 | 94,9% |
 | [Psion MC400](https://zurillion.github.io/RetroAssets/#Psion_MC400/tastiera) | 296 | 314 | 94,3% |
 | [Psion Workabout mx](https://zurillion.github.io/RetroAssets/#Psion_WorkaboutMX/tastiera) | 63 | 86 | 73,3% |
+| [HP 95LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_95LX/tastiera) | 147.8 | 160 | 92,4% |
+| [HP 100LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_100LX/tastiera) | 147.8 | 160 | 92,4% |
+| [HP 200LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_200LX/tastiera) | 147.8 | 160 | 92,4% |
+| [HP OmniGo 100](https://zurillion.github.io/RetroAssets/#HP_OmniGo_100/tastiera) | 141 | 152 | 92,8% |
+| [HP OmniGo 120](https://zurillion.github.io/RetroAssets/#HP_OmniGo_120/tastiera) | 141 | 152 | 92,8% |
+| [HP Palmtop PC 620LX](https://zurillion.github.io/RetroAssets/#HP_620LX/tastiera) | 161 | 178 | 90,4% |
+| [HP Jornada 680](https://zurillion.github.io/RetroAssets/#HP_Jornada_680/tastiera) | 181 | 189 | 95,8% |
+| [HP Jornada 720](https://zurillion.github.io/RetroAssets/#HP_Jornada_720/tastiera) | 181 | 189 | 95,8% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

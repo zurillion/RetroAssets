@@ -121,3 +121,37 @@ Touchpad sopra la matrice tasti, griglia a sinistra e comandi applicativi a dest
 ### [Psion Workabout mx](https://zurillion.github.io/RetroAssets/#Psion_WorkaboutMX) · Ottobre 1998
 
 Versione alfanumerica a 57 tasti con guscio industriale sagomato, tasti funzione gialli e matrice alfabetica. I segni ausiliari e il menu sono indicativi. [Documentazione](https://psion.tornadodesign.co.uk/psion/bioeddie/models/psion-workaboutmx.html) · [Riferimento 1](https://i.ebayimg.com/images/g/jgwAAOSwUIRiJeNY/s-l600.jpg) · [Riferimento 2](https://psionex.co.uk/amfile/file/download/file/603/product/25186/)
+
+## Hewlett-Packard
+
+### [HP 95LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_95LX) · Aprile 1991
+
+Cornice grigia, matrice da 40 colonne e tasti scuri. L’LCD usa pixel non quadrati. [Documentazione](https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0025/0025history.html) · [Riferimento 1](https://finseth.com/hpdata/hp95lx.php) · [Riferimento 2](https://calculator-museum.nl/calculators/pictures/hp-95lx.jpg) · [Riferimento 3](https://www.old-organizers.com/Images/HP/HP_95LX_2.jpg) · [Riferimento 4](https://www.computinghistory.org.uk/userdata/images/large/25/24/product-142524.png)
+
+### [HP 100LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_100LX) · Maggio 1993
+
+Configurazione da 1 MB con cornice Lotus 1-2-3, tasti applicativi azzurri e tastierino separato per colore. Sul coperchio resta il marchio in oro. [Documentazione](https://ns1.hpmuseum.net/display_item.php?hw=198) · [Riferimento 1](https://www.hermocom.com/hplx/view-all-hp-palmtop-articles/8-200lx.html) · [Riferimento 2](https://ineedths.com/cdn/shop/products/256111261003-0.jpg?v=1686882118) · [Riferimento 3](https://www.cncalc.org/data/attachment/forum/201510/11/130855mt3rktazev6jke3y.jpg) · [Riferimento 4](https://1.bp.blogspot.com/-WPGh04mDbOo/X3TLDmgAC8I/AAAAAAAAisM/ypzjzOb0eWMtfT08tSNv-_JnD-yL_PvVwCLcBGAsYHQ/s600/hp_100lx_22.jpg)
+
+### [HP 200LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_200LX) · Agosto 1994
+
+Configurazione da 1 MB con cornice Lotus 1-2-3, tasti applicativi azzurri e tastierino separato per colore. La scritta Pocket Quicken è a destra dello schermo. [Documentazione](https://www.si.edu/object/hp-200lx-personal-digital-assistant%3Anmah_1303194) · [Riferimento 1](https://en.wikipedia.org/wiki/HP_200LX) · [Riferimento 2](https://cdn11.bigcommerce.com/s-v5cphvs3s0/images/stencil/2000w/products/91239/158225/2024-04-05-16-24-10-ShopJimmy-200LX-TOP__42148.1712334354.jpg?c=1) · [Riferimento 3](https://live.staticflickr.com/65535/51360917693_1ea76a14ff_b.jpg) · [Riferimento 4](https://www.ntc-tech.com/cdn/shop/files/r7EYpJwY8vW9nbOVg2rwr41ZUSsxfTb6nQ1KuiIMzZStfLtzNTpWE1hPWTPUYi1eLjyfZ9u1WnwSaHDoaMHuGpfC2qF5LaU_s4470.jpg?v=1770753809)
+
+### [HP OmniGo 100](https://zurillion.github.io/RetroAssets/#HP_OmniGo_100) · Ottobre 1995
+
+Pannello quadrato con dodici aree sensibili esterne alla matrice. Nella vista verticale la tastiera è ripiegata dietro lo schermo. [Documentazione](https://www.penbasedcomputing.com/journal/pbc-v5-n11-hp-introduces-impressive-omnigo-100/) · [Riferimento 1](https://i.ebayimg.com/images/g/cV0AAeSwkWhosTIC/s-l1200.jpg) · [Riferimento 2](https://cs12.pikabu.ru/post_img/big/2022/11/28/4/1669611470197322293.jpg) · [Riferimento 3](https://cs14.pikabu.ru/post_img/big/2022/11/28/4/1669611468138495231.jpg)
+
+### [HP OmniGo 120](https://zurillion.github.io/RetroAssets/#HP_OmniGo_120) · Settembre 1996
+
+Pannello quadrato con dodici aree sensibili esterne alla matrice. Nella vista verticale la tastiera è ripiegata dietro lo schermo. Il 120 ha un LCD più luminoso. La serigrafia minore deriva dal 100. [Documentazione](https://manualzilla.com/doc/5988608/p-palmtop-aper---hp-computer-museum) · [Riferimento 1](https://blakespot.com/nino/images/ogo1.jpg) · [Riferimento 2](https://www.grot.com/zoomer/pictures/omnigo-normal.gif)
+
+### [HP Palmtop PC 620LX](https://zurillion.github.io/RetroAssets/#HP_620LX) · Marzo 1998
+
+La tastiera a tasti chiari e il marchio Hewlett-Packard precedono la famiglia Jornada. La cornice esterna ospita quattro comandi a penna. [Documentazione](https://www.scmp.com/article/233819/hp-presents-ideal-gadget) · [Riferimento 1](https://en.wikipedia.org/wiki/HP_620LX) · [Riferimento 2](https://oldcraporg.files.wordpress.com/2022/07/dsc_5732.jpg?strip=info&w=2000) · [Riferimento 3](https://skelbiu-img.dgn.lt/1_5_4745876267/hp-620lx-palmtop-pc-vintazinis-1998m.jpg) · [Riferimento 4](https://www.computinghistory.org.uk/userdata/images/large/61/52/product-106152.jpg)
+
+### [HP Jornada 680](https://zurillion.github.io/RetroAssets/#HP_Jornada_680) · Marzo 1999
+
+Tasti sagomati grigio violaceo, cerniera cilindrica, contatti rapidi sul margine destro e stilo estratto. Versione inglese, senza base da tavolo. [Documentazione](https://eresources.nlb.gov.sg/newspapers/digitised/issue/straitstimes19990616-1) · [Riferimento 1](https://pc.watch.impress.co.jp/docs/article/990524/hp.htm) · [Riferimento 2](https://i.ebayimg.com/images/g/shsAAOSwjVhj5VM1/s-l1200.jpg) · [Riferimento 3](https://i.ebayimg.com/images/g/Qk4AAOSw2OplZzMX/s-l1600.jpg) · [Riferimento 4](https://mobile-review.com/pda/review/image/hp/jornada720/1.jpg)
+
+### [HP Jornada 720](https://zurillion.github.io/RetroAssets/#HP_Jornada_720) · Settembre 2000
+
+Tasti sagomati grigio grafite, cerniera cilindrica, contatti rapidi sul margine destro e stilo estratto. Versione inglese, senza base da tavolo. [Documentazione](https://news.microsoft.com/source/2000/09/07/microsoft-and-industry-partners-announce-next-generation-windows-powered-handheld-pcs/) · [Riferimento 1](https://www.ixbt.com/pda/pda/hp/jornada720/2.jpg) · [Riferimento 2](https://www.computinghistory.org.uk/userdata/images/large/49/30/product-104930.jpg) · [Riferimento 3](https://www.bolha.com/image-w920x690/dlancniki/izjemno-ohranjena-hp-jornada-680-z-ogromno-opreme-slika-29861184.jpg)

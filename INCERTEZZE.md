@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Hewlett-Packard](MOBILI.md) · Le forme ripiegate degli OmniGo e la minuteria del 120 sono ricostruite per analogia con il 100. Le legende secondarie, il colore dei display e la disposizione delle app dei palmari HP variano con configurazione, lingua e luce. Per il Jornada 680 il mese è indicativo.
+
 - [Psion e Acorn Pocket Book](MOBILI.md) · Le sezioni del Series 5 illustrano la corsa della tastiera in apertura. Le quote delle cerniere, le sfumature delle serie speciali e alcune serigrafie nazionali sono stimate dalle fotografie. Le varianti CM e XP condividono la scocca.
 
 - [Apple Newton ed eMate](MOBILI.md) · Il primissimo MessagePad e il 100 adottano la stessa forma. La scena varia con il software. Strati interni delle versioni traslucide, istruzioni sul coperchio, forme dei pennini e colori del display sono interpretazioni fotografiche.
