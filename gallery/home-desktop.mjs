@@ -22,6 +22,8 @@ const profiles={
   t1100:['T1100 · MS-DOS',80,25,'#253932','#88a998','#88a998',8,8],
   tp700:['ThinkPad 700C · VGA',80,60,black,'#047c82','#047c82',8,8],
   kay:['Kaypro II · CP/M',80,24,phosphor,'#0e2017','#0e2017',8,10],
+  bk10:['BK-0010 · FOCAL',64,16,'#ebeeee','#111519','#111519',8,16],
+  pc85:['PC85 · BASIC',64,16,phosphor,'#101810','#101810',8,16],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -309,6 +311,12 @@ export function raster(id,internal) {
     }
     case 'kay':
       lines(0,0,'KAYPRO II','64K CP/M Version 2.2','','A>DIR','A: STAT     COM : PIP      COM : ED       COM : DDT      COM','A>');block(2,5);break;
+    case 'bk10':
+      lines(0,0,'*01.10 SET X=10','*01.20 TYPE X*X','*GO','= 100.0000','*');
+      block(1,4);break;
+    case 'pc85':
+      lines(0,0,'10 PRINT "MICROBEE PC85"','RUN','MICROBEE PC85','','Ready');
+      block(0,5);break;
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
     case 'p2t':

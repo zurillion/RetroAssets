@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 798 disegni, varianti comprese. Su 498 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 296 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 801 disegni, varianti comprese. Su 501 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 296 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -390,6 +390,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1984 | [Acorn BBC Micro Model B · Germania](https://zurillion.github.io/RetroAssets/#BBC_Export_DE) · Anno indicativo. Econet e avvio Acorn OS. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCBDE.html). |
 | 1984 | [Acorn BBC Micro Model B · USA](https://zurillion.github.io/RetroAssets/#BBC_Export_US) · UNB09 con sintesi vocale e BASIC III. [Fonte](https://www.computinghistory.org.uk/det/33658/Acorn-BBC-Micro-%28US-Model-UNB09%29/). |
 | 1984 | [Tandy 1000](https://zurillion.github.io/RetroAssets/#Tandy_1000) · [Tavola e fonti](PERCORSI.md) |
+| 1984 | [Elektronika BK-0010](https://zurillion.github.io/RetroAssets/#Elektronika_BK0010) · [Tavola e fonti](PERCORSI.md) |
 | Gennaio 1984 | [Apple Macintosh](https://zurillion.github.io/RetroAssets/#Macintosh_128K) · Il disegno del 128K vale anche per il 512K di settembre 1984 e il 512Ke beige di aprile 1986. I tre modelli USA hanno la stessa vista frontale con mela incassata e tastiera M0110. La data in galleria indica il debutto del primo. [Cronologia e varianti hardware](https://earlymacintosh.org/). |
 | Gennaio 1984 | [Commodore SX-64](https://zurillion.github.io/RetroAssets/#Commodore_SX-64) · [CES con il nome SX-64](https://www.commodore.ca/gallery/magazines/gazette/Compute-Gazette-Issue-79.pdf#page=20). [Unità frontale sul sostegno](https://www.zimmers.net/cbmpics/csx64s.html) con CRT a colori da 5″ spento, vano superiore e floppy da 5¼″. [Tastiera USA](https://commons.wikimedia.org/wiki/File:Commodore_SX-64.jpg) vista dall’alto. Scala e cavo stimati. |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
@@ -406,6 +407,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | Novembre 1984 | [Osborne 4 Vixen](OSBORNE.md) · Data del Centre for Computing History. |
+| 1985 | [Gradiente Expert XP-800](https://zurillion.github.io/RetroAssets/#Gradiente_Expert_XP800) · [Tavola e fonti](PERCORSI.md) |
+| 1985 | [Microbee PC85](https://zurillion.github.io/RetroAssets/#Microbee_PC85) · [Tavola e fonti](PERCORSI.md) |
 | Gennaio 1985 | [NEC PC-8801mkIISR](https://zurillion.github.io/RetroAssets/#NEC_PC8801mkIISR) · [Tavola e fonti](PERCORSI.md) |
 | Aprile 1985 | [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES) · [Fonti](PHILIPS.md) |
 | 1985 | [VG-8010 e Phonola VG-8020](PHILIPS.md#msx-e-msx2) |

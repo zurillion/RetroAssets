@@ -36,6 +36,7 @@ const desks={
   IBM_5150:[380], IBM_5160:[386], IBM_5170:[405], IBM_PCjr_4860:[340],
   NEC_PC8801mkIISR:[345], NEC_PC9801:[345], Fujitsu_FMTowns_1989:[367,true],
   Compaq_Deskpro_386:[376], Tandy_1000:[365], Amstrad_PC1512DD:[368],
+  Gradiente_Expert_XP800:[350],
   Philips_YES:[354],
   Philips_NMS8250:[372], Philips_NMS8250_8255:[372],
   Philips_NMS8280_Philips:[372], Philips_NMS8280_Phonola:[372], Philips_NMS8280_Singolo:[372],
@@ -85,7 +86,7 @@ function keyboardCable(id,h,kw,cw,offset) {
     return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="'+(light?'#908f86':'#242429')+'" stroke-width="3.3"/>'+
       '<path d="'+d+'" stroke="'+(light?'#eeeae1':'#73727a')+'" stroke-width="1.25"/></g>';
   }
-  const dark=/^(SGI_|Philips_)/.test(id);
+  const dark=/^(SGI_|Philips_|Gradiente_)/.test(id);
   const x=offset ? Math.min(kw*.3,offset-18) : -kw*.26;
   const end=offset || -cw*.17;
   const d='M'+x+' '+(h+25)+' C'+x+' '+(h-5)+' '+end+' '+(h+24)+' '+end+' '+(h-7);
@@ -214,6 +215,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
     'Philips_VG-8235_Philips':850, 'Philips_VG-8235_Phonola':850,
     Philips_NMS8245_Philips:780, Philips_NMS8245_Phonola:780,
     Philips_VG5000_Philips:560, Philips_VG5000_Radiola:560, Philips_VG5000_Schneider:560,
+    Elektronika_BK0010:840, Microbee_PC85:734,
     Philips_P2000T:860, Philips_P2000M:860,
     Enterprise_64:786, Enterprise_128:786,
     Olivetti_Prodest_PC1:780,

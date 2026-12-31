@@ -186,6 +186,9 @@ const models = [
   ["Toshiba_T1100", "Toshiba", "Toshiba T1100", "#becbd9", "", "", "T-1100 portatile PC XT laptop", "Tastiera USA"],
   ["IBM_ThinkPad_700C", "IBM", "IBM ThinkPad 700C", "#afc6db", "", "", "Think Pad laptop TrackPoint 700 C", "QWERTY"],
   ["Kaypro_II", "Kaypro", "Kaypro II", "#b1cee3", "", "", "Non-Linear Systems Kaypro 2 CP/M Z80", "Tastiera USA"],
+  ["Elektronika_BK0010", "Elektronika", "Elektronika BK-0010", "#a8cfc8", "", "", "Электроника БК-0010 BK0010 URSS Unione Sovietica FOCAL membrana", "Cirillico e latino"],
+  ["Gradiente_Expert_XP800", "Gradiente", "Gradiente Expert XP-800", "#adbfdb", "", "", "XP800 MSX Brasile Brasil Expert 1.0", "Brasile · QWERTY"],
+  ["Microbee_PC85", "Microbee", "Microbee PC85", "#e2ca9c", "", "", "Applied Technology Personal Communicator Premium Series Australia PC 85", "Australia · QWERTY"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1758,6 +1761,9 @@ const releases = {
   'Toshiba_T1100': '1985-04',
   'IBM_ThinkPad_700C': '1992',
   'Kaypro_II': '1982',
+  'Elektronika_BK0010': '1984',
+  'Gradiente_Expert_XP800': '1985',
+  'Microbee_PC85': '1985',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',
@@ -2347,6 +2353,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  cartuchos: 'Vani per cartucce',
   stampante: 'Stampante', scheda: 'Lettore di schede', nastro: 'Unità a nastro',
   puntatore: 'Mouse', accordi: 'Tastierina a cinque tasti',
   dock: 'Nella base TV', satellaview: 'Satellaview', gbplayer: 'Game Boy Player', dd64: 'Lettore 64DD',

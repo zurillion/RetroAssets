@@ -77,3 +77,17 @@ Display TFT a colori in formato 4:3, comandi laterali, TrackPoint rosso e due pu
 ### [Kaypro II](https://zurillion.github.io/RetroAssets/#Kaypro_II) · 1982
 
 Il secondo esemplare determina le legende USA. Due drive a destra, CRT incassato e tastiera staccabile con bordo blu e tastierino separato. La schermata mostra un esempio CP/M. [Documentazione](https://oldcomputers.net/kayproii.html) · [Foto 1](https://www.technikum29.de/shared/photos/rechnertechnik/Kaypro_ii_gr.jpeg) · [Foto 2](https://s1.img.bidsquare.com/item/xl/2117/21172557.jpeg)
+
+## Il resto del mondo
+
+### [Elektronika BK-0010](https://zurillion.github.io/RetroAssets/#Elektronika_BK0010) · 1984
+
+La produzione in serie del modello a membrana iniziò nel 1984, dopo un piccolo lotto venduto nel 1983. La pellicola riporta lettere cirilliche e latine e gruppi di comandi differenziati a colori. La schermata mostra un esempio in FOCAL. [Documentazione](https://www.electronics.ru/journal/article/477) · [Foto 1](https://www.computer-museum.ru/images/soviet-pk/soviet_pk_8_b.jpg) · [Foto 2](https://wasp.kz/25/17-07-2025-sasa-123-789-654-0-104-5.jpg) · [Foto 3](https://habrastorage.org/getpro/habr/post_images/12e/11a/735/12e11a735b1c2d3eb1943765baa2ffa3.jpg)
+
+### [Gradiente Expert XP-800](https://zurillion.github.io/RetroAssets/#Gradiente_Expert_XP800) · 1985
+
+Versione brasiliana grafite con due vani affiancati per cartucce, cursori blu e tasti di controllo separati dalla tastiera. La vista con monitor segue la postazione Gradiente. [Documentazione](https://sites.google.com/usp.br/museu-virtual-icmc/acervo/computadores/msx) · [Foto 1](https://cdn.gazetasp.com.br/upload/dn_arquivo/2026/03/novo-projeto-2026-03-27t094951628.jpg) · [Foto 2](https://1.bp.blogspot.com/-UV26JtlBcx4/UXmA3hiRVzI/AAAAAAAAA2E/buvedYbJJBg/s1600/expert.jpg) · [Foto 3](https://social-archive.br-linux.org/media_attachments/files/111/505/546/287/805/730/original/fce624aaf6b8ed3d.jpeg)
+
+### [Microbee PC85](https://zurillion.github.io/RetroAssets/#Microbee_PC85) · 1985
+
+La foto di riferimento principale è quella del [PC85 appartenuto a Owen Hill](https://collection.powerhouse.com.au/object/473941). Ho ripreso il badge Premium Series, la fascia a strisce arancioni e le frecce separate. Per il contesto si veda anche il [museo Microbee](https://www.microbee.com.au/museum/1985_Premium_PC85/). Il monitor è un abbinamento illustrativo. [Documentazione](https://collection.powerhouse.com.au/object/473941) · [Foto 1](https://www.retrobug.org/resource/img/systems/sys_l_microbee_pc85_001.webp)
