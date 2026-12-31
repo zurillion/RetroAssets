@@ -104,12 +104,14 @@ pair('FMTColor','FM TOWNS · CRT a colori',{fmt:'Fujitsu_FMTowns_1989'});
 pair(null,null,{cpPort:'Compaq_Portable'});
 pair('Compaq386','Compaq · Monitor a colori',{cp386:'Compaq_Deskpro_386'});
 pair('TandyCM','Tandy · Color Monitor',{ta1000:'Tandy_1000'});
-pair('AmstradPC','Amstrad · PC 1512 a colori',{am1512:'Amstrad_PC1512DD Sinclair_PC500'});
+pair('AmstradPC','Amstrad · PC 1512 a colori',{am1512:'Amstrad_PC1512DD Sinclair_PC500 Amstrad_PC1512DD_SD',amHD:'Amstrad_PC1512DD_HD10 Amstrad_PC1512DD_HD20'});
 pair('ElektronikaTV','Elektronika · Monitor monocromatico',{bk10:'Elektronika_BK0010'});
 pair('GradienteCRT','Gradiente · Monitor a colori',{msx:'Gradiente_Expert_XP800'});
 pair('MicrobeeCRT','Microbee · CRT monocromatico',{pc85:'Microbee_PC85'});
 pair('AmstradVGA','Amstrad · VGA',{amVga:'Sinclair_APC386SX'});
 pair('AmstradColour','Amstrad · RGB a colori',{am20:'Sinclair_PC200 Amstrad_PC20'});
+pair('AmstradEGA','Amstrad · PC-ECD',{amEga:'Amstrad_PC1640_SD Amstrad_PC1640_DD',amHD640:'Amstrad_PC1640_HD20 Amstrad_PC1640_HD30'});
+pair(null,null,{ppc:'Amstrad_PPC512_S Amstrad_PPC512_D Amstrad_PPC640_S Amstrad_PPC640_D'});
 pair('CM8500','Philips CM 8500',{vg5:'Philips_VG5000_Philips Philips_VG5000_Radiola Philips_VG5000_Schneider',p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020 Philips_VG-8020_Phonola Philips_VG-8010_Philips Philips_VG-8010_Phonola Philips_VG-8010_FR',
   mx16:'Philips_VG-8000_Philips Philips_VG-8000_Phonola'});
 pair('CM8833','Philips CM8833',{

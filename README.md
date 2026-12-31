@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 805 disegni, varianti comprese. Su 505 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 296 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 816 disegni, varianti comprese. Su 512 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 300 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -439,6 +439,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Atari 7800 ProSystem](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_7800) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1986 | [Compaq Deskpro 386](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386) · [Tavola e fonti](PERCORSI.md) |
 | 1986 | [Amstrad PC1512 DD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD) · [Tavola e fonti](PERCORSI.md) |
+| 1986 | [Amstrad PC1512 SD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD_SD) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1986 | [Amstrad PC1512 HD10](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD_HD10) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1986 | [Amstrad PC1512 HD20](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD_HD20) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
@@ -481,6 +484,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1987 | [Olivetti Prodest PC 128 S](https://zurillion.github.io/RetroAssets/#Olivetti_Prodest_PC_128S) · Variante italiana del Master Compact. [Fonte](https://www.esocop.org/model.php?id=312). |
 | 1987 | [Acorn Archimedes A440](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A440) · Serie professionale con disco da 20 MB. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A400.html). |
 | 1987 | [Sega Master System](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Master_System) · [Configurazione e fonti](CONSOLE.md) |
+| 1987 | [Amstrad PC1640 SD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1640_SD) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1987 | [Amstrad PC1640 DD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1640_DD) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1987 | [Amstrad PC1640 HD20](https://zurillion.github.io/RetroAssets/#Amstrad_PC1640_HD20) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1987 | [Amstrad PC1640 HD30](https://zurillion.github.io/RetroAssets/#Amstrad_PC1640_HD30) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Marzo 1987 | [Apple Macintosh SE](https://zurillion.github.io/RetroAssets/#Macintosh_SE) · [Due lettori da 800 KB o un lettore e disco rigido](https://macdat.net/macintosh/compactmac/se.php). Per SE e SE/30 è stata scelta la tastiera ADB statunitense [Apple M0116](https://commons.wikimedia.org/wiki/File:Apple_(Standard)_Keyboard_M0116.jpg). Tinte, proporzioni, caratteri e percorso del cavo sono stimati dalle foto. |
 | Marzo 1987 | [Apple Macintosh II](https://zurillion.github.io/RetroAssets/#Macintosh_II) · [Presentato il 2 marzo](https://support.apple.com/en-euro/112188). Cabinet largo con due lettori da 800 KB. Per la serie II le viste mostrano scocca e tastiera USA collegate, con il frontale riportato in basso alla stessa scala. Dimensioni del cabinet dalle schede Apple, tinte, scanalature, scritte e percorso del cavo ADB stimati dalle fotografie. Tastiera Apple M0116 fino al IIfx incluso. |
 | Marzo 1987 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000_varianti) · La famiglia comprende [A2500](https://www.esocop.org/model.php?id=156) (1989 secondo ESOCOP, dopo la presentazione del 1988) e [A1500](https://www.esocop.org/model.php?id=305) (1990). Mese incerto per entrambi. Per confrontare i tre frontali si usa la stessa tastiera USA, anche sul modello britannico, come ricostruzione. [Fonte](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-2000/) |
@@ -501,6 +508,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1988 | [Sinclair PC200](https://zurillion.github.io/RetroAssets/#Sinclair_PC200) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1988 | [Sinclair PC500](https://zurillion.github.io/RetroAssets/#Sinclair_PC500) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1988 | [Amstrad PC20](https://zurillion.github.io/RetroAssets/#Amstrad_PC20) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1988 | [Amstrad PPC512S](https://zurillion.github.io/RetroAssets/#Amstrad_PPC512_S) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1988 | [Amstrad PPC512D](https://zurillion.github.io/RetroAssets/#Amstrad_PPC512_D) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1988 | [Amstrad PPC640S](https://zurillion.github.io/RetroAssets/#Amstrad_PPC640_S) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1988 | [Amstrad PPC640D](https://zurillion.github.io/RetroAssets/#Amstrad_PPC640_D) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Giugno 1988 | [Philips NMS 9100 AT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Giugno 1988 | [IBM PS/2 Model 70 · annuncio del 2 giugno](SERIE.md#ibm--personal-system2) |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |

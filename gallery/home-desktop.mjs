@@ -26,6 +26,10 @@ const profiles={
   pc85:['PC85 · BASIC',64,16,phosphor,'#101810','#101810',8,16],
   am20:['PC20 / PC200 · MS-DOS',80,25,'#cccccc',black,black,8,8],
   amVga:['Amstrad · MS-DOS',80,25,'#cccccc',black,black,8,16],
+  ppc:['PPC · MS-DOS',80,25,'#25391e','#86a357','#86a357',8,8],
+  amHD:['Amstrad PC1512 · MS-DOS',80,25,'#cccccc',black,black,8,8],
+  amEga:['Amstrad PC1640 · EGA',80,25,'#cccccc',black,black,8,14],
+  amHD640:['Amstrad PC1640 · EGA',80,25,'#cccccc',black,black,8,14],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -323,6 +327,11 @@ export function raster(id,internal) {
       const floppy=key==='am20', prompt=floppy?'A>':'C:\\>';
       lines(0,0,prompt+'VER','','MS-DOS Version '+(floppy?'3.30':'4.01'),'',prompt);
       rect(8*prompt.length,5*ch-2,8,2,fg); break;
+    }
+    case 'ppc':case 'amHD':case 'amHD640':case 'amEga': {
+      const boot=key.startsWith('amHD')?'C>':'A>';
+      lines(0,0,boot+'VER','','MS-DOS Version '+(key==='ppc'?'3.30':'3.20'),'',boot);
+      rect(16,5*ch-2,8,2,fg); break;
     }
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
@@ -787,7 +796,7 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const lcdPanel=is('om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
+  const lcdPanel=is('ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
   const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdPanel?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
   const pad=key==='om28'?0.846:key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdPanel?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 

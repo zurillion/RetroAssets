@@ -180,7 +180,7 @@ const models = [
   ["Compaq_Portable", "Compaq", "Compaq Portable", "#bcd1d3", "", "", "IBM compatible 8088 Portable I Dual floppy", "USA · 83 tasti"],
   ["Compaq_Deskpro_386", "Compaq", "Compaq Deskpro 386", "#c8ceb6", "", "", "Intel 80386 Compaq 386/16", "USA · 101 tasti"],
   ["Tandy_1000", "Tandy", "Tandy 1000", "#d5c6af", "", "", "Radio Shack PCjr 8088 original", "USA · 90 tasti"],
-  ["Amstrad_PC1512DD", "Amstrad", "Amstrad PC1512 DD", "#c1cfe5", "", "", "PC 1512 PC1512DD doppio floppy GEM", "Regno Unito · 85 tasti"],
+  ["Amstrad_PC1512DD", "Amstrad", "Amstrad PC1512", "#c1cfe5", "", "", "PC 1512 PC1512DD doppio floppy GEM", "Regno Unito · 85 tasti"],
   ["TRS-80_Model_100", "Radio Shack", "TRS-80 Model 100", "#b4d8c6", "", "", "Radio Shack Tandy Kyocera portatile", "Tastiera USA"],
   ["Epson_HX20", "Epson", "Epson HX-20", "#d8c3bc", "", "", "HX20 HC-20 Epson BASIC stampante portatile", "Tastiera USA"],
   ["Toshiba_T1100", "Toshiba", "Toshiba T1100", "#becbd9", "", "", "T-1100 portatile PC XT laptop", "Tastiera USA"],
@@ -193,6 +193,9 @@ const models = [
   ["Sinclair_PC500", "Sinclair", "Sinclair PC500", "#b9d1de", "", "", "PC 500 Amstrad PC1512 SD Professional Series", "Regno Unito · 85 tasti"],
   ["Sinclair_APC386SX", "Sinclair", "Sinclair APC 386SX", "#d3cbbd", "", "", "APC386 SX Amstrad PC3386SX Sinclair by Amstrad", "Regno Unito · 102 tasti"],
   ["Amstrad_PC20", "Amstrad", "Amstrad PC20", "#afcbbf", "", "", "PC 20 PC-20 Sinclair PC200 512K", "Regno Unito · 102 tasti"],
+  ["Amstrad_PC1640", "Amstrad", "Amstrad PC1640", "#c1cfe5", "", "", "PC 1640 PC6400 EGA"],
+  ["Amstrad_PPC512", "Amstrad", "Amstrad PPC512", "#c6d4bb", "", "", "PPC 512 Portable Personal Computer"],
+  ["Amstrad_PPC640", "Amstrad", "Amstrad PPC640", "#bccbe0", "", "", "PPC 640 Portable Personal Computer"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1348,6 +1351,38 @@ const groups = {
       ['Singolo', 'Philips NMS 8280 · Prima serie', '#acbddd', 'Un lettore · Video', 'QWERTY']
     ]
   },
+  Amstrad_PC1512DD: {
+    pageId: 'Amstrad_PC1512', cover: '', comparison: 'frontale',
+    variants: [
+      ["SD", "PC1512 SD", "#c1cfe5", "Singola unità da 5¼″", "Regno Unito · 85 tasti"],
+      ["", "PC1512 DD", "#c1cfe5", "Due unità da 5¼″", "Regno Unito · 85 tasti"],
+      ["HD10", "PC1512 HD10", "#c1cfe5", "Floppy e disco da 10 MB", "Regno Unito · 85 tasti"],
+      ["HD20", "PC1512 HD20", "#c1cfe5", "Floppy e disco da 20 MB", "Regno Unito · 85 tasti"]
+    ]
+  },
+  Amstrad_PC1640: {
+    cover: 'DD', comparison: 'frontale',
+    variants: [
+      ["SD", "PC1640 SD", "#b1cdc4", "Singola unità da 5¼″", "Regno Unito · 85 tasti"],
+      ["DD", "PC1640 DD", "#b1cdc4", "Due unità da 5¼″", "Regno Unito · 85 tasti"],
+      ["HD20", "PC1640 HD20", "#b1cdc4", "Floppy e disco da 20 MB", "Regno Unito · 85 tasti"],
+      ["HD30", "PC1640 HD30", "#b1cdc4", "Floppy e disco da 30 MB", "Regno Unito · 85 tasti"]
+    ]
+  },
+  Amstrad_PPC512: {
+    cover: 'D', comparison: 'fianco',
+    variants: [
+      ["S", "PPC512S", "#c6d4bb", "Un lettore da 3½″", "Regno Unito · 102 tasti"],
+      ["D", "PPC512D", "#c6d4bb", "Due lettori da 3½″", "Regno Unito · 102 tasti"]
+    ]
+  },
+  Amstrad_PPC640: {
+    cover: 'D', comparison: 'fianco',
+    variants: [
+      ["S", "PPC640S", "#bccbe0", "Un lettore da 3½″ e modem", "Regno Unito · 102 tasti"],
+      ["D", "PPC640D", "#bccbe0", "Due lettori da 3½″ e modem", "Regno Unito · 102 tasti"]
+    ]
+  },
   Philips_NMS9100_XT: {
     cover: '9105', comparison: 'frontale',
     variants: [
@@ -1772,6 +1807,17 @@ const releases = {
   'Sinclair_PC500': '1988',
   'Sinclair_APC386SX': '1990',
   'Amstrad_PC20': '1988',
+  'Amstrad_PC1512DD_SD': '1986',
+  'Amstrad_PC1512DD_HD10': '1986',
+  'Amstrad_PC1512DD_HD20': '1986',
+  'Amstrad_PC1640_SD': '1987',
+  'Amstrad_PC1640_DD': '1987',
+  'Amstrad_PC1640_HD20': '1987',
+  'Amstrad_PC1640_HD30': '1987',
+  'Amstrad_PPC512_S': '1988',
+  'Amstrad_PPC512_D': '1988',
+  'Amstrad_PPC640_S': '1988',
+  'Amstrad_PPC640_D': '1988',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',

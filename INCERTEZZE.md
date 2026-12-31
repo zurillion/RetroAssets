@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [PC1512, PC1640 e PPC](AMSTRAD-PC.md) · La pubblicità dei PPC distingue le versioni S e D. La cronologia adotta il 1988 per la disponibilità commerciale, successiva alla presentazione. Su PC1512 e PC1640 sono possibili variazioni di forniture dei drive e delle targhette.
+
 - [Sinclair Professional e PC20](AMSTRAD-PC.md) · Per il PC500 resta da confermare la prima vendita. Per APC 386SX il 1990 si riferisce alla piattaforma. Legende minori, quote e schermi di esempio sono interpretativi.
 
 - [Il resto del mondo](PERCORSI.md) · La posizione delle legende sulla membrana del BK-0010 viene dalla foto del pannello. I pittogrammi più minuti e le scritte sul Gradiente sono approssimati. Per il PC85 prevale la testimonianza del Powerhouse Museum. I monitor illustrano tre abbinamenti possibili, senza attribuzione a un numero di serie.
