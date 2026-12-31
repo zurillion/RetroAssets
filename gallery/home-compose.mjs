@@ -46,6 +46,25 @@ const desks={
   Amstrad_PC1640_HD20:[368],
   Amstrad_PC1640_HD30:[368],
   Amstrad_MegaPC:[332], Amstrad_PC4386SX:[240],
+  Amstrad_PC1000_1286:[337],
+  Amstrad_PC1000_1386:[337],
+  Amstrad_PC2000_2086S:[337],
+  Amstrad_PC2000_2086HD:[337],
+  Amstrad_PC2000_2286:[337],
+  Amstrad_PC2000_2386:[337],
+  Amstrad_PC3000_3086:[337],
+  Amstrad_PC3000_3286:[337],
+  Amstrad_PC3000_3386SX:[337],
+  Amstrad_PC5000_5086:[329],
+  Amstrad_PC5000_5286:[329],
+  Amstrad_PC6486SX:[339],
+  Amstrad_PC7000_7286:[324],
+  Amstrad_PC7000_7386SX:[324],
+  Amstrad_PC7000_7486SLC:[324],
+  Amstrad_PC8486:[329],
+  Amstrad_PC9000_9486:[339],
+  Amstrad_PC9000_9486i:[620],
+  Amstrad_PC9000_9555i:[339],
   Philips_YES:[354],
   Philips_NMS8250:[372], Philips_NMS8250_8255:[372],
   Philips_NMS8280_Philips:[372], Philips_NMS8280_Phonola:[372], Philips_NMS8280_Singolo:[372],
@@ -110,7 +129,8 @@ function desktopStation(id,view) {
     : device('SVG/More/'+id+'_tastiera','kb',null,1);
   const tv=device('gallery/monitors/'+view.display,'crt',width);
   const span=side?width+18+pc.width:Math.max(width,pc.width);
-  const h=side?Math.max(tv.h,pc.h):tv.h+pc.h-3;
+  // Nella vista multimediale la base dei due diffusori coincide con il piano del PC.
+  const h=side?Math.max(tv.h,pc.h):view.display==='Multimedia9'?tv.h:tv.h+pc.h-3;
   const bottom=h+kb.h+20;
   const half=Math.ceil(Math.max(span,kb.width)/2)+6;
   const offset=side?(pc.width+18)/2:0;

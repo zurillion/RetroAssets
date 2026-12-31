@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 253 computer con tastiera separata e 285 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 272 computer con tastiera separata e 285 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -112,6 +112,25 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Amstrad PC4386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC4386SX/tastiera) | 466 | 250 | 186,4% |
 | [Amstrad Integra PC/TV](https://zurillion.github.io/RetroAssets/#Amstrad_Integra/tastiera) | 466 | 388 | 120,1% |
 | [Computer Devices DOT](https://zurillion.github.io/RetroAssets/#Computer_Devices_DOT/tastiera) | 424 | 447 | 94,9% |
+| [Amstrad PC1286](https://zurillion.github.io/RetroAssets/#Amstrad_PC1000_1286/tastiera) | 483 | 365 | 132,3% |
+| [Amstrad PC1386](https://zurillion.github.io/RetroAssets/#Amstrad_PC1000_1386/tastiera) | 483 | 365 | 132,3% |
+| [Amstrad PC2086 S](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2086S/tastiera) | 483 | 365 | 132,3% |
+| [Amstrad PC2086/30](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2086HD/tastiera) | 483 | 365 | 132,3% |
+| [Amstrad PC2286/40](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2286/tastiera) | 483 | 365 | 132,3% |
+| [Amstrad PC2386/65](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2386/tastiera) | 483 | 365 | 132,3% |
+| [Amstrad PC3086](https://zurillion.github.io/RetroAssets/#Amstrad_PC3000_3086/tastiera) | 483 | 425 | 113,6% |
+| [Amstrad PC3286](https://zurillion.github.io/RetroAssets/#Amstrad_PC3000_3286/tastiera) | 483 | 425 | 113,6% |
+| [Amstrad PC3386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC3000_3386SX/tastiera) | 483 | 425 | 113,6% |
+| [Amstrad PC5086](https://zurillion.github.io/RetroAssets/#Amstrad_PC5000_5086/tastiera) | 468 | 300 | 156,0% |
+| [Amstrad PC5286](https://zurillion.github.io/RetroAssets/#Amstrad_PC5000_5286/tastiera) | 468 | 300 | 156,0% |
+| [Amstrad PC6486SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC6486SX/tastiera) | 468 | 405 | 115,6% |
+| [Amstrad PC7286](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7286/tastiera) | 462 | 325 | 142,2% |
+| [Amstrad PC7386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7386SX/tastiera) | 462 | 325 | 142,2% |
+| [Amstrad PC7486SLC](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7486SLC/tastiera) | 462 | 325 | 142,2% |
+| [Amstrad LP 8486 SX-25](https://zurillion.github.io/RetroAssets/#Amstrad_PC8486/tastiera) | 468 | 335 | 139,7% |
+| [Amstrad PC9486](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486/tastiera) | 468 | 435 | 107,6% |
+| [Amstrad PC9486i](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486i/tastiera) | 468 | 435 | 107,6% |
+| [Amstrad PC9555i](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9555i/tastiera) | 468 | 435 | 107,6% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |

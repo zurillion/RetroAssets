@@ -214,6 +214,14 @@ const models = [
   ["Amstrad_ACL386SX", "Amstrad", "Amstrad ACL-386SX", "#bad5d0", "", "", "ACL 386SX ACL386SX Laptop Notebook", "Regno Unito · 85 tasti"],
   ["Amstrad_ANB386SX", "Amstrad", "Amstrad ANB-386SX", "#d8c6b5", "", "", "ANB 386SX ANB386SX Laptop Notebook", "Regno Unito · 84 tasti"],
   ["Amstrad_PDA600", "Amstrad", "Amstrad PenPad PDA600", "#d8cbb9", "", "", "Pen Pad PDA 600 Amstrad agenda elettronica stilo", "Stilo · Regno Unito"],
+  ["Amstrad_PC1000", "Amstrad", "Amstrad PC1000", "#c9d6cb", "", "", "PC1286 PC1386 PC 1286 1386 VGA"],
+  ["Amstrad_PC2000", "Amstrad", "Amstrad PC2000", "#bed0e6", "", "", "PC2086 S PC2086/30 PC2286/40 PC2386/65 VGA PC 2086 2286 2386"],
+  ["Amstrad_PC3000", "Amstrad", "Amstrad PC3000", "#c4d2da", "", "", "PC3086 PC3286 PC3386SX 3386 SX Generation 3"],
+  ["Amstrad_PC5000", "Amstrad", "Amstrad PC5000", "#e1cfc3", "", "", "PC5086 PC5286 Series 5 PC 5086 5286"],
+  ["Amstrad_PC7000", "Amstrad", "Amstrad PC7000", "#bfcfe7", "", "", "PC7286 PC7386SX PC7486SLC Amstrad Desktop PC 7286 7386 SX 7486 SLC"],
+  ["Amstrad_PC9000", "Amstrad", "Amstrad PC9000", "#c8c9dd", "", "", "PC9486 PC9486i PC9555i 9486i 9555i Pentium PCI Multimedia DX2"],
+  ["Amstrad_PC6486SX", "Amstrad", "Amstrad PC6486SX", "#bed6cc", "", "", "Series 6 PC 6486 SX PC6000 PC6486 i486", "Regno Unito · 102 tasti"],
+  ["Amstrad_PC8486", "Amstrad", "Amstrad LP 8486 SX-25", "#cad9c7", "", "", "Amstrad PC8486 PC 8486 LP 8486 SX 25 PC8000 Amstrad by Intel EISA", "Regno Unito · 102 tasti"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1408,6 +1416,53 @@ const groups = {
       ["ES", "CPC 472 con Ñ", "#a8c9cd", "Seconda serie · BASIC 1.0", "Spagna · Ñ"]
     ]
   },
+  Amstrad_PC1000: {
+    cover: '1286', comparison: 'frontale',
+    variants: [
+      ["1286", "PC1286", "#c9d6cb", "80286 · 12 MHz · floppy da 3½″", "Regno Unito · 102 tasti"],
+      ["1386", "PC1386", "#c9d6cb", "80386 · 20 MHz · floppy da 3½″", "Regno Unito · 102 tasti"]
+    ]
+  },
+  Amstrad_PC2000: {
+    cover: '2286', comparison: 'frontale',
+    variants: [
+      ["2086S", "PC2086 S", "#bed0e6", "8086 · un floppy da 3½″", "Regno Unito · 102 tasti"],
+      ["2086HD", "PC2086/30", "#bed0e6", "8086 · disco da 30 MB", "Regno Unito · 102 tasti"],
+      ["2286", "PC2286/40", "#bed0e6", "80286 · disco da 40 MB", "Regno Unito · 102 tasti"],
+      ["2386", "PC2386/65", "#bed0e6", "80386 · disco da 65 MB", "Regno Unito · 102 tasti"]
+    ]
+  },
+  Amstrad_PC3000: {
+    cover: '3386SX', comparison: 'frontale',
+    variants: [
+      ["3086", "PC3086", "#c4d2da", "8086 · lettori da 3½″ e 5¼″", "Regno Unito · 102 tasti"],
+      ["3286", "PC3286", "#c4d2da", "80286 · lettore da 3½″", "Regno Unito · 102 tasti"],
+      ["3386SX", "PC3386SX", "#c4d2da", "80386SX · lettori da 3½″ e 5¼″", "Regno Unito · 102 tasti"]
+    ]
+  },
+  Amstrad_PC5000: {
+    cover: '5286', comparison: 'frontale',
+    variants: [
+      ["5086", "PC5086", "#e1cfc3", "8086 · floppy da 720 KB", "Regno Unito · 102 tasti"],
+      ["5286", "PC5286", "#e1cfc3", "80286 · floppy da 1,44 MB e disco fisso", "Regno Unito · 102 tasti"]
+    ]
+  },
+  Amstrad_PC7000: {
+    cover: '7386SX', comparison: 'frontale',
+    variants: [
+      ["7286", "PC7286", "#bfcfe7", "80286 · 16 MHz", "Regno Unito · 102 tasti"],
+      ["7386SX", "PC7386SX", "#bfcfe7", "80386SX · 25 MHz", "Regno Unito · 102 tasti"],
+      ["7486SLC", "PC7486SLC", "#bfcfe7", "486SLC · 33 MHz", "Regno Unito · 102 tasti"]
+    ]
+  },
+  Amstrad_PC9000: {
+    cover: '9555i', comparison: 'frontale',
+    variants: [
+      ["9486", "PC9486", "#c8c9dd", "486DX2/66 · prima serie", "Regno Unito · 102 tasti"],
+      ["9486i", "PC9486i", "#c8c9dd", "486DX2/66 · PCI e CD-ROM", "Regno Unito · 102 tasti"],
+      ["9555i", "PC9555i", "#c8c9dd", "Pentium 75 · PCI", "Regno Unito · 102 tasti"]
+    ]
+  },
   Philips_NMS9100_XT: {
     cover: '9105', comparison: 'frontale',
     variants: [
@@ -1862,6 +1917,25 @@ const releases = {
   'Amstrad_ACL386SX': '1991',
   'Amstrad_ANB386SX': '1991-03',
   'Amstrad_PDA600': '1993',
+  'Amstrad_PC1000_1286': '1989-09',
+  'Amstrad_PC1000_1386': '1989-09',
+  'Amstrad_PC2000_2086S': '1988-09',
+  'Amstrad_PC2000_2086HD': '1988-09',
+  'Amstrad_PC2000_2286': '1989',
+  'Amstrad_PC2000_2386': '1989',
+  'Amstrad_PC3000_3086': '1990-09',
+  'Amstrad_PC3000_3286': '1990-09',
+  'Amstrad_PC3000_3386SX': '1990-09',
+  'Amstrad_PC5000_5086': '1991-09',
+  'Amstrad_PC5000_5286': '1991-09',
+  'Amstrad_PC6486SX': '1992',
+  'Amstrad_PC7000_7286': '1992-09',
+  'Amstrad_PC7000_7386SX': '1992-09',
+  'Amstrad_PC7000_7486SLC': '1993',
+  'Amstrad_PC8486': '1992-03',
+  'Amstrad_PC9000_9486': '1994-01',
+  'Amstrad_PC9000_9486i': '1995-03',
+  'Amstrad_PC9000_9555i': '1995-03',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',
@@ -2465,7 +2539,6 @@ const partLabels = {
   cartuchos: 'Vani per cartucce',
   megadrive: 'Mega Drive con monitor e gamepad',
   stilo: 'Stilo',
-  guida: 'Guida dei comandi',
   stampante: 'Stampante', scheda: 'Lettore di schede', nastro: 'Unità a nastro',
   puntatore: 'Mouse', accordi: 'Tastierina a cinque tasti',
   dock: 'Nella base TV', satellaview: 'Satellaview', gbplayer: 'Game Boy Player', dd64: 'Lettore 64DD',
@@ -2488,6 +2561,13 @@ const partLabels = {
   pannello: 'Pannello superiore', cartuccia: 'Vano cartucce', cursori: 'Tasti direzionali', spie: 'Spie',
   confronto: 'Confronto con il Plus/4', confronto_800XL: 'Confronto con l’800XL'
 };
+
+function partLabel(id, key) {
+  if (key==='monitor' && /^Olivetti_M1[05]$/.test(id)) return 'Schermo LCD';
+  if (id==='Amstrad_PDA600' && key==='guida') return 'Guida dei comandi';
+  if (id==='Amstrad_PC9000_9486i' && key==='diffusori') return 'Diffusori multimediali';
+  return partLabels[key] || key.replaceAll('_',' ');
+}
 
 function catalogue(paths) {
   const bases = paths.filter(path => /^SVG\/[^/]+\.svg$/i.test(path)).map(path => path.slice(4, -4));
@@ -2519,7 +2599,7 @@ function catalogue(paths) {
         const views = [{label:'Vista completa', path:'SVG/'+key+'.svg', key:''}];
         for (const part of order) {
           const file = [key+'_'+part, prefix+part].find(f=>parts.includes(f));
-          if (file) views.push({label:partLabels[part], path:'SVG/More/'+file+'.svg', key:part});
+          if (file) views.push({label:partLabel(key,part), path:'SVG/More/'+file+'.svg', key:part});
         }
         return {id:key, group:pageId, comparison, brand, name, hue, variation, keyboardLabel, number:j+1,
           description:[description, keyboardLabel].filter(Boolean).join(' · '),
@@ -2543,7 +2623,7 @@ function catalogue(paths) {
         return true;
       })
       .sort((a,b) => order.indexOf(a) - order.indexOf(b))
-      .map(s => ({label:s==='monitor' && /^Olivetti_M1[05]$/.test(id)?'Schermo LCD':partLabels[s] || s.replaceAll('_',' '), path:'SVG/More/' + prefix + s + '.svg', key:s}));
+      .map(s => ({label:partLabel(id,s), path:'SVG/More/' + prefix + s + '.svg', key:s}));
     return {
       id, brand, name, hue, variation, aliases, keyboardLabel,
       release, dateLabel, year:release.slice(0,4),

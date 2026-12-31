@@ -59,6 +59,8 @@ const inventory = [
   "SVG/Amstrad_NC100.svg",
   "SVG/Amstrad_NC150.svg",
   "SVG/Amstrad_NC200.svg",
+  "SVG/Amstrad_PC1000_1286.svg",
+  "SVG/Amstrad_PC1000_1386.svg",
   "SVG/Amstrad_PC1512DD.svg",
   "SVG/Amstrad_PC1512DD_HD10.svg",
   "SVG/Amstrad_PC1512DD_HD20.svg",
@@ -68,7 +70,24 @@ const inventory = [
   "SVG/Amstrad_PC1640_HD30.svg",
   "SVG/Amstrad_PC1640_SD.svg",
   "SVG/Amstrad_PC20.svg",
+  "SVG/Amstrad_PC2000_2086HD.svg",
+  "SVG/Amstrad_PC2000_2086S.svg",
+  "SVG/Amstrad_PC2000_2286.svg",
+  "SVG/Amstrad_PC2000_2386.svg",
+  "SVG/Amstrad_PC3000_3086.svg",
+  "SVG/Amstrad_PC3000_3286.svg",
+  "SVG/Amstrad_PC3000_3386SX.svg",
   "SVG/Amstrad_PC4386SX.svg",
+  "SVG/Amstrad_PC5000_5086.svg",
+  "SVG/Amstrad_PC5000_5286.svg",
+  "SVG/Amstrad_PC6486SX.svg",
+  "SVG/Amstrad_PC7000_7286.svg",
+  "SVG/Amstrad_PC7000_7386SX.svg",
+  "SVG/Amstrad_PC7000_7486SLC.svg",
+  "SVG/Amstrad_PC8486.svg",
+  "SVG/Amstrad_PC9000_9486.svg",
+  "SVG/Amstrad_PC9000_9486i.svg",
+  "SVG/Amstrad_PC9000_9555i.svg",
   "SVG/Amstrad_PCW_10.svg",
   "SVG/Amstrad_PCW_16.svg",
   "SVG/Amstrad_PCW_8256.svg",
@@ -1130,6 +1149,16 @@ const inventory = [
   "SVG/More/Amstrad_NC150_tastiera.svg",
   "SVG/More/Amstrad_NC200_schermo.svg",
   "SVG/More/Amstrad_NC200_tastiera.svg",
+  "SVG/More/Amstrad_PC1000_1286_frontale.svg",
+  "SVG/More/Amstrad_PC1000_1286_lettore.svg",
+  "SVG/More/Amstrad_PC1000_1286_targhetta.svg",
+  "SVG/More/Amstrad_PC1000_1286_tastiera.svg",
+  "SVG/More/Amstrad_PC1000_1286_unita.svg",
+  "SVG/More/Amstrad_PC1000_1386_frontale.svg",
+  "SVG/More/Amstrad_PC1000_1386_lettore.svg",
+  "SVG/More/Amstrad_PC1000_1386_targhetta.svg",
+  "SVG/More/Amstrad_PC1000_1386_tastiera.svg",
+  "SVG/More/Amstrad_PC1000_1386_unita.svg",
   "SVG/More/Amstrad_PC1512DD_HD10_frontale.svg",
   "SVG/More/Amstrad_PC1512DD_HD10_lettore.svg",
   "SVG/More/Amstrad_PC1512DD_HD10_targhetta.svg",
@@ -1170,13 +1199,100 @@ const inventory = [
   "SVG/More/Amstrad_PC1640_SD_targhetta.svg",
   "SVG/More/Amstrad_PC1640_SD_tastiera.svg",
   "SVG/More/Amstrad_PC1640_SD_unita.svg",
+  "SVG/More/Amstrad_PC2000_2086HD_frontale.svg",
+  "SVG/More/Amstrad_PC2000_2086HD_lettore.svg",
+  "SVG/More/Amstrad_PC2000_2086HD_targhetta.svg",
+  "SVG/More/Amstrad_PC2000_2086HD_tastiera.svg",
+  "SVG/More/Amstrad_PC2000_2086HD_unita.svg",
+  "SVG/More/Amstrad_PC2000_2086S_frontale.svg",
+  "SVG/More/Amstrad_PC2000_2086S_lettore.svg",
+  "SVG/More/Amstrad_PC2000_2086S_targhetta.svg",
+  "SVG/More/Amstrad_PC2000_2086S_tastiera.svg",
+  "SVG/More/Amstrad_PC2000_2086S_unita.svg",
+  "SVG/More/Amstrad_PC2000_2286_frontale.svg",
+  "SVG/More/Amstrad_PC2000_2286_lettore.svg",
+  "SVG/More/Amstrad_PC2000_2286_targhetta.svg",
+  "SVG/More/Amstrad_PC2000_2286_tastiera.svg",
+  "SVG/More/Amstrad_PC2000_2286_unita.svg",
+  "SVG/More/Amstrad_PC2000_2386_frontale.svg",
+  "SVG/More/Amstrad_PC2000_2386_lettore.svg",
+  "SVG/More/Amstrad_PC2000_2386_targhetta.svg",
+  "SVG/More/Amstrad_PC2000_2386_tastiera.svg",
+  "SVG/More/Amstrad_PC2000_2386_unita.svg",
   "SVG/More/Amstrad_PC20_fianco.svg",
   "SVG/More/Amstrad_PC20_targhetta.svg",
   "SVG/More/Amstrad_PC20_tastiera.svg",
+  "SVG/More/Amstrad_PC3000_3086_frontale.svg",
+  "SVG/More/Amstrad_PC3000_3086_lettore.svg",
+  "SVG/More/Amstrad_PC3000_3086_targhetta.svg",
+  "SVG/More/Amstrad_PC3000_3086_tastiera.svg",
+  "SVG/More/Amstrad_PC3000_3086_unita.svg",
+  "SVG/More/Amstrad_PC3000_3286_frontale.svg",
+  "SVG/More/Amstrad_PC3000_3286_lettore.svg",
+  "SVG/More/Amstrad_PC3000_3286_targhetta.svg",
+  "SVG/More/Amstrad_PC3000_3286_tastiera.svg",
+  "SVG/More/Amstrad_PC3000_3286_unita.svg",
+  "SVG/More/Amstrad_PC3000_3386SX_frontale.svg",
+  "SVG/More/Amstrad_PC3000_3386SX_lettore.svg",
+  "SVG/More/Amstrad_PC3000_3386SX_targhetta.svg",
+  "SVG/More/Amstrad_PC3000_3386SX_tastiera.svg",
+  "SVG/More/Amstrad_PC3000_3386SX_unita.svg",
   "SVG/More/Amstrad_PC4386SX_frontale.svg",
   "SVG/More/Amstrad_PC4386SX_targhetta.svg",
   "SVG/More/Amstrad_PC4386SX_tastiera.svg",
   "SVG/More/Amstrad_PC4386SX_unita.svg",
+  "SVG/More/Amstrad_PC5000_5086_frontale.svg",
+  "SVG/More/Amstrad_PC5000_5086_lettore.svg",
+  "SVG/More/Amstrad_PC5000_5086_targhetta.svg",
+  "SVG/More/Amstrad_PC5000_5086_tastiera.svg",
+  "SVG/More/Amstrad_PC5000_5086_unita.svg",
+  "SVG/More/Amstrad_PC5000_5286_frontale.svg",
+  "SVG/More/Amstrad_PC5000_5286_lettore.svg",
+  "SVG/More/Amstrad_PC5000_5286_targhetta.svg",
+  "SVG/More/Amstrad_PC5000_5286_tastiera.svg",
+  "SVG/More/Amstrad_PC5000_5286_unita.svg",
+  "SVG/More/Amstrad_PC6486SX_frontale.svg",
+  "SVG/More/Amstrad_PC6486SX_lettore.svg",
+  "SVG/More/Amstrad_PC6486SX_targhetta.svg",
+  "SVG/More/Amstrad_PC6486SX_tastiera.svg",
+  "SVG/More/Amstrad_PC6486SX_unita.svg",
+  "SVG/More/Amstrad_PC7000_7286_frontale.svg",
+  "SVG/More/Amstrad_PC7000_7286_lettore.svg",
+  "SVG/More/Amstrad_PC7000_7286_targhetta.svg",
+  "SVG/More/Amstrad_PC7000_7286_tastiera.svg",
+  "SVG/More/Amstrad_PC7000_7286_unita.svg",
+  "SVG/More/Amstrad_PC7000_7386SX_frontale.svg",
+  "SVG/More/Amstrad_PC7000_7386SX_lettore.svg",
+  "SVG/More/Amstrad_PC7000_7386SX_targhetta.svg",
+  "SVG/More/Amstrad_PC7000_7386SX_tastiera.svg",
+  "SVG/More/Amstrad_PC7000_7386SX_unita.svg",
+  "SVG/More/Amstrad_PC7000_7486SLC_frontale.svg",
+  "SVG/More/Amstrad_PC7000_7486SLC_lettore.svg",
+  "SVG/More/Amstrad_PC7000_7486SLC_targhetta.svg",
+  "SVG/More/Amstrad_PC7000_7486SLC_tastiera.svg",
+  "SVG/More/Amstrad_PC7000_7486SLC_unita.svg",
+  "SVG/More/Amstrad_PC8486_frontale.svg",
+  "SVG/More/Amstrad_PC8486_lettore.svg",
+  "SVG/More/Amstrad_PC8486_targhetta.svg",
+  "SVG/More/Amstrad_PC8486_tastiera.svg",
+  "SVG/More/Amstrad_PC8486_unita.svg",
+  "SVG/More/Amstrad_PC9000_9486_frontale.svg",
+  "SVG/More/Amstrad_PC9000_9486_lettore.svg",
+  "SVG/More/Amstrad_PC9000_9486_targhetta.svg",
+  "SVG/More/Amstrad_PC9000_9486_tastiera.svg",
+  "SVG/More/Amstrad_PC9000_9486_unita.svg",
+  "SVG/More/Amstrad_PC9000_9486i_cdrom.svg",
+  "SVG/More/Amstrad_PC9000_9486i_diffusori.svg",
+  "SVG/More/Amstrad_PC9000_9486i_frontale.svg",
+  "SVG/More/Amstrad_PC9000_9486i_lettore.svg",
+  "SVG/More/Amstrad_PC9000_9486i_targhetta.svg",
+  "SVG/More/Amstrad_PC9000_9486i_tastiera.svg",
+  "SVG/More/Amstrad_PC9000_9486i_unita.svg",
+  "SVG/More/Amstrad_PC9000_9555i_frontale.svg",
+  "SVG/More/Amstrad_PC9000_9555i_lettore.svg",
+  "SVG/More/Amstrad_PC9000_9555i_targhetta.svg",
+  "SVG/More/Amstrad_PC9000_9555i_tastiera.svg",
+  "SVG/More/Amstrad_PC9000_9555i_unita.svg",
   "SVG/More/Amstrad_PCW_10_lettore.svg",
   "SVG/More/Amstrad_PCW_10_monitor.svg",
   "SVG/More/Amstrad_PCW_10_targhetta.svg",
@@ -4906,7 +5022,7 @@ const inventory = [
   "SVG/More/iMac_G5_iSight_20_tastierino.svg",
   "SVG/More/iMac_G5_iSight_20_unita.svg"
 ];
-const additionOrder = ["Amstrad_ACL386SX","Amstrad_ALT286","Amstrad_ALT386SX","Amstrad_ANB386SX","Amstrad_NC100","Amstrad_NC150","Amstrad_NC200","Amstrad_PDA600","Amstrad_Integra","Amstrad_MegaPC","Amstrad_PC4386SX","Computer_Devices_DOT","Amstrad_CPC_472_ES","Amstrad_CPC_472_UK","Amstrad_PCW_10","Amstrad_PCW_16","Amstrad_PCW_8512","Amstrad_PCW_9256","Amstrad_PCW_9512Plus","Amstrad_PC1512DD_HD10","Amstrad_PC1512DD_HD20","Amstrad_PC1512DD_SD","Amstrad_PC1640_DD","Amstrad_PC1640_HD20","Amstrad_PC1640_HD30","Amstrad_PC1640_SD","Amstrad_PPC512_D","Amstrad_PPC512_S","Amstrad_PPC640_D","Amstrad_PPC640_S","Amstrad_PC20","Sinclair_APC386SX","Sinclair_PC200","Sinclair_PC500","Elektronika_BK0010","Gradiente_Expert_XP800","Microbee_PC85","TRS-80_Model_100","Epson_HX20","Toshiba_T1100","IBM_ThinkPad_700C","Kaypro_II","Compaq_Portable","Compaq_Deskpro_386","Tandy_1000","Amstrad_PC1512DD","NEC_PC8801mkIISR","NEC_PC9801","Fujitsu_FMTowns_1989","Olivetti_P101","Xerox_Alto","R2E_Micral_N","IBM_5100","HP_85","Philips_VG-8000_Philips","Philips_VG-8000_Phonola","Philips_VG-8010_Philips","Philips_VG-8010_Phonola","Philips_VG-8010_FR","Philips_NMS8220","Philips_VG-8235_Philips","Philips_VG-8235_Phonola","Philips_NMS8245_Philips","Philips_NMS8245_Phonola","Philips_NMS8280_Philips","Philips_NMS8280_Phonola","Philips_NMS8280_Singolo","Philips_NMS8250_8255","Philips_VG-8020_Phonola","Philips_VG5000_Philips","Philips_VG5000_Radiola","Philips_VG5000_Schneider","Philips_P2000T","Philips_P2000M","Philips_P2000C","Philips_YES","Philips_NMS9100_XT_9105","Philips_NMS9100_XT_9110","Philips_NMS9100_XT_9111","Philips_NMS9100_AT_9120","Philips_NMS9100_AT_9126","Nintendo_Satellaview","Nintendo_PokemonMini_Blue","Nintendo_PokemonMini_Purple","Nintendo_PokemonMini_Green","Nintendo_GWBoxing","Nintendo_GWBros","Nintendo_GWZelda","Nintendo_GWMario","Nintendo_GWOctopus","Nintendo_GWBall","Nintendo_ComputerTV","Nintendo_Block","Nintendo_CTG15","Nintendo_CTG6_S","Nintendo_CTG6_V","Nintendo_iQue","Nintendo_SFCMini","Nintendo_SNESMiniUS","Nintendo_SNESMini","Nintendo_SNES101","Nintendo_SFCJr","Nintendo_SNESUS","Nintendo_SFC","Nintendo_NES101","Nintendo_AVFamicom","Nintendo_NESMini","Nintendo_FamicomMini","Nintendo_DiskSystem","Nintendo_WiiU_Basic","Nintendo_WiiU_Premium","Nintendo_Wii_White","Nintendo_Wii_Black","Nintendo_Wii_Red","Nintendo_Wii_Family","Nintendo_Wii_Blue","Nintendo_Wii_Mini","Nintendo_Micro_Silver","Nintendo_Micro_Black","Nintendo_Micro_Pink","Nintendo_Micro_FC","Nintendo_GBASP_Cobalt","Nintendo_GBASP_Silver","Nintendo_GBASP_Classic","Nintendo_GBASP_Pearl","Nintendo_GBASP_Graphite","Nintendo_GameBoyLight_Gold","Nintendo_GameBoyLight_SilverLight","Nintendo_GameBoyPocket_Silver","Nintendo_GameBoyPocket_Red","Nintendo_GameBoyPocket_Black","Nintendo_New2DSXL_Black","Nintendo_New2DSXL_White","Nintendo_New3DSXL_Blue","Nintendo_New3DSXL_Black","Nintendo_New3DS_White","Nintendo_New3DS_Black","Nintendo_2DS_Blue","Nintendo_2DS_Red","Nintendo_3DSXL_Red","Nintendo_3DSXL_Blue","Nintendo_3DS_Aqua","Nintendo_3DS_Black","Nintendo_DSiXL_Wine","Nintendo_DSiXL_Brown","Nintendo_DSi_Black","Nintendo_DSi_White","Nintendo_DSi_Blue","Nintendo_DSLite_White","Nintendo_DSLite_Black","Nintendo_DSLite_Pink","Nintendo_DS_Silver","Nintendo_DS_Blue","Nintendo_Switch2_Launch","Nintendo_Switch2_Pastel","Nintendo_Switch2_Deep","Nintendo_Switch2_Zelda","Nintendo_SwitchOLED_White","Nintendo_SwitchOLED_Neon","Nintendo_SwitchOLED_Kingdom","Nintendo_SwitchOLED_Mario","Nintendo_SwitchLite_Turquoise","Nintendo_SwitchLite_Grey","Nintendo_SwitchLite_Yellow","Nintendo_SwitchLite_Coral","Nintendo_SwitchLite_Blue","Nintendo_SwitchLite_Hyrule","Nintendo_Switch_Neon","Nintendo_Switch_Grey","Nintendo_Switch_Island","Nintendo_GBA_Glacier","Nintendo_GBA_White","Nintendo_GBA_Black","Nintendo_GameCube_Jet","Nintendo_GameCube_Spice","Nintendo_GameCube_Platinum","Nintendo_GameCube_Pearl","Nintendo_GameCube_Player","Nintendo_GameCube_Q","Nintendo_64_Ice","Nintendo_64_Grape","Nintendo_64_Jungle","Nintendo_64_Smoke","Nintendo_64_Fire","Nintendo_64_Watermelon","Nintendo_64_DD","Nintendo_64_PikaBlue","Nintendo_64_PikaOrange","Nintendo_Game_Boy_Red","Nintendo_Game_Boy_Yellow","Nintendo_Game_Boy_Black","Nintendo_Game_Boy_Green","Nintendo_Game_Boy_Blue","Nintendo_Game_Boy_Clear","Microsoft_XboxAlly_White","Microsoft_XboxAlly_X","Microsoft_XboxAlly_X20","Microsoft_XboxSeriesX_Black","Microsoft_XboxSeriesX_Digital","Microsoft_XboxSeriesX_Galaxy","Microsoft_XboxSeriesX_Halo","Microsoft_XboxSeriesX_X25","Microsoft_XboxSeriesS_White","Microsoft_XboxSeriesS_Carbon","Microsoft_XboxOneX_Black","Microsoft_XboxOneX_Scorpio","Microsoft_XboxOneX_White","Microsoft_XboxOneX_Gold","Microsoft_XboxOneS_White","Microsoft_XboxOneS_Blue","Microsoft_XboxOneS_Grey","Microsoft_XboxOneS_Military","Microsoft_XboxOneS_Digital","Microsoft_XboxOne_DayOne","Microsoft_XboxOne_White","Microsoft_XboxOne_AW","Microsoft_XboxOne_Elite","Microsoft_XboxOne_Forza","Microsoft_Xbox360E_Black","Microsoft_Xbox360E_Blue","Microsoft_Xbox360S_Gloss","Microsoft_Xbox360S_Matte","Microsoft_Xbox360S_White","Microsoft_Xbox360S_StarWars","Microsoft_Xbox360_Core","Microsoft_Xbox360_Pro","Microsoft_Xbox360_Arcade","Microsoft_Xbox360_Elite","Microsoft_Xbox360_Halo","Microsoft_Xbox360_Red","Microsoft_Xbox_Skeleton","Microsoft_Xbox_Crystal","Microsoft_Xbox_Halo","Microsoft_Xbox_Kasumi","Sony_XperiaPlay_Black","Sony_XperiaPlay_White","Sony_PocketStation_White","Sony_PocketStation_Crystal","Sony_Portal_White","Sony_Portal_Anniversary","Sony_Portal_Black","Sony_VitaTV_JP","Sony_VitaTV_TV","Sony_Vita_OLED","Sony_Vita_3G","Sony_Vita_Slim","Sony_Vita_Aqua","Sony_PSPgo_Black","Sony_PSPgo_White","Sony_PSP_1000","Sony_PSP_2000","Sony_PSP_3000","Sony_PSP_Red","Sony_PSP_Blue","Sony_PSP_Street","Sony_PSP_Ice","Sony_PlayStation5_Disc","Sony_PlayStation5_Digital","Sony_PlayStation5_Slim","Sony_PlayStation5_SlimDigital","Sony_PlayStation5_Matte","Sony_PlayStation5_Slim30","Sony_PlayStation5_Pro","Sony_PlayStation5_ProDrive","Sony_PlayStation5_Pro30","Sony_PlayStation4_Original","Sony_PlayStation4_Matte","Sony_PlayStation4_Anniversary","Sony_PlayStation4_Slim","Sony_PlayStation4_Glacier","Sony_PlayStation4_Pro","Sony_PlayStation4_Million","Sony_PlayStation3_60GB","Sony_PlayStation3_20GB","Sony_PlayStation3_White","Sony_PlayStation3_Slim","Sony_PlayStation3_SuperSlim","Sony_PlayStation3_Garnet","Sony_Bravia","Sony_PSX","Sony_Classic","Sony_OneLCD","Sony_One","Sony_PlayStation2_JP","Sony_PlayStation2_Silver","Sony_PlayStation2_Slim","Sony_PlayStation2_Slim90000","Sony_PlayStation_Yaroze","Sony_PlayStation_DualShock","Tiger_GameCom_Original","Tiger_GameCom_PocketPro","Casio_Loopy","Sega_MultiMega_PAL","Sega_MultiMega_CDX","Bandai_Playdia","Pioneer_LaserActive_Sega","Pioneer_LaserActive_NEC","Sega_Pico","Fujitsu_FM_Towns_Marty","Watara_Supervision_Original","Watara_Supervision_QuickShot","NEC_Handheld_GT","NEC_Handheld_Express","NEC_SuperGrafx","Sharp_Twin_Famicom_Red","Sharp_Twin_Famicom_Black","Casio_PV1000","Entex_Adventure_Vision","Arcadia_Leonardo","Arcadia_Emerson","Epoch_Cassette_Vision","MB_Microvision","Nintendo_Racing_112","Interton_VC4000","Bally_Arcade_Professional","Bally_Arcade_Astrocade","RCA_Studio_II","Nintendo_GBA","Microsoft_Xbox","Nintendo_GameCube","SNK_Neo_Geo_Pocket_Color","Bandai_WonderSwan","Nintendo_GBC_Atomic","Nintendo_GBC_Berry","Nintendo_GBC_Grape","Nintendo_GBC_Kiwi","Nintendo_GBC_Dandelion","Nintendo_GBC_Teal","Sega_Nomad","Atari_Lynx_I","Atari_Lynx_II","Nintendo_GW_DK52","Nintendo_Virtual_Boy","Bandai_Pippin_Atmark","Bandai_Pippin_World","SNK_Neo_Geo_CD_Front","SNK_Neo_Geo_CD_Top","SNK_Neo_Geo_CD_CDZ","Philips_CDi_450","Panasonic_3DO_FZ1","Panasonic_3DO_FZ10","Atari_Jaguar_Base","Atari_Jaguar_CD","Amstrad_GX4000","Atari_7800","Sega_SG1000","Atari_5200","Coleco_Telstar_Arcade","Fairchild_Channel_F","Atari_Home_Pong","Zanussi_Ping_O_Tronic","Sega_Dreamcast","Sega_Saturn","Nintendo_64","Sony_PlayStation2","Sony_PlayStation","GCE_Vectrex","Sega_Game_Gear","Nintendo_Game_Boy","SNK_Neo_Geo_AES","Nintendo_SNES","Sega_Mega_Drive","NEC_PC_Engine","Sega_Master_System","Nintendo_NES","Nintendo_Famicom","Mattel_Aquarius","ColecoVision","Mattel_Intellivision","Philips_G7000","Magnavox_Odyssey","Atari_2600_Heavy","Atari_2600_Woody","Atari_2600_Vader","Atari_2600_Jr","Cambridge_Z88","Sharp_MZ2500","Sharp_MZ80B","IBM_PS2_70","IBM_PS2_60","Olivetti_Quaderno","Olivetti_M240","Olivetti_M28","Olivetti_M15Plus","Sun_Ultra_1","Sun_SPARCstation_20","Sun_SPARCstation_10","Sun_SPARCstation_IPC","Sun_SPARCstation_1","Sun_3_60","SGI_Indigo2Impact","SGI_Indy","SGI_Indigo2","SGI_Indigo","SGI_Personal_IRIS_4D35","Sharp_CompactXVI","Sharp_X68000","Sharp_X1","Sharp_MZ821","Sharp_MZ721","Sharp_MZ80K","IBM_PS2_80","IBM_PS2_50","IBM_PS2_30","IBM_5170","IBM_5155","IBM_PCjr_4860","IBM_5160","IBM_5150","Panasonic_FSA1GT","Panasonic_FSA1WX","Sony_HBF1XD","Philips_NMS8250","Yamaha_CX5M","Sony_HB75P","Olivetti_Prodest_PC1","Olivetti_M15","Olivetti_M21","Olivetti_M24","Olivetti_M10","Olivetti_M20","Enterprise_128","Enterprise_64","IMSAI_8080","MITS_Altair_8800","Apple_IIGS","Apple_IIIPlus","Apple_III","Apple_IIPlus","Apple_II","Apple_1","Osborne_Vixen","Osborne_Executive","Osborne_1_Beige","Osborne_1_A","Oric_Telestrat","Dragon_64","Jupiter_Ace","Commodore_CBM_256_80","Commodore_CBM_128_80","Commodore_MMF_9000","Commodore_SuperPET","Commodore_CBM_8096SK_Filetti","Commodore_CBM_8096SK_CBM","Commodore_PET_4016","Commodore_CBM_4032B","Commodore_CBM_4032","Commodore_CBM_4016","Commodore_CBM_4008","Commodore_CBM_3032","Commodore_CBM_3016","Commodore_CBM_3008","Commodore_PET_2001B","Commodore_PET_2001N_8N","Commodore_PET_2001N_16N","Commodore_PET_2001N_32N","Commodore_PET_2001_Sanyo","Commodore_PET_2001_Blue","Commodore_PET_2001_Black","Commodore_PET_2001_JP","Commodore_B128","Commodore_CBM_720","Commodore_CBM_710","Commodore_CBM_610","Commodore_CBM_8296D","Commodore_CBM_8296","Commodore_CBM_8032SK","Commodore_CBM_8096","Commodore_CBM_8032","Commodore_PET_4032","Amstrad_PCW_9512","Amstrad_PCW_8256","Amstrad_CPC_6128Plus","Amstrad_CPC_464Plus","Amstrad_CPC_6128","Amstrad_CPC_664","TRS-80_CoCo3","TRS-80_CoCo2_US_Melted","TRS-80_CoCo2_US_Full","TRS-80_CoCo2_US_Tandy","TRS-80_MC10","TRS-80_White","TRS-80_TDP100","TRS-80_4D","TRS-80_4P","TRS-80_M4_Cassette","TRS-80_M4_Disk","TRS-80_M4_Dual","TRS-80_M3_Cassette","TRS-80_M3_Disk","TRS-80_M3_Dual","TRS-80_Expanded","NeXTstationTurboColor","NeXTstationTurbo","NeXTstationColor","NeXTstation","NeXTcubeTurbo","NeXTcube","NeXT_Computer","Thomson_TO9plus","Thomson_TO9","Thomson_TO8D","Thomson_TO8","Thomson_MO6","Thomson_MO5NR","Thomson_MO5E_Export","Thomson_MO5E_Etendu","Thomson_MO5_Gomma","Thomson_MO5_Meccanico","Thomson_MO5_Platini","Thomson_TO770_Gomma","Thomson_TO770_Meccanico","Thomson_TO7","Olivetti_Prodest_PC_128","Acorn_A7000plus","Acorn_RiscPC_StrongARM","Acorn_A7000","Acorn_RiscPC_700","Acorn_RiscPC_Duo600","Acorn_RiscPC_600","Acorn_A4000","Acorn_A3020","Acorn_A3010","Acorn_A4","Acorn_A5000","Acorn_Archimedes_A540","Acorn_A3000","Acorn_Archimedes_A440rev1","Acorn_Archimedes_A420rev1","Acorn_Archimedes_A410rev1","Acorn_Archimedes_A440","Acorn_Archimedes_A310","Acorn_Archimedes_A305","BBC_Export_US","BBC_Export_DE","Acorn_Elk_Plus3","Acorn_Elk_Plus1","BBC_Master_AIV","Olivetti_Prodest_PC_128S","BBC_Master_Compact","BBC_Master_512","BBC_Master_ET","BBC_Master_Turbo","BBC_Master_128","BBC_Bplus_128","BBC_Bplus_64","BBC_Model_A","Acorn_Atom","PowerBook_DuoDockII_280c","PowerBook_DuoDock_230","PowerBook_JLPGA_170","Macintosh_XL","Lisa_1","Lisa_2","Lisa_2_5","Lisa_2_10","Mac_mini_G4","iMac_G5_17","iMac_G5_20","iMac_G5_iSight_17","iMac_G5_iSight_20","eMac_700","eMac_1420","iMac_G4_15","iMac_G4_17","iMac_G4_20","iBook_G4_12","iBook_G4_14","iBook_G3_12","iBook_G3_14","iBook_Clamshell_Blueberry","iBook_Clamshell_Tangerine","iBook_Clamshell_SE_Graphite","iBook_Clamshell_FW_Indigo","iBook_Clamshell_FW_Key_Lime","iBook_Clamshell_FW_SE_Graphite","iBook_Clamshell_FW_SE_Key_Lime","iMac_G3_Bondi_Blue","iMac_G3_Tray_Blueberry","iMac_G3_Tray_Lime","iMac_G3_Tray_Tangerine","iMac_G3_Tray_Strawberry","iMac_G3_Tray_Grape","iMac_G3_Slot_Blueberry","iMac_G3_Slot_Lime","iMac_G3_Slot_Tangerine","iMac_G3_Slot_Strawberry","iMac_G3_Slot_Grape","iMac_G3_Graphite","iMac_G3_Indigo","iMac_G3_Ruby","iMac_G3_Sage","iMac_G3_Snow","iMac_G3_Flower_Power","iMac_G3_Blue_Dalmatian","PowerBook_G4_Aluminium_17","PowerBook_G4_Aluminium_15","PowerBook_G4_Aluminium_12","PowerBook_G4_Titanium","PowerBook_G3_Pismo","PowerBook_G3_Lombard","PowerBook_G3_Wallstreet","PowerBook_G3_Kanga","PowerBook_3400c","PowerBook_2400c","PowerBook_1400c","PowerBook_1400cs","PowerBook_5300ce","PowerBook_5300c","PowerBook_5300cs","PowerBook_5300","PowerBook_190cs","PowerBook_190","PowerBook_Duo_2300c","PowerBook_550c","PowerBook_540c","PowerBook_540","PowerBook_520c","PowerBook_520","PowerBook_Duo_280c","PowerBook_Duo_280","PowerBook_Duo_270c","PowerBook_Duo_250","PowerBook_Duo_230","PowerBook_Duo_210","PowerBook_180c","PowerBook_180","PowerBook_165c","PowerBook_165","PowerBook_160","PowerBook_150","PowerBook_145B","PowerBook_145","PowerBook_170","PowerBook_140","PowerBook_100","Macintosh_Portable_M5126","Macintosh_Portable_M5120","Power_Macintosh_G5","Power_Macintosh_G4_Mirrored_Drive_Doors","Power_Macintosh_G4_Quicksilver","Power_Macintosh_G4_Cube","Power_Macintosh_G4_Graphite","Power_Macintosh_G3_Blue_and_White","Power_Macintosh_G3_Minitower","Power_Macintosh_G3_Desktop","Power_Macintosh_6500","Power_Macintosh_4400","Power_Macintosh_9600","Power_Macintosh_8600","Power_Macintosh_9500","Power_Macintosh_8500","Power_Macintosh_7300","Power_Macintosh_7600","Power_Macintosh_7500","Power_Macintosh_7200","Power_Macintosh_8100","Power_Macintosh_7100","Power_Macintosh_6100","Macintosh_Performa_6400","Macintosh_Performa_6360","Macintosh_Performa_6300","Macintosh_Performa_6200","Macintosh_Performa_630","Macintosh_Performa_600","Macintosh_Performa_475","Macintosh_Performa_460","Macintosh_Performa_450","Macintosh_Performa_400","Macintosh_Quadra_630","Macintosh_Centris_660AV","Macintosh_Centris_650","Macintosh_Centris_610","Macintosh_Quadra_650","Macintosh_Quadra_610","Macintosh_Quadra_605","Macintosh_Quadra_660AV","Macintosh_Quadra_840AV","Macintosh_Quadra_800","Macintosh_Quadra_950","Macintosh_Quadra_900","Macintosh_Quadra_700","Macintosh_LC_475","Macintosh_LC_IIIPlus","Macintosh_LC_III","Macintosh_LC_II","Macintosh_LC_originale","Macintosh_IIvx","Macintosh_IIvi","Macintosh_IIsi","Macintosh_IIfx","Macintosh_IIci","Macintosh_IIcx","Macintosh_IIx","Macintosh_II","Power_Macintosh_G3_AIO","Twentieth_Anniversary_Macintosh","Power_Macintosh_5500_225","Power_Macintosh_5500_275","Macintosh_Performa_5400_180","Power_Macintosh_5400_120","Power_Macintosh_5400_180","Power_Macintosh_5300","Power_Macintosh_5200","Macintosh_LC_580","Macintosh_TV","Macintosh_LC_575","Macintosh_LC_550","Macintosh_LC_520","Macintosh_Color_ClassicII","Macintosh_Color_Classic","Macintosh_ClassicII","Macintosh_Classic","Macintosh_SE30","Macintosh_SE_Dual","Macintosh_SE_HD","Macintosh_SE_FDHD","Macintosh_Plus_Beige","Macintosh_Plus_Platino","Macintosh_128K","Macintosh_512Ke","ZX_Spectrum_Portogallo","Timex_Sinclair_1000","Timex_Sinclair_1500","Timex_Sinclair_2068","Timex_Computer_2048","Timex_Computer_2068_Silver","Timex_Computer_2068_Black","ZX_Spectrum_Plus2","ZX_Spectrum_Plus2_AB","ZX_Spectrum_Plus3","ZX_Spectrum_Issue_1","ZX_Spectrum_Plus","Commodore_Educator_64","Commodore_Educator_64_PET","Commodore_Educator_64_4064","Commodore_SX-64","Commodore_VIC-20_1001","Commodore_VIC-20_PET","Commodore_VIC-20_Eurostile","Commodore_128_D","Commodore_128_DCR","Commodore_CDTV","Amiga_CD32","Amiga_4000","Amiga_4000_030","Amiga_4000_T","Amiga_3000","Amiga_3000_UX","Amiga_3000_T","Amiga_2000","Amiga_2000_2500","Amiga_2000_1500","Amiga_1000","Amiga_1200","Amiga_1200_HD","Amiga_600","Amiga_600_HD","Commodore_64_Silver_Label","Commodore_64_C","Commodore_64_C_seconda_serie","Commodore_64_Aldi","Commodore_64_G","Atari_Portfolio","Atari_ATW800","Atari_STacy_1","Atari_STacy_2","Atari_STacy_4","Atari_ST_Book","Atari_Mega_STE","Atari_TT030","Atari_Mega_ST_ST2","Atari_Mega_ST_ST4","Atari_Mega_ST_1","Atari_Mega_ST_2","Atari_Mega_ST_4","Atari_XEGS","Atari_Falcon030","Atari_ST_260ST","Atari_65XE","Atari_130XE","Atari_1200XL","Atari_800XE","Atari_600XL","Atari_800XL","Atari_400","Amiga_500_Prima_serie","Amiga_500","Amiga_500_A500","Amiga_500_Plus","Apple_IIc","Apple_IIc_Plus","Commodore_116","Commodore_16","Oric_Atmos","BBC_Micro","Atari_ST_520ST","Atari_ST_520STplus","Atari_ST_520STM","Atari_ST_520STF","Atari_ST_1040STF","Atari_ST_520STFM","Atari_ST_1040STFM","Atari_ST_1040STE","Atari_ST_520STE","Commodore_128","ZX_Spectrum_128K_Colori_48K","ZX_Spectrum_128K","Commodore_Plus_4","Commodore_VIC-20_VC_Strisce","Commodore_VIC-20_Strisce","Commodore_VIC-20_VC_Color","Commodore_VIC-20_VIC_Color","Commodore_VIC-20_Computer","Commodore_MAX_Machine","ZX81","Acorn_Electron","Philips_VG-8020","Amstrad_CPC_464","TRS-80_Color_Computer_2","TRS-80_Color_Computer_2_64K","TRS-80_Color_Computer_1","TRS-80_Color_Computer_1_Logo_SX","TRS-80_Model_I","TRS-80_Model_I_Keypad","Sinclair_QL","Apple_IIe","Atari_800","TI-99_4A","ZX80","DK_Tronics","Commodore_64","Oric-1","Dragon_32","ZX_Spectrum_48K"];
+const additionOrder = ["Amstrad_PC1000_1286","Amstrad_PC1000_1386","Amstrad_PC2000_2086HD","Amstrad_PC2000_2086S","Amstrad_PC2000_2286","Amstrad_PC2000_2386","Amstrad_PC3000_3086","Amstrad_PC3000_3286","Amstrad_PC3000_3386SX","Amstrad_PC5000_5086","Amstrad_PC5000_5286","Amstrad_PC6486SX","Amstrad_PC7000_7286","Amstrad_PC7000_7386SX","Amstrad_PC7000_7486SLC","Amstrad_PC8486","Amstrad_PC9000_9486","Amstrad_PC9000_9486i","Amstrad_PC9000_9555i","Amstrad_ACL386SX","Amstrad_ALT286","Amstrad_ALT386SX","Amstrad_ANB386SX","Amstrad_NC100","Amstrad_NC150","Amstrad_NC200","Amstrad_PDA600","Amstrad_Integra","Amstrad_MegaPC","Amstrad_PC4386SX","Computer_Devices_DOT","Amstrad_CPC_472_ES","Amstrad_CPC_472_UK","Amstrad_PCW_10","Amstrad_PCW_16","Amstrad_PCW_8512","Amstrad_PCW_9256","Amstrad_PCW_9512Plus","Amstrad_PC1512DD_HD10","Amstrad_PC1512DD_HD20","Amstrad_PC1512DD_SD","Amstrad_PC1640_DD","Amstrad_PC1640_HD20","Amstrad_PC1640_HD30","Amstrad_PC1640_SD","Amstrad_PPC512_D","Amstrad_PPC512_S","Amstrad_PPC640_D","Amstrad_PPC640_S","Amstrad_PC20","Sinclair_APC386SX","Sinclair_PC200","Sinclair_PC500","Elektronika_BK0010","Gradiente_Expert_XP800","Microbee_PC85","TRS-80_Model_100","Epson_HX20","Toshiba_T1100","IBM_ThinkPad_700C","Kaypro_II","Compaq_Portable","Compaq_Deskpro_386","Tandy_1000","Amstrad_PC1512DD","NEC_PC8801mkIISR","NEC_PC9801","Fujitsu_FMTowns_1989","Olivetti_P101","Xerox_Alto","R2E_Micral_N","IBM_5100","HP_85","Philips_VG-8000_Philips","Philips_VG-8000_Phonola","Philips_VG-8010_Philips","Philips_VG-8010_Phonola","Philips_VG-8010_FR","Philips_NMS8220","Philips_VG-8235_Philips","Philips_VG-8235_Phonola","Philips_NMS8245_Philips","Philips_NMS8245_Phonola","Philips_NMS8280_Philips","Philips_NMS8280_Phonola","Philips_NMS8280_Singolo","Philips_NMS8250_8255","Philips_VG-8020_Phonola","Philips_VG5000_Philips","Philips_VG5000_Radiola","Philips_VG5000_Schneider","Philips_P2000T","Philips_P2000M","Philips_P2000C","Philips_YES","Philips_NMS9100_XT_9105","Philips_NMS9100_XT_9110","Philips_NMS9100_XT_9111","Philips_NMS9100_AT_9120","Philips_NMS9100_AT_9126","Nintendo_Satellaview","Nintendo_PokemonMini_Blue","Nintendo_PokemonMini_Purple","Nintendo_PokemonMini_Green","Nintendo_GWBoxing","Nintendo_GWBros","Nintendo_GWZelda","Nintendo_GWMario","Nintendo_GWOctopus","Nintendo_GWBall","Nintendo_ComputerTV","Nintendo_Block","Nintendo_CTG15","Nintendo_CTG6_S","Nintendo_CTG6_V","Nintendo_iQue","Nintendo_SFCMini","Nintendo_SNESMiniUS","Nintendo_SNESMini","Nintendo_SNES101","Nintendo_SFCJr","Nintendo_SNESUS","Nintendo_SFC","Nintendo_NES101","Nintendo_AVFamicom","Nintendo_NESMini","Nintendo_FamicomMini","Nintendo_DiskSystem","Nintendo_WiiU_Basic","Nintendo_WiiU_Premium","Nintendo_Wii_White","Nintendo_Wii_Black","Nintendo_Wii_Red","Nintendo_Wii_Family","Nintendo_Wii_Blue","Nintendo_Wii_Mini","Nintendo_Micro_Silver","Nintendo_Micro_Black","Nintendo_Micro_Pink","Nintendo_Micro_FC","Nintendo_GBASP_Cobalt","Nintendo_GBASP_Silver","Nintendo_GBASP_Classic","Nintendo_GBASP_Pearl","Nintendo_GBASP_Graphite","Nintendo_GameBoyLight_Gold","Nintendo_GameBoyLight_SilverLight","Nintendo_GameBoyPocket_Silver","Nintendo_GameBoyPocket_Red","Nintendo_GameBoyPocket_Black","Nintendo_New2DSXL_Black","Nintendo_New2DSXL_White","Nintendo_New3DSXL_Blue","Nintendo_New3DSXL_Black","Nintendo_New3DS_White","Nintendo_New3DS_Black","Nintendo_2DS_Blue","Nintendo_2DS_Red","Nintendo_3DSXL_Red","Nintendo_3DSXL_Blue","Nintendo_3DS_Aqua","Nintendo_3DS_Black","Nintendo_DSiXL_Wine","Nintendo_DSiXL_Brown","Nintendo_DSi_Black","Nintendo_DSi_White","Nintendo_DSi_Blue","Nintendo_DSLite_White","Nintendo_DSLite_Black","Nintendo_DSLite_Pink","Nintendo_DS_Silver","Nintendo_DS_Blue","Nintendo_Switch2_Launch","Nintendo_Switch2_Pastel","Nintendo_Switch2_Deep","Nintendo_Switch2_Zelda","Nintendo_SwitchOLED_White","Nintendo_SwitchOLED_Neon","Nintendo_SwitchOLED_Kingdom","Nintendo_SwitchOLED_Mario","Nintendo_SwitchLite_Turquoise","Nintendo_SwitchLite_Grey","Nintendo_SwitchLite_Yellow","Nintendo_SwitchLite_Coral","Nintendo_SwitchLite_Blue","Nintendo_SwitchLite_Hyrule","Nintendo_Switch_Neon","Nintendo_Switch_Grey","Nintendo_Switch_Island","Nintendo_GBA_Glacier","Nintendo_GBA_White","Nintendo_GBA_Black","Nintendo_GameCube_Jet","Nintendo_GameCube_Spice","Nintendo_GameCube_Platinum","Nintendo_GameCube_Pearl","Nintendo_GameCube_Player","Nintendo_GameCube_Q","Nintendo_64_Ice","Nintendo_64_Grape","Nintendo_64_Jungle","Nintendo_64_Smoke","Nintendo_64_Fire","Nintendo_64_Watermelon","Nintendo_64_DD","Nintendo_64_PikaBlue","Nintendo_64_PikaOrange","Nintendo_Game_Boy_Red","Nintendo_Game_Boy_Yellow","Nintendo_Game_Boy_Black","Nintendo_Game_Boy_Green","Nintendo_Game_Boy_Blue","Nintendo_Game_Boy_Clear","Microsoft_XboxAlly_White","Microsoft_XboxAlly_X","Microsoft_XboxAlly_X20","Microsoft_XboxSeriesX_Black","Microsoft_XboxSeriesX_Digital","Microsoft_XboxSeriesX_Galaxy","Microsoft_XboxSeriesX_Halo","Microsoft_XboxSeriesX_X25","Microsoft_XboxSeriesS_White","Microsoft_XboxSeriesS_Carbon","Microsoft_XboxOneX_Black","Microsoft_XboxOneX_Scorpio","Microsoft_XboxOneX_White","Microsoft_XboxOneX_Gold","Microsoft_XboxOneS_White","Microsoft_XboxOneS_Blue","Microsoft_XboxOneS_Grey","Microsoft_XboxOneS_Military","Microsoft_XboxOneS_Digital","Microsoft_XboxOne_DayOne","Microsoft_XboxOne_White","Microsoft_XboxOne_AW","Microsoft_XboxOne_Elite","Microsoft_XboxOne_Forza","Microsoft_Xbox360E_Black","Microsoft_Xbox360E_Blue","Microsoft_Xbox360S_Gloss","Microsoft_Xbox360S_Matte","Microsoft_Xbox360S_White","Microsoft_Xbox360S_StarWars","Microsoft_Xbox360_Core","Microsoft_Xbox360_Pro","Microsoft_Xbox360_Arcade","Microsoft_Xbox360_Elite","Microsoft_Xbox360_Halo","Microsoft_Xbox360_Red","Microsoft_Xbox_Skeleton","Microsoft_Xbox_Crystal","Microsoft_Xbox_Halo","Microsoft_Xbox_Kasumi","Sony_XperiaPlay_Black","Sony_XperiaPlay_White","Sony_PocketStation_White","Sony_PocketStation_Crystal","Sony_Portal_White","Sony_Portal_Anniversary","Sony_Portal_Black","Sony_VitaTV_JP","Sony_VitaTV_TV","Sony_Vita_OLED","Sony_Vita_3G","Sony_Vita_Slim","Sony_Vita_Aqua","Sony_PSPgo_Black","Sony_PSPgo_White","Sony_PSP_1000","Sony_PSP_2000","Sony_PSP_3000","Sony_PSP_Red","Sony_PSP_Blue","Sony_PSP_Street","Sony_PSP_Ice","Sony_PlayStation5_Disc","Sony_PlayStation5_Digital","Sony_PlayStation5_Slim","Sony_PlayStation5_SlimDigital","Sony_PlayStation5_Matte","Sony_PlayStation5_Slim30","Sony_PlayStation5_Pro","Sony_PlayStation5_ProDrive","Sony_PlayStation5_Pro30","Sony_PlayStation4_Original","Sony_PlayStation4_Matte","Sony_PlayStation4_Anniversary","Sony_PlayStation4_Slim","Sony_PlayStation4_Glacier","Sony_PlayStation4_Pro","Sony_PlayStation4_Million","Sony_PlayStation3_60GB","Sony_PlayStation3_20GB","Sony_PlayStation3_White","Sony_PlayStation3_Slim","Sony_PlayStation3_SuperSlim","Sony_PlayStation3_Garnet","Sony_Bravia","Sony_PSX","Sony_Classic","Sony_OneLCD","Sony_One","Sony_PlayStation2_JP","Sony_PlayStation2_Silver","Sony_PlayStation2_Slim","Sony_PlayStation2_Slim90000","Sony_PlayStation_Yaroze","Sony_PlayStation_DualShock","Tiger_GameCom_Original","Tiger_GameCom_PocketPro","Casio_Loopy","Sega_MultiMega_PAL","Sega_MultiMega_CDX","Bandai_Playdia","Pioneer_LaserActive_Sega","Pioneer_LaserActive_NEC","Sega_Pico","Fujitsu_FM_Towns_Marty","Watara_Supervision_Original","Watara_Supervision_QuickShot","NEC_Handheld_GT","NEC_Handheld_Express","NEC_SuperGrafx","Sharp_Twin_Famicom_Red","Sharp_Twin_Famicom_Black","Casio_PV1000","Entex_Adventure_Vision","Arcadia_Leonardo","Arcadia_Emerson","Epoch_Cassette_Vision","MB_Microvision","Nintendo_Racing_112","Interton_VC4000","Bally_Arcade_Professional","Bally_Arcade_Astrocade","RCA_Studio_II","Nintendo_GBA","Microsoft_Xbox","Nintendo_GameCube","SNK_Neo_Geo_Pocket_Color","Bandai_WonderSwan","Nintendo_GBC_Atomic","Nintendo_GBC_Berry","Nintendo_GBC_Grape","Nintendo_GBC_Kiwi","Nintendo_GBC_Dandelion","Nintendo_GBC_Teal","Sega_Nomad","Atari_Lynx_I","Atari_Lynx_II","Nintendo_GW_DK52","Nintendo_Virtual_Boy","Bandai_Pippin_Atmark","Bandai_Pippin_World","SNK_Neo_Geo_CD_Front","SNK_Neo_Geo_CD_Top","SNK_Neo_Geo_CD_CDZ","Philips_CDi_450","Panasonic_3DO_FZ1","Panasonic_3DO_FZ10","Atari_Jaguar_Base","Atari_Jaguar_CD","Amstrad_GX4000","Atari_7800","Sega_SG1000","Atari_5200","Coleco_Telstar_Arcade","Fairchild_Channel_F","Atari_Home_Pong","Zanussi_Ping_O_Tronic","Sega_Dreamcast","Sega_Saturn","Nintendo_64","Sony_PlayStation2","Sony_PlayStation","GCE_Vectrex","Sega_Game_Gear","Nintendo_Game_Boy","SNK_Neo_Geo_AES","Nintendo_SNES","Sega_Mega_Drive","NEC_PC_Engine","Sega_Master_System","Nintendo_NES","Nintendo_Famicom","Mattel_Aquarius","ColecoVision","Mattel_Intellivision","Philips_G7000","Magnavox_Odyssey","Atari_2600_Heavy","Atari_2600_Woody","Atari_2600_Vader","Atari_2600_Jr","Cambridge_Z88","Sharp_MZ2500","Sharp_MZ80B","IBM_PS2_70","IBM_PS2_60","Olivetti_Quaderno","Olivetti_M240","Olivetti_M28","Olivetti_M15Plus","Sun_Ultra_1","Sun_SPARCstation_20","Sun_SPARCstation_10","Sun_SPARCstation_IPC","Sun_SPARCstation_1","Sun_3_60","SGI_Indigo2Impact","SGI_Indy","SGI_Indigo2","SGI_Indigo","SGI_Personal_IRIS_4D35","Sharp_CompactXVI","Sharp_X68000","Sharp_X1","Sharp_MZ821","Sharp_MZ721","Sharp_MZ80K","IBM_PS2_80","IBM_PS2_50","IBM_PS2_30","IBM_5170","IBM_5155","IBM_PCjr_4860","IBM_5160","IBM_5150","Panasonic_FSA1GT","Panasonic_FSA1WX","Sony_HBF1XD","Philips_NMS8250","Yamaha_CX5M","Sony_HB75P","Olivetti_Prodest_PC1","Olivetti_M15","Olivetti_M21","Olivetti_M24","Olivetti_M10","Olivetti_M20","Enterprise_128","Enterprise_64","IMSAI_8080","MITS_Altair_8800","Apple_IIGS","Apple_IIIPlus","Apple_III","Apple_IIPlus","Apple_II","Apple_1","Osborne_Vixen","Osborne_Executive","Osborne_1_Beige","Osborne_1_A","Oric_Telestrat","Dragon_64","Jupiter_Ace","Commodore_CBM_256_80","Commodore_CBM_128_80","Commodore_MMF_9000","Commodore_SuperPET","Commodore_CBM_8096SK_Filetti","Commodore_CBM_8096SK_CBM","Commodore_PET_4016","Commodore_CBM_4032B","Commodore_CBM_4032","Commodore_CBM_4016","Commodore_CBM_4008","Commodore_CBM_3032","Commodore_CBM_3016","Commodore_CBM_3008","Commodore_PET_2001B","Commodore_PET_2001N_8N","Commodore_PET_2001N_16N","Commodore_PET_2001N_32N","Commodore_PET_2001_Sanyo","Commodore_PET_2001_Blue","Commodore_PET_2001_Black","Commodore_PET_2001_JP","Commodore_B128","Commodore_CBM_720","Commodore_CBM_710","Commodore_CBM_610","Commodore_CBM_8296D","Commodore_CBM_8296","Commodore_CBM_8032SK","Commodore_CBM_8096","Commodore_CBM_8032","Commodore_PET_4032","Amstrad_PCW_9512","Amstrad_PCW_8256","Amstrad_CPC_6128Plus","Amstrad_CPC_464Plus","Amstrad_CPC_6128","Amstrad_CPC_664","TRS-80_CoCo3","TRS-80_CoCo2_US_Melted","TRS-80_CoCo2_US_Full","TRS-80_CoCo2_US_Tandy","TRS-80_MC10","TRS-80_White","TRS-80_TDP100","TRS-80_4D","TRS-80_4P","TRS-80_M4_Cassette","TRS-80_M4_Disk","TRS-80_M4_Dual","TRS-80_M3_Cassette","TRS-80_M3_Disk","TRS-80_M3_Dual","TRS-80_Expanded","NeXTstationTurboColor","NeXTstationTurbo","NeXTstationColor","NeXTstation","NeXTcubeTurbo","NeXTcube","NeXT_Computer","Thomson_TO9plus","Thomson_TO9","Thomson_TO8D","Thomson_TO8","Thomson_MO6","Thomson_MO5NR","Thomson_MO5E_Export","Thomson_MO5E_Etendu","Thomson_MO5_Gomma","Thomson_MO5_Meccanico","Thomson_MO5_Platini","Thomson_TO770_Gomma","Thomson_TO770_Meccanico","Thomson_TO7","Olivetti_Prodest_PC_128","Acorn_A7000plus","Acorn_RiscPC_StrongARM","Acorn_A7000","Acorn_RiscPC_700","Acorn_RiscPC_Duo600","Acorn_RiscPC_600","Acorn_A4000","Acorn_A3020","Acorn_A3010","Acorn_A4","Acorn_A5000","Acorn_Archimedes_A540","Acorn_A3000","Acorn_Archimedes_A440rev1","Acorn_Archimedes_A420rev1","Acorn_Archimedes_A410rev1","Acorn_Archimedes_A440","Acorn_Archimedes_A310","Acorn_Archimedes_A305","BBC_Export_US","BBC_Export_DE","Acorn_Elk_Plus3","Acorn_Elk_Plus1","BBC_Master_AIV","Olivetti_Prodest_PC_128S","BBC_Master_Compact","BBC_Master_512","BBC_Master_ET","BBC_Master_Turbo","BBC_Master_128","BBC_Bplus_128","BBC_Bplus_64","BBC_Model_A","Acorn_Atom","PowerBook_DuoDockII_280c","PowerBook_DuoDock_230","PowerBook_JLPGA_170","Macintosh_XL","Lisa_1","Lisa_2","Lisa_2_5","Lisa_2_10","Mac_mini_G4","iMac_G5_17","iMac_G5_20","iMac_G5_iSight_17","iMac_G5_iSight_20","eMac_700","eMac_1420","iMac_G4_15","iMac_G4_17","iMac_G4_20","iBook_G4_12","iBook_G4_14","iBook_G3_12","iBook_G3_14","iBook_Clamshell_Blueberry","iBook_Clamshell_Tangerine","iBook_Clamshell_SE_Graphite","iBook_Clamshell_FW_Indigo","iBook_Clamshell_FW_Key_Lime","iBook_Clamshell_FW_SE_Graphite","iBook_Clamshell_FW_SE_Key_Lime","iMac_G3_Bondi_Blue","iMac_G3_Tray_Blueberry","iMac_G3_Tray_Lime","iMac_G3_Tray_Tangerine","iMac_G3_Tray_Strawberry","iMac_G3_Tray_Grape","iMac_G3_Slot_Blueberry","iMac_G3_Slot_Lime","iMac_G3_Slot_Tangerine","iMac_G3_Slot_Strawberry","iMac_G3_Slot_Grape","iMac_G3_Graphite","iMac_G3_Indigo","iMac_G3_Ruby","iMac_G3_Sage","iMac_G3_Snow","iMac_G3_Flower_Power","iMac_G3_Blue_Dalmatian","PowerBook_G4_Aluminium_17","PowerBook_G4_Aluminium_15","PowerBook_G4_Aluminium_12","PowerBook_G4_Titanium","PowerBook_G3_Pismo","PowerBook_G3_Lombard","PowerBook_G3_Wallstreet","PowerBook_G3_Kanga","PowerBook_3400c","PowerBook_2400c","PowerBook_1400c","PowerBook_1400cs","PowerBook_5300ce","PowerBook_5300c","PowerBook_5300cs","PowerBook_5300","PowerBook_190cs","PowerBook_190","PowerBook_Duo_2300c","PowerBook_550c","PowerBook_540c","PowerBook_540","PowerBook_520c","PowerBook_520","PowerBook_Duo_280c","PowerBook_Duo_280","PowerBook_Duo_270c","PowerBook_Duo_250","PowerBook_Duo_230","PowerBook_Duo_210","PowerBook_180c","PowerBook_180","PowerBook_165c","PowerBook_165","PowerBook_160","PowerBook_150","PowerBook_145B","PowerBook_145","PowerBook_170","PowerBook_140","PowerBook_100","Macintosh_Portable_M5126","Macintosh_Portable_M5120","Power_Macintosh_G5","Power_Macintosh_G4_Mirrored_Drive_Doors","Power_Macintosh_G4_Quicksilver","Power_Macintosh_G4_Cube","Power_Macintosh_G4_Graphite","Power_Macintosh_G3_Blue_and_White","Power_Macintosh_G3_Minitower","Power_Macintosh_G3_Desktop","Power_Macintosh_6500","Power_Macintosh_4400","Power_Macintosh_9600","Power_Macintosh_8600","Power_Macintosh_9500","Power_Macintosh_8500","Power_Macintosh_7300","Power_Macintosh_7600","Power_Macintosh_7500","Power_Macintosh_7200","Power_Macintosh_8100","Power_Macintosh_7100","Power_Macintosh_6100","Macintosh_Performa_6400","Macintosh_Performa_6360","Macintosh_Performa_6300","Macintosh_Performa_6200","Macintosh_Performa_630","Macintosh_Performa_600","Macintosh_Performa_475","Macintosh_Performa_460","Macintosh_Performa_450","Macintosh_Performa_400","Macintosh_Quadra_630","Macintosh_Centris_660AV","Macintosh_Centris_650","Macintosh_Centris_610","Macintosh_Quadra_650","Macintosh_Quadra_610","Macintosh_Quadra_605","Macintosh_Quadra_660AV","Macintosh_Quadra_840AV","Macintosh_Quadra_800","Macintosh_Quadra_950","Macintosh_Quadra_900","Macintosh_Quadra_700","Macintosh_LC_475","Macintosh_LC_IIIPlus","Macintosh_LC_III","Macintosh_LC_II","Macintosh_LC_originale","Macintosh_IIvx","Macintosh_IIvi","Macintosh_IIsi","Macintosh_IIfx","Macintosh_IIci","Macintosh_IIcx","Macintosh_IIx","Macintosh_II","Power_Macintosh_G3_AIO","Twentieth_Anniversary_Macintosh","Power_Macintosh_5500_225","Power_Macintosh_5500_275","Macintosh_Performa_5400_180","Power_Macintosh_5400_120","Power_Macintosh_5400_180","Power_Macintosh_5300","Power_Macintosh_5200","Macintosh_LC_580","Macintosh_TV","Macintosh_LC_575","Macintosh_LC_550","Macintosh_LC_520","Macintosh_Color_ClassicII","Macintosh_Color_Classic","Macintosh_ClassicII","Macintosh_Classic","Macintosh_SE30","Macintosh_SE_Dual","Macintosh_SE_HD","Macintosh_SE_FDHD","Macintosh_Plus_Beige","Macintosh_Plus_Platino","Macintosh_128K","Macintosh_512Ke","ZX_Spectrum_Portogallo","Timex_Sinclair_1000","Timex_Sinclair_1500","Timex_Sinclair_2068","Timex_Computer_2048","Timex_Computer_2068_Silver","Timex_Computer_2068_Black","ZX_Spectrum_Plus2","ZX_Spectrum_Plus2_AB","ZX_Spectrum_Plus3","ZX_Spectrum_Issue_1","ZX_Spectrum_Plus","Commodore_Educator_64","Commodore_Educator_64_PET","Commodore_Educator_64_4064","Commodore_SX-64","Commodore_VIC-20_1001","Commodore_VIC-20_PET","Commodore_VIC-20_Eurostile","Commodore_128_D","Commodore_128_DCR","Commodore_CDTV","Amiga_CD32","Amiga_4000","Amiga_4000_030","Amiga_4000_T","Amiga_3000","Amiga_3000_UX","Amiga_3000_T","Amiga_2000","Amiga_2000_2500","Amiga_2000_1500","Amiga_1000","Amiga_1200","Amiga_1200_HD","Amiga_600","Amiga_600_HD","Commodore_64_Silver_Label","Commodore_64_C","Commodore_64_C_seconda_serie","Commodore_64_Aldi","Commodore_64_G","Atari_Portfolio","Atari_ATW800","Atari_STacy_1","Atari_STacy_2","Atari_STacy_4","Atari_ST_Book","Atari_Mega_STE","Atari_TT030","Atari_Mega_ST_ST2","Atari_Mega_ST_ST4","Atari_Mega_ST_1","Atari_Mega_ST_2","Atari_Mega_ST_4","Atari_XEGS","Atari_Falcon030","Atari_ST_260ST","Atari_65XE","Atari_130XE","Atari_1200XL","Atari_800XE","Atari_600XL","Atari_800XL","Atari_400","Amiga_500_Prima_serie","Amiga_500","Amiga_500_A500","Amiga_500_Plus","Apple_IIc","Apple_IIc_Plus","Commodore_116","Commodore_16","Oric_Atmos","BBC_Micro","Atari_ST_520ST","Atari_ST_520STplus","Atari_ST_520STM","Atari_ST_520STF","Atari_ST_1040STF","Atari_ST_520STFM","Atari_ST_1040STFM","Atari_ST_1040STE","Atari_ST_520STE","Commodore_128","ZX_Spectrum_128K_Colori_48K","ZX_Spectrum_128K","Commodore_Plus_4","Commodore_VIC-20_VC_Strisce","Commodore_VIC-20_Strisce","Commodore_VIC-20_VC_Color","Commodore_VIC-20_VIC_Color","Commodore_VIC-20_Computer","Commodore_MAX_Machine","ZX81","Acorn_Electron","Philips_VG-8020","Amstrad_CPC_464","TRS-80_Color_Computer_2","TRS-80_Color_Computer_2_64K","TRS-80_Color_Computer_1","TRS-80_Color_Computer_1_Logo_SX","TRS-80_Model_I","TRS-80_Model_I_Keypad","Sinclair_QL","Apple_IIe","Atari_800","TI-99_4A","ZX80","DK_Tronics","Commodore_64","Oric-1","Dragon_32","ZX_Spectrum_48K"];
 const previewIds = [
   "Acorn_A3000",
   "Acorn_A3010",
@@ -4967,6 +5083,8 @@ const previewIds = [
   "Amstrad_NC100",
   "Amstrad_NC150",
   "Amstrad_NC200",
+  "Amstrad_PC1000_1286",
+  "Amstrad_PC1000_1386",
   "Amstrad_PC1512DD",
   "Amstrad_PC1512DD_HD10",
   "Amstrad_PC1512DD_HD20",
@@ -4976,7 +5094,24 @@ const previewIds = [
   "Amstrad_PC1640_HD30",
   "Amstrad_PC1640_SD",
   "Amstrad_PC20",
+  "Amstrad_PC2000_2086HD",
+  "Amstrad_PC2000_2086S",
+  "Amstrad_PC2000_2286",
+  "Amstrad_PC2000_2386",
+  "Amstrad_PC3000_3086",
+  "Amstrad_PC3000_3286",
+  "Amstrad_PC3000_3386SX",
   "Amstrad_PC4386SX",
+  "Amstrad_PC5000_5086",
+  "Amstrad_PC5000_5286",
+  "Amstrad_PC6486SX",
+  "Amstrad_PC7000_7286",
+  "Amstrad_PC7000_7386SX",
+  "Amstrad_PC7000_7486SLC",
+  "Amstrad_PC8486",
+  "Amstrad_PC9000_9486",
+  "Amstrad_PC9000_9486i",
+  "Amstrad_PC9000_9555i",
   "Amstrad_PCW_10",
   "Amstrad_PCW_16",
   "Amstrad_PCW_8256",
@@ -5950,7 +6085,7 @@ const mouseNames = {
   "NeXTstationColor": "NeXT Mouse · due pulsanti",
   "NeXTstationTurboColor": "NeXT ADB Mouse"
 };
-const keyboardProfiles = {"Sharp_MZ2500":{"type":"Separata","ratio":"117,1%"},"IBM_PS2_70":{"type":"Separata","ratio":"136,7%"},"IBM_PS2_60":{"type":"Separata","ratio":"298,2%"},"Olivetti_M240":{"type":"Separata","ratio":"130,0%"},"Olivetti_M28":{"type":"Separata","ratio":"119,2%"},"Sun_Ultra_1":{"type":"Separata","ratio":"122,3%"},"Sun_SPARCstation_20":{"type":"Separata","ratio":"124,7%"},"Sun_SPARCstation_10":{"type":"Separata","ratio":"124,7%"},"Sun_SPARCstation_IPC":{"type":"Separata","ratio":"196,3%"},"Sun_SPARCstation_1":{"type":"Separata","ratio":"117,4%"},"Sun_3_60":{"type":"Separata","ratio":"74,7%"},"SGI_Indigo2Impact":{"type":"Separata","ratio":"100,0%"},"SGI_Indy":{"type":"Separata","ratio":"115,8%"},"SGI_Indigo2":{"type":"Separata","ratio":"100,0%"},"SGI_Indigo":{"type":"Separata","ratio":"188,0%"},"SGI_Personal_IRIS_4D35":{"type":"Separata","ratio":"200,0%"},"Sharp_CompactXVI":{"type":"Separata","ratio":"487,2%"},"Sharp_X68000":{"type":"Separata","ratio":"298,7%"},"Sharp_X1":{"type":"Separata","ratio":"100,0%"},"IBM_PS2_80":{"type":"Separata","ratio":"298,2%"},"IBM_PS2_50":{"type":"Separata","ratio":"136,7%"},"IBM_PS2_30":{"type":"Separata","ratio":"121,2%"},"Philips_NMS9100_XT_9105":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_XT_9110":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_XT_9111":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_AT_9120":{"type":"Separata","ratio":"131,5%"},"Philips_NMS9100_AT_9126":{"type":"Separata","ratio":"131,5%"},"IBM_5170":{"type":"Separata","ratio":"91,7%"},"IBM_5155":{"type":"Separata","ratio":"100,0%"},"IBM_PCjr_4860":{"type":"Separata","ratio":"98,9%"},"IBM_5160":{"type":"Separata","ratio":"98,0%"},"IBM_5150":{"type":"Separata","ratio":"98,0%"},"Philips_P2000C":{"type":"Separata","ratio":"98,1%"},"Philips_YES":{"type":"Separata","ratio":"92,2%"},"Philips_NMS8250_8255":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Philips":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Phonola":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Singolo":{"type":"Separata","ratio":"108,0%"},"Xerox_Alto":{"type":"Separata","ratio":"83,6%"},"NEC_PC8801mkIISR":{"type":"Separata","ratio":"100,4%"},"NEC_PC9801":{"type":"Separata","ratio":"107,1%"},"Fujitsu_FMTowns_1989":{"type":"Separata","ratio":"231,6%"},"Compaq_Portable":{"type":"Separata","ratio":"99,6%"},"Compaq_Deskpro_386":{"type":"Separata","ratio":"98,0%"},"Tandy_1000":{"type":"Separata","ratio":"97,8%"},"Amstrad_PC1512DD":{"type":"Separata","ratio":"122,6%"},"Kaypro_II":{"type":"Separata","ratio":"94,6%"},"Gradiente_Expert_XP800":{"type":"Separata","ratio":"100,0%"},"Sinclair_PC500":{"type":"Separata","ratio":"122,6%"},"Sinclair_APC386SX":{"type":"Separata","ratio":"127,0%"},"Amstrad_PC1512DD_SD":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1512DD_HD10":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1512DD_HD20":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1640_SD":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1640_DD":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1640_HD20":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1640_HD30":{"type":"Separata","ratio":"122,6%"},"Amstrad_PCW_8512":{"type":"Separata","ratio":"105,7%"},"Amstrad_PCW_9256":{"type":"Separata","ratio":"119,1%"},"Amstrad_PCW_9512Plus":{"type":"Separata","ratio":"134,1%"},"Amstrad_PCW_10":{"type":"Separata","ratio":"119,1%"},"Amstrad_PCW_16":{"type":"Separata","ratio":"144,5%"},"Amstrad_MegaPC":{"type":"Separata","ratio":"149,8%"},"Amstrad_PC4386SX":{"type":"Separata","ratio":"186,4%"},"Amstrad_Integra":{"type":"Separata","ratio":"120,1%"},"Computer_Devices_DOT":{"type":"Separata","ratio":"94,9%"},"Philips_NMS8250":{"type":"Separata","ratio":"108,0%"},"Olivetti_M15":{"type":"Separata","ratio":"96,6%"},"Olivetti_M15Plus":{"type":"Separata","ratio":"96,6%"},"Olivetti_M21":{"type":"Separata","ratio":"100,0%"},"Olivetti_M24":{"type":"Separata","ratio":"117,6%"},"Apple_IIGS":{"type":"Separata","ratio":"133,8%"},"Apple_1":{"type":"Separata","ratio":"77,4%"},"Osborne_Executive":{"type":"Separata","ratio":"100,0%"},"Osborne_1_A":{"type":"Separata","ratio":"100,0%"},"Osborne_1_Beige":{"type":"Separata","ratio":"100,0%"},"Commodore_CBM_256_80":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_128_80":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8096SK_CBM":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8096SK_Filetti":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_720":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_710":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8296D":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8296":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8032SK":{"type":"Separata","ratio":"100,4%"},"Amstrad_PCW_9512":{"type":"Separata","ratio":"134,1%"},"Amstrad_PCW_8256":{"type":"Separata","ratio":"105,7%"},"TRS-80_4P":{"type":"Separata","ratio":"100,0%"},"NeXTstationTurboColor":{"type":"Separata","ratio":"112,6%"},"NeXTstationTurbo":{"type":"Separata","ratio":"112,6%"},"NeXTstationColor":{"type":"Separata","ratio":"112,6%"},"NeXTstation":{"type":"Separata","ratio":"112,6%"},"NeXTcubeTurbo":{"type":"Separata","ratio":"146,9%"},"NeXTcube":{"type":"Separata","ratio":"146,9%"},"NeXT_Computer":{"type":"Separata","ratio":"146,9%"},"Thomson_TO9plus":{"type":"Separata","ratio":"102,0%"},"Thomson_TO9":{"type":"Separata","ratio":"102,0%"},"Macintosh_Centris_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Centris_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Centris_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_630":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_400":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_450":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_460":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_600":{"type":"Separata","ratio":"122,7%"},"Macintosh_Performa_630":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6200":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6300":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6360":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6400":{"type":"Separata","ratio":"237,5%"},"Power_Macintosh_6100":{"type":"Separata","ratio":"114,7%"},"Power_Macintosh_7100":{"type":"Separata","ratio":"143,9%"},"Power_Macintosh_8100":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_7200":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7500":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7600":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7300":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_8500":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_9500":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_8600":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_9600":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_4400":{"type":"Separata","ratio":"108,0%"},"Power_Macintosh_6500":{"type":"Separata","ratio":"237,5%"},"Power_Macintosh_G3_Desktop":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_G3_Minitower":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_G3_Blue_and_White":{"type":"Separata","ratio":"172,6%"},"Power_Macintosh_G4_Graphite":{"type":"Separata","ratio":"172,6%"},"Power_Macintosh_G4_Cube":{"type":"Separata","ratio":"235,9%"},"Power_Macintosh_G4_Quicksilver":{"type":"Separata","ratio":"203,5%"},"Power_Macintosh_G4_Mirrored_Drive_Doors":{"type":"Separata","ratio":"203,5%"},"Power_Macintosh_G5":{"type":"Separata","ratio":"211,2%"},"iMac_G3_Bondi_Blue":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Blueberry":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Lime":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Tangerine":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Strawberry":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Grape":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Slot_Blueberry":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Lime":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Tangerine":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Strawberry":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Grape":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Graphite":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Indigo":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Ruby":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Sage":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Snow":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Flower_Power":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Blue_Dalmatian":{"type":"Separata","ratio":"121,1%"},"iMac_G4_15":{"type":"Separata","ratio":"120,1%"},"iMac_G4_17":{"type":"Separata","ratio":"108,7%"},"iMac_G4_20":{"type":"Separata","ratio":"88,6%"},"eMac_700":{"type":"Separata","ratio":"113,3%"},"eMac_1420":{"type":"Separata","ratio":"107,1%"},"iMac_G5_17":{"type":"Separata","ratio":"102,1%"},"iMac_G5_20":{"type":"Separata","ratio":"88,2%"},"iMac_G5_iSight_17":{"type":"Separata","ratio":"102,1%"},"iMac_G5_iSight_20":{"type":"Separata","ratio":"88,2%"},"Mac_mini_G4":{"type":"Separata","ratio":"263,6%"},"Lisa_1":{"type":"Separata","ratio":"100,8%"},"Lisa_2":{"type":"Separata","ratio":"100,8%"},"Lisa_2_5":{"type":"Separata","ratio":"100,8%"},"Lisa_2_10":{"type":"Separata","ratio":"100,8%"},"Macintosh_XL":{"type":"Separata","ratio":"100,8%"},"PowerBook_DuoDock_230":{"type":"Separata","ratio":"152,0%"},"PowerBook_DuoDockII_280c":{"type":"Separata","ratio":"152,0%"},"Acorn_Archimedes_A305":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A310":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A440":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A410rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A420rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A440rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A540":{"type":"Separata","ratio":"98,6%"},"Acorn_A5000":{"type":"Separata","ratio":"98,6%"},"Acorn_A4000":{"type":"Separata","ratio":"98,6%"},"Acorn_RiscPC_600":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_Duo600":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_700":{"type":"Separata","ratio":"118,0%"},"Acorn_A7000":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_StrongARM":{"type":"Separata","ratio":"118,0%"},"Acorn_A7000plus":{"type":"Separata","ratio":"118,0%"},"Amiga_1000":{"type":"Separata","ratio":"89,9%"},"Amiga_2000":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_1500":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_2500":{"type":"Separata","ratio":"103,6%"},"Amiga_3000":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_UX":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000":{"type":"Separata","ratio":"123,4%"},"Amiga_4000_030":{"type":"Separata","ratio":"123,4%"},"Atari_ATW800":{"type":"Separata","ratio":"276,5%"},"Atari_Mega_STE":{"type":"Separata","ratio":"101,0%"},"Atari_Mega_ST_1":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_4":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST4":{"type":"Separata","ratio":"138,9%"},"Atari_TT030":{"type":"Separata","ratio":"100,6%"},"Atari_XEGS":{"type":"Separata","ratio":"107,7%"},"Commodore_128_D":{"type":"Separata","ratio":"103,7%"},"Commodore_128_DCR":{"type":"Separata","ratio":"103,7%"},"Commodore_CDTV":{"type":"Separata","ratio":"110,8%"},"Commodore_SX-64":{"type":"Separata","ratio":"96,0%"},"Macintosh_128K":{"type":"Separata","ratio":"136,6%"},"Macintosh_512Ke":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Beige":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Platino":{"type":"Separata","ratio":"160,6%"},"Macintosh_Classic":{"type":"Separata","ratio":"164,3%"},"Macintosh_ClassicII":{"type":"Separata","ratio":"164,3%"},"Macintosh_Color_Classic":{"type":"Separata","ratio":"161,0%"},"Macintosh_Color_ClassicII":{"type":"Separata","ratio":"161,0%"},"Macintosh_II":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIfx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIci":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIcx":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIsi":{"type":"Separata","ratio":"128,6%"},"Macintosh_IIvi":{"type":"Separata","ratio":"122,7%"},"Macintosh_IIvx":{"type":"Separata","ratio":"122,7%"},"Macintosh_LC_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_II":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_III":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_IIIPlus":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_originale":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_520":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_550":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_575":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_580":{"type":"Separata","ratio":"118,1%"},"Macintosh_TV":{"type":"Separata","ratio":"118,1%"},"Macintosh_Performa_5400_180":{"type":"Separata","ratio":"123,9%"},"Macintosh_Quadra_605":{"type":"Separata","ratio":"153,2%"},"Macintosh_Quadra_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Quadra_700":{"type":"Separata","ratio":"340,5%"},"Macintosh_Quadra_800":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_840AV":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_900":{"type":"Separata","ratio":"210,2%"},"Macintosh_Quadra_950":{"type":"Separata","ratio":"210,2%"},"Macintosh_SE30":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_Dual":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_FDHD":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_HD":{"type":"Separata","ratio":"170,0%"},"Power_Macintosh_5200":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5300":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_120":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_180":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_225":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_275":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_G3_AIO":{"type":"Separata","ratio":"116,4%"},"Twentieth_Anniversary_Macintosh":{"type":"Separata","ratio":"69,2%"},"Philips_G7000":{"type":"Integrata","ratio":"69,7%"},"Mattel_Aquarius":{"type":"Integrata","ratio":"59,5%"},"Cambridge_Z88":{"type":"Integrata","ratio":"96,9%"},"Sharp_MZ80B":{"type":"Integrata","ratio":"86,2%"},"Olivetti_Quaderno":{"type":"Integrata","ratio":"93,8%"},"Sharp_MZ821":{"type":"Integrata","ratio":"86,4%"},"Sharp_MZ721":{"type":"Integrata","ratio":"86,4%"},"Sharp_MZ80K":{"type":"Integrata","ratio":"74,9%"},"Panasonic_FSA1GT":{"type":"Integrata","ratio":"91,8%"},"Panasonic_FSA1WX":{"type":"Integrata","ratio":"91,6%"},"Sony_HBF1XD":{"type":"Integrata","ratio":"92,0%"},"Yamaha_CX5M":{"type":"Integrata","ratio":"92,3%"},"Sony_HB75P":{"type":"Integrata","ratio":"92,1%"},"Olivetti_Prodest_PC1":{"type":"Integrata","ratio":"92,6%"},"Olivetti_M10":{"type":"Integrata","ratio":"90,0%"},"Olivetti_M20":{"type":"Integrata","ratio":"88,4%"},"Enterprise_128":{"type":"Integrata","ratio":"86,0%"},"Enterprise_64":{"type":"Integrata","ratio":"86,0%"},"Apple_IIIPlus":{"type":"Integrata","ratio":"79,2%"},"Apple_III":{"type":"Integrata","ratio":"79,2%"},"Apple_IIPlus":{"type":"Integrata","ratio":"66,8%"},"Apple_II":{"type":"Integrata","ratio":"66,8%"},"Osborne_Vixen":{"type":"Integrata","ratio":"100,0%"},"Oric_Telestrat":{"type":"Integrata","ratio":"75,9%"},"Dragon_64":{"type":"Integrata","ratio":"84,1%"},"Jupiter_Ace":{"type":"Integrata","ratio":"90,2%"},"Commodore_MMF_9000":{"type":"Integrata","ratio":"89,2%"},"Commodore_SuperPET":{"type":"Integrata","ratio":"89,2%"},"Commodore_PET_4016":{"type":"Integrata","ratio":"84,8%"},"Commodore_CBM_4032B":{"type":"Integrata","ratio":"87,7%"},"Commodore_CBM_4032":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_4016":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_4008":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3032":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3016":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3008":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001B":{"type":"Integrata","ratio":"87,7%"},"Commodore_PET_2001N_32N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001N_16N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001N_8N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001_JP":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Black":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Blue":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Sanyo":{"type":"Integrata","ratio":"54,4%"},"Commodore_B128":{"type":"Integrata","ratio":"86,9%"},"Commodore_CBM_610":{"type":"Integrata","ratio":"86,9%"},"Commodore_CBM_8096":{"type":"Integrata","ratio":"89,2%"},"Commodore_CBM_8032":{"type":"Integrata","ratio":"89,2%"},"Commodore_PET_4032":{"type":"Integrata","ratio":"84,8%"},"Amstrad_CPC_6128Plus":{"type":"Integrata","ratio":"86,8%"},"Amstrad_CPC_464Plus":{"type":"Integrata","ratio":"86,8%"},"Amstrad_CPC_6128":{"type":"Integrata","ratio":"67,1%"},"Amstrad_CPC_664":{"type":"Integrata","ratio":"66,5%"},"TRS-80_CoCo3":{"type":"Integrata","ratio":"74,7%"},"TRS-80_CoCo2_US_Melted":{"type":"Integrata","ratio":"71,5%"},"TRS-80_CoCo2_US_Full":{"type":"Integrata","ratio":"72,0%"},"TRS-80_CoCo2_US_Tandy":{"type":"Integrata","ratio":"72,0%"},"TRS-80_MC10":{"type":"Integrata","ratio":"78,5%"},"TRS-80_White":{"type":"Integrata","ratio":"71,8%"},"TRS-80_TDP100":{"type":"Integrata","ratio":"70,1%"},"TRS-80_4D":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Cassette":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Disk":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Dual":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Cassette":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Disk":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Dual":{"type":"Integrata","ratio":"76,8%"},"TRS-80_Expanded":{"type":"Integrata","ratio":"64,6%"},"Thomson_TO8D":{"type":"Integrata","ratio":"88,9%"},"Thomson_TO8":{"type":"Integrata","ratio":"88,9%"},"Thomson_MO6":{"type":"Integrata","ratio":"89,5%"},"Thomson_MO5NR":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5E_Etendu":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5E_Export":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5_Platini":{"type":"Integrata","ratio":"91,4%"},"Thomson_MO5_Meccanico":{"type":"Integrata","ratio":"91,4%"},"Thomson_MO5_Gomma":{"type":"Integrata","ratio":"91,4%"},"Thomson_TO770_Meccanico":{"type":"Integrata","ratio":"71,5%"},"Thomson_TO770_Gomma":{"type":"Integrata","ratio":"71,5%"},"Thomson_TO7":{"type":"Integrata","ratio":"71,5%"},"Macintosh_Portable_M5120":{"type":"Integrata","ratio":"72,4%"},"Macintosh_Portable_M5126":{"type":"Integrata","ratio":"72,4%"},"PowerBook_100":{"type":"Integrata","ratio":"93,6%"},"PowerBook_140":{"type":"Integrata","ratio":"90,1%"},"PowerBook_170":{"type":"Integrata","ratio":"90,1%"},"PowerBook_145":{"type":"Integrata","ratio":"90,1%"},"PowerBook_145B":{"type":"Integrata","ratio":"90,1%"},"PowerBook_150":{"type":"Integrata","ratio":"90,1%"},"PowerBook_160":{"type":"Integrata","ratio":"90,1%"},"PowerBook_165":{"type":"Integrata","ratio":"90,1%"},"PowerBook_165c":{"type":"Integrata","ratio":"90,1%"},"PowerBook_180":{"type":"Integrata","ratio":"90,1%"},"PowerBook_180c":{"type":"Integrata","ratio":"90,1%"},"PowerBook_Duo_210":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_230":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_250":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_270c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_280":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_280c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_520":{"type":"Integrata","ratio":"90,4%"},"PowerBook_520c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_540":{"type":"Integrata","ratio":"90,4%"},"PowerBook_540c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_550c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_Duo_2300c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_190":{"type":"Integrata","ratio":"91,9%"},"PowerBook_190cs":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300cs":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300c":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300ce":{"type":"Integrata","ratio":"91,9%"},"PowerBook_1400cs":{"type":"Integrata","ratio":"88,0%"},"PowerBook_1400c":{"type":"Integrata","ratio":"88,0%"},"PowerBook_2400c":{"type":"Integrata","ratio":"88,4%"},"PowerBook_3400c":{"type":"Integrata","ratio":"84,4%"},"PowerBook_G3_Kanga":{"type":"Integrata","ratio":"84,4%"},"PowerBook_G3_Wallstreet":{"type":"Integrata","ratio":"79,9%"},"PowerBook_G3_Lombard":{"type":"Integrata","ratio":"81,9%"},"PowerBook_G3_Pismo":{"type":"Integrata","ratio":"81,9%"},"PowerBook_G4_Titanium":{"type":"Integrata","ratio":"82,9%"},"PowerBook_G4_Aluminium_12":{"type":"Integrata","ratio":"97,1%"},"PowerBook_G4_Aluminium_15":{"type":"Integrata","ratio":"80,9%"},"PowerBook_G4_Aluminium_17":{"type":"Integrata","ratio":"71,9%"},"iBook_Clamshell_Blueberry":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_Tangerine":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_SE_Graphite":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_Indigo":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_Key_Lime":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_SE_Graphite":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_SE_Key_Lime":{"type":"Integrata","ratio":"78,0%"},"iBook_G3_12":{"type":"Integrata","ratio":"94,2%"},"iBook_G3_14":{"type":"Integrata","ratio":"83,1%"},"iBook_G4_12":{"type":"Integrata","ratio":"94,2%"},"iBook_G4_14":{"type":"Integrata","ratio":"83,1%"},"PowerBook_JLPGA_170":{"type":"Integrata","ratio":"90,1%"},"Acorn_Atom":{"type":"Integrata","ratio":"77,3%"},"BBC_Model_A":{"type":"Integrata","ratio":"77,8%"},"BBC_Bplus_64":{"type":"Integrata","ratio":"77,8%"},"BBC_Bplus_128":{"type":"Integrata","ratio":"77,8%"},"BBC_Master_128":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_Turbo":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_ET":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_512":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_Compact":{"type":"Integrata","ratio":"92,7%"},"Olivetti_Prodest_PC_128":{"type":"Integrata","ratio":"89,5%"},"Olivetti_Prodest_PC_128S":{"type":"Integrata","ratio":"92,7%"},"BBC_Master_AIV":{"type":"Integrata","ratio":"87,9%"},"Acorn_Elk_Plus1":{"type":"Integrata","ratio":"83,9%"},"Acorn_Elk_Plus3":{"type":"Integrata","ratio":"61,6%"},"BBC_Export_DE":{"type":"Integrata","ratio":"77,8%"},"BBC_Export_US":{"type":"Integrata","ratio":"77,8%"},"Acorn_A3000":{"type":"Integrata","ratio":"88,2%"},"Acorn_A4":{"type":"Integrata","ratio":"97,0%"},"Acorn_A3010":{"type":"Integrata","ratio":"88,2%"},"Acorn_A3020":{"type":"Integrata","ratio":"88,2%"},"Acorn_Electron":{"type":"Integrata","ratio":"83,9%"},"Amiga_1200":{"type":"Integrata","ratio":"95,8%"},"Amiga_1200_HD":{"type":"Integrata","ratio":"95,8%"},"Amiga_500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_A500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Plus":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Prima_serie":{"type":"Integrata","ratio":"95,8%"},"Amiga_600":{"type":"Integrata","ratio":"93,2%"},"Amiga_600_HD":{"type":"Integrata","ratio":"93,2%"},"Amstrad_CPC_464":{"type":"Integrata","ratio":"65,6%"},"Apple_IIc":{"type":"Integrata","ratio":"95,9%"},"Apple_IIc_Plus":{"type":"Integrata","ratio":"96,1%"},"Apple_IIe":{"type":"Integrata","ratio":"77,3%"},"Atari_1200XL":{"type":"Integrata","ratio":"76,1%"},"Atari_130XE":{"type":"Integrata","ratio":"82,1%"},"Atari_65XE":{"type":"Integrata","ratio":"82,1%"},"Atari_800XE":{"type":"Integrata","ratio":"82,1%"},"Atari_400":{"type":"Integrata","ratio":"70,2%"},"Atari_600XL":{"type":"Integrata","ratio":"77,1%"},"Atari_800":{"type":"Integrata","ratio":"70,2%"},"Atari_800XL":{"type":"Integrata","ratio":"77,9%"},"Atari_Falcon030":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_260ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STplus":{"type":"Integrata","ratio":"92,5%"},"Atari_Portfolio":{"type":"Integrata","ratio":"84,7%"},"Atari_ST_Book":{"type":"Integrata","ratio":"94,5%"},"Atari_STacy_1":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_2":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_4":{"type":"Integrata","ratio":"93,3%"},"BBC_Micro":{"type":"Integrata","ratio":"77,8%"},"Commodore_116":{"type":"Integrata","ratio":"89,3%"},"Commodore_128":{"type":"Integrata","ratio":"91,8%"},"Commodore_16":{"type":"Integrata","ratio":"90,2%"},"Commodore_64":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Aldi":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_G":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Silver_Label":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Computer":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Eurostile":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VIC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_C":{"type":"Integrata","ratio":"90,3%"},"Commodore_64_C_seconda_serie":{"type":"Integrata","ratio":"90,3%"},"Commodore_Educator_64":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_4064":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_PET":{"type":"Integrata","ratio":"89,7%"},"Commodore_MAX_Machine":{"type":"Integrata","ratio":"78,3%"},"Commodore_Plus_4":{"type":"Integrata","ratio":"90,1%"},"Commodore_VIC-20_1001":{"type":"Integrata","ratio":"90,4%"},"Commodore_VIC-20_PET":{"type":"Integrata","ratio":"90,4%"},"DK_Tronics":{"type":"Integrata","ratio":"83,2%"},"Dragon_32":{"type":"Integrata","ratio":"84,1%"},"Oric-1":{"type":"Integrata","ratio":"95,4%"},"Oric_Atmos":{"type":"Integrata","ratio":"97,8%"},"Philips_P2000T":{"type":"Integrata","ratio":"90,7%"},"Philips_P2000M":{"type":"Integrata","ratio":"90,7%"},"Philips_VG5000_Philips":{"type":"Integrata","ratio":"88,6%"},"Philips_VG5000_Radiola":{"type":"Integrata","ratio":"88,6%"},"Philips_VG5000_Schneider":{"type":"Integrata","ratio":"88,6%"},"Philips_VG-8000_Philips":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8000_Phonola":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_Philips":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_Phonola":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_FR":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8020_Phonola":{"type":"Integrata","ratio":"90,8%"},"Philips_NMS8220":{"type":"Integrata","ratio":"90,8%"},"Philips_VG-8235_Philips":{"type":"Integrata","ratio":"84,9%"},"Philips_VG-8235_Phonola":{"type":"Integrata","ratio":"84,9%"},"Philips_NMS8245_Philips":{"type":"Integrata","ratio":"92,3%"},"Philips_NMS8245_Phonola":{"type":"Integrata","ratio":"92,3%"},"Olivetti_P101":{"type":"Integrata","ratio":"45,4%"},"IBM_5100":{"type":"Integrata","ratio":"77,4%"},"HP_85":{"type":"Integrata","ratio":"86,6%"},"TRS-80_Model_100":{"type":"Integrata","ratio":"90,9%"},"Epson_HX20":{"type":"Integrata","ratio":"90,2%"},"Toshiba_T1100":{"type":"Integrata","ratio":"95,5%"},"IBM_ThinkPad_700C":{"type":"Integrata","ratio":"96,3%"},"Elektronika_BK0010":{"type":"Integrata","ratio":"77,1%"},"Microbee_PC85":{"type":"Integrata","ratio":"83,1%"},"Sinclair_PC200":{"type":"Integrata","ratio":"92,8%"},"Amstrad_PC20":{"type":"Integrata","ratio":"92,8%"},"Amstrad_PPC512_S":{"type":"Integrata","ratio":"94,6%"},"Amstrad_PPC512_D":{"type":"Integrata","ratio":"94,6%"},"Amstrad_PPC640_S":{"type":"Integrata","ratio":"94,6%"},"Amstrad_PPC640_D":{"type":"Integrata","ratio":"94,6%"},"Amstrad_CPC_472_UK":{"type":"Integrata","ratio":"65,6%"},"Amstrad_CPC_472_ES":{"type":"Integrata","ratio":"65,6%"},"Amstrad_NC100":{"type":"Integrata","ratio":"96,0%"},"Amstrad_NC150":{"type":"Integrata","ratio":"96,0%"},"Amstrad_NC200":{"type":"Integrata","ratio":"96,0%"},"Amstrad_ALT286":{"type":"Integrata","ratio":"90,6%"},"Amstrad_ALT386SX":{"type":"Integrata","ratio":"90,6%"},"Amstrad_ACL386SX":{"type":"Integrata","ratio":"90,6%"},"Amstrad_ANB386SX":{"type":"Integrata","ratio":"97,3%"},"Philips_VG-8020":{"type":"Integrata","ratio":"89,6%"},"Sinclair_QL":{"type":"Integrata","ratio":"67,1%"},"TI-99_4A":{"type":"Integrata","ratio":"59,1%"},"TRS-80_Color_Computer_1":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_1_Logo_SX":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_2":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Color_Computer_2_64K":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Model_I":{"type":"Integrata","ratio":"64,6%"},"TRS-80_Model_I_Keypad":{"type":"Integrata","ratio":"83,2%"},"Timex_Computer_2048":{"type":"Integrata","ratio":"85,2%"},"Timex_Computer_2068_Black":{"type":"Integrata","ratio":"62,7%"},"Timex_Computer_2068_Silver":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_2068":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_1000":{"type":"Integrata","ratio":"88,0%"},"Timex_Sinclair_1500":{"type":"Integrata","ratio":"90,5%"},"ZX80":{"type":"Integrata","ratio":"83,9%"},"ZX81":{"type":"Integrata","ratio":"88,0%"},"ZX_Spectrum_128K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_128K_Colori_48K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_48K":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Issue_1":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Portogallo":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Plus":{"type":"Integrata","ratio":"81,1%"},"ZX_Spectrum_Plus2":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus2_AB":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus3":{"type":"Integrata","ratio":"62,2%"}};
+const keyboardProfiles = {"Sharp_MZ2500":{"type":"Separata","ratio":"117,1%"},"IBM_PS2_70":{"type":"Separata","ratio":"136,7%"},"IBM_PS2_60":{"type":"Separata","ratio":"298,2%"},"Olivetti_M240":{"type":"Separata","ratio":"130,0%"},"Olivetti_M28":{"type":"Separata","ratio":"119,2%"},"Sun_Ultra_1":{"type":"Separata","ratio":"122,3%"},"Sun_SPARCstation_20":{"type":"Separata","ratio":"124,7%"},"Sun_SPARCstation_10":{"type":"Separata","ratio":"124,7%"},"Sun_SPARCstation_IPC":{"type":"Separata","ratio":"196,3%"},"Sun_SPARCstation_1":{"type":"Separata","ratio":"117,4%"},"Sun_3_60":{"type":"Separata","ratio":"74,7%"},"SGI_Indigo2Impact":{"type":"Separata","ratio":"100,0%"},"SGI_Indy":{"type":"Separata","ratio":"115,8%"},"SGI_Indigo2":{"type":"Separata","ratio":"100,0%"},"SGI_Indigo":{"type":"Separata","ratio":"188,0%"},"SGI_Personal_IRIS_4D35":{"type":"Separata","ratio":"200,0%"},"Sharp_CompactXVI":{"type":"Separata","ratio":"487,2%"},"Sharp_X68000":{"type":"Separata","ratio":"298,7%"},"Sharp_X1":{"type":"Separata","ratio":"100,0%"},"IBM_PS2_80":{"type":"Separata","ratio":"298,2%"},"IBM_PS2_50":{"type":"Separata","ratio":"136,7%"},"IBM_PS2_30":{"type":"Separata","ratio":"121,2%"},"Philips_NMS9100_XT_9105":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_XT_9110":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_XT_9111":{"type":"Separata","ratio":"124,7%"},"Philips_NMS9100_AT_9120":{"type":"Separata","ratio":"131,5%"},"Philips_NMS9100_AT_9126":{"type":"Separata","ratio":"131,5%"},"IBM_5170":{"type":"Separata","ratio":"91,7%"},"IBM_5155":{"type":"Separata","ratio":"100,0%"},"IBM_PCjr_4860":{"type":"Separata","ratio":"98,9%"},"IBM_5160":{"type":"Separata","ratio":"98,0%"},"IBM_5150":{"type":"Separata","ratio":"98,0%"},"Philips_P2000C":{"type":"Separata","ratio":"98,1%"},"Philips_YES":{"type":"Separata","ratio":"92,2%"},"Philips_NMS8250_8255":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Philips":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Phonola":{"type":"Separata","ratio":"108,0%"},"Philips_NMS8280_Singolo":{"type":"Separata","ratio":"108,0%"},"Xerox_Alto":{"type":"Separata","ratio":"83,6%"},"NEC_PC8801mkIISR":{"type":"Separata","ratio":"100,4%"},"NEC_PC9801":{"type":"Separata","ratio":"107,1%"},"Fujitsu_FMTowns_1989":{"type":"Separata","ratio":"231,6%"},"Compaq_Portable":{"type":"Separata","ratio":"99,6%"},"Compaq_Deskpro_386":{"type":"Separata","ratio":"98,0%"},"Tandy_1000":{"type":"Separata","ratio":"97,8%"},"Amstrad_PC1512DD":{"type":"Separata","ratio":"122,6%"},"Kaypro_II":{"type":"Separata","ratio":"94,6%"},"Gradiente_Expert_XP800":{"type":"Separata","ratio":"100,0%"},"Sinclair_PC500":{"type":"Separata","ratio":"122,6%"},"Sinclair_APC386SX":{"type":"Separata","ratio":"127,0%"},"Amstrad_PC1512DD_SD":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1512DD_HD10":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1512DD_HD20":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1640_SD":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1640_DD":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1640_HD20":{"type":"Separata","ratio":"122,6%"},"Amstrad_PC1640_HD30":{"type":"Separata","ratio":"122,6%"},"Amstrad_PCW_8512":{"type":"Separata","ratio":"105,7%"},"Amstrad_PCW_9256":{"type":"Separata","ratio":"119,1%"},"Amstrad_PCW_9512Plus":{"type":"Separata","ratio":"134,1%"},"Amstrad_PCW_10":{"type":"Separata","ratio":"119,1%"},"Amstrad_PCW_16":{"type":"Separata","ratio":"144,5%"},"Amstrad_MegaPC":{"type":"Separata","ratio":"149,8%"},"Amstrad_PC4386SX":{"type":"Separata","ratio":"186,4%"},"Amstrad_Integra":{"type":"Separata","ratio":"120,1%"},"Computer_Devices_DOT":{"type":"Separata","ratio":"94,9%"},"Amstrad_PC1000_1286":{"type":"Separata","ratio":"132,3%"},"Amstrad_PC1000_1386":{"type":"Separata","ratio":"132,3%"},"Amstrad_PC2000_2086S":{"type":"Separata","ratio":"132,3%"},"Amstrad_PC2000_2086HD":{"type":"Separata","ratio":"132,3%"},"Amstrad_PC2000_2286":{"type":"Separata","ratio":"132,3%"},"Amstrad_PC2000_2386":{"type":"Separata","ratio":"132,3%"},"Amstrad_PC3000_3086":{"type":"Separata","ratio":"113,6%"},"Amstrad_PC3000_3286":{"type":"Separata","ratio":"113,6%"},"Amstrad_PC3000_3386SX":{"type":"Separata","ratio":"113,6%"},"Amstrad_PC5000_5086":{"type":"Separata","ratio":"156,0%"},"Amstrad_PC5000_5286":{"type":"Separata","ratio":"156,0%"},"Amstrad_PC6486SX":{"type":"Separata","ratio":"115,6%"},"Amstrad_PC7000_7286":{"type":"Separata","ratio":"142,2%"},"Amstrad_PC7000_7386SX":{"type":"Separata","ratio":"142,2%"},"Amstrad_PC7000_7486SLC":{"type":"Separata","ratio":"142,2%"},"Amstrad_PC8486":{"type":"Separata","ratio":"139,7%"},"Amstrad_PC9000_9486":{"type":"Separata","ratio":"107,6%"},"Amstrad_PC9000_9486i":{"type":"Separata","ratio":"107,6%"},"Amstrad_PC9000_9555i":{"type":"Separata","ratio":"107,6%"},"Philips_NMS8250":{"type":"Separata","ratio":"108,0%"},"Olivetti_M15":{"type":"Separata","ratio":"96,6%"},"Olivetti_M15Plus":{"type":"Separata","ratio":"96,6%"},"Olivetti_M21":{"type":"Separata","ratio":"100,0%"},"Olivetti_M24":{"type":"Separata","ratio":"117,6%"},"Apple_IIGS":{"type":"Separata","ratio":"133,8%"},"Apple_1":{"type":"Separata","ratio":"77,4%"},"Osborne_Executive":{"type":"Separata","ratio":"100,0%"},"Osborne_1_A":{"type":"Separata","ratio":"100,0%"},"Osborne_1_Beige":{"type":"Separata","ratio":"100,0%"},"Commodore_CBM_256_80":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_128_80":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8096SK_CBM":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8096SK_Filetti":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_720":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_710":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8296D":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8296":{"type":"Separata","ratio":"100,4%"},"Commodore_CBM_8032SK":{"type":"Separata","ratio":"100,4%"},"Amstrad_PCW_9512":{"type":"Separata","ratio":"134,1%"},"Amstrad_PCW_8256":{"type":"Separata","ratio":"105,7%"},"TRS-80_4P":{"type":"Separata","ratio":"100,0%"},"NeXTstationTurboColor":{"type":"Separata","ratio":"112,6%"},"NeXTstationTurbo":{"type":"Separata","ratio":"112,6%"},"NeXTstationColor":{"type":"Separata","ratio":"112,6%"},"NeXTstation":{"type":"Separata","ratio":"112,6%"},"NeXTcubeTurbo":{"type":"Separata","ratio":"146,9%"},"NeXTcube":{"type":"Separata","ratio":"146,9%"},"NeXT_Computer":{"type":"Separata","ratio":"146,9%"},"Thomson_TO9plus":{"type":"Separata","ratio":"102,0%"},"Thomson_TO9":{"type":"Separata","ratio":"102,0%"},"Macintosh_Centris_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Centris_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Centris_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_630":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_400":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_450":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_460":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_Performa_600":{"type":"Separata","ratio":"122,7%"},"Macintosh_Performa_630":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6200":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6300":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6360":{"type":"Separata","ratio":"148,4%"},"Macintosh_Performa_6400":{"type":"Separata","ratio":"237,5%"},"Power_Macintosh_6100":{"type":"Separata","ratio":"114,7%"},"Power_Macintosh_7100":{"type":"Separata","ratio":"143,9%"},"Power_Macintosh_8100":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_7200":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7500":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7600":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_7300":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_8500":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_9500":{"type":"Separata","ratio":"242,3%"},"Power_Macintosh_8600":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_9600":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_4400":{"type":"Separata","ratio":"108,0%"},"Power_Macintosh_6500":{"type":"Separata","ratio":"237,5%"},"Power_Macintosh_G3_Desktop":{"type":"Separata","ratio":"129,8%"},"Power_Macintosh_G3_Minitower":{"type":"Separata","ratio":"193,1%"},"Power_Macintosh_G3_Blue_and_White":{"type":"Separata","ratio":"172,6%"},"Power_Macintosh_G4_Graphite":{"type":"Separata","ratio":"172,6%"},"Power_Macintosh_G4_Cube":{"type":"Separata","ratio":"235,9%"},"Power_Macintosh_G4_Quicksilver":{"type":"Separata","ratio":"203,5%"},"Power_Macintosh_G4_Mirrored_Drive_Doors":{"type":"Separata","ratio":"203,5%"},"Power_Macintosh_G5":{"type":"Separata","ratio":"211,2%"},"iMac_G3_Bondi_Blue":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Blueberry":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Lime":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Tangerine":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Strawberry":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Tray_Grape":{"type":"Separata","ratio":"102,4%"},"iMac_G3_Slot_Blueberry":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Lime":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Tangerine":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Strawberry":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Slot_Grape":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Graphite":{"type":"Separata","ratio":"102,6%"},"iMac_G3_Indigo":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Ruby":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Sage":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Snow":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Flower_Power":{"type":"Separata","ratio":"121,1%"},"iMac_G3_Blue_Dalmatian":{"type":"Separata","ratio":"121,1%"},"iMac_G4_15":{"type":"Separata","ratio":"120,1%"},"iMac_G4_17":{"type":"Separata","ratio":"108,7%"},"iMac_G4_20":{"type":"Separata","ratio":"88,6%"},"eMac_700":{"type":"Separata","ratio":"113,3%"},"eMac_1420":{"type":"Separata","ratio":"107,1%"},"iMac_G5_17":{"type":"Separata","ratio":"102,1%"},"iMac_G5_20":{"type":"Separata","ratio":"88,2%"},"iMac_G5_iSight_17":{"type":"Separata","ratio":"102,1%"},"iMac_G5_iSight_20":{"type":"Separata","ratio":"88,2%"},"Mac_mini_G4":{"type":"Separata","ratio":"263,6%"},"Lisa_1":{"type":"Separata","ratio":"100,8%"},"Lisa_2":{"type":"Separata","ratio":"100,8%"},"Lisa_2_5":{"type":"Separata","ratio":"100,8%"},"Lisa_2_10":{"type":"Separata","ratio":"100,8%"},"Macintosh_XL":{"type":"Separata","ratio":"100,8%"},"PowerBook_DuoDock_230":{"type":"Separata","ratio":"152,0%"},"PowerBook_DuoDockII_280c":{"type":"Separata","ratio":"152,0%"},"Acorn_Archimedes_A305":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A310":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A440":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A410rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A420rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A440rev1":{"type":"Separata","ratio":"98,6%"},"Acorn_Archimedes_A540":{"type":"Separata","ratio":"98,6%"},"Acorn_A5000":{"type":"Separata","ratio":"98,6%"},"Acorn_A4000":{"type":"Separata","ratio":"98,6%"},"Acorn_RiscPC_600":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_Duo600":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_700":{"type":"Separata","ratio":"118,0%"},"Acorn_A7000":{"type":"Separata","ratio":"118,0%"},"Acorn_RiscPC_StrongARM":{"type":"Separata","ratio":"118,0%"},"Acorn_A7000plus":{"type":"Separata","ratio":"118,0%"},"Amiga_1000":{"type":"Separata","ratio":"89,9%"},"Amiga_2000":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_1500":{"type":"Separata","ratio":"103,6%"},"Amiga_2000_2500":{"type":"Separata","ratio":"103,6%"},"Amiga_3000":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_UX":{"type":"Separata","ratio":"122,2%"},"Amiga_3000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000_T":{"type":"Separata","ratio":"247,5%"},"Amiga_4000":{"type":"Separata","ratio":"123,4%"},"Amiga_4000_030":{"type":"Separata","ratio":"123,4%"},"Atari_ATW800":{"type":"Separata","ratio":"276,5%"},"Atari_Mega_STE":{"type":"Separata","ratio":"101,0%"},"Atari_Mega_ST_1":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_4":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST2":{"type":"Separata","ratio":"138,9%"},"Atari_Mega_ST_ST4":{"type":"Separata","ratio":"138,9%"},"Atari_TT030":{"type":"Separata","ratio":"100,6%"},"Atari_XEGS":{"type":"Separata","ratio":"107,7%"},"Commodore_128_D":{"type":"Separata","ratio":"103,7%"},"Commodore_128_DCR":{"type":"Separata","ratio":"103,7%"},"Commodore_CDTV":{"type":"Separata","ratio":"110,8%"},"Commodore_SX-64":{"type":"Separata","ratio":"96,0%"},"Macintosh_128K":{"type":"Separata","ratio":"136,6%"},"Macintosh_512Ke":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Beige":{"type":"Separata","ratio":"160,6%"},"Macintosh_Plus_Platino":{"type":"Separata","ratio":"160,6%"},"Macintosh_Classic":{"type":"Separata","ratio":"164,3%"},"Macintosh_ClassicII":{"type":"Separata","ratio":"164,3%"},"Macintosh_Color_Classic":{"type":"Separata","ratio":"161,0%"},"Macintosh_Color_ClassicII":{"type":"Separata","ratio":"161,0%"},"Macintosh_II":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIfx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIx":{"type":"Separata","ratio":"88,0%"},"Macintosh_IIci":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIcx":{"type":"Separata","ratio":"138,2%"},"Macintosh_IIsi":{"type":"Separata","ratio":"128,6%"},"Macintosh_IIvi":{"type":"Separata","ratio":"122,7%"},"Macintosh_IIvx":{"type":"Separata","ratio":"122,7%"},"Macintosh_LC_475":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_II":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_III":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_IIIPlus":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_originale":{"type":"Separata","ratio":"130,6%"},"Macintosh_LC_520":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_550":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_575":{"type":"Separata","ratio":"118,1%"},"Macintosh_LC_580":{"type":"Separata","ratio":"118,1%"},"Macintosh_TV":{"type":"Separata","ratio":"118,1%"},"Macintosh_Performa_5400_180":{"type":"Separata","ratio":"123,9%"},"Macintosh_Quadra_605":{"type":"Separata","ratio":"153,2%"},"Macintosh_Quadra_610":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_660AV":{"type":"Separata","ratio":"114,7%"},"Macintosh_Quadra_650":{"type":"Separata","ratio":"143,9%"},"Macintosh_Quadra_700":{"type":"Separata","ratio":"340,5%"},"Macintosh_Quadra_800":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_840AV":{"type":"Separata","ratio":"243,0%"},"Macintosh_Quadra_900":{"type":"Separata","ratio":"210,2%"},"Macintosh_Quadra_950":{"type":"Separata","ratio":"210,2%"},"Macintosh_SE30":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_Dual":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_FDHD":{"type":"Separata","ratio":"170,0%"},"Macintosh_SE_HD":{"type":"Separata","ratio":"170,0%"},"Power_Macintosh_5200":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5300":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_120":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5400_180":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_225":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_5500_275":{"type":"Separata","ratio":"123,9%"},"Power_Macintosh_G3_AIO":{"type":"Separata","ratio":"116,4%"},"Twentieth_Anniversary_Macintosh":{"type":"Separata","ratio":"69,2%"},"Philips_G7000":{"type":"Integrata","ratio":"69,7%"},"Mattel_Aquarius":{"type":"Integrata","ratio":"59,5%"},"Cambridge_Z88":{"type":"Integrata","ratio":"96,9%"},"Sharp_MZ80B":{"type":"Integrata","ratio":"86,2%"},"Olivetti_Quaderno":{"type":"Integrata","ratio":"93,8%"},"Sharp_MZ821":{"type":"Integrata","ratio":"86,4%"},"Sharp_MZ721":{"type":"Integrata","ratio":"86,4%"},"Sharp_MZ80K":{"type":"Integrata","ratio":"74,9%"},"Panasonic_FSA1GT":{"type":"Integrata","ratio":"91,8%"},"Panasonic_FSA1WX":{"type":"Integrata","ratio":"91,6%"},"Sony_HBF1XD":{"type":"Integrata","ratio":"92,0%"},"Yamaha_CX5M":{"type":"Integrata","ratio":"92,3%"},"Sony_HB75P":{"type":"Integrata","ratio":"92,1%"},"Olivetti_Prodest_PC1":{"type":"Integrata","ratio":"92,6%"},"Olivetti_M10":{"type":"Integrata","ratio":"90,0%"},"Olivetti_M20":{"type":"Integrata","ratio":"88,4%"},"Enterprise_128":{"type":"Integrata","ratio":"86,0%"},"Enterprise_64":{"type":"Integrata","ratio":"86,0%"},"Apple_IIIPlus":{"type":"Integrata","ratio":"79,2%"},"Apple_III":{"type":"Integrata","ratio":"79,2%"},"Apple_IIPlus":{"type":"Integrata","ratio":"66,8%"},"Apple_II":{"type":"Integrata","ratio":"66,8%"},"Osborne_Vixen":{"type":"Integrata","ratio":"100,0%"},"Oric_Telestrat":{"type":"Integrata","ratio":"75,9%"},"Dragon_64":{"type":"Integrata","ratio":"84,1%"},"Jupiter_Ace":{"type":"Integrata","ratio":"90,2%"},"Commodore_MMF_9000":{"type":"Integrata","ratio":"89,2%"},"Commodore_SuperPET":{"type":"Integrata","ratio":"89,2%"},"Commodore_PET_4016":{"type":"Integrata","ratio":"84,8%"},"Commodore_CBM_4032B":{"type":"Integrata","ratio":"87,7%"},"Commodore_CBM_4032":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_4016":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_4008":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3032":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3016":{"type":"Integrata","ratio":"82,5%"},"Commodore_CBM_3008":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001B":{"type":"Integrata","ratio":"87,7%"},"Commodore_PET_2001N_32N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001N_16N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001N_8N":{"type":"Integrata","ratio":"82,5%"},"Commodore_PET_2001_JP":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Black":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Blue":{"type":"Integrata","ratio":"54,4%"},"Commodore_PET_2001_Sanyo":{"type":"Integrata","ratio":"54,4%"},"Commodore_B128":{"type":"Integrata","ratio":"86,9%"},"Commodore_CBM_610":{"type":"Integrata","ratio":"86,9%"},"Commodore_CBM_8096":{"type":"Integrata","ratio":"89,2%"},"Commodore_CBM_8032":{"type":"Integrata","ratio":"89,2%"},"Commodore_PET_4032":{"type":"Integrata","ratio":"84,8%"},"Amstrad_CPC_6128Plus":{"type":"Integrata","ratio":"86,8%"},"Amstrad_CPC_464Plus":{"type":"Integrata","ratio":"86,8%"},"Amstrad_CPC_6128":{"type":"Integrata","ratio":"67,1%"},"Amstrad_CPC_664":{"type":"Integrata","ratio":"66,5%"},"TRS-80_CoCo3":{"type":"Integrata","ratio":"74,7%"},"TRS-80_CoCo2_US_Melted":{"type":"Integrata","ratio":"71,5%"},"TRS-80_CoCo2_US_Full":{"type":"Integrata","ratio":"72,0%"},"TRS-80_CoCo2_US_Tandy":{"type":"Integrata","ratio":"72,0%"},"TRS-80_MC10":{"type":"Integrata","ratio":"78,5%"},"TRS-80_White":{"type":"Integrata","ratio":"71,8%"},"TRS-80_TDP100":{"type":"Integrata","ratio":"70,1%"},"TRS-80_4D":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Cassette":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Disk":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M4_Dual":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Cassette":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Disk":{"type":"Integrata","ratio":"76,8%"},"TRS-80_M3_Dual":{"type":"Integrata","ratio":"76,8%"},"TRS-80_Expanded":{"type":"Integrata","ratio":"64,6%"},"Thomson_TO8D":{"type":"Integrata","ratio":"88,9%"},"Thomson_TO8":{"type":"Integrata","ratio":"88,9%"},"Thomson_MO6":{"type":"Integrata","ratio":"89,5%"},"Thomson_MO5NR":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5E_Etendu":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5E_Export":{"type":"Integrata","ratio":"82,8%"},"Thomson_MO5_Platini":{"type":"Integrata","ratio":"91,4%"},"Thomson_MO5_Meccanico":{"type":"Integrata","ratio":"91,4%"},"Thomson_MO5_Gomma":{"type":"Integrata","ratio":"91,4%"},"Thomson_TO770_Meccanico":{"type":"Integrata","ratio":"71,5%"},"Thomson_TO770_Gomma":{"type":"Integrata","ratio":"71,5%"},"Thomson_TO7":{"type":"Integrata","ratio":"71,5%"},"Macintosh_Portable_M5120":{"type":"Integrata","ratio":"72,4%"},"Macintosh_Portable_M5126":{"type":"Integrata","ratio":"72,4%"},"PowerBook_100":{"type":"Integrata","ratio":"93,6%"},"PowerBook_140":{"type":"Integrata","ratio":"90,1%"},"PowerBook_170":{"type":"Integrata","ratio":"90,1%"},"PowerBook_145":{"type":"Integrata","ratio":"90,1%"},"PowerBook_145B":{"type":"Integrata","ratio":"90,1%"},"PowerBook_150":{"type":"Integrata","ratio":"90,1%"},"PowerBook_160":{"type":"Integrata","ratio":"90,1%"},"PowerBook_165":{"type":"Integrata","ratio":"90,1%"},"PowerBook_165c":{"type":"Integrata","ratio":"90,1%"},"PowerBook_180":{"type":"Integrata","ratio":"90,1%"},"PowerBook_180c":{"type":"Integrata","ratio":"90,1%"},"PowerBook_Duo_210":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_230":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_250":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_270c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_280":{"type":"Integrata","ratio":"92,2%"},"PowerBook_Duo_280c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_520":{"type":"Integrata","ratio":"90,4%"},"PowerBook_520c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_540":{"type":"Integrata","ratio":"90,4%"},"PowerBook_540c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_550c":{"type":"Integrata","ratio":"90,4%"},"PowerBook_Duo_2300c":{"type":"Integrata","ratio":"92,2%"},"PowerBook_190":{"type":"Integrata","ratio":"91,9%"},"PowerBook_190cs":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300cs":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300c":{"type":"Integrata","ratio":"91,9%"},"PowerBook_5300ce":{"type":"Integrata","ratio":"91,9%"},"PowerBook_1400cs":{"type":"Integrata","ratio":"88,0%"},"PowerBook_1400c":{"type":"Integrata","ratio":"88,0%"},"PowerBook_2400c":{"type":"Integrata","ratio":"88,4%"},"PowerBook_3400c":{"type":"Integrata","ratio":"84,4%"},"PowerBook_G3_Kanga":{"type":"Integrata","ratio":"84,4%"},"PowerBook_G3_Wallstreet":{"type":"Integrata","ratio":"79,9%"},"PowerBook_G3_Lombard":{"type":"Integrata","ratio":"81,9%"},"PowerBook_G3_Pismo":{"type":"Integrata","ratio":"81,9%"},"PowerBook_G4_Titanium":{"type":"Integrata","ratio":"82,9%"},"PowerBook_G4_Aluminium_12":{"type":"Integrata","ratio":"97,1%"},"PowerBook_G4_Aluminium_15":{"type":"Integrata","ratio":"80,9%"},"PowerBook_G4_Aluminium_17":{"type":"Integrata","ratio":"71,9%"},"iBook_Clamshell_Blueberry":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_Tangerine":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_SE_Graphite":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_Indigo":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_Key_Lime":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_SE_Graphite":{"type":"Integrata","ratio":"78,0%"},"iBook_Clamshell_FW_SE_Key_Lime":{"type":"Integrata","ratio":"78,0%"},"iBook_G3_12":{"type":"Integrata","ratio":"94,2%"},"iBook_G3_14":{"type":"Integrata","ratio":"83,1%"},"iBook_G4_12":{"type":"Integrata","ratio":"94,2%"},"iBook_G4_14":{"type":"Integrata","ratio":"83,1%"},"PowerBook_JLPGA_170":{"type":"Integrata","ratio":"90,1%"},"Acorn_Atom":{"type":"Integrata","ratio":"77,3%"},"BBC_Model_A":{"type":"Integrata","ratio":"77,8%"},"BBC_Bplus_64":{"type":"Integrata","ratio":"77,8%"},"BBC_Bplus_128":{"type":"Integrata","ratio":"77,8%"},"BBC_Master_128":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_Turbo":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_ET":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_512":{"type":"Integrata","ratio":"87,9%"},"BBC_Master_Compact":{"type":"Integrata","ratio":"92,7%"},"Olivetti_Prodest_PC_128":{"type":"Integrata","ratio":"89,5%"},"Olivetti_Prodest_PC_128S":{"type":"Integrata","ratio":"92,7%"},"BBC_Master_AIV":{"type":"Integrata","ratio":"87,9%"},"Acorn_Elk_Plus1":{"type":"Integrata","ratio":"83,9%"},"Acorn_Elk_Plus3":{"type":"Integrata","ratio":"61,6%"},"BBC_Export_DE":{"type":"Integrata","ratio":"77,8%"},"BBC_Export_US":{"type":"Integrata","ratio":"77,8%"},"Acorn_A3000":{"type":"Integrata","ratio":"88,2%"},"Acorn_A4":{"type":"Integrata","ratio":"97,0%"},"Acorn_A3010":{"type":"Integrata","ratio":"88,2%"},"Acorn_A3020":{"type":"Integrata","ratio":"88,2%"},"Acorn_Electron":{"type":"Integrata","ratio":"83,9%"},"Amiga_1200":{"type":"Integrata","ratio":"95,8%"},"Amiga_1200_HD":{"type":"Integrata","ratio":"95,8%"},"Amiga_500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_A500":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Plus":{"type":"Integrata","ratio":"95,8%"},"Amiga_500_Prima_serie":{"type":"Integrata","ratio":"95,8%"},"Amiga_600":{"type":"Integrata","ratio":"93,2%"},"Amiga_600_HD":{"type":"Integrata","ratio":"93,2%"},"Amstrad_CPC_464":{"type":"Integrata","ratio":"65,6%"},"Apple_IIc":{"type":"Integrata","ratio":"95,9%"},"Apple_IIc_Plus":{"type":"Integrata","ratio":"96,1%"},"Apple_IIe":{"type":"Integrata","ratio":"77,3%"},"Atari_1200XL":{"type":"Integrata","ratio":"76,1%"},"Atari_130XE":{"type":"Integrata","ratio":"82,1%"},"Atari_65XE":{"type":"Integrata","ratio":"82,1%"},"Atari_800XE":{"type":"Integrata","ratio":"82,1%"},"Atari_400":{"type":"Integrata","ratio":"70,2%"},"Atari_600XL":{"type":"Integrata","ratio":"77,1%"},"Atari_800":{"type":"Integrata","ratio":"70,2%"},"Atari_800XL":{"type":"Integrata","ratio":"77,9%"},"Atari_Falcon030":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_1040STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_260ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520ST":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STE":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STF":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STFM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STM":{"type":"Integrata","ratio":"92,5%"},"Atari_ST_520STplus":{"type":"Integrata","ratio":"92,5%"},"Atari_Portfolio":{"type":"Integrata","ratio":"84,7%"},"Atari_ST_Book":{"type":"Integrata","ratio":"94,5%"},"Atari_STacy_1":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_2":{"type":"Integrata","ratio":"93,3%"},"Atari_STacy_4":{"type":"Integrata","ratio":"93,3%"},"BBC_Micro":{"type":"Integrata","ratio":"77,8%"},"Commodore_116":{"type":"Integrata","ratio":"89,3%"},"Commodore_128":{"type":"Integrata","ratio":"91,8%"},"Commodore_16":{"type":"Integrata","ratio":"90,2%"},"Commodore_64":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Aldi":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_G":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_Silver_Label":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Computer":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Eurostile":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VC_Strisce":{"type":"Integrata","ratio":"90,2%"},"Commodore_VIC-20_VIC_Color":{"type":"Integrata","ratio":"90,2%"},"Commodore_64_C":{"type":"Integrata","ratio":"90,3%"},"Commodore_64_C_seconda_serie":{"type":"Integrata","ratio":"90,3%"},"Commodore_Educator_64":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_4064":{"type":"Integrata","ratio":"89,7%"},"Commodore_Educator_64_PET":{"type":"Integrata","ratio":"89,7%"},"Commodore_MAX_Machine":{"type":"Integrata","ratio":"78,3%"},"Commodore_Plus_4":{"type":"Integrata","ratio":"90,1%"},"Commodore_VIC-20_1001":{"type":"Integrata","ratio":"90,4%"},"Commodore_VIC-20_PET":{"type":"Integrata","ratio":"90,4%"},"DK_Tronics":{"type":"Integrata","ratio":"83,2%"},"Dragon_32":{"type":"Integrata","ratio":"84,1%"},"Oric-1":{"type":"Integrata","ratio":"95,4%"},"Oric_Atmos":{"type":"Integrata","ratio":"97,8%"},"Philips_P2000T":{"type":"Integrata","ratio":"90,7%"},"Philips_P2000M":{"type":"Integrata","ratio":"90,7%"},"Philips_VG5000_Philips":{"type":"Integrata","ratio":"88,6%"},"Philips_VG5000_Radiola":{"type":"Integrata","ratio":"88,6%"},"Philips_VG5000_Schneider":{"type":"Integrata","ratio":"88,6%"},"Philips_VG-8000_Philips":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8000_Phonola":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_Philips":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_Phonola":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8010_FR":{"type":"Integrata","ratio":"100,0%"},"Philips_VG-8020_Phonola":{"type":"Integrata","ratio":"90,8%"},"Philips_NMS8220":{"type":"Integrata","ratio":"90,8%"},"Philips_VG-8235_Philips":{"type":"Integrata","ratio":"84,9%"},"Philips_VG-8235_Phonola":{"type":"Integrata","ratio":"84,9%"},"Philips_NMS8245_Philips":{"type":"Integrata","ratio":"92,3%"},"Philips_NMS8245_Phonola":{"type":"Integrata","ratio":"92,3%"},"Olivetti_P101":{"type":"Integrata","ratio":"45,4%"},"IBM_5100":{"type":"Integrata","ratio":"77,4%"},"HP_85":{"type":"Integrata","ratio":"86,6%"},"TRS-80_Model_100":{"type":"Integrata","ratio":"90,9%"},"Epson_HX20":{"type":"Integrata","ratio":"90,2%"},"Toshiba_T1100":{"type":"Integrata","ratio":"95,5%"},"IBM_ThinkPad_700C":{"type":"Integrata","ratio":"96,3%"},"Elektronika_BK0010":{"type":"Integrata","ratio":"77,1%"},"Microbee_PC85":{"type":"Integrata","ratio":"83,1%"},"Sinclair_PC200":{"type":"Integrata","ratio":"92,8%"},"Amstrad_PC20":{"type":"Integrata","ratio":"92,8%"},"Amstrad_PPC512_S":{"type":"Integrata","ratio":"94,6%"},"Amstrad_PPC512_D":{"type":"Integrata","ratio":"94,6%"},"Amstrad_PPC640_S":{"type":"Integrata","ratio":"94,6%"},"Amstrad_PPC640_D":{"type":"Integrata","ratio":"94,6%"},"Amstrad_CPC_472_UK":{"type":"Integrata","ratio":"65,6%"},"Amstrad_CPC_472_ES":{"type":"Integrata","ratio":"65,6%"},"Amstrad_NC100":{"type":"Integrata","ratio":"96,0%"},"Amstrad_NC150":{"type":"Integrata","ratio":"96,0%"},"Amstrad_NC200":{"type":"Integrata","ratio":"96,0%"},"Amstrad_ALT286":{"type":"Integrata","ratio":"90,6%"},"Amstrad_ALT386SX":{"type":"Integrata","ratio":"90,6%"},"Amstrad_ACL386SX":{"type":"Integrata","ratio":"90,6%"},"Amstrad_ANB386SX":{"type":"Integrata","ratio":"97,3%"},"Philips_VG-8020":{"type":"Integrata","ratio":"89,6%"},"Sinclair_QL":{"type":"Integrata","ratio":"67,1%"},"TI-99_4A":{"type":"Integrata","ratio":"59,1%"},"TRS-80_Color_Computer_1":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_1_Logo_SX":{"type":"Integrata","ratio":"72,6%"},"TRS-80_Color_Computer_2":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Color_Computer_2_64K":{"type":"Integrata","ratio":"71,8%"},"TRS-80_Model_I":{"type":"Integrata","ratio":"64,6%"},"TRS-80_Model_I_Keypad":{"type":"Integrata","ratio":"83,2%"},"Timex_Computer_2048":{"type":"Integrata","ratio":"85,2%"},"Timex_Computer_2068_Black":{"type":"Integrata","ratio":"62,7%"},"Timex_Computer_2068_Silver":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_2068":{"type":"Integrata","ratio":"62,7%"},"Timex_Sinclair_1000":{"type":"Integrata","ratio":"88,0%"},"Timex_Sinclair_1500":{"type":"Integrata","ratio":"90,5%"},"ZX80":{"type":"Integrata","ratio":"83,9%"},"ZX81":{"type":"Integrata","ratio":"88,0%"},"ZX_Spectrum_128K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_128K_Colori_48K":{"type":"Integrata","ratio":"75,2%"},"ZX_Spectrum_48K":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Issue_1":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Portogallo":{"type":"Integrata","ratio":"93,6%"},"ZX_Spectrum_Plus":{"type":"Integrata","ratio":"81,1%"},"ZX_Spectrum_Plus2":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus2_AB":{"type":"Integrata","ratio":"59,0%"},"ZX_Spectrum_Plus3":{"type":"Integrata","ratio":"62,2%"}};
 const mouseSizes = {"PowerBook_DuoDockII_280c":{"w":62,"h":106,"estimated":false},"PowerBook_DuoDock_230":{"w":53,"h":97,"estimated":false},"Macintosh_XL":{"w":68,"h":88,"estimated":true},"Lisa_2_10":{"w":68,"h":88,"estimated":true},"Lisa_2_5":{"w":68,"h":88,"estimated":true},"Lisa_2":{"w":68,"h":88,"estimated":true},"Lisa_1":{"w":68,"h":88,"estimated":true},"Mac_mini_G4":{"w":59,"h":114,"estimated":true},"iMac_G5_iSight_20":{"w":59,"h":114,"estimated":true},"iMac_G5_iSight_17":{"w":59,"h":114,"estimated":true},"iMac_G5_20":{"w":59,"h":114,"estimated":true},"iMac_G5_17":{"w":59,"h":114,"estimated":true},"eMac_1420":{"w":59,"h":114,"estimated":true},"eMac_700":{"w":59,"h":114,"estimated":true},"iMac_G4_20":{"w":59,"h":114,"estimated":true},"iMac_G4_17":{"w":59,"h":114,"estimated":true},"iMac_G4_15":{"w":59,"h":114,"estimated":true},"iMac_G3_Blue_Dalmatian":{"w":59,"h":114,"estimated":true},"iMac_G3_Flower_Power":{"w":59,"h":114,"estimated":true},"iMac_G3_Snow":{"w":59,"h":114,"estimated":true},"iMac_G3_Sage":{"w":59,"h":114,"estimated":true},"iMac_G3_Ruby":{"w":59,"h":114,"estimated":true},"iMac_G3_Indigo":{"w":59,"h":114,"estimated":true},"iMac_G3_Graphite":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Grape":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Strawberry":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Tangerine":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Lime":{"w":75,"h":75,"estimated":false},"iMac_G3_Slot_Blueberry":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Grape":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Strawberry":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Tangerine":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Lime":{"w":75,"h":75,"estimated":false},"iMac_G3_Tray_Blueberry":{"w":75,"h":75,"estimated":false},"iMac_G3_Bondi_Blue":{"w":75,"h":75,"estimated":false},"Power_Macintosh_G5":{"w":59,"h":114,"estimated":true},"Power_Macintosh_G4_Mirrored_Drive_Doors":{"w":59,"h":114,"estimated":true},"Power_Macintosh_G4_Quicksilver":{"w":59,"h":114,"estimated":true},"Power_Macintosh_G4_Cube":{"w":59,"h":114,"estimated":true},"Power_Macintosh_G4_Graphite":{"w":75,"h":75,"estimated":false},"Power_Macintosh_G3_Blue_and_White":{"w":75,"h":75,"estimated":false},"Power_Macintosh_G3_Minitower":{"w":62,"h":106,"estimated":false},"Power_Macintosh_G3_Desktop":{"w":62,"h":106,"estimated":false},"Power_Macintosh_6500":{"w":62,"h":106,"estimated":false},"Power_Macintosh_4400":{"w":62,"h":106,"estimated":false},"Power_Macintosh_9600":{"w":62,"h":106,"estimated":false},"Power_Macintosh_8600":{"w":62,"h":106,"estimated":false},"Power_Macintosh_9500":{"w":62,"h":106,"estimated":false},"Power_Macintosh_8500":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7300":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7600":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7500":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7200":{"w":62,"h":106,"estimated":false},"Power_Macintosh_8100":{"w":62,"h":106,"estimated":false},"Power_Macintosh_7100":{"w":62,"h":106,"estimated":false},"Power_Macintosh_6100":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_6400":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_6360":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_6300":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_6200":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_630":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_600":{"w":53,"h":97,"estimated":false},"Macintosh_Performa_475":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_460":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_450":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_400":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_630":{"w":62,"h":106,"estimated":false},"Macintosh_Centris_660AV":{"w":62,"h":106,"estimated":false},"Macintosh_Centris_650":{"w":62,"h":106,"estimated":false},"Macintosh_Centris_610":{"w":62,"h":106,"estimated":false},"Macintosh_128K":{"w":62,"h":97,"estimated":false},"Macintosh_Plus_Beige":{"w":62,"h":97,"estimated":false},"Macintosh_512Ke":{"w":62,"h":97,"estimated":false},"Macintosh_Plus_Platino":{"w":62,"h":97,"estimated":false},"Macintosh_SE_Dual":{"w":53,"h":97,"estimated":false},"Macintosh_SE_HD":{"w":53,"h":97,"estimated":false},"Macintosh_SE30":{"w":53,"h":97,"estimated":false},"Macintosh_SE_FDHD":{"w":53,"h":97,"estimated":false},"Macintosh_Classic":{"w":53,"h":97,"estimated":false},"Macintosh_ClassicII":{"w":53,"h":97,"estimated":false},"Macintosh_II":{"w":53,"h":97,"estimated":false},"Macintosh_IIx":{"w":53,"h":97,"estimated":false},"Macintosh_IIcx":{"w":53,"h":97,"estimated":false},"Macintosh_IIci":{"w":53,"h":97,"estimated":false},"Macintosh_IIfx":{"w":53,"h":97,"estimated":false},"Macintosh_IIsi":{"w":53,"h":97,"estimated":false},"Macintosh_LC_originale":{"w":53,"h":97,"estimated":false},"Macintosh_LC_II":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_700":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_900":{"w":53,"h":97,"estimated":false},"Macintosh_Quadra_950":{"w":53,"h":97,"estimated":false},"Macintosh_IIvi":{"w":53,"h":97,"estimated":false},"Macintosh_IIvx":{"w":53,"h":97,"estimated":false},"Macintosh_LC_III":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_800":{"w":62,"h":106,"estimated":false},"Macintosh_Color_Classic":{"w":62,"h":106,"estimated":false},"Macintosh_LC_520":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_840AV":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_660AV":{"w":62,"h":106,"estimated":false},"Macintosh_LC_IIIPlus":{"w":62,"h":106,"estimated":false},"Macintosh_LC_475":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_605":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_610":{"w":62,"h":106,"estimated":false},"Macintosh_Quadra_650":{"w":62,"h":106,"estimated":false},"Macintosh_Color_ClassicII":{"w":62,"h":106,"estimated":false},"Macintosh_TV":{"w":62,"h":106,"estimated":false},"Macintosh_LC_550":{"w":62,"h":106,"estimated":false},"Macintosh_LC_575":{"w":62,"h":106,"estimated":false},"Macintosh_LC_580":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5200":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5300":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5400_120":{"w":62,"h":106,"estimated":false},"Macintosh_Performa_5400_180":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5400_180":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5500_225":{"w":62,"h":106,"estimated":false},"Power_Macintosh_5500_275":{"w":62,"h":106,"estimated":false},"Power_Macintosh_G3_AIO":{"w":62,"h":106,"estimated":false},"Amiga_1000":{"w":67,"h":108,"estimated":true},"Amiga_500_Prima_serie":{"w":67,"h":108,"estimated":true},"Amiga_500":{"w":67,"h":108,"estimated":true},"Amiga_500_A500":{"w":67,"h":108,"estimated":true},"Amiga_500_Plus":{"w":67,"h":108,"estimated":true},"Amiga_2000":{"w":67,"h":108,"estimated":true},"Amiga_2000_1500":{"w":67,"h":108,"estimated":true},"Amiga_2000_2500":{"w":67,"h":108,"estimated":true},"Amiga_3000":{"w":65,"h":103,"estimated":true},"Amiga_3000_T":{"w":65,"h":103,"estimated":true},"Amiga_3000_UX":{"w":65,"h":103,"estimated":true},"Amiga_600":{"w":67,"h":108,"estimated":true},"Amiga_600_HD":{"w":67,"h":108,"estimated":true},"Amiga_1200":{"w":60,"h":105,"estimated":true},"Amiga_1200_HD":{"w":60,"h":105,"estimated":true},"Amiga_4000":{"w":60,"h":105,"estimated":true},"Amiga_4000_030":{"w":60,"h":105,"estimated":true},"Amiga_4000_T":{"w":60,"h":105,"estimated":true},"Commodore_CDTV":{"w":60,"h":105,"estimated":true},"Atari_ST_520ST":{"w":62,"h":99,"estimated":false},"Atari_ST_260ST":{"w":62,"h":99,"estimated":false},"Atari_ST_520STplus":{"w":62,"h":99,"estimated":false},"Atari_ST_520STM":{"w":62,"h":99,"estimated":false},"Atari_ST_520STF":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STF":{"w":62,"h":99,"estimated":false},"Atari_ST_520STFM":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STFM":{"w":62,"h":99,"estimated":false},"Atari_ST_520STE":{"w":62,"h":99,"estimated":false},"Atari_ST_1040STE":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_ST2":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_ST4":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_1":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_2":{"w":62,"h":99,"estimated":false},"Atari_Mega_ST_4":{"w":62,"h":99,"estimated":false},"Atari_Mega_STE":{"w":62,"h":99,"estimated":false},"Atari_TT030":{"w":62,"h":99,"estimated":false},"Atari_Falcon030":{"w":62,"h":99,"estimated":false},"Atari_ATW800":{"w":62,"h":99,"estimated":false},"IBM_PS2_30":{"w":62,"h":103,"estimated":true},"IBM_PS2_50":{"w":62,"h":103,"estimated":true},"IBM_PS2_60":{"w":62,"h":103,"estimated":true},"IBM_PS2_70":{"w":62,"h":103,"estimated":true},"IBM_PS2_80":{"w":62,"h":103,"estimated":true},"Sharp_X68000":{"w":73,"h":105,"estimated":true},"Sharp_CompactXVI":{"w":63,"h":97,"estimated":true},"SGI_Personal_IRIS_4D35":{"w":66,"h":104,"estimated":true},"SGI_Indigo":{"w":65,"h":103,"estimated":true},"SGI_Indy":{"w":64,"h":111,"estimated":true},"SGI_Indigo2":{"w":64,"h":111,"estimated":true},"SGI_Indigo2Impact":{"w":64,"h":111,"estimated":true},"Sun_3_60":{"w":70,"h":101,"estimated":true},"Sun_SPARCstation_1":{"w":70,"h":101,"estimated":true},"Sun_SPARCstation_IPC":{"w":70,"h":101,"estimated":true},"Sun_SPARCstation_10":{"w":68,"h":100,"estimated":true},"Sun_SPARCstation_20":{"w":68,"h":100,"estimated":true},"Sun_Ultra_1":{"w":68,"h":100,"estimated":true},"Apple_IIGS":{"w":53,"h":97,"estimated":false},"BBC_Master_AIV":{"w":104,"h":178,"estimated":true},"Acorn_Archimedes_A305":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A310":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A440":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A410rev1":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A420rev1":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A440rev1":{"w":64,"h":101,"estimated":true},"Acorn_A3000":{"w":64,"h":101,"estimated":true},"Acorn_Archimedes_A540":{"w":64,"h":101,"estimated":true},"Acorn_A5000":{"w":64,"h":101,"estimated":true},"Acorn_A4":{"w":64,"h":101,"estimated":true},"Acorn_A3010":{"w":64,"h":101,"estimated":true},"Acorn_A3020":{"w":64,"h":101,"estimated":true},"Acorn_A4000":{"w":64,"h":101,"estimated":true},"Acorn_RiscPC_600":{"w":65,"h":108,"estimated":true},"Acorn_RiscPC_Duo600":{"w":65,"h":108,"estimated":true},"Acorn_RiscPC_700":{"w":65,"h":108,"estimated":true},"Acorn_A7000":{"w":65,"h":108,"estimated":true},"Acorn_RiscPC_StrongARM":{"w":65,"h":108,"estimated":true},"Acorn_A7000plus":{"w":65,"h":108,"estimated":true},"Thomson_TO9":{"w":60,"h":98,"estimated":true},"Thomson_TO9plus":{"w":62,"h":100,"estimated":true},"NeXT_Computer":{"w":60,"h":86,"estimated":false},"NeXTcube":{"w":60,"h":86,"estimated":false},"NeXTstation":{"w":60,"h":86,"estimated":false},"NeXTcubeTurbo":{"w":60,"h":86,"estimated":false},"NeXTstationTurbo":{"w":68,"h":84,"estimated":true},"NeXTstationColor":{"w":60,"h":86,"estimated":false},"NeXTstationTurboColor":{"w":68,"h":84,"estimated":true}};
 const monitorViews = {
   "Mac_mini_G4": {
@@ -7572,6 +7707,120 @@ const monitorViews = {
     "name": "Amstrad · VGA compatto",
     "path": "SVG/Monitor/Amstrad_PC4386SX_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Amstrad_PC4386SX_monitor.webp"
+  },
+  "Amstrad_PC1000_1286": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC1000_1286_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC1000_1286_monitor.webp"
+  },
+  "Amstrad_PC1000_1386": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC1000_1386_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC1000_1386_monitor.webp"
+  },
+  "Amstrad_PC2000_2086S": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC2000_2086S_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC2000_2086S_monitor.webp"
+  },
+  "Amstrad_PC2000_2086HD": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC2000_2086HD_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC2000_2086HD_monitor.webp"
+  },
+  "Amstrad_PC2000_2286": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC2000_2286_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC2000_2286_monitor.webp"
+  },
+  "Amstrad_PC2000_2386": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC2000_2386_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC2000_2386_monitor.webp"
+  },
+  "Amstrad_PC3000_3086": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC3000_3086_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC3000_3086_monitor.webp"
+  },
+  "Amstrad_PC3000_3286": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC3000_3286_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC3000_3286_monitor.webp"
+  },
+  "Amstrad_PC3000_3386SX": {
+    "display": "AmPC2",
+    "name": "Amstrad · VGA serie 2000",
+    "path": "SVG/Monitor/Amstrad_PC3000_3386SX_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC3000_3386SX_monitor.webp"
+  },
+  "Amstrad_PC5000_5086": {
+    "display": "AmPC5",
+    "name": "Amstrad · VGA analogico",
+    "path": "SVG/Monitor/Amstrad_PC5000_5086_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC5000_5086_monitor.webp"
+  },
+  "Amstrad_PC5000_5286": {
+    "display": "AmPC5",
+    "name": "Amstrad · VGA analogico",
+    "path": "SVG/Monitor/Amstrad_PC5000_5286_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC5000_5286_monitor.webp"
+  },
+  "Amstrad_PC8486": {
+    "display": "AmPC5",
+    "name": "Amstrad · VGA analogico",
+    "path": "SVG/Monitor/Amstrad_PC8486_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC8486_monitor.webp"
+  },
+  "Amstrad_PC7000_7286": {
+    "display": "AmPC7",
+    "name": "Amstrad · SVGA serie 7000",
+    "path": "SVG/Monitor/Amstrad_PC7000_7286_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC7000_7286_monitor.webp"
+  },
+  "Amstrad_PC7000_7386SX": {
+    "display": "AmPC7",
+    "name": "Amstrad · SVGA serie 7000",
+    "path": "SVG/Monitor/Amstrad_PC7000_7386SX_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC7000_7386SX_monitor.webp"
+  },
+  "Amstrad_PC7000_7486SLC": {
+    "display": "AmPC7",
+    "name": "Amstrad · SVGA serie 7000",
+    "path": "SVG/Monitor/Amstrad_PC7000_7486SLC_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC7000_7486SLC_monitor.webp"
+  },
+  "Amstrad_PC6486SX": {
+    "display": "AmPC9",
+    "name": "Amstrad · SVGA",
+    "path": "SVG/Monitor/Amstrad_PC6486SX_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC6486SX_monitor.webp"
+  },
+  "Amstrad_PC9000_9486": {
+    "display": "AmPC9",
+    "name": "Amstrad · SVGA",
+    "path": "SVG/Monitor/Amstrad_PC9000_9486_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC9000_9486_monitor.webp"
+  },
+  "Amstrad_PC9000_9555i": {
+    "display": "AmPC9",
+    "name": "Amstrad · SVGA",
+    "path": "SVG/Monitor/Amstrad_PC9000_9555i_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC9000_9555i_monitor.webp"
+  },
+  "Amstrad_PC9000_9486i": {
+    "display": "Multimedia9",
+    "name": "Amstrad · SVGA e diffusori",
+    "path": "SVG/Monitor/Amstrad_PC9000_9486i_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Amstrad_PC9000_9486i_monitor.webp"
   },
   "Philips_VG5000_Philips": {
     "display": "CM8500",
@@ -13640,6 +13889,273 @@ const powerViews = {
     "path": "SVG/Accesi/Amstrad_PDA600_schermo_acceso.svg",
     "label": "PenPad · Diary · 240 × 320"
   },
+  "SVG/Amstrad_PC1000_1286.svg": {
+    "path": "SVG/Accesi/Amstrad_PC1000_1286_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC1000_1286_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC1000_1286_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC1000_1286_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS da floppy · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC1000_1286_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC1000_1286_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC1000_1286_frontale_acceso.svg"
+  },
+  "SVG/Amstrad_PC1000_1386.svg": {
+    "path": "SVG/Accesi/Amstrad_PC1000_1386_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC1000_1386_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC1000_1386_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC1000_1386_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS da floppy · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC1000_1386_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC1000_1386_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC1000_1386_frontale_acceso.svg"
+  },
+  "SVG/Amstrad_PC2000_2086S.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2086S_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC2000_2086S_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC2000_2086S_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2086S_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS da floppy · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC2000_2086S_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC2000_2086S_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2086S_frontale_acceso.svg"
+  },
+  "SVG/Amstrad_PC2000_2086HD.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2086HD_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC2000_2086HD_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC2000_2086HD_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2086HD_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC2000_2086HD_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC2000_2086HD_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2086HD_frontale_acceso.svg"
+  },
+  "SVG/Amstrad_PC2000_2286.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2286_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC2000_2286_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC2000_2286_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2286_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC2000_2286_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC2000_2286_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2286_frontale_acceso.svg"
+  },
+  "SVG/Amstrad_PC2000_2386.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2386_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC2000_2386_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC2000_2386_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2386_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC2000_2386_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC2000_2386_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC2000_2386_frontale_acceso.svg"
+  },
+  "SVG/Amstrad_PC3000_3086.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3086_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC3000_3086_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC3000_3086_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3086_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC3000_3086_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC3000_3086_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3086_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC3000_3086_lettore.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3086_lettore_acceso.svg"
+  },
+  "SVG/Amstrad_PC3000_3286.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3286_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC3000_3286_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC3000_3286_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3286_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC3000_3286_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC3000_3286_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3286_frontale_acceso.svg"
+  },
+  "SVG/Amstrad_PC3000_3386SX.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3386SX_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC3000_3386SX_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC3000_3386SX_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3386SX_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC3000_3386SX_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC3000_3386SX_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3386SX_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC3000_3386SX_lettore.svg": {
+    "path": "SVG/Accesi/Amstrad_PC3000_3386SX_lettore_acceso.svg"
+  },
+  "SVG/Amstrad_PC5000_5086.svg": {
+    "path": "SVG/Accesi/Amstrad_PC5000_5086_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC5000_5086_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC5000_5086_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC5000_5086_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS 5.0 · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC5000_5086_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC5000_5086_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC5000_5086_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC5000_5086_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC5000_5086_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC5000_5286.svg": {
+    "path": "SVG/Accesi/Amstrad_PC5000_5286_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC5000_5286_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC5000_5286_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC5000_5286_monitor_acceso.svg",
+    "label": "Amstrad · MS-DOS 5.0 · 640 × 400",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC5000_5286_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC5000_5286_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC5000_5286_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC5000_5286_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC5000_5286_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC8486.svg": {
+    "path": "SVG/Accesi/Amstrad_PC8486_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC8486_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC8486_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC8486_monitor_acceso.svg",
+    "label": "Windows · Program Manager · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC8486_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC8486_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC8486_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC8486_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC8486_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC7000_7286.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7286_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC7000_7286_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC7000_7286_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7286_monitor_acceso.svg",
+    "label": "Amstrad Desktop · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC7000_7286_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC7000_7286_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7286_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC7000_7286_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7286_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC7000_7386SX.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7386SX_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC7000_7386SX_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC7000_7386SX_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7386SX_monitor_acceso.svg",
+    "label": "Amstrad Desktop · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC7000_7386SX_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC7000_7386SX_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7386SX_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC7000_7386SX_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7386SX_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC7000_7486SLC.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7486SLC_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC7000_7486SLC_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC7000_7486SLC_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7486SLC_monitor_acceso.svg",
+    "label": "Windows · Program Manager · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC7000_7486SLC_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC7000_7486SLC_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7486SLC_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC7000_7486SLC_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC7000_7486SLC_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC6486SX.svg": {
+    "path": "SVG/Accesi/Amstrad_PC6486SX_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC6486SX_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC6486SX_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC6486SX_monitor_acceso.svg",
+    "label": "Windows · Program Manager · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC6486SX_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC6486SX_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC6486SX_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC6486SX_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC6486SX_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC9000_9486.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC9000_9486_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC9000_9486_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486_monitor_acceso.svg",
+    "label": "Windows · Program Manager · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC9000_9486_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC9000_9486_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC9000_9486_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC9000_9555i.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9555i_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC9000_9555i_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC9000_9555i_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9555i_monitor_acceso.svg",
+    "label": "Windows · Program Manager · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC9000_9555i_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC9000_9555i_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9555i_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC9000_9555i_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9555i_tastiera_acceso.svg"
+  },
+  "SVG/Amstrad_PC9000_9486i.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486i_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC9000_9486i_acceso.webp"
+  },
+  "SVG/Monitor/Amstrad_PC9000_9486i_monitor.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486i_monitor_acceso.svg",
+    "label": "Windows · Program Manager · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Amstrad_PC9000_9486i_monitor_acceso.webp"
+  },
+  "SVG/More/Amstrad_PC9000_9486i_diffusori.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486i_diffusori_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC9000_9486i_frontale.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486i_frontale_acceso.svg"
+  },
+  "SVG/More/Amstrad_PC9000_9486i_tastiera.svg": {
+    "path": "SVG/Accesi/Amstrad_PC9000_9486i_tastiera_acceso.svg"
+  },
   "SVG/Philips_VG5000_Philips.svg": {
     "path": "SVG/Accesi/Philips_VG5000_Philips_acceso.svg",
     "thumb": "gallery/thumbs/Accesi/Philips_VG5000_Philips_acceso.webp"
@@ -19203,6 +19719,8 @@ const assetVersions = {
   "SVG/Amstrad_NC100.svg": "870dd0fb6e38",
   "SVG/Amstrad_NC150.svg": "ac43353fb334",
   "SVG/Amstrad_NC200.svg": "d8fa4f31e43c",
+  "SVG/Amstrad_PC1000_1286.svg": "d4aa636c13d5",
+  "SVG/Amstrad_PC1000_1386.svg": "356fe487c549",
   "SVG/Amstrad_PC1512DD.svg": "b9a876c6dd54",
   "SVG/Amstrad_PC1512DD_HD10.svg": "08728635db7f",
   "SVG/Amstrad_PC1512DD_HD20.svg": "7a53c9df9e41",
@@ -19212,7 +19730,24 @@ const assetVersions = {
   "SVG/Amstrad_PC1640_HD30.svg": "905b06749f62",
   "SVG/Amstrad_PC1640_SD.svg": "7132b64df33f",
   "SVG/Amstrad_PC20.svg": "e2380fa51863",
+  "SVG/Amstrad_PC2000_2086HD.svg": "9b5458edaa33",
+  "SVG/Amstrad_PC2000_2086S.svg": "7800811a618b",
+  "SVG/Amstrad_PC2000_2286.svg": "13777a9efc0e",
+  "SVG/Amstrad_PC2000_2386.svg": "b8dd4ba1c9e7",
+  "SVG/Amstrad_PC3000_3086.svg": "21c1f132d1e3",
+  "SVG/Amstrad_PC3000_3286.svg": "2582768431e4",
+  "SVG/Amstrad_PC3000_3386SX.svg": "fa4402fa40e8",
   "SVG/Amstrad_PC4386SX.svg": "5e2fea3c9ed3",
+  "SVG/Amstrad_PC5000_5086.svg": "a00d3d925149",
+  "SVG/Amstrad_PC5000_5286.svg": "0b9cf3495232",
+  "SVG/Amstrad_PC6486SX.svg": "26ed387d6781",
+  "SVG/Amstrad_PC7000_7286.svg": "8f12a5d2404d",
+  "SVG/Amstrad_PC7000_7386SX.svg": "7872dbe6c31f",
+  "SVG/Amstrad_PC7000_7486SLC.svg": "fc3051cde7f6",
+  "SVG/Amstrad_PC8486.svg": "736d65a8ef24",
+  "SVG/Amstrad_PC9000_9486.svg": "4bf1e30a6b79",
+  "SVG/Amstrad_PC9000_9486i.svg": "c1f3b4b77e5f",
+  "SVG/Amstrad_PC9000_9555i.svg": "6ec8f6a0d49d",
   "SVG/Amstrad_PCW_10.svg": "0ed0acf22d33",
   "SVG/Amstrad_PCW_16.svg": "87ce317e6ff0",
   "SVG/Amstrad_PCW_8256.svg": "0c01e1bb8867",
@@ -20274,6 +20809,16 @@ const assetVersions = {
   "SVG/More/Amstrad_NC150_tastiera.svg": "c53e75bd3f2f",
   "SVG/More/Amstrad_NC200_schermo.svg": "03b8dc837ede",
   "SVG/More/Amstrad_NC200_tastiera.svg": "6db99a0c1aca",
+  "SVG/More/Amstrad_PC1000_1286_frontale.svg": "358154f17c5a",
+  "SVG/More/Amstrad_PC1000_1286_lettore.svg": "d724a61a4d4a",
+  "SVG/More/Amstrad_PC1000_1286_targhetta.svg": "c46b39a23e00",
+  "SVG/More/Amstrad_PC1000_1286_tastiera.svg": "ec56ec711027",
+  "SVG/More/Amstrad_PC1000_1286_unita.svg": "5361de51f881",
+  "SVG/More/Amstrad_PC1000_1386_frontale.svg": "57ba1ec01199",
+  "SVG/More/Amstrad_PC1000_1386_lettore.svg": "a3511792d042",
+  "SVG/More/Amstrad_PC1000_1386_targhetta.svg": "10474385d244",
+  "SVG/More/Amstrad_PC1000_1386_tastiera.svg": "489a70149a56",
+  "SVG/More/Amstrad_PC1000_1386_unita.svg": "4706504f3281",
   "SVG/More/Amstrad_PC1512DD_HD10_frontale.svg": "2ae6495769dd",
   "SVG/More/Amstrad_PC1512DD_HD10_lettore.svg": "57ef55950fb1",
   "SVG/More/Amstrad_PC1512DD_HD10_targhetta.svg": "7794f8291e97",
@@ -20314,13 +20859,100 @@ const assetVersions = {
   "SVG/More/Amstrad_PC1640_SD_targhetta.svg": "1fce1b0c0bb9",
   "SVG/More/Amstrad_PC1640_SD_tastiera.svg": "c70c1de4fe8e",
   "SVG/More/Amstrad_PC1640_SD_unita.svg": "77a6b41fc721",
+  "SVG/More/Amstrad_PC2000_2086HD_frontale.svg": "89badd19141c",
+  "SVG/More/Amstrad_PC2000_2086HD_lettore.svg": "d2b7cd38e896",
+  "SVG/More/Amstrad_PC2000_2086HD_targhetta.svg": "6221312860b6",
+  "SVG/More/Amstrad_PC2000_2086HD_tastiera.svg": "7bd74878f57f",
+  "SVG/More/Amstrad_PC2000_2086HD_unita.svg": "1ad07ad1ac94",
+  "SVG/More/Amstrad_PC2000_2086S_frontale.svg": "ca51727e7fdb",
+  "SVG/More/Amstrad_PC2000_2086S_lettore.svg": "545d10255422",
+  "SVG/More/Amstrad_PC2000_2086S_targhetta.svg": "72d57e2aa3de",
+  "SVG/More/Amstrad_PC2000_2086S_tastiera.svg": "3f16eb1c8721",
+  "SVG/More/Amstrad_PC2000_2086S_unita.svg": "34f22b1f69e5",
+  "SVG/More/Amstrad_PC2000_2286_frontale.svg": "675126988f97",
+  "SVG/More/Amstrad_PC2000_2286_lettore.svg": "311306518c94",
+  "SVG/More/Amstrad_PC2000_2286_targhetta.svg": "49302737c76a",
+  "SVG/More/Amstrad_PC2000_2286_tastiera.svg": "95bf09c5d91b",
+  "SVG/More/Amstrad_PC2000_2286_unita.svg": "442aee182789",
+  "SVG/More/Amstrad_PC2000_2386_frontale.svg": "7917737bbc1d",
+  "SVG/More/Amstrad_PC2000_2386_lettore.svg": "35eeec702ebc",
+  "SVG/More/Amstrad_PC2000_2386_targhetta.svg": "88afeb5ed5f6",
+  "SVG/More/Amstrad_PC2000_2386_tastiera.svg": "866374b81b09",
+  "SVG/More/Amstrad_PC2000_2386_unita.svg": "17970015e832",
   "SVG/More/Amstrad_PC20_fianco.svg": "0ad5a9800c2e",
   "SVG/More/Amstrad_PC20_targhetta.svg": "ccb4eb40c7bb",
   "SVG/More/Amstrad_PC20_tastiera.svg": "961233bea0cc",
+  "SVG/More/Amstrad_PC3000_3086_frontale.svg": "5a33be0c2600",
+  "SVG/More/Amstrad_PC3000_3086_lettore.svg": "47ef8ecf5e6f",
+  "SVG/More/Amstrad_PC3000_3086_targhetta.svg": "cba8453a6647",
+  "SVG/More/Amstrad_PC3000_3086_tastiera.svg": "c8e98d1cd5d5",
+  "SVG/More/Amstrad_PC3000_3086_unita.svg": "9fed592dd80d",
+  "SVG/More/Amstrad_PC3000_3286_frontale.svg": "6ccb546349bb",
+  "SVG/More/Amstrad_PC3000_3286_lettore.svg": "7e64d263b7e9",
+  "SVG/More/Amstrad_PC3000_3286_targhetta.svg": "71d6d3b4e7eb",
+  "SVG/More/Amstrad_PC3000_3286_tastiera.svg": "52e14fa3b761",
+  "SVG/More/Amstrad_PC3000_3286_unita.svg": "e5aeb5d7be2b",
+  "SVG/More/Amstrad_PC3000_3386SX_frontale.svg": "d1040c6e8c0d",
+  "SVG/More/Amstrad_PC3000_3386SX_lettore.svg": "34d2b907c701",
+  "SVG/More/Amstrad_PC3000_3386SX_targhetta.svg": "56d8e7e1685a",
+  "SVG/More/Amstrad_PC3000_3386SX_tastiera.svg": "0c1046b08b7b",
+  "SVG/More/Amstrad_PC3000_3386SX_unita.svg": "65e0a7e5e4fd",
   "SVG/More/Amstrad_PC4386SX_frontale.svg": "76576a4c1696",
   "SVG/More/Amstrad_PC4386SX_targhetta.svg": "655f2a49819f",
   "SVG/More/Amstrad_PC4386SX_tastiera.svg": "cdb78d4bb125",
   "SVG/More/Amstrad_PC4386SX_unita.svg": "50a155a5c54f",
+  "SVG/More/Amstrad_PC5000_5086_frontale.svg": "73843f1269e7",
+  "SVG/More/Amstrad_PC5000_5086_lettore.svg": "4ad7e01e5f3c",
+  "SVG/More/Amstrad_PC5000_5086_targhetta.svg": "91c67a1be9d8",
+  "SVG/More/Amstrad_PC5000_5086_tastiera.svg": "0e31c9c22ac0",
+  "SVG/More/Amstrad_PC5000_5086_unita.svg": "844e51b29b51",
+  "SVG/More/Amstrad_PC5000_5286_frontale.svg": "f15249e3b62b",
+  "SVG/More/Amstrad_PC5000_5286_lettore.svg": "2782e78bc80f",
+  "SVG/More/Amstrad_PC5000_5286_targhetta.svg": "bb332467b6bb",
+  "SVG/More/Amstrad_PC5000_5286_tastiera.svg": "b8399bb00f76",
+  "SVG/More/Amstrad_PC5000_5286_unita.svg": "8adf73afefea",
+  "SVG/More/Amstrad_PC6486SX_frontale.svg": "980270bd9b56",
+  "SVG/More/Amstrad_PC6486SX_lettore.svg": "b7198a6437eb",
+  "SVG/More/Amstrad_PC6486SX_targhetta.svg": "272732d6da2a",
+  "SVG/More/Amstrad_PC6486SX_tastiera.svg": "66c0b076ff6b",
+  "SVG/More/Amstrad_PC6486SX_unita.svg": "21b628c21ed9",
+  "SVG/More/Amstrad_PC7000_7286_frontale.svg": "55342b7e9962",
+  "SVG/More/Amstrad_PC7000_7286_lettore.svg": "c549b155a373",
+  "SVG/More/Amstrad_PC7000_7286_targhetta.svg": "5c6b9fc3ac31",
+  "SVG/More/Amstrad_PC7000_7286_tastiera.svg": "f5c5e4d82e1d",
+  "SVG/More/Amstrad_PC7000_7286_unita.svg": "a2e090938bd8",
+  "SVG/More/Amstrad_PC7000_7386SX_frontale.svg": "da5a5ddc3d63",
+  "SVG/More/Amstrad_PC7000_7386SX_lettore.svg": "c2a0b00720a1",
+  "SVG/More/Amstrad_PC7000_7386SX_targhetta.svg": "67fed739cd39",
+  "SVG/More/Amstrad_PC7000_7386SX_tastiera.svg": "ec8a8259559e",
+  "SVG/More/Amstrad_PC7000_7386SX_unita.svg": "787dcc5f5a03",
+  "SVG/More/Amstrad_PC7000_7486SLC_frontale.svg": "1bfd08110eed",
+  "SVG/More/Amstrad_PC7000_7486SLC_lettore.svg": "91dc70224c0a",
+  "SVG/More/Amstrad_PC7000_7486SLC_targhetta.svg": "99158b62ad00",
+  "SVG/More/Amstrad_PC7000_7486SLC_tastiera.svg": "ed7ceab70fb2",
+  "SVG/More/Amstrad_PC7000_7486SLC_unita.svg": "cf93c47ea48e",
+  "SVG/More/Amstrad_PC8486_frontale.svg": "8f1abe55f0d1",
+  "SVG/More/Amstrad_PC8486_lettore.svg": "2d8493f2a113",
+  "SVG/More/Amstrad_PC8486_targhetta.svg": "5e652f3acfaf",
+  "SVG/More/Amstrad_PC8486_tastiera.svg": "1d2960e4d0e5",
+  "SVG/More/Amstrad_PC8486_unita.svg": "1b796babd4f4",
+  "SVG/More/Amstrad_PC9000_9486_frontale.svg": "760bf8ccf529",
+  "SVG/More/Amstrad_PC9000_9486_lettore.svg": "e9ff7a480c0b",
+  "SVG/More/Amstrad_PC9000_9486_targhetta.svg": "7798bf02bac8",
+  "SVG/More/Amstrad_PC9000_9486_tastiera.svg": "90023966d9e1",
+  "SVG/More/Amstrad_PC9000_9486_unita.svg": "0ed6ce503d69",
+  "SVG/More/Amstrad_PC9000_9486i_cdrom.svg": "e7aacf6323a1",
+  "SVG/More/Amstrad_PC9000_9486i_diffusori.svg": "ba3b59d2fe71",
+  "SVG/More/Amstrad_PC9000_9486i_frontale.svg": "20840aee6fa2",
+  "SVG/More/Amstrad_PC9000_9486i_lettore.svg": "cb09a27d6f78",
+  "SVG/More/Amstrad_PC9000_9486i_targhetta.svg": "93aeaa6d3b52",
+  "SVG/More/Amstrad_PC9000_9486i_tastiera.svg": "a1ff4650b4c0",
+  "SVG/More/Amstrad_PC9000_9486i_unita.svg": "1713f87464b8",
+  "SVG/More/Amstrad_PC9000_9555i_frontale.svg": "a789602d7e4e",
+  "SVG/More/Amstrad_PC9000_9555i_lettore.svg": "5f2f5de6244b",
+  "SVG/More/Amstrad_PC9000_9555i_targhetta.svg": "7c6f4e11578d",
+  "SVG/More/Amstrad_PC9000_9555i_tastiera.svg": "9de75b6eb5c1",
+  "SVG/More/Amstrad_PC9000_9555i_unita.svg": "5d4ac25bd412",
   "SVG/More/Amstrad_PCW_10_lettore.svg": "80bf8d2e9c9c",
   "SVG/More/Amstrad_PCW_10_monitor.svg": "ded243974c4a",
   "SVG/More/Amstrad_PCW_10_targhetta.svg": "f07e0e512baf",
@@ -24589,6 +25221,44 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Amstrad_MegaPC_monitor.webp": "37763ea630d5",
   "SVG/Monitor/Amstrad_PC4386SX_monitor.svg": "4b4fcf4248d2",
   "gallery/thumbs/Monitor/Amstrad_PC4386SX_monitor.webp": "818c5ef5cfe4",
+  "SVG/Monitor/Amstrad_PC1000_1286_monitor.svg": "c93067626631",
+  "gallery/thumbs/Monitor/Amstrad_PC1000_1286_monitor.webp": "0f2994aa0146",
+  "SVG/Monitor/Amstrad_PC1000_1386_monitor.svg": "cd73d0b48263",
+  "gallery/thumbs/Monitor/Amstrad_PC1000_1386_monitor.webp": "724417415d11",
+  "SVG/Monitor/Amstrad_PC2000_2086S_monitor.svg": "2795dbbef586",
+  "gallery/thumbs/Monitor/Amstrad_PC2000_2086S_monitor.webp": "ae88ddc7efbe",
+  "SVG/Monitor/Amstrad_PC2000_2086HD_monitor.svg": "2e776e890d1a",
+  "gallery/thumbs/Monitor/Amstrad_PC2000_2086HD_monitor.webp": "2e673a501a8f",
+  "SVG/Monitor/Amstrad_PC2000_2286_monitor.svg": "1097acd4f268",
+  "gallery/thumbs/Monitor/Amstrad_PC2000_2286_monitor.webp": "477422bd8a1d",
+  "SVG/Monitor/Amstrad_PC2000_2386_monitor.svg": "3afc9937f633",
+  "gallery/thumbs/Monitor/Amstrad_PC2000_2386_monitor.webp": "baa5f2bad052",
+  "SVG/Monitor/Amstrad_PC3000_3086_monitor.svg": "c61c3cd9b5fd",
+  "gallery/thumbs/Monitor/Amstrad_PC3000_3086_monitor.webp": "a1c694ab01fd",
+  "SVG/Monitor/Amstrad_PC3000_3286_monitor.svg": "a7e0b6e63090",
+  "gallery/thumbs/Monitor/Amstrad_PC3000_3286_monitor.webp": "1b13d44c5074",
+  "SVG/Monitor/Amstrad_PC3000_3386SX_monitor.svg": "9d78e7e49289",
+  "gallery/thumbs/Monitor/Amstrad_PC3000_3386SX_monitor.webp": "41bba9038741",
+  "SVG/Monitor/Amstrad_PC5000_5086_monitor.svg": "406dad41272b",
+  "gallery/thumbs/Monitor/Amstrad_PC5000_5086_monitor.webp": "ed1de4e4367e",
+  "SVG/Monitor/Amstrad_PC5000_5286_monitor.svg": "3e74969a4b71",
+  "gallery/thumbs/Monitor/Amstrad_PC5000_5286_monitor.webp": "aa2281f41335",
+  "SVG/Monitor/Amstrad_PC8486_monitor.svg": "f70adf27bd11",
+  "gallery/thumbs/Monitor/Amstrad_PC8486_monitor.webp": "53fa16340ba9",
+  "SVG/Monitor/Amstrad_PC7000_7286_monitor.svg": "ef2ecdb8acd5",
+  "gallery/thumbs/Monitor/Amstrad_PC7000_7286_monitor.webp": "21079ec35328",
+  "SVG/Monitor/Amstrad_PC7000_7386SX_monitor.svg": "31f1036a00d4",
+  "gallery/thumbs/Monitor/Amstrad_PC7000_7386SX_monitor.webp": "1b2afc100da1",
+  "SVG/Monitor/Amstrad_PC7000_7486SLC_monitor.svg": "9b5b58a989ac",
+  "gallery/thumbs/Monitor/Amstrad_PC7000_7486SLC_monitor.webp": "3a2705250ff5",
+  "SVG/Monitor/Amstrad_PC6486SX_monitor.svg": "c6b0da2e281c",
+  "gallery/thumbs/Monitor/Amstrad_PC6486SX_monitor.webp": "a1c64f27a4bb",
+  "SVG/Monitor/Amstrad_PC9000_9486_monitor.svg": "b9a3adcb52cd",
+  "gallery/thumbs/Monitor/Amstrad_PC9000_9486_monitor.webp": "c4ab1cedb767",
+  "SVG/Monitor/Amstrad_PC9000_9555i_monitor.svg": "63169ac4e88d",
+  "gallery/thumbs/Monitor/Amstrad_PC9000_9555i_monitor.webp": "c02d7b5cb987",
+  "SVG/Monitor/Amstrad_PC9000_9486i_monitor.svg": "e3e5263e1610",
+  "gallery/thumbs/Monitor/Amstrad_PC9000_9486i_monitor.webp": "dd2bb67c0cde",
   "SVG/Monitor/Philips_VG5000_Philips_monitor.svg": "32fcf2378c91",
   "gallery/thumbs/Monitor/Philips_VG5000_Philips_monitor.webp": "f461fc69e2f7",
   "SVG/Monitor/Philips_VG5000_Radiola_monitor.svg": "d143d83cc390",
@@ -26796,6 +27466,114 @@ const assetVersions = {
   "SVG/Accesi/Amstrad_PDA600_acceso.svg": "2df82172e6d5",
   "gallery/thumbs/Accesi/Amstrad_PDA600_acceso.webp": "d827baacd693",
   "SVG/Accesi/Amstrad_PDA600_schermo_acceso.svg": "d4d6ac09935c",
+  "SVG/Accesi/Amstrad_PC1000_1286_acceso.svg": "a9bd99189cf6",
+  "gallery/thumbs/Accesi/Amstrad_PC1000_1286_acceso.webp": "1d2bca1ad52e",
+  "SVG/Accesi/Amstrad_PC1000_1286_monitor_acceso.svg": "7b2ebaf070c5",
+  "gallery/thumbs/Accesi/Amstrad_PC1000_1286_monitor_acceso.webp": "234da787ea0b",
+  "SVG/Accesi/Amstrad_PC1000_1286_frontale_acceso.svg": "886fa9fca122",
+  "SVG/Accesi/Amstrad_PC1000_1386_acceso.svg": "593d90183693",
+  "gallery/thumbs/Accesi/Amstrad_PC1000_1386_acceso.webp": "95828717f592",
+  "SVG/Accesi/Amstrad_PC1000_1386_monitor_acceso.svg": "922a2a47d805",
+  "gallery/thumbs/Accesi/Amstrad_PC1000_1386_monitor_acceso.webp": "b36fc4e186ae",
+  "SVG/Accesi/Amstrad_PC1000_1386_frontale_acceso.svg": "a8a6a62ee9c5",
+  "SVG/Accesi/Amstrad_PC2000_2086S_acceso.svg": "060352469238",
+  "gallery/thumbs/Accesi/Amstrad_PC2000_2086S_acceso.webp": "558e6317606a",
+  "SVG/Accesi/Amstrad_PC2000_2086S_monitor_acceso.svg": "fd065638ac36",
+  "gallery/thumbs/Accesi/Amstrad_PC2000_2086S_monitor_acceso.webp": "23417295cef9",
+  "SVG/Accesi/Amstrad_PC2000_2086S_frontale_acceso.svg": "8f300b903d28",
+  "SVG/Accesi/Amstrad_PC2000_2086HD_acceso.svg": "133f03e7b256",
+  "gallery/thumbs/Accesi/Amstrad_PC2000_2086HD_acceso.webp": "3cdfb11d9126",
+  "SVG/Accesi/Amstrad_PC2000_2086HD_monitor_acceso.svg": "cd32b5d6d653",
+  "gallery/thumbs/Accesi/Amstrad_PC2000_2086HD_monitor_acceso.webp": "26e99a705918",
+  "SVG/Accesi/Amstrad_PC2000_2086HD_frontale_acceso.svg": "4dacf5e3d34e",
+  "SVG/Accesi/Amstrad_PC2000_2286_acceso.svg": "f874873e6139",
+  "gallery/thumbs/Accesi/Amstrad_PC2000_2286_acceso.webp": "e2dfa4e5b699",
+  "SVG/Accesi/Amstrad_PC2000_2286_monitor_acceso.svg": "9a67a29519f5",
+  "gallery/thumbs/Accesi/Amstrad_PC2000_2286_monitor_acceso.webp": "6b62f7c4dd89",
+  "SVG/Accesi/Amstrad_PC2000_2286_frontale_acceso.svg": "ef257c99a2fc",
+  "SVG/Accesi/Amstrad_PC2000_2386_acceso.svg": "ac7493f2efe9",
+  "gallery/thumbs/Accesi/Amstrad_PC2000_2386_acceso.webp": "225220d729f0",
+  "SVG/Accesi/Amstrad_PC2000_2386_monitor_acceso.svg": "fdce295dfb0d",
+  "gallery/thumbs/Accesi/Amstrad_PC2000_2386_monitor_acceso.webp": "356e71206821",
+  "SVG/Accesi/Amstrad_PC2000_2386_frontale_acceso.svg": "a97f257fee5b",
+  "SVG/Accesi/Amstrad_PC3000_3086_acceso.svg": "d305e61ddf34",
+  "gallery/thumbs/Accesi/Amstrad_PC3000_3086_acceso.webp": "59dbca02b47b",
+  "SVG/Accesi/Amstrad_PC3000_3086_monitor_acceso.svg": "be7525f36780",
+  "gallery/thumbs/Accesi/Amstrad_PC3000_3086_monitor_acceso.webp": "219a115f7d82",
+  "SVG/Accesi/Amstrad_PC3000_3086_frontale_acceso.svg": "8eefc41975ba",
+  "SVG/Accesi/Amstrad_PC3000_3086_lettore_acceso.svg": "e9d926821af5",
+  "SVG/Accesi/Amstrad_PC3000_3286_acceso.svg": "68557348eb1e",
+  "gallery/thumbs/Accesi/Amstrad_PC3000_3286_acceso.webp": "cff20ad1f763",
+  "SVG/Accesi/Amstrad_PC3000_3286_monitor_acceso.svg": "182bb085b9b2",
+  "gallery/thumbs/Accesi/Amstrad_PC3000_3286_monitor_acceso.webp": "7f0c854f0736",
+  "SVG/Accesi/Amstrad_PC3000_3286_frontale_acceso.svg": "28904e509b38",
+  "SVG/Accesi/Amstrad_PC3000_3386SX_acceso.svg": "686f1aed580e",
+  "gallery/thumbs/Accesi/Amstrad_PC3000_3386SX_acceso.webp": "dd7893bf6d7a",
+  "SVG/Accesi/Amstrad_PC3000_3386SX_monitor_acceso.svg": "657d8a638f97",
+  "gallery/thumbs/Accesi/Amstrad_PC3000_3386SX_monitor_acceso.webp": "c0799eff1780",
+  "SVG/Accesi/Amstrad_PC3000_3386SX_frontale_acceso.svg": "534941f4e32e",
+  "SVG/Accesi/Amstrad_PC3000_3386SX_lettore_acceso.svg": "b054dd32599e",
+  "SVG/Accesi/Amstrad_PC5000_5086_acceso.svg": "99e17d982a49",
+  "gallery/thumbs/Accesi/Amstrad_PC5000_5086_acceso.webp": "50bea50459d5",
+  "SVG/Accesi/Amstrad_PC5000_5086_monitor_acceso.svg": "71521b335d83",
+  "gallery/thumbs/Accesi/Amstrad_PC5000_5086_monitor_acceso.webp": "e11f96cf1738",
+  "SVG/Accesi/Amstrad_PC5000_5086_frontale_acceso.svg": "eda10cef7aa8",
+  "SVG/Accesi/Amstrad_PC5000_5086_tastiera_acceso.svg": "8016fae40db2",
+  "SVG/Accesi/Amstrad_PC5000_5286_acceso.svg": "d0c014f7fd9e",
+  "gallery/thumbs/Accesi/Amstrad_PC5000_5286_acceso.webp": "6e1d934f7051",
+  "SVG/Accesi/Amstrad_PC5000_5286_monitor_acceso.svg": "5f46c09b4520",
+  "gallery/thumbs/Accesi/Amstrad_PC5000_5286_monitor_acceso.webp": "189eddf30af3",
+  "SVG/Accesi/Amstrad_PC5000_5286_frontale_acceso.svg": "0ccf965e3c6f",
+  "SVG/Accesi/Amstrad_PC5000_5286_tastiera_acceso.svg": "f38aca2d8238",
+  "SVG/Accesi/Amstrad_PC8486_acceso.svg": "de78fd212ac6",
+  "gallery/thumbs/Accesi/Amstrad_PC8486_acceso.webp": "6c7123afe48d",
+  "SVG/Accesi/Amstrad_PC8486_monitor_acceso.svg": "56cd7be71efb",
+  "gallery/thumbs/Accesi/Amstrad_PC8486_monitor_acceso.webp": "5d5d0236f3ab",
+  "SVG/Accesi/Amstrad_PC8486_frontale_acceso.svg": "ed5d71b9c592",
+  "SVG/Accesi/Amstrad_PC8486_tastiera_acceso.svg": "f4cf6d7e380a",
+  "SVG/Accesi/Amstrad_PC7000_7286_acceso.svg": "cddc99dd24b5",
+  "gallery/thumbs/Accesi/Amstrad_PC7000_7286_acceso.webp": "87374974747d",
+  "SVG/Accesi/Amstrad_PC7000_7286_monitor_acceso.svg": "2b53dcc6588e",
+  "gallery/thumbs/Accesi/Amstrad_PC7000_7286_monitor_acceso.webp": "2ce8afdd4588",
+  "SVG/Accesi/Amstrad_PC7000_7286_frontale_acceso.svg": "9f097eb97c27",
+  "SVG/Accesi/Amstrad_PC7000_7286_tastiera_acceso.svg": "46060fc67259",
+  "SVG/Accesi/Amstrad_PC7000_7386SX_acceso.svg": "5995c4f587ed",
+  "gallery/thumbs/Accesi/Amstrad_PC7000_7386SX_acceso.webp": "fc056556a0a4",
+  "SVG/Accesi/Amstrad_PC7000_7386SX_monitor_acceso.svg": "f5ee800c90cf",
+  "gallery/thumbs/Accesi/Amstrad_PC7000_7386SX_monitor_acceso.webp": "b8505abceece",
+  "SVG/Accesi/Amstrad_PC7000_7386SX_frontale_acceso.svg": "6dd3bdca741b",
+  "SVG/Accesi/Amstrad_PC7000_7386SX_tastiera_acceso.svg": "afb8df8a42aa",
+  "SVG/Accesi/Amstrad_PC7000_7486SLC_acceso.svg": "28045276d7b5",
+  "gallery/thumbs/Accesi/Amstrad_PC7000_7486SLC_acceso.webp": "a2ff392bd89d",
+  "SVG/Accesi/Amstrad_PC7000_7486SLC_monitor_acceso.svg": "c0c95651dc53",
+  "gallery/thumbs/Accesi/Amstrad_PC7000_7486SLC_monitor_acceso.webp": "b1dd4b99346e",
+  "SVG/Accesi/Amstrad_PC7000_7486SLC_frontale_acceso.svg": "7d4c12551e12",
+  "SVG/Accesi/Amstrad_PC7000_7486SLC_tastiera_acceso.svg": "f968c9099a86",
+  "SVG/Accesi/Amstrad_PC6486SX_acceso.svg": "bf2c9fe22f37",
+  "gallery/thumbs/Accesi/Amstrad_PC6486SX_acceso.webp": "b65aee2dfbed",
+  "SVG/Accesi/Amstrad_PC6486SX_monitor_acceso.svg": "f71b0c698292",
+  "gallery/thumbs/Accesi/Amstrad_PC6486SX_monitor_acceso.webp": "8beefcefcf86",
+  "SVG/Accesi/Amstrad_PC6486SX_frontale_acceso.svg": "40cd27a33d5b",
+  "SVG/Accesi/Amstrad_PC6486SX_tastiera_acceso.svg": "3cf9df917ea7",
+  "SVG/Accesi/Amstrad_PC9000_9486_acceso.svg": "f23974c34757",
+  "gallery/thumbs/Accesi/Amstrad_PC9000_9486_acceso.webp": "2fac00f22b78",
+  "SVG/Accesi/Amstrad_PC9000_9486_monitor_acceso.svg": "9763e9bf8b56",
+  "gallery/thumbs/Accesi/Amstrad_PC9000_9486_monitor_acceso.webp": "386833a5b994",
+  "SVG/Accesi/Amstrad_PC9000_9486_frontale_acceso.svg": "7f3291cf649d",
+  "SVG/Accesi/Amstrad_PC9000_9486_tastiera_acceso.svg": "9b0f13da409b",
+  "SVG/Accesi/Amstrad_PC9000_9555i_acceso.svg": "b12f39f05332",
+  "gallery/thumbs/Accesi/Amstrad_PC9000_9555i_acceso.webp": "f0b0d26b6d9c",
+  "SVG/Accesi/Amstrad_PC9000_9555i_monitor_acceso.svg": "df2256fb94e6",
+  "gallery/thumbs/Accesi/Amstrad_PC9000_9555i_monitor_acceso.webp": "c7c50c83ef18",
+  "SVG/Accesi/Amstrad_PC9000_9555i_frontale_acceso.svg": "a683e5643b98",
+  "SVG/Accesi/Amstrad_PC9000_9555i_tastiera_acceso.svg": "85d45c9d59db",
+  "SVG/Accesi/Amstrad_PC9000_9486i_acceso.svg": "978bade583f0",
+  "gallery/thumbs/Accesi/Amstrad_PC9000_9486i_acceso.webp": "2fa025f1a16e",
+  "SVG/Accesi/Amstrad_PC9000_9486i_monitor_acceso.svg": "01c21b2fe4be",
+  "gallery/thumbs/Accesi/Amstrad_PC9000_9486i_monitor_acceso.webp": "1a3fa50ca481",
+  "SVG/Accesi/Amstrad_PC9000_9486i_diffusori_acceso.svg": "deab27d4896f",
+  "SVG/Accesi/Amstrad_PC9000_9486i_frontale_acceso.svg": "45fdf45289a7",
+  "SVG/Accesi/Amstrad_PC9000_9486i_tastiera_acceso.svg": "36f0135305af",
   "SVG/Accesi/Philips_VG5000_Philips_acceso.svg": "11f4520b6d4c",
   "gallery/thumbs/Accesi/Philips_VG5000_Philips_acceso.webp": "c42bf8b1571b",
   "SVG/Accesi/Philips_VG5000_Philips_monitor_acceso.svg": "ad33f1eb575e",
@@ -28929,6 +29707,8 @@ const assetVersions = {
   "gallery/thumbs/Amstrad_NC100.webp": "f9dd0e7cd681",
   "gallery/thumbs/Amstrad_NC150.webp": "dac0afcc96df",
   "gallery/thumbs/Amstrad_NC200.webp": "7163b208e1df",
+  "gallery/thumbs/Amstrad_PC1000_1286.webp": "1d7094d4f128",
+  "gallery/thumbs/Amstrad_PC1000_1386.webp": "1dfdea3aad0e",
   "gallery/thumbs/Amstrad_PC1512DD.webp": "0ee71e2eb10d",
   "gallery/thumbs/Amstrad_PC1512DD_HD10.webp": "efb4abfae99f",
   "gallery/thumbs/Amstrad_PC1512DD_HD20.webp": "5360caa5b6bf",
@@ -28938,7 +29718,24 @@ const assetVersions = {
   "gallery/thumbs/Amstrad_PC1640_HD30.webp": "f403deaaa98a",
   "gallery/thumbs/Amstrad_PC1640_SD.webp": "0e01045ac31d",
   "gallery/thumbs/Amstrad_PC20.webp": "a7dbc1cf2509",
+  "gallery/thumbs/Amstrad_PC2000_2086HD.webp": "11e21e9d7d4a",
+  "gallery/thumbs/Amstrad_PC2000_2086S.webp": "b1eacdb4abb8",
+  "gallery/thumbs/Amstrad_PC2000_2286.webp": "0d4ce0b7c77e",
+  "gallery/thumbs/Amstrad_PC2000_2386.webp": "c0942e9c5363",
+  "gallery/thumbs/Amstrad_PC3000_3086.webp": "a3d74446b3af",
+  "gallery/thumbs/Amstrad_PC3000_3286.webp": "9775f781b776",
+  "gallery/thumbs/Amstrad_PC3000_3386SX.webp": "0e50a6515790",
   "gallery/thumbs/Amstrad_PC4386SX.webp": "45f9a2db6c0d",
+  "gallery/thumbs/Amstrad_PC5000_5086.webp": "d5a27576965b",
+  "gallery/thumbs/Amstrad_PC5000_5286.webp": "1371d50d3bec",
+  "gallery/thumbs/Amstrad_PC6486SX.webp": "abbaf6842a81",
+  "gallery/thumbs/Amstrad_PC7000_7286.webp": "f2d66ebfe34c",
+  "gallery/thumbs/Amstrad_PC7000_7386SX.webp": "9f80b66ff427",
+  "gallery/thumbs/Amstrad_PC7000_7486SLC.webp": "28afb4a38890",
+  "gallery/thumbs/Amstrad_PC8486.webp": "88e89bb2aa1d",
+  "gallery/thumbs/Amstrad_PC9000_9486.webp": "0bde6463a788",
+  "gallery/thumbs/Amstrad_PC9000_9486i.webp": "33f606914e2b",
+  "gallery/thumbs/Amstrad_PC9000_9555i.webp": "3c13bdac1e2d",
   "gallery/thumbs/Amstrad_PCW_10.webp": "dd02e2ead913",
   "gallery/thumbs/Amstrad_PCW_16.webp": "a7a5a19bcf23",
   "gallery/thumbs/Amstrad_PCW_8256.webp": "8ca31f82bf82",

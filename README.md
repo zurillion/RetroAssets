@@ -12,6 +12,8 @@ Ricostruzioni vettoriali di home computer e console. Scegli un modello, ingrandi
 - Nella galleria puoi scaricare ogni tavola o dettaglio in SVG o PNG, con lo sfondo originale.
 - [SVG/More](SVG/More/) raccoglie tastiere, loghi, targhette e altri particolari.
 
+[Sinclair Professional, Amstrad e Computer Devices](AMSTRAD-PC.md) raccoglie le sei pubblicazioni, le fotografie di riferimento e le scelte sui modelli meno documentati.
+
 ## Consultazione
 
 La barra in alto apre i cataloghi [Computer](https://zurillion.github.io/RetroAssets/), [Console](https://zurillion.github.io/RetroAssets/?catalogo=console), [Tastiere](https://zurillion.github.io/RetroAssets/?catalogo=tastiere) e [Controller](https://zurillion.github.io/RetroAssets/?catalogo=controller). Ogni scheda di periferica corrisponde a un abbinamento con un sistema. Filtra per tipo, marchio o anno del sistema. Con **Mostra sistema** passi dalla periferica alla tavola completa.
@@ -54,7 +56,7 @@ Per 203 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 538 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 557 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -66,7 +68,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti gli 835 disegni, varianti comprese. Su 516 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 315 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti gli 854 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 315 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -524,9 +526,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1988 | [Commodore 64G](https://www.sidspieler.de/c64g.html) · mercato di lingua tedesca, mese incerto |
 | Settembre 1988 | [Apple IIc Plus](https://www.apple2history.org/history/ah09/) e [Atari 1040STFM](https://atari-computermuseum.de/1040st.htm) |
 | Settembre 1988 | [Apple Macintosh IIx](https://zurillion.github.io/RetroAssets/#Macintosh_IIx) · [Presentato il 19 settembre](https://support.apple.com/en-ca/112189). Scocca del II con un SuperDrive e il secondo vano chiuso. |
+| Settembre 1988 | [Amstrad PC2086 S](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2086S) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1988 | [Amstrad PC2086/30](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2086HD) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Ottobre 1988 | [NeXT Computer](https://zurillion.github.io/RetroAssets/#NeXT_Computer) · Presentazione del cubo con 68030 a 25 MHz e unità magneto-ottica, sistema 1.0 del 1989. [Fonti](NEXT.md). |
 | 1989 | [SPARCstation 1 · aprile](SERIE.md) |
 | 1989 | [Atari Lynx I](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Lynx_I) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| 1989 | [Amstrad PC2286/40](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2286) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1989 | [Amstrad PC2386/65](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2386) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1989 | [Apple Macintosh SE/30](https://zurillion.github.io/RetroAssets/#Macintosh_SE30) · [Presentato il 19 gennaio](https://everymac.com/systems/apple/mac_classic/specs/mac_se30.html). Cinque feritoie sopra il lettore e sigla accanto alla mela. |
 | Febbraio 1989 | [Fujitsu FM TOWNS](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989) · [Tavola e fonti](PERCORSI.md) |
 | Marzo 1989 | [Apple Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx) · [Presentato il 7 marzo](https://support.apple.com/en-us/112192). Cabinet a tre slot in posizione orizzontale, cinque scanalature sul frontale. |
@@ -543,6 +549,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1989 | [Atari STacy](https://www.atarimuseum.de/stacy.htm) · LST-1124 da 1 MB nel Regno Unito |
 | Settembre 1989 | [Apple Macintosh IIci](https://zurillion.github.io/RetroAssets/#Macintosh_IIci) · [Presentato il 20 settembre](https://support.apple.com/en-us/112191). Stessa scocca compatta del IIcx con la sigla IIci. |
 | Settembre 1989 | [Macintosh Portable](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5120) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable.html) · LCD 9,8″ monocromatico riflettente, 640 × 400, System 6.0.4, trackball. |
+| Settembre 1989 | [Amstrad PC1286](https://zurillion.github.io/RetroAssets/#Amstrad_PC1000_1286) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1989 | [Amstrad PC1386](https://zurillion.github.io/RetroAssets/#Amstrad_PC1000_1386) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
 | Dicembre 1989 | [NEC PC Engine SuperGrafx](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#NEC_SuperGrafx) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1990 | [SPARCstation IPC · luglio](SERIE.md) |
@@ -558,6 +566,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1990 | [Acorn Archimedes A540](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A540) · ARM3 e SCSI, debutto in fiera secondo Acorn. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/DN/Acorn_DevNL20.pdf). |
 | Settembre 1990 | [NeXTcube](https://zurillion.github.io/RetroAssets/#NeXTcube) · Annuncio del 68040 a 25 MHz, disponibilità prevista per novembre. [Fonti](NEXT.md). |
 | Settembre 1990 | [NeXTstation](https://zurillion.github.io/RetroAssets/#NeXTstation) · Annuncio della versione monocromatica con 68040 a 25 MHz. [Fonti](NEXT.md). |
+| Settembre 1990 | [Amstrad PC3086](https://zurillion.github.io/RetroAssets/#Amstrad_PC3000_3086) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1990 | [Amstrad PC3286](https://zurillion.github.io/RetroAssets/#Amstrad_PC3000_3286) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1990 | [Amstrad PC3386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC3000_3386SX) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Ottobre 1990 | [Apple Macintosh Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Classic) · [Presentato il 15 ottobre](https://support.apple.com/en-mo/112195). Tastiera USA [Apple Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf) a 81 tasti, con [Return rettangolare ed Esc nella fila inferiore](https://savagetaylor.com/TIL/TIL09447.pdf). Per entrambi i Classic le dimensioni generali seguono le schede tecniche. Smussi, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Ottobre 1990 | [Apple Macintosh IIsi](https://zurillion.github.io/RetroAssets/#Macintosh_IIsi) · [Presentato il 15 ottobre](https://support.apple.com/en-ca/112193). Profilo ribassato, bordo anteriore curvo e tastiera Apple Keyboard II M0487 USA. |
 | Ottobre 1990 | [Apple Macintosh LC](https://zurillion.github.io/RetroAssets/#Macintosh_LC_originale) · In galleria vale il [lancio del 15 ottobre](https://support.apple.com/en-us/112199). [Electronics Australia](https://www.worldradiohistory.com/AUSTRALIA/Electronics-Australia/EA-1991-04.pdf#page=50) colloca l’inizio delle consegne a gennaio 1991. Configurazione con [due lettori da 1,44 MB](https://everymac.com/systems/apple/mac_lc/specs/mac_lc.html). |
@@ -581,6 +592,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1991 | [Atari Mega STE](https://www.atarimuseum.de/megaste.htm) · disponibilità USA secondo la tabella per mercato. Il testo generale indica settembre 1991 |
 | Agosto 1991 | [Nintendo Super NES USA](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_SNESUS) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Settembre 1991 | [Acorn A5000](https://zurillion.github.io/RetroAssets/#Acorn_A5000) · ARM3 e monitor multiscan. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A5000.html). |
+| Settembre 1991 | [Amstrad PC5086](https://zurillion.github.io/RetroAssets/#Amstrad_PC5000_5086) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1991 | [Amstrad PC5286](https://zurillion.github.io/RetroAssets/#Amstrad_PC5000_5286) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Ottobre 1991 | [Apple Macintosh Classic II](https://zurillion.github.io/RetroAssets/#Macintosh_ClassicII) · [Presentato il 21 ottobre](https://support.apple.com/en-la/112201). Il frontale conserva il lettore da 3,5″ nella scanalatura orizzontale. La sigla accanto alla mela distingue i due modelli. |
 | Ottobre 1991 | [Apple Macintosh Quadra 700](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_700) · [Presentato il 21 ottobre](https://support.apple.com/en-us/112219). Scocca in verticale, con il lettore floppy accanto alla griglia. Per questa posizione altezza e larghezza sono scambiate rispetto alle misure Apple. |
 | Ottobre 1991 | [Apple Macintosh Quadra 900](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_900) · [Presentato il 21 ottobre](https://support.apple.com/en-ca/112218). Lettore orizzontale, vano sottostante chiuso e selettore a chiave. Entrambi i Quadra mostrano la torre di fronte e la tastiera Apple Extended Keyboard II M3501 USA dall’alto. Dimensioni delle torri dalle schede Apple. Scala della tastiera, griglie, scritte, tinte e percorso del cavo ADB stimati dalle fotografie. |
@@ -596,11 +609,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1992 | [Watara Supervision · monoblocco](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Watara_Supervision_Original) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1992 | [QuickShot Supervision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Watara_Supervision_QuickShot) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1992 | [IBM ThinkPad 700C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_700C) · [Tavola e fonti](PERCORSI.md) |
+| 1992 | [Amstrad PC6486SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC6486SX) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1992 | [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo) · Presentazione della versione a 33 MHz, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Gennaio 1992 | [NeXTstation Turbo Color](https://zurillion.github.io/RetroAssets/#NeXTstationTurboColor) · Annuncio della versione a 33 MHz a colori, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |
 | Marzo 1992 | [Amiga 600](https://zurillion.github.io/RetroAssets/#Amiga_600_varianti) · Data della famiglia. Tastiera USA compatta, senza tastierino numerico. La [variante HD](https://www.scuzzscink.com/amiga/a_scuzz_mar14/a_scuzz_march13_04.jpg) mostra la sigla sulla targhetta. [Fonte](https://www.computinghistory.org.uk/det/11989/Commodore-Amiga-A600HD/) |
 | Marzo 1992 | [Apple Macintosh LC II](https://zurillion.github.io/RetroAssets/#Macintosh_LC_II) · [Presentato il 23 marzo](https://support.apple.com/en-us/112198). Un solo lettore a destra, con scanalatura orizzontale a sinistra. |
+| Marzo 1992 | [Amstrad LP 8486 SX-25](https://zurillion.github.io/RetroAssets/#Amstrad_PC8486) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Aprile 1992 | [Super Nintendo Entertainment System](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_SNES) · [Configurazione e fonti](CONSOLE.md) |
 | Maggio 1992 | [Apple Macintosh Quadra 950](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_950) · [Presentato il 18 maggio](https://support.apple.com/en-us/112221). Torre grande con selettore a chiave e lettore CD-ROM sotto il floppy. |
 | Giugno 1992 | [Acorn A4](https://zurillion.github.io/RetroAssets/#Acorn_A4) · Portatile con LCD 640 × 480 a 16 grigi. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4.html). |
@@ -612,6 +627,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1992 | [Acorn A3020](https://zurillion.github.io/RetroAssets/#Acorn_A3020) · Tasti funzione rossi e disco rigido. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A3020.html). |
 | Settembre 1992 | [Acorn A4000](https://zurillion.github.io/RetroAssets/#Acorn_A4000) · Desktop ribassato con ARM250. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4000.html). |
 | Settembre 1992 | [Amstrad NC100](https://zurillion.github.io/RetroAssets/#Amstrad_NC100) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1992 | [Amstrad PC7286](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7286) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1992 | [Amstrad PC7386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7386SX) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Ottobre 1992 | [Apple Macintosh IIvi](https://zurillion.github.io/RetroAssets/#Macintosh_IIvi) · [Presentato il 19 ottobre](https://support.apple.com/en-me/112194). Modello destinato ai mercati fuori dagli Stati Uniti. Vano ottico chiuso e Apple Keyboard II M0487 USA scelta per confronto con il IIsi e il IIvx. |
 | Ottobre 1992 | [Apple Macintosh IIvx](https://zurillion.github.io/RetroAssets/#Macintosh_IIvx) · [Presentato il 19 ottobre](https://support.apple.com/en-euro/112197). Configurazione con [CD-ROM interno opzionale a doppia velocità](https://everymac.com/systems/apple/mac_ii/specs/mac_iivx.html). Per IIvi e IIvx il cabinet segue le dimensioni Apple, con il frontale in scala sotto la tastiera. Tinte, griglie, scritte e percorso del cavo ADB stimati dalle foto. |
 | Ottobre 1992 | [Amiga 1200](https://zurillion.github.io/RetroAssets/#Amiga_1200_varianti) · Lancio del modello base. La [configurazione HD](https://bigbookofamigahardware.com/bboah/product.aspx?id=15) eredita la data della famiglia. La spia accesa illustra l’attività del disco interno, la scocca e la targhetta restano uguali. [Fonte](https://www.computinghistory.org.uk/det/7798/Commodore-Amiga-1200/) |
@@ -624,6 +641,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1993 | [Fujitsu FM Towns Marty](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Fujitsu_FM_Towns_Marty) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1993 | [Amstrad Mega PC](https://zurillion.github.io/RetroAssets/#Amstrad_MegaPC) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1993 | [Amstrad PenPad PDA600](https://zurillion.github.io/RetroAssets/#Amstrad_PDA600) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1993 | [Amstrad PC7486SLC](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7486SLC) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Febbraio 1993 | [Apple Macintosh Color Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Color_Classic) · [Presentato il 10 febbraio](https://support.apple.com/en-by/112200). Per entrambi i Color Classic la scala segue le dimensioni Apple. Il frontale riprende il [modello con adesivo QuickTime](https://www.mac-museum.com/var/media/091cf10/l/1993-macintosh-color-classic_03.jpg). Curvature, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh LC III](https://zurillion.github.io/RetroAssets/#Macintosh_LC_III) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112230). Frontale con scanalatura continua. Per LC, LC II e LC III la scocca segue le misure Apple. Tastiera Apple Keyboard II M0487 USA e frontale in scala. Tinte, feritoie, scritte e percorso del cavo ADB stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh Quadra 800](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_800) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112217). Torre compatta con il vano superiore chiuso e due pulsanti in basso a destra. |
@@ -668,6 +686,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1994 | [Neo Geo CD · Top Loader](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#SNK_Neo_Geo_CD_Top) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1994 | [Sega Multi-Mega · PAL](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_MultiMega_PAL) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1994 | [Sega Genesis CDX · USA](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_MultiMega_CDX) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| Gennaio 1994 | [Amstrad PC9486](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |
 | Febbraio 1994 | [Apple Macintosh LC 575](https://zurillion.github.io/RetroAssets/#Macintosh_LC_575) · Lettore CD-ROM a cassetto. La [scheda Apple](https://support.apple.com/en-ca/112222) riporta novembre, ma il [Los Angeles Times del 3 febbraio](https://www.latimes.com/archives/la-xpm-1994-02-03-fi-18731-story.html) indicava già i prezzi dei due LC e la [descrizione tecnica Apple](https://savagetaylor.com/TIL/TIL14671.pdf) risale al 17 febbraio. |
 | Marzo 1994 | [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6100_60.html) · Apple Macintosh Color Display 14″, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
@@ -697,6 +716,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Verde](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Green) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Blu](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Blue) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Trasparente](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Clear) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Marzo 1995 | [Amstrad PC9486i](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486i) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Marzo 1995 | [Amstrad PC9555i](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9555i) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Aprile 1995 | [Apple Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580) · [Presentato il 3 aprile](https://support.apple.com/en-us/112226). Configurazione con lettore CD-ROM a cassetto e Apple Keyboard II M0487 USA, scelta per il confronto con gli altri LC. Il [monitor differisce da quello del 575](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_580.html). Per LC 580 e Macintosh TV la scala segue le dimensioni Apple. Curvature, tinte, scritte e percorso del cavo sono stimati dalle foto. |
 | Aprile 1995 | [Power Macintosh 5200/75 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5200) · [Scheda Apple](https://support.apple.com/en-us/112109). Per gli all-in-one della serie 5000 la scala del computer segue le misure Apple. Ho usato la [AppleDesign Keyboard](https://i0.wp.com/applerescueofdenver.com/wp-content/uploads/apple-design-kybd-A-1.jpg) USA come riferimento comune, anche per le finiture nere. Curvature, fori delle griglie, caratteri, tinte e percorso del cavo sono stimati dalle fotografie. |
 | Aprile 1995 | [Nintendo Super Famicom con Satellaview](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Satellaview) · [Configurazione e fonti](CONSOLE.md#nintendo) |

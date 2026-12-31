@@ -43,6 +43,10 @@ const profiles={
   acl:['ACL · MS-DOS',80,25,'#efefed','#19191f','#19191f',8,16],
   anb:['ANB · MS-DOS',80,25,'#ced4dd','#394553','#394553',8,16],
   pda600:['PenPad · Diary',30,40,'#263023','#979c79','#979c79',8,8],
+  amDisk:['Amstrad · MS-DOS da floppy',80,25,'#cccccc',black,black,8,16],
+  amFive:['Amstrad · MS-DOS 5.0',80,25,'#cccccc',black,black,8,16],
+  amDesktop:['Amstrad Desktop',80,60,white,'#332c74','#332c74',8,8],
+  amWin31:['Windows · Program Manager',80,60,black,'#027c80','#027c80',8,8],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -417,6 +421,67 @@ export function raster(id,internal) {
       }
       for(let i=0;i<6;i++)rect(1,76+32*i,238,1,fg);
       line(4,32,'Friday   4 June');line(4,36,'Appointments');break;
+    }
+    case 'amDisk':case 'amFive': {
+      const boot=key==='amDisk'||id.endsWith('_5086')?'A:\\>':'C:\\>';
+      lines(0,0,boot+'VER','','MS-DOS Version '+(key==='amDisk'?'4.01':'5.00'),'',boot);
+      rect(8*boot.length,5*ch-2,8,2,fg); break;
+    }
+    case 'amDesktop': {
+      const sky='#25b8ee',navy='#142560';
+      rect(1,1,638,40,sky);line(3,2,'Amstrad',navy);
+      rect(544,6,78,27,navy);line(70,2,'Exit');
+      rect(41,58,555,155,sky);rect(63,54,164,151,white);
+      line(9,8,'Monday',navy);line(16,18,'June',navy);line(16,22,'1992',navy);
+      for(const x of [79,118,157,196])rect(x,49,7,18,navy);
+      rect(304,69,279,125,'#132019');line(39,10,'AM','#afdc89');
+      const digits=(s,x,y,unit,col)=>[...s].forEach((a,i)=>{
+        const ox=x+i*unit*6;
+        if(a===':'){rect(ox+2*unit,y+2*unit,unit,unit,col);rect(ox+2*unit,y+6*unit,unit,unit,col);return;}
+        [[0,0,5,1],[4,0,1,5],[4,4,1,5],[0,8,5,1],[0,4,1,5],[0,0,1,5],[0,4,5,1]].forEach(([xx,yy,dx,dy],j)=>{
+          if(['012345','12','01643','01623','5612','05623','056234','012','0123456','012356'][+a].includes(String(j)))
+            rect(ox+xx*unit,y+yy*unit,dx*unit,dy*unit,col);
+        });
+      });
+      digits('15',111,83,6,navy);digits('9:30',359,87,9,'#a9da7a');
+      ['TUTORIAL','APPLICATIONS','YOUR DISKS'].forEach((title,i)=>{
+        const x=18+205*i;
+        rect(x,238,183,220,sky);rect(x+3,404,177,49,navy);line(5+25*i,52,title);
+        if(i===0){rect(46,275,111,75,white);rect(54,281,96,60,navy);rect(28,357,146,17,white);}
+        if(i===1){const red='#e94533';rect(x+54,260,83,75,red);rect(x+68,273,54,46,sky);
+          rect(x+48,288,37,48,sky);rect(x+86,319,17,46,red);rect(x+86,374,17,17,red);}
+        if(i===2){rect(x+30,252,116,132,navy);rect(x+59,252,61,44,white);
+          rect(x+97,256,13,35,navy);rect(x+44,315,90,58,white);}
+      });
+      break;
+    }
+    case 'amWin31': {
+      const gray='#c2c2c2',navy='#000080';
+      function window31(x,y,width,height,title,body) {
+        rect(x-1,y-1,width+2,height+2,black);
+        rect(x,y,width,height,gray);rect(x+4,y+4,width-8,height-8,body);
+        rect(x+4,y+4,width-8,19,navy);
+        line(Math.round((x+width/2)/8-title.length/2),y/8+1,title,white);
+        rect(x+5,y+5,16,16,gray);rect(x+9,y+12,8,2,black);
+        for(let i=0;i<2;i++)rect(x+width-21-17*i,y+5,15,16,gray);
+      }
+      window31(16,24,608,430,'Program Manager','#ababab');
+      rect(20,47,600,18,white);line(4,6,'File   Options   Window   Help');
+      window31(40,80,560,223,'Main',white);
+      const apps=['File Manager','Control Panel','Print Manager','Clipboard','MS-DOS Prompt','Windows Setup','Read Me','PIF Editor'];
+      apps.forEach((v,i)=>{
+        const x=79+(i%4)*142,y=i<4?125:211;
+        rect(x+3,y+3,41,33,gray);rect(x+4,y+4,39,29,black);
+        rect(x+6,y+6,35,23,['#eeee38',navy,white,gray,black,navy,white,'#49b6a9'][i]);
+        if(i===4)line(11,27,'C:>',white);
+        else {rect(x+12,y+11,21,3,gray);rect(x+12,y+17,15,3,gray);}
+        line(Math.round(x/8-v.length/2+3),i<4?21:32,v);
+      });
+      ['Accessories','Games','Startup','Applications'].forEach((v,i)=>{
+        const x=76+i*145;rect(x,350,48,36,white);rect(x+2,352,44,6,navy);
+        rect(x+6,364,11,13,gray);rect(x+27,363,12,16,gray);
+        line(Math.round(x/8-v.length/2+3),50,v);
+      });break;
     }
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;

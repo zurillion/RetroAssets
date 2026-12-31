@@ -121,6 +121,14 @@ pair(null,null,{
   nc100:'Amstrad_NC100', nc150:'Amstrad_NC150', nc200:'Amstrad_NC200',
   alt:'Amstrad_ALT286 Amstrad_ALT386SX', acl:'Amstrad_ACL386SX', anb:'Amstrad_ANB386SX', pda600:'Amstrad_PDA600'
 });
+pair('AmPC2','Amstrad · VGA serie 2000',{
+  amDisk:'Amstrad_PC1000_1286 Amstrad_PC1000_1386 Amstrad_PC2000_2086S',
+  amVga:'Amstrad_PC2000_2086HD Amstrad_PC2000_2286 Amstrad_PC2000_2386 Amstrad_PC3000_3086 Amstrad_PC3000_3286 Amstrad_PC3000_3386SX'
+});
+pair('AmPC5','Amstrad · VGA analogico',{amFive:'Amstrad_PC5000_5086 Amstrad_PC5000_5286',amWin31:'Amstrad_PC8486'});
+pair('AmPC7','Amstrad · SVGA serie 7000',{amDesktop:'Amstrad_PC7000_7286 Amstrad_PC7000_7386SX',amWin31:'Amstrad_PC7000_7486SLC'});
+pair('AmPC9','Amstrad · SVGA',{amWin31:'Amstrad_PC6486SX Amstrad_PC9000_9486 Amstrad_PC9000_9555i'});
+pair('Multimedia9','Amstrad · SVGA e diffusori',{amWin31:'Amstrad_PC9000_9486i'});
 pair('CM8500','Philips CM 8500',{vg5:'Philips_VG5000_Philips Philips_VG5000_Radiola Philips_VG5000_Schneider',p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020 Philips_VG-8020_Phonola Philips_VG-8010_Philips Philips_VG-8010_Phonola Philips_VG-8010_FR',
   mx16:'Philips_VG-8000_Philips Philips_VG-8000_Phonola'});
 pair('CM8833','Philips CM8833',{

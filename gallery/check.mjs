@@ -326,6 +326,7 @@ for (const card of list) {
       'Amstrad_CPC_472_UK', 'Amstrad_CPC_472_ES', 'Amstrad_PCW_8512', 'Amstrad_PCW_9256', 'Amstrad_PCW_9512Plus', 'Amstrad_PCW_16',
       'Amstrad_MegaPC', 'Amstrad_Integra', 'Computer_Devices_DOT',
       'Amstrad_ALT286', 'Amstrad_ALT386SX', 'Amstrad_ACL386SX', 'Amstrad_PDA600',
+      'Amstrad_PC2000_2286', 'Amstrad_PC2000_2386', 'Amstrad_PC6486SX', 'Amstrad_PC7000_7486SLC',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -490,7 +491,11 @@ for (const [id,,,,,base] of models) {
     const details = new Map();
     for (const view of item.views.slice(1)) {
       check(view.key && !details.has(view.key), 'Dettaglio duplicato · ' + name + '/' + view.key);
-      check(view.label === (view.key==='monitor' && /^Olivetti_M1[05]$/.test(name)?'Schermo LCD':partLabels[view.key]), 'Etichetta errata · ' + view.path);
+      const expectedLabel = view.key==='monitor' && /^Olivetti_M1[05]$/.test(name) ? 'Schermo LCD'
+        : view.key==='guida' && name==='Amstrad_PDA600' ? 'Guida dei comandi'
+        : view.key==='diffusori' && name==='Amstrad_PC9000_9486i' ? 'Diffusori multimediali'
+        : partLabels[view.key];
+      check(view.label === expectedLabel, 'Etichetta errata · ' + view.path);
       details.set(view.key, view.path);
       usedParts.add(view.path);
     }
@@ -806,6 +811,25 @@ for(const id of others){
     'Amstrad_ALT386SX': 85,
     'Amstrad_ACL386SX': 85,
     'Amstrad_ANB386SX': 84,
+    'Amstrad_PC1000_1286': 102,
+    'Amstrad_PC1000_1386': 102,
+    'Amstrad_PC2000_2086S': 102,
+    'Amstrad_PC2000_2086HD': 102,
+    'Amstrad_PC2000_2286': 102,
+    'Amstrad_PC2000_2386': 102,
+    'Amstrad_PC3000_3086': 102,
+    'Amstrad_PC3000_3286': 102,
+    'Amstrad_PC3000_3386SX': 102,
+    'Amstrad_PC5000_5086': 102,
+    'Amstrad_PC5000_5286': 102,
+    'Amstrad_PC6486SX': 102,
+    'Amstrad_PC7000_7286': 102,
+    'Amstrad_PC7000_7386SX': 102,
+    'Amstrad_PC7000_7486SLC': 102,
+    'Amstrad_PC8486': 102,
+    'Amstrad_PC9000_9486': 102,
+    'Amstrad_PC9000_9486i': 102,
+    'Amstrad_PC9000_9555i': 102,
     // fine percorsi
   };
   if (seriesKeys[id]) {
