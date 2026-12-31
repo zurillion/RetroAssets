@@ -224,6 +224,17 @@ const models = [
   ["Amstrad_PC8486", "Amstrad", "Amstrad LP 8486 SX-25", "#cad9c7", "", "", "Amstrad PC8486 PC 8486 LP 8486 SX 25 PC8000 Amstrad by Intel EISA", "Regno Unito · 102 tasti"],
   ["Apple_Newton", "Apple", "Apple Newton MessagePad", "#b9ccdf", "", "", "PDA Newton OMP MP100 MP110 MP120 MP130 MP2000 MP2100 Apple palmare"],
   ["Apple_eMate300", "Apple", "Apple eMate 300", "#dabfa8", "", "", "Newton eMate 300 palmare scuola laptop", "Tastiera USA · Stilo"],
+  ["Psion_OrganiserII", "Psion", "Psion Organiser II", "#d7bba1", "", "", "Organizer Datapak Organiser 2 agenda LZ64"],
+  ["Psion_Series3", "Psion", "Psion Series 3", "#c6d6bf", "", "", "EPOC SIBO Psion Pocket Book"],
+  ["Acorn_PocketBook", "Acorn", "Acorn Pocket Book", "#c8dbc0", "", "", "EPOC SIBO Psion Pocket Book"],
+  ["Psion_Series5", "Psion", "Psion Series 5", "#b6cebd", "", "", "EPOC Symbian touch screen"],
+  ["Psion_Revo", "Psion", "Psion Revo", "#c7d6e1", "", "", "EPOC Symbian touch screen"],
+  ["Psion_OrganiserI", "Psion", "Psion Organiser I", "#c1d4d7", "", "", "Organizer Datapak Organiser 2 agenda LZ64", "ABC · 36 tasti"],
+  ["Psion_Siena", "Psion", "Psion Siena", "#c9cadb", "", "", "EPOC SIBO Psion Pocket Book", "Tastiera UK"],
+  ["Psion_Series7", "Psion", "Psion Series 7", "#c3c0d3", "", "", "EPOC Symbian touch screen", "Tastiera UK · Stilo"],
+  ["Psion_netBook", "Psion", "Psion netBook", "#c3c0d3", "", "", "EPOC Symbian touch screen", "Tastiera UK · Stilo"],
+  ["Psion_MC400", "Psion", "Psion MC400", "#c2cec9", "", "", "MC 400 Mobile Computer", "Tastiera UK"],
+  ["Psion_WorkaboutMX", "Psion", "Psion Workabout mx", "#ced8da", "", "", "Workabout Work about industriale", "ABC · 57 tasti"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1392,6 +1403,45 @@ const groups = {
       ["2100", "2100", "#cad9c0", "4 MB di DRAM", "Stilo"],
     ]
   },
+  Psion_OrganiserII: {
+    cover: "LZ", comparison: null,
+    variants: [
+      ["CM", "CM", "#b2cad5", "2 righe", "ABC · 36 tasti"],
+      ["XP", "XP", "#b2cad5", "2 righe", "ABC · 36 tasti"],
+      ["LZ", "LZ", "#d7bba1", "4 righe", "ABC · 36 tasti"],
+    ]
+  },
+  Psion_Series3: {
+    cover: "3a", comparison: null,
+    variants: [
+      ["3", "3", "#c6d6bf", "240 × 80", "Tastiera UK"],
+      ["3a", "3a", "#c6d6bf", "480 × 160", "Tastiera UK"],
+      ["3c", "3c", "#ccbfd1", "480 × 160", "Tastiera UK"],
+      ["3mx", "3mx", "#ccbfd1", "480 × 160", "Tastiera UK"],
+    ]
+  },
+  Acorn_PocketBook: {
+    cover: "I", comparison: null,
+    variants: [
+      ["I", "I", "#c8dbc0", "Modello scolastico", "Tastiera UK"],
+      ["II", "II", "#c8dbc0", "Modello scolastico", "Tastiera UK"],
+    ]
+  },
+  Psion_Series5: {
+    cover: "5", comparison: null,
+    variants: [
+      ["5", "Series 5", "#b6cebd", "Grafite", "Tastiera UK · Stilo"],
+      ["5Green", "Series 5 · Special Edition verde", "#ddc8a9", "Verde", "Tastiera UK · Stilo"],
+      ["5mx", "Series 5mx", "#b7cde0", "Argento", "Tastiera UK · Stilo"],
+    ]
+  },
+  Psion_Revo: {
+    cover: "8MB", comparison: null,
+    variants: [
+      ["8MB", "8 MB", "#c7d6e1", "8 MB", "Tastiera UK · Stilo"],
+      ["Plus", "Plus", "#c7d6e1", "16 MB", "Tastiera UK · Stilo"],
+    ]
+  },
   Amstrad_PC1512DD: {
     pageId: 'Amstrad_PC1512', cover: '', comparison: 'frontale',
     variants: [
@@ -1960,6 +2010,26 @@ const releases = {
   'Apple_Newton_2000': '1997-03',
   'Apple_Newton_2100': '1997-11',
   'Apple_eMate300': '1997-03',
+  'Psion_OrganiserI': '1984',
+  'Psion_OrganiserII_CM': '1986',
+  'Psion_OrganiserII_XP': '1986',
+  'Psion_OrganiserII_LZ': '1989',
+  'Psion_Series3_3': '1991-09',
+  'Psion_Series3_3a': '1993-09',
+  'Psion_Series3_3c': '1996-09',
+  'Psion_Series3_3mx': '1998-09',
+  'Acorn_PocketBook_I': '1992',
+  'Acorn_PocketBook_II': '1995-02',
+  'Psion_Siena': '1996-09',
+  'Psion_Series5_5': '1997-06',
+  'Psion_Series5_5Green': '1997',
+  'Psion_Series5_5mx': '1999-06',
+  'Psion_Revo_8MB': '1999-10',
+  'Psion_Revo_Plus': '2000-09',
+  'Psion_Series7': '1999-09',
+  'Psion_netBook': '1999',
+  'Psion_MC400': '1989-09',
+  'Psion_WorkaboutMX': '1998-10',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',
@@ -2562,6 +2632,7 @@ const controllerLabels = {
 const partLabels = {
   cartuchos: 'Vani per cartucce',
   megadrive: 'Mega Drive con monitor e gamepad',
+  datapak: 'DataPak',
   profilo: 'Profilo laterale', apertura: 'Apertura', custodia: 'Custodia', aggancio: 'Base di sincronizzazione',
   stilo: 'Stilo',
   stampante: 'Stampante', scheda: 'Lettore di schede', nastro: 'Unità a nastro',

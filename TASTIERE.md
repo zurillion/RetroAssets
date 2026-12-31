@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 272 computer con tastiera separata e 286 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 272 computer con tastiera separata e 306 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -511,6 +511,26 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Amstrad ACL-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ACL386SX/tastiera) | 310 | 342 | 90,6% |
 | [Amstrad ANB-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ANB386SX/tastiera) | 291 | 299 | 97,3% |
 | [Apple eMate 300](https://zurillion.github.io/RetroAssets/#Apple_eMate300/tastiera) | 231 | 274 | 84,3% |
+| [Psion Organiser I](https://zurillion.github.io/RetroAssets/#Psion_OrganiserI/tastiera) | 69 | 78 | 88,5% |
+| [Psion Organiser II CM](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_CM/tastiera) | 69 | 78 | 88,5% |
+| [Psion Organiser II XP](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_XP/tastiera) | 69 | 78 | 88,5% |
+| [Psion Organiser II LZ](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_LZ/tastiera) | 69 | 78 | 88,5% |
+| [Psion Series 3](https://zurillion.github.io/RetroAssets/#Psion_Series3_3/tastiera) | 151 | 165 | 91,5% |
+| [Psion Series 3a](https://zurillion.github.io/RetroAssets/#Psion_Series3_3a/tastiera) | 151 | 165 | 91,5% |
+| [Psion Series 3c](https://zurillion.github.io/RetroAssets/#Psion_Series3_3c/tastiera) | 151 | 165 | 91,5% |
+| [Psion Series 3mx](https://zurillion.github.io/RetroAssets/#Psion_Series3_3mx/tastiera) | 151 | 165 | 91,5% |
+| [Acorn Pocket Book](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_I/tastiera) | 151 | 165 | 91,5% |
+| [Acorn Pocket Book II](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_II/tastiera) | 151 | 165 | 91,5% |
+| [Psion Siena](https://zurillion.github.io/RetroAssets/#Psion_Siena/tastiera) | 136 | 150 | 90,7% |
+| [Psion Series 5](https://zurillion.github.io/RetroAssets/#Psion_Series5_5/tastiera) | 164 | 170 | 96,5% |
+| [Psion Series 5 · Special Edition verde](https://zurillion.github.io/RetroAssets/#Psion_Series5_5Green/tastiera) | 164 | 170 | 96,5% |
+| [Psion Series 5mx](https://zurillion.github.io/RetroAssets/#Psion_Series5_5mx/tastiera) | 164 | 170 | 96,5% |
+| [Psion Revo](https://zurillion.github.io/RetroAssets/#Psion_Revo_8MB/tastiera) | 151 | 157 | 96,2% |
+| [Psion Revo Plus](https://zurillion.github.io/RetroAssets/#Psion_Revo_Plus/tastiera) | 151 | 157 | 96,2% |
+| [Psion Series 7](https://zurillion.github.io/RetroAssets/#Psion_Series7/tastiera) | 222 | 234 | 94,9% |
+| [Psion netBook](https://zurillion.github.io/RetroAssets/#Psion_netBook/tastiera) | 222 | 234 | 94,9% |
+| [Psion MC400](https://zurillion.github.io/RetroAssets/#Psion_MC400/tastiera) | 296 | 314 | 94,3% |
+| [Psion Workabout mx](https://zurillion.github.io/RetroAssets/#Psion_WorkaboutMX/tastiera) | 63 | 86 | 73,3% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

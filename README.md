@@ -58,7 +58,7 @@ Per 203 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 558 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 578 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -70,7 +70,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti gli 863 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 324 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti gli 883 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 344 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -396,6 +396,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1984 | [Acorn BBC Micro Model B · USA](https://zurillion.github.io/RetroAssets/#BBC_Export_US) · UNB09 con sintesi vocale e BASIC III. [Fonte](https://www.computinghistory.org.uk/det/33658/Acorn-BBC-Micro-%28US-Model-UNB09%29/). |
 | 1984 | [Tandy 1000](https://zurillion.github.io/RetroAssets/#Tandy_1000) · [Tavola e fonti](PERCORSI.md) |
 | 1984 | [Elektronika BK-0010](https://zurillion.github.io/RetroAssets/#Elektronika_BK0010) · [Tavola e fonti](PERCORSI.md) |
+| 1984 | [Psion Organiser I](https://zurillion.github.io/RetroAssets/#Psion_OrganiserI) · [Tavola e fonti](MOBILI.md) |
 | Gennaio 1984 | [Apple Macintosh](https://zurillion.github.io/RetroAssets/#Macintosh_128K) · Il disegno del 128K vale anche per il 512K di settembre 1984 e il 512Ke beige di aprile 1986. I tre modelli USA hanno la stessa vista frontale con mela incassata e tastiera M0110. La data in galleria indica il debutto del primo. [Cronologia e varianti hardware](https://earlymacintosh.org/). |
 | Gennaio 1984 | [Commodore SX-64](https://zurillion.github.io/RetroAssets/#Commodore_SX-64) · [CES con il nome SX-64](https://www.commodore.ca/gallery/magazines/gazette/Compute-Gazette-Issue-79.pdf#page=20). [Unità frontale sul sostegno](https://www.zimmers.net/cbmpics/csx64s.html) con CRT a colori da 5″ spento, vano superiore e floppy da 5¼″. [Tastiera USA](https://commons.wikimedia.org/wiki/File:Commodore_SX-64.jpg) vista dall’alto. Scala e cavo stimati. |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
@@ -450,6 +451,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Amstrad PC1512 HD10](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD_HD10) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1986 | [Amstrad PC1512 HD20](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD_HD20) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1986 | [Amstrad CPC 472 con Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_ES) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1986 | [Psion Organiser II CM](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_CM) · [Tavola e fonti](MOBILI.md) |
+| 1986 | [Psion Organiser II XP](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_XP) · [Tavola e fonti](MOBILI.md) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
@@ -535,6 +538,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1989 | [Atari Lynx I](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Lynx_I) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1989 | [Amstrad PC2286/40](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2286) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1989 | [Amstrad PC2386/65](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2386) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1989 | [Psion Organiser II LZ](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_LZ) · [Tavola e fonti](MOBILI.md) |
 | Gennaio 1989 | [Apple Macintosh SE/30](https://zurillion.github.io/RetroAssets/#Macintosh_SE30) · [Presentato il 19 gennaio](https://everymac.com/systems/apple/mac_classic/specs/mac_se30.html). Cinque feritoie sopra il lettore e sigla accanto alla mela. |
 | Febbraio 1989 | [Fujitsu FM TOWNS](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989) · [Tavola e fonti](PERCORSI.md) |
 | Marzo 1989 | [Apple Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx) · [Presentato il 7 marzo](https://support.apple.com/en-us/112192). Cabinet a tre slot in posizione orizzontale, cinque scanalature sul frontale. |
@@ -553,6 +557,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1989 | [Macintosh Portable](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5120) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable.html) · LCD 9,8″ monocromatico riflettente, 640 × 400, System 6.0.4, trackball. |
 | Settembre 1989 | [Amstrad PC1286](https://zurillion.github.io/RetroAssets/#Amstrad_PC1000_1286) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1989 | [Amstrad PC1386](https://zurillion.github.io/RetroAssets/#Amstrad_PC1000_1386) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1989 | [Psion MC400](https://zurillion.github.io/RetroAssets/#Psion_MC400) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
 | Dicembre 1989 | [NEC PC Engine SuperGrafx](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#NEC_SuperGrafx) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1990 | [SPARCstation IPC · luglio](SERIE.md) |
@@ -596,6 +601,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1991 | [Acorn A5000](https://zurillion.github.io/RetroAssets/#Acorn_A5000) · ARM3 e monitor multiscan. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A5000.html). |
 | Settembre 1991 | [Amstrad PC5086](https://zurillion.github.io/RetroAssets/#Amstrad_PC5000_5086) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1991 | [Amstrad PC5286](https://zurillion.github.io/RetroAssets/#Amstrad_PC5000_5286) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Settembre 1991 | [Psion Series 3](https://zurillion.github.io/RetroAssets/#Psion_Series3_3) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1991 | [Apple Macintosh Classic II](https://zurillion.github.io/RetroAssets/#Macintosh_ClassicII) · [Presentato il 21 ottobre](https://support.apple.com/en-la/112201). Il frontale conserva il lettore da 3,5″ nella scanalatura orizzontale. La sigla accanto alla mela distingue i due modelli. |
 | Ottobre 1991 | [Apple Macintosh Quadra 700](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_700) · [Presentato il 21 ottobre](https://support.apple.com/en-us/112219). Scocca in verticale, con il lettore floppy accanto alla griglia. Per questa posizione altezza e larghezza sono scambiate rispetto alle misure Apple. |
 | Ottobre 1991 | [Apple Macintosh Quadra 900](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_900) · [Presentato il 21 ottobre](https://support.apple.com/en-ca/112218). Lettore orizzontale, vano sottostante chiuso e selettore a chiave. Entrambi i Quadra mostrano la torre di fronte e la tastiera Apple Extended Keyboard II M3501 USA dall’alto. Dimensioni delle torri dalle schede Apple. Scala della tastiera, griglie, scritte, tinte e percorso del cavo ADB stimati dalle fotografie. |
@@ -612,6 +618,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1992 | [QuickShot Supervision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Watara_Supervision_QuickShot) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1992 | [IBM ThinkPad 700C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_700C) · [Tavola e fonti](PERCORSI.md) |
 | 1992 | [Amstrad PC6486SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC6486SX) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1992 | [Acorn Pocket Book](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_I) · [Tavola e fonti](MOBILI.md) |
 | Gennaio 1992 | [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo) · Presentazione della versione a 33 MHz, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Gennaio 1992 | [NeXTstation Turbo Color](https://zurillion.github.io/RetroAssets/#NeXTstationTurboColor) · Annuncio della versione a 33 MHz a colori, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |
@@ -663,6 +670,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1993 | [Amstrad PcW 10](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_10) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Agosto 1993 | [Apple Newton MessagePad Originale](https://zurillion.github.io/RetroAssets/#Apple_Newton_OMP) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1993 | [Amiga CD32](https://zurillion.github.io/RetroAssets/#Amiga_CD32) · Uscita europea dopo l’annuncio di luglio. [Vista superiore](https://upload.wikimedia.org/wikipedia/commons/e/e3/Amiga-CD32-Top-Flat.jpg) con controller, senza tastiera. Il percorso del cavo e le proporzioni del controller sono stimati. [Fonte](https://www.computinghistory.org.uk/det/4583/Commodore-Amiga-CD32/) |
+| Settembre 1993 | [Psion Series 3a](https://zurillion.github.io/RetroAssets/#Psion_Series3_3a) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1993 | [Apple Macintosh Quadra 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_660AV) · [Apple indica il 1° ottobre](https://support.apple.com/en-us/112216) per la versione Quadra, successiva al [Centris 660AV](https://support.apple.com/en-us/112214). Il frontale con CD-ROM centrale e la targhetta sono ricostruiti per analogia con il 610. |
 | Ottobre 1993 | [Apple Macintosh LC III+](https://zurillion.github.io/RetroAssets/#Macintosh_LC_IIIPlus) · [Presentato il 18 ottobre](https://support.apple.com/en-us/112202). Versione a 33 MHz con [frontale curvo e doppio incavo del floppy](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_iii_plus.html). La scheda usa il nome Apple LC III+, la targhetta riporta [LC III senza il segno più](https://groups.google.com/g/comp.sys.apple2/c/MOXN_VAvIPA). |
 | Ottobre 1993 | [Apple Macintosh Color Classic II](https://zurillion.github.io/RetroAssets/#Macintosh_Color_ClassicII) · [Presentato il 21 ottobre](https://support.apple.com/en-ca/112241). La [targhetta Color Classic II](https://media.es.wired.com/photos/65b2813283939f9c940ec3ec/master/w_1600%2Cc_limit/arstechnica_oddraremacs_04.jpg) distingue il secondo modello. La [Apple Keyboard II M0487](https://www.savagetaylor.com/TIL/TIL09446.pdf) con layout USA è un riferimento grafico comune ai due disegni. Apple non commercializzò il II negli Stati Uniti. |
@@ -717,6 +725,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1995 | [Indigo² IMPACT](SERIE.md) |
 | 1995 | [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1995 | [Apple Newton MessagePad 120](https://zurillion.github.io/RetroAssets/#Apple_Newton_120) · [Tavola e fonti](MOBILI.md) |
+| Febbraio 1995 | [Acorn Pocket Book II](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_II) · [Tavola e fonti](MOBILI.md) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Rosso](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Red) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Giallo](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Yellow) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Nero](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Black) · [Configurazione e fonti](CONSOLE.md#nintendo) |
@@ -764,12 +773,15 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1996 | [Bandai Pippin · @WORLD](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_Pippin_World) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Settembre 1996 | [Nintendo Game Boy Pocket · Rosso](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GameBoyPocket_Red) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Settembre 1996 | [Nintendo Game Boy Pocket · Nero](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GameBoyPocket_Black) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Settembre 1996 | [Psion Series 3c](https://zurillion.github.io/RetroAssets/#Psion_Series3_3c) · [Tavola e fonti](MOBILI.md) |
+| Settembre 1996 | [Psion Siena](https://zurillion.github.io/RetroAssets/#Psion_Siena) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1996 | [Power Macintosh 5400/180](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_180) · [Scheda Apple](https://support.apple.com/en-us/112103), versione platino. |
 | Ottobre 1996 | [Macintosh Performa 6360](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6360) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6360_160.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Novembre 1996 | [Power Macintosh 4400](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_4400_160.html) · Apple Multiple Scan 15 Display, 7.5.3 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Novembre 1996 | [PowerBook 1400cs](https://zurillion.github.io/RetroAssets/#PowerBook_1400cs) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook1400cs_117.html) · LCD 11,3″ colore passivo, 800 × 600, System 7.5.3, trackpad. |
 | Novembre 1996 | [PowerBook 1400c](https://zurillion.github.io/RetroAssets/#PowerBook_1400c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook1400c_117.html) · LCD 11,3″ colore attivo, 800 × 600, System 7.5.3, trackpad. |
 | 1997 | [Tiger game.com · Originale](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Tiger_GameCom_Original) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| 1997 | [Psion Series 5 · Special Edition verde](https://zurillion.github.io/RetroAssets/#Psion_Series5_5Green) · [Tavola e fonti](MOBILI.md) |
 | Febbraio 1997 | [Power Macintosh 5500/225](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_225) · [Scheda Apple](https://support.apple.com/en-us/112099), versione platino. |
 | Febbraio 1997 | [Power Macintosh 7300](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7300) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7300_200.html) · Apple Multiple Scan 17 Display, 7.5.5 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Febbraio 1997 | [Power Macintosh 8600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8600) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_8600_200.html) · Apple Multiple Scan 17 Display, 7.5.5 a 832 × 624, AppleDesign Keyboard M2980 USA. |
@@ -782,6 +794,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Maggio 1997 | [PowerBook 2400c](https://zurillion.github.io/RetroAssets/#PowerBook_2400c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook2400c_180.html) · LCD 10,4″ colore attivo, 800 × 600, Mac OS 7.6.1, trackpad. |
 | Maggio 1997 | [Acorn A7000+](https://zurillion.github.io/RetroAssets/#Acorn_A7000plus) · ARM7500FE, configurazione con lettore CD. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A7000%2B.html). |
 | Giugno 1997 | [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh) · [Data e dimensioni Apple](https://support.apple.com/en-ca/112062). LCD spento, sportello verticale del CD-ROM, unità bassi Bose e tastiera USA con poggiapolsi e trackpad estraibile. |
+| Giugno 1997 | [Psion Series 5](https://zurillion.github.io/RetroAssets/#Psion_Series5_5) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1997 | [Nintendo New-Style Super NES](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_SNES101) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Novembre 1997 | [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_dt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Novembre 1997 | [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_mt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
@@ -794,14 +807,17 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1998 | [Nintendo Game Boy Light · Argento](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GameBoyLight_SilverLight) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Maggio 1998 | [PowerBook G3 Wallstreet](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Wallstreet) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_233.html) · LCD 12,1″ colore passivo, 800 × 600, Mac OS 8.1, trackpad. |
 | Agosto 1998 | [iMac G3 Bondi Blue · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Bondi_Blue) · [Scheda tecnica](https://everymac.com/systems/apple/imac/faq/differences-between-original-bondi-imac-g3-models.html) · CRT 15″ colore, 800 × 600, Mac OS 8.1, mouse. |
+| Settembre 1998 | [Psion Series 3mx](https://zurillion.github.io/RetroAssets/#Psion_Series3_3mx) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1998 | [Nintendo Game Boy Color · Atomic Purple](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GBC_Atomic) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Ottobre 1998 | [Nintendo Game Boy Color · Berry](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GBC_Berry) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Ottobre 1998 | [Nintendo Game Boy Color · Grape](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GBC_Grape) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Ottobre 1998 | [Nintendo Game Boy Color · Kiwi](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GBC_Kiwi) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Ottobre 1998 | [Nintendo Game Boy Color · Dandelion](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GBC_Dandelion) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Ottobre 1998 | [Nintendo Game Boy Color · Teal](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GBC_Teal) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| Ottobre 1998 | [Psion Workabout mx](https://zurillion.github.io/RetroAssets/#Psion_WorkaboutMX) · [Tavola e fonti](MOBILI.md) |
 | Novembre 1998 | [Sega Dreamcast](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Dreamcast) · [Configurazione e fonti](CONSOLE.md) |
 | 1999 | [Tiger game.com · Pocket Pro](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Tiger_GameCom_PocketPro) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| 1999 | [Psion netBook](https://zurillion.github.io/RetroAssets/#Psion_netBook) · [Tavola e fonti](MOBILI.md) |
 | Gennaio 1999 | [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_350_bl.html) · Apple Studio Display 17″ CRT · Blueberry, 8.5.1 a 1024 × 768, Apple USB Keyboard M2452 USA. |
 | Gennaio 1999 | [iMac G3 Blueberry · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Blueberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |
 | Gennaio 1999 | [iMac G3 Lime · cassetto](https://zurillion.github.io/RetroAssets/#iMac_G3_Tray_Lime) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_266.html) · CRT 15″ colore, 800 × 600, Mac OS 8.5.1, mouse. |
@@ -813,15 +829,18 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1999 | [Bandai WonderSwan](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_WonderSwan) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Marzo 1999 | [Neo Geo Pocket Color](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#SNK_Neo_Geo_Pocket_Color) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Maggio 1999 | [PowerBook G3 Lombard](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Lombard) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_333.html) · LCD 14,1″ colore attivo, 1024 × 768, Mac OS 8.6, trackpad. |
+| Giugno 1999 | [Psion Series 5mx](https://zurillion.github.io/RetroAssets/#Psion_Series5_5mx) · [Tavola e fonti](MOBILI.md) |
 | Luglio 1999 | [iBook Clamshell Blueberry](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_Blueberry) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/specs/ibook.html) · LCD 12,1″ TFT, 800 × 600, Mac OS 8.6, trackpad. |
 | Luglio 1999 | [iBook Clamshell Tangerine](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_Tangerine) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/specs/ibook.html) · LCD 12,1″ TFT, 800 × 600, Mac OS 8.6, trackpad. |
 | Agosto 1999 | [Power Mac G4 Graphite](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Graphite) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_350.html) · Apple Studio Display 17″ CRT · Graphite, 8.6 a 1024 × 768, Apple USB Keyboard M2452 USA. |
+| Settembre 1999 | [Psion Series 7](https://zurillion.github.io/RetroAssets/#Psion_Series7) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1999 | [iMac G3 Blueberry · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Blueberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
 | Ottobre 1999 | [iMac G3 Lime · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Lime) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
 | Ottobre 1999 | [iMac G3 Tangerine · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Tangerine) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
 | Ottobre 1999 | [iMac G3 Strawberry · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Strawberry) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
 | Ottobre 1999 | [iMac G3 Grape · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Slot_Grape) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
 | Ottobre 1999 | [iMac G3 Graphite · fessura](https://zurillion.github.io/RetroAssets/#iMac_G3_Graphite) · [Scheda tecnica](https://everymac.com/systems/apple/imac/specs/imac_se_dv_400.html) · CRT 15″ colore, 1024 × 768, Mac OS 8.6, mouse. |
+| Ottobre 1999 | [Psion Revo](https://zurillion.github.io/RetroAssets/#Psion_Revo_8MB) · [Tavola e fonti](MOBILI.md) |
 | Novembre 1999 | [Nintendo 64 · Jungle Green](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_64_Jungle) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Dicembre 1999 | [Nintendo 64 · Con 64DD](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_64_DD) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Febbraio 2000 | [PowerBook G3 Pismo](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Pismo) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_400_fw.html) · LCD 14,1″ colore attivo, 1024 × 768, Mac OS 9.0.2, trackpad. |
@@ -844,6 +863,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 2000 | [iBook Clamshell Key Lime FireWire](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_FW_Key_Lime) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/specs/ibook_366-firewire-specs.html) · LCD 12,1″ TFT, 800 × 600, Mac OS 9.0.4, trackpad. |
 | Settembre 2000 | [iBook Clamshell Graphite SE FireWire](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_FW_SE_Graphite) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/specs/ibook_se_466.html) · LCD 12,1″ TFT, 800 × 600, Mac OS 9.0.4, trackpad. |
 | Settembre 2000 | [iBook Clamshell Key Lime SE FireWire](https://zurillion.github.io/RetroAssets/#iBook_Clamshell_FW_SE_Key_Lime) · [Scheda tecnica](https://everymac.com/systems/apple/ibook/specs/ibook_se_466.html) · LCD 12,1″ TFT, 800 × 600, Mac OS 9.0.4, trackpad. |
+| Settembre 2000 | [Psion Revo Plus](https://zurillion.github.io/RetroAssets/#Psion_Revo_Plus) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 2000 | [Sony PlayStation 2](https://zurillion.github.io/RetroAssets/?catalogo=console#Sony_PlayStation2) · [Configurazione e fonti](CONSOLE.md) |
 | 2001 | [Sony PS one con schermo LCD](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&monitor=0#Sony_OneLCD) · [Configurazione e fonti](CONSOLE.md#playstation) |
 | Gennaio 2001 | [PowerBook G4 Titanium](https://zurillion.github.io/RetroAssets/#PowerBook_G4_Titanium) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g4/specs/powerbook_g4_400.html) · LCD 15,2″ colore attivo, 1152 × 768, Mac OS 9.1, trackpad. |

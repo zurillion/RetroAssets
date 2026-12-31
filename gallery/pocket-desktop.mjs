@@ -12,6 +12,26 @@ export const pocket = {
   Apple_Newton_2000: ["newton", 320, 480, "Newton OS 2.1 · Notes", "#9ac19a", "2000"],
   Apple_Newton_2100: ["newton", 320, 480, "Newton OS 2.1 · Extras", "#9ac19a", "2100"],
   Apple_eMate300: ["emate", 480, 320, "Newton OS 2.1 · Extras", "#95c7b5", ""],
+  Psion_OrganiserI: ["org", 96, 8, "Organiser · 1 riga", "#a3ac85", "I"],
+  Psion_OrganiserII_CM: ["org", 96, 16, "Organiser · 2 righe", "#a3ac85", "CM"],
+  Psion_OrganiserII_XP: ["org", 96, 16, "Organiser · 2 righe", "#a3ac85", "XP"],
+  Psion_OrganiserII_LZ: ["org", 120, 32, "Organiser · 4 righe", "#a3ac85", "LZ"],
+  Psion_Series3_3: ["sibo", 240, 80, "Series 3 · System", "#adb48a", "3"],
+  Psion_Series3_3a: ["sibo", 480, 160, "Series 3a · System", "#adb48a", "3a"],
+  Psion_Series3_3c: ["sibo", 480, 160, "Series 3c · System", "#adb48a", "3c"],
+  Psion_Series3_3mx: ["sibo", 480, 160, "Series 3mx · System", "#adb48a", "3mx"],
+  Acorn_PocketBook_I: ["sibo", 240, 80, "Desktop", "#adb48a", "Acorn"],
+  Acorn_PocketBook_II: ["sibo", 480, 160, "Desktop", "#adb48a", "Acorn"],
+  Psion_Siena: ["sibo", 240, 160, "Siena · System", "#adb48a", "Siena"],
+  Psion_Series5_5: ["epoc", 640, 240, "EPOC · System", "#b0bca1", "5"],
+  Psion_Series5_5Green: ["epoc", 640, 240, "EPOC · System", "#b0bca1", "5"],
+  Psion_Series5_5mx: ["epoc", 640, 240, "EPOC · System", "#b0bca1", "5"],
+  Psion_Revo_8MB: ["epoc", 480, 160, "EPOC · Agenda", "#b0bca1", "revo"],
+  Psion_Revo_Plus: ["epoc", 480, 160, "EPOC · Agenda", "#b0bca1", "revo"],
+  Psion_Series7: ["epoc", 640, 480, "EPOC · System", "#aabfd5", "color"],
+  Psion_netBook: ["epoc", 640, 480, "EPOC · System", "#aabfd5", "color"],
+  Psion_MC400: ["epoc", 640, 400, "MC400 · Desktop", "#aeb497", "mc"],
+  Psion_WorkaboutMX: ["sibo", 240, 100, "Workabout mx · SIBO", "#acbc9a", "work"],
   // profili
 };
 
@@ -94,6 +114,73 @@ export function pocketScreen(id) {
       }
       break;
     }
+    // inizio 32
+    case 'org': {
+      const rows=h===8?['FIND SAVE ERASE']:h===16?['FIND SAVE DIARY','CALC PROG ERASE']:['FIND SAVE DIARY TIME','CALC PROG NOTES','WORLD ALARM TIMER','UTILS OFF'];
+      rows.forEach((s,i)=>txt(s.slice(0,w/6),0,i*8));
+      rect(0,0,6,8);txt('F',0,0,1,paper);
+      break;
+    }
+    case 'sibo': {
+      const big=w>300,acorn=variant==='Acorn',work=variant==='work',n=big?6:4,side=big?74:46;
+      const names=work?['Data','Files','Comms','Run']:acorn?['Cards','Write','Abacus','Time','Calc','Draw']:['Data','Word','Agenda','Time','World','Calc'];
+      rect(w-side,0,1,h);
+      const right=w-side/2;
+      center(acorn?'ACORN':'PSION',right,5,big?1.6:1);
+      const width=(w-side)/n,cy=h===80?19:31;
+      for(let i=0;i<n;i++){
+        const x=width*(i+.5),s=big?2:1;
+        icon(x-9*s,3,[0,6,1,7,9,5][i],s);
+        center(names[i],x,9+14*s,big?1.35:1);
+        if(i<3) {
+          const y=cy+(big?22:14);
+          if(i===1)rect(x-width*.46,y-2,width*.92,big?16:11,ink,2);
+          center(names[i],x,y,big?1.25:1,i===1?paper:ink);
+          center(['Labels','Letter','Dates'][i],x,y+(big?18:11),big?1.25:1);
+        }
+      }
+      icon(right-(big?27:16),big?32:17,7,big?3:1.75);
+      center('10:20',right,big?94:51,big?1.7:1);
+      if(h>=100)center('Mon 23',right,h-31,big?1.4:1);
+      rect(0,h-14,w-side,1);txt(work?'M:  MAIN':'Internal  M:',4,h-11);
+      center('System',right,h-11);
+      break;
+    }
+    case 'epoc': {
+      if(variant==='revo'){
+        txt('Agenda',7,4,1.42);txt('Week view',w-94,5,1.23);
+        rect(0,20,w,2);
+        for(let i=0;i<7;i++){
+          const x=i<4?0:w/2, y=23+i%4*34;
+          rect(x,y,w/2-3,1);
+          txt(['Mon  6','Tue  7','Wed  8','Thu  9','Fri 10','Sat 11','Sun 12'][i],x+8,y+5,1.25);
+          if(i<4)txt(['10:00 Design meeting','09:30 London','14:15 Call David','16:00 Train'][i],x+70,y+6,1.25);
+        }
+        for(let i=0;i<10;i++){rect(w/2-8,28+i*13,14,4,ink,2);rect(w/2-6,29+i*13,9,1,paper);}
+        center('September 1999',360,136,1.35);
+        break;
+      }
+      const col=variant==='color',mc=variant==='mc',bg=col?'#f4f4ed':paper,bar=col?'#234b7a':ink;
+      rect(0,0,w,h,bg);
+      rect(0,0,w,25,bar);txt(mc?'Desktop    File    Edit    Special':'System    File    Edit    View    Tools',9,6,1.72,bg);
+      txt(mc?'MC 400':'PSION',w-92,5,2,bg);
+      rect(118,25,2,h-25);rect(w-100,25,1,h-25);
+      icon(32,38,2,2.4,bar);center(mc?'Internal':'Internal (C:)',60,93,1.32);
+      rect(9,115,98,19,bar,2);center('Documents',58,119,1.5,bg);
+      txt('System',21,146,1.43);
+      icon(w-78,42,7,3.2,bar);center('10:20',w-50,114,1.7);
+      center('Monday',w-50,138,1.4);
+      const apps=mc?['Text','Diary','Files','Notes','System','Data']:['Agenda','Contacts','Data','Sheet','Word','Jotter','Comms','Time','Calc','Sketch','Notes','Email'];
+      apps.forEach((s,i)=>{
+        const x=172+102*(i%4),y=43+Math.floor(i/4)*(h>300?99:55);
+        if(i===0)rect(x-43,y+30,86,17,bar,2);
+        icon(x-13,y,[1,0,2,5,6,6,2,7,5,9,6,4][i],1.5,col?['#913733','#30497a','#126a41'][i%3]:ink);
+        center(s,x,y+33,1.43,i?ink:bg);
+      });
+      rect(0,h-21,w,1);txt('Documents',7,h-16,1.43);txt('10:20 am',w-94,h-17,1.43);
+      break;
+    }
+    // fine 32
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }

@@ -39,3 +39,85 @@ Coperchio laterale, griglia superiore, marchio Newton Technology e stilo metalli
 ### [Apple eMate 300](https://zurillion.github.io/RetroAssets/#Apple_eMate300) · Marzo 1997
 
 Portatile scolastico con stilo nella sede, maniglia e tastiera USA. La scocca azzurro-verde lascia trasparire nervature e ombre. Le parti interne sono indicative. Il piano della tastiera è in pianta. [Documentazione](https://collection.sciencemuseumgroup.org.uk/objects/co8065684/apple-newton-emate-300-laptop-1997-personal-computer) · [Riferimento 1](https://i.ebayimg.com/images/g/4Y0AAOSwnaJmSJGm/s-l1200.jpg) · [Riferimento 2](https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_Newton_eMate_300_%28cropped%29.jpg) · [Riferimento 3](https://livedoor.blogimg.jp/himag-jta3fdwe/imgs/b/a/bae05bc1.jpg)
+
+## Psion e Acorn Pocket Book
+
+### [Psion Organiser I](https://zurillion.github.io/RetroAssets/#Psion_OrganiserI) · 1984
+
+Matrice alfabetica 6 × 6, copertura a slitta e DataPak separato. Le scritte sono sul piano, sopra i tasti stretti. [Documentazione](https://www.computinghistory.org.uk/det/28549/Psion-Organiser-1/) · [Riferimento 1](https://www.abw.gov.pl/ftp/muzeum/radiowy-sprzet-wywiadowczy/Komputer_PSION_ORGANISER_8_ABW-44_E.jpg) · [Riferimento 2](https://oldcomputers.net/pics/psion-i-hand2.jpg)
+
+### [Psion Organiser II CM](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_CM) · 1986
+
+Matrice alfabetica 6 × 6, copertura a slitta e DataPak separato. Le legende secondarie sono sul telaio. Il display ha 2 righe. [Documentazione](https://www.computinghistory.org.uk/det/28549/Psion-Organiser-1/) · [Riferimento 1](https://leanpub.com/site_images1/ievolution/Psion_Organiser_II.jpg)
+
+### [Psion Organiser II XP](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_XP) · 1986
+
+Matrice alfabetica 6 × 6, copertura a slitta e DataPak separato. Le legende secondarie sono sul telaio. Il display ha 2 righe. [Documentazione](https://www.computinghistory.org.uk/det/1419/Psion-Organiser-II-LZ/) · [Riferimento 1](https://www.system-cfg.com/photos/psion_org2xp_1.jpg)
+
+### [Psion Organiser II LZ](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_LZ) · 1989
+
+Matrice alfabetica 6 × 6, copertura a slitta e DataPak separato. Le legende secondarie sono sul telaio. Il display ha 4 righe. [Documentazione](https://www.jaapsch.net/psion/pdffiles/psionnews07.pdf#page=1) · [Riferimento 1](https://media.karousell.com/media/photos/products/2026/1/5/1980s_psion_organizer_ii_model_1767616497_4a5fabc4_progressive.jpg)
+
+### [Psion Series 3](https://zurillion.github.io/RetroAssets/#Psion_Series3_3) · Settembre 1991
+
+Le icone di lancio sono sulla cerniera. Le serigrafie più piccole e la trama del coperchio sono semplificate. LCD originale da 240 × 80. [Documentazione](https://www.computinghistory.org.uk/det/57141/Psion-Series-3/) · [Riferimento 1](https://retro-pc.ucoz.ru/PDA/Psion_Series_3/PICT0707.JPG)
+
+### [Psion Series 3a](https://zurillion.github.io/RetroAssets/#Psion_Series3_3a) · Settembre 1993
+
+Le icone di lancio sono sulla cerniera. Le serigrafie più piccole e la trama del coperchio sono semplificate. LCD da 480 × 160. [Documentazione](https://pdamuseum.eu/pda/psion-series-3a/) · [Riferimento 1](https://forum.earlybird.club/attachments/psion3a_dkw-jpg.136489/)
+
+### [Psion Series 3c](https://zurillion.github.io/RetroAssets/#Psion_Series3_3c) · Settembre 1996
+
+Le icone di lancio sono sulla cerniera. Le serigrafie più piccole e la trama del coperchio sono semplificate. LCD da 480 × 160. [Documentazione](https://www.computinghistory.org.uk/det/30934/Psion-Series-3C/) · [Riferimento 1](https://media.wired.com/photos/65e88a781b625770f53765bd/1%3A1/w_1364%2Ch_1364%2Cc_limit/pda.jpg)
+
+### [Psion Series 3mx](https://zurillion.github.io/RetroAssets/#Psion_Series3_3mx) · Settembre 1998
+
+Le icone di lancio sono sulla cerniera. Le serigrafie più piccole e la trama del coperchio sono semplificate. LCD da 480 × 160. [Documentazione](https://www.golem.de/9808/1554.html) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/87/46/product-78746.jpg)
+
+### [Acorn Pocket Book](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_I) · 1992
+
+Rimarchiatura scolastica della Series 3. Applicazioni e marchi Acorn, con pennellate di verde sulle icone. [Documentazione](https://chrisacorns.computinghistory.org.uk/Computers/PocketBooks.html) · [Riferimento 1](https://chrisacorns.computinghistory.org.uk/Pics/PB1B.jpg)
+
+### [Acorn Pocket Book II](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_II) · Febbraio 1995
+
+Rimarchiatura scolastica della Series 3a. Applicazioni e marchi Acorn, con pennellate di verde sulle icone. [Documentazione](https://chrisacorns.computinghistory.org.uk/Computers/PocketBooks.html) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/38/35/product-73835.jpg) · [Riferimento 2](https://zelandeth.org/oldtech/acorn-pocket-book-ii/002/acorn-pocket-book-ii-keyboard-detail.jpg)
+
+### [Psion Siena](https://zurillion.github.io/RetroAssets/#Psion_Siena) · Settembre 1996
+
+Il tastierino numerico è accanto al display. La tastiera separata riprende la distanza fra i due piani. [Documentazione](https://www.computinghistory.org.uk/det/19091/Psion-Siena-512K/) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/60/81/product-86081.jpg)
+
+### [Psion Series 5](https://zurillion.github.io/RetroAssets/#Psion_Series5_5) · Giugno 1997
+
+La tastiera avanza sulla slitta e il display è sostenuto dalla base. Il profilo illustra il meccanismo e ha angolo stimato.  [Documentazione](https://pdamuseum.eu/pda/psion-5/) · [Riferimento 1](https://www.iser.fau.de/files/2025/05/psion.jpg) · [Riferimento 2](https://i.ebayimg.com/images/g/kOwAAeSwy6tp2Tw7/s-l1200.jpg)
+
+### [Psion Series 5 · Special Edition verde](https://zurillion.github.io/RetroAssets/#Psion_Series5_5Green) · 1997
+
+La tastiera avanza sulla slitta e il display è sostenuto dalla base. Il profilo illustra il meccanismo e ha angolo stimato. Anno attribuito alla generazione, manca un mese di commercializzazione certo per la finitura verde. [Documentazione](https://www.computinghistory.org.uk/det/19788/Psion-Series-5-Special-Edition-%28Green%29/) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/56/80/product-85680.jpg) · [Riferimento 2](https://www.watch.impress.co.jp/mobile/column/psion/2000/03/28/psion01.jpg)
+
+### [Psion Series 5mx](https://zurillion.github.io/RetroAssets/#Psion_Series5_5mx) · Giugno 1999
+
+La tastiera avanza sulla slitta e il display è sostenuto dalla base. Il profilo illustra il meccanismo e ha angolo stimato.  [Documentazione](https://www.theregister.com/on-prem/1999/06/15/psion-launches-series-5mx-the-5-second-edition/613177) · [Riferimento 1](https://images.squarespace-cdn.com/content/v1/5019271be4b0807297e8f404/0bad10f3-7bdd-4bf9-ae13-fff7e320d528/trs80-1-2.jpg) · [Riferimento 2](https://wuffs.org/user/pages/02.blog/building-a-psion-emulator/Psion_5mx_17o06.jpg)
+
+### [Psion Revo](https://zurillion.github.io/RetroAssets/#Psion_Revo_8MB) · Ottobre 1999
+
+Cerniera articolata, base di sincronizzazione e pannello di chiusura bicolore. Le proporzioni della base sono indicative. [Documentazione](https://pdamuseum.eu/pda/psion-revo/) · [Riferimento 1](https://i.ebayimg.com/images/g/pWcAAOSwYjxhnn4F/s-l640.jpg) · [Riferimento 2](https://i.ebayimg.com/images/g/kjYAAeSwfmJoPuOc/s-l400.jpg)
+
+### [Psion Revo Plus](https://zurillion.github.io/RetroAssets/#Psion_Revo_Plus) · Settembre 2000
+
+Cerniera articolata, base di sincronizzazione e pannello di chiusura bicolore. Le proporzioni della base sono indicative. [Documentazione](https://psion.tornadodesign.co.uk/psion/bioeddie/models/psion-revoplus.html) · [Riferimento 1](https://www.filesaveas.com/images/psionrevo.jpg) · [Riferimento 2](https://cs14.pikabu.ru/post_img/big/2022/11/06/9/166774398117870748.jpg)
+
+### [Psion Series 7](https://zurillion.github.io/RetroAssets/#Psion_Series7) · Settembre 1999
+
+Finitura esterna in pelle blu, pannello a colori, tastiera UK. La datazione si riferisce alla prima distribuzione britannica. [Documentazione](https://pdamuseum.eu/psion-power-book/) · [Riferimento 1](https://i.ebayimg.com/images/g/shoAAOSwTOtiYxr9/s-l1600.jpg) · [Riferimento 2](https://images.squarespace-cdn.com/content/v1/54400010e4b07140355da108/1537576668133-8ET8RG1F8ULJX5XVCGUF/psion-28.jpg)
+
+### [Psion netBook](https://zurillion.github.io/RetroAssets/#Psion_netBook) · 1999
+
+Finitura esterna in pelle nera, pannello a colori, tastiera UK. La datazione si riferisce alla prima distribuzione britannica. [Documentazione](https://archivesit.org.uk/wp-content/uploads/2019/03/PSION-Annual-Report-1999.pdf#page=22) · [Riferimento 1](https://www.filesaveas.com/images/psion7.jpg) · [Riferimento 2](https://images.squarespace-cdn.com/content/v1/54400010e4b07140355da108/1537577164488-LS8TNCAMTNI837P6Z8DK/psion-37.jpg)
+
+### [Psion MC400](https://zurillion.github.io/RetroAssets/#Psion_MC400) · Settembre 1989
+
+Touchpad sopra la matrice tasti, griglia a sinistra e comandi applicativi a destra. Posizione delle legende di servizio e dettagli del coperchio sono stimati. [Documentazione](https://psion.tornadodesign.co.uk/psion/bioeddie/Psion/main/models/psion400mc_word.html) · [Riferimento 1](https://www.timexsinclair.com/article/psion-mc400-laptop-a-hands-on-review/index.html) · [Riferimento 2](https://regmedia.co.uk/2013/04/22/mc400.jpg) · [Riferimento 3](https://www.computinghistory.org.uk/userdata/images/large/82/13/product-78213.jpg)
+
+### [Psion Workabout mx](https://zurillion.github.io/RetroAssets/#Psion_WorkaboutMX) · Ottobre 1998
+
+Versione alfanumerica a 57 tasti con guscio industriale sagomato, tasti funzione gialli e matrice alfabetica. I segni ausiliari e il menu sono indicativi. [Documentazione](https://psion.tornadodesign.co.uk/psion/bioeddie/models/psion-workaboutmx.html) · [Riferimento 1](https://i.ebayimg.com/images/g/jgwAAOSwUIRiJeNY/s-l600.jpg) · [Riferimento 2](https://psionex.co.uk/amfile/file/download/file/603/product/25186/)
