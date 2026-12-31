@@ -185,6 +185,17 @@ export function homeStation(id,view) {
     const pc=device('SVG/'+id,'pc',null,1);
     return '<svg xmlns="http://www.w3.org/2000/svg" width="1824" height="2348" viewBox="-228 -344 456 587" role="img"><title>Olivetti M20 con monitor</title>'+pc.at(-118)+tv.at(-344)+'</svg>\n';
   }
+  if (id==='Coleco_ADAM') {
+    // Solo il frontale della console sotto il CRT. La stampante è di fianco.
+    const tv=device('gallery/monitors/'+view.display,'crt',391);
+    const part=(name,key)=>device('SVG/More/Coleco_ADAM_'+name,key,null,1);
+    const pc=part('frontale','pc'), kb=part('tastiera','kb'), pad=part('joystick','pad'), print=part('stampante','paper');
+    const y=tv.h+pc.h+48;
+    const cable='<path d="M225 '+(y-81)+'Q276 '+(y-81)+' 293 '+(y-133)+'M-170 '+(y-53)+'q-62 0 -62 35v38q0 26 15 26M208 '+(y-70)+'q33 0 33 46v42q0 32 -20 32" stroke="#afa89a" fill="none" stroke-width="4"/>';
+    const body=cable+pc.at(tv.h-2)+tv.at(0)+'<g transform="translate(-37 0)">'+kb.at(y)+'</g>'+
+      '<g transform="translate(184 0)">'+pad.at(y-15)+'</g><g transform="translate(492 0)">'+print.at(y-338)+'</g>';
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="'+2*(y+189)+'" viewBox="-249 -5 960 '+(y+189)+'"><title>Coleco ADAM con televisore e SmartWriter</title>'+body+'</svg>\n';
+  }
   if(desks[id]) return desktopStation(id,view);
   if (id==='Apple_IIGS') {
     // Corpo da 284 mm, tastiera e unità esterna in scala 2 unità/mm.
@@ -260,6 +271,8 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
     Olivetti_Prodest_PC1:780,
     Sony_HB75P:810, Yamaha_CX5M:830, Sony_HBF1XD:800, Panasonic_FSA1WX:760, Panasonic_FSA1GT:780,
     Sharp_MZ721:880, Sharp_MZ821:880,
+    Sega_SC3000_Nero:706, Sega_SC3000_Bianco:706, Sega_SC3000_Rosso:706,
+    Sega_SC3000_HNero:706, Sega_SC3000_HBianco:706, Memotech_MTX512:946, NEC_PC8001:844, Fujitsu_FM7:862,
     Apple_II:890,
     Jupiter_Ace:454, Dragon_64:784, Oric_Telestrat:960,
     Commodore_CBM_610:870, Commodore_B128:870,

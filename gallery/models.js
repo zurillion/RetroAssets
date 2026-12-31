@@ -272,6 +272,11 @@ const models = [
   ["Compaq_iPAQ_H3650", "Compaq", "Compaq iPAQ H3650", "#dddaae", "", "", "Pocket PC iPAQ 3600 H 3650 PDA", ""],
   ["Sharp_Zaurus_SLC700", "Sharp", "Sharp Zaurus SL-C700", "#c9dbe2", "", "", "Linux SL C700 CG Silicon", "Giappone · QWERTY"],
   ["Sony_CLIE_UX50", "Sony", "Sony CLIÉ PEG-UX50", "#bed4ec", "", "", "Sony Clie PEG UX50 Palm OS", "Internazionale · QWERTY"],
+  ["Sega_SC3000", "Sega", "Sega SC-3000", "#91bbdf", "", "", "SEGA Personal Computer SC3000 SC3000H Giappone BASIC"],
+  ["Memotech_MTX512", "Memotech", "Memotech MTX512", "#c39e9d", "", "", "MTX 512 Z80", "Regno Unito · MTX"],
+  ["NEC_PC8001", "NEC", "NEC PC-8001", "#dbceb2", "", "", "NEC PC8001 N BASIC", "Giappone · Kana"],
+  ["Fujitsu_FM7", "Fujitsu", "Fujitsu FM-7", "#dbd9cd", "", "", "Fujitsu Micro 7 FM7 F BASIC", "Giappone · Kana"],
+  ["Coleco_ADAM", "Coleco", "Coleco ADAM", "#ead3a6", "", "", "ColecoVision Family Computer System SmartWriter 2410", "USA · Smart Keys"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1571,6 +1576,16 @@ const groups = {
       ["100CT", "100CT", "#d7ccbc", "7,1″ TFT", "QWERTY USA"],
     ]
   },
+  Sega_SC3000: {
+    cover: "Nero", comparison: null,
+    variants: [
+      ["Nero", "Nero", "#91bbdf", "Tastiera in gomma · Giappone", "Giappone · Kana"],
+      ["Bianco", "Bianco", "#e0d3b3", "Tastiera in gomma · Giappone", "Giappone · Kana"],
+      ["Rosso", "Rosso", "#e58886", "Tastiera in gomma · Giappone", "Giappone · Kana"],
+      ["HNero", "H · Nero", "#a4c4e3", "Tasti rigidi · Giappone", "Giappone · Kana"],
+      ["HBianco", "H · Bianco", "#ede3cc", "Tasti rigidi · Giappone", "Giappone · Kana"],
+    ]
+  },
   Amstrad_PC1512DD: {
     pageId: 'Amstrad_PC1512', cover: '', comparison: 'frontale',
     variants: [
@@ -2216,6 +2231,15 @@ const releases = {
   'Compaq_iPAQ_H3650': '2000-06',
   'Sharp_Zaurus_SLC700': '2002-12',
   'Sony_CLIE_UX50': '2003-08',
+  'Sega_SC3000_Nero': '1983-07',
+  'Sega_SC3000_Bianco': '1983-07',
+  'Sega_SC3000_Rosso': '1983-07',
+  'Sega_SC3000_HNero': '1983',
+  'Sega_SC3000_HBianco': '1983',
+  'Memotech_MTX512': '1983',
+  'NEC_PC8001': '1979-09',
+  'Fujitsu_FM7': '1982-11',
+  'Coleco_ADAM': '1983-10',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',

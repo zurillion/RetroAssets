@@ -60,7 +60,7 @@ Per 203 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 606 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 615 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -72,7 +72,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 940 disegni, varianti comprese. Su 538 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 398 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 949 disegni, varianti comprese. Su 547 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 398 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -298,6 +298,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1979 | [Milton Bradley Microvision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#MB_Microvision) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Aprile 1979 | [Nintendo Color TV-Game Block Kuzushi](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Block) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Giugno 1979 | [Apple II Plus](APPLE-CLASSICI.md) · Applesoft in ROM. |
+| Settembre 1979 | [NEC PC-8001](https://zurillion.github.io/RetroAssets/#NEC_PC8001) · [Tavola e fonti](PERCORSI2.md) |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
 | 1980 | [Atari 2600 · Woody](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Woody) · [Configurazione e fonti](CONSOLE.md) |
 | 1980 | [Hewlett-Packard HP-85](https://zurillion.github.io/RetroAssets/#HP_85) · [Tavola e fonti](PERCORSI.md) |
@@ -352,6 +353,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1982 | [NEC PC-9801](https://zurillion.github.io/RetroAssets/#NEC_PC9801) · [Tavola e fonti](PERCORSI.md) |
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
 | Novembre 1982 | [Atari 5200 SuperSystem](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_5200) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| Novembre 1982 | [Fujitsu FM-7](https://zurillion.github.io/RetroAssets/#Fujitsu_FM7) · [Tavola e fonti](PERCORSI2.md) |
 | 1983 | [Sharp MZ-721 · ottobre nel Regno Unito](SERIE.md) |
 | 1983 | [IBM 5160 XT e PCjr · annunci di marzo e novembre](SERIE.md) |
 | 1983 | [Olivetti M10 e M24](SERIE.md) |
@@ -364,6 +366,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1983 | [Compaq Portable](https://zurillion.github.io/RetroAssets/#Compaq_Portable) · [Tavola e fonti](PERCORSI.md) |
 | 1983 | [TRS-80 Model 100](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100) · [Tavola e fonti](PERCORSI.md) |
 | 1983 | [Computer Devices DOT](https://zurillion.github.io/RetroAssets/#Computer_Devices_DOT) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1983 | [Sega SC-3000H · Nero](https://zurillion.github.io/RetroAssets/#Sega_SC3000_HNero) · [Tavola e fonti](PERCORSI2.md) |
+| 1983 | [Sega SC-3000H · Bianco](https://zurillion.github.io/RetroAssets/#Sega_SC3000_HBianco) · [Tavola e fonti](PERCORSI2.md) |
+| 1983 | [Memotech MTX512](https://zurillion.github.io/RetroAssets/#Memotech_MTX512) · [Tavola e fonti](PERCORSI2.md) |
 | Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
 | Gennaio 1983 | [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1) · Due lettori Twiggy e ProFile esterno. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
@@ -374,11 +379,15 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1983 | [Mattel Aquarius](https://zurillion.github.io/RetroAssets/?catalogo=console#Mattel_Aquarius) · [Configurazione e fonti](CONSOLE.md) |
 | Luglio 1983 | [Nintendo Famicom](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_Famicom) · [Configurazione e fonti](CONSOLE.md) |
 | Luglio 1983 | [Sega SG-1000](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_SG1000) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| Luglio 1983 | [Sega SC-3000 · Nero](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Nero) · [Tavola e fonti](PERCORSI2.md) |
+| Luglio 1983 | [Sega SC-3000 · Bianco](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Bianco) · [Tavola e fonti](PERCORSI2.md) |
+| Luglio 1983 | [Sega SC-3000 · Rosso](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Rosso) · [Tavola e fonti](PERCORSI2.md) |
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
 | Settembre 1983 | [Timex Sinclair 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/) · Consegne rinviate da luglio. [Tastiera e scocca](https://loadzx.com/timexcomputerworld/ts1500/). |
 | Settembre 1983 | [TRS-80 Colour Computer 2](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2) · Data della famiglia, versioni con scocca lunga. [Fonti](RADIOSHACK.md). |
 | Settembre 1983 | [Color Computer 2 · USA](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US) · Esordio della famiglia, incluse due revisioni successive. [Fonti](RADIOSHACK.md). |
 | Ottobre 1983 | [Casio PV-1000](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Casio_PV1000) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| Ottobre 1983 | [Coleco ADAM](https://zurillion.github.io/RetroAssets/#Coleco_ADAM) · [Tavola e fonti](PERCORSI2.md) |
 | Novembre 1983 | [Dragon 64](OTTO-BIT.md) · Distribuzione britannica secondo Dragon User. |
 | Novembre 1983 | [Timex Sinclair 2068](https://www.timexsinclair.com/computers/timex-sinclair-2068/) · [Versione americana](https://loadzx.com/timexcomputerworld/ts2068/). |
 | Novembre 1983 | [Atari 600XL](https://www.atarimuseum.de/600xl.htm) · presentato al Summer CES di giugno. Per il mercato statunitense si segue il mese indicato dal museo, mentre [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta ottobre o novembre |

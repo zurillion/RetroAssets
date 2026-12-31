@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 276 computer con tastiera separata e 330 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 277 computer con tastiera separata e 338 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -135,6 +135,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [BeBox Dual603-66](https://zurillion.github.io/RetroAssets/#Be_BeBox/tastiera) | 466 | 216 | 215,7% |
 | [Silicon Graphics O2](https://zurillion.github.io/RetroAssets/#SGI_O2/tastiera) | 470 | 197 | 238,6% |
 | [HP Integral PC](https://zurillion.github.io/RetroAssets/#HP_Integral/tastiera) | 420 | 420 | 100,0% |
+| [Coleco ADAM](https://zurillion.github.io/RetroAssets/#Coleco_ADAM/tastiera) | 360 | 462 | 77,9% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -563,6 +564,14 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Sony VAIO PCG-C1](https://zurillion.github.io/RetroAssets/#Sony_PCG_C1/tastiera) | 240 | 240 | 100,0% |
 | [Sharp Zaurus SL-C700](https://zurillion.github.io/RetroAssets/#Sharp_Zaurus_SLC700/tastiera) | 120 | 120 | 100,0% |
 | [Sony CLIÉ PEG-UX50](https://zurillion.github.io/RetroAssets/#Sony_CLIE_UX50/tastiera) | 103 | 103 | 100,0% |
+| [Sega SC-3000 · Nero](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Nero/tastiera) | 326 | 353 | 92,4% |
+| [Sega SC-3000 · Bianco](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Bianco/tastiera) | 326 | 353 | 92,4% |
+| [Sega SC-3000 · Rosso](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Rosso/tastiera) | 326 | 353 | 92,4% |
+| [Sega SC-3000H · Nero](https://zurillion.github.io/RetroAssets/#Sega_SC3000_HNero/tastiera) | 326 | 353 | 92,4% |
+| [Sega SC-3000H · Bianco](https://zurillion.github.io/RetroAssets/#Sega_SC3000_HBianco/tastiera) | 326 | 353 | 92,4% |
+| [Memotech MTX512](https://zurillion.github.io/RetroAssets/#Memotech_MTX512/tastiera) | 421 | 473 | 89,0% |
+| [NEC PC-8001](https://zurillion.github.io/RetroAssets/#NEC_PC8001/tastiera) | 406 | 422 | 96,2% |
+| [Fujitsu FM-7](https://zurillion.github.io/RetroAssets/#Fujitsu_FM7/tastiera) | 431 | 431 | 100,0% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

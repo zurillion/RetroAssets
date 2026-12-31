@@ -45,3 +45,41 @@ Versione giapponese con snodo centrale, comandi direzionali e tasti di conversio
 ### [Sony CLIÉ PEG-UX50](https://zurillion.github.io/RetroAssets/#Sony_CLIE_UX50) · Agosto 2003
 
 Finitura Quartz Silver, Jog Dial sul bordo, schermo ribaltato e obiettivo nel cilindro della cerniera. Data di uscita in Giappone, legende della versione internazionale. [Documentazione](https://www.sony.jp/CorporateCruise/Press/200307/03-0717/) · [Riferimento 1](https://images-na.ssl-images-amazon.com/images/I/51Z8M8GF6VL.jpg) · [Riferimento 2](https://www.ixbt.com/pda/pda/sony/ux50/ux507.jpg) · [Riferimento 3](https://image.news.livedoor.com/newsimage/stf/8/7/87785_1186_1e87d1094a42880f1eb2b1cfb796dca7.jpg)
+
+## Home computer internazionali
+
+### [Sega SC-3000 · Nero](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Nero) · Luglio 1983
+
+Tastiera in gomma con kana e parole chiave BASIC in giallo. La data è quella della presentazione della serie. La cartuccia BASIC è necessaria per la sessione illustrata. [Documentazione](https://www.sega.jp/history/hard/sc3000/) · [Riferimento 1](https://www.sega.jp/fb/segahard/sc3000/sc3000h.html) · [Riferimento 2](https://www.sega.jp/history/hard/sc3000/assets/sp.png) · [Riferimento 3](https://www.msx.org/wiki/images/b/ba/Sega_SC-3000-black-rightside.jpg)
+
+### [Sega SC-3000 · Bianco](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Bianco) · Luglio 1983
+
+Tastiera in gomma con kana e parole chiave BASIC in giallo. La data è quella della presentazione della serie. La cartuccia BASIC è necessaria per la sessione illustrata. [Documentazione](https://www.sega.jp/history/hard/sc3000/) · [Riferimento 1](https://www.sega.jp/fb/segahard/sc3000/sc3000h.html) · [Riferimento 2](https://www.sc-3000.com/images/sega-sc-3000/galleries/sc-3000-white/SEGA_SC-3000_White-Unit_01.jpg)
+
+### [Sega SC-3000 · Rosso](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Rosso) · Luglio 1983
+
+Tastiera in gomma con kana e parole chiave BASIC in giallo. La data è quella della presentazione della serie. La cartuccia BASIC è necessaria per la sessione illustrata. [Documentazione](https://www.sega.jp/history/hard/sc3000/) · [Riferimento 1](https://www.sega.jp/fb/segahard/sc3000/sc3000h.html) · [Riferimento 2](https://substackcdn.com/image/fetch/%24s_%21bZOV%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ccf9c5-e24a-45e2-9f9e-22b0e54c4942_1024x1024.png)
+
+### [Sega SC-3000H · Nero](https://zurillion.github.io/RetroAssets/#Sega_SC3000_HNero) · 1983
+
+Tasti rigidi con alfanumerici chiari e Reset arancio. La vecchia scheda Sega documenta le due finiture e l’anno, senza mese. [Documentazione](https://www.sega.jp/history/hard/sc3000/) · [Riferimento 1](https://www.sega.jp/fb/segahard/sc3000/sc3000h.html) · [Riferimento 2](https://www.msx.org/wiki/images/7/73/Sega_SC-3000H-black.jpg)
+
+### [Sega SC-3000H · Bianco](https://zurillion.github.io/RetroAssets/#Sega_SC3000_HBianco) · 1983
+
+Tasti rigidi con alfanumerici chiari e Reset arancio. La vecchia scheda Sega documenta le due finiture e l’anno, senza mese. [Documentazione](https://www.sega.jp/history/hard/sc3000/) · [Riferimento 1](https://www.sega.jp/fb/segahard/sc3000/sc3000h.html) · [Riferimento 2](https://www.master-system.info/hardware/SEGA_SC-3000H_White_JP.jpg)
+
+### [Memotech MTX512](https://zurillion.github.io/RetroAssets/#Memotech_MTX512) · 1983
+
+Estruso di alluminio nero, guance alle estremità e filetto rosso sotto il marchio. F1–F4 e F5–F8 su colonne distinte. Anno del museo, mese di distribuzione non confermato. [Documentazione](https://www.homecomputermuseum.nl/en/collectie/memotech/memotech-mtx512-2-2/) · [Riferimento 1](https://www.computinghistory.org.uk/det/35718/Memotech-MTX512/) · [Riferimento 2](https://www.retrobug.org/resource/img/systems/sys_l_memotech_mtx512_001.webp) · [Riferimento 3](https://cdn.pixelrefresh.com/wp-content/uploads/2024/05/Memotech-MX512-1600x900.png) · [Riferimento 4](https://i.ebayimg.com/images/g/9FEAAOSwJ7VlxMHm/s-l1200.jpg)
+
+### [NEC PC-8001](https://zurillion.github.io/RetroAssets/#NEC_PC8001) · Settembre 1979
+
+Presentazione a maggio, commercializzazione a settembre secondo NEC. Tastiera giapponese bicolore, cinque tasti funzione larghi, doppia feritoia superiore e spia verde. [Documentazione](https://museum.ipsj.or.jp/en/computer/personal/0001.html) · [Riferimento 1](https://www.nec.com/en/global/about/history/pdf/history-100.pdf#page=242) · [Riferimento 2](https://akiba-pc.watch.impress.co.jp/img/ah/list/1062/729/mretrohard5m31.jpg) · [Riferimento 3](https://i.ebayimg.com/images/g/cKIAAeSwuXJpGxiF/s-l1200.jpg) · [Riferimento 4](https://www.museum.uec.ac.jp/database/sf/sf100/pf100/p140.jpg)
+
+### [Fujitsu FM-7](https://zurillion.github.io/RetroAssets/#Fujitsu_FM7) · Novembre 1982
+
+Modello FM-7 con due file di tasti PF, cursori e tastierino separato. Legende kana ricostruite dalle fotografie. Il CRT è un abbinamento a colori illustrativo. [Documentazione](https://global.fujitsu/en-global/about/corporate/museum/products/products/computer-personalcomputer-fm7) · [Riferimento 1](https://tsujim.nagahama.shiga.jp/it/html/1982.html) · [Riferimento 2](https://www.asari.jp/diary/archives/20171018-0005.jpg) · [Riferimento 3](https://www.museum.uec.ac.jp/database/sf/sf750/pf750/p752.jpg) · [Riferimento 4](https://stat.ameba.jp/user_images/20170924/23/nt-5031shkr/39/ba/j/o2592194414034617961.jpg)
+
+### [Coleco ADAM](https://zurillion.github.io/RetroAssets/#Coleco_ADAM) · Ottobre 1983
+
+Sistema autonomo con Digital Data Drive, vano coperto, stampante a margherita SmartWriter e controller nel supporto laterale. Il frontale separato è a destra sotto la stampante. Ottobre è il mese di distribuzione previsto dalla stampa dell’epoca. [Documentazione](https://adamarchive.org/archive/Media/Coleco%20-%20Company%20Reports/Coleco%20Industries%2C%20Inc.%201983%20Annual%20Report.pdf#page=15) · [Riferimento 1](https://www.worldradiohistory.com/Archive-TV-Digest/80s/1983/TV-Digest-1983-09.pdf#page=74) · [Riferimento 2](https://www.colecovisionadam.com/Coleco/adam/Pics/Hardware/ADAM/EXP3/EXP3%20Full.jpg) · [Riferimento 3](https://cdn11.bigcommerce.com/s-a1x7hg2jgk/images/stencil/2560w/products/28788/378481/Coleco-2410KB-Adam-Colecovision-Family-Computer-System-Keyboard_154887__12017.1708165308.jpg?c=2) · [Riferimento 4](https://upload.wikimedia.org/wikipedia/commons/e/eb/Coleco-ADAM-computer-with-parts_%28edit%29.jpg) · [Riferimento 5](https://noahburney.computer/images/400/coleco-adam.jpg)

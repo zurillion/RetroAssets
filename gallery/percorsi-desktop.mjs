@@ -11,6 +11,15 @@ export const percorsi = {
   Compaq_iPAQ_H3650: ["ipaq", 240, 320, "Pocket PC · Today", "#ffffff", ""],
   Sharp_Zaurus_SLC700: ["zaurus", 640, 480, "Qtopia · E-mail", "#ececec", ""],
   Sony_CLIE_UX50: ["clie", 480, 320, "Palm OS · CLIÉ Mail", "#f9f9ff", ""],
+  Sega_SC3000_Nero: ["sega", 256, 192, "BASIC Level III · Esempio", "#18379e", ""],
+  Sega_SC3000_Bianco: ["sega", 256, 192, "BASIC Level III · Esempio", "#18379e", ""],
+  Sega_SC3000_Rosso: ["sega", 256, 192, "BASIC Level III · Esempio", "#18379e", ""],
+  Sega_SC3000_HNero: ["sega", 256, 192, "BASIC Level III · Esempio", "#18379e", ""],
+  Sega_SC3000_HBianco: ["sega", 256, 192, "BASIC Level III · Esempio", "#18379e", ""],
+  Memotech_MTX512: ["mtx", 256, 192, "MTX BASIC · Esempio", "#1a3490", ""],
+  NEC_PC8001: ["pc8001", 640, 200, "N-BASIC · Esempio", "#14191e", ""],
+  Fujitsu_FM7: ["fm7", 640, 200, "F-BASIC · Esempio", "#10141b", ""],
+  Coleco_ADAM: ["adam", 256, 192, "SmartWriter · Typewriter", "#e6e5d7", ""],
   // profili
 };
 
@@ -192,8 +201,52 @@ export function percorsoScreen(id) {
     }
 
     // fine 42
+    // inizio 43
+    case 'sega':
+    case 'mtx': {
+      const col='#faf9e6',sega=type==='sega';
+      const word=sega?'SEGA SC-3000':'MEMOTECH MTX';
+      const base=sega?'BASIC Level III':'MTX BASIC';
+      txt(base,12,10,1.23,col);txt('Ready',12,29,1.18,col);
+      txt('10 PRINT "'+word+'"',12,46,1.18,col);txt('20 GOTO 10',12,60,1.18,col);
+      txt('LIST',12,80,1.18,col);txt('10 PRINT "'+word+'"',12,95,1.18,col);txt('20 GOTO 10',12,109,1.18,col);
+      txt('Ready',12,134,1.18,col);rect(12,149,7,9,col);
+      break;
+    }
+    case 'pc8001':
+    case 'fm7': {
+      const nec=type==='pc8001',white='#e1e6e2';
+      txt(nec?'N-BASIC':'F-BASIC',12,7,1.12,white);txt('Ok',12,21,1.12,white);
+      txt('10 FOR I=1 TO 7',12,35,1.12,white);txt('20 COLOR I',12,46,1.12,white);
+      txt('30 PRINT "'+(nec?'NEC PC-8001':'FUJITSU FM-7')+'"',12,57,1.12,white);
+      txt('40 NEXT I',12,68,1.12,white);txt('RUN',12,81,1.12,white);
+      ['#647ed8','#e3635b','#bf73c2','#49be67','#59c4c5','#f2dc67',white].forEach((a,i)=>{
+        txt(nec?'NEC PC-8001':'FUJITSU FM-7',12,93+10*i,1.12,a);
+      });
+      txt('Ok',12,168,1.12,white);rect(12,179,7,8,white);
+      break;
+    }
+    case 'adam': {
+      const dark='#1b2635';
+      rect(0,0,w,h,dark);rect(5,5,246,139,paper,1);
+      txt('ADAM',13,17,1.32,dark);txt('SmartWriter',13,34,1.16,dark);
+      rect(13,50,6,9,dark);rect(6,123,244,1,dark);
+      txt('1....:....2....:....3....:....4',12,130,1.16,dark);
+      center('TYPEWRITER',128,150,1.23,paper);
+      ['I','II','III','IV','V','VI'].forEach((v,i)=>{
+        rect(6+i*41,168,38,18,paper);center(v,25+i*41,173,1,dark);
+      });
+      break;
+    }
+
+    // fine 43
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }
-  return '<svg width="100" height="100" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-label="'+label+'"><defs>'+font.defs()+'</defs>'+art+'</svg>';
+  // I CRT della collezione usano un'apertura centrata. I pannelli integrati
+  // e i due schermi creati per Envision e BeBox hanno coordinate da 0 a 100.
+  const standardCRT=['sega','pc8001','fm7','mtx','adam','sol'].includes(type);
+  const bezel=standardCRT ? '<rect x="-261" y="-193" width="522" height="386" rx="18" fill="'+paper+'"/>' : '';
+  const aperture=standardCRT ? 'x="-226" y="-166" width="452" height="332"' : 'width="100" height="100"';
+  return bezel+'<svg '+aperture+' viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-label="'+label+'"><defs>'+font.defs()+'</defs>'+art+'</svg>';
 }

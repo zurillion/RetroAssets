@@ -376,6 +376,8 @@ for (const card of list) {
       'EO_Communicator_880',
       'Epson_PX8',
       'Olivetti_Envision_P75', 'HP_Integral',
+      'Sega_SC3000',
+      'Sega_SC3000_HNero', 'Sega_SC3000_HBianco', 'Memotech_MTX512',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -928,6 +930,15 @@ for(const id of others){
     'Sony_PCG_C1': 87,
     'Sharp_Zaurus_SLC700': 50,
     'Sony_CLIE_UX50': 50,
+    'Sega_SC3000_Nero': 64,
+    'Sega_SC3000_Bianco': 64,
+    'Sega_SC3000_Rosso': 64,
+    'Sega_SC3000_HNero': 64,
+    'Sega_SC3000_HBianco': 64,
+    'Memotech_MTX512': 79,
+    'NEC_PC8001': 82,
+    'Fujitsu_FM7': 98,
+    'Coleco_ADAM': 75,
     // fine percorsi
   };
   if (seriesKeys[id]) {

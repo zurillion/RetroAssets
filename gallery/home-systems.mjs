@@ -105,7 +105,7 @@ pair('Soundcolor','TV a colori Soundcolor',{pc128:'Olivetti_Prodest_PC_128'});
 pair('Prodest12','Olivetti Prodest 12″ monocromatico',{prodest:'Olivetti_Prodest_PC_128S'});
 pair('Cub','Microvitec Cub',{dosplus:'BBC_Master_512',usbasic:'BBC_Export_US',bbc:'BBC_Export_DE BBC_Master_Compact BBC_Master_ET BBC_Master_Turbo BBC_Master_128 BBC_Bplus_128 BBC_Bplus_64 BBC_Model_A BBC_Micro',electron:'Acorn_Elk_Plus3 Acorn_Elk_Plus1 Acorn_Electron'});
 pair(null,null,{p2c:'Philips_P2000C'});
-pair('NECColor','NEC · CRT a colori',{pc88:'NEC_PC8801mkIISR',pc98:'NEC_PC9801'});
+pair('NECColor','NEC · CRT a colori',{percorso:'NEC_PC8001',pc88:'NEC_PC8801mkIISR',pc98:'NEC_PC9801'});
 pair('FMTColor','FM TOWNS · CRT a colori',{fmt:'Fujitsu_FMTowns_1989'});
 pair(null,null,{cpPort:'Compaq_Portable'});
 pair('Compaq386','Compaq · Monitor a colori',{cp386:'Compaq_Deskpro_386'});
@@ -137,16 +137,16 @@ pair('AmPC9','Amstrad · SVGA',{amWin31:'Amstrad_PC6486SX Amstrad_PC9000_9486 Am
 pair('Multimedia9','Amstrad · SVGA e diffusori',{amWin31:'Amstrad_PC9000_9486i'});
 pair('CM8500','Philips CM 8500',{vg5:'Philips_VG5000_Philips Philips_VG5000_Radiola Philips_VG5000_Schneider',p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020 Philips_VG-8020_Phonola Philips_VG-8010_Philips Philips_VG-8010_Phonola Philips_VG-8010_FR',
   mx16:'Philips_VG-8000_Philips Philips_VG-8000_Phonola'});
-pair('CM8833','Philips CM8833',{
+pair('CM8833','Philips CM8833',{percorso:'Fujitsu_FM7',
   nmsXT:'Philips_NMS9100_XT_9105 Philips_NMS9100_XT_9110 Philips_NMS9100_XT_9111',
   nmsAT:'Philips_NMS9100_AT_9120 Philips_NMS9100_AT_9126',
   mxplain:'Philips_NMS8220',mxjp:'Philips_VG-8235_Philips Philips_VG-8235_Phonola',
   mxnl:'Philips_NMS8245_Philips Philips_NMS8245_Phonola Philips_NMS8250 Philips_NMS8250_8255 Philips_NMS8280_Philips Philips_NMS8280_Phonola Philips_NMS8280_Singolo',ab:'ZX_Spectrum_Plus2_AB',disk:'ZX_Spectrum_Plus3',atari:'Atari_65XE Atari_130XE Atari_800XE'});
 pair('Vision','Sinclair Vision QL',{ql:'Sinclair_QL'});
-pair('Ferguson','Ferguson TX',{p2t:'Philips_P2000T',mz721:'Sharp_MZ721',mz821:'Sharp_MZ821',ep64:'Enterprise_64',ep128:'Enterprise_128',oric:'Oric-1',atmos:'Oric_Atmos',dragon:'Dragon_32 Dragon_64',ace:'Jupiter_Ace',uk:'ZX_Spectrum_48K ZX_Spectrum_Issue_1 ZX_Spectrum_Plus ZX_Spectrum_Portogallo DK_Tronics Timex_Computer_2048',menu:'ZX_Spectrum_128K ZX_Spectrum_128K_Colori_48K',tape:'ZX_Spectrum_Plus2',timex:'Timex_Computer_2068_Black Timex_Computer_2068_Silver'});
+pair('Ferguson','Ferguson TX',{percorso:'Memotech_MTX512',p2t:'Philips_P2000T',mz721:'Sharp_MZ721',mz821:'Sharp_MZ821',ep64:'Enterprise_64',ep128:'Enterprise_128',oric:'Oric-1',atmos:'Oric_Atmos',dragon:'Dragon_32 Dragon_64',ace:'Jupiter_Ace',uk:'ZX_Spectrum_48K ZX_Spectrum_Issue_1 ZX_Spectrum_Plus ZX_Spectrum_Portogallo DK_Tronics Timex_Computer_2048',menu:'ZX_Spectrum_128K ZX_Spectrum_128K_Colori_48K',tape:'ZX_Spectrum_Plus2',timex:'Timex_Computer_2068_Black Timex_Computer_2068_Silver'});
 pair('RadioShack','Radio Shack TRS-80 Video Display',{level1:'TRS-80_Model_I',level2:'TRS-80_Model_I_Keypad TRS-80_Expanded'});
 pair('TIColor','Texas Instruments PHA4100A',{ti:'TI-99_4A'});
-pair('Trinitron','Sony Trinitron',{mxsony:'Sony_HB75P',mxyam:'Yamaha_CX5M',integer:'Apple_II',vic:'Commodore_VIC-20_1001 Commodore_VIC-20_PET',max:'Commodore_MAX_Machine',memo:'Atari_400',atari:'Atari_600XL Atari_XEGS',coco:'TRS-80_Color_Computer_1 TRS-80_Color_Computer_1_Logo_SX',extended:'TRS-80_Color_Computer_2 TRS-80_Color_Computer_2_64K TRS-80_White TRS-80_TDP100 TRS-80_CoCo2_US_Melted TRS-80_CoCo2_US_Full TRS-80_CoCo2_US_Tandy',mc10:'TRS-80_MC10',timex:'Timex_Sinclair_2068'});
+pair('Trinitron','Sony Trinitron',{percorso:'Sega_SC3000_Nero Sega_SC3000_Bianco Sega_SC3000_Rosso Sega_SC3000_HNero Sega_SC3000_HBianco Coleco_ADAM',mxsony:'Sony_HB75P',mxyam:'Yamaha_CX5M',integer:'Apple_II',vic:'Commodore_VIC-20_1001 Commodore_VIC-20_PET',max:'Commodore_MAX_Machine',memo:'Atari_400',atari:'Atari_600XL Atari_XEGS',coco:'TRS-80_Color_Computer_1 TRS-80_Color_Computer_1_Logo_SX',extended:'TRS-80_Color_Computer_2 TRS-80_Color_Computer_2_64K TRS-80_White TRS-80_TDP100 TRS-80_CoCo2_US_Melted TRS-80_CoCo2_US_Full TRS-80_CoCo2_US_Tandy',mc10:'TRS-80_MC10',timex:'Timex_Sinclair_2068'});
 pair('Portable','TV portatile B/N da 12 pollici',{atom:'Acorn_Atom',zx80:'ZX80',zx81:'ZX81 Timex_Sinclair_1000 Timex_Sinclair_1500'});
 
 pair('AKF12','Acorn AKF12',{"arthur": "Acorn_Archimedes_A305 Acorn_Archimedes_A310 Acorn_Archimedes_A440", "riscos2": "Acorn_Archimedes_A410rev1 Acorn_Archimedes_A420rev1 Acorn_Archimedes_A440rev1 Acorn_A3000 Acorn_Archimedes_A540"});
