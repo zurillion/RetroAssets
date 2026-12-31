@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 801 disegni, varianti comprese. Su 501 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 296 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 805 disegni, varianti comprese. Su 505 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 296 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -498,6 +498,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | 1987 | [ZX Spectrum +2A](https://www.computinghistory.org.uk/det/32520/Sinclair-ZX-Spectrum-2A/) · Mese incerto. [Simboli sopra i pulsanti](https://oldcomputer.info/8bit/zxplus2/index.htm). Vista superiore britannica condivisa con il [+2B](https://www.computinghistory.org.uk/det/48441/Sinclair-ZX-Spectrum-2B/). La sigla sul coperchio resta +2. |
 | Ottobre 1987 | [NEC PC Engine](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PC_Engine) · [Configurazione e fonti](CONSOLE.md) |
+| 1988 | [Sinclair PC200](https://zurillion.github.io/RetroAssets/#Sinclair_PC200) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1988 | [Sinclair PC500](https://zurillion.github.io/RetroAssets/#Sinclair_PC500) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1988 | [Amstrad PC20](https://zurillion.github.io/RetroAssets/#Amstrad_PC20) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Giugno 1988 | [Philips NMS 9100 AT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Giugno 1988 | [IBM PS/2 Model 70 · annuncio del 2 giugno](SERIE.md#ibm--personal-system2) |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |
@@ -531,6 +534,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1990 | [Amstrad 464 Plus](https://www.computinghistory.org.uk/det/35732/Amstrad-CPC-464-Plus/) e [6128 Plus](https://www.computinghistory.org.uk/det/45031/Amstrad-CPC-6128-Plus/) · anno della gamma, senza attribuire un mese alle singole consegne. [Cartuccia di sistema](https://www.cpctech.cpcwiki.de/docs/cpcpdiff.html). |
 | 1990 | [Amstrad GX4000](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Amstrad_GX4000) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1990 | [NEC TurboExpress](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#NEC_Handheld_Express) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| 1990 | [Sinclair APC 386SX](https://zurillion.github.io/RetroAssets/#Sinclair_APC386SX) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1990 | [Atari STacy 2 e 4](https://www.atarimuseum.de/stacy.htm) · disponibilità professionale USA dopo il debutto britannico di dicembre 1989 |
 | Marzo 1990 | [Apple Macintosh IIfx](https://zurillion.github.io/RetroAssets/#Macintosh_IIfx) · [Presentato il 19 marzo](https://support.apple.com/en-ca/112196). Versione con due lettori da 1,44 MB nel cabinet largo a sei slot. |
 | Aprile 1990 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000_varianti) · Presentazione del desktop. Per il [3000UX](https://www.tuhs.org/Usenet/comp.unix.amiga/1991-January/000084.html) si indica una consegna documentata entro gennaio 1991, con UNIX in beta, distinta dal [modello del 1990](https://www.esocop.org/model.php?id=291). [3000T](https://ftp.fau.de/aminet/mags/misc/amigaguidemagazine59.pdf#page=13) da ottobre 1991. Torre di fronte, tastiera dall’alto. Vani e cavi sono ricostruzioni indicative. [Fonte](https://amigaland.com/dataz/press_magazine/Amiga_World/Originals_PDF/Amiga_World_Vol_06_06_1990_Jun.pdf#page=21) |

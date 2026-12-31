@@ -316,6 +316,7 @@ for (const card of list) {
       'Compaq_Portable', 'Compaq_Deskpro_386', 'Tandy_1000', 'Amstrad_PC1512DD',
       'TRS-80_Model_100', 'IBM_ThinkPad_700C', 'Kaypro_II',
       'Elektronika_BK0010', 'Gradiente_Expert_XP800', 'Microbee_PC85',
+      'Sinclair_PC200', 'Sinclair_PC500', 'Sinclair_APC386SX', 'Amstrad_PC20',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -763,6 +764,10 @@ for(const id of others){
     'Elektronika_BK0010': 93,
     'Gradiente_Expert_XP800': 88,
     'Microbee_PC85': 64,
+    'Sinclair_PC200': 102,
+    'Sinclair_PC500': 85,
+    'Sinclair_APC386SX': 102,
+    'Amstrad_PC20': 102,
     // fine percorsi
   };
   if (seriesKeys[id]) {

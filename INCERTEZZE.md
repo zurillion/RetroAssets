@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Sinclair Professional e PC20](AMSTRAD-PC.md) · Per il PC500 resta da confermare la prima vendita. Per APC 386SX il 1990 si riferisce alla piattaforma. Legende minori, quote e schermi di esempio sono interpretativi.
+
 - [Il resto del mondo](PERCORSI.md) · La posizione delle legende sulla membrana del BK-0010 viene dalla foto del pannello. I pittogrammi più minuti e le scritte sul Gradiente sono approssimati. Per il PC85 prevale la testimonianza del Powerhouse Museum. I monitor illustrano tre abbinamenti possibili, senza attribuzione a un numero di serie.
 
 - [I portatili](PERCORSI.md) · Per i portatili con cerniera le due superfici sono viste ortogonalmente, come in uno sviluppo aperto. Le legende secondarie sono semplificate. Le differenze di colore fra esemplari di HX-20 e T1100 sono marcate.

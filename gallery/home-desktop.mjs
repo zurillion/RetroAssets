@@ -24,6 +24,8 @@ const profiles={
   kay:['Kaypro II · CP/M',80,24,phosphor,'#0e2017','#0e2017',8,10],
   bk10:['BK-0010 · FOCAL',64,16,'#ebeeee','#111519','#111519',8,16],
   pc85:['PC85 · BASIC',64,16,phosphor,'#101810','#101810',8,16],
+  am20:['PC20 / PC200 · MS-DOS',80,25,'#cccccc',black,black,8,8],
+  amVga:['Amstrad · MS-DOS',80,25,'#cccccc',black,black,8,16],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -317,6 +319,11 @@ export function raster(id,internal) {
     case 'pc85':
       lines(0,0,'10 PRINT "MICROBEE PC85"','RUN','MICROBEE PC85','','Ready');
       block(0,5);break;
+    case 'amVga':case 'am20': {
+      const floppy=key==='am20', prompt=floppy?'A>':'C:\\>';
+      lines(0,0,prompt+'VER','','MS-DOS Version '+(floppy?'3.30':'4.01'),'',prompt);
+      rect(8*prompt.length,5*ch-2,8,2,fg); break;
+    }
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
     case 'p2t':
