@@ -14,6 +14,8 @@ Ricostruzioni vettoriali di home computer e console. Scegli un modello, ingrandi
 
 [Sinclair Professional, Amstrad e Computer Devices](AMSTRAD-PC.md) raccoglie le sei pubblicazioni, le fotografie di riferimento e le scelte sui modelli meno documentati.
 
+[Palmari, tablet e portatili](MOBILI.md) raccoglie i riferimenti fotografici, le configurazioni e le approssimazioni.
+
 ## Consultazione
 
 La barra in alto apre i cataloghi [Computer](https://zurillion.github.io/RetroAssets/), [Console](https://zurillion.github.io/RetroAssets/?catalogo=console), [Tastiere](https://zurillion.github.io/RetroAssets/?catalogo=tastiere) e [Controller](https://zurillion.github.io/RetroAssets/?catalogo=controller). Ogni scheda di periferica corrisponde a un abbinamento con un sistema. Filtra per tipo, marchio o anno del sistema. Con **Mostra sistema** passi dalla periferica alla tavola completa.
@@ -56,7 +58,7 @@ Per 203 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 557 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 558 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -68,7 +70,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti gli 854 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 315 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti gli 863 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 324 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -659,6 +661,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1993 | [Macintosh Centris 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Centris_660AV) · [Scheda tecnica](https://everymac.com/systems/apple/mac_centris/specs/mac_centris_660av.html) · Apple AudioVision 14 Display, 7.1 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Agosto 1993 | [PowerBook 165](https://zurillion.github.io/RetroAssets/#PowerBook_165) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook165.html) · LCD 9,8″ 16 grigi passivo, 640 × 400, System 7.1, trackball. |
 | Agosto 1993 | [Amstrad PcW 10](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_10) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Agosto 1993 | [Apple Newton MessagePad Originale](https://zurillion.github.io/RetroAssets/#Apple_Newton_OMP) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1993 | [Amiga CD32](https://zurillion.github.io/RetroAssets/#Amiga_CD32) · Uscita europea dopo l’annuncio di luglio. [Vista superiore](https://upload.wikimedia.org/wikipedia/commons/e/e3/Amiga-CD32-Top-Flat.jpg) con controller, senza tastiera. Il percorso del cavo e le proporzioni del controller sono stimati. [Fonte](https://www.computinghistory.org.uk/det/4583/Commodore-Amiga-CD32/) |
 | Ottobre 1993 | [Apple Macintosh Quadra 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_660AV) · [Apple indica il 1° ottobre](https://support.apple.com/en-us/112216) per la versione Quadra, successiva al [Centris 660AV](https://support.apple.com/en-us/112214). Il frontale con CD-ROM centrale e la targhetta sono ricostruiti per analogia con il 610. |
 | Ottobre 1993 | [Apple Macintosh LC III+](https://zurillion.github.io/RetroAssets/#Macintosh_LC_IIIPlus) · [Presentato il 18 ottobre](https://support.apple.com/en-us/112202). Versione a 33 MHz con [frontale curvo e doppio incavo del floppy](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_iii_plus.html). La scheda usa il nome Apple LC III+, la targhetta riporta [LC III senza il segno più](https://groups.google.com/g/comp.sys.apple2/c/MOXN_VAvIPA). |
@@ -686,12 +689,15 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1994 | [Neo Geo CD · Top Loader](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#SNK_Neo_Geo_CD_Top) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1994 | [Sega Multi-Mega · PAL](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_MultiMega_PAL) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1994 | [Sega Genesis CDX · USA](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_MultiMega_CDX) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| 1994 | [Apple Newton MessagePad 110 Developer Edition](https://zurillion.github.io/RetroAssets/#Apple_Newton_Clear) · [Tavola e fonti](MOBILI.md) |
 | Gennaio 1994 | [Amstrad PC9486](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |
 | Febbraio 1994 | [Apple Macintosh LC 575](https://zurillion.github.io/RetroAssets/#Macintosh_LC_575) · Lettore CD-ROM a cassetto. La [scheda Apple](https://support.apple.com/en-ca/112222) riporta novembre, ma il [Los Angeles Times del 3 febbraio](https://www.latimes.com/archives/la-xpm-1994-02-03-fi-18731-story.html) indicava già i prezzi dei due LC e la [descrizione tecnica Apple](https://savagetaylor.com/TIL/TIL14671.pdf) risale al 17 febbraio. |
 | Marzo 1994 | [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6100_60.html) · Apple Macintosh Color Display 14″, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Marzo 1994 | [Power Macintosh 7100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7100_66.html) · Apple AudioVision 14 Display, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
 | Marzo 1994 | [Power Macintosh 8100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_8100_80.html) · Apple AudioVision 14 Display, 7.1.2 a 640 × 480, Apple Extended Keyboard II M3501 USA. |
+| Marzo 1994 | [Apple Newton MessagePad 100](https://zurillion.github.io/RetroAssets/#Apple_Newton_100) · [Tavola e fonti](MOBILI.md) |
+| Marzo 1994 | [Apple Newton MessagePad 110](https://zurillion.github.io/RetroAssets/#Apple_Newton_110) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1994 | [Acorn Risc PC 600](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_600) · ARM610, chassis a un livello. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/RiscPC600.html). |
 | Aprile 1994 | [Acorn Risc PC 600 · due livelli](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_Duo600) · Configurazione espansa con secondo modulo. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/RiscPC600.html). |
 | Maggio 1994 | [PowerBook Duo 280](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_280) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo280.html) · LCD 9,1″ 16 grigi attivo, 640 × 400, System 7.1, trackball. |
@@ -710,6 +716,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1995 | [Ultra 1 Creator · novembre](SERIE.md) |
 | 1995 | [Indigo² IMPACT](SERIE.md) |
 | 1995 | [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Gennaio 1995 | [Apple Newton MessagePad 120](https://zurillion.github.io/RetroAssets/#Apple_Newton_120) · [Tavola e fonti](MOBILI.md) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Rosso](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Red) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Giallo](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Yellow) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Nero](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Black) · [Configurazione e fonti](CONSOLE.md#nintendo) |
@@ -746,6 +753,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1996 | [Amstrad Integra PC/TV](https://zurillion.github.io/RetroAssets/#Amstrad_Integra) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1996 | [Macintosh Performa 6300](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6300) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_6300cd.html) · Apple Multiple Scan 15 Display, 7.5.1 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Marzo 1996 | [Bandai Pippin · Atmark](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_Pippin_Atmark) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| Marzo 1996 | [Apple Newton MessagePad 130](https://zurillion.github.io/RetroAssets/#Apple_Newton_130) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1996 | [Power Macintosh 5400/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_120) · [Scheda Apple](https://support.apple.com/en-us/112104). |
 | Aprile 1996 | [Power Macintosh 7600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7600_120.html) · Apple Multiple Scan 17 Display, 7.5.3 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Giugno 1996 | [Nintendo 64](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_64) · [Configurazione e fonti](CONSOLE.md) |
@@ -768,6 +776,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1997 | [Power Macintosh 9600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_9600_200.html) · Apple Multiple Scan 17 Display, 7.5.5 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Febbraio 1997 | [PowerBook 3400c](https://zurillion.github.io/RetroAssets/#PowerBook_3400c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook3400c_240.html) · LCD 12,1″ colore attivo, 800 × 600, Mac OS 7.6, trackpad. |
 | Marzo 1997 | [Power Macintosh 5500/275](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_275) · [Versione europea nera](https://everymac.com/systems/apple/powermac/specs/powermac_5500_275.html). |
+| Marzo 1997 | [Apple Newton MessagePad 2000](https://zurillion.github.io/RetroAssets/#Apple_Newton_2000) · [Tavola e fonti](MOBILI.md) |
+| Marzo 1997 | [Apple eMate 300](https://zurillion.github.io/RetroAssets/#Apple_eMate300) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1997 | [Power Macintosh 6500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_6500_275.html) · Apple Multiple Scan 15 Display, 7.5.5 a 800 × 600, AppleDesign Keyboard M2980 USA. |
 | Maggio 1997 | [PowerBook 2400c](https://zurillion.github.io/RetroAssets/#PowerBook_2400c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook2400c_180.html) · LCD 10,4″ colore attivo, 800 × 600, Mac OS 7.6.1, trackpad. |
 | Maggio 1997 | [Acorn A7000+](https://zurillion.github.io/RetroAssets/#Acorn_A7000plus) · ARM7500FE, configurazione con lettore CD. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A7000%2B.html). |
@@ -776,6 +786,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1997 | [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_dt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Novembre 1997 | [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_mt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Novembre 1997 | [PowerBook G3 Kanga](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Kanga) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_1st.html) · LCD 12,1″ colore attivo, 800 × 600, Mac OS 8.0, trackpad. |
+| Novembre 1997 | [Apple Newton MessagePad 2100](https://zurillion.github.io/RetroAssets/#Apple_Newton_2100) · [Tavola e fonti](MOBILI.md) |
 | 1998 | [Sony PlayStation · PAL · DualShock](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&monitor=0#Sony_PlayStation_DualShock) · [Configurazione e fonti](CONSOLE.md#playstation) |
 | Marzo 1998 | [Nintendo Super Famicom Jr.](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_SFCJr) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Aprile 1998 | [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO) · [Scheda Apple](https://support.apple.com/en-tm/112283). Il Molar Mac con [Zip opzionale a sinistra, floppy a destra e doppia presa per cuffie](https://www.wap.org/journal/molarmac/), CRT spento e AppleDesign Keyboard USA. Per entrambi i disegni la scala delle unità segue le misure Apple. Tinte, curvature, dimensioni delle tastiere, scritte e percorsi dei cavi sono stimati dalle foto. |

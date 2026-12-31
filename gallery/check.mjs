@@ -94,7 +94,18 @@ const consoles = list.filter(card=>consoleFamilies.has(card.id));
 compare(consoles.flatMap(card=>(card.variants || [card]).map(v=>v.id)).sort(),
   [...Object.keys(gameSystems),'Amiga_CD32'].sort(), 'Catalogo Console');
 const panelOnly = new Set(['MITS_Altair_8800','IMSAI_8080']);
-const hasKeyboard = id => id!=='Amstrad_PDA600' && id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) &&
+const penComputers = new Set([
+  'Apple_Newton_OMP',
+  'Apple_Newton_100',
+  'Apple_Newton_110',
+  'Apple_Newton_Clear',
+  'Apple_Newton_120',
+  'Apple_Newton_130',
+  'Apple_Newton_2000',
+  'Apple_Newton_2100',
+  // palmari senza tastiera
+]);
+const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) &&
   (!gameSystems[id] || ['Philips_G7000','Mattel_Aquarius'].includes(id));
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
@@ -327,6 +338,7 @@ for (const card of list) {
       'Amstrad_MegaPC', 'Amstrad_Integra', 'Computer_Devices_DOT',
       'Amstrad_ALT286', 'Amstrad_ALT386SX', 'Amstrad_ACL386SX', 'Amstrad_PDA600',
       'Amstrad_PC2000_2286', 'Amstrad_PC2000_2386', 'Amstrad_PC6486SX', 'Amstrad_PC7000_7486SLC',
+      'Apple_Newton_Clear',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -830,6 +842,7 @@ for(const id of others){
     'Amstrad_PC9000_9486': 102,
     'Amstrad_PC9000_9486i': 102,
     'Amstrad_PC9000_9555i': 102,
+    'Apple_eMate300': 77,
     // fine percorsi
   };
   if (seriesKeys[id]) {
@@ -922,7 +935,7 @@ for(const id of others){
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
   const portablePPC=id.startsWith('Amstrad_PPC');
-  const portableLCD=portablePPC || [
+  const portableLCD=portablePPC || home[id]==='pocket' || [
     'Amstrad_NC100', 'Amstrad_NC150', 'Amstrad_NC200', 'Amstrad_ALT286', 'Amstrad_ALT386SX', 'Amstrad_ACL386SX', 'Amstrad_ANB386SX', 'Amstrad_PDA600',
     'TRS-80_Model_100','Epson_HX20','Toshiba_T1100','IBM_ThinkPad_700C'].includes(id);
   const integrated=portableLCD || gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['Amstrad_Integra','Computer_Devices_DOT','Kaypro_II','Compaq_Portable','IBM_5155','Philips_P2000C','Xerox_Alto','IBM_5100','HP_85'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||

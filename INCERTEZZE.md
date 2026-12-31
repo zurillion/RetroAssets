@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Apple Newton ed eMate](MOBILI.md) · Il primissimo MessagePad e il 100 adottano la stessa forma. La scena varia con il software. Strati interni delle versioni traslucide, istruzioni sul coperchio, forme dei pennini e colori del display sono interpretazioni fotografiche.
+
 - [I desktop Amstrad](AMSTRAD-PC.md) · Per i PC2000 distinguo la presentazione del 1988 dalla commercializzazione nel 1989 dei PC2286 e PC2386. Alcuni mesi sono quelli del lancio alla stampa. L’LP 8486 ha un frontale ricostruito da fotografie piccole. Il PC5386 è citato da alcune fonti, senza prova sufficiente di distribuzione o immagine certa. Le configurazioni ES dell’8486 sono documentate nelle note. Non ho attribuito loro un aspetto esterno ipotetico distinto.
 
 - [Notepad, portatili e PenPad](AMSTRAD-PC.md) · ALT, ACL e ANB adottano il layout britannico. Alcune legende secondarie, il profilo dei coperchi, i comandi minuti e le icone del PenPad sono interpretati dalle foto. Le schermate sono illustrative. Per ANB si indica il mese della presentazione al CeBIT.

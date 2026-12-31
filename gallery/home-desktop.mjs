@@ -187,7 +187,10 @@ profiles.compact=profiles.apple;
 
 import {nextMode,nextScreen} from './next-desktop.mjs';
 
+import {pocketMode,pocketScreen} from './pocket-desktop.mjs';
+
 export function sceneInfo(id) {
+  if (home[id]==='pocket') return pocketMode(id);
   const key=home[id];
   if (consoleMode(key)) return consoleMode(key);
   if (key==='z88') return z88Mode;
@@ -202,6 +205,7 @@ export function sceneInfo(id) {
 
 // Il passo dei caratteri e il rapporto dei pixel sono indipendenti.
 export function raster(id,internal) {
+  if (home[id]==='pocket') return pocketScreen(id);
   if (consoleMode(home[id])) return consoleScreen(home[id],internal);
   if (home[id]==='z88') return z88Screen();
   if (unixMode(home[id])) return unixScreen(home[id]);

@@ -222,6 +222,8 @@ const models = [
   ["Amstrad_PC9000", "Amstrad", "Amstrad PC9000", "#c8c9dd", "", "", "PC9486 PC9486i PC9555i 9486i 9555i Pentium PCI Multimedia DX2"],
   ["Amstrad_PC6486SX", "Amstrad", "Amstrad PC6486SX", "#bed6cc", "", "", "Series 6 PC 6486 SX PC6000 PC6486 i486", "Regno Unito · 102 tasti"],
   ["Amstrad_PC8486", "Amstrad", "Amstrad LP 8486 SX-25", "#cad9c7", "", "", "Amstrad PC8486 PC 8486 LP 8486 SX 25 PC8000 Amstrad by Intel EISA", "Regno Unito · 102 tasti"],
+  ["Apple_Newton", "Apple", "Apple Newton MessagePad", "#b9ccdf", "", "", "PDA Newton OMP MP100 MP110 MP120 MP130 MP2000 MP2100 Apple palmare"],
+  ["Apple_eMate300", "Apple", "Apple eMate 300", "#dabfa8", "", "", "Newton eMate 300 palmare scuola laptop", "Tastiera USA · Stilo"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1377,6 +1379,19 @@ const groups = {
       ['Singolo', 'Philips NMS 8280 · Prima serie', '#acbddd', 'Un lettore · Video', 'QWERTY']
     ]
   },
+  Apple_Newton: {
+    cover: "130", comparison: null,
+    variants: [
+      ["OMP", "Originale", "#d6c6b5", "Newton OS 1.0", "Stilo"],
+      ["100", "100", "#d6c6b5", "Newton OS 1.2", "Stilo"],
+      ["110", "110", "#b9ccdf", "Coperchio a ribalta", "Stilo"],
+      ["Clear", "110 Developer Edition", "#b5d2d3", "Scocca trasparente", "Stilo"],
+      ["120", "120", "#b9ccdf", "Coperchio a ribalta", "Stilo"],
+      ["130", "130", "#b9ccdf", "LCD retroilluminato", "Stilo"],
+      ["2000", "2000", "#cad9c0", "1 MB di DRAM", "Stilo"],
+      ["2100", "2100", "#cad9c0", "4 MB di DRAM", "Stilo"],
+    ]
+  },
   Amstrad_PC1512DD: {
     pageId: 'Amstrad_PC1512', cover: '', comparison: 'frontale',
     variants: [
@@ -1936,6 +1951,15 @@ const releases = {
   'Amstrad_PC9000_9486': '1994-01',
   'Amstrad_PC9000_9486i': '1995-03',
   'Amstrad_PC9000_9555i': '1995-03',
+  'Apple_Newton_OMP': '1993-08',
+  'Apple_Newton_100': '1994-03',
+  'Apple_Newton_110': '1994-03',
+  'Apple_Newton_Clear': '1994',
+  'Apple_Newton_120': '1995-01',
+  'Apple_Newton_130': '1996-03',
+  'Apple_Newton_2000': '1997-03',
+  'Apple_Newton_2100': '1997-11',
+  'Apple_eMate300': '1997-03',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',
@@ -2538,6 +2562,7 @@ const controllerLabels = {
 const partLabels = {
   cartuchos: 'Vani per cartucce',
   megadrive: 'Mega Drive con monitor e gamepad',
+  profilo: 'Profilo laterale', apertura: 'Apertura', custodia: 'Custodia', aggancio: 'Base di sincronizzazione',
   stilo: 'Stilo',
   stampante: 'Stampante', scheda: 'Lettore di schede', nastro: 'Unità a nastro',
   puntatore: 'Mouse', accordi: 'Tastierina a cinque tasti',
