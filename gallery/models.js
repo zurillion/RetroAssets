@@ -239,6 +239,14 @@ const models = [
   ["HP_OmniGo", "HP", "HP OmniGo", "#c9d8bd", "", "", "Hewlett Packard GEOS Organizer"],
   ["HP_Jornada", "HP", "HP Jornada", "#c5c6e4", "", "", "Hewlett Packard Windows CE Handheld PC"],
   ["HP_620LX", "HP", "HP Palmtop PC 620LX", "#c5d0c8", "", "", "Hewlett Packard Windows CE Handheld PC", "QWERTY USA"],
+  ["Palm_Pilot", "Palm", "Pilot", "#ccdfcb", "", "", "Palm Computing 3Com US Robotics PalmPilot Graffiti"],
+  ["Palm_PalmPilot", "Palm", "PalmPilot", "#b4cdce", "", "", "Palm Computing 3Com US Robotics PalmPilot Graffiti"],
+  ["Palm_III", "Palm", "Palm III", "#cbcfbe", "", "", "Palm Computing 3Com US Robotics PalmPilot Graffiti"],
+  ["Palm_V", "Palm", "Palm V", "#c1cba9", "", "", "Palm Computing 3Com US Robotics PalmPilot Graffiti"],
+  ["Handspring_Visor", "Handspring", "Handspring Visor", "#adcae9", "", "", "Palm OS Visor Deluxe Springboard"],
+  ["Handspring_VisorEdge", "Handspring", "Handspring Visor Edge", "#d8c2c0", "", "", "Palm OS Visor Deluxe Springboard"],
+  ["Palm_m100", "Palm", "Palm m100", "#c5b5cc", "", "", "Palm Computing 3Com US Robotics PalmPilot Graffiti", "2 MB"],
+  ["Palm_m505", "Palm", "Palm m505", "#d4c2b9", "", "", "Palm Computing 3Com US Robotics PalmPilot Graffiti", "8 MB"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1468,6 +1476,54 @@ const groups = {
       ["720", "720", "#b9d1c6", "H/PC 2000", "QWERTY USA"],
     ]
   },
+  Palm_Pilot: {
+    cover: "5000", comparison: null,
+    variants: [
+      ["1000", "1000", "#ccdfcb", "128 KB", "128 KB"],
+      ["5000", "5000", "#ccdfcb", "512 KB", "512 KB"],
+    ]
+  },
+  Palm_PalmPilot: {
+    cover: "Professional", comparison: null,
+    variants: [
+      ["Personal", "Personal", "#b4cdce", "512 KB", "512 KB"],
+      ["Professional", "Professional", "#b4cdce", "1 MB", "1 MB"],
+    ]
+  },
+  Palm_III: {
+    cover: "III", comparison: null,
+    variants: [
+      ["III", "III", "#cbcfbe", "2 MB", "2 MB"],
+      ["IIIx", "IIIx", "#bbbfa5", "4 MB", "4 MB"],
+      ["IIIc", "IIIc", "#c8c0dc", "8 MB", "8 MB"],
+    ]
+  },
+  Palm_V: {
+    cover: "V", comparison: null,
+    variants: [
+      ["V", "V", "#c1cba9", "2 MB", "2 MB"],
+      ["Vx", "Vx", "#bccec2", "8 MB", "8 MB"],
+    ]
+  },
+  Handspring_Visor: {
+    cover: "DeluxeBlue", comparison: null,
+    variants: [
+      ["Original", "Original", "#c4d2da", "2 MB", "2 MB"],
+      ["DeluxeGraphite", "Deluxe Graphite", "#c4d2da", "8 MB", "8 MB"],
+      ["DeluxeBlue", "Deluxe Blue", "#adcae9", "8 MB", "8 MB"],
+      ["DeluxeIce", "Deluxe Ice", "#b8d6dd", "8 MB", "8 MB"],
+      ["DeluxeOrange", "Deluxe Orange", "#d6ceb6", "8 MB", "8 MB"],
+      ["DeluxeGreen", "Deluxe Green", "#b7d9ca", "8 MB", "8 MB"],
+    ]
+  },
+  Handspring_VisorEdge: {
+    cover: "Red", comparison: null,
+    variants: [
+      ["Silver", "Silver", "#a9bec5", "8 MB", "8 MB"],
+      ["Red", "Red", "#d8c2c0", "8 MB", "8 MB"],
+      ["Blue", "Blue", "#bbd0d9", "8 MB", "8 MB"],
+    ]
+  },
   Amstrad_PC1512DD: {
     pageId: 'Amstrad_PC1512', cover: '', comparison: 'frontale',
     variants: [
@@ -2064,6 +2120,26 @@ const releases = {
   'HP_620LX': '1998-03',
   'HP_Jornada_680': '1999-03',
   'HP_Jornada_720': '2000-09',
+  'Palm_Pilot_1000': '1996-04',
+  'Palm_Pilot_5000': '1996-04',
+  'Palm_PalmPilot_Personal': '1997-03',
+  'Palm_PalmPilot_Professional': '1997-03',
+  'Palm_III_III': '1998-04',
+  'Palm_III_IIIx': '1999-02',
+  'Palm_III_IIIc': '2000-02',
+  'Palm_V_V': '1999-02',
+  'Palm_V_Vx': '1999-10',
+  'Palm_m100': '2000-08',
+  'Palm_m505': '2001-05',
+  'Handspring_Visor_Original': '1999-10',
+  'Handspring_Visor_DeluxeGraphite': '1999-10',
+  'Handspring_Visor_DeluxeBlue': '1999-10',
+  'Handspring_Visor_DeluxeIce': '1999-10',
+  'Handspring_Visor_DeluxeOrange': '1999-10',
+  'Handspring_Visor_DeluxeGreen': '1999-10',
+  'Handspring_VisorEdge_Silver': '2001-03',
+  'Handspring_VisorEdge_Red': '2001-03',
+  'Handspring_VisorEdge_Blue': '2001-03',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',

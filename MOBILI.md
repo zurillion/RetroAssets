@@ -155,3 +155,85 @@ Tasti sagomati grigio violaceo, cerniera cilindrica, contatti rapidi sul margine
 ### [HP Jornada 720](https://zurillion.github.io/RetroAssets/#HP_Jornada_720) · Settembre 2000
 
 Tasti sagomati grigio grafite, cerniera cilindrica, contatti rapidi sul margine destro e stilo estratto. Versione inglese, senza base da tavolo. [Documentazione](https://news.microsoft.com/source/2000/09/07/microsoft-and-industry-partners-announce-next-generation-windows-powered-handheld-pcs/) · [Riferimento 1](https://www.ixbt.com/pda/pda/hp/jornada720/2.jpg) · [Riferimento 2](https://www.computinghistory.org.uk/userdata/images/large/49/30/product-104930.jpg) · [Riferimento 3](https://www.bolha.com/image-w920x690/dlancniki/izjemno-ohranjena-hp-jornada-680-z-ogromno-opreme-slika-29861184.jpg)
+
+## Pilot, Palm e Handspring
+
+### [Pilot 1000](https://zurillion.github.io/RetroAssets/#Palm_Pilot_1000) · Aprile 1996
+
+LCD quadrato, zona Graffiti separata, interruttore verde e culla HotSync. La memoria da 128 KB non modifica il frontale. [Documentazione](https://www.palminfocenter.com/news/8493/) · [Riferimento 1](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/50777/1999-fall-dividend.pdf?sequence=1#page=45) · [Riferimento 2](https://www.westporttechmuseum.com/cdn/shop/files/rn-image_picker_lib_temp_755cc108-bd51-4e37-9ee0-b4b35fa95073.png?v=1773959907&width=1445) · [Riferimento 3](https://i.ebayimg.com/00/s/MTYwMFgxMjQ5/z/qHcAAOSwx3RkA8KN/%24_57.PNG?set_id=880000500F)
+
+### [Pilot 5000](https://zurillion.github.io/RetroAssets/#Palm_Pilot_5000) · Aprile 1996
+
+LCD quadrato, zona Graffiti separata, interruttore verde e culla HotSync. La memoria da 512 KB non modifica il frontale. [Documentazione](https://www.si.edu/object/u-s-robotics-palm-pilot-5000%3Anmah_1191267) · [Riferimento 1](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/50777/1999-fall-dividend.pdf?sequence=1#page=45) · [Riferimento 2](https://www.westporttechmuseum.com/cdn/shop/files/rn-image_picker_lib_temp_76b62d03-010a-4988-a929-f2163a77a3b7.png?v=1773959907&width=600) · [Riferimento 3](https://i.ebayimg.com/00/s/MTYwMFgxMjQ5/z/qHcAAOSwx3RkA8KN/%24_57.PNG?set_id=880000500F)
+
+### [PalmPilot Personal](https://zurillion.github.io/RetroAssets/#Palm_PalmPilot_Personal) · Marzo 1997
+
+LCD quadrato, zona Graffiti separata, interruttore verde e culla HotSync. La memoria da 512 KB non modifica il frontale. [Documentazione](https://lowendmac.com/2016/a-history-of-palm-part-2-palm-pdas-and-phones-1996-to-2003/) · [Riferimento 1](https://u-mercari-images.mercdn.net/photos/m14457419049_3.jpg) · [Riferimento 2](https://pbs.twimg.com/media/HHgGw4QbUAAoJEQ.jpg)
+
+### [PalmPilot Professional](https://zurillion.github.io/RetroAssets/#Palm_PalmPilot_Professional) · Marzo 1997
+
+LCD quadrato, zona Graffiti separata, interruttore verde e culla HotSync. La memoria da 1 MB non modifica il frontale. [Documentazione](https://www.computinghistory.org.uk/det/63131/PalmPilot-Professional/) · [Riferimento 1](https://i.ebayimg.com/images/g/hsYAAeSwysppOO4k/s-l1200.png) · [Riferimento 2](https://i.ebayimg.com/images/g/B0sAAeSwkXBp6xGV/s-l1200.webp)
+
+### [Palm III](https://zurillion.github.io/RetroAssets/#Palm_III_III) · Aprile 1998
+
+Cornice rastremata, bilanciere centrale e quattro pulsanti con legende inclinate. Coperchio incernierato e base HotSync. [Documentazione](https://tidbits.com/1998/03/11/3com-announces-palm-iii/) · [Riferimento 1](https://www.homecomputermuseum.nl/en/collectie/3com/3com-palm-iii/) · [Riferimento 2](https://i.ebayimg.com/images/g/3YgAAeSw0E9oE7wF/s-l1200.webp) · [Riferimento 3](https://i.ebayimg.com/images/g/YfYAAeSw779pprqj/s-l1200.webp)
+
+### [Palm IIIx](https://zurillion.github.io/RetroAssets/#Palm_III_IIIx) · Febbraio 1999
+
+Cornice rastremata, bilanciere centrale e quattro pulsanti con legende inclinate. Coperchio incernierato e base HotSync. [Documentazione](https://www.penbasedcomputing.com/timeline/3com-unveils-the-palm-v-and-palm-iiix-connected-organizers/) · [Riferimento 1](https://i.ebayimg.com/images/g/3YgAAeSw0E9oE7wF/s-l1200.webp) · [Riferimento 2](https://u-mercari-images.mercdn.net/photos/m75029019998_1.jpg?_=1773696106&quality=75&width=2560) · [Riferimento 3](https://www.njuskalo.hr/image-xlsize/gadgeti/palm-iiix-dlanovnik-slika-18307384.jpg)
+
+### [Palm IIIc](https://zurillion.github.io/RetroAssets/#Palm_III_IIIc) · Febbraio 2000
+
+Cornice rastremata, bilanciere centrale e quattro pulsanti con legende inclinate. Versione a colori, più lunga, con fascia Graffiti scura. [Documentazione](https://www.nextgov.com/digital-government/2000/02/palms-new-colors/253105/?oref=ng-next-story) · [Riferimento 1](https://www.theregister.com/on-prem/2000/02/22/colour-palm-iiic-ships/1341803) · [Riferimento 2](https://guide-images.cdn.ifixit.com/igi/XUQMyJbb1qkJotds.medium) · [Riferimento 3](https://www.watch.impress.co.jp/mobile/column/palm/2000/03/16/palm04.jpg)
+
+### [Palm V](https://zurillion.github.io/RetroAssets/#Palm_V_V) · Febbraio 1999
+
+Scocca in alluminio, profilo incurvato e doppia gola sui lati. La memoria da 2 MB non cambia il frontale. [Documentazione](https://www.penbasedcomputing.com/timeline/3com-unveils-the-palm-v-and-palm-iiix-connected-organizers/) · [Riferimento 1](https://i.ebayimg.com/images/g/fdwAAOSwNlVk08og/s-l1200.jpg) · [Riferimento 2](https://i.blogs.es/6f523f/palm/650_1200.jpg)
+
+### [Palm Vx](https://zurillion.github.io/RetroAssets/#Palm_V_Vx) · Ottobre 1999
+
+Scocca in alluminio, profilo incurvato e doppia gola sui lati. La memoria da 8 MB non cambia il frontale. [Documentazione](https://www.homecomputermuseum.nl/en/collectie/palm/palm-vx/) · [Riferimento 1](https://www.theregister.com/on-prem/1999/09/16/palm-preps-upgraded-palm-v/1028526) · [Riferimento 2](https://i.ebayimg.com/images/g/fdwAAOSwNlVk08og/s-l1200.jpg) · [Riferimento 3](https://i.ebayimg.com/images/g/9IMAAeSw8nxpm-2c/s-l960.jpg)
+
+### [Palm m100](https://zurillion.github.io/RetroAssets/#Palm_m100) · Agosto 2000
+
+Mascherina nera e fondo arrotondato. Il coperchio lascia un’apertura per l’orologio. [Documentazione](https://abcnews.com/Technology/story?id=119588&page=1) · [Riferimento 1](https://dol.ismcdn.jp/mwimgs/c/e/-/img_ce95b01b1a6a046a66888b4b741b6d1f34774.jpg) · [Riferimento 2](https://i.ebayimg.com/thumbs/images/g/l4EAAeSwzxBoYyEx/s-l1200.jpg) · [Riferimento 3](https://www.computinghistory.org.uk/userdata/images/large/38/12/product-123812.jpg)
+
+### [Palm m505](https://zurillion.github.io/RetroAssets/#Palm_m505) · Maggio 2001
+
+Scocca argento, tasti metallici e Palm OS a colori. [Documentazione](https://www.palminfocenter.com/news/1862/more-reports-on-possible-m505-delivery-dates/) · [Riferimento 1](https://www.theregister.com/on-prem/2001/03/19/palm-launches-m500-505/1509962) · [Riferimento 2](https://qvc.scene7.com/is/image/QVC/e/41/e112041.001) · [Riferimento 3](https://i.ebayimg.com/images/g/aRQAAOSwv6lnnvgT/s-l1200.jpg)
+
+### [Handspring Visor](https://zurillion.github.io/RetroAssets/#Handspring_Visor_Original) · Ottobre 1999
+
+Le nervature laterali incorniciano il touch screen. Vista del retro con sportello Springboard. Scocca opaca in grafite. [Documentazione](https://www.penbasedcomputing.com/timeline/handspring-introduces-breakthrough-class-of-expandable-handheld-computers/) · [Riferimento 1](https://images.squarespace-cdn.com/content/v1/60425df34cc8a51a9dfa0af6/ec2bdfa8-e214-4dac-a38e-4cb520db97ff/handspring.jpg) · [Riferimento 2](https://i.ebayimg.com/images/g/tsYAAeSw~KBpjwiv/s-l1200.webp)
+
+### [Handspring Visor Deluxe Graphite](https://zurillion.github.io/RetroAssets/#Handspring_Visor_DeluxeGraphite) · Ottobre 1999
+
+Le nervature laterali incorniciano il touch screen. Vista del retro con sportello Springboard. Scocca opaca in grafite. [Documentazione](https://www.penbasedcomputing.com/timeline/handspring-introduces-breakthrough-class-of-expandable-handheld-computers/) · [Riferimento 1](https://the-gadgeteer.com/1999/10/05/handspring_visor_deluxe_review/) · [Riferimento 2](https://www.techno-edge.net/imgs/p/nXpkkgAYtm6KDYo1w7-AdQ2eGJAWlZSTkpGQ/3274.jpg) · [Riferimento 3](https://i.ebayimg.com/images/g/cksAAeSw38NpZGja/s-l1200.webp)
+
+### [Handspring Visor Deluxe Blue](https://zurillion.github.io/RetroAssets/#Handspring_Visor_DeluxeBlue) · Ottobre 1999
+
+Le nervature laterali incorniciano il touch screen. Vista del retro con sportello Springboard. Le nervature interne visibili in trasparenza sono indicative. [Documentazione](https://www.penbasedcomputing.com/timeline/handspring-introduces-breakthrough-class-of-expandable-handheld-computers/) · [Riferimento 1](https://the-gadgeteer.com/1999/10/05/handspring_visor_deluxe_review/) · [Riferimento 2](https://www.techno-edge.net/imgs/p/nXpkkgAYtm6KDYo1w7-AdQ2eGJAWlZSTkpGQ/3274.jpg) · [Riferimento 3](https://static-data2.manualslib.com/product-images/181/478768/handspring-visor.jpg)
+
+### [Handspring Visor Deluxe Ice](https://zurillion.github.io/RetroAssets/#Handspring_Visor_DeluxeIce) · Ottobre 1999
+
+Le nervature laterali incorniciano il touch screen. Vista del retro con sportello Springboard. Le nervature interne visibili in trasparenza sono indicative. [Documentazione](https://www.penbasedcomputing.com/timeline/handspring-introduces-breakthrough-class-of-expandable-handheld-computers/) · [Riferimento 1](https://the-gadgeteer.com/1999/10/05/handspring_visor_deluxe_review/) · [Riferimento 2](https://www.techno-edge.net/imgs/p/nXpkkgAYtm6KDYo1w7-AdQ2eGJAWlZSTkpGQ/3274.jpg) · [Riferimento 3](https://www.techno-edge.net/imgs/p/nXpkkgAYtm6KDYo1w7-AdQ2eGJAWlZSTkpGQ/3274.jpg)
+
+### [Handspring Visor Deluxe Orange](https://zurillion.github.io/RetroAssets/#Handspring_Visor_DeluxeOrange) · Ottobre 1999
+
+Le nervature laterali incorniciano il touch screen. Vista del retro con sportello Springboard. Le nervature interne visibili in trasparenza sono indicative. [Documentazione](https://www.penbasedcomputing.com/timeline/handspring-introduces-breakthrough-class-of-expandable-handheld-computers/) · [Riferimento 1](https://the-gadgeteer.com/1999/10/05/handspring_visor_deluxe_review/) · [Riferimento 2](https://www.techno-edge.net/imgs/p/nXpkkgAYtm6KDYo1w7-AdQ2eGJAWlZSTkpGQ/3274.jpg) · [Riferimento 3](https://www.watch.impress.co.jp/mobile/column/palm/1999/12/24/p01.jpg)
+
+### [Handspring Visor Deluxe Green](https://zurillion.github.io/RetroAssets/#Handspring_Visor_DeluxeGreen) · Ottobre 1999
+
+Le nervature laterali incorniciano il touch screen. Vista del retro con sportello Springboard. Le nervature interne visibili in trasparenza sono indicative. [Documentazione](https://www.penbasedcomputing.com/timeline/handspring-introduces-breakthrough-class-of-expandable-handheld-computers/) · [Riferimento 1](https://the-gadgeteer.com/1999/10/05/handspring_visor_deluxe_review/) · [Riferimento 2](https://www.techno-edge.net/imgs/p/nXpkkgAYtm6KDYo1w7-AdQ2eGJAWlZSTkpGQ/3274.jpg) · [Riferimento 3](https://old-organizers.com/Images/Handspring/VisorDeluxe_10.jpg)
+
+### [Handspring Visor Edge Silver](https://zurillion.github.io/RetroAssets/#Handspring_VisorEdge_Silver) · Marzo 2001
+
+Alluminio anodizzato, bilanciere verticale, coperchio rigido e stilo metallico esterno. Il modulo Springboard opzionale è rimosso. [Documentazione](https://tidbits.com/2001/03/12/handspring-skirts-the-edge-with-new-handheld/) · [Riferimento 1](https://www.visorcentral.com/content/PrintStories/99-2.htm) · [Riferimento 2](https://livedoor.blogimg.jp/himag-jta3fdwe/imgs/e/e/ee63be3d.jpg) · [Riferimento 3](https://livedoor.blogimg.jp/himag-jta3fdwe/imgs/2/a/2aba8f08.jpg)
+
+### [Handspring Visor Edge Red](https://zurillion.github.io/RetroAssets/#Handspring_VisorEdge_Red) · Marzo 2001
+
+Alluminio anodizzato, bilanciere verticale, coperchio rigido e stilo metallico esterno. Il modulo Springboard opzionale è rimosso. [Documentazione](https://tidbits.com/2001/03/12/handspring-skirts-the-edge-with-new-handheld/) · [Riferimento 1](https://www.visorcentral.com/content/PrintStories/99-2.htm) · [Riferimento 2](https://livedoor.blogimg.jp/himag-jta3fdwe/imgs/e/e/ee63be3d.jpg) · [Riferimento 3](https://k-tai.watch.impress.co.jp/ktai/contents/resource/image/20010406/edge03.jpg)
+
+### [Handspring Visor Edge Blue](https://zurillion.github.io/RetroAssets/#Handspring_VisorEdge_Blue) · Marzo 2001
+
+Alluminio anodizzato, bilanciere verticale, coperchio rigido e stilo metallico esterno. Il modulo Springboard opzionale è rimosso. [Documentazione](https://tidbits.com/2001/03/12/handspring-skirts-the-edge-with-new-handheld/) · [Riferimento 1](https://www.visorcentral.com/content/PrintStories/99-2.htm) · [Riferimento 2](https://livedoor.blogimg.jp/himag-jta3fdwe/imgs/e/e/ee63be3d.jpg) · [Riferimento 3](https://old-organizers.com/Images/Handspring/VisorEdge_7.jpg)

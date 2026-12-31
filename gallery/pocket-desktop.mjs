@@ -40,6 +40,26 @@ export const pocket = {
   HP_620LX: ["hpc", 640, 240, "Windows CE 2.0", "#dee5e5", "620LX"],
   HP_Jornada_680: ["hpc", 640, 240, "Handheld PC Pro", "#dee5e5", "680"],
   HP_Jornada_720: ["hpc", 640, 240, "Handheld PC 2000", "#dee5e5", "720"],
+  Palm_Pilot_1000: ["palm", 160, 160, "Palm OS 1.0", "#b0b896", "diary"],
+  Palm_Pilot_5000: ["palm", 160, 160, "Palm OS 1.0", "#b0b896", "early"],
+  Palm_PalmPilot_Personal: ["palm", 160, 160, "Palm OS 2.0", "#b0b896", "diary"],
+  Palm_PalmPilot_Professional: ["palm", 160, 160, "Palm OS 2.0", "#b0b896", "early"],
+  Palm_III_III: ["palm", 160, 160, "Palm OS · Applicazioni", "#b0b896", "apps"],
+  Palm_III_IIIx: ["palm", 160, 160, "Palm OS · Applicazioni", "#b0b896", "apps"],
+  Palm_III_IIIc: ["palm", 160, 160, "Palm OS · Colore", "#eceee9", "color"],
+  Palm_V_V: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Palm_V_Vx: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Palm_m100: ["palm", 160, 160, "Palm OS · Applicazioni", "#b0b896", "apps"],
+  Palm_m505: ["palm", 160, 160, "Palm OS · Colore", "#eceee9", "color"],
+  Handspring_Visor_Original: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Handspring_Visor_DeluxeGraphite: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Handspring_Visor_DeluxeBlue: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Handspring_Visor_DeluxeIce: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Handspring_Visor_DeluxeOrange: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Handspring_Visor_DeluxeGreen: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Handspring_VisorEdge_Silver: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Handspring_VisorEdge_Red: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  Handspring_VisorEdge_Blue: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
   // profili
 };
 
@@ -249,6 +269,44 @@ export function pocketScreen(id) {
       break;
     }
     // fine 33
+    // inizio 34
+    case 'palm': {
+      const col=variant==='color',bar=col?'#15398d':ink;
+      if(variant==='diary'){
+        rect(0,0,w,13);txt('Date Book',4,3,1,paper);
+        txt('10:20 am',105,3,1,paper);
+        center('Wed  4/17/96',80,18,1.22);
+        for(let i=0;i<7;i++){
+          if(i===3)rect(19+18*i,31,16,12,ink,2);
+          center('SMTWTFS'[i],27+18*i,34,1,i===3?paper:ink);
+          txt(['8:00','9:00','10:00','11:00','12:00','1:00','2:00'][i],4,48+13*i);
+          rect(37,56+13*i,115,1);
+        }
+        txt('Flight to Boston',42,61);txt('Lunch',42,100);
+        ['New','Details','Go To'].forEach((s,i)=>{border(2+46*i,144,42,13,ink,5);center(s,23+46*i,147);});
+      } else {
+        rect(0,0,w,1,bar);rect(0,0,49,12,bar,3);
+        txt('Apps',6,2,1.08,paper);txt('10:20',56,3);txt('All',115,3);
+        rect(92,3,15,7,ink,1);rect(93,4,13,5,col?'#72b44a':paper);
+        move(109,5,'l2 3 2-3');rect(0,12,w,1,bar);
+        const apps=variant==='early'?'Date Book|Address|To Do|Memo Pad|Calc|Expense|Mail|HotSync|Prefs':'Address|Calc|Date Book|Expense|HotSync|Mail|Memo Pad|Prefs|Security|To Do|Welcome|System';
+        const ids=variant==='early'?[1,0,6,6,5,2,4,7,9]:[0,5,1,2,7,4,6,9,2,6,10,5];
+        apps.split('|').forEach((s,i)=>{
+          const x=25+(i%3)*49,y=17+Math.floor(i/3)*34;
+          const c=col?['#1b5388','#984226','#204876','#214c66'][i%4]:ink;
+          if(col)rect(x-10,y+3,19,15,['#ded591','#c0d8dd','#a9bacc'][i%3],4);
+          if(s==='HotSync'){
+            move(x-8,y+12,'a8 8 0 0 1 15-6l-4-1m4 1v-5',col?'#b44529':ink,2);
+            move(x+8,y+8,'a8 8 0 0 1-15 6l4 1m-4-1v5',col?'#283b9c':ink,2);
+          }else icon(x-10,y,ids[i],1.09,c);
+          center(s,x,y+21,.89);
+        });
+        rect(153,17,5,126,col?'#bbbfc8':paper);rect(154,31,3,70,bar,1);
+        move(152,22,'l3-4 3 4m-6 114l3 4 3-4',bar,1.4);
+      }
+      break;
+    }
+    // fine 34
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }
