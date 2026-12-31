@@ -85,7 +85,7 @@ const consoles = list.filter(card=>consoleFamilies.has(card.id));
 compare(consoles.flatMap(card=>(card.variants || [card]).map(v=>v.id)).sort(),
   [...Object.keys(gameSystems),'Amiga_CD32'].sort(), 'Catalogo Console');
 const panelOnly = new Set(['MITS_Altair_8800','IMSAI_8080']);
-const hasKeyboard = id => id!=='Amiga_CD32' && !panelOnly.has(id) &&
+const hasKeyboard = id => id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) &&
   (!gameSystems[id] || ['Philips_G7000','Mattel_Aquarius'].includes(id));
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
@@ -303,6 +303,7 @@ for (const card of list) {
       'Philips_VG-8235_Phonola', 'Philips_NMS8245_Phonola', 'Philips_NMS8250_8255',
       'Philips_NMS8280_Phonola',
       'Philips_NMS8250_varianti', 'Philips_NMS8245', 'Philips_NMS8280',
+      'Xerox_Alto', 'R2E_Micral_N', 'IBM_5100', 'HP_85',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -614,6 +615,19 @@ for(const id of others){
     checkSymmetry(path,['ponte']);
     check(read(path).toString().match(/id="tasto-\d+"/g)?.length===(id==='Apple_III'?74:75),'Tastiera Apple III · '+id);
   }
+  if (id==='Olivetti_P101' || id==='R2E_Micral_N') {
+    const source='SVG/'+id+'.svg';
+    check(!!powered[source]?.thumb, 'Accensione assente · '+id);
+    if (id==='R2E_Micral_N') {
+      for (const file of [source,'SVG/More/'+id+'_frontale.svg']) {
+        const panel=read(file).toString();
+        check((panel.match(/id="led-\d+"/g)||[]).length===37, '37 spie · '+file);
+        check((panel.match(/id="leva-\d+"/g)||[]).length===32, '32 leve · '+file);
+        check(!!powered[file], 'Accensione del pannello · '+file);
+      }
+    }
+    continue;
+  }
   if (panelOnly.has(id)) {
     const source='SVG/'+id+'.svg';
     const panel='SVG/More/'+id+'_pannello.svg';
@@ -717,6 +731,17 @@ for(const id of others){
       check(/translate\(0 -10\) " id="(?:pc-)?leva-ps2"/.test(on) && on.includes('#62ff5a'),'Interruttore e spia PS/2 · '+path);
     }
   }
+  const seriesKeys = {
+    'Olivetti_P101': 36,
+    'Xerox_Alto': 57,
+    'IBM_5100': 71,
+    'HP_85': 92,
+    // fine percorsi
+  };
+  if (seriesKeys[id]) {
+    const keys=read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g);
+    check(keys?.length===seriesKeys[id],'Numero tasti · '+id);
+  }
   const philipsKeys = {
     'Philips_P2000T': 74,
     'Philips_P2000M': 74,
@@ -802,7 +827,7 @@ for(const id of others){
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
-  const integrated=gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155','Philips_P2000C'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const integrated=gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['IBM_5155','Philips_P2000C','Xerox_Alto','IBM_5100','HP_85'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);

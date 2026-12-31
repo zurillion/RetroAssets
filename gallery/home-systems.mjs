@@ -50,6 +50,7 @@ pair('CBM1701','Commodore 1701',{vic:'Commodore_VIC-20_Computer Commodore_VIC-20
 pair('CBM1802','Commodore 1802',{ted:'Commodore_16 Commodore_116',plus:'Commodore_Plus_4',cbm:'Commodore_64_C Commodore_64_C_seconda_serie Commodore_64_G'});
 pair('CBM1901','Commodore 1901',{c128:'Commodore_128',vdc:'Commodore_128_D Commodore_128_DCR'});
 // Il pannello binario è l'interfaccia di base. Nessun CRT di serie.
+pair(null,null,{panel:'Olivetti_P101 R2E_Micral_N',alto:'Xerox_Alto',ibm5100:'IBM_5100',hp85:'HP_85'});
 pair(null,null,{panel:'MITS_Altair_8800 IMSAI_8080'});
 pair(null,null,{om10:'Olivetti_M10',om21:'Olivetti_M21',om15:'Olivetti_M15',om15plus:'Olivetti_M15Plus'});
 pair('Olivetti20','Olivetti M20 · 12″',{om20:'Olivetti_M20'});

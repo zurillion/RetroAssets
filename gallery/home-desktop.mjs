@@ -7,6 +7,9 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  alto:['Xerox Alto · Executive',76,101,black,'#eceee3','#eceee3',8,8],
+  ibm5100:['IBM 5100 · BASIC',64,16,'#c8e9ff','#111818','#111818',8,12],
+  hp85:['HP-85 · BASIC',32,16,'#d7f0ff','#10151b','#10151b',8,12],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -231,6 +234,15 @@ export function raster(id,internal) {
       lines(0,0,'The IBM Personal Computer DOS','Version 3.30','','C:>VER','','IBM Personal Computer DOS Version 3.30','','C:>');
       rect(3*cw,126,cw,2,fg);break;
     }
+    case 'alto':
+      lines(1,1,'Alto Executive','','>Directory','','   Alto.Run','   Bravo.Run','   Draw.Run','   Executive.Run','','>');
+      block(2,10);
+      art+='<path d="M253 227v17l5-5 5 10 3-2-5-10h8Z" fill="#141619"/>';
+      break;
+    case 'ibm5100':
+      lines(0,0,'10 PRINT 5100','RUN','5100','READY');block(0,4);break;
+    case 'hp85':
+      lines(0,0,'10 FOR I=1 TO 5','20 PRINT I,I*I','30 NEXT I','RUN',' 1         1',' 2         4',' 3         9',' 4         16',' 5         25');block(0,9);break;
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
     case 'p2t':

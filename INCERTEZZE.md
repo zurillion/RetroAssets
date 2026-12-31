@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [I pionieri](PERCORSI.md) · Le tinte della Programma 101 e dell’HP-85 variano tra gli esemplari. Per l’Alto l’anno si riferisce alla ricerca al PARC. Le serigrafie minori, le proporzioni del mobile e i collegamenti sono stimati dalle fotografie.
+
 - [PET e CBM](PET.md) · 8032-SK e 8096-SK datati con esemplari museali. Verificare inizio vendite e successione delle fasce. Per i CBM 128-80 e 256-80 il 1983 è la produzione, distinta dalla liquidazione americana del 1986. SuperPET e MMF 9000 mostrano due modalità d’uso, senza mascherina APL. Le sigle 8N, 16N e 32N distinguono la memoria.
 - [Sinclair, Timex, Commodore e Atari](README.md) · 1984 indicativo per lo Spectrum portoghese. La versione 128K con colori del 48K è una reinterpretazione. Per 64C e 128DCR verificare il mese di distribuzione. Per 116, C16 e Plus/4 il riferimento è il CES. Tastiera USA del 260ST ripresa dal 520ST. Verificare le varianti locali e i suffissi sulle targhette.
 - [RadioShack e Tandy](RADIOSHACK.md) · Per il 4D è noto il periodo di fine 1985. Verificare il mese e la successione degli allestimenti CoCo. TDP-100 raffigurato senza l’adesivo 64K aggiunto su un esemplare. Scena DeskMate esemplificativa.

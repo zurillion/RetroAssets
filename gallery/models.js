@@ -169,6 +169,11 @@ const models = [
   ["Panasonic_FSA1GT", "Panasonic", "Panasonic FS-A1GT", "#959aa0", "", "", "MSX turbo R R800", "Giappone"],
   ["Panasonic_FSA1WX", "Panasonic", "Panasonic FS-A1WX", "#ac8d42", "", "", "MSX2+", "Giappone"],
   ["Sony_HBF1XD", "Sony", "Sony Hit Bit HB-F1XD", "#da2532", "", "", "MSX2 FDD", "Giappone"],
+  ["Olivetti_P101", "Olivetti", "Olivetti Programma 101", "#c1dacc", "", "", "Perottina P101 Perotto Bellini New York", "Tastiera numerica"],
+  ["Xerox_Alto", "Xerox", "Xerox Alto", "#accac6", "", "", "PARC Palo Alto Smalltalk Diablo", "Tastiera USA"],
+  ["R2E_Micral_N", "R2E", "R2E Micral N", "#e4bda4", "", "", "8008 Réalisation Études Électroniques France", "Pannello binario"],
+  ["IBM_5100", "IBM", "IBM 5100", "#b3c9df", "", "", "Portable Computer BASIC APL", "Tastiera USA"],
+  ["HP_85", "Hewlett-Packard", "Hewlett-Packard HP-85", "#d0d5ae", "", "", "Series 80 HP85 HP-85A", "Tastiera USA"],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1724,6 +1729,11 @@ const releases = {
   'Philips_NMS8280_Philips': '1987-04',
   'Philips_NMS8280_Phonola': '1987',
   'Philips_NMS8280_Singolo': '1987-04',
+  'Olivetti_P101': '1965-10',
+  'Xerox_Alto': '1973',
+  'R2E_Micral_N': '1973',
+  'IBM_5100': '1975',
+  'HP_85': '1980',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',
@@ -2313,6 +2323,8 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  stampante: 'Stampante', scheda: 'Lettore di schede', nastro: 'Unità a nastro',
+  puntatore: 'Mouse', accordi: 'Tastierina a cinque tasti',
   dock: 'Nella base TV', satellaview: 'Satellaview', gbplayer: 'Game Boy Player', dd64: 'Lettore 64DD',
   superiore: 'Schermo superiore', touch: 'Touch screen', sinistro: 'Schermo sinistro', destro: 'Schermo destro',
   griglia: 'Griglia di ventilazione', hdd: 'Disco rigido',

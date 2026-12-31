@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 781 disegni, varianti comprese. Su 492 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 287 hanno il display integrato. Altair e IMSAI usano un pannello a spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 786 disegni, varianti comprese. Su 492 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 290 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -261,9 +261,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 
 | Uscita | Modelli e fonti |
 |---|---|
+| Ottobre 1965 | [Olivetti Programma 101](https://zurillion.github.io/RetroAssets/#Olivetti_P101) · [Tavola e fonti](PERCORSI.md) |
 | Settembre 1972 | [Magnavox Odyssey](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey) · [Configurazione e fonti](CONSOLE.md) |
+| 1973 | [Xerox Alto](https://zurillion.github.io/RetroAssets/#Xerox_Alto) · [Tavola e fonti](PERCORSI.md) |
+| 1973 | [R2E Micral N](https://zurillion.github.io/RetroAssets/#R2E_Micral_N) · [Tavola e fonti](PERCORSI.md) |
 | 1974 | [Zanussi Ping-O-Tronic](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Zanussi_Ping_O_Tronic) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1975 | [Atari Home Pong](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Home_Pong) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| 1975 | [IBM 5100](https://zurillion.github.io/RetroAssets/#IBM_5100) · [Tavola e fonti](PERCORSI.md) |
 | Gennaio 1975 | [MITS Altair 8800](SERIE.md) · Numero di Popular Electronics. |
 | Dicembre 1975 | [IMSAI 8080](SERIE.md) · Spedizioni dei primi kit. |
 | 1976 | [Fairchild Channel F](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Fairchild_Channel_F) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
@@ -290,6 +294,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1979 | [Apple II Plus](APPLE-CLASSICI.md) · Applesoft in ROM. |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
 | 1980 | [Atari 2600 · Woody](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Woody) · [Configurazione e fonti](CONSOLE.md) |
+| 1980 | [Hewlett-Packard HP-85](https://zurillion.github.io/RetroAssets/#HP_85) · [Tavola e fonti](PERCORSI.md) |
 | Marzo 1980 | [Philips P2000M](https://zurillion.github.io/RetroAssets/#Philips_P2000M) · [Fonti](PHILIPS.md) |
 | Aprile 1980 | [Nintendo Game & Watch Ball](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBall) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Dicembre 1980 | [Nintendo Computer TV-Game](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_ComputerTV) · [Configurazione e fonti](CONSOLE.md#nintendo) |
