@@ -2193,6 +2193,17 @@ const releasePeriods = {
 const releaseFormat = new Intl.DateTimeFormat('it-IT', {month:'long', year:'numeric', timeZone:'UTC'});
 const nameOrder = new Intl.Collator('it', {sensitivity:'base', numeric:true});
 
+// Una famiglia compare quando è entrato il suo disegno più recente.
+// La numerazione della griglia è indipendente da quella interna alle famiglie.
+function numberByAddition(items) {
+  const rank = new Map(additionOrder.map((id,i) => [id,i]));
+  const position = item => rank.get(item.id) ?? Infinity;
+  return items.map(item => ({item, index:item.variants
+    ? Math.min(...item.variants.map(position)) : position(item)}))
+    .sort((a,b) => a.index - b.index)
+    .map(({item},i) => ({...item,number:i+1}));
+}
+
 function compareModels(a,b,mode) {
   if (mode === 'original') return a.number - b.number;
   const byName = nameOrder.compare(a.name,b.name) || nameOrder.compare(a.variation,b.variation);
@@ -2392,7 +2403,7 @@ function catalogue(paths) {
   }
   const keys = [...known.keys()].filter(id => bases.includes(id) || available.has(id))
     .concat(bases.filter(id => !known.has(id) && !members.has(id)).sort());
-  return keys.map((id, i) => {
+  const cards = keys.map((id, i) => {
     const [_, brand, name, hue, variation = '', base = '', aliases = '', keyboardLabel] = known.get(id) ||
       [id, id.split('_')[0], id.replaceAll('_',' '), models[i % 6][3]];
     const root = base || id;
@@ -2418,7 +2429,7 @@ function catalogue(paths) {
       const cover = variants.find(v=>v.id === (suffix ? prefix+suffix : id)) || variants[0];
       // Il VIC-1001 precede il VIC-20, che resta la copertina della famiglia.
       const first = variants.reduce((a,b) => b.release < a.release ? b : a);
-      return {id:pageId, brand, name, hue, variation, number:i+1, release:first.release,
+      return {id:pageId, brand, name, hue, variation, release:first.release,
         dateLabel:first.dateLabel, year:first.year, variants, cover, views:cover.views,
         aliases:[aliases, ...variants.map(v=>v.variation)].join(' ')};
     }
@@ -2433,11 +2444,12 @@ function catalogue(paths) {
       .sort((a,b) => order.indexOf(a) - order.indexOf(b))
       .map(s => ({label:s==='monitor' && /^Olivetti_M1[05]$/.test(id)?'Schermo LCD':partLabels[s] || s.replaceAll('_',' '), path:'SVG/More/' + prefix + s + '.svg', key:s}));
     return {
-      id, brand, name, hue, variation, aliases, keyboardLabel, number:i+1,
+      id, brand, name, hue, variation, aliases, keyboardLabel,
       release, dateLabel, year:release.slice(0,4),
       views:[{label:'Vista completa', path:'SVG/'+id+'.svg', key:''}, ...details]
     };
   });
+  return numberByAddition(cards);
 }
 
 // Conserva l’indirizzo storico del gamepad senza includere i pannelli comandi.
@@ -2471,9 +2483,9 @@ function peripheralItems(computers, mode) {
       const label = mouse ? mouseNames[computer.id] : keyboard ? computer.keyboardLabel : key==='lightpen' && computer.brand==='Thomson' ? 'Penna ottica · Crayon optique' : viewLabel(computer,view);
       const measure = mouse ? (mouse.estimated ? '≈ ' : '') + mouse.w+' × '+mouse.h+' mm' : profile?.ratio;
       const summary = keyboard ? [type,measure,label] : [label,mouse && measure];
-      result.push({...computer, number:result.length+1, deviceType:type, focusPart:view,
+      result.push({...computer, deviceType:type, focusPart:view,
         mouseHeight:mouse && mouse.h+24, summary:summary.filter(Boolean).join(' · ')});
     }
   }
-  return result;
+  return numberByAddition(result);
 }

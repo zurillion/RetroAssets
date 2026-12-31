@@ -41,6 +41,17 @@ for (const dir of ['SVG', 'SVG/More']) {
     if (!f.startsWith('.') && f.endsWith('.svg')) assets.push(dir + '/' + f);
   }
 }
+// Il registro sopravvive alla rigenerazione dell'inventario. Solo i nuovi
+// disegni completi entrano in testa, anche quando si tratta di varianti.
+const journal = new URL('gallery/additions.json', root);
+const batches = JSON.parse(await readFile(journal, 'utf8'));
+const recorded = new Set(batches.flat());
+const additions = assets.filter(path => !path.startsWith('SVG/More/'))
+  .map(path => path.slice(4,-4)).filter(id => !recorded.has(id));
+if (additions.length) {
+  batches.unshift(additions);
+  await writeFile(journal, '[\n' + batches.map(batch => '  ' + JSON.stringify(batch)).join(',\n') + '\n]\n');
+}
 const thumbDir = new URL('gallery/thumbs/',root);
 await mkdir(thumbDir,{recursive:true});
 if (process.argv.includes('--thumbs')) {
@@ -89,6 +100,7 @@ for (const path of [...assets, ...monitorPaths, ...powerFiles(powerViews), ...th
 }
 await writeFile(new URL('gallery/inventory.js', root),
   '// File generato con node gallery/update.mjs\nconst inventory = ' + JSON.stringify(assets,null,2) +
+  ';\nconst additionOrder = ' + JSON.stringify(batches.flat()) +
   ';\nconst previewIds = ' + JSON.stringify(thumbs,null,2) +
   ';\nconst bareVersions = ' + JSON.stringify(bareVersions) +
   ';\nconst mouseNames = ' + JSON.stringify(mouseNames,null,2) +

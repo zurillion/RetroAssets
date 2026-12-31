@@ -30,8 +30,7 @@ const isConsole = item => consoleFamilies.has(item.id);
 const grouped = catalogueAll.filter(item=>consoles ? isConsole(item) :
   !isConsole(item) || item.id==='Amiga_CD32' || item.id==='Mattel_Aquarius')
   .map((item,i)=>({...item,number:i+1}));
-const singles = grouped.flatMap(item => item.variants || [item])
-  .map((item,i) => ({...item, number:i+1}));
+const singles = numberByAddition(grouped.flatMap(item => item.variants || [item]));
 const split = $('split');
 const catalogLink = [...document.querySelectorAll('[data-catalog]')].find(a=>a.dataset.catalog===mode)
   || document.querySelector('[data-catalog=""]');

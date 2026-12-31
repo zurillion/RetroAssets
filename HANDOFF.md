@@ -119,7 +119,8 @@ Usa un identificatore stabile e sicuro per gli URL, rispettando esattamente maiu
 |---|---|
 | `SVG/<id>.svg` | Computer completo in vettoriale |
 | `SVG/More/<id>_<parte>.svg` | Dettagli adatti al modello, per esempio `tastiera`, `logo`, `targhetta`, `cursori`, `pannello` o `tastierino` |
-| `gallery/models.js` | Anagrafica, date, gruppi, copertine, ordine e nomi dei dettagli |
+| `gallery/models.js` | Anagrafica, date, gruppi, copertine e nomi dei dettagli |
+| `gallery/additions.json` | Registro di ingresso dei disegni completi, dalla pubblicazione più recente |
 | `gallery/thumbs/<id>.webp` | Anteprima generata dallo SVG |
 | `gallery/inventory.js` | Elenco generato, anteprime disponibili e versioni dei file |
 | `index.html` | Riferimenti versionati agli script e al CSS |
@@ -159,7 +160,9 @@ git status --short
 git diff --stat
 ```
 
-Il comando con `--thumbs` rigenera tutte le anteprime. Verifica eventuali differenze estranee dovute alla versione di ImageMagick. Se necessario ripristina solo gli output estranei prodotti da questa esecuzione e rigenera l’inventario. Se `magick` manca, puoi generare le sole anteprime interessate dallo SVG con `sharp` (entro 960 × 780, proporzioni conservate, WebP qualità 91). Poi esegui `node gallery/update.mjs`. Includi nel commit anche `gallery/inventory.js` e `index.html` quando cambiano. Per i modelli senza WebP la griglia usa l’SVG. Evita che una vecchia anteprima resti associata a un disegno modificato.
+Il comando con `--thumbs` rigenera tutte le anteprime. Verifica eventuali differenze estranee dovute alla versione di ImageMagick. Se necessario ripristina solo gli output estranei prodotti da questa esecuzione e rigenera l’inventario. Se `magick` manca, puoi generare le sole anteprime interessate dallo SVG con `sharp` (entro 960 × 780, proporzioni conservate, WebP qualità 91). Poi esegui `node gallery/update.mjs`. Includi nel commit anche `gallery/additions.json`, `gallery/inventory.js` e `index.html` quando cambiano. Per i modelli senza WebP la griglia usa l’SVG. Evita che una vecchia anteprima resti associata a un disegno modificato.
+
+**Ordine di aggiunta** usa [il registro](gallery/additions.json) inizializzato con i commit di prima aggiunta degli SVG completi. Ogni riga raggruppa gli ID di una pubblicazione. A parità di commit storico si conserva l’ordine della raccolta. `update.mjs` antepone automaticamente gli ID nuovi e lascia fermi quelli già registrati. Conserva il registro fra le generazioni. La famiglia segue la variante aggiunta più recentemente e l’ordine interno della pagina resta quello di `groups`.
 
 ### Connettore GitHub e copia parziale
 
@@ -167,7 +170,7 @@ Il comando con `--thumbs` rigenera tutte le anteprime. Verifica eventuali differ
 
 1. Leggi `git/trees/<tree_sha>?recursive=1` sul commit selezionato. Controlla che l’elenco sia completo. Se è troncato, leggi i sottoalberi. Recupera sullo stesso commit inventario, file della galleria e sorgenti necessari.
 2. Per ogni SVG completo nuovo o aggiornato genera il WebP con `magick -background none -density 144 "SVG/$ID.svg" -resize '960x780>' -quality 91 -strip "gallery/thumbs/$ID.webp"`.
-3. Ricostruisci `inventory` concatenando i file diretti di `SVG` e `SVG/More` in quest’ordine, ordinati per nome come in JavaScript. In `previewIds` inserisci gli ID ordinati delle anteprime WebP che hanno un SVG completo.
+3. Ricostruisci `inventory` concatenando i file diretti di `SVG` e `SVG/More` in quest’ordine, ordinati per nome come in JavaScript. Anteponi a `gallery/additions.json` una riga con i soli nuovi ID completi, se presenti, e riporta il registro appiattito in `additionOrder` in `gallery/inventory.js`. In `previewIds` inserisci gli ID ordinati delle anteprime WebP che hanno un SVG completo.
 4. Per `assetVersions` usa le prime 12 cifre esadecimali dello SHA-256 dei byte di ogni asset e WebP. Riusa la versione precedente solo per file invariati. Ricalcola anche i file modificati che conservano lo stesso nome. Versiona in `index.html` i quattro riferimenti a `inventory.js`, `models.js`, `app.js` e `style.css` con lo stesso criterio. Gli SHA dei blob Git sono identificatori distinti.
 5. Confronta vecchio e nuovo inventario. Verifica che le sole aggiunte, rimozioni e variazioni di versione siano quelle previste.
 

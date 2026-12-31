@@ -18,7 +18,7 @@ La barra in alto apre i cataloghi [Computer](https://zurillion.github.io/RetroAs
 
 Fra i controller trovi il [volante del Telstar Arcade](https://zurillion.github.io/RetroAssets/?catalogo=controller#Coleco_Telstar_Arcade/volante), joystick, comandi a disco e a manopole, gamepad, mouse, il [gamepad del CD32](https://zurillion.github.io/RetroAssets/?catalogo=controller#Amiga_CD32/comandi), la trackball, il trackpad e il Vector Pad. Le frecce scorrono i risultati filtrati. Dal dettaglio puoi ingrandire il disegno, scaricare l’SVG o passare a un’altra vista.
 
-Alla prima visita la galleria mostra **Prima i più vecchi**. Puoi cercare un modello, combinare i filtri per marchio e anno di uscita e ordinare i risultati per nome o data in entrambe le direzioni. Scegli **Ordine di aggiunta** per seguire la sequenza con cui i modelli sono entrati nella raccolta. Il browser ricorda l’ordinamento scelto.
+Alla prima visita la galleria mostra **Prima i più vecchi**. Puoi cercare un modello, combinare i filtri per marchio e anno di uscita e ordinare i risultati per nome o data in entrambe le direzioni. Scegli **Ordine di aggiunta** per vedere prima i modelli aggiunti più di recente. Una famiglia segue la sua variante più recente nella raccolta. Con **Separa varianti** ogni modello conserva la propria posizione. Ritoccare un disegno esistente non lo riporta in testa. Il browser ricorda l’ordinamento scelto.
 
 Nella vista **Griglia** e nelle pagine delle varianti sposta il cursore verso **−** per vedere più anteprime per riga o verso **+** per ingrandirle. Puoi anche premere i due pulsanti. Il browser ricorda la scelta per entrambe le viste e adatta il numero di colonne allo spazio disponibile.
 

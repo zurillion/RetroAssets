@@ -72,15 +72,24 @@ const parts = files('SVG/More', '.svg');
 const thumbs = files('gallery/thumbs', '.webp');
 const assets = [...svg, ...parts];
 const paths = new Set(assets);
-const { inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, consoleFamilies, partLabels, list } =
+const { inventory, additionOrder, numberByAddition, compareModels, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, consoleFamilies, partLabels, list } =
   runInNewContext([read('gallery/inventory.js'), read('gallery/models.js'),
-    '({inventory, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, consoleFamilies, partLabels, list:catalogue(inventory)})'
+    '({inventory, additionOrder, numberByAddition, compareModels, previewIds, bareVersions, peripheralItems, keyboardProfiles, mouseSizes, mouseNames, monitorViews, powerViews, assetVersions, models, groups, consoleFamilies, partLabels, list:catalogue(inventory)})'
   ].join('\n'));
 
 check(JSON.stringify(keyboardProfiles) === JSON.stringify(keyboardMeasurements(read('TASTIERE.md').toString())),
   'Misure tastiere da aggiornare');
 check(JSON.stringify(mouseSizes) === JSON.stringify(expectedSizes), 'Misure mouse da aggiornare');
 const computers = list.flatMap(item=>item.variants || [item]);
+// Controlla l'ordine indipendentemente dalla disposizione delle righe di models.js.
+const history = JSON.parse(read('gallery/additions.json')).flat();
+compare(additionOrder,history,'Registro delle aggiunte');
+const knownIds = new Set(computers.map(c=>c.id));
+const recent = history.filter(id=>knownIds.has(id));
+const parents = new Map(list.flatMap(card=>(card.variants || [card]).map(v=>[v.id,card.id])));
+const sortedIds = cards => cards.slice().reverse().sort((a,b)=>compareModels(a,b,'original')).map(card=>card.id);
+compare(sortedIds(numberByAddition(computers)), recent, 'Ordine di aggiunta a varianti separate');
+compare(sortedIds(list), [...new Set(recent.map(id=>parents.get(id)))], 'Ordine di aggiunta delle famiglie');
 const consoles = list.filter(card=>consoleFamilies.has(card.id));
 compare(consoles.flatMap(card=>(card.variants || [card]).map(v=>v.id)).sort(),
   [...Object.keys(gameSystems),'Amiga_CD32'].sort(), 'Catalogo Console');
