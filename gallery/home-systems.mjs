@@ -59,6 +59,7 @@ pair('Olivetti20','Olivetti M20 · 12″',{om20:'Olivetti_M20'});
 pair('Salotto41','Televisore a colori 4:3',{percorso:'Olivetti_Envision_P75'});
 pair('SVGA41','SVGA 17″',{percorso:'Be_BeBox'});
 pair(null,null,{percorso:'Canon_Cat HP_Integral'});
+pair(null,null,{percorso:'Nokia_9000 Sony_PCG_C1 Compaq_iPAQ_H3650 Sharp_Zaurus_SLC700 Sony_CLIE_UX50'});
 pair(null,null,{pocket:Object.keys(pocket).join(' ')});
 pair(null,null,{z88:'Cambridge_Z88'});
 pair(null,null,{quaderno:'Olivetti_Quaderno'});

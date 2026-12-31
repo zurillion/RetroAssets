@@ -131,6 +131,7 @@ const penComputers = new Set([
   'Motorola_Marco',
   'Sony_MagicLink_PIC1000',
   'Motorola_Envoy',
+  'Compaq_iPAQ_H3650',
   // palmari senza tastiera
 ]);
 const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) &&
@@ -923,6 +924,10 @@ for(const id of others){
     'SGI_O2': 101,
     'Canon_Cat': 59,
     'HP_Integral': 93,
+    'Nokia_9000': 66,
+    'Sony_PCG_C1': 87,
+    'Sharp_Zaurus_SLC700': 50,
+    'Sony_CLIE_UX50': 50,
     // fine percorsi
   };
   if (seriesKeys[id]) {

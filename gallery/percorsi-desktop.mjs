@@ -6,6 +6,11 @@ export const percorsi = {
   Be_BeBox: ["be", 800, 600, "BeOS · Tracker", "#285592", ""],
   Canon_Cat: ["cat", 640, 344, "Cat · Ambiente di scrittura", "#d4e4cc", ""],
   HP_Integral: ["hpux", 512, 255, "HP-UX · Personal Applications Manager", "#352310", ""],
+  Nokia_9000: ["nokia", 640, 200, "GEOS · Telephone", "#a0ae83", ""],
+  Sony_PCG_C1: ["vaio", 1024, 480, "Windows 98 · Smart Capture", "#297f80", ""],
+  Compaq_iPAQ_H3650: ["ipaq", 240, 320, "Pocket PC · Today", "#ffffff", ""],
+  Sharp_Zaurus_SLC700: ["zaurus", 640, 480, "Qtopia · E-mail", "#ececec", ""],
+  Sony_CLIE_UX50: ["clie", 480, 320, "Palm OS · CLIÉ Mail", "#f9f9ff", ""],
   // profili
 };
 
@@ -121,6 +126,72 @@ export function percorsoScreen(id) {
       break;
     }
     // fine 41
+    // inizio 42
+    case 'nokia': {
+      border(1,1,638,198);border(83,1,425,198);rect(84,2,423,25);
+      center('Telephone',296,8,2,paper);txt('GSM',15,12,2);
+      icon(27,52,7,1.56);center('12:45',41,92,1.7);
+      border(17,135,49,20);rect(66,141,4,9);rect(20,138,39,14);
+      for(let j=0;j<5;j++)rect(16+j*11,186-j*4,8,6+j*4);
+      txt('Telephone directory',98,40,2);rect(93,64,405,1);
+      ['Office','Reception','Service desk','Travel'].forEach((a,i)=>{
+        if(i===1)rect(92,99,405,27);
+        txt(a,100,77+i*28,2,i===1?paper:ink);txt('555 01'+(10+i),363,77+i*28,2,i===1?paper:ink);
+      });
+      ['Call','Search','Settings','Close'].forEach((v,i)=>{border(514,5+i*49,120,42,ink,3);center(v,574,18+i*49,2);});
+      break;
+    }
+    case 'vaio': {
+      const grey='#c4c4c4',navy='#000081',white='#fff';
+      ['Computer','Documents','Internet','Recycle Bin'].forEach((a,i)=>{
+        rect(31,i*92+19,40,37,i===1?'#eada74':grey,3);icon(33,18+i*92,i,2,navy);
+        center(a,52,64+i*92,1.31,white);
+      });
+      rect(221,43,614,356,grey);border(221,43,614,356,white);
+      rect(225,47,606,25,navy);txt('Smart Capture',239,52,1.7,white);
+      for(let i=0;i<3;i++){rect(763+i*22,50,19,18,grey);center(['_','+','X'][i],773+i*22,53,1.5);}
+      txt('File     Edit     View     Options     Help',237,79,1.55);
+      border(246,108,402,265,ink);rect(247,109,400,263,'#71bce0');
+      art+='<circle cx="525" cy="174" r="36" fill="#ffefca"/><path d="M247 289L347 202 365 204 423 254 486 235 568 282 647 263V372H247Z" fill="#4778ab"/><path d="M317 228L347 202 365 204 396 231 355 221Z" fill="#ecf4ff"/>';
+      rect(247,304,400,68,'#4184b3');for(let i=0;i<10;i++)rect(490+(i*71)%47,307+6*i,25-i,2,'#b3d8ea');
+      ['Still Mode','Effect','Options','Capture'].forEach((a,i)=>{rect(669,121+i*63,142,40,'#4e5476',7);center(a,740,133+i*63,1.83,white);});
+      rect(0,444,w,36,grey);border(4,448,89,29,white);txt('Start',18,455,1.95);
+      rect(112,448,217,27,'#eee');txt('Smart Capture',125,455,1.64);txt('14:20',944,455,1.63);
+      break;
+    }
+    case 'ipaq': {
+      const teal='#246683',navy='#153f69';
+      rect(0,0,w,25,navy);txt('Today',27,7,1.68,paper);txt('10:45',182,8,1.35,paper);
+      ['#b32327','#56a432','#2464af','#f0c235'].forEach((c,i)=>rect(5+i%2*8,6+Math.floor(i/2)*7,7,6,c));
+      rect(0,25,w,49,'#b5dce4');txt('Wednesday',9,32,1.91,navy);txt('28 June 2000',10,53,1.5,navy);
+      ['Owner information','No appointments today','No unread messages','No active tasks'].forEach((a,i)=>{
+        icon(7,84+43*i,[6,1,2,0][i],1.3,teal);txt(a,39,90+43*i,1.44,navy);rect(7,114+43*i,225,1,'#789296');
+      });
+      rect(0,293,240,27,'#dcdad4');txt('New',12,300,1.65);icon(208,295,4,1.14,navy);
+      break;
+    }
+    case 'zaurus': {
+      const navy='#264a74',gold='#ffd956';
+      rect(0,0,w,32,navy);txt('E-mail',13,8,2,'#fff');txt('X',611,8,2,'#fff');
+      txt('File     Mail    View    Tools',14,43,2);for(let i=0;i<8;i++)icon(297+i*40,35,i,1.6,navy);
+      rect(6,72,626,354,'#fff');border(6,72,626,354,navy);rect(182,72,1,354,navy);
+      ['Inbox','Outbox','Sent','Drafts','Trash'].forEach((a,i)=>{icon(22,87+i*34,2,1.35,navy);txt(a,58,92+i*34,1.9);});
+      rect(183,73,448,32,'#d5e0eb');txt('From             Subject',195,80,2);
+      rect(183,106,448,31,gold);txt('Team             Meeting notes',195,113,2);txt('Support          Welcome',195,145,2);
+      rect(0,441,w,39,'#c7d7e3');for(let i=0;i<5;i++)icon(8+i*46,446,i,1.59,navy);txt('21:17',543,453,2,navy);
+      break;
+    }
+    case 'clie': {
+      const blu='#283d96';
+      rect(0,0,w,25,blu);txt('Edit',9,5,2,paper);txt('11:26',388,6,1.7,paper);
+      ['To:     Kim','CC:','BCC:','Subject: Tomorrow'].forEach((a,i)=>{txt(a,13,35+i*28,2);rect(8,56+i*28,435,1,'#9b9dbe');});
+      rect(6,143,439,3,blu);txt('Kim,',10,157,2);txt('Can we meet tomorrow to',10,186,2);txt('discuss the proposal?',10,211,2);rect(266,210,2,20);
+      ['Send','Draft','Insert','Cancel'].forEach((a,i)=>{border(5+100*i,279,94,34,blu,9,2);center(a,52+100*i,288,2);});
+      for(let i=0;i<8;i++){rect(452,27+36*i,26,34,'#cdd3e0');icon(455,35+i*36,i,1.1,blu);}
+      break;
+    }
+
+    // fine 42
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }

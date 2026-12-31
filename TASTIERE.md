@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 276 computer con tastiera separata e 326 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 276 computer con tastiera separata e 330 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -559,6 +559,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Toshiba Libretto 100CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_100CT/tastiera) | 199 | 210 | 94,8% |
 | [IBM ThinkPad 701C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C/tastiera) | 292 | 246 | 118,7% |
 | [Canon Cat](https://zurillion.github.io/RetroAssets/#Canon_Cat/tastiera) | 285 | 360 | 79,2% |
+| [Nokia 9000 Communicator](https://zurillion.github.io/RetroAssets/#Nokia_9000/tastiera) | 173 | 173 | 100,0% |
+| [Sony VAIO PCG-C1](https://zurillion.github.io/RetroAssets/#Sony_PCG_C1/tastiera) | 240 | 240 | 100,0% |
+| [Sharp Zaurus SL-C700](https://zurillion.github.io/RetroAssets/#Sharp_Zaurus_SLC700/tastiera) | 120 | 120 | 100,0% |
+| [Sony CLIÉ PEG-UX50](https://zurillion.github.io/RetroAssets/#Sony_CLIE_UX50/tastiera) | 103 | 103 | 100,0% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

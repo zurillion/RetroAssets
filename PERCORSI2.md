@@ -23,3 +23,25 @@ Modello V777, tasti LEAP rosa e funzioni frontali. Piano inclinato nel computer 
 ### [HP Integral PC](https://zurillion.github.io/RetroAssets/#HP_Integral) · 1985
 
 HP 9807A con ThinkJet sopra al pannello elettroluminescente, unità verticale e tastiera sganciata. Anno del museo HP. Tastiera italiana QZERTY della collezione SUPSI. Alcune legende secondarie sono indicative. [Documentazione](https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0032/index.html) · [Riferimento 1](https://lastin.dti.supsi.ch/VET/sys/HP-Integral/0096-HP-Integral.pdf#page=5) · [Riferimento 2](https://wiki.mamedev.org/images/thumb/1/1d/HP_Integral_PC.jpg/400px-HP_Integral_PC.jpg) · [Riferimento 3](https://live.staticflickr.com/7134/13506722985_93b69813ec_b.jpg) · [Riferimento 4](https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0032/images/0032threeqtr.jpg)
+
+## Palmari e ultraportatili
+
+### [Nokia 9000 Communicator](https://zurillion.github.io/RetroAssets/#Nokia_9000) · Agosto 1996
+
+Aperto sul lato GEOS con i quattro pulsanti contestuali e antenna ripiegata. Il lato GSM è nel dettaglio chiuso, con display esterno a riposo. Agosto indica la commercializzazione. [Documentazione](https://www.mobilephonemuseum.com/phone-detail/nokia-9000-communicator) · [Riferimento 1](https://www.mgroeber.de/nathan/news96/nok0815.html) · [Riferimento 2](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/12518191/image/b7b13886c23e8cff6fd371961a07f8fe) · [Riferimento 3](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/16497336/image/00f650ed7547c21872de687d53111f2f) · [Riferimento 4](https://www.tagesspiegel.de/images/2794546/alternates/BASE_4_3_W600/1662033852000/20-jahre-smartphone-nokia-communicator-9000-9024.jpeg)
+
+### [Sony VAIO PCG-C1](https://zurillion.github.io/RetroAssets/#Sony_PCG_C1) · Settembre 1998
+
+Prima serie giapponese. Tastiera JIS con kana, levetta centrale, pulsanti e griglie ai lati. L’immagine nella finestra di cattura è una scena di esempio. [Documentazione](https://www.sony.com/en/SonyInfo/News/Press/199809/98-085/) · [Riferimento 1](https://vaiolibrary.com/images/7/73/PCG-C1_Original.png) · [Riferimento 2](https://i.ebayimg.com/images/g/jQ0AAOSwSWNn8K~W/s-l400.jpg) · [Riferimento 3](https://i.ebayimg.com/images/g/HloAAOSwfGNn8K~W/s-l1200.jpg)
+
+### [Compaq iPAQ H3650](https://zurillion.github.io/RetroAssets/#Compaq_iPAQ_H3650) · Giugno 2000
+
+Cornice argento, pad a otto raggi e quattro pulsanti. Lo stilo è esposto accanto al palmare. La vista dedicata mostra il dispositivo nella base di sincronizzazione. [Documentazione](https://the-gadgeteer.com/2000/06/28/compaq_ipaq_h3650_pocket_pc_review/) · [Riferimento 1](https://i.ebayimg.com/images/g/4twAAeSw0gNplUSm/s-l1600.jpg) · [Riferimento 2](https://images.computerhistory.org/revonline/images/102716225p-03-03.jpg?w=600)
+
+### [Sharp Zaurus SL-C700](https://zurillion.github.io/RetroAssets/#Sharp_Zaurus_SLC700) · Dicembre 2002
+
+Versione giapponese con snodo centrale, comandi direzionali e tasti di conversione. La vista verticale mostra il pannello ripiegato sulla tastiera. Legende minori semplificate. [Documentazione](https://corporate.jp.sharp/info/history/only_one/jouhou_t/jouhou_t_w36.html) · [Riferimento 1](https://pc.watch.impress.co.jp/docs/2002/1112/sharp1.htm) · [Riferimento 2](https://www.sibelle.info/gadgets/ztarg.jpg) · [Riferimento 3](https://corporate.jp.sharp/press/jpg/SL-C700_I.jpg)
+
+### [Sony CLIÉ PEG-UX50](https://zurillion.github.io/RetroAssets/#Sony_CLIE_UX50) · Agosto 2003
+
+Finitura Quartz Silver, Jog Dial sul bordo, schermo ribaltato e obiettivo nel cilindro della cerniera. Data di uscita in Giappone, legende della versione internazionale. [Documentazione](https://www.sony.jp/CorporateCruise/Press/200307/03-0717/) · [Riferimento 1](https://images-na.ssl-images-amazon.com/images/I/51Z8M8GF6VL.jpg) · [Riferimento 2](https://www.ixbt.com/pda/pda/sony/ux50/ux507.jpg) · [Riferimento 3](https://image.news.livedoor.com/newsimage/stf/8/7/87785_1186_1e87d1094a42880f1eb2b1cfb796dca7.jpg)
