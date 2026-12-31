@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 277 computer con tastiera separata e 338 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 278 computer con tastiera separata e 342 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -136,6 +136,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Silicon Graphics O2](https://zurillion.github.io/RetroAssets/#SGI_O2/tastiera) | 470 | 197 | 238,6% |
 | [HP Integral PC](https://zurillion.github.io/RetroAssets/#HP_Integral/tastiera) | 420 | 420 | 100,0% |
 | [Coleco ADAM](https://zurillion.github.io/RetroAssets/#Coleco_ADAM/tastiera) | 360 | 462 | 77,9% |
+| [Xerox 8010 Star Information System](https://zurillion.github.io/RetroAssets/#Xerox_Star/tastiera) | 535 | 358 | 149,4% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -572,6 +573,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Memotech MTX512](https://zurillion.github.io/RetroAssets/#Memotech_MTX512/tastiera) | 421 | 473 | 89,0% |
 | [NEC PC-8001](https://zurillion.github.io/RetroAssets/#NEC_PC8001/tastiera) | 406 | 422 | 96,2% |
 | [Fujitsu FM-7](https://zurillion.github.io/RetroAssets/#Fujitsu_FM7/tastiera) | 431 | 431 | 100,0% |
+| [Science of Cambridge MK14](https://zurillion.github.io/RetroAssets/#Science_of_Cambridge_MK14/tastiera) | 109 | 145 | 75,2% |
+| [MOS Technology KIM-1](https://zurillion.github.io/RetroAssets/#MOS_KIM1/tastiera) | 60.5 | 208 | 29,1% |
+| [Processor Technology Sol-20](https://zurillion.github.io/RetroAssets/#Processor_Technology_Sol20/tastiera) | 414 | 483 | 85,7% |
+| [Olivetti P6060](https://zurillion.github.io/RetroAssets/#Olivetti_P6060/tastiera) | 477 | 650 | 73,4% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

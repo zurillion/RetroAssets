@@ -20,6 +20,11 @@ export const percorsi = {
   NEC_PC8001: ["pc8001", 640, 200, "N-BASIC · Esempio", "#14191e", ""],
   Fujitsu_FM7: ["fm7", 640, 200, "F-BASIC · Esempio", "#10141b", ""],
   Coleco_ADAM: ["adam", 256, 192, "SmartWriter · Typewriter", "#e6e5d7", ""],
+  Science_of_Cambridge_MK14: ["mk14", 256, 38, "SC/MP · Monitor esadecimale", "#260c13", ""],
+  MOS_KIM1: ["kim1", 240, 45, "KIM · Indirizzo e dato", "#230d15", ""],
+  Processor_Technology_Sol20: ["sol", 512, 208, "SOLOS · Terminale", "#102520", ""],
+  Olivetti_P6060: ["p6060", 256, 16, "Plasma · 32 caratteri", "#280e08", ""],
+  Xerox_Star: ["star", 1024, 808, "Star · Documenti e cartelle", "#c1c6c2", ""],
   // profili
 };
 
@@ -240,6 +245,82 @@ export function percorsoScreen(id) {
     }
 
     // fine 43
+    // inizio 44
+    case 'mk14':
+    case 'kim1': {
+      const mk=type==='mk14';
+      const glyphs=['00111111','00000110','01011011','01001111','01100110','01101101',
+        '01111101','00000111','01111111','01101111','01110111'];
+      const value=mk?'0010  33':'0200A9';
+      for(let i=0;i<value.length;i++){
+        const step=mk?32:40;
+        const x=i*step+step/2;
+        const mask=value[i]===' '?0:parseInt(glyphs[parseInt(value[i],16)],2);
+        art+='<g transform="translate('+x+' '+(h/2)+') skewX(-5)">';
+        ['M-6 -13H6','M8 -11V-2','M8 2V11','M-6 13H6','M-8 2V11','M-8 -11V-2','M-6 0H6'].forEach((d,j)=>{
+          if(mask&(1<<j)){
+            stroke(d,'#7c1523',6);stroke(d,'#ee322b',3.3);stroke(d,'#ffb294',1.25);
+          }else stroke(d,'#48171e',2.2);
+        });
+        art+='</g>';
+      }
+      break;
+    }
+    case 'p6060': {
+      const message='Select OPTION:(1,2,3)?';
+      for(let j=0;j<message.length;j++){
+        txt(message[j],3+8*j,4,1,'#ff8935');
+      }
+      rect(4+message.length*8,12,6,1,'#ff8935');
+      break;
+    }
+    case 'sol': {
+      const green='#85f7b7';
+      ['>DU 0100 011F','0100  21 00 CC 36 53 23 36 4F 23 36 4C C9 00 00 00 00',
+        '0110  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00','>'].forEach((a,i)=>txt(a,2,6+i*13,1.31,green));
+      rect(11,45,7,10,green);
+      break;
+    }
+    case 'star': {
+      const black='#161c1f',white='#eff0e8',grey='#b2b8b2';
+      art+='<defs><pattern id="stars" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0h1v1H0ZM2 2h1v1H2Z" fill="#141819"/></pattern></defs>';
+      rect(0,0,w,h,'url(#stars)');
+      rect(4,4,1016,41,white);border(4,4,1016,41,black,1,2);
+      txt('Desktop',17,16,2,black);txt('27 Apr 1981   9:41',785,16,2,black);
+      rect(29,93,633,669,black);rect(21,83,633,669,white);border(21,83,633,669,black,1,3);
+      rect(22,84,630,35,grey);
+      txt('Close    Paginate',37,94,1.82);txt('Project report',315,94,1.92);
+      rect(21,119,633,2,black);rect(621,122,1,631,black);
+      border(628,172,18,384,black);rect(628,180,18,79,black);txt('1',632,134,2);
+      center('OFFICE SYSTEMS',324,174,3.8,black);center('Technical report',324,222,2,black);
+      rect(89,259,469,2,black);
+      for(let col=0;col<2;col++)for(let line=0;line<28;line++){
+        if(col && line<16) continue;
+        if(line%9===8) continue;
+        const x=89+250*col,y=291+14*line;
+        const lineWidth=line%9===7?146:211;
+        for(let l=0;l<lineWidth;l+=17){
+          const m=7+((l+line*5)%8);
+          rect(x+l,y,m,4,black);
+          if((l+line)%3===1)rect(x+l+3,y-2,1,2,black);
+        }
+      }
+      border(342,288,212,182,black,0,2);
+      for(let i=0;i<5;i++){border(358+35*i,414-i*26,24,29+i*26,black,0,2);rect(360+35*i,416-i*26,20,25+i*26,i%2?grey:'url(#stars)');}
+      txt('Figure 1',392,484,1.72,black);
+      center('1',321,713,1.52,black);
+      const file=(x,y,name,dir=false)=>{
+        art+='<g transform="translate('+x+' '+y+')">';
+        art+='<path d="'+(dir?'M0 9H31L39 0H77V63H0Z':'M6 0H55L70 15V75H6ZM55 0V15H70')+'" fill="'+white+'" stroke="'+black+'" stroke-width="3"/>';
+        center(name,38,dir?29:33,1.28,black);art+='</g>';
+      };
+      ['Reports','Office','Archive','Memo','Letter','Budget','Graph','Notes','Draft','Mail','In Box','Out Box'].forEach((v,i)=>file(712+i%3*98,85+Math.floor(i/3)*121,v,i<3||i>8));
+      file(708,672,'Printer',true);file(823,672,'Files',true);file(923,672,'Waste');
+      art+='<path d="M688 556v48l14-10 14 19 8-7-13-19h16Z" fill="'+white+'" stroke="'+black+'" stroke-width="3"/>';
+      break;
+    }
+
+    // fine 44
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }

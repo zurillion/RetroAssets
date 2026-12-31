@@ -273,6 +273,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
     Sharp_MZ721:880, Sharp_MZ821:880,
     Sega_SC3000_Nero:706, Sega_SC3000_Bianco:706, Sega_SC3000_Rosso:706,
     Sega_SC3000_HNero:706, Sega_SC3000_HBianco:706, Memotech_MTX512:946, NEC_PC8001:844, Fujitsu_FM7:862,
+    Processor_Technology_Sol20:966,
     Apple_II:890,
     Jupiter_Ace:454, Dragon_64:784, Oric_Telestrat:960,
     Commodore_CBM_610:870, Commodore_B128:870,

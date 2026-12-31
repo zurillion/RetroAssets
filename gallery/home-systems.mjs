@@ -53,6 +53,7 @@ pair('CBM1901','Commodore 1901',{c128:'Commodore_128',vdc:'Commodore_128_D Commo
 // Il pannello binario è l'interfaccia di base. Nessun CRT di serie.
 pair(null,null,{model100:'TRS-80_Model_100',hx20:'Epson_HX20',t1100:'Toshiba_T1100',tp700:'IBM_ThinkPad_700C',kay:'Kaypro_II'});
 pair(null,null,{panel:'Olivetti_P101 R2E_Micral_N',alto:'Xerox_Alto',ibm5100:'IBM_5100',hp85:'HP_85'});
+pair(null,null,{panel:'Kenbak_1'});
 pair(null,null,{panel:'MITS_Altair_8800 IMSAI_8080'});
 pair(null,null,{om10:'Olivetti_M10',om21:'Olivetti_M21',om15:'Olivetti_M15',om15plus:'Olivetti_M15Plus'});
 pair('Olivetti20','Olivetti M20 · 12″',{om20:'Olivetti_M20'});
@@ -60,6 +61,7 @@ pair('Salotto41','Televisore a colori 4:3',{percorso:'Olivetti_Envision_P75'});
 pair('SVGA41','SVGA 17″',{percorso:'Be_BeBox'});
 pair(null,null,{percorso:'Canon_Cat HP_Integral'});
 pair(null,null,{percorso:'Nokia_9000 Sony_PCG_C1 Compaq_iPAQ_H3650 Sharp_Zaurus_SLC700 Sony_CLIE_UX50'});
+pair(null,null,{percorso:'Science_of_Cambridge_MK14 MOS_KIM1 Olivetti_P6060 Xerox_Star'});
 pair(null,null,{pocket:Object.keys(pocket).join(' ')});
 pair(null,null,{z88:'Cambridge_Z88'});
 pair(null,null,{quaderno:'Olivetti_Quaderno'});
@@ -89,7 +91,7 @@ pair('SunColor','Sun Color Monitor',{ss1:'Sun_SPARCstation_1',ipc:'Sun_SPARCstat
 pair('SunGDM','Sun GDM-20D10',{ss10:'Sun_SPARCstation_10',ss20:'Sun_SPARCstation_20',ultra:'Sun_Ultra_1'});
 pair('MonitorIII','Apple Monitor III',{sos:'Apple_III',sosPlus:'Apple_IIIPlus'});
 pair('AppleRGBGS','AppleColor RGB Monitor',{gs:'Apple_IIGS'});
-pair('SanyoVM','Sanyo · video monocromatico',{woz:'Apple_1',a2plus:'Apple_IIPlus'});
+pair('SanyoVM','Sanyo · video monocromatico',{percorso:'Processor_Technology_Sol20',woz:'Apple_1',a2plus:'Apple_IIPlus'});
 pair('AppleII','Apple Monitor II',{apple:'Apple_IIe'});
 pair('AppleIIc','Apple Monitor IIc',{compact:'Apple_IIc'});
 pair('AppleColorIIc','AppleColor Composite Monitor IIc',{color:'Apple_IIc_Plus'});

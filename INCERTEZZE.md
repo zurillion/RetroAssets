@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Pionieri e postazioni Xerox](PERCORSI2.md) · Anno Olivetti riferito alle fonti aziendali. Piste di MK14 e KIM-1 e display a segmenti sono rappresentazioni illustrative. L’Alto, già presente nel catalogo, mantiene l’anno e l’identificativo originali. Quote, didascalie e scrivania Star sono in parte ricostruite.
+
 - [Home computer internazionali](PERCORSI2.md) · Per lo SC-3000H e l’MTX512 si conserva il solo anno. Le legende secondarie dei tasti sono in parte semplificate. Su ADAM è mostrato il secondo vano coperto, con stampante e un controller. I TV e i CRT sono abbinamenti dimostrativi.
 
 - [Palmari e ultraportatili](PERCORSI2.md) · La data del CLIÉ è giapponese, mentre la tastiera segue l’esemplare internazionale. Le microlegende, le icone sui pulsanti e le schermate applicative sono ricostruzioni. Per Nokia si distingue il debutto commerciale di agosto dall’annuncio al CeBIT.

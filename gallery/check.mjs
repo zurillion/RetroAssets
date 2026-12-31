@@ -93,7 +93,7 @@ compare(sortedIds(list), [...new Set(recent.map(id=>parents.get(id)))], 'Ordine 
 const consoles = list.filter(card=>consoleFamilies.has(card.id));
 compare(consoles.flatMap(card=>(card.variants || [card]).map(v=>v.id)).sort(),
   [...Object.keys(gameSystems),'Amiga_CD32'].sort(), 'Catalogo Console');
-const panelOnly = new Set(['MITS_Altair_8800','IMSAI_8080']);
+const panelOnly = new Set(['MITS_Altair_8800','IMSAI_8080','Kenbak_1']);
 const penComputers = new Set([
   'Apple_Newton_OMP',
   'Apple_Newton_100',
@@ -378,6 +378,7 @@ for (const card of list) {
       'Olivetti_Envision_P75', 'HP_Integral',
       'Sega_SC3000',
       'Sega_SC3000_HNero', 'Sega_SC3000_HBianco', 'Memotech_MTX512',
+      'Olivetti_P6060',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -706,6 +707,19 @@ for(const id of others){
     }
     continue;
   }
+  if (id==='Kenbak_1') {
+    for (const path of ['SVG/Kenbak_1.svg','SVG/More/Kenbak_1_pannello.svg']) {
+      const drawing=read(path).toString();
+      check((drawing.match(/id="led-[0-9]+"/g)||[]).length===12, 'Spie dati e controllo · '+path);
+      check((drawing.match(/id="pulsante-[0-9]+"/g)||[]).length===15, 'Otto ingressi e sette comandi · '+path);
+      check(powered[path]?.path && read(powered[path].path).toString().includes('data-power="on">'), 'Spie non accese · '+path);
+    }
+    continue;
+  }
+  if (id==='Xerox_Alto') {
+    check(homeScene(id).w===606 && homeScene(id).h===808, 'Area visibile dello Xerox Alto');
+    checkScreen('SVG/More/Xerox_Alto_postazione.svg',homeScene(id));
+  }
   if (panelOnly.has(id)) {
     const source='SVG/'+id+'.svg';
     const panel='SVG/More/'+id+'_pannello.svg';
@@ -939,6 +953,11 @@ for(const id of others){
     'NEC_PC8001': 82,
     'Fujitsu_FM7': 98,
     'Coleco_ADAM': 75,
+    'Science_of_Cambridge_MK14': 20,
+    'MOS_KIM1': 23,
+    'Processor_Technology_Sol20': 85,
+    'Olivetti_P6060': 98,
+    'Xerox_Star': 78,
     // fine percorsi
   };
   if (seriesKeys[id]) {

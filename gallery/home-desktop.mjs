@@ -200,7 +200,8 @@ export function sceneInfo(id) {
   if (id.startsWith('NeXT')) return nextMode(id,key);
   if (armMode(id,key)) return armMode(id,key);
   const [name,cols,rows,fg,bg,border,cw=8,ch=8]=profiles[key];
-  const w=cw*cols,h=ch*rows;
+  // Sull'Alto sono visibili 606 dei 608 bit allocati per ogni riga.
+  const w=key==='alto'?606:cw*cols,h=ch*rows;
   const mode=key==='bbc'?'40 × 25 caratteri':key==='electron'?'320 × 200 · 25 righe':w+' × '+h;
   return {key,cols,rows,fg,bg,border,cw,ch,w,h,label:name+' · '+mode};
 }

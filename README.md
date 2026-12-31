@@ -60,7 +60,7 @@ Per 203 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 615 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 620 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -72,7 +72,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 949 disegni, varianti comprese. Su 547 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 398 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 955 disegni, varianti comprese. Su 548 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 402 hanno il display integrato. Su Programma 101, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -268,6 +268,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Uscita | Modelli e fonti |
 |---|---|
 | Ottobre 1965 | [Olivetti Programma 101](https://zurillion.github.io/RetroAssets/#Olivetti_P101) · [Tavola e fonti](PERCORSI.md) |
+| Settembre 1971 | [Kenbak-1](https://zurillion.github.io/RetroAssets/#Kenbak_1) · [Tavola e fonti](PERCORSI2.md) |
 | Settembre 1972 | [Magnavox Odyssey](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey) · [Configurazione e fonti](CONSOLE.md) |
 | 1973 | [Xerox Alto](https://zurillion.github.io/RetroAssets/#Xerox_Alto) · [Tavola e fonti](PERCORSI.md) |
 | 1973 | [R2E Micral N](https://zurillion.github.io/RetroAssets/#R2E_Micral_N) · [Tavola e fonti](PERCORSI.md) |
@@ -277,7 +278,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Gennaio 1975 | [MITS Altair 8800](SERIE.md) · Numero di Popular Electronics. |
 | Dicembre 1975 | [IMSAI 8080](SERIE.md) · Spedizioni dei primi kit. |
 | 1976 | [Fairchild Channel F](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Fairchild_Channel_F) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| 1976 | [Olivetti P6060](https://zurillion.github.io/RetroAssets/#Olivetti_P6060) · [Tavola e fonti](PERCORSI2.md) |
+| Aprile 1976 | [MOS Technology KIM-1](https://zurillion.github.io/RetroAssets/#MOS_KIM1) · [Tavola e fonti](PERCORSI2.md) |
 | Luglio 1976 | [Apple I](APPLE-CLASSICI.md) · Scheda con tastiera opzionale nella postazione. |
+| Dicembre 1976 | [Processor Technology Sol-20](https://zurillion.github.io/RetroAssets/#Processor_Technology_Sol20) · [Tavola e fonti](PERCORSI2.md) |
 | 1977 | [Coleco Telstar Arcade](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Coleco_Telstar_Arcade) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1977 | [Nintendo Color TV-Game 6 · CTG-6V · arancio](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_CTG6_V) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Gennaio 1977 | [RCA Studio II](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#RCA_Studio_II) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
@@ -290,6 +294,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1978 | [TRS-80 Model I · Expansion Interface](https://zurillion.github.io/RetroAssets/#TRS-80_Expanded) · Configurazione espansa con due Mini Disk, mese incerto. [Fonti](RADIOSHACK.md). |
 | 1978 | [Bally Professional Arcade](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bally_Arcade_Professional) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1978 | [Interton VC 4000](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Interton_VC4000) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| Febbraio 1978 | [Science of Cambridge MK14](https://zurillion.github.io/RetroAssets/#Science_of_Cambridge_MK14) · [Tavola e fonti](PERCORSI2.md) |
 | Giugno 1978 | [Nintendo Color TV-Game Racing 112](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_Racing_112) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Dicembre 1978 | [Philips Videopac G7000](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7000) · [Configurazione e fonti](CONSOLE.md) |
 | 1979 | [Sharp MZ-80K · ottobre nel Regno Unito](SERIE.md) |
@@ -322,6 +327,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1981 | [CBM 8032-SK](https://www.iser.fau.de/2023/03/10/neuzugang-commodore-8032-sk-mit-ext-525-floppylaufwerk-i1901/) · anno indicativo dell’esemplare ISER, tastiera separata. |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
 | Aprile 1981 | [Osborne 1](OSBORNE.md) · Presentazione. |
+| Aprile 1981 | [Xerox 8010 Star Information System](https://zurillion.github.io/RetroAssets/#Xerox_Star) · [Tavola e fonti](PERCORSI2.md) |
 | Maggio 1981 | [Commodore VIC-20](https://www.computinghistory.org.uk/det/10388/VIC-20%20Released%20in%20Europe%20%26%20US) · uscita con il nome VIC-20 |
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
 | Luglio 1981 | [Epoch Cassette Vision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Epoch_Cassette_Vision) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
