@@ -13,6 +13,7 @@ const modes={
   iris:['IRIX 4.0 · Indigo',1280,1024],
   indy:['IRIX 5.1 · Indigo Magic',1024,768],
   teal:['IRIX 4.0.5 · Indigo2',1280,1024],
+  o2:['IRIX 6.3 · Indigo Magic',1280,1024],
   impact:['IRIX 5.3 · Indigo Magic',1280,1024]
 };
 export function unixMode(key) {
@@ -47,7 +48,7 @@ export function unixScreen(key){
   const pointer=(x,y)=>move(x,y,path('M0 0L2 25L8 19L14 30L19 27L13 17L22 17Z',black,white,1.5));
   let art='';
   function iris(){
-    const magic=key==='indy'||key==='impact',compact=w===1024;
+    const magic=key==='indy'||key==='impact'||key==='o2',compact=w===1024;
     const frame=(x,y,a,b,title,body,bg,active=true)=>move(x,y,bevel(0,0,a,b,active?'#ccc7bf':'#8d8a85')+
       bevel(5,5,a-10,23,active?'#b9b5b3':'#898683')+text(title,a/2,21,black,1.15,true)+
       [5,a-46,a-25].map((p,i)=>bevel(p,5,20,23)+box(p+5,i===2?10:15,10,i===2?11:3,low)).join('')+

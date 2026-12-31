@@ -26,6 +26,7 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  SGI_O2:[485,true,true], Be_BeBox:[420,true,true], Olivetti_Envision_P75:[562],
   Sun_3_60:[478,false,true], Sun_SPARCstation_1:[410,false,true], Sun_SPARCstation_IPC:[410,false,true],
   Sun_SPARCstation_10:[487,false,true], Sun_SPARCstation_20:[487,false,true], Sun_Ultra_1:[487,false,true],
   SGI_Personal_IRIS_4D35:[480,true,true], SGI_Indigo:[480,true,true],
@@ -81,6 +82,7 @@ function keyboardCable(id,h,kw,cw,offset) {
       '<path d="M'+(6+i*3.4)+' -9q0 -13 6 -8" fill="none" stroke="#d8d6ca" stroke-width="1.9"/>').join('');
     return '<g transform="translate('+kw*.24+' '+(h+17)+')"><path d="M0 4V-10L10 -14H55V-32" fill="none" stroke="#655f56" stroke-width="4"/>'+coils+'</g>';
   }
+  if(id==='Olivetti_Envision_P75') return '';
   if(id==='IBM_PCjr_4860') return '';
   if(id==='IBM_5150' || id==='IBM_5160') {
     // Solo il tratto di spirale visibile dietro il lato sinistro della Model F.
@@ -128,6 +130,13 @@ function desktopStation(id,view) {
     ? device('SVG/'+id,'kb',null,1,'tastiera-inclinata')
     : device('SVG/More/'+id+'_tastiera','kb',null,1);
   const tv=device('gallery/monitors/'+view.display,'crt',width);
+  if(id==='Olivetti_Envision_P75'){
+    const remote=device('SVG/More/'+id+'_telecomando','ir',null,1);
+    const y=tv.h+pc.h, bottom=y+remote.h+31;
+    const body=tv.at(0)+pc.at(tv.h-2)+kb.at(y+24)+
+      '<g transform="translate(222 0)">'+remote.at(y+14)+'</g>';
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1148" height="'+2*bottom+'" viewBox="-287 0 574 '+bottom+'"><title>Envision P75 con televisore e telecomando TV</title>'+body+'</svg>\n';
+  }
   const span=side?width+18+pc.width:Math.max(width,pc.width);
   // Nella vista multimediale la base dei due diffusori coincide con il piano del PC.
   const h=side?Math.max(tv.h,pc.h):view.display==='Multimedia9'?tv.h:tv.h+pc.h-3;

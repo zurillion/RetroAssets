@@ -111,6 +111,7 @@ function type(id) {
   if (id.startsWith('SGI_')) return 'granite';
   if (id==='Sharp_CompactXVI') return 'xvi';
   if (id==='Sharp_X68000') return 'x68';
+  if (id==='Be_BeBox') return 'ps2';
   if (id.startsWith('IBM_PS2_')) return 'ps2';
   if (id==='Apple_IIGS') return 'adb';
   if (id.startsWith('NeXT')) return id.startsWith('NeXTstationTurbo')?'nextADB':'next';

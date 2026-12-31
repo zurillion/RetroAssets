@@ -1,0 +1,128 @@
+// Esempi di interfaccia e sessioni dimostrative alla risoluzione logica.
+import {fixed} from './screen-type.mjs';
+
+export const percorsi = {
+  Olivetti_Envision_P75: ["olipilot", 640, 480, "OliPilot · Ingresso", "#ebe2d5", ""],
+  Be_BeBox: ["be", 800, 600, "BeOS · Tracker", "#285592", ""],
+  Canon_Cat: ["cat", 640, 344, "Cat · Ambiente di scrittura", "#d4e4cc", ""],
+  HP_Integral: ["hpux", 512, 255, "HP-UX · Personal Applications Manager", "#352310", ""],
+  // profili
+};
+
+export function percorsoMode(id) {
+  const [type, w, h, name, paper, variant] = percorsi[id];
+  return {type,w,h,paper,variant,label:name+' · '+w+' × '+h};
+}
+
+export function percorsoScreen(id) {
+  const {type,w,h,paper,variant,label}=percorsoMode(id);
+  const font=fixed('narrow',6);
+  const ink='#192620';
+  let art='';
+  const rect=(x,y,a,b,c=ink,t=0)=>{ art+='<rect x="'+x+'" y="'+y+'" width="'+a+'" height="'+b+'" rx="'+t+'" fill="'+c+'"/>'; };
+  const border=(x,y,a,b,c=ink,t=0,z=1)=>{ art+='<rect x="'+x+'" y="'+y+'" width="'+a+'" height="'+b+'" rx="'+t+'" stroke="'+c+'" stroke-width="'+z+'" fill="none"/>'; };
+  const txt=(s,x,y,sz=1,c=ink,mid=false)=>{ art+=font.text(s,x,y,sz,c,mid); };
+  const center=(s,x,y,sz=1,c=ink)=>txt(s,x,y,sz,c,true);
+  const stroke=(d,c=ink,z=1)=>{ art+='<path d="'+d+'" stroke="'+c+'" stroke-width="'+z+'" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'; };
+  const move=(x,y,d,c,z)=>stroke('M'+x+' '+y+d,c,z);
+  const icon=(x,y,i,size=1,c=ink)=>{
+    const paths=[
+      'M1 4L9 6L17 4V14L9 17L1 14ZM9 6V17M3 7l4 1M3 10l4 1M11 8l4-1M11 11l4-1',
+      'M2 3h14v13H2ZM2 7h14M5 1v4M13 1v4M6 9h2v4h2',
+      'M1 6h16v10H1ZM2 6l4-4h6l4 4M1 9h16M8 9v2h2V9',
+      'M2 13h14M5 12V7a4 4 0 0 1 8 0v5M1 15h16M8 1V0M6 17h4',
+      'M1 3h16v12H1ZM1 3l8 7 8-7M1 15l6-6M17 15l-6-6',
+      'M4 1h10v16H4ZM6 3h6v4H6ZM6 10h1m2 0h1m2 0h1M6 13h1m2 0h1m2 0h1',
+      'M3 1h12v16H3ZM1 4h4M1 9h4M1 14h4M7 6h6M7 9h6M7 12h4',
+      'M8 2a7 7 0 1 0 2 0ZM9 2v7l4 2',
+      'M3 15L9 9a5 5 0 1 1 1 1L4 16Z',
+      'M6 12C-3 0 20 -2 12 12ZM7 14H11M8 16h2',
+      'M7 3L1 8l6 4V9Q16 9 14 14Q20 5 7 6Z'
+    ];
+    art+='<g transform="translate('+x+' '+y+') scale('+size+')">';
+    stroke(paths[i%paths.length],c,1.35);
+    art+='</g>';
+  };
+  rect(0,0,w,h,paper);
+  switch(type) {
+    // inizio 41
+    case 'olipilot': {
+      // Atrio circolare, pavimento a scacchiera, fontana e porte di OliPilot.
+      const poly=(d,c)=>{ art+='<path d="'+d+'" fill="'+c+'"/>'; };
+      rect(0,0,w,h,'#97c6eb');
+      poly('M0 15Q320 200 640 15V480H0Z','#f1e9d8');
+      poly('M0 408Q320 260 640 408V480H0Z','#708b2c');
+      for(let j=0;j<3;j++){
+        const a=[334,363,409,480],b=[39,49,74,116];
+        for(let i=-5;i<5;i++) if((i+j)%2===0){
+          const x=320+b[j]*i,y=320+b[j+1]*i;
+          if(Math.abs(x-320)<279||j>0)poly('M'+x+' '+a[j]+'h'+b[j]+'L'+(y+b[j+1])+' '+a[j+1]+'H'+y+'Z','#fbf3d9');
+        }
+      }
+      for(let i=0;i<42;i++){
+        const x=i*15.25,y=19+x*(640-x)*.00089;
+        move(x,y,'q7 25 15 0','#74869b',2);
+      }
+      ['Studio','Soggiorno','Ragazzi','EXIT'].forEach((s,i)=>{
+        const x=[66,213,365,493][i],y=i===0||i===3?137:166;
+        const c=['#efaa56','#82c7c0','#ef96a4','#7d9edc'][i];
+        art+='<g transform="translate('+x+' '+y+') matrix(1 '+[.27,.09,-.09,-.27][i]+' 0 1 0 0)">';
+        rect(-10,-9,105,207,c);rect(0,0,85,192,'#123947');
+        rect(4,4,77,185,['#428db7','#25958c','#ad82c2','#5280c0'][i]);
+        rect(8,28,69,26,'#eee9d9');center(s,42,36,1.1,'#53382e');
+        icon(23,87,[5,3,7,9][i],2,'#efe0d0');rect(70,97,9,10,'#fdeda8',4);art+='</g>';
+      });
+      art+='<ellipse cx="320" cy="418" rx="83" ry="31" fill="#798597"/><ellipse cx="320" cy="400" rx="84" ry="32" fill="#cfdce3" stroke="#607c92"/><ellipse cx="320" cy="399" rx="71" ry="24" fill="#94bfd0"/>';
+      rect(305,323,30,83,'#d7e5ef');rect(320,304,8,105,'#8baabc');
+      poly('M246 261H392L361 291H279Z','#becddc');
+      for(let i=0;i<13;i++)stroke('M320 299Q'+(246+12*i)+' 180 '+(253+i*11)+' 400','#89bbdf',2);
+      break;
+    }
+    case 'be': {
+      const wall='#d8d8d8',gold='#ffd526',black='#161513';
+      const box=(x,y,a,b,title)=>{
+        rect(x+3,y+3,a,b,'#102345');rect(x,y,a,b,wall);border(x,y,a,b,black);
+        rect(x,y-20,155,20,gold,2);border(x,y-20,155,20,black,2);
+        border(x+6,y-15,10,10,black);txt(title,x+25,y-15,1.35);
+      };
+      box(105,79,438,283,'BeBox');rect(109,102,429,255,'#fff');
+      txt('File   Edit   Window   Attributes',116,85,1.34);
+      ['apps','demos','develop','home','preferences','system'].forEach((name,i)=>{
+        const x=161+136*(i%3),y=141+108*Math.floor(i/3);
+        rect(x-19,y-4,17,7,'#ebc868');rect(x-19,y,41,26,'#cf974e',2);border(x-19,y,41,26);
+        center(name,x,y+34,1.34);
+      });
+      box(275,325,385,175,'About BeOS');rect(282,332,371,161,'#f8f8f8');
+      txt('Be',322,349,7,'#133b98');txt('OS',410,349,7,'#bc2030');
+      txt('Be Incorporated',317,430,2);txt('PowerPC 603   66 MHz    x 2',316,463,1.36);
+      box(625,49,157,127,'Deskbar');txt('BeOS',654,68,2);txt('Tracker',646,114,1.5);
+      box(47,425,168,103,'Pulse');
+      for(let j=0;j<2;j++) for(let i=0;i<15;i++)rect(59+10*i,443+40*j,8,25,i<(j?5:12)?'#29984c':'#244532');
+      break;
+    }
+    case 'cat': {
+      rect(0,0,w,36,'#425450');txt('1        2        3        4        5        6        7        8',44,9,1.75,paper);
+      for(let j=0;j<73;j++)rect(40+j*8,29,1,6,paper);
+      txt('Dear Colleague,',44,68,1.55);
+      txt('Press either LEAP key and type a few letters.',44,108,1.55);
+      txt('The cursor moves to the text you want.',44,129,1.55);
+      rect(44,158,9,18);rect(0,h-19,w,19);txt('1     LETTER                         PAGE 1',36,h-15,1.28,paper);
+      break;
+    }
+    case 'hpux': {
+      const amber='#ffc637';
+      border(2,2,w-4,h-4,amber);rect(4,4,w-8,15,amber);
+      txt(' Personal Applications Manager',7,7,1.17,paper);
+      ['Files','Editor','Terminal','Calculator','Clock','Preferences','Printer','HP-UX'].forEach((s,i)=>{
+        const x=64+(i%4)*126,y=41+Math.floor(i/4)*83;
+        icon(x-15,y,[0,1,5,5,7,8,4,2][i],1.85,amber);center(s,x,y+39,1.19,amber);
+        rect(i*64+2,235,61,17,amber);center('f'+(i+1),32+i*64,239,1.2,paper);
+      });
+      break;
+    }
+    // fine 41
+    // applicazioni
+    default: throw Error('Schermata non prevista per '+id);
+  }
+  return '<svg width="100" height="100" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-label="'+label+'"><defs>'+font.defs()+'</defs>'+art+'</svg>';
+}

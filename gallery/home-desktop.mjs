@@ -187,9 +187,11 @@ profiles.compact=profiles.apple;
 
 import {nextMode,nextScreen} from './next-desktop.mjs';
 
+import {percorsoMode,percorsoScreen} from './percorsi-desktop.mjs';
 import {pocketMode,pocketScreen} from './pocket-desktop.mjs';
 
 export function sceneInfo(id) {
+  if (home[id]==='percorso') return percorsoMode(id);
   if (home[id]==='pocket') return pocketMode(id);
   const key=home[id];
   if (consoleMode(key)) return consoleMode(key);
@@ -205,6 +207,7 @@ export function sceneInfo(id) {
 
 // Il passo dei caratteri e il rapporto dei pixel sono indipendenti.
 export function raster(id,internal) {
+  if (home[id]==='percorso') return percorsoScreen(id);
   if (home[id]==='pocket') return pocketScreen(id);
   if (consoleMode(home[id])) return consoleScreen(home[id],internal);
   if (home[id]==='z88') return z88Screen();

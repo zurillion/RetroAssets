@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 272 computer con tastiera separata e 325 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 276 computer con tastiera separata e 326 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -131,6 +131,10 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Amstrad PC9486](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486/tastiera) | 468 | 435 | 107,6% |
 | [Amstrad PC9486i](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486i/tastiera) | 468 | 435 | 107,6% |
 | [Amstrad PC9555i](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9555i/tastiera) | 468 | 435 | 107,6% |
+| [Olivetti Envision P75](https://zurillion.github.io/RetroAssets/#Olivetti_Envision_P75/tastiera) | 350 | 420 | 83,3% |
+| [BeBox Dual603-66](https://zurillion.github.io/RetroAssets/#Be_BeBox/tastiera) | 466 | 216 | 215,7% |
+| [Silicon Graphics O2](https://zurillion.github.io/RetroAssets/#SGI_O2/tastiera) | 470 | 197 | 238,6% |
+| [HP Integral PC](https://zurillion.github.io/RetroAssets/#HP_Integral/tastiera) | 420 | 420 | 100,0% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -554,6 +558,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Toshiba Libretto 50CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_50CT/tastiera) | 199 | 210 | 94,8% |
 | [Toshiba Libretto 100CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_100CT/tastiera) | 199 | 210 | 94,8% |
 | [IBM ThinkPad 701C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C/tastiera) | 292 | 246 | 118,7% |
+| [Canon Cat](https://zurillion.github.io/RetroAssets/#Canon_Cat/tastiera) | 285 | 360 | 79,2% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

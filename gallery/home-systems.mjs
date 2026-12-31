@@ -56,6 +56,9 @@ pair(null,null,{panel:'Olivetti_P101 R2E_Micral_N',alto:'Xerox_Alto',ibm5100:'IB
 pair(null,null,{panel:'MITS_Altair_8800 IMSAI_8080'});
 pair(null,null,{om10:'Olivetti_M10',om21:'Olivetti_M21',om15:'Olivetti_M15',om15plus:'Olivetti_M15Plus'});
 pair('Olivetti20','Olivetti M20 · 12″',{om20:'Olivetti_M20'});
+pair('Salotto41','Televisore a colori 4:3',{percorso:'Olivetti_Envision_P75'});
+pair('SVGA41','SVGA 17″',{percorso:'Be_BeBox'});
+pair(null,null,{percorso:'Canon_Cat HP_Integral'});
 pair(null,null,{pocket:Object.keys(pocket).join(' ')});
 pair(null,null,{z88:'Cambridge_Z88'});
 pair(null,null,{quaderno:'Olivetti_Quaderno'});
@@ -79,7 +82,7 @@ pair('Sharp68','Sharp · multisync X68000',{sx68:'Sharp_X68000'});
 pair('Sharp608','Sharp CZ-608D-H · 14″',{sxvi:'Sharp_CompactXVI'});
 pair('IRISColor','Silicon Graphics Color Monitor',{pi35:'SGI_Personal_IRIS_4D35',iris:'SGI_Indigo'});
 pair('SGIIndy','Silicon Graphics Granite e IndyCam',{indy:'SGI_Indy'});
-pair('SGIColor','Silicon Graphics Granite',{teal:'SGI_Indigo2',impact:'SGI_Indigo2Impact'});
+pair('SGIColor','Silicon Graphics Granite',{teal:'SGI_Indigo2',impact:'SGI_Indigo2Impact',o2:'SGI_O2'});
 pair('SunMono','Sun Monochrome',{sun3:'Sun_3_60'});
 pair('SunColor','Sun Color Monitor',{ss1:'Sun_SPARCstation_1',ipc:'Sun_SPARCstation_IPC'});
 pair('SunGDM','Sun GDM-20D10',{ss10:'Sun_SPARCstation_10',ss20:'Sun_SPARCstation_20',ultra:'Sun_Ultra_1'});
