@@ -123,6 +123,14 @@ const penComputers = new Set([
   'Handspring_VisorEdge_Silver',
   'Handspring_VisorEdge_Red',
   'Handspring_VisorEdge_Blue',
+  'GRiD_GRiDPad1900',
+  'EO_Communicator_440',
+  'EO_Communicator_880',
+  'Sharp_ExpertPad_7000',
+  'Sharp_ExpertPad_7100',
+  'Motorola_Marco',
+  'Sony_MagicLink_PIC1000',
+  'Motorola_Envoy',
   // palmari senza tastiera
 ]);
 const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) &&
@@ -363,6 +371,8 @@ for (const card of list) {
       'Acorn_PocketBook',
       'Psion_Series5',
       'Psion_OrganiserI', 'Psion_OrganiserII_CM', 'Psion_OrganiserII_XP', 'Psion_OrganiserII_LZ', 'Acorn_PocketBook_I', 'Psion_Series5_5Green', 'Psion_netBook',
+      'EO_Communicator',
+      'EO_Communicator_880',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',

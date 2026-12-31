@@ -70,7 +70,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 911 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 372 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 919 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 380 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -558,6 +558,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1989 | [Amstrad PC1286](https://zurillion.github.io/RetroAssets/#Amstrad_PC1000_1286) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1989 | [Amstrad PC1386](https://zurillion.github.io/RetroAssets/#Amstrad_PC1000_1386) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1989 | [Psion MC400](https://zurillion.github.io/RetroAssets/#Psion_MC400) · [Tavola e fonti](MOBILI.md) |
+| Settembre 1989 | [GRiDPad 1900](https://zurillion.github.io/RetroAssets/#GRiD_GRiDPad1900) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
 | Dicembre 1989 | [NEC PC Engine SuperGrafx](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#NEC_SuperGrafx) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1990 | [SPARCstation IPC · luglio](SERIE.md) |
@@ -652,6 +653,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1993 | [Amstrad Mega PC](https://zurillion.github.io/RetroAssets/#Amstrad_MegaPC) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1993 | [Amstrad PenPad PDA600](https://zurillion.github.io/RetroAssets/#Amstrad_PDA600) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1993 | [Amstrad PC7486SLC](https://zurillion.github.io/RetroAssets/#Amstrad_PC7000_7486SLC) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1993 | [EO Personal Communicator 880](https://zurillion.github.io/RetroAssets/#EO_Communicator_880) · [Tavola e fonti](MOBILI.md) |
 | Febbraio 1993 | [Apple Macintosh Color Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Color_Classic) · [Presentato il 10 febbraio](https://support.apple.com/en-by/112200). Per entrambi i Color Classic la scala segue le dimensioni Apple. Il frontale riprende il [modello con adesivo QuickTime](https://www.mac-museum.com/var/media/091cf10/l/1993-macintosh-color-classic_03.jpg). Curvature, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh LC III](https://zurillion.github.io/RetroAssets/#Macintosh_LC_III) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112230). Frontale con scanalatura continua. Per LC, LC II e LC III la scocca segue le misure Apple. Tastiera Apple Keyboard II M0487 USA e frontale in scala. Tinte, feritoie, scritte e percorso del cavo ADB stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh Quadra 800](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_800) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112217). Torre compatta con il vano superiore chiuso e due pulsanti in basso a destra. |
@@ -660,6 +662,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1993 | [PowerBook 165c](https://zurillion.github.io/RetroAssets/#PowerBook_165c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook165c.html) · LCD 8,9″ colore passivo, 640 × 400, System 7.1, trackball. |
 | Aprile 1993 | [Macintosh Performa 450](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_450) · [Scheda tecnica](https://everymac.com/systems/apple/mac_performa/specs/mac_performa_450.html) · Apple Macintosh Color Display 14″, 7.1P a 640 × 480, Apple Keyboard II M0487 USA. |
 | Aprile 1993 | [Amstrad NC150](https://zurillion.github.io/RetroAssets/#Amstrad_NC150) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Aprile 1993 | [EO Personal Communicator 440](https://zurillion.github.io/RetroAssets/#EO_Communicator_440) · [Tavola e fonti](MOBILI.md) |
 | Maggio 1993 | [HP 100LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_100LX) · [Tavola e fonti](MOBILI.md) |
 | Giugno 1993 | [Atari Falcon030](https://www.atarimuseum.de/falcon030.htm) · uscita statunitense, dopo il debutto tedesco di novembre 1992. Il disegno riprende la scocca profonda del 1040STE con tastiera USA e tasti grigi. I colori della [targhetta](https://oldmachinery.blogspot.com/2019/08/atari-falcon-030.html) sono stimati dalle fotografie. |
 | Giugno 1993 | [Apple Macintosh LC 520](https://zurillion.github.io/RetroAssets/#Macintosh_LC_520) · [Presentato il 28 giugno](https://support.apple.com/en-us/112203). Configurazione con lettore CD-ROM a caddy. La [tastiera era venduta separatamente](https://savagetaylor.com/TIL/TA30362.html). Per confrontare i tre LC si usa la stessa Apple Keyboard II M0487 USA. Le misure generali seguono le schede Apple. Tinte, curvature, scritte e percorso del cavo sono stimati dalle foto. |
@@ -671,6 +674,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1993 | [PowerBook 165](https://zurillion.github.io/RetroAssets/#PowerBook_165) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook165.html) · LCD 9,8″ 16 grigi passivo, 640 × 400, System 7.1, trackball. |
 | Agosto 1993 | [Amstrad PcW 10](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_10) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Agosto 1993 | [Apple Newton MessagePad Originale](https://zurillion.github.io/RetroAssets/#Apple_Newton_OMP) · [Tavola e fonti](MOBILI.md) |
+| Agosto 1993 | [Sharp ExpertPad PI-7000](https://zurillion.github.io/RetroAssets/#Sharp_ExpertPad_7000) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1993 | [Amiga CD32](https://zurillion.github.io/RetroAssets/#Amiga_CD32) · Uscita europea dopo l’annuncio di luglio. [Vista superiore](https://upload.wikimedia.org/wikipedia/commons/e/e3/Amiga-CD32-Top-Flat.jpg) con controller, senza tastiera. Il percorso del cavo e le proporzioni del controller sono stimati. [Fonte](https://www.computinghistory.org.uk/det/4583/Commodore-Amiga-CD32/) |
 | Settembre 1993 | [Psion Series 3a](https://zurillion.github.io/RetroAssets/#Psion_Series3_3a) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1993 | [Apple Macintosh Quadra 660AV](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_660AV) · [Apple indica il 1° ottobre](https://support.apple.com/en-us/112216) per la versione Quadra, successiva al [Centris 660AV](https://support.apple.com/en-us/112214). Il frontale con CD-ROM centrale e la targhetta sono ricostruiti per analogia con il 610. |
@@ -710,6 +714,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1994 | [Apple Newton MessagePad 110](https://zurillion.github.io/RetroAssets/#Apple_Newton_110) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1994 | [Acorn Risc PC 600](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_600) · ARM610, chassis a un livello. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/RiscPC600.html). |
 | Aprile 1994 | [Acorn Risc PC 600 · due livelli](https://zurillion.github.io/RetroAssets/#Acorn_RiscPC_Duo600) · Configurazione espansa con secondo modulo. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/RiscPC600.html). |
+| Aprile 1994 | [Sharp ExpertPad PI-7100](https://zurillion.github.io/RetroAssets/#Sharp_ExpertPad_7100) · [Tavola e fonti](MOBILI.md) |
 | Maggio 1994 | [PowerBook Duo 280](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_280) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo280.html) · LCD 9,1″ 16 grigi attivo, 640 × 400, System 7.1, trackball. |
 | Maggio 1994 | [PowerBook Duo 280c](https://zurillion.github.io/RetroAssets/#PowerBook_Duo_280c) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_duo/specs/mac_powerbook_duo280c.html) · LCD 8,4″ colore attivo, 640 × 480, System 7.1, trackball. |
 | Maggio 1994 | [PowerBook 520](https://zurillion.github.io/RetroAssets/#PowerBook_520) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook520.html) · LCD 9,5″ 16 grigi passivo, 640 × 480, System 7.1.1, trackpad. |
@@ -722,12 +727,15 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1994 | [PowerBook 150](https://zurillion.github.io/RetroAssets/#PowerBook_150) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook150.html) · LCD 9,5″ 4 grigi passivo, 640 × 480, System 7.1.1, trackball. |
 | Agosto 1994 | [HP 200LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_200LX) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1994 | [Bandai Playdia](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_Playdia) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| Settembre 1994 | [Sony Magic Link PIC-1000](https://zurillion.github.io/RetroAssets/#Sony_MagicLink_PIC1000) · [Tavola e fonti](MOBILI.md) |
 | Novembre 1994 | [Sega Saturn](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Saturn) · [Configurazione e fonti](CONSOLE.md) |
 | Dicembre 1994 | [Sony PlayStation](https://zurillion.github.io/RetroAssets/?catalogo=console#Sony_PlayStation) · [Configurazione e fonti](CONSOLE.md) |
+| Dicembre 1994 | [Motorola Envoy](https://zurillion.github.io/RetroAssets/#Motorola_Envoy) · [Tavola e fonti](MOBILI.md) |
 | 1995 | [Ultra 1 Creator · novembre](SERIE.md) |
 | 1995 | [Indigo² IMPACT](SERIE.md) |
 | 1995 | [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1995 | [Apple Newton MessagePad 120](https://zurillion.github.io/RetroAssets/#Apple_Newton_120) · [Tavola e fonti](MOBILI.md) |
+| Gennaio 1995 | [Motorola Marco](https://zurillion.github.io/RetroAssets/#Motorola_Marco) · [Tavola e fonti](MOBILI.md) |
 | Febbraio 1995 | [Acorn Pocket Book II](https://zurillion.github.io/RetroAssets/#Acorn_PocketBook_II) · [Tavola e fonti](MOBILI.md) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Rosso](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Red) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Giallo](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Yellow) · [Configurazione e fonti](CONSOLE.md#nintendo) |

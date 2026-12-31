@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Computer a penna](MOBILI.md) · Il mese commerciale dell’EO 880 resta incerto. Le proporzioni del modello più grande, la cover dello Sharp PI-7100 e alcuni comandi del GRiDPad derivano anche da esemplari della stessa famiglia. Le schermate di PenPoint, Magic Cap e Newton OS illustrano funzioni tipiche.
+
 - [Pilot, Palm e Handspring](MOBILI.md) · Le varianti che cambiano solo per la memoria possono avere un frontale identico. Le differenze di applicazione sul display servono da esempio. Le serigrafie dei primi lotti, i vani interni sotto le plastiche traslucide e le basi HotSync sono ricostruzioni visive. Le date privilegiano le prime consegne.
 
 - [Hewlett-Packard](MOBILI.md) · Le forme ripiegate degli OmniGo e la minuteria del 120 sono ricostruite per analogia con il 100. Le legende secondarie, il colore dei display e la disposizione delle app dei palmari HP variano con configurazione, lingua e luce. Per il Jornada 680 il mese è indicativo.

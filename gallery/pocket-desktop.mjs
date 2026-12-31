@@ -60,6 +60,14 @@ export const pocket = {
   Handspring_VisorEdge_Silver: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
   Handspring_VisorEdge_Red: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
   Handspring_VisorEdge_Blue: ["palm", 160, 160, "Palm OS · Applicazioni", "#afbeab", "apps"],
+  GRiD_GRiDPad1900: ["gridpad", 640, 400, "GRiDPad · Modulo DOS", "#b3bc99", ""],
+  EO_Communicator_440: ["eo", 480, 640, "PenPoint · Notebook", "#b9b579", ""],
+  EO_Communicator_880: ["eo", 480, 640, "PenPoint · Notebook", "#c3c6a9", ""],
+  Sharp_ExpertPad_7000: ["newton", 248, 320, "Newton OS 1.0", "#afb992", "OMP"],
+  Sharp_ExpertPad_7100: ["newton", 248, 320, "Newton OS 1.3", "#afb992", "100"],
+  Motorola_Marco: ["newton", 240, 320, "Newton OS · Marco", "#9fb6a4", "marco"],
+  Sony_MagicLink_PIC1000: ["magic", 480, 320, "Magic Cap · Desk", "#b0bba9", "sony"],
+  Motorola_Envoy: ["magic", 480, 320, "Magic Cap · Desk", "#a5b3a5", "envoy"],
   // profili
 };
 
@@ -307,6 +315,96 @@ export function pocketScreen(id) {
       break;
     }
     // fine 34
+    // inizio 35
+    case 'magic': {
+      const wall=paper,shade='#7e847c',white='#e1e3d6',wood='#969d91';
+      rect(0,0,w,h,wall);
+      rect(0,0,w,22,white);rect(0,21,w,2);
+      txt('Desk',12,5,1.72);center('Saturday, August 4',228,5,1.63);
+      move(355,5,'l-8 6 8 6m-8-6h19',ink,2.4);txt('Hallway',390,5,1.55);
+      move(0,125,'H480',ink,2);rect(0,127,w,125,wood);
+      rect(0,245,w,39,shade);border(0,245,w,39,ink,0,2);
+      rect(43,251,111,12,wood,3);border(43,251,111,12,ink,3,2);
+      rect(330,251,111,12,wood,3);border(330,251,111,12,ink,3,2);
+      move(255,245,'v38',ink,2);
+      icon(23,32,7,3.8);
+      for(let j=0;j<12;j++){
+        const a=j*Math.PI/6;rect(55+21*Math.sin(a),64+21*Math.cos(a),3,3);
+      }
+      ['In','Out'].forEach((s,i)=>{
+        const x=172+77*i;
+        rect(x+3,75,60,37,shade,1);rect(x,72,58,37,white,1);
+        border(x,72,58,37,ink,1,2.4);center(s,x+29,83,1.8);
+      });
+      rect(370,56,86,69,wood);border(370,56,86,69,ink,2,2);
+      border(400,69,27,6,ink,2,2);
+      const sheet=(x,y,d,c)=>{ art+='<path d="M'+x+' '+y+d+'" fill="'+c+'" stroke="'+ink+'" stroke-width="2.2" stroke-linejoin="round"/>'; };
+      sheet(26,207,'l16-48h49l4 55H28Z',shade);
+      sheet(26,208,'l14-51h49l1 51Z',white);
+      sheet(39,155,'q20-10 38-1l-2 10h-8v-4h-18v4h-11Z',ink);
+      for(let j=0;j<4;j++)for(let k=0;k<3;k++)border(55+k*7,171+j*7,5,4);
+      sheet(116,142,'l44 5 15 42-49-7Z',white);
+      move(118,152,'l45 4m-43 5 37 4m-35 5 23 3m-20-32q0-12 6 2m4 0q1-12 6 0m5 1q2-12 6 1',ink,2);
+      sheet(196,166,'l42-14 26 19-44 13Z',white);move(197,167,'l34 4 7-18m-18 29 6-10m7-2 27 1');
+      sheet(281,153,'h50l9 23h-57Z',white);move(286,158,'h41m-40 4h36m-34 5h20');
+      sheet(383,164,'h48l19 46h-60Z',white);move(391,172,'h40m-41 27h48m-28 11h30l-5-7');
+      center('4',415,178,2.36);
+      for(let i=0;i<7;i++){
+        const x=i*69;
+        rect(x,284,68,35,wall);border(x,284,68,35);
+        if(i===2)move(x+14,300,'q8-11 16-2l1-8 8 4 10-1-8 8 10 5h-31l-6-6z',ink,2);
+        else icon(x+20,287,[2,3,4,0,9,6,5][i],1.53);
+      }
+      break;
+    }
+    case 'eo': {
+      rect(0,0,w,25);txt('Notebook',10,5,1.96,paper);txt('Contents',330,6,1.85,paper);
+      txt('Notebook   Edit   Create   View   Page',8,37,1.75);
+      rect(0,58,w,2);
+      txt('Contents',19,77,2.2);txt('Page',377,78,1.75);
+      const names=['Personal Notes','Phone Book','Appointments','Travel plans','Flight information','San Francisco','Messages','Incoming mail','Fax','Expenses','On the road','Quick Start','Accessories','Calculator','Clock'];
+      names.forEach((s,i)=>{
+        const x=[4,5,7,8,10,13,14].includes(i)?49:21,y=112+i*29;
+        border(x,y,13,16,ink,1,1.5);
+        move(x+8,y,'v6h5m-10 3h7m-7 3h6',ink,1.4);
+        txt(s,x+22,y+1,1.76);
+        for(let j=287;j<386;j+=7)rect(j,y+11,2,2);
+        txt(String(i+1),394,y,1.64);
+      });
+      ['Notes','Time','Mail','Phone','Data'].forEach((s,i)=>{
+        const y=95+i*81;
+        border(436,y,41,79,ink,6,1.7);
+        art+='<g transform="translate(462 '+(y+10)+') rotate(90)">';txt(s,0,0,1.6);art+='</g>';
+      });
+      rect(0,588,w,2);
+      'GoTo Keyboard Stationery Help Tools Undo Close'.split(' ').forEach((s,i)=>{
+        icon(21+67*i,593,i,1.54);center(s,34+67*i,625,1.08);
+      });
+      break;
+    }
+    case 'gridpad': {
+      border(5,4,w-10,h-9,ink,0,3);
+      rect(9,8,w-18,24);center('GRiDPad    /    Field report',320,13,2,paper);
+      txt('File      Edit      View      Form      Help',18,42,1.85);rect(5,66,w-10,2);
+      ['Name','Location','Item','Count'].forEach((s,i)=>{
+        const y=82+i*42;
+        txt(s,24,y+5,2);border(150,y,322,29,ink,2,1.8);
+        txt(['J. Smith','Warehouse A','Display','3'][i],161,y+5,2);
+      });
+      ['New','Save','Next'].forEach((s,i)=>{border(494,83+49*i,112,38,ink,4,2);center(s,550,93+49*i,2);});
+      rect(5,251,w-10,2);
+      ['1234567890-','QWERTYUIOP','ASDFGHJKL','ZXCVBNM'].forEach((chars,i)=>{
+        [...chars].forEach((s,j)=>{
+          const x=21+10*i+47*j,y=264+i*30;
+          border(x,y,43,27,ink,2,2);center(s,x+21,y+6,1.73);
+        });
+      });
+      border(549,264,66,28,ink,2,2);center('Del',582,271,1.73);
+      border(494,295,121,56,ink,2,2);center('Enter',555,315,1.87);
+      border(396,354,219,28,ink,2,2);center('Space',505,360,1.73);
+      break;
+    }
+    // fine 35
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }

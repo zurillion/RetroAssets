@@ -247,6 +247,12 @@ const models = [
   ["Handspring_VisorEdge", "Handspring", "Handspring Visor Edge", "#d8c2c0", "", "", "Palm OS Visor Deluxe Springboard"],
   ["Palm_m100", "Palm", "Palm m100", "#c5b5cc", "", "", "Palm Computing 3Com US Robotics PalmPilot Graffiti", "2 MB"],
   ["Palm_m505", "Palm", "Palm m505", "#d4c2b9", "", "", "Palm Computing 3Com US Robotics PalmPilot Graffiti", "8 MB"],
+  ["EO_Communicator", "EO", "EO Personal Communicator", "#d7c9a8", "", "", "AT&T GO PenPoint Hobbit eo"],
+  ["Sharp_ExpertPad", "Sharp", "Sharp ExpertPad", "#b4c8c9", "", "", "Expert Pad Newton Apple PDA"],
+  ["GRiD_GRiDPad1900", "GRiD", "GRiDPad 1900", "#c8c0ab", "", "", "Grid Systems GridPad 1900 pen tablet GRiDPen DOS", ""],
+  ["Motorola_Marco", "Motorola", "Motorola Marco", "#b9d1c1", "", "", "Apple Newton wireless radio ARDIS", ""],
+  ["Sony_MagicLink_PIC1000", "Sony", "Sony Magic Link PIC-1000", "#d9c2a8", "", "", "General Magic Cap PIC 1000", ""],
+  ["Motorola_Envoy", "Motorola", "Motorola Envoy", "#bacece", "", "", "General Magic Cap Wireless Communicator", ""],
   ["Philips_NMS9100_XT", "Philips", "Philips NMS 9100 XT", "#b2cbd8", "", "", "8088-2 9105 9110 9111 9115 9116 PC XT MS-DOS NMS9100", "XT · 83 tasti"],
   ["Philips_NMS9100_AT", "Philips", "Philips NMS 9100 AT", "#bfcbb9", "", "", "80286 AT286 9120 9125 9126 9130 MS-DOS NMS9100", "AT · 101 tasti"],
   ["Philips_P2000T", "Philips", "Philips P2000T", "#d7bc8f", "", "", "P 2000 T P2001 cassette BASIC Z80", "QWERTY · NL"],
@@ -1524,6 +1530,20 @@ const groups = {
       ["Blue", "Blue", "#bbd0d9", "8 MB", "8 MB"],
     ]
   },
+  EO_Communicator: {
+    cover: "440", comparison: null,
+    variants: [
+      ["440", "440", "#d7c9a8", "7,5″ riflettente", ""],
+      ["880", "880", "#c4c6de", "9,4″ retroilluminato", ""],
+    ]
+  },
+  Sharp_ExpertPad: {
+    cover: "7000", comparison: null,
+    variants: [
+      ["7000", "PI-7000", "#b4c8c9", "Newton OS 1.0", ""],
+      ["7100", "PI-7100", "#b4c8c9", "Newton OS 1.3", ""],
+    ]
+  },
   Amstrad_PC1512DD: {
     pageId: 'Amstrad_PC1512', cover: '', comparison: 'frontale',
     variants: [
@@ -2140,6 +2160,14 @@ const releases = {
   'Handspring_VisorEdge_Silver': '2001-03',
   'Handspring_VisorEdge_Red': '2001-03',
   'Handspring_VisorEdge_Blue': '2001-03',
+  'GRiD_GRiDPad1900': '1989-09',
+  'EO_Communicator_440': '1993-04',
+  'EO_Communicator_880': '1993',
+  'Sharp_ExpertPad_7000': '1993-08',
+  'Sharp_ExpertPad_7100': '1994-04',
+  'Motorola_Marco': '1995-01',
+  'Sony_MagicLink_PIC1000': '1994-09',
+  'Motorola_Envoy': '1994-12',
   'Philips_NMS8250': '1986',
   Philips_NMS9100_XT: '1987-09',
   Philips_NMS9100_XT_9111: '1988-06',
