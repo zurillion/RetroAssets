@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [PC ibridi e Computer Devices DOT](AMSTRAD-PC.md) · La posizione dello sportello del Mega PC si sceglie fra i dettagli. Per il PC4386SX la documentazione riporta CRT con diagonali diverse. I comandi minuti di Integra e DOT sono parzialmente interpretativi. Le schermate sono illustrative.
+
 - [CPC spagnoli e videoscrittura](AMSTRAD-PC.md) · I CPC spagnoli differiscono anche nel BASIC e nei simboli. Restano indicative le scritte minute delle versioni locali, la targhetta del PcW 10 e la schermata illustrativa di Rosanne. Per il PCW 8512 si segue la datazione della collezione di Erlangen.
 
 - [PC1512, PC1640 e PPC](AMSTRAD-PC.md) · La pubblicità dei PPC distingue le versioni S e D. La cronologia adotta il 1988 per la disponibilità commerciale, successiva alla presentazione. Su PC1512 e PC1640 sono possibili variazioni di forniture dei drive e delle targhette.

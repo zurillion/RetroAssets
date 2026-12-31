@@ -95,3 +95,21 @@ Derivato del 9256 da 512 KB. Proporzioni e plastica riprendono la stessa famigli
 ### [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16) · 1995
 
 Il frontale integra il lettore da 3½″. I tasti magenta e il gruppo a quattro colori seguono la foto di riferimento. Schermata Rosanne illustrativa. [Documentazione](https://seasip.info/Cpm/pcw16.html) · [Riferimento 1](https://portal-images.azureedge.net/auctions-2024/icp-au10012/images/f7cef88d-35fc-4c0b-8759-b17f010d9dcd.jpg?h=1920&mode=max&w=1920) · [Riferimento 2](https://toastytech.com/guis/pcwsetup.png)
+
+## PC ibridi e Computer Devices DOT
+
+### [Amstrad Mega PC](https://zurillion.github.io/RetroAssets/#Amstrad_MegaPC) · 1993
+
+Due posizioni dello sportello. La vista PC espone il floppy. La vista Mega Drive presenta la coppia di porte, il vano con alette e il gamepad a tre pulsanti. Barre di prova illustrative all’accensione. [Documentazione](https://www.computinghistory.org.uk/det/2534/Amstrad-Mega-PC-386SX/) · [Riferimento 1](https://www.scuzzscink.com/amiga/scuzzblog_november17_5/car_sbd_251117_05.jpg) · [Riferimento 2](https://upload.wikimedia.org/wikipedia/commons/f/fd/MegaPC_Front.jpg) · [Riferimento 3](https://cdn.consolevariations.com/12361/amstrad-mega-pc-controller-1594682146-83-transparent.webp) · [Riferimento 4](https://www.museodelvideojuego.com/files/styles/400x/public/consolas/amstrad-mega-pc-1.png)
+
+### [Amstrad PC4386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC4386SX) · Marzo 1991
+
+Presentazione al CeBIT. L’unità misura 250 × 264 × 70 mm. La tastiera sporge ai lati. Il CRT segue la proporzione del gruppo fotografato, con diagonale non stabilita univocamente dalle fonti. [Documentazione](https://www.retroisle.com/amstrad/pcs/Articles/newsbyte_mar1991.php) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/47/18/product-124718.jpg) · [Riferimento 2](https://www.computinghistory.org.uk/userdata/images/large/5/41/product-90541.jpg) · [Riferimento 3](https://amstrad.com/product-category/computer/)
+
+### [Amstrad Integra PC/TV](https://zurillion.github.io/RetroAssets/#Amstrad_Integra) · 1996
+
+Televisore e PC con CRT da 15″, due diffusori, lettore da 3½″ e CD-ROM. La fotografia disponibile è di tre quarti. Lato nascosto, comandi inferiori e tastiera di accompagnamento sono ricostruiti. [Documentazione](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=77012) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/43/56/product-144356.png) · [Riferimento 2](https://amstrad.com/product-category/computer/page/2/)
+
+### [Computer Devices DOT](https://zurillion.github.io/RetroAssets/#Computer_Devices_DOT) · 1983
+
+L’esemplare di riferimento ha due lettori verticali Sony, tastiera staccabile e stampante termica. La vista completa mostra il percorso della carta da una lieve elevazione. Il dettaglio del frontale conserva la proporzione del tubo. Esempio a 132 colonne. Alcune legende minori restano indicative. [Documentazione](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1983-11-S-OCR.pdf#page=93) · [Riferimento 1](https://forum.winworldpc.com/uploads/editor/gl/r7pc4obwkeou.jpg)

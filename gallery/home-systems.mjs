@@ -114,6 +114,9 @@ pair('AmstradEGA','Amstrad · PC-ECD',{amEga:'Amstrad_PC1640_SD Amstrad_PC1640_D
 pair(null,null,{ppc:'Amstrad_PPC512_S Amstrad_PPC512_D Amstrad_PPC640_S Amstrad_PPC640_D'});
 pair(null,null,{pcw8512:'Amstrad_PCW_8512',pcw9256:'Amstrad_PCW_9256',
   pcw9512:'Amstrad_PCW_9512Plus Amstrad_PCW_10',anne:'Amstrad_PCW_16'});
+pair('MegaPC','Amstrad · Dual Sync',{megaPC:'Amstrad_MegaPC'});
+pair('BabyVGA','Amstrad · VGA compatto',{amVga:'Amstrad_PC4386SX'});
+pair(null,null,{integra:'Amstrad_Integra',dot83:'Computer_Devices_DOT'});
 pair('CM8500','Philips CM 8500',{vg5:'Philips_VG5000_Philips Philips_VG5000_Radiola Philips_VG5000_Schneider',p2m:'Philips_P2000M',pYes:'Philips_YES',msx:'Philips_VG-8020 Philips_VG-8020_Phonola Philips_VG-8010_Philips Philips_VG-8010_Phonola Philips_VG-8010_FR',
   mx16:'Philips_VG-8000_Philips Philips_VG-8000_Phonola'});
 pair('CM8833','Philips CM8833',{

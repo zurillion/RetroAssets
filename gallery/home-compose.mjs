@@ -45,6 +45,7 @@ const desks={
   Amstrad_PC1640_DD:[368],
   Amstrad_PC1640_HD20:[368],
   Amstrad_PC1640_HD30:[368],
+  Amstrad_MegaPC:[332], Amstrad_PC4386SX:[240],
   Philips_YES:[354],
   Philips_NMS8250:[372], Philips_NMS8250_8255:[372],
   Philips_NMS8280_Philips:[372], Philips_NMS8280_Phonola:[372], Philips_NMS8280_Singolo:[372],

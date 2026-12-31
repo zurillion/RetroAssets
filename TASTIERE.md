@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 249 computer con tastiera separata e 278 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 253 computer con tastiera separata e 278 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -108,6 +108,10 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Amstrad PcW 9512+](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_9512Plus/tastiera) | 456 | 340 | 134,1% |
 | [Amstrad PcW 10](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_10/tastiera) | 405 | 340 | 119,1% |
 | [Amstrad PcW 16](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_16/tastiera) | 487 | 337 | 144,5% |
+| [Amstrad Mega PC](https://zurillion.github.io/RetroAssets/#Amstrad_MegaPC/tastiera) | 466 | 311 | 149,8% |
+| [Amstrad PC4386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC4386SX/tastiera) | 466 | 250 | 186,4% |
+| [Amstrad Integra PC/TV](https://zurillion.github.io/RetroAssets/#Amstrad_Integra/tastiera) | 466 | 388 | 120,1% |
+| [Computer Devices DOT](https://zurillion.github.io/RetroAssets/#Computer_Devices_DOT/tastiera) | 424 | 447 | 94,9% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |

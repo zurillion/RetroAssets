@@ -33,6 +33,9 @@ const profiles={
   pcw8512:['CP/M Plus · 90 × 32 · due unità',90,32,'#7bfab0','none','none'],
   pcw9256:['CP/M Plus · 90 × 32 · bianco',90,32,'#f3f5ef','none','none'],
   anne:['PcW 16 · Rosanne',80,60,black,'#eceee9','#eceee9',8,8],
+  megaPC:['Mega PC · MS-DOS',80,25,'#cccccc',black,black,8,16],
+  integra:['Integra · Windows 95',80,60,black,'#087f80','#087f80',8,8],
+  dot83:['DOT · MS-DOS',132,25,'#9ccdf7','#111d25','#111d25',8,12],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -351,6 +354,28 @@ export function raster(id,internal) {
         line(a+11,b+5,app);
       }
       rect(0,447,w,2,fg); line(4,58,'Ready'); break;
+    }
+    case 'megaPC':
+      lines(0,0,'C:\\>VER','','MS-DOS Version 5.0','','C:\\>'); block(4,4); break;
+    case 'dot83':
+      lines(1,1,'A>DIR','',' Directory of A:\\','','COMMAND  COM    17664   6-14-83  12:00p',
+        'FORMAT   COM     5632   6-14-83  12:00p','DISKCOPY COM     1920   6-14-83  12:00p',
+        'BASIC    EXE    33792   6-14-83  12:00p','AUTOEXEC BAT       25   6-14-83  12:00p',
+        '        5 File(s)','','A>');block(3,12);break;
+    case 'integra': {
+      const grey='#c4c4c4',navy='#000080';
+      for(const [i,title] of ['My Computer','Inbox','Recycle Bin'].entries()){
+        const y=28+84*i;
+        rect(26,y,29,30,'#efefed'); rect(28,y+3,25,17,navy);
+        rect(34,y+23,14,4,grey);line(1,9+i*10,title,white);
+      }
+      rect(94,57,457,303,grey);rect(98,61,449,19,navy);line(13,8,'My Computer',white);
+      line(13,11,'File    Edit    View    Help'); rect(101,108,443,218,white);
+      for(const [i,title] of ['3.5 Floppy','Drive C','CD-ROM','Printers'].entries()){
+        rect(135+105*i,129,34,25,grey);rect(138+i*105,141,25,3,navy);
+        line(14+i*13,21,title);
+      }
+      rect(0,453,640,27,grey);rect(4,456,63,21,'#eee');line(2,58,'Start'); break;
     }
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
