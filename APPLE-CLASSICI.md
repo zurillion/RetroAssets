@@ -1,5 +1,7 @@
 # Apple prima e a fianco del Macintosh
 
+Vedi anche [le varianti di Apple II Plus, IIe e IIGS](APPLE-GAMMA.md#apple-ii), con foto di riferimento e criteri di datazione.
+
 ## [Apple I](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Apple_1) · luglio 1976
 
 [Prime vendite](https://www.apple2history.org/history/ah02/). La macchina è la scheda, qui con due banchi di RAM, senza un contenitore standard. La [foto dello Smithsonian](https://americanhistory.si.edu/sites/default/files/exhibitions/inventing_cpu.jpg) guida la distribuzione dei componenti, l’orientamento della coppia PIA e 6502, il dissipatore, i tre condensatori blu e il pettine laterale. Il dettaglio del processore è un ritaglio vettoriale dello stesso disegno.

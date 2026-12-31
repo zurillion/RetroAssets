@@ -66,7 +66,7 @@ export function compose(id) {
   const view = monitorViews[id];
   if (home[id]) return homeStation(id,view);
   if (stations[id]) return workstation(id,view);
-  const tower = /^Power_Macintosh_(6500|8100|8500|9500|8600|9600|G3_(Minitower|Blue)|G4|G5)|^Macintosh_Performa_64\d\d|^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
+  const tower = /^Apple_Workgroup_Server_(80|95|8150|9150|8550|9650)|^Power_Macintosh_(6400|6500|8100|8115|8200|8500|8515|9500|9515|8600|9600|G3_(Minitower|Blue)|G4|G5)|^Macintosh_Performa_64\d\d|^Macintosh_Quadra_(700|800|840AV|900|950)$/.test(id);
   const monitor = component('gallery/monitors/' + view.display + '.svg','monitor');
   const unit = component('SVG/More/' + id + (tower ? '_unita.svg' : '_frontale.svg'),'computer');
   const keyboard = component('SVG/More/' + id + '_tastiera.svg','tastiera');

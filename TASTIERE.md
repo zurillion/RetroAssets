@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 344 computer con tastiera separata e 342 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 417 computer con tastiera separata e 347 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -22,6 +22,8 @@ La stessa periferica può accompagnare chassis diversi. Le misure usate per le t
 Il tasto Command delle M0110 e M0110A riporta il solo ⌘. Sulla [Apple Standard Keyboard M0116](https://deskthority.net/wiki/images/7/75/Apple_M0116_full.jpg) e sulle successive tastiere Apple qui rappresentate compare anche la mela a contorno. La [USB Keyboard M2452](https://www.mercari.com/us/item/m88496138964/) ha il pulsante di accensione incassato nella fascia rigata sopra la separazione fra tastiera e tastierino. Le legende sono tracciati vettoriali. Caratteri, spaziature e dimensioni sono ricostruzioni da fotografie, con varianti per serie e layout.
 
 Sui [Performa](PERFORMA.md) giapponesi la Keyboard II JIS usa lo stesso ingombro della versione USA. Cambiano la geometria di Return, le legende kana, i tasti di conversione e la spaziatrice. Le quote nella tabella delle tavole sono espresse in unità SVG.
+
+Sull’[Apple II J-Plus](https://macgeek.org/museum/apple2jplus/) i katakana sono sul bordo anteriore dei tasti. La larghezza del blocco dell’Apple IIe Platinum è stimata in base alla fila con il tastierino. Le tastiere esterne dei Power Macintosh sono abbinamenti illustrativi USA, anche sulle quattro macchine per il Giappone descritte in [Gamma Apple](APPLE-GAMMA.md).
 
 Per le tastiere USB le larghezze sono stime arrotondate. La M2452 compatta misura circa 390 mm, la Pro Keyboard M7803 circa 460 mm e la [A1048](https://www.karedalga.com/apple-usb-keyboard-a1048) circa 435 mm. Le tavole usano la disposizione statunitense.
 
@@ -251,19 +253,92 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Macintosh Performa 6400/200 VEE](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6400_200_VEE/tastiera) | 950 | 400 | 237,5% |
 | [Macintosh Performa 6410](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6410/tastiera) | 810 | 400 | 202,5% |
 | [Macintosh Performa 6420](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6420/tastiera) | 950 | 400 | 237,5% |
-| [Power Macintosh 6100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100/tastiera) | 950 | 828 | 114,7% |
-| [Power Macintosh 7100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100/tastiera) | 950 | 660 | 143,9% |
-| [Power Macintosh 8100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100/tastiera) | 950 | 392 | 242,3% |
-| [Power Macintosh 7200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 4400/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400_200/tastiera) | 950 | 880 | 108,0% |
+| [Power Macintosh 4400/200 PC Compatible](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400_200_PC/tastiera) | 950 | 880 | 108,0% |
+| [Power Macintosh 5260/100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5260_100/tastiera) | 950 | 767 | 123,9% |
+| [Power Macintosh 5260/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5260_120/tastiera) | 950 | 767 | 123,9% |
+| [Power Macintosh 5400/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_200/tastiera) | 950 | 767 | 123,9% |
+| [Power Macintosh 5500/250](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5500_250/tastiera) | 950 | 767 | 123,9% |
+| [Power Macintosh 6100/66](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100_66/tastiera) | 950 | 828 | 114,7% |
+| [Power Macintosh 6100/66 DOS Compatible](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100_66_DOS/tastiera) | 950 | 828 | 114,7% |
+| [Power Macintosh 6200/75](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6200_75/tastiera) | 950 | 640 | 148,4% |
+| [Power Macintosh 6300/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6300_120/tastiera) | 950 | 640 | 148,4% |
+| [Power Macintosh 6300/160](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6300_160/tastiera) | 950 | 640 | 148,4% |
+| [Power Macintosh 6400/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6400_200/tastiera) | 950 | 400 | 237,5% |
+| [Power Macintosh 6500/225](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500_225/tastiera) | 950 | 400 | 237,5% |
+| [Power Macintosh 6500/250](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500_250/tastiera) | 950 | 400 | 237,5% |
+| [Power Macintosh 6500/300](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500_300/tastiera) | 950 | 400 | 237,5% |
+| [Power Macintosh 7100/80](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100_80/tastiera) | 950 | 660 | 143,9% |
+| [Power Macintosh 7200/90](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200_90/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7200/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200_120/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7200/120 PC Compatible](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200_120_PC/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7215/90](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7215_90/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7220/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7220_200/tastiera) | 950 | 880 | 108,0% |
+| [Power Macintosh 7220/200 PC Compatible](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7220_200_PC/tastiera) | 950 | 880 | 108,0% |
+| [Power Macintosh 7300/166](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7300_166/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7300/180](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7300_180/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7300/180 PC Compatible](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7300_180_PC/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7600/132](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600_132/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7600/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600_200/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 8100/110](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100_110/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8100/100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100_100/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8115/110](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8115_110/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8200/100](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8200_100/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8200/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8200_120/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8500/132](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8500_132/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8500/150](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8500_150/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8500/180](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8500_180/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8515/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8515_120/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8600/250](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8600_250/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 8600/300](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8600_300/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 9500/132](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500_132/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 9500/150](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500_150/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 9500/180MP](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500_180MP/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 9500/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500_200/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 9515/132](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9515_132/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 9600/200MP](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600_200MP/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 9600/233](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600_233/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 9600/300](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600_300/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 9600/350](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600_350/tastiera) | 950 | 492 | 193,1% |
+| [Macintosh 512K](https://zurillion.github.io/RetroAssets/#Macintosh_512K/tastiera) | 683 | 500 | 136,6% |
+| [Macintosh 512Ke beige](https://zurillion.github.io/RetroAssets/#Macintosh_512Ke_Beige/tastiera) | 683 | 500 | 136,6% |
+| [Macintosh ED](https://zurillion.github.io/RetroAssets/#Macintosh_ED/tastiera) | 803 | 500 | 160,6% |
+| [Macintosh Plus ED](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_ED/tastiera) | 803 | 500 | 160,6% |
+| [Macintosh SE SuperDrive](https://zurillion.github.io/RetroAssets/#Macintosh_SE_SuperDrive/tastiera) | 850 | 500 | 170,0% |
+| [Macintosh LC con disco rigido](https://zurillion.github.io/RetroAssets/#Macintosh_LC_originale_HD/tastiera) | 810 | 620 | 130,6% |
+| [Macintosh LC 630](https://zurillion.github.io/RetroAssets/#Macintosh_LC_630/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh LC 630 DOS Compatible](https://zurillion.github.io/RetroAssets/#Macintosh_LC_630_DOS/tastiera) | 950 | 640 | 148,4% |
+| [Macintosh Quadra 610 DOS Compatible](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_610_DOS/tastiera) | 950 | 828 | 114,7% |
+| [Apple Workgroup Server 80](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_80/tastiera) | 950 | 391 | 243,0% |
+| [Apple Workgroup Server 95](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_95/tastiera) | 950 | 452 | 210,2% |
+| [Apple Workgroup Server 60](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_60/tastiera) | 950 | 828 | 114,7% |
+| [Apple Workgroup Server 60/25](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_60_25/tastiera) | 950 | 828 | 114,7% |
+| [Apple Workgroup Server 6150/60](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_6150_60/tastiera) | 950 | 828 | 114,7% |
+| [Apple Workgroup Server 8150/80](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_8150_80/tastiera) | 950 | 392 | 242,3% |
+| [Apple Workgroup Server 9150/80](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_9150_80/tastiera) | 950 | 452 | 210,2% |
+| [Apple Workgroup Server 6150/66](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_6150_66/tastiera) | 950 | 828 | 114,7% |
+| [Apple Workgroup Server 8150/110](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_8150_110/tastiera) | 950 | 392 | 242,3% |
+| [Apple Workgroup Server 9150/120](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_9150_120/tastiera) | 950 | 452 | 210,2% |
+| [Apple Workgroup Server 7250/120](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_7250_120/tastiera) | 950 | 732 | 129,8% |
+| [Apple Workgroup Server 8550/132](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_8550_132/tastiera) | 950 | 392 | 242,3% |
+| [Apple Workgroup Server 8550/200](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_8550_200/tastiera) | 950 | 392 | 242,3% |
+| [Apple Workgroup Server 7350/180](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_7350_180/tastiera) | 950 | 732 | 129,8% |
+| [Apple Workgroup Server 9650/233](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_9650_233/tastiera) | 950 | 492 | 193,1% |
+| [Apple Workgroup Server 9650/350](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_9650_350/tastiera) | 950 | 492 | 193,1% |
+| [Apple IIGS Woz Limited Edition](https://zurillion.github.io/RetroAssets/#Apple_IIGS_Woz/tastiera) | 380 | 284 | 133,8% |
+| [Power Macintosh 6100/60](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6100/tastiera) | 950 | 828 | 114,7% |
+| [Power Macintosh 7100/66](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7100/tastiera) | 950 | 660 | 143,9% |
+| [Power Macintosh 8100/80](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8100/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 7200/75](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200/tastiera) | 950 | 732 | 129,8% |
 | [Power Macintosh 7500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7500/tastiera) | 950 | 732 | 129,8% |
-| [Power Macintosh 7600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600/tastiera) | 950 | 732 | 129,8% |
-| [Power Macintosh 7300](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7300/tastiera) | 950 | 732 | 129,8% |
-| [Power Macintosh 8500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8500/tastiera) | 950 | 392 | 242,3% |
-| [Power Macintosh 9500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500/tastiera) | 950 | 392 | 242,3% |
-| [Power Macintosh 8600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8600/tastiera) | 950 | 492 | 193,1% |
-| [Power Macintosh 9600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600/tastiera) | 950 | 492 | 193,1% |
-| [Power Macintosh 4400](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400/tastiera) | 950 | 880 | 108,0% |
-| [Power Macintosh 6500](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500/tastiera) | 950 | 400 | 237,5% |
+| [Power Macintosh 7600/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 7300/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7300/tastiera) | 950 | 732 | 129,8% |
+| [Power Macintosh 8500/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8500/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 9500/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9500/tastiera) | 950 | 392 | 242,3% |
+| [Power Macintosh 8600/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_8600/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 9600/200](https://zurillion.github.io/RetroAssets/#Power_Macintosh_9600/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh 4400/160](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400/tastiera) | 950 | 880 | 108,0% |
+| [Power Macintosh 6500/275](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500/tastiera) | 950 | 400 | 237,5% |
 | [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop/tastiera) | 950 | 732 | 129,8% |
 | [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower/tastiera) | 950 | 492 | 193,1% |
 | [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White/tastiera) | 780 | 452 | 172,6% |
@@ -524,6 +599,11 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Amstrad CPC 464](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_464/tastiera) | 758 | 1156 | 65,6% |
 | [Apple IIc](https://zurillion.github.io/RetroAssets/#Apple_IIc/tastiera) | 469 | 489 | 95,9% |
 | [Apple IIc Plus](https://zurillion.github.io/RetroAssets/#Apple_IIc_Plus/tastiera) | 469 | 488 | 96,1% |
+| [Apple II Europlus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus_Europlus/tastiera) | 1539 | 2304 | 66,8% |
+| [Bell & Howell Apple II Plus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus_Bell_Howell/tastiera) | 1539 | 2304 | 66,8% |
+| [Apple II J-Plus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus_J_Plus/tastiera) | 1539 | 2304 | 66,8% |
+| [Apple IIe Enhanced](https://zurillion.github.io/RetroAssets/#Apple_IIe_Enhanced/tastiera) | 1782 | 2304 | 77,3% |
+| [Apple IIe Platinum](https://zurillion.github.io/RetroAssets/#Apple_IIe_Platinum/tastiera) | 1988 | 2304 | 86,3% |
 | [Apple IIe](https://zurillion.github.io/RetroAssets/#Apple_IIe/tastiera) | 1782 | 2304 | 77,3% |
 | [Atari 1200XL](https://zurillion.github.io/RetroAssets/#Atari_1200XL/tastiera) | 1172 | 1540 | 76,1% |
 | [Atari 130XE](https://zurillion.github.io/RetroAssets/#Atari_130XE/tastiera) · [Atari 65XE](https://zurillion.github.io/RetroAssets/#Atari_65XE/tastiera) · [Atari 800XE](https://zurillion.github.io/RetroAssets/#Atari_800XE/tastiera) | 1392 | 1696 | 82,1% |

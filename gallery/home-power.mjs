@@ -56,10 +56,11 @@ function lamps(svg,id) {
   if(id==='Amstrad_CPC_464') light('gemma');
   if(id==='Osborne_Executive') light('#284956','#2fd6ff');
   if(id==='Osborne_Vixen') light('#752523',red);
-  if(id==='Apple_II'||id==='Apple_IIPlus') light('#f3eddb','#fff995');
+  if(id==='Apple_II'||id.startsWith('Apple_IIPlus')) light('#f3eddb','#fff995');
   if(id.startsWith('Apple_III')) light('#e4d8b8','#fff998');
-  if(id==='Apple_IIGS') light('#394e32',green);
-  if(id==='Apple_IIe') light('spia','#fff995');
+  if(id.startsWith('Apple_IIGS')) light('#394e32',green);
+  if(id==='Apple_IIe_Platinum') light('#394e32',green);
+  else if(id.startsWith('Apple_IIe')) light('spia','#fff995');
   if(id.startsWith('Apple_IIc')) svg=svg.replace('M450 297h5l-6.7 22h-5z" fill="#46423e','M450 297h5l-6.7 22h-5z" fill="'+green);
   if(id==='Atari_800') light('vetro','#fb412e',true);
   if(/^Atari_(65|130|800)XE$/.test(id)) light('#56545a');

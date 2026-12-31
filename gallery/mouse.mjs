@@ -153,7 +153,7 @@ function type(id) {
   if (id==='Sharp_X68000') return 'x68';
   if (id==='Be_BeBox') return 'ps2';
   if (id.startsWith('IBM_PS2_')) return 'ps2';
-  if (id==='Apple_IIGS') return 'adb';
+  if (id.startsWith('Apple_IIGS')) return 'adb';
   if (id.startsWith('NeXT')) return id.startsWith('NeXTstationTurbo')?'nextADB':'next';
   if (id==='Thomson_TO9') return 'to9';
   if (id==='Thomson_TO9plus') return 'to9p';
@@ -173,10 +173,10 @@ function type(id) {
     if (/G4_Mirrored|_G5$/.test(id)) return 'snow';
     if (id.startsWith('PowerBook_DuoDock')) return id.includes('II_') ? 'adb2' : 'adb';
     if (/^(Twentieth|Macintosh_Portable_|PowerBook_)/.test(id)) return;
-    if (/_(128K|Plus_Beige)$/.test(id)) return 'beige';
-    if (id==='Macintosh_512Ke' || id.endsWith('Plus_Platino')) return 'platinum';
+    if (/_(128K|512K|512Ke_Beige|Plus_Beige)$/.test(id)) return 'beige';
+    if (['Macintosh_ED','Macintosh_Plus_ED','Macintosh_512Ke'].includes(id) || id.endsWith('Plus_Platino')) return 'platinum';
     if (['Macintosh_TV','Macintosh_Performa_5400_180','Macintosh_Performa_5420CD','Macintosh_Performa_5440CD','Power_Macintosh_5500_275'].includes(id)) return 'tv';
-    if (/^Power_|_Centris|_Performa|_Quadra_630|_LC_(III|475|5)|_Color_Classic|_Quadra_(800|605|610|650|660AV|840AV)/.test(id)) return 'adb2';
+    if (/^Power_|_Centris|_Performa|_Quadra_630|_LC_(III|475|5|630)|^Apple_Workgroup_Server_(60|80|6150|8150|7250|7350|8550|9650)|_Color_Classic|_Quadra_(800|605|610|650|660AV|840AV)/.test(id)) return 'adb2';
     return 'adb';
   }
   if (!stations[id] || !stations[id][0] || id==='Amiga_CD32') return;
@@ -362,7 +362,7 @@ function scaleOf(id) {
   if (type(id)==='xvi') return 1;
   if (type(id)==='x68') return 1;
   if (type(id)==='ps2') return 1;
-  if (systems[id]) return /_(128K|512Ke|Plus_|SE)/.test(id) ? 500/246 : 2;
+  if (systems[id]) return /_(128K|512K|ED|Plus_|SE)/.test(id) ? 500/246 : 2;
   if (id.startsWith('Atari')) {
     if (/Mega_STE|TT030/.test(id)) return 2600/495;
     if (/Mega|ATW/.test(id)) return 2500/470;
@@ -401,7 +401,7 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
   let target=right-35*s, ty=my-39*s;
   if (id.startsWith('NeXT')) {
     target=right-12*s; ty=bottom-119*s;
-  } else if (id==='Apple_IIGS') {
+  } else if (id.startsWith('Apple_IIGS')) {
     target=right-62*s; ty=bottom-117*s;
   } else if (kind==='arc'||kind==='rpc') {
     target=right-31*s; ty=bottom-(id==='Acorn_A4'?182:146)*s;
@@ -414,7 +414,7 @@ export function withMouse(svg,id,right,bottom,monitor=false) {
     } else if (compactPerforma.has(id) || /_LC_|_Classic|_II(vx|vi|si)|_TV/.test(id)) {
       target=right-56*s;
       ty=bottom-137*s;
-    } else if (/Quadra|Centris|^Power_Macintosh_[678]100/.test(id)) {
+    } else if (/Quadra|Centris|^Apple_Workgroup_Server_(60|80|6150|8150|9150|95)|^Power_Macintosh_(?:[678]100|8115|8200)/.test(id)) {
       target=right-2*s;
       ty=bottom-150*s;
     } else {

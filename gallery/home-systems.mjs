@@ -3,6 +3,8 @@ import {gameSystems} from './console-systems.mjs';
 
 export const home = {};
 export const homeDisplays = {};
+// Senza display esterno. Il pannello porta direttamente lo stato di servizio.
+pair(null,null,{server:'Apple_Network_Server_500_132 Apple_Network_Server_700_150 Apple_Network_Server_700_200 Apple_Xserve_G4 Apple_Xserve_G4_Slot_Load Apple_Xserve_G4_Cluster Apple_Xserve_G5 Apple_Xserve_G5_Cluster'});
 
 // Abbinamenti illustrativi. Il profilo video resta legato alla macchina.
 function pair(display, name, profiles) {
@@ -90,9 +92,9 @@ pair('SunMono','Sun Monochrome',{sun3:'Sun_3_60'});
 pair('SunColor','Sun Color Monitor',{ss1:'Sun_SPARCstation_1',ipc:'Sun_SPARCstation_IPC'});
 pair('SunGDM','Sun GDM-20D10',{ss10:'Sun_SPARCstation_10',ss20:'Sun_SPARCstation_20',ultra:'Sun_Ultra_1'});
 pair('MonitorIII','Apple Monitor III',{sos:'Apple_III',sosPlus:'Apple_IIIPlus'});
-pair('AppleRGBGS','AppleColor RGB Monitor',{gs:'Apple_IIGS'});
-pair('SanyoVM','Sanyo · video monocromatico',{percorso:'Processor_Technology_Sol20',woz:'Apple_1',a2plus:'Apple_IIPlus'});
-pair('AppleII','Apple Monitor II',{apple:'Apple_IIe'});
+pair('AppleRGBGS','AppleColor RGB Monitor',{gs:'Apple_IIGS Apple_IIGS_Woz'});
+pair('SanyoVM','Sanyo · video monocromatico',{percorso:'Processor_Technology_Sol20',woz:'Apple_1',a2plus:'Apple_IIPlus Apple_IIPlus_J_Plus Apple_IIPlus_Bell_Howell Apple_IIPlus_Europlus'});
+pair('AppleII','Apple Monitor II',{apple:'Apple_IIe Apple_IIe_Enhanced Apple_IIe_Platinum'});
 pair('AppleIIc','Apple Monitor IIc',{compact:'Apple_IIc'});
 pair('AppleColorIIc','AppleColor Composite Monitor IIc',{color:'Apple_IIc_Plus'});
 pair('DM602','Commodore DM602-00E',{b610:'Commodore_CBM_610'});

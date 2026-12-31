@@ -93,6 +93,7 @@ compare(sortedIds(list), [...new Set(recent.map(id=>parents.get(id)))], 'Ordine 
 const consoles = list.filter(card=>consoleFamilies.has(card.id));
 compare(consoles.flatMap(card=>(card.variants || [card]).map(v=>v.id)).sort(),
   [...Object.keys(gameSystems),'Amiga_CD32'].sort(), 'Catalogo Console');
+const isServerPanel = id => home[id]==='server';
 const panelOnly = new Set(['MITS_Altair_8800','IMSAI_8080','Kenbak_1']);
 const penComputers = new Set([
   'Apple_Newton_OMP',
@@ -134,7 +135,7 @@ const penComputers = new Set([
   'Compaq_iPAQ_H3650',
   // palmari senza tastiera
 ]);
-const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) &&
+const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) && !isServerPanel(id) &&
   (!gameSystems[id] || ['Philips_G7000','Mattel_Aquarius'].includes(id));
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
@@ -331,7 +332,7 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = ["Macintosh_Performa_576", "Macintosh_Performa_5300CD_DE", "Macintosh_Performa_serie_5300", "Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
+    const yearOnly = ["Apple_IIPlus_Europlus", "Apple_IIPlus_Bell_Howell", "Apple_IIPlus_varianti", "Macintosh_ED", "Macintosh_Plus_ED", "Macintosh_SE_SuperDrive", "Macintosh_Performa_576", "Macintosh_Performa_5300CD_DE", "Macintosh_Performa_serie_5300", "Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
       'Sony_PlayStation_Yaroze', 'Sony_PlayStation_DualShock', 'Sony_OneLCD', 'Sony_PlayStation3_Garnet', 'Sony_PlayStation5_Matte', 'Sony_PSP_Street',
       'Bally_Arcade', 'Bally_Arcade_Professional', 'Bally_Arcade_Astrocade', 'Interton_VC4000',
       'MB_Microvision', 'Arcadia', 'Arcadia_Leonardo', 'Arcadia_Emerson',
@@ -562,6 +563,13 @@ for (const [id,,,,,base] of models) {
         check(new Set(keys).size===85, 'Tastiera JIS · '+name);
       }
     }
+    if (name==='Apple_IIe' || name==='Apple_IIe_Enhanced') {
+      check(read(details.get('tastiera')).toString().includes('id="spia-enhanced"') === name.endsWith('Enhanced'),
+        'Spia Apple IIe · '+name);
+    }
+    if (name==='Apple_IIGS_Woz') {
+      check(read(details.get('frontale')).toString().includes('id="woz"') && !read(item.views[0].path).toString().includes('id="woz"'), 'Firma IIGS sul frontale');
+    }
     checkKeyboard(name, details.get('tastiera'));
     const mouse = details.get('mouse');
     const full = read('SVG/'+name+'.svg').toString();
@@ -600,7 +608,7 @@ function checkScreen(source, p) {
     tag.includes('aria-label="'+p.label+'"')), 'Modalità video errata · '+source);
 }
 
-const macs = [...drawings].filter(id => id.includes('Macintosh') || /^(Lisa_|PowerBook_|iMac_|iBook_|eMac|Mac_mini)/.test(id));
+const macs = [...drawings].filter(id => id.includes('Macintosh') || id.startsWith('Apple_Workgroup_Server_') || /^(Lisa_|PowerBook_|iMac_|iBook_|eMac|Mac_mini)/.test(id));
 compare(Object.keys(systems).sort(),macs.sort(),'Profilo Macintosh');
 for (const id of macs) {
   const source = expectedViews[id]?.path || 'SVG/'+id+'.svg';
@@ -618,7 +626,7 @@ for (const id of macs) {
     if (p.lcd.control) check(paths.has('SVG/More/'+id+'_'+p.lcd.control+'.svg'),'Puntatore integrato assente · '+id);
   } else if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
 }
-const modular = [...drawings].filter(id => /^(PowerBook_DuoDock|Mac_mini_|Macintosh_(II|Centris_|Quadra_|LC_(originale|II|475)|Performa_[46])|Power_Macintosh_(?!5[2345]00|G3_AIO))/.test(id));
+const modular = [...drawings].filter(id => /^(Apple_Workgroup_Server_|PowerBook_DuoDock|Mac_mini_|Macintosh_(II|Centris_|Quadra_|LC_(originale|II|475|630)|Performa_[46])|Power_Macintosh_(?!5[2345]00|5260|G3_AIO))/.test(id));
 const retro = [...drawings].filter(id => /^(Amiga_|Commodore_CDTV|Atari_(ATW|Falcon|Mega|Portfolio|ST|TT))/.test(id));
 compare(Object.keys(stations).sort(),retro.sort(),'Profilo Amiga o Atari');
 for (const id of retro) {
@@ -664,6 +672,18 @@ for (const id of retro) {
 const others=[...drawings].filter(id=>!macs.includes(id) && !retro.includes(id));
 compare(Object.keys(home).sort(),others.sort(),'Profili degli altri home computer');
 for(const id of others){
+  if (isServerPanel(id)) {
+    const source = 'SVG/'+id+'.svg';
+    const panel = 'SVG/More/'+id+'_pannello.svg';
+    const slots = id.startsWith('Apple_Network_') ? 7 : id.endsWith('Cluster') ? 1 : id.includes('G5') ? 3 : 4;
+    for (const file of [source,panel]) {
+      const drawing = read(file).toString();
+      check((drawing.match(/id="vano-[0-9]+"/g)||[]).length===slots, 'Vani del server · '+file);
+      check(powered[file]?.path && !read(powered[file].path).toString().includes('data-power="on" opacity="0"'), 'Spie del server · '+file);
+    }
+    check(!!powered[source]?.thumb && !expectedViews[id] && !mice.includes(id), 'Configurazione server · '+id);
+    continue;
+  }
   if (gameSystems[id]) {
     const main='SVG/'+id+'.svg';
     const drawing=read(main).toString();

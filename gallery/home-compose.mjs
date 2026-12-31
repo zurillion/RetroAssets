@@ -197,7 +197,7 @@ export function homeStation(id,view) {
     return '<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="'+2*(y+189)+'" viewBox="-249 -5 960 '+(y+189)+'"><title>Coleco ADAM con televisore e SmartWriter</title>'+body+'</svg>\n';
   }
   if(desks[id]) return desktopStation(id,view);
-  if (id==='Apple_IIGS') {
+  if (id.startsWith('Apple_IIGS')) {
     // Corpo da 284 mm, tastiera e unità esterna in scala 2 unità/mm.
     const tv=device('gallery/monitors/'+view.display,'crt',564);
     const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
@@ -205,7 +205,7 @@ export function homeStation(id,view) {
     const kb=device('SVG/More/'+id+'_tastiera','kb',null,1);
     const wire='<path d="M-277 702Q-415 704 -415 816Q-415 888 -366 888" fill="none" stroke="#afa899" stroke-width="7"/>';
     const body=wire+pc.at(522)+tv.at(0)+'<g transform="translate(422 0)">'+fd.at(668)+'</g>'+kb.at(796);
-    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1980" height="2172" viewBox="-434 -8 990 1086" role="img"><title>Apple IIGS, AppleColor RGB Monitor e Apple 3.5 Drive</title>'+body+'</svg>\n';
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1980" height="2172" viewBox="-434 -8 990 1086" role="img"><title>'+pc.title.split(' · ')[0]+', AppleColor RGB Monitor e Apple 3.5 Drive</title>'+body+'</svg>\n';
     return withMouse(svg,id,380,1062,true);
   }
   if (id.startsWith('Apple_III')) {
@@ -214,24 +214,7 @@ export function homeStation(id,view) {
     const height=tv.h+pc.h-84;
     return '<svg xmlns="http://www.w3.org/2000/svg" width="1808" height="'+2*height+'" viewBox="-452 -6 904 '+height+'" role="img"><title>'+pc.title+' con Monitor III</title>'+pc.at(tv.h-96)+tv.at(0)+'</svg>\n';
   }
-  if (id==='Apple_IIGS') {
-    // Corpo da 284 mm, tastiera e unità esterna in scala 2 unità/mm.
-    const tv=device('gallery/monitors/'+view.display,'crt',564);
-    const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
-    const fd=device('SVG/More/'+id+'_lettore','fd',null,1);
-    const kb=device('SVG/More/'+id+'_tastiera','kb',null,1);
-    const wire='<path d="M-277 702Q-415 704 -415 816Q-415 852 -366 852" fill="none" stroke="#afa899" stroke-width="7"/>';
-    const body=wire+pc.at(522)+tv.at(0)+'<g transform="translate(422 0)">'+fd.at(668)+'</g>'+kb.at(796);
-    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1980" height="2172" viewBox="-434 -8 990 1086" role="img"><title>Apple IIGS, AppleColor RGB Monitor e Apple 3.5 Drive</title>'+body+'</svg>\n';
-    return withMouse(svg,id,380,1062,true);
-  }
-  if (id.startsWith('Apple_III')) {
-    const tv=device('gallery/monitors/'+view.display,'crt',770);
-    const pc=device('SVG/'+id,'pc',904);
-    const height=tv.h+pc.h-84;
-    return '<svg xmlns="http://www.w3.org/2000/svg" width="1808" height="'+2*height+'" viewBox="-452 -6 904 '+height+'" role="img"><title>'+pc.title+' con Monitor III</title>'+pc.at(tv.h-96)+tv.at(0)+'</svg>\n';
-  }
-  if (id==='Apple_1' || id==='Apple_IIPlus') {
+  if (id==='Apple_1' || id.startsWith('Apple_IIPlus')) {
     const kit=id==='Apple_1';
     const crt=device('gallery/monitors/'+view.display,'crt',kit?462:508);
     const pc=device('SVG/'+id,'pc',kit?804:810);
