@@ -17,6 +17,11 @@ const profiles={
   cp386:['Compaq Deskpro · MS-DOS',80,25,'#cccccc',black,black,8,14],
   ta1000:['Tandy 1000 · MS-DOS',80,25,'#cccccc',black,black,8,8],
   am1512:['Amstrad PC1512 · MS-DOS',80,25,'#cccccc',black,black,8,8],
+  model100:['TRS-80 Model 100 · ROM',40,8,'#28352a','#899675','#899675',6,8],
+  hx20:['HX-20 · Menu',20,4,'#293332','#8d9476','#8d9476',6,8],
+  t1100:['T1100 · MS-DOS',80,25,'#253932','#88a998','#88a998',8,8],
+  tp700:['ThinkPad 700C · VGA',80,60,black,'#047c82','#047c82',8,8],
+  kay:['Kaypro II · CP/M',80,24,phosphor,'#0e2017','#0e2017',8,10],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -272,6 +277,38 @@ export function raster(id,internal) {
       lines(0,0,prompt+'VER','','MS-DOS Version '+version,'',prompt);
       rect(16,5*ch-2,8,2,fg); break;
     }
+    case 'model100':
+      lines(0,0,'Apr 21,1983 Thu 12:00:00   (C)Microsoft',' BASIC     TEXT      TELCOM    ADDRSS',' SCHED     NOTE.DO');
+      rect(6,8,30,8,fg);line(1,1,'BASIC',bg);
+      line(0,7,'Select: _              21401 Bytes free'); break;
+    case 'hx20':
+      lines(0,0,'CTRL/@ Initialize','1 MONITOR','2 BASIC');block(0,3);break;
+    case 't1100':
+      lines(0,0,'A>VER','','MS-DOS Version 2.11','','A>');rect(16,38,8,2,fg);break;
+    case 'tp700': {
+      // Una sessione VGA con due finestre sovrapposte.
+      const windowFrame=(x,y,w,h,title)=>{
+        rect(x+4,y+4,w,h,'#034042');rect(x,y,w,h,black);
+        rect(x+1,y+1,w-2,h-2,'#bdbdbd');rect(x+5,y+5,w-10,15,'#000080');
+        line((x+16)/8,(y+8)/8,title,white);
+        rect(x+5,y+21,w-10,17,white);rect(x+5,y+39,w-10,h-44,white);
+      };
+      windowFrame(32,40,576,368,'Program Manager');
+      line(6,8,'File    Options    Window    Help');
+      windowFrame(64,96,424,184,'Main');
+      line(10,15,'File    Options    Window    Help');
+      ['File Manager','Control Panel','Print Manager','Clipboard'].forEach((caption,i)=>{
+        const x=108+100*i;
+        rect(x,166,32,31,black);rect(x+2,168,28,26,'#d7d7d7');
+        rect(x+4,171,24,6,['#165baa','#9e2015','#176f31','#a99514'][i]);
+        for(let j=0;j<3;j++) rect(x+5,181+j*4,21,1,black);
+        line(10+13*i,26,caption);
+      });
+      art+='<path d="M407 305v20l5-5 5 10 4-2-6-10h8Z" stroke="black" fill="white"/>';
+      break;
+    }
+    case 'kay':
+      lines(0,0,'KAYPRO II','64K CP/M Version 2.2','','A>DIR','A: STAT     COM : PIP      COM : ED       COM : DDT      COM','A>');block(2,5);break;
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
     case 'p2t':
@@ -735,14 +772,14 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const lcdOlivetti=is('om10','om15','om15plus','quaderno');
-  const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdOlivetti?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
-  const pad=key==='om28'?0.846:key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdOlivetti?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
+  const lcdPanel=is('om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
+  const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdPanel?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
+  const pad=key==='om28'?0.846:key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdPanel?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 
   // Sugli Educator il bordo del segnale segue la curvatura del vetro del PET.
   const background=is('green','pet')
     ? `<path d="M12 4Q50 -2 88 4Q97 5 98 18Q102 50 98 82Q97 95 88 96Q50 102 12 96Q3 95 2 82Q-2 50 2 18Q3 5 12 4Z" fill="${border}"/>`
-    : `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${lcdOlivetti?0:a/29}" fill="${border}"/>`;
+    : `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${lcdPanel?0:a/29}" fill="${border}"/>`;
   return `${background}
 <svg x="${x+a*(1-pad)/2}" y="${y+b*(1-pad)/2}" width="${a*pad}" height="${b*pad}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-label="${label}">
 <defs>${type.defs()}</defs><rect width="${w}" height="${h}" fill="${bg}"/>${art}</svg>`;

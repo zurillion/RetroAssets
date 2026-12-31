@@ -66,7 +66,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 793 disegni, varianti comprese. Su 498 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 291 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 798 disegni, varianti comprese. Su 498 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 296 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -331,9 +331,11 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1982 | [GiG Leonardo](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Arcadia_Leonardo) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1982 | [Emerson Arcadia 2001](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Arcadia_Emerson) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1982 | [Entex Adventure Vision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Entex_Adventure_Vision) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| 1982 | [Kaypro II](https://zurillion.github.io/RetroAssets/#Kaypro_II) · [Tavola e fonti](PERCORSI.md) |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Giugno 1982 | [Nintendo Game & Watch · Donkey Kong](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_DK52) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
+| Luglio 1982 | [Epson HX-20](https://zurillion.github.io/RetroAssets/#Epson_HX20) · [Tavola e fonti](PERCORSI.md) |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
 | Agosto 1982 | [ColecoVision](https://zurillion.github.io/RetroAssets/?catalogo=console#ColecoVision) · [Configurazione e fonti](CONSOLE.md) |
 | Settembre 1982 | [Jupiter ACE](OTTO-BIT.md) · Annuncio della vendita per corrispondenza. |
@@ -350,6 +352,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1983 | [TRS-80 Color Computer 1 · Bianco](https://zurillion.github.io/RetroAssets/#TRS-80_White) · 64K con tasti sagomati, data indicativa. [Fonti](RADIOSHACK.md). |
 | 1983 | [Educator 64, PET 64 e CBM 4064](https://zurillion.github.io/RetroAssets/#Commodore_Educator_64_varianti) · Tre allestimenti scolastici distinti per la fascia identificativa. [Educator e PET 64](https://zimmers.net/cbmpics/ced64s.html) e [Model 4064](https://www.esocop.org/model.php?id=518). Anno di famiglia, mese e successione delle targhette incerti. Vista frontale in prospettiva, con [tastiera inclinata e promemoria BASIC](https://www.zimmers.net/cbmpics/cbm/64n128s/ed64.gif). Il dettaglio della tastiera USA conserva la vista dall’alto. Proporzioni stimate e promemoria BASIC ricostruiti, con testi semplificati nelle parti poco leggibili. |
 | 1983 | [Compaq Portable](https://zurillion.github.io/RetroAssets/#Compaq_Portable) · [Tavola e fonti](PERCORSI.md) |
+| 1983 | [TRS-80 Model 100](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100) · [Tavola e fonti](PERCORSI.md) |
 | Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
 | Gennaio 1983 | [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1) · Due lettori Twiggy e ProFile esterno. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
@@ -417,6 +420,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1985 | [Acorn BBC Micro Model B+ 128K](https://zurillion.github.io/RetroAssets/#BBC_Bplus_128) · Esemplare con tre etichette 128K. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCB%2B128.html). |
 | Gennaio 1985 | [Macintosh XL](https://zurillion.github.io/RetroAssets/#Macintosh_XL) · Scocca Lisa 2/10, MacWorks XL su CRT standard. [Fonte](https://support.apple.com/en-us/112184). |
 | Marzo 1985 | [Atari 130XE](https://www.atarimuseum.de/130xe.htm) · Stati Uniti, dopo la presentazione al Winter CES di gennaio |
+| Aprile 1985 | [Toshiba T1100](https://zurillion.github.io/RetroAssets/#Toshiba_T1100) · [Tavola e fonti](PERCORSI.md) |
 | Maggio 1985 | [Amstrad CPC 664](https://www.computinghistory.org.uk/det/22701/Amstrad-CPC-664/) · [manuale britannico](https://www.cpcmania.com/Docs/Manuals/CPC664%20User%20Instructions.pdf#page=16), tastiera con gruppo COPY azzurro e CTM 644. |
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
 | Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |
@@ -562,6 +566,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1992 | [NeXTcube Turbo](https://zurillion.github.io/RetroAssets/#NeXTcubeTurbo) · 68040 a 33 MHz nel medesimo chassis, documentato a marzo senza attribuire un mese di debutto. [Fonti](NEXT.md). |
 | 1992 | [Watara Supervision · monoblocco](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Watara_Supervision_Original) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1992 | [QuickShot Supervision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Watara_Supervision_QuickShot) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| 1992 | [IBM ThinkPad 700C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_700C) · [Tavola e fonti](PERCORSI.md) |
 | Gennaio 1992 | [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo) · Presentazione della versione a 33 MHz, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Gennaio 1992 | [NeXTstation Turbo Color](https://zurillion.github.io/RetroAssets/#NeXTstationTurboColor) · Annuncio della versione a 33 MHz a colori, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |

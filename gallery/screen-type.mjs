@@ -2,7 +2,7 @@
 // I caratteri sono tracciati su punti interi, senza font installati o ROM.
 import {alphabet} from './pixel.mjs';
 
-const narrow={...alphabet,'©':'3e415d5555413e',']':'417f','(':'1c2241',')':'41221c','"':'070007','?':'0201510906',
+const narrow={...alphabet,'@':'3e415d551e','©':'3e415d5555413e',']':'417f','(':'1c2241',')':'41221c','"':'070007','?':'0201510906',
   '<':'08142241',';':'4036','_':'4040404040','&':'3649552250'};
 function rows(chars,values){
   const words=values.trim().split(/\s+/);

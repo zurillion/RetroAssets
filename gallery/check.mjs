@@ -305,6 +305,7 @@ for (const card of list) {
       'Philips_NMS8250_varianti', 'Philips_NMS8245', 'Philips_NMS8280',
       'Xerox_Alto', 'R2E_Micral_N', 'IBM_5100', 'HP_85',
       'Compaq_Portable', 'Compaq_Deskpro_386', 'Tandy_1000', 'Amstrad_PC1512DD',
+      'TRS-80_Model_100', 'IBM_ThinkPad_700C', 'Kaypro_II',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -744,6 +745,11 @@ for(const id of others){
     'Compaq_Deskpro_386': 101,
     'Tandy_1000': 90,
     'Amstrad_PC1512DD': 85,
+    'TRS-80_Model_100': 72,
+    'Epson_HX20': 68,
+    'Toshiba_T1100': 83,
+    'IBM_ThinkPad_700C': 84,
+    'Kaypro_II': 78,
     // fine percorsi
   };
   if (seriesKeys[id]) {
@@ -835,7 +841,8 @@ for(const id of others){
   const smallPet=/^Commodore_(PET_2001|CBM_30|CBM_40)/.test(id);
   const solid=smallPet || /^Commodore_(PET_40(16|32)|CBM_80(32|96)|SuperPET|MMF_9000)$/.test(id);
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
-  const integrated=gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['Compaq_Portable','IBM_5155','Philips_P2000C','Xerox_Alto','IBM_5100','HP_85'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const portableLCD=['TRS-80_Model_100','Epson_HX20','Toshiba_T1100','IBM_ThinkPad_700C'].includes(id);
+  const integrated=portableLCD || gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['Kaypro_II','Compaq_Portable','IBM_5155','Philips_P2000C','Xerox_Alto','IBM_5100','HP_85'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);
@@ -880,7 +887,7 @@ for(const id of others){
   checkScreen(source, p);
   const {label}=p;
   check(powered[source]?.label===label && !!powered[source]?.thumb,'Schermo mancante · '+id);
-  if(integrated) check(powered['SVG/More/'+id+(gameSystems[id] || ['Acorn_A4','Olivetti_Quaderno','Cambridge_Z88'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
+  if(integrated) check(powered['SVG/More/'+id+(portableLCD || gameSystems[id] || ['Acorn_A4','Olivetti_Quaderno','Cambridge_Z88'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
 }
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Computer con monitor esterno');
 for (const path of [...svg,...thumbs]) {

@@ -55,3 +55,25 @@ Serie iniziale, con due unità frontali, connettori sotto il bordo della scocca 
 ### [Amstrad PC1512 DD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD) · 1986
 
 DD con due unità da 5¼ pollici affiancate e incavo per il monitor. Per la tastiera britannica ho confrontato la disposizione dei [tasti del PC1512](https://www.seasip.info/AmstradXT/pc1512kbd.html) con la scocca Schneider. La variante tedesca non determina le legende. [Documentazione](https://www.computinghistory.org.uk/det/1288/Amstrad-PC1512DD/) · [Foto 1](https://cdn.aukro.cz/images/sk1691312238055/pc-schneider-by-amstrad-pc1512-dd-klavesnice-mys-krabice-nec-d3126-166367861.jpeg) · [Foto 2](https://www.discdepotdundee.co.uk/files/2014/10/amstrad-pc-1512-mono-picture.jpg) · [Foto 3](https://www.njuskalo.hr/image-xlsize/tipkovnica-mis/rijetka-amstrad-schneider-pc1512-tipkovnica-pc-1512-slika-165046011.jpg)
+
+## I portatili
+
+### [TRS-80 Model 100](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100) · 1983
+
+LCD da 40 colonne e otto righe. Le piccole etichette delle funzioni sono nella cornice sotto il vetro. Il menu presenta un esempio di sessione in ROM. [Documentazione](https://www.computerhistory.org/revolution/mobile-computing/18/316/1694?position=1) · [Foto 1](https://cdn-blog.adafruit.com/uploads/2015/02/Radio_Shack_TRS-80_Model_100.jpg) · [Foto 2](https://www.radioshackcatalogs.com/flipbook/catalogs/history_annual_reports/1983/1.jpg)
+
+### [Epson HX-20](https://zurillion.github.io/RetroAssets/#Epson_HX20) · Luglio 1982
+
+Stampante, LCD a quattro righe e modulo a microcassette. La disposizione QWERTY viene dal secondo esemplare. Il modulo registratore e i tasti funzione seguono la vista dall’alto del primo. [Documentazione](https://corporate.epson/en/about/history/milestone-products/1982-7-hx20.html) · [Foto 1](https://cdn1.vogel.de/y1OsUhoIuv9Px2IIn5fMwVoNYvU%3D/p7i.vogel.de/wcms/96/50/9650fc1da3d6b6ab4ae518ed52f45678/0109282155.jpeg) · [Foto 2](https://feertech.com/legion/assets/epson-case.jpg)
+
+### [Toshiba T1100](https://zurillion.github.io/RetroAssets/#Toshiba_T1100) · Aprile 1985
+
+Lancio europeo di aprile 1985. Cerniera centrale, due banchi di tasti sopra il blocco principale e schermo ribassato. La vista chiusa riporta il marchio e la denominazione sul coperchio. [Documentazione](https://museum.ipsj.or.jp/en/heritage/T1100.html) · [Foto 1](https://www.computer-alliance.pl/wp-content/uploads/2024/07/toshibat1100.jpg) · [Foto 2](https://media.elobservador.com.uy/p/af81d1565e53cca2808b94fea6ad76dc/adjuntos/362/imagenes/100/439/0100439761/1200x675/smart/0000295719webp.webp) · [Foto 3](https://framemark.vam.ac.uk/collections/2018LA4740/full/%21600%2C/0/default.jpg)
+
+### [IBM ThinkPad 700C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_700C) · 1992
+
+Display TFT a colori in formato 4:3, comandi laterali, TrackPoint rosso e due pulsanti sul bordo anteriore. Le finestre in modalità VGA illustrano una sessione grafica. [Documentazione](https://www.ibm.com/jp-ja/about/ibm-japan-history) · [Foto 1](https://2-im.guokr.com/gkimage/yk/19/bc/yk19bc.png) · [Foto 2](https://guide-images.cdn.ifixit.com/igi/sfOXyZltmFWuJmkd.medium)
+
+### [Kaypro II](https://zurillion.github.io/RetroAssets/#Kaypro_II) · 1982
+
+Il secondo esemplare determina le legende USA. Due drive a destra, CRT incassato e tastiera staccabile con bordo blu e tastierino separato. La schermata mostra un esempio CP/M. [Documentazione](https://oldcomputers.net/kayproii.html) · [Foto 1](https://www.technikum29.de/shared/photos/rechnertechnik/Kaypro_ii_gr.jpeg) · [Foto 2](https://s1.img.bidsquare.com/item/xl/2117/21172557.jpeg)

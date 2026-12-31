@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 233 computer con tastiera separata e 264 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 234 computer con tastiera separata e 268 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -92,6 +92,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Compaq Deskpro 386](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386/tastiera) | 487 | 497 | 98,0% |
 | [Tandy 1000](https://zurillion.github.io/RetroAssets/#Tandy_1000/tastiera) | 408 | 417 | 97,8% |
 | [Amstrad PC1512 DD](https://zurillion.github.io/RetroAssets/#Amstrad_PC1512DD/tastiera) | 456 | 372 | 122,6% |
+| [Kaypro II](https://zurillion.github.io/RetroAssets/#Kaypro_II/tastiera) | 435 | 460 | 94,6% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -450,6 +451,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Olivetti Programma 101](https://zurillion.github.io/RetroAssets/#Olivetti_P101/tastiera) | 203 | 447 | 45,4% |
 | [IBM 5100](https://zurillion.github.io/RetroAssets/#IBM_5100/tastiera) | 356 | 460 | 77,4% |
 | [Hewlett-Packard HP-85](https://zurillion.github.io/RetroAssets/#HP_85/tastiera) | 318 | 367 | 86,6% |
+| [TRS-80 Model 100](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100/tastiera) | 280 | 308 | 90,9% |
+| [Epson HX-20](https://zurillion.github.io/RetroAssets/#Epson_HX20/tastiera) | 267 | 296 | 90,2% |
+| [Toshiba T1100](https://zurillion.github.io/RetroAssets/#Toshiba_T1100/tastiera) | 297 | 311 | 95,5% |
+| [IBM ThinkPad 700C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_700C/tastiera) | 285 | 296 | 96,3% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [I portatili](PERCORSI.md) · Per i portatili con cerniera le due superfici sono viste ortogonalmente, come in uno sviluppo aperto. Le legende secondarie sono semplificate. Le differenze di colore fra esemplari di HX-20 e T1100 sono marcate.
+
 - [I PC compatibili](PERCORSI.md) · La scelta dei drive del Deskpro e dei CRT esterni illustra una configurazione possibile. Posizione delle feritoie superiori e lunghezza dei cavi sono stime. Le sessioni DOS sono esempi, indipendenti dalla versione consegnata con ciascun esemplare.
 
 - [Il Giappone](PERCORSI.md) · Le legende kana, i piccoli comandi e la spaziatura dei gruppi sono ricavati dalle foto. Le dimensioni del PC-8801mkIISR sono documentate. I due CRT sono ricostruzioni illustrative senza attribuzione a uno specifico codice di monitor.
