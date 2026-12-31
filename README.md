@@ -896,7 +896,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1996 | [Apple Workgroup Server 7250/120](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_7250_120) · [Scheda e fonti](APPLE-GAMMA.md#workgroup-server) · PowerPC 601. |
 | Febbraio 1996 | [Apple Workgroup Server 8550/132](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_8550_132) · [Scheda e fonti](APPLE-GAMMA.md#workgroup-server) · PowerPC 604. |
 | Febbraio 1996 | [Apple Network Server 500/132](https://zurillion.github.io/RetroAssets/#Apple_Network_Server_500_132) · [Scheda e fonti](APPLE-GAMMA.md#network-server-e-xserve) · PowerPC 604 · AIX. |
-| Febbraio 1996 | [Apple Network Server 700/150](https://zurillion.github.io/RetroAssets/#Apple_Network_Server_700_150) · [Scheda e fonti](APPLE-GAMMA.md#network-server-e-xserve) · PowerPC 604 · AIX. |
+| Febbraio 1996 | [Apple Network Server 700/150](https://zurillion.github.io/RetroAssets/#Apple_Network_Server_700at150MHz) · [Scheda e fonti](APPLE-GAMMA.md#network-server-e-xserve) · PowerPC 604 · AIX. |
 | Marzo 1996 | [Bandai Pippin · Atmark](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_Pippin_Atmark) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Marzo 1996 | [Apple Newton MessagePad 130](https://zurillion.github.io/RetroAssets/#Apple_Newton_130) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1996 | [Power Macintosh 5400/120](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_120) · [Scheda Apple](https://support.apple.com/en-us/112104). |
@@ -939,7 +939,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1996 | [Psion Siena](https://zurillion.github.io/RetroAssets/#Psion_Siena) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1996 | [HP OmniGo 120](https://zurillion.github.io/RetroAssets/#HP_OmniGo_120) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1996 | [Apple Workgroup Server 8550/200](https://zurillion.github.io/RetroAssets/#Apple_Workgroup_Server_8550_200) · [Scheda e fonti](APPLE-GAMMA.md#workgroup-server) · PowerPC 604e. |
-| Settembre 1996 | [Apple Network Server 700/200](https://zurillion.github.io/RetroAssets/#Apple_Network_Server_700_200) · [Scheda e fonti](APPLE-GAMMA.md#network-server-e-xserve) · PowerPC 604e · AIX. |
+| Settembre 1996 | [Apple Network Server 700/200](https://zurillion.github.io/RetroAssets/#Apple_Network_Server_700at200MHz) · [Scheda e fonti](APPLE-GAMMA.md#network-server-e-xserve) · PowerPC 604e · AIX. |
 | Ottobre 1996 | [Power Macintosh 5400/180](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5400_180) · [Scheda Apple](https://support.apple.com/en-us/112103), versione platino. |
 | Ottobre 1996 | [Silicon Graphics O2](https://zurillion.github.io/RetroAssets/#SGI_O2) · [Tavola e fonti](PERCORSI2.md) |
 | Ottobre 1996 | [Macintosh Performa 5260/120](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5260_120) · [Scheda e fonti](PERFORMA.md#serie-5200) · 120 MHz · Disco da 1,2 GB. |

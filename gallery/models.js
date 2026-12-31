@@ -763,8 +763,8 @@ const groups = {
   ]},
   Apple_Network_Server: {cover:"500_132", comparison:"targhetta", modelPrefix:"Apple Network Server", variants:[
     ["500_132", "500/132", "#b6dadd", "PowerPC 604 · AIX", "", "Apple ANS 500/132 Shiner IBM AIX PowerPC"],
-    ["700_150", "700/150", "#d9cfb8", "PowerPC 604 · AIX", "", "Apple ANS 700/150 Shiner IBM AIX PowerPC"],
-    ["700_200", "700/200", "#c5d4de", "PowerPC 604e · AIX", "", "Apple ANS 700/200 Shiner IBM AIX PowerPC"],
+    ["700at150MHz", "700/150", "#d9cfb8", "PowerPC 604 · AIX", "", "Apple ANS 700/150 Shiner IBM AIX PowerPC"],
+    ["700at200MHz", "700/200", "#c5d4de", "PowerPC 604e · AIX", "", "Apple ANS 700/200 Shiner IBM AIX PowerPC"],
   ]},
   Apple_Xserve: {cover:"G4", comparison:"pannello", modelPrefix:"Xserve", variants:[
     ["G4", "G4", "#d9cfb8", "Quattro vani · CD-ROM a cassetto", "", "Apple Xserve G4 rack 1U Mac OS X Server PowerPC"],
@@ -2096,8 +2096,8 @@ const releases = {
   Apple_IIe_Platinum: '1987-01',
   Apple_IIGS_Woz: '1986-09',
   Apple_Network_Server_500_132: '1996-02',
-  Apple_Network_Server_700_150: '1996-02',
-  Apple_Network_Server_700_200: '1996-09',
+  Apple_Network_Server_700at150MHz: '1996-02',
+  Apple_Network_Server_700at200MHz: '1996-09',
   Apple_Xserve_G4: '2002-05',
   Apple_Xserve_G4_Slot_Load: '2003-02',
   Apple_Xserve_G4_Cluster: '2003-03',

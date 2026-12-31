@@ -658,6 +658,13 @@ function openHash() {
   let id, key;
   try { [id,key] = location.hash.slice(1).split('/').map(decodeURIComponent); }
   catch { id = ''; }
+  // Le prime schede Network Server usavano due numeri separati da un trattino basso.
+  // Nei file dei dettagli alcuni filtri interpretano la coppia come dimensioni di un banner.
+  const network = /^Apple_Network_Server_700_(150|200)$/.exec(id);
+  if (network) {
+    id = 'Apple_Network_Server_700at'+network[1]+'MHz';
+    history.replaceState(null, '', '#' + id + (key ? '/' + encodeURIComponent(key) : ''));
+  }
   // Anche i link brevi senza catalogo aprono la sezione del modello.
   if (!devices && id && !grouped.some(it=>it.id===id || it.variants?.some(v=>v.id===id))) {
     const target = catalogueAll.find(it=>it.id===id || it.variants?.some(v=>v.id===id));

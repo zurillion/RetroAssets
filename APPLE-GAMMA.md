@@ -136,13 +136,13 @@ La serie include macchine su base Quadra e Power Macintosh. I 60 e 60/25 corrisp
 
 ## Network Server e Xserve
 
-Le torri Network Server con AIX hanno uno [schermo di servizio](https://zurillion.github.io/RetroAssets/?power=1#Apple_Network_Server_700_200/schermo) e sette vani. La schermata è illustrativa. Sui rack 1U si distinguono il [G4 a cassetto](https://support.apple.com/en-us/112315), il G4 a fessura, i tre moduli del G5 e le versioni Cluster Node, con un solo disco e senza lettore ottico. Accendi attiva le spie. La configurazione illustrata è priva di console esterna.
+Le torri Network Server con AIX hanno uno [schermo di servizio](https://zurillion.github.io/RetroAssets/?power=1#Apple_Network_Server_700at200MHz/schermo) e sette vani. La schermata è illustrativa. Sui rack 1U si distinguono il [G4 a cassetto](https://support.apple.com/en-us/112315), il G4 a fessura, i tre moduli del G5 e le versioni Cluster Node, con un solo disco e senza lettore ottico. Accendi attiva le spie. La configurazione illustrata è priva di console esterna.
 
 | Presentazione | Tavola | Configurazione | Fonte |
 |---|---|---|---|
 | Febbraio 1996 | [Apple Network Server 500/132](https://zurillion.github.io/RetroAssets/?power=1#Apple_Network_Server_500_132) | PowerPC 604 · AIX | [Apple](https://support.apple.com/en-us/112130) |
-| Febbraio 1996 | [Apple Network Server 700/150](https://zurillion.github.io/RetroAssets/?power=1#Apple_Network_Server_700_150) | PowerPC 604 · AIX | [Apple](https://support.apple.com/en-us/112129) |
-| Settembre 1996 | [Apple Network Server 700/200](https://zurillion.github.io/RetroAssets/?power=1#Apple_Network_Server_700_200) | PowerPC 604e · AIX | [Apple](https://support.apple.com/en-us/112128) |
+| Febbraio 1996 | [Apple Network Server 700/150](https://zurillion.github.io/RetroAssets/?power=1#Apple_Network_Server_700at150MHz) | PowerPC 604 · AIX | [Apple](https://support.apple.com/en-us/112129) |
+| Settembre 1996 | [Apple Network Server 700/200](https://zurillion.github.io/RetroAssets/?power=1#Apple_Network_Server_700at200MHz) | PowerPC 604e · AIX | [Apple](https://support.apple.com/en-us/112128) |
 | Maggio 2002 | [Xserve G4](https://zurillion.github.io/RetroAssets/?power=1#Apple_Xserve_G4) | Quattro vani · CD-ROM a cassetto | [Apple](https://www.apple.com/newsroom/2002/05/14Apple-Introduces-Xserve-1U-Rack-Mount-Server/) |
 | Febbraio 2003 | [Xserve G4 Slot Load](https://zurillion.github.io/RetroAssets/?power=1#Apple_Xserve_G4_Slot_Load) | Quattro vani · Unità a fessura | [Apple](https://www.apple.com/newsroom/2003/02/10Apple-Upgrades-Xserve/) |
 | Marzo 2003 | [Xserve G4 Cluster Node](https://zurillion.github.io/RetroAssets/?power=1#Apple_Xserve_G4_Cluster) | Disco singolo · Due G4 a 1,33 GHz | [EveryMac](https://everymac.com/systems/apple/xserve/specs/xserve_g4_1.33_dp_cluster_node.html) |
