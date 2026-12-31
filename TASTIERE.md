@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 253 computer con tastiera separata e 278 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 253 computer con tastiera separata e 285 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -484,6 +484,13 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Amstrad PPC640D](https://zurillion.github.io/RetroAssets/#Amstrad_PPC640_D/tastiera) | 437 | 462 | 94,6% |
 | [Amstrad CPC 472 senza Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_UK/tastiera) | 758 | 1156 | 65,6% |
 | [Amstrad CPC 472 con Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_ES/tastiera) | 758 | 1156 | 65,6% |
+| [Amstrad NC100](https://zurillion.github.io/RetroAssets/#Amstrad_NC100/tastiera) | 285 | 297 | 96,0% |
+| [Amstrad NC150](https://zurillion.github.io/RetroAssets/#Amstrad_NC150/tastiera) | 285 | 297 | 96,0% |
+| [Amstrad NC200](https://zurillion.github.io/RetroAssets/#Amstrad_NC200/tastiera) | 285 | 297 | 96,0% |
+| [Amstrad ALT-286](https://zurillion.github.io/RetroAssets/#Amstrad_ALT286/tastiera) | 310 | 342 | 90,6% |
+| [Amstrad ALT-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ALT386SX/tastiera) | 310 | 342 | 90,6% |
+| [Amstrad ACL-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ACL386SX/tastiera) | 310 | 342 | 90,6% |
+| [Amstrad ANB-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ANB386SX/tastiera) | 291 | 299 | 97,3% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

@@ -36,6 +36,13 @@ const profiles={
   megaPC:['Mega PC · MS-DOS',80,25,'#cccccc',black,black,8,16],
   integra:['Integra · Windows 95',80,60,black,'#087f80','#087f80',8,8],
   dot83:['DOT · MS-DOS',132,25,'#9ccdf7','#111d25','#111d25',8,12],
+  nc100:['NC100 · Notepad',80,8,'#24302e','#9ba480','#9ba480',6,8],
+  nc150:['NC150 · Notepad',80,8,'#28312f','#a1a781','#a1a781',6,8],
+  nc200:['NC200 · Notebook',80,16,'#202d2a','#a5b789','#a5b789',6,8],
+  alt:['ALT · MS-DOS',80,25,'#b3ddfc','#2b5178','#2b5178',8,16],
+  acl:['ACL · MS-DOS',80,25,'#efefed','#19191f','#19191f',8,16],
+  anb:['ANB · MS-DOS',80,25,'#ced4dd','#394553','#394553',8,16],
+  pda600:['PenPad · Diary',30,40,'#263023','#979c79','#979c79',8,8],
   vg5:['VG 5000 µ · BASIC',40,25,white,black,black,8,10],
   p2t:['Philips Cassette BASIC 1.1 NL',40,24,'#eeeeee',black,black,8,16],
   p2m:['CP/M · 80 colonne',80,24,phosphor,'#061b12','#061b12',8,12],
@@ -376,6 +383,40 @@ export function raster(id,internal) {
         line(14+i*13,21,title);
       }
       rect(0,453,640,27,grey);rect(4,456,63,21,'#eee');line(2,58,'Start'); break;
+    }
+    case 'alt':case 'acl':case 'anb':
+      lines(0,0,'C:\\>VER','','MS-DOS Version '+(key==='alt'?'4.01':'5.00'),'','C:\\>');block(4,4);break;
+    case 'nc100':case 'nc150':case 'nc200': {
+      const italian=key==='nc150',fold=key==='nc200';
+      rect(0,0,480,9,fg);
+      line(1,0,italian?'Amstrad NC150       OGGI   Ven   2 Apr 1993                   12:00:00':
+        fold?'Amstrad NC200     DIARY   Fri   1 Oct 1993                      12:00:00':
+        'Amstrad NC100     DIARY   Tue   1 Sep 1992                      12:00:00',bg);
+      const panels=italian?[['VIDEOSCRITTURA','GIALLO+ROSSO'],['CALCOLATRICE','GIALLO+VERDE'],
+        ['AGENDA/RUBRICA','GIALLO+BLU'],['TABELLA ELETTR.','GIALLO+BIANCO']]:
+        [['WORD PROCESSOR','YELLOW & RED'],['CALCULATOR','YELLOW & GREEN'],['DIARY + ADDRESS','YELLOW & BLUE']];
+      const dx=italian?20:26;
+      panels.forEach(([app,combo],i)=>{
+        const x=i*dx,y=fold?3:2;
+        rect(x*6+2,y*8-4,dx*6-4,45,fg); rect(x*6+3,y*8-3,dx*6-6,43,bg);
+        const center=(s,v)=>line(x+Math.floor((dx-s.length)/2),y+v,s);
+        center(italian?'Per usare':'To use the',0);center(app,1);
+        center(italian?'Premi':'Press',3);center(combo,4);
+      });
+      if(fold){line(3,10,'DOCUMENTS      SPREADSHEET     DISK      SETUP      UTILITIES      GAMES');
+        line(3,13,'Hold FUNCTION and press a coloured key to begin.');}
+      break;
+    }
+    case 'pda600': {
+      rect(0,0,240,23,fg);line(10,1,'DIARY',bg);line(8,5,'< JUNE 1993 >');
+      line(2,8,'Mo  Tu  We  Th  Fr  Sa  Su');
+      for(let d=0;d<30;d++) {
+        const x=2+(d+1)%7*4,y=11+4*Math.floor((d+1)/7);
+        if(d===3)rect(x*8-3,y*8-3,21,15,fg);
+        line(x,y,String(d+1).padStart(2),d===3?bg:fg);
+      }
+      for(let i=0;i<6;i++)rect(1,76+32*i,238,1,fg);
+      line(4,32,'Friday   4 June');line(4,36,'Appointments');break;
     }
     case 'vg5':
       lines(0,0,'OK','10 PRINT "VG 5000"','RUN','VG 5000','OK');block(0,5);break;
@@ -840,7 +881,7 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const lcdPanel=is('ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
+  const lcdPanel=is('nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
   const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdPanel?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
   const pad=key==='om28'?0.846:key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdPanel?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 

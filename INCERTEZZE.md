@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Notepad, portatili e PenPad](AMSTRAD-PC.md) · ALT, ACL e ANB adottano il layout britannico. Alcune legende secondarie, il profilo dei coperchi, i comandi minuti e le icone del PenPad sono interpretati dalle foto. Le schermate sono illustrative. Per ANB si indica il mese della presentazione al CeBIT.
+
 - [PC ibridi e Computer Devices DOT](AMSTRAD-PC.md) · La posizione dello sportello del Mega PC si sceglie fra i dettagli. Per il PC4386SX la documentazione riporta CRT con diagonali diverse. I comandi minuti di Integra e DOT sono parzialmente interpretativi. Le schermate sono illustrative.
 
 - [CPC spagnoli e videoscrittura](AMSTRAD-PC.md) · I CPC spagnoli differiscono anche nel BASIC e nei simboli. Restano indicative le scritte minute delle versioni locali, la targhetta del PcW 10 e la schermata illustrativa di Rosanne. Per il PCW 8512 si segue la datazione della collezione di Erlangen.

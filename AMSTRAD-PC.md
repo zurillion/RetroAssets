@@ -113,3 +113,37 @@ Televisore e PC con CRT da 15″, due diffusori, lettore da 3½″ e CD-ROM. La 
 ### [Computer Devices DOT](https://zurillion.github.io/RetroAssets/#Computer_Devices_DOT) · 1983
 
 L’esemplare di riferimento ha due lettori verticali Sony, tastiera staccabile e stampante termica. La vista completa mostra il percorso della carta da una lieve elevazione. Il dettaglio del frontale conserva la proporzione del tubo. Esempio a 132 colonne. Alcune legende minori restano indicative. [Documentazione](https://www.worldradiohistory.com/UK/Practical-Computing/80s/Practical-Computing-1983-11-S-OCR.pdf#page=93) · [Riferimento 1](https://forum.winworldpc.com/uploads/editor/gl/r7pc4obwkeou.jpg)
+
+## Notepad, portatili e PenPad
+
+### [Amstrad NC100](https://zurillion.github.io/RetroAssets/#Amstrad_NC100) · Settembre 1992
+
+Formato A4, LCD a otto righe, guida rapida e tastiera inglese. I numeri verdi sono il secondo livello della calcolatrice. [Documentazione](https://www.ncus.org.uk/intro.htm) · [Riferimento 1](https://www.genesis8bit.fr/amstrad/faq/amstrad.php) · [Riferimento 2](https://www.rigpix.com/vcomp/amstrad_notepadnc100.jpg)
+
+### [Amstrad NC150](https://zurillion.github.io/RetroAssets/#Amstrad_NC150) · Aprile 1993
+
+Edizione italiana del dépliant Amstrad. Accenti, comandi, funzioni colorate e quarto riquadro per la tabella elettronica. Alcune legende minute sono ricostruite. [Documentazione](https://www.ncus.org.uk/intro.htm) · [Riferimento 1](https://www.genesis8bit.fr/amstrad/faq/amstrad.php) · [Riferimento 2](https://ncus.org.uk/images/NC150ADL1.jpg) · [Riferimento 3](https://ncus.org.uk/images/NC150ADL2.jpg)
+
+### [Amstrad NC200](https://zurillion.github.io/RetroAssets/#Amstrad_NC200) · Ottobre 1993
+
+Il display a ribalta raddoppia le righe. Presa per le dita, snodo asimmetrico, griglia e tasto Repeat chiaro distinguono questa configurazione. [Documentazione](https://www.ncus.org.uk/intro.htm) · [Riferimento 1](https://www.genesis8bit.fr/amstrad/faq/amstrad.php) · [Riferimento 2](https://cdn-ak.f.st-hatena.com/images/fotolife/P/PocketGriffon/20210513/20210513215428.jpg) · [Riferimento 3](https://retro-computing.org/exhibit-photos/248/lg__MG_5925.jpg)
+
+### [Amstrad ALT-286](https://zurillion.github.io/RetroAssets/#Amstrad_ALT286) · 1990
+
+Piattaforma ALT condivisa. Display monocromatico, comandi di regolazione nel blocco disassato, tastiera con pad numerico in azzurro e sigla ALT-286 sul lato sinistro. [Documentazione](https://www.computinghistory.org.uk/det/31494/Amstrad-ALT-286-386SX-User-Manual/) · [Riferimento 1](https://amstrad.com/product-category/computer/) · [Riferimento 2](https://www.computinghistory.org.uk/userdata/images/large/64/10/product-96410.jpg)
+
+### [Amstrad ALT-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ALT386SX) · 1990
+
+Piattaforma ALT condivisa. Display monocromatico, comandi di regolazione nel blocco disassato, tastiera con pad numerico in azzurro e sigla ALT-386SX sul lato sinistro. [Documentazione](https://www.computinghistory.org.uk/det/31494/Amstrad-ALT-286-386SX-User-Manual/) · [Riferimento 1](https://amstrad.com/product-category/computer/) · [Riferimento 2](https://www.readyformed.com/images/collection/amstradalt-1-1.jpg)
+
+### [Amstrad ACL-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ACL386SX) · 1991
+
+Schermo TFT a colori, cerniera centrale, tre campioni cromatici e comando a sfera sopra la tastiera. La vista chiusa mostra il cofano sagomato. [Documentazione](https://www.retroisle.com/amstrad/pcs/Articles/newsbyte_mar1991.php) · [Riferimento 1](https://amstrad.com/product-category/computer/) · [Riferimento 2](https://www.computinghistory.org.uk/userdata/images/large/53/39/product-105339.jpg) · [Riferimento 3](https://www.computinghistory.org.uk/userdata/images/large/53/47/product-105347.jpg)
+
+### [Amstrad ANB-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ANB386SX) · Marzo 1991
+
+Notebook 386SX presentato al CeBIT. Cornice più sottile degli ALT, snodo in cinque parti, tastiera grigia con doppie legende. I tasti minori sono ricostruiti. [Documentazione](https://www.retroisle.com/amstrad/pcs/Articles/newsbyte_mar1991.php) · [Riferimento 1](https://amstrad.com/product-category/computer/) · [Riferimento 2](https://www.computinghistory.org.uk/userdata/images/large/75/58/product-87558.jpg)
+
+### [Amstrad PenPad PDA600](https://zurillion.github.io/RetroAssets/#Amstrad_PDA600) · 1993
+
+Custodia aperta, guida delle funzioni stampata in oro, stilo separato e superficie di scrittura con schede laterali. Il calendario acceso e i pittogrammi sono ricostruzioni illustrative. [Documentazione](https://www.worldradiohistory.com/UK/Electronics-Today-UK/90s/Electronics-Today-1993-06.pdf#page=5) · [Riferimento 1](https://www.computinghistory.org.uk/userdata/images/large/38/94/product-73894.jpg) · [Riferimento 2](https://onlinesammlung.museumsstiftung.de/iiif/iiif/2/ecbd1d8e-9a9b-414e-a0ff-65de62768c52/full/max/0/default.jpg)
