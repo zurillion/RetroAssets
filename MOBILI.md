@@ -271,3 +271,49 @@ Il cilindro della cerniera e i bilancieri sono sopra il display. Griglia dell’
 ### [Motorola Envoy](https://zurillion.github.io/RetroAssets/#Motorola_Envoy) · Dicembre 1994
 
 Antenna sollevata nell’immagine principale e abbassata sul fianco nella vista chiusa. Dicembre 1994 segna le consegne ai distributori, febbraio 1995 la disponibilità nazionale negli Stati Uniti. [Documentazione](https://www.penbasedcomputing.com/timeline/motorola-announces-commercial-availability-of-envoy-wireless-communicator/) · [Riferimento 1](https://www.penbasedcomputing.com/journal/pbc-v4-n3-motorola-unveils-magical-envoy/) · [Riferimento 2](https://archive.computerhistory.org/resources/access/text/2023/11/102803719-05-004-acc.pdf#page=69) · [Riferimento 3](https://joshcarter.com/magic_cap/envoy/images/envoy.jpg) · [Riferimento 4](https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/795835d0-cfed-417c-a355-04fb261b80db_large.png) · [Riferimento 5](https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/e168167a-e192-4ec1-9164-4ab7e783b3dc_large.png) · [Riferimento 6](https://assets.rebelmouse.io/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHBpcmVzX2F0IjoxNzc1Mjc5MDIwLCJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yODI2Mzc4My9vcmlnaW4uanBnIn0.6GYxCj0SbBvqvujzba6dqAdDMyK_SORRwjp7-mrKvjg/img.jpg)
+
+## Portatili e computer tascabili
+
+### [Sharp PC-1500](https://zurillion.github.io/RetroAssets/#Sharp_PC1500) · Dicembre 1981
+
+Esemplare giapponese con tasto カナ, cornice bronzo e sei tasti definibili. La data segue l’indicazione giapponese di dicembre 1981. Sharp riporta il 1982 nella cronologia aziendale. [Documentazione](https://www.gizmodo.jp/article/cpussd50pc/) · [Riferimento 1](https://corporate.jp.sharp/info/assets/common/pdf/company-history-jp-all.pdf#page=35) · [Riferimento 2](https://n1ugk.com/wp-content/uploads/2023/07/Sharp-PC-1500-Instruction-Manual.pdf#page=5) · [Riferimento 3](https://i.ebayimg.com/images/g/MrAAAOSwbchl-9aI/s-l1200.jpg) · [Riferimento 4](https://i.ebayimg.com/images/g/IAUAAOSwXKpnN8Mz/s-l960.jpg)
+
+### [TRS-80 Pocket Computer](https://zurillion.github.io/RetroAssets/#Tandy_TRS80_PC1) · Luglio 1980
+
+Modello originale di Radio Shack derivato dallo Sharp PC-1211, poi denominato PC-1. Display giallo, serigrafia su tre righe e tastierino scuro. [Documentazione](https://www.trs-80.com/sub-models-pocket.htm) · [Riferimento 1](https://www.trs-80.org/pocket-computer-1.html) · [Riferimento 2](https://www.westporttechmuseum.com/cdn/shop/files/rn-image_picker_lib_temp_433aede9-f3a3-4a41-8cbf-4d4123c1a33c.jpg?v=1771739829&width=1946) · [Riferimento 3](https://i.pinimg.com/736x/16/88/ed/1688edf7babfb03cb63be573bc4e4285--the-very-the-ojays.jpg)
+
+### [HP-75C](https://zurillion.github.io/RetroAssets/#HP_75C) · Settembre 1982
+
+Legende azzurre e ocra, cornice metallizzata e tastiera a 64 tasti. L’LCD usa 32 celle da cinque colonne, distanziate nella riproduzione. [Documentazione](https://www.datamath.org/Related/HewlettPackard/HP-75C.htm) · [Riferimento 1](https://oldcomputermuseum.com/hp_75c.html) · [Riferimento 2](https://bukosek.si/hardware/collection/hp-75/img/c/hp-75c-front.jpg) · [Riferimento 3](https://bukosek.si/hardware/collection/hp-75/img/c/hp-75c-front.jpg)
+
+### [HP-71B](https://zurillion.github.io/RetroAssets/#HP_71B) · Febbraio 1984
+
+Tasti f e g differenziati per colore, 55 pulsanti e display da 22 caratteri. Si adotta la data di presentazione commerciale del febbraio 1984. [Documentazione](https://hhcworld.com/files/HP71COMPENDIUM/PDF/The_HP-71B_Math_Machine_V2e.pdf#page=1) · [Riferimento 1](https://www.calculator.org/calculators/Hewlett-Packard_HP_71B.html) · [Riferimento 2](https://shiftleft.com/mirrors/www.hpl.hp.com/hpjournal/pdfs/IssuePDFs/1984-07.pdf#page=1) · [Riferimento 3](https://www.computinghistory.org.uk/userdata/images/large/93/89/product-79389.jpg) · [Riferimento 4](https://www.hhcworld.com/files/HP71COMPENDIUM/IMG/HP-71B_TV1.jpg)
+
+### [GRiD Compass 1101](https://zurillion.github.io/RetroAssets/#GRiD_Compass1101) · Aprile 1982
+
+Primo modello della serie 1100. Display elettroluminescente ambra e tastiera a 57 tasti. La scheda comandi rimovibile è ispirata all’edizione del 1983 e ha testi ricostruiti. La vista aperta mostra i due piani distesi. [Documentazione](https://classicbits.net/library/?class1=Portable&desc=Compass_1101&dev=1124&opt=180) · [Riferimento 1](https://www.fabcollectibles.com/tv-video/game-consoles/grid-compass.html) · [Riferimento 2](https://en.wikipedia.org/wiki/Grid_Compass) · [Riferimento 3](https://www.bonhams.com/_next/image.jpg?q=75&url=https%3A%2F%2Fimg1.bonhams.com%2Fimage%3Fsrc%3DImages%2Flive%2F2023-07%2F18%2F25280323-1-2.jpg&w=2400) · [Riferimento 4](https://cdn.rrauction.com/auction/684/3473957_2.jpg) · [Riferimento 5](https://www.bonhams.com/_next/image.jpg?q=75&url=https%3A%2F%2Fimg1.bonhams.com%2Fimage%3Fsrc%3DImages%2Flive%2F2023-07%2F18%2F25280323-1-1.jpg&w=2400) · [Riferimento 6](https://cdn.rrauction.com/auction/684/3473957_2.jpg)
+
+### [Poqet PC](https://zurillion.github.io/RetroAssets/#Poqet_PC) · Marzo 1990
+
+Versione originale nota come Classic, annunciata nell’ottobre 1989 e consegnata dal marzo successivo. Tastiera a 77 tasti, finestra LCD decentrata e guida alle funzioni sotto la cerniera. [Documentazione](https://www.bitsavers.org/pdf/poqet/Poqet_PC_Users_Guide_1989.pdf#page=127) · [Riferimento 1](https://history-computer.com/Library/PoqetPC_Users_Guide.pdf#page=62) · [Riferimento 2](https://www.bmason.com/PoqetPC/faq/poqetpc.html) · [Riferimento 3](https://www.oldcomputers.net/poqet-pc.html) · [Riferimento 4](https://preterhuman.net/blog/wp-content/uploads/2017/10/poqet2.jpg) · [Riferimento 5](https://1.bp.blogspot.com/-XbxgQFW0i8g/T4Sj2rgrKlI/AAAAAAAAAho/R-c4nhS6bWA/s1600/P1000877.JPG) · [Riferimento 6](https://oldcomputers.net/pics/poqet-pc-hand.jpg)
+
+### [Epson PX-8 Geneva](https://zurillion.github.io/RetroAssets/#Epson_PX8) · 1984
+
+Registratore a microcassetta a sinistra sotto l’LCD orientabile. Tastiera da 72 tasti, cursori arancio a croce, Return e Stop rossi. La vista chiusa comprende la copertura della tastiera. [Documentazione](https://www.atarimagazines.com/creative/v10n10/10_Epson_PX8_Geneva.php) · [Riferimento 1](https://oldcomputermuseum.com/epson_geneva.html) · [Riferimento 2](https://www.esocop.org/90/model.php?id=187) · [Riferimento 3](https://miro.medium.com/1%2A7cAvXwMrNtfe_bJuRu1ISw.png) · [Riferimento 4](https://leanpub.com/site_images1/ievolution/Epson_PX-8.jpg) · [Riferimento 5](https://retrocosm.net/wp-content/uploads/2010/07/20100729-_mg_7384-1.jpg)
+
+### [Toshiba Libretto 20](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_20) · Aprile 1996
+
+Modello distribuito in Giappone. Tastiera JIS da 88 tasti con kana e Invio alto, puntatore sulla cornice e doppio pulsante sul coperchio. [Documentazione](https://www.global.toshiba/ww/news/corporate/1996/04/pr1701.html) · [Riferimento 1](https://museum.ipsj.or.jp/en/computer/personal/0070.html) · [Riferimento 2](https://www.akamoz.jp/you/konjaku/kbd/Libretto-20.jpg) · [Riferimento 3](https://www.ilsoftware.it/app/uploads/2026/06/gentleos-linux-toshiba-libretto.jpg) · [Riferimento 4](https://i.ebayimg.com/images/g/KKQAAeSwBM9pYnVD/s-l1200.jpg)
+
+### [Toshiba Libretto 50CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_50CT) · Giugno 1997
+
+Pannello 640 × 480 e puntatore sulla cornice destra. Data del debutto internazionale. Tastiera statunitense da 80 tasti secondo la scheda Toshiba americana. [Documentazione](https://www.global.toshiba/ww/news/corporate/1997/06/pr0301.html) · [Riferimento 1](https://macdat.net/files/pdf/toshiba/specsheets/libretto_50ct.pdf#page=1) · [Riferimento 2](https://macdat.net/images/laptops/toshiba/libretto_50ct/keyboard.jpg) · [Riferimento 3](https://www.silverace.com/libretto/librettog.jpg) · [Riferimento 4](https://i.ebayimg.com/images/g/V5IAAeSwe8Fow2Y3/s-l960.jpg)
+
+### [Toshiba Libretto 100CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_100CT) · Febbraio 1998
+
+Pannello esteso a 800 × 480 e griglia spostata in basso. Tastiera statunitense da 80 tasti secondo la scheda Toshiba americana. [Documentazione](https://macdat.net/files/pdf/toshiba/specsheets/libretto_100ct.pdf#page=1) · [Riferimento 1](https://macdat.net/files/pdf/toshiba/service_manual/libretto_100ct.pdf#page=12) · [Riferimento 2](https://macdat.net/files/pdf/toshiba/brochures/libretto_100ct.pdf#page=2) · [Riferimento 3](https://2.bp.blogspot.com/-JOel7J2SdzQ/UzzCPRJMUyI/AAAAAAAABSM/9a9wl0Ad1wU/s1600/Toshiba-Libretto-100CT6.jpg) · [Riferimento 4](https://georgeharito.com/wp-content/uploads/2020/09/DSC_3038.jpg) · [Riferimento 5](https://i.ebayimg.com/images/g/zckAAeSwG-tpijwn/s-l960.jpg)
+
+### [IBM ThinkPad 701C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C) · Marzo 1995
+
+Modello TFT con tastiera TrackWrite americana da 85 tasti. Larghezza da aperto di 11,5″ contro i 9,7″ della scocca. Il dettaglio mostra le due sezioni riposte, separate e affiancate, in una sequenza illustrativa con coperchio rimosso. Le posizioni intermedie sono stimate. [Documentazione](https://www.infania.net/misc/psref/twbook.pdf#page=53) · [Riferimento 1](https://www.ibm.com/history/thinkpad) · [Riferimento 2](https://en.ysrl.org/butterfly/trackwrite.html) · [Riferimento 3](https://www.worldradiohistory.com/UK/Personal-Computer-World/90s/PCW-1995-08-S-OCR.pdf#page=132) · [Riferimento 4](https://images.computerhistory.org/revonline/images/102707367p-03-01.jpg?w=600) · [Riferimento 5](https://guide-images.cdn.ifixit.com/igi/XHpeWEMlNkFWdk62.medium) · [Riferimento 6](https://guide-images.cdn.ifixit.com/igi/cemxutc5jD1LAJPw.medium) · [Riferimento 7](https://iol-prod.appspot.com/image/888a414e3b33a7dec30f9f98b60980a071b67c8c%3Dw700) · [Riferimento 8](https://images.squarespace-cdn.com/content/v1/63169d07d9ceca6ac7df98c8/1663540240917-OY0KK5Q7JKTVL4HL05LL/IMG_0492.jpg)

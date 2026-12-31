@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 272 computer con tastiera separata e 314 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 272 computer con tastiera separata e 325 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -284,6 +284,8 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 ### Tastiere integrate
 
+Sul [ThinkPad 701C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C/apertura) la larghezza comprende entrambe le sezioni della TrackWrite aperta. I 292 mm sporgono dalla base da 246 mm di circa 23 mm per lato. Le misure arrotondano i 9,7″ e 11,5″ della [scheda IBM](https://www.infania.net/misc/psref/twbook.pdf#page=53).
+
 Per lo Z88 il passo stimato di 19 mm per 15 posizioni dà 285 mm, compresi gli spazi delle celle in gomma. La larghezza di 294 mm è quella del [manuale](https://cambridgez88.jira.com/wiki/spaces/UG/pages/35913799/Appendix%2BF%2B-%2BSpecification).
 
 Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono compresi i cursori e il tastierino, se presenti nel gruppo, inclusa la variante del TRS-80 con tastierino separato. I pulsanti di sistema esterni al gruppo restano esclusi. La misura può includere la cornice del gruppo o piccole sporgenze della scocca.
@@ -539,6 +541,17 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [HP Palmtop PC 620LX](https://zurillion.github.io/RetroAssets/#HP_620LX/tastiera) | 161 | 178 | 90,4% |
 | [HP Jornada 680](https://zurillion.github.io/RetroAssets/#HP_Jornada_680/tastiera) | 181 | 189 | 95,8% |
 | [HP Jornada 720](https://zurillion.github.io/RetroAssets/#HP_Jornada_720/tastiera) | 181 | 189 | 95,8% |
+| [Sharp PC-1500](https://zurillion.github.io/RetroAssets/#Sharp_PC1500/tastiera) | 185 | 195 | 94,9% |
+| [TRS-80 Pocket Computer](https://zurillion.github.io/RetroAssets/#Tandy_TRS80_PC1/tastiera) | 164 | 175 | 93,7% |
+| [HP-75C](https://zurillion.github.io/RetroAssets/#HP_75C/tastiera) | 232 | 257 | 90,3% |
+| [HP-71B](https://zurillion.github.io/RetroAssets/#HP_71B/tastiera) | 173 | 191 | 90,6% |
+| [GRiD Compass 1101](https://zurillion.github.io/RetroAssets/#GRiD_Compass1101/tastiera) | 271 | 292 | 92,8% |
+| [Poqet PC](https://zurillion.github.io/RetroAssets/#Poqet_PC/tastiera) | 216 | 223 | 96,9% |
+| [Epson PX-8 Geneva](https://zurillion.github.io/RetroAssets/#Epson_PX8/tastiera) | 282 | 297 | 94,9% |
+| [Toshiba Libretto 20](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_20/tastiera) | 199 | 210 | 94,8% |
+| [Toshiba Libretto 50CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_50CT/tastiera) | 199 | 210 | 94,8% |
+| [Toshiba Libretto 100CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_100CT/tastiera) | 199 | 210 | 94,8% |
+| [IBM ThinkPad 701C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C/tastiera) | 292 | 246 | 118,7% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

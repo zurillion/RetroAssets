@@ -68,6 +68,17 @@ export const pocket = {
   Motorola_Marco: ["newton", 240, 320, "Newton OS · Marco", "#9fb6a4", "marco"],
   Sony_MagicLink_PIC1000: ["magic", 480, 320, "Magic Cap · Desk", "#b0bba9", "sony"],
   Motorola_Envoy: ["magic", 480, 320, "Magic Cap · Desk", "#a5b3a5", "envoy"],
+  Sharp_PC1500: ["calc", 156, 7, "BASIC · 26 caratteri", "#bfbba4", "sharp"],
+  Tandy_TRS80_PC1: ["calc", 144, 8, "Level I BASIC · 24 caratteri", "#bcb053", "trs"],
+  HP_75C: ["calc", 160, 9, "BASIC · 32 caratteri", "#d3cdb3", "75"],
+  HP_71B: ["calc", 132, 8, "BASIC · 22 caratteri", "#c2bca4", "71"],
+  GRiD_Compass1101: ["grid", 320, 240, "GRiD-OS · Avvio", "#131416", ""],
+  Poqet_PC: ["dos", 640, 200, "MS-DOS · Poqet Tools", "#abb9a7", "poqet"],
+  Epson_PX8: ["dos", 480, 64, "CP/M 2.2 · Menu", "#94a7a5", "epson"],
+  Toshiba_Libretto_20: ["windows", 640, 480, "Windows 95 · Giappone", "#008080", "20"],
+  Toshiba_Libretto_50CT: ["windows", 640, 480, "Windows 95", "#008080", "50CT"],
+  Toshiba_Libretto_100CT: ["windows", 800, 480, "Windows 95", "#008080", "100CT"],
+  IBM_ThinkPad701C: ["windows", 640, 480, "Windows 3.11 · Program Manager", "#428285", "701C"],
   // profili
 };
 
@@ -405,6 +416,146 @@ export function pocketScreen(id) {
       break;
     }
     // fine 35
+    // inizio 36
+    case 'calc': {
+      const sample={sharp:'10 PRINT "PC-1500"',trs:'10 PRINT "TRS-80"',75:'Hello! :)',71:'10 DISP "HP-71B"'}[variant];
+      const unit=variant==='75'?5:6;
+      if(unit===5) art+='<g transform="scale(.833333 1)">';
+      txt(sample,0,h===9?1:0);
+      if(unit===5) art+='</g>';
+      if(variant!=='75') rect(sample.length*unit,h-1,5,1);
+      break;
+    }
+    case 'grid': {
+      const amber='#ff9f20';
+      art+='<g transform="translate(15 14)" fill="'+amber+'">'+
+        '<path d="M37 0H11Q0 0 0 12V42Q0 54 11 54H37V22H20V32H26V43H14Q11 43 11 39V15Q11 11 15 11H37Z"/>'+
+        '<path fill-rule="evenodd" d="M41 54V0H68Q80 0 80 13V20Q80 29 73 32L82 54H69L61 34H53V54ZM53 11V23H64Q68 23 68 18V15Q68 11 64 11Z"/>'+
+        '<path d="M85 0H97V11H85ZM85 15H97V54H85Z"/>'+
+        '<path fill-rule="evenodd" d="M102 54V0H133Q151 0 151 20V35Q151 54 133 54ZM114 11V43H130Q139 43 139 33V21Q139 11 130 11Z"/></g>';
+      break;
+    }
+    case 'dos': {
+      if(variant==='epson') {
+        txt('*** MENU screen ***   00/00/00 (SUN) 08:02:10    54.5K CP/M ver 2.2 B PAGE 1/1',1,0);
+        txt('B:PIP     COM     C:STAT    COM     C:SUBMIT  COM     C:XSUB    COM',1,16);
+        txt('C:FILINK  COM     C:TERM    COM     C:CONFIG  COM     B:BASIC   COM',1,24);
+        rect(0,16,6,8);txt('B',1,16,1,paper);
+        break;
+      }
+      art+='<g transform="scale(1.333333 1)">';
+      ['C:\\>dir',' Volume in drive C is POQET',' Directory of C:\\','','COMMAND  COM    25308   03-15-90   9:00a','AUTOEXEC BAT      160   03-15-90   9:00a','CONFIG   SYS       94   03-15-90   9:00a','POQET    <DIR>          03-15-90   9:00a','TOOLS    <DIR>          03-15-90   9:00a','        5 File(s)','','C:\\>'].forEach((s,i)=>txt(s,0,i*8));
+      rect(188,67,113,74);border(189,68,110,71,paper);rect(191,69,106,9,paper);
+      center('PoqetTools',244,70);
+      ['Calculator','Write','Schedule','Address','Talk','Options','Exit Tools'].forEach((s,i)=>{
+        if(i===0)rect(192,80,104,8,paper);
+        txt(s,202,81+i*8,1,i?paper:ink);
+      });
+      rect(0,191,480,9);txt('Select option           <Esc> to Exit                   Poqet Computer Corp.',4,192,1,paper);
+      art+='</g>';
+      break;
+    }
+    case 'windows': {
+      const old=variant==='701C',white='#ffffff',black='#000000',navy='#000080',silver='#c0c0c0',shadow='#808080';
+      const colors=['#ec3918','#6cbe23','#0078cf','#ffc400'];
+      if(variant==='20'){
+        art+='<defs><linearGradient id="sky95" x2="0" y2="1"><stop stop-color="#7197c4"/><stop offset=".69" stop-color="#c5e0f9"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>';
+        rect(0,0,640,480,'url(#sky95)');
+        for(let i=0;i<80;i++) {
+          const x=(i*67)%700,y=(i%2===0?102:320)+Math.round(51*Math.sin(i*2.7)+33*Math.cos(x/73));
+          art+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+(27+i%7*8)+'" ry="'+(11+i%6*4)+'" fill="white" opacity=".077"/>';
+        }
+        art+='<g transform="translate(250 90) rotate(-17) skewX(-5)">';
+        const wave=x=>12*Math.sin((x-30)*Math.PI/70);
+        for(let i=0;i<4;i++) {
+          const x=(i%2)*70,y=(i>>1)*65;
+          const path='M'+x+' '+(y+wave(x))+'q35 '+(x?-12:12)+' 70 '+(wave(x+70)-wave(x))+'v65q-35 '+(x?-12:12)+' -70 '+(wave(x)-wave(x+70))+'Z';
+          art+='<path d="'+path+'" stroke="#000" stroke-width="10" fill="'+colors[i]+'"/>';
+        }
+        for(let j=0;j<9;j++)for(let i=1;i<9;i++){
+          const x=-i*16,y=j*16+wave(x);
+          rect(x,y,14-i,14-i,(j===0||j===4||j===8||i%3===0)?black:colors[j<4?0:2]);
+        }
+        art+='</g>';
+        txt('Microsoft',113,273,3.8,black);txt('Windows',107,310,8.2,black);txt('95',464,310,8.2,'#164580');
+        rect(0,460,640,20,'#315291');for(let j=0;j<24;j++)rect(75+j*8,460,8,20,'rgb('+(35+4*j)+','+(86+6*j)+','+(144+4*j)+')');
+        break;
+      }
+      const relief=(x,y,a,b,inset=false)=>{
+        rect(x,y,a,b,silver);
+        move(x,y+b,'V'+y+'h'+a,inset?shadow:white,2);
+        move(x,y+b,'h'+a+'v-'+b,inset?white:black,2);
+      };
+      function win(x,y,a,b,title,body) {
+        relief(x,y,a,b);rect(x+4,y+4,a-8,b-8,body);rect(x+4,y+4,a-8,21,navy);
+        if(old) {
+          center(title,x+a/2,y+9,1.62,white);relief(x+5,y+5,18,18);rect(x+9,y+13,10,2,black);
+        } else {
+          rect(x+9,y+8,15,12,silver);rect(x+11,y+10,11,7,paper);txt(title,x+32,y+9,1.55,white);
+        }
+        for(let j=0;j<(old?2:3);j++) {
+          const xx=x+a-23-j*18;
+          relief(xx,y+6,15,15);const sym=old?(j?'l4 4 4-4':'l4 -4 4 4'):['l8 8m0-8l-8 8','h8v8h-8Z','m0 8h8'][j];
+          move(xx+3,y+(old?14:10),sym,black,1.8);
+        }
+      }
+      const app=(x,y,i)=>{
+        rect(x+2,y+3,33,30,shadow);
+        if(i===0||i===1){
+          rect(x,y,35,31,black);rect(x+1,y+1,33,29,i===0?'#ffe86c':silver);
+          if(i===0){rect(x+1,y+1,12,4,'#e28a16');move(x+1,y+11,'h33',black);rect(x+13,y+10,8,5,navy);}
+          else for(let j=0;j<4;j++){rect(x+5+7*j,y+4,2,22,navy);rect(x+3+7*j,y+6+4*(j%3),6,7,'#eb2824');}
+        }else if(i===4){
+          rect(x,y,34,31,black);txt('C:>',x+2,y+10,1.55,white);
+        }else{
+          rect(x,y,32,28,white);border(x,y,32,28,black);rect(x+1,y+1,30,5,navy);
+          icon(x+6,y+7,i,1.04,black);
+        }
+      };
+      if(old){
+        win(18,21,605,433,'Program Manager','#acacac');
+        rect(22,46,597,21,white);txt('File   Options   Window   Help',34,51,1.45,black);
+        win(44,82,551,218,'Main',white);
+        ['File Manager','Control Panel','Print Manager','Clipboard','MS-DOS Prompt','Windows Setup','Read Me','PIF Editor'].forEach((s,i)=>{
+          const x=114+i%4*135,y=124+86*(i>>2);app(x-16,y,i);
+          if(!i)rect(x-53,y+39,106,17,navy);
+          center(s,x,y+43,1.37,i?black:white);
+        });
+        ['Accessories','Games','Startup','Applications'].forEach((s,i)=>{
+          const x=116+i*134;app(x-16,347,5+i);center(s,x,390,1.37,black);
+        });
+      }else{
+        ['My Computer','Recycle Bin','My Briefcase'].forEach((s,i)=>{
+          const y=21+i*85;
+          if(!i){
+            relief(32,y,38,28);rect(37,y+4,29,19,black);rect(40,y+6,24,14,'#146e93');relief(29,y+29,44,6);
+          }else if(i===1){
+            rect(38,y+3,27,30,white);border(38,y+3,27,30,black);rect(35,y+2,33,4,silver);center('R',51,y+12,1.96,'#248637');
+          }else{rect(35,y+9,32,20,'#b88d53');icon(33,y-1,2,2,black);}
+          center(s,51,y+43,1.32,white);
+        });
+        const x=122,a=w-174;
+        win(x,53,a,290,'My Computer',white);rect(x+4,78,a-8,25,silver);
+        txt('File   Edit   View   Help',x+11,85,1.38,black);rect(x+5,103,a-10,2,shadow);
+        ['3 1/2 Floppy','(C:)','Control Panel','Printers','Dial-Up','Briefcase'].forEach((s,i)=>{
+          const gap=(a-36)/4,cx=Math.round(x+18+gap*(.5+i%4)),y=126+87*(i>>2);
+          if(i<2){
+            relief(cx-18,y+15,37,16);rect(cx-13,y+20,26,3,black);rect(cx+9,y+26,5,3,'#168021');
+            if(!i){rect(cx-11,y-1,23,20,navy);rect(cx-7,y,15,7,silver);rect(cx-7,y+11,15,7,white);}
+          }else app(cx-16,y,[0,0,1,2,4,0][i]);
+          center(s,cx,y+40,1.31,black);
+          if(i===0||i===4)center(i===0?'(A:)':'Networking',cx,y+53,1.31,black);
+        });
+        relief(x+5,317,a-10,20,true);txt('6 object(s)',x+12,322,1.19,black);
+        rect(0,451,w,29,silver);rect(0,451,w,2,white);relief(3,455,71,22);
+        colors.forEach((v,i)=>rect(10+(i%2)*8,459+(i>>1)*8,7,7,v));
+        txt('Start',31,461,1.35,black);relief(83,455,170,22,true);txt('My Computer',100,461,1.35,black);
+        relief(w-90,455,87,23,true);txt('10:20 AM',w-79,461,1.34,black);
+      }
+      break;
+    }
+
+    // fine 36
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }

@@ -58,7 +58,7 @@ Per 203 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 586 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 597 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -70,7 +70,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 919 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 380 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 930 disegni, varianti comprese. Su 535 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 391 hanno il display integrato. Su Programma 101, Micral N, Altair e IMSAI si accendono le spie. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -301,6 +301,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1980 | [Hewlett-Packard HP-85](https://zurillion.github.io/RetroAssets/#HP_85) · [Tavola e fonti](PERCORSI.md) |
 | Marzo 1980 | [Philips P2000M](https://zurillion.github.io/RetroAssets/#Philips_P2000M) · [Fonti](PHILIPS.md) |
 | Aprile 1980 | [Nintendo Game & Watch Ball](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBall) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Luglio 1980 | [TRS-80 Pocket Computer](https://zurillion.github.io/RetroAssets/#Tandy_TRS80_PC1) · [Tavola e fonti](MOBILI.md) |
 | Dicembre 1980 | [Nintendo Computer TV-Game](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_ComputerTV) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | 1981 | [Philips P2000T](https://zurillion.github.io/RetroAssets/#Philips_P2000T) · [Fonti](PHILIPS.md) |
 | 1981 | [Sharp MZ-80B · aprile in Giappone](SERIE.md#sharp--mz-x1-e-x68000) |
@@ -324,6 +325,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1981 | [Nintendo Game & Watch Octopus](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWOctopus) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Dicembre 1981 | [Acorn BBC Micro Model B](https://www.computinghistory.org.uk/det/1345/Acorn-BBC-Micro-Model-B/) · lancio nel Regno Unito |
 | Dicembre 1981 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A) · 16 KB, avvio senza DFS. La scocca è comune al B. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCMicros.html). |
+| Dicembre 1981 | [Sharp PC-1500](https://zurillion.github.io/RetroAssets/#Sharp_PC1500) · [Tavola e fonti](MOBILI.md) |
 | 1982 | [Sharp X1](SERIE.md) |
 | 1982 | [Olivetti M20 · presentazione del 31 marzo](SERIE.md) |
 | 1982 | [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7) · AZERTY a membrana. [Fonti](THOMSON.md). |
@@ -337,12 +339,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1982 | [Entex Adventure Vision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Entex_Adventure_Vision) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1982 | [Kaypro II](https://zurillion.github.io/RetroAssets/#Kaypro_II) · [Tavola e fonti](PERCORSI.md) |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
+| Aprile 1982 | [GRiD Compass 1101](https://zurillion.github.io/RetroAssets/#GRiD_Compass1101) · [Tavola e fonti](MOBILI.md) |
 | Giugno 1982 | [Nintendo Game & Watch · Donkey Kong](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_DK52) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
 | Luglio 1982 | [Epson HX-20](https://zurillion.github.io/RetroAssets/#Epson_HX20) · [Tavola e fonti](PERCORSI.md) |
 | Agosto 1982 | [Commodore 64](https://computerhistory.org/events/impact-commodore-64-25th-anniversary/), [Dragon 32](https://www.computinghistory.org.uk/det/10396/Dragon-32-Released/) |
 | Agosto 1982 | [ColecoVision](https://zurillion.github.io/RetroAssets/?catalogo=console#ColecoVision) · [Configurazione e fonti](CONSOLE.md) |
 | Settembre 1982 | [Jupiter ACE](OTTO-BIT.md) · Annuncio della vendita per corrispondenza. |
+| Settembre 1982 | [HP-75C](https://zurillion.github.io/RetroAssets/#HP_75C) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1982 | [NEC PC-9801](https://zurillion.github.io/RetroAssets/#NEC_PC9801) · [Tavola e fonti](PERCORSI.md) |
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
 | Novembre 1982 | [Atari 5200 SuperSystem](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_5200) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
@@ -397,6 +401,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1984 | [Tandy 1000](https://zurillion.github.io/RetroAssets/#Tandy_1000) · [Tavola e fonti](PERCORSI.md) |
 | 1984 | [Elektronika BK-0010](https://zurillion.github.io/RetroAssets/#Elektronika_BK0010) · [Tavola e fonti](PERCORSI.md) |
 | 1984 | [Psion Organiser I](https://zurillion.github.io/RetroAssets/#Psion_OrganiserI) · [Tavola e fonti](MOBILI.md) |
+| 1984 | [Epson PX-8 Geneva](https://zurillion.github.io/RetroAssets/#Epson_PX8) · [Tavola e fonti](MOBILI.md) |
 | Gennaio 1984 | [Apple Macintosh](https://zurillion.github.io/RetroAssets/#Macintosh_128K) · Il disegno del 128K vale anche per il 512K di settembre 1984 e il 512Ke beige di aprile 1986. I tre modelli USA hanno la stessa vista frontale con mela incassata e tastiera M0110. La data in galleria indica il debutto del primo. [Cronologia e varianti hardware](https://earlymacintosh.org/). |
 | Gennaio 1984 | [Commodore SX-64](https://zurillion.github.io/RetroAssets/#Commodore_SX-64) · [CES con il nome SX-64](https://www.commodore.ca/gallery/magazines/gazette/Compute-Gazette-Issue-79.pdf#page=20). [Unità frontale sul sostegno](https://www.zimmers.net/cbmpics/csx64s.html) con CRT a colori da 5″ spento, vano superiore e floppy da 5¼″. [Tastiera USA](https://commons.wikimedia.org/wiki/File:Commodore_SX-64.jpg) vista dall’alto. Scala e cavo stimati. |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
@@ -404,6 +409,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Gennaio 1984 | [Apple Lisa 2/5](https://zurillion.github.io/RetroAssets/#Lisa_2_5) · ProFile esterno da 5 MB. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
 | Gennaio 1984 | [Apple Lisa 2/10](https://zurillion.github.io/RetroAssets/#Lisa_2_10) · Disco interno Widget da 10 MB. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
 | Febbraio 1984 | [Oric Atmos](https://www.computinghistory.org.uk/det/527/oric-atmos/) · versione da 48 KB, presentata a gennaio al [Which Computer? Show](https://www.defence-force.org/computing/oric/library/lib_magazine/oricowner/files/OricOwner_06.pdf#page=5) |
+| Febbraio 1984 | [HP-71B](https://zurillion.github.io/RetroAssets/#HP_71B) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1984 | [Apple IIc](https://www.apple2history.org/history/ah08/) · presentato negli Stati Uniti il 24 aprile |
 | Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore 16](https://www.commodore.ca/gallery/magazines/ahoy/Ahoy-issue-09.pdf#page=7), [Commodore 116](https://retronomicon.wordpress.com/2011/06/24/commodore-c-116/) e [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · per i tre Commodore si usa la data di presentazione al CES di giugno. Il Plus/4 era stato annunciato a gennaio come Commodore 264 |
 | Luglio 1984 | [Nintendo Game & Watch Boxing](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBoxing) · [Configurazione e fonti](CONSOLE.md#nintendo) |
@@ -570,6 +576,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1990 | [Amstrad ALT-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ALT386SX) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1990 | [Atari STacy 2 e 4](https://www.atarimuseum.de/stacy.htm) · disponibilità professionale USA dopo il debutto britannico di dicembre 1989 |
 | Marzo 1990 | [Apple Macintosh IIfx](https://zurillion.github.io/RetroAssets/#Macintosh_IIfx) · [Presentato il 19 marzo](https://support.apple.com/en-ca/112196). Versione con due lettori da 1,44 MB nel cabinet largo a sei slot. |
+| Marzo 1990 | [Poqet PC](https://zurillion.github.io/RetroAssets/#Poqet_PC) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1990 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000_varianti) · Presentazione del desktop. Per il [3000UX](https://www.tuhs.org/Usenet/comp.unix.amiga/1991-January/000084.html) si indica una consegna documentata entro gennaio 1991, con UNIX in beta, distinta dal [modello del 1990](https://www.esocop.org/model.php?id=291). [3000T](https://ftp.fau.de/aminet/mags/misc/amigaguidemagazine59.pdf#page=13) da ottobre 1991. Torre di fronte, tastiera dall’alto. Vani e cavi sono ricostruzioni indicative. [Fonte](https://amigaland.com/dataz/press_magazine/Amiga_World/Originals_PDF/Amiga_World_Vol_06_06_1990_Jun.pdf#page=21) |
 | Settembre 1990 | [Acorn Archimedes A540](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A540) · ARM3 e SCSI, debutto in fiera secondo Acorn. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/DN/Acorn_DevNL20.pdf). |
 | Settembre 1990 | [NeXTcube](https://zurillion.github.io/RetroAssets/#NeXTcube) · Annuncio del 68040 a 25 MHz, disponibilità prevista per novembre. [Fonti](NEXT.md). |
@@ -745,6 +752,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1995 | [Nintendo Game Boy · Play It Loud! · Trasparente](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Game_Boy_Clear) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1995 | [Amstrad PC9486i](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486i) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Marzo 1995 | [Amstrad PC9555i](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9555i) · [Tavola e fonti](AMSTRAD-PC.md) |
+| Marzo 1995 | [IBM ThinkPad 701C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1995 | [Apple Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580) · [Presentato il 3 aprile](https://support.apple.com/en-us/112226). Configurazione con lettore CD-ROM a cassetto e Apple Keyboard II M0487 USA, scelta per il confronto con gli altri LC. Il [monitor differisce da quello del 575](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_580.html). Per LC 580 e Macintosh TV la scala segue le dimensioni Apple. Curvature, tinte, scritte e percorso del cavo sono stimati dalle foto. |
 | Aprile 1995 | [Power Macintosh 5200/75 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5200) · [Scheda Apple](https://support.apple.com/en-us/112109). Per gli all-in-one della serie 5000 la scala del computer segue le misure Apple. Ho usato la [AppleDesign Keyboard](https://i0.wp.com/applerescueofdenver.com/wp-content/uploads/apple-design-kybd-A-1.jpg) USA come riferimento comune, anche per le finiture nere. Curvature, fori delle griglie, caratteri, tinte e percorso del cavo sono stimati dalle fotografie. |
 | Aprile 1995 | [Nintendo Super Famicom con Satellaview](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Satellaview) · [Configurazione e fonti](CONSOLE.md#nintendo) |
@@ -779,6 +787,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1996 | [Power Macintosh 7600](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7600) · [Scheda tecnica](https://everymac.com/systems/apple/powermac/specs/powermac_7600_120.html) · Apple Multiple Scan 17 Display, 7.5.3 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Aprile 1996 | [Pilot 1000](https://zurillion.github.io/RetroAssets/#Palm_Pilot_1000) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1996 | [Pilot 5000](https://zurillion.github.io/RetroAssets/#Palm_Pilot_5000) · [Tavola e fonti](MOBILI.md) |
+| Aprile 1996 | [Toshiba Libretto 20](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_20) · [Tavola e fonti](MOBILI.md) |
 | Giugno 1996 | [Nintendo 64](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_64) · [Configurazione e fonti](CONSOLE.md) |
 | Luglio 1996 | [Nintendo Game Boy Pocket · Argento · prima serie](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GameBoyPocket_Silver) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Agosto 1996 | [Macintosh Performa 5400/180](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5400_180) · [Data Apple](https://support.apple.com/en-la/112357) e [finitura nera documentata dal Centre for Computing History](https://www.computinghistory.org.uk/det/3416/Apple-Macintosh-Performa-5400-180/). La targhetta Performa lo distingue dal Power Macintosh. |
@@ -812,12 +821,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Maggio 1997 | [Acorn A7000+](https://zurillion.github.io/RetroAssets/#Acorn_A7000plus) · ARM7500FE, configurazione con lettore CD. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A7000%2B.html). |
 | Giugno 1997 | [Twentieth Anniversary Macintosh](https://zurillion.github.io/RetroAssets/#Twentieth_Anniversary_Macintosh) · [Data e dimensioni Apple](https://support.apple.com/en-ca/112062). LCD spento, sportello verticale del CD-ROM, unità bassi Bose e tastiera USA con poggiapolsi e trackpad estraibile. |
 | Giugno 1997 | [Psion Series 5](https://zurillion.github.io/RetroAssets/#Psion_Series5_5) · [Tavola e fonti](MOBILI.md) |
+| Giugno 1997 | [Toshiba Libretto 50CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_50CT) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1997 | [Nintendo New-Style Super NES](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_SNES101) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Novembre 1997 | [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_dt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Novembre 1997 | [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower) · [Scheda tecnica](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_233_mt.html) · Apple Multiple Scan 17 Display, 8.0 a 832 × 624, AppleDesign Keyboard M2980 USA. |
 | Novembre 1997 | [PowerBook G3 Kanga](https://zurillion.github.io/RetroAssets/#PowerBook_G3_Kanga) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook_g3/specs/powerbook_g3_1st.html) · LCD 12,1″ colore attivo, 800 × 600, Mac OS 8.0, trackpad. |
 | Novembre 1997 | [Apple Newton MessagePad 2100](https://zurillion.github.io/RetroAssets/#Apple_Newton_2100) · [Tavola e fonti](MOBILI.md) |
 | 1998 | [Sony PlayStation · PAL · DualShock](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&monitor=0#Sony_PlayStation_DualShock) · [Configurazione e fonti](CONSOLE.md#playstation) |
+| Febbraio 1998 | [Toshiba Libretto 100CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_100CT) · [Tavola e fonti](MOBILI.md) |
 | Marzo 1998 | [Nintendo Super Famicom Jr.](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_SFCJr) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 1998 | [HP Palmtop PC 620LX](https://zurillion.github.io/RetroAssets/#HP_620LX) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1998 | [Power Macintosh G3 All-in-One](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_AIO) · [Scheda Apple](https://support.apple.com/en-tm/112283). Il Molar Mac con [Zip opzionale a sinistra, floppy a destra e doppia presa per cuffie](https://www.wap.org/journal/molarmac/), CRT spento e AppleDesign Keyboard USA. Per entrambi i disegni la scala delle unità segue le misure Apple. Tinte, curvature, dimensioni delle tastiere, scritte e percorsi dei cavi sono stimati dalle foto. |

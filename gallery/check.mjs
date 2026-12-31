@@ -373,6 +373,7 @@ for (const card of list) {
       'Psion_OrganiserI', 'Psion_OrganiserII_CM', 'Psion_OrganiserII_XP', 'Psion_OrganiserII_LZ', 'Acorn_PocketBook_I', 'Psion_Series5_5Green', 'Psion_netBook',
       'EO_Communicator',
       'EO_Communicator_880',
+      'Epson_PX8',
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -905,6 +906,17 @@ for(const id of others){
     'HP_620LX': 75,
     'HP_Jornada_680': 73,
     'HP_Jornada_720': 73,
+    'Sharp_PC1500': 65,
+    'Tandy_TRS80_PC1': 57,
+    'HP_75C': 64,
+    'HP_71B': 55,
+    'GRiD_Compass1101': 57,
+    'Poqet_PC': 77,
+    'Epson_PX8': 72,
+    'Toshiba_Libretto_20': 88,
+    'Toshiba_Libretto_50CT': 80,
+    'Toshiba_Libretto_100CT': 80,
+    'IBM_ThinkPad701C': 85,
     // fine percorsi
   };
   if (seriesKeys[id]) {

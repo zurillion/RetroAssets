@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Portatili e computer tascabili](MOBILI.md) · Per il PX-8 è indicato solo l’anno. Il PC-1500 e il Libretto 20 raffigurano esemplari giapponesi. Per il Compass 1101 la scheda comandi è successiva al debutto. La sequenza TrackWrite del 701C è illustrativa. Le schermate di esempio non riproducono un avvio reale.
+
 - [Computer a penna](MOBILI.md) · Il mese commerciale dell’EO 880 resta incerto. Le proporzioni del modello più grande, la cover dello Sharp PI-7100 e alcuni comandi del GRiDPad derivano anche da esemplari della stessa famiglia. Le schermate di PenPoint, Magic Cap e Newton OS illustrano funzioni tipiche.
 
 - [Pilot, Palm e Handspring](MOBILI.md) · Le varianti che cambiano solo per la memoria possono avere un frontale identico. Le differenze di applicazione sul display servono da esempio. Le serigrafie dei primi lotti, i vani interni sotto le plastiche traslucide e le basi HotSync sono ricostruzioni visive. Le date privilegiano le prime consegne.
