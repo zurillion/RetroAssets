@@ -1395,8 +1395,30 @@ for(const id of others){
     const parts=id==='TI_74'?['logo','tastiera']:['logo'];
     for (const part of parts) {
       const detail=read('SVG/More/'+id+'_'+part+'.svg').toString().split('</defs>').at(-1).split('</svg>')[0].trim();
-      for (const path of ['SVG/'+id+'.svg','SVG/Accesi/'+id+'_acceso.svg'])
-        check(detail && read(path).toString().includes(detail),path+' · differenza dal dettaglio '+part);
+      for (const path of ['SVG/'+id+'.svg','SVG/Accesi/'+id+'_acceso.svg']) {
+        const svg=read(path).toString();
+        if (id==='TI_74') {
+          check(detail && svg.includes(detail),path+' · differenza dal dettaglio '+part);
+          continue;
+        }
+        // La piastrina e le verticali dei tre pannelli convergono sull'asse della calotta.
+        const badge=svg.split('<g id="marchio-gp"')[1]?.split('<g id="schermo">')[0] || '';
+        const corners=badge.match(/id="piastrina-gp" d="M([\d. L]+)Z"/)?.[1].split(/[ L]/).map(Number) || [];
+        const [left,top,right,,r,bottom,l]=corners;
+        const slope=(x,y)=>(512-x)/(5200-y);
+        const aligned=(x,X)=>Math.abs(x+(bottom-top)*slope(x,top)-X)<.001;
+        check(corners.length===8 && right>left && bottom>top && aligned(left,l) && aligned(right,r),
+          path+' · prospettiva della piastrina GP');
+        const ink=s=>s.split('<g id="sigla-gp"').at(-1).split('</g></g>').at(0).replace(/ transform="[^"]+"/g,'');
+        check(ink(badge)===ink(detail),path+' · tracciati del marchio GP');
+        const matrices=[...badge.matchAll(/transform="matrix\(([^)]+)\)"/g)];
+        check(matrices.length===17 && matrices.every(([,m],i)=>{
+          const [sx,b,dx,sy,x,y]=m.split(' ').map(Number);
+          // La sigla è centrata in (95,65), i glifi del nome hanno origine sulla lettera.
+          return sx>0 && sy>0 && b===0 && x>l && x<right && y>top && y<bottom &&
+            Math.abs(dx/sy-slope(i?x:x+95*sx,y))<.00001;
+        }),path+' · proiezione della sigla e delle lettere GP');
+      }
     }
   }
   if (id==='TI_74') {

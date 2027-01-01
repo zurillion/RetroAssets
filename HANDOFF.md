@@ -12,7 +12,7 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 - **[KIM-1 e MK14](PERCORSI2.md)** · Conserva i due pettini laterali, i 22 integrati e la separazione fra indirizzo e dato del KIM-1. Nell’MK14 con memoria espansa, il processore è in IC1 accanto al quarzo e l’INS8154 in IC8 in alto. Le piste rappresentano il lato componenti. Verifica gli ingrandimenti e l’allineamento dei segmenti in `gallery/percorsi-desktop.mjs` dopo ogni modifica ai display.
 
-- **[General Processor Modello T](COMPUTER.md)** · Esemplare bordeaux con piano metallico, marchio GP a due fasce continue con scritta minuscola ricostruita dal primo piano, frecce in colonna e BRK accanto a Shift. L’intera tastiera usa la proiezione del piano. Conserva l’avvio a 64 colonne sul vetro nelle due viste accese.
+- **[General Processor Modello T](COMPUTER.md)** · Esemplare bordeaux con piano metallico, marchio GP a due fasce continue con scritta minuscola ricostruita dal primo piano, frecce in colonna e BRK accanto a Shift. La piastrina, la sigla e le singole lettere seguono la fuga dei pannelli superiori in (512, 5200). Mantieni il dettaglio del logo frontale e la tastiera nella proiezione del piano metallico. Conserva l’avvio a 64 colonne sul vetro nelle due viste accese.
 
 - **Kit Z80** · I due moduli separati hanno la stessa scala di 5 unità SVG per mm. Le piste lato componenti seguono le scansioni e i rilievi di Andrea Genovese. Conserva le posizioni di piazzole, pin e tacche nei particolari e nelle viste accese. [Fonti](COMPUTER.md#computer-italiani-da-tavolo-in-kit-e-portatili).
 
