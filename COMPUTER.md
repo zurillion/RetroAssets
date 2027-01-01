@@ -1,0 +1,15 @@
+# Altre famiglie di personal computer
+
+Le tavole sono disegni vettoriali originali. Le misure relative e gli impasti di colore sono stimati dalle fotografie. I monitor rappresentano abbinamenti compatibili o illustrativi. Le schermate mostrano esempi statici di utilizzo. Le sigle dei tasti sono tracciati indipendenti dai font del dispositivo.
+
+## Sorcerer, Lynx, Einstein e M5
+
+Per il Sorcerer uso il 1978 dello Smithsonian, senza ricavare il mese di distribuzione dalla presentazione di aprile. Il Lynx segue la [data commerciale del museo di Cambridge](https://www.computinghistory.org.uk/det/72724/Camputers-Lynx-48K/) dopo le previsioni natalizie. Per il TC-01 la fonte documenta l’estate. Per M5 distinguo l’annuncio giapponese di ottobre dalla [vendita in novembre](https://www.suruga-ya.jp/product/detail/148009887). [Il marchio CGL](https://www.theregister.com/on-prem/2013/04/23/sord-drawn-the-story-of-the-m5-micro/1262565) è documentato nel 1983. Le microlegende BASIC sul M5 e le coppie grafiche sul bordo dei tasti Einstein sono approssimazioni fotografiche. Il monitor esterno è esemplificativo. Il frontale dei lettori del TC-01 e la scritta sul labbro del Sorcerer si consultano separatamente.
+
+| Modello | Edizione | Scelte del disegno | Materiali |
+|---|---|---|---|
+| [Exidy Sorcerer](https://zurillion.github.io/RetroAssets/?split=1&power=1#Exidy_Sorcerer) | 1978 | Versione con marchio Exidy, tastierino separato, doppio Reset e ingresso ROM-PAC laterale. Il fregio anteriore è visibile nel dettaglio frontale. | [Scheda](<https://postalmuseum.si.edu/object/nmah_334653>) · [Foto](<https://www.digibarn.com/collections/systems/exidy-sorcerer/index.html>) |
+| [Camputers Lynx 48K](https://zurillion.github.io/RetroAssets/?split=1&power=1#Camputers_Lynx_48K) | Marzo 1983 | Scocca grigio caldo, tasti nocciola, comandi rossi e stemma metallico con cinque quadrati colorati. | [Scheda](<https://www.computinghistory.org.uk/det/72724/Camputers-Lynx-48K/>) · [Foto](<https://www.ebay.co.uk/itm/143563847935>) |
+| [Tatung Einstein TC-01](https://zurillion.github.io/RetroAssets/?split=1&power=1#Tatung_Einstein_TC01) | Estate 1984 | Tastiera con simboli sulla parete anteriore dei tasti, tasto Enter rosso e mensola del monitor. Nel dettaglio frontale un drive da 3″ e un vano libero. | [Scheda](<https://www.tatungeinstein.co.uk/front/computer.html>) · [Foto](<https://www.ebay.com/itm/206112186451>) |
+| [Sord M5](https://zurillion.github.io/RetroAssets/?split=1&power=1#Sord_M5_JP) | Novembre 1982 | Edizione giapponese a coperchio chiuso con bordo giallo, legenda BASIC, simboli grafici e barra Space laterale. | [Scheda](<https://museum.ipsj.or.jp/en/computer/personal/0089.html>) · [Foto](<https://www.retrobug.org/system/sord_m5>) |
+| [CGL M5](https://zurillion.github.io/RetroAssets/?split=1&power=1#Sord_M5_CGL) | 1983 | Edizione britannica Computer Games Limited, tasti sagomati e segni grafici azzurri. | [Scheda](<https://www.computinghistory.org.uk/det/2427/cgl-sord-m5/>) · [Foto](<https://www.web8bits.com/Marcas/Sord/English/M5.html>) |

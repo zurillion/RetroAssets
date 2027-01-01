@@ -484,6 +484,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      "Exidy_Sorcerer", "Tatung_Einstein_TC01", "Sord_M5_CGL",
       "Sega_Master_System_II", "Sega_Mega_Drive_II", "Sega_Mega_Drive_GenesisII", "Sega_Mega_Drive_Genesis3",
       "Sega_MegaCD_II", "Sega_Saturn_us2", "Atari_2600_Light", "Atari_5200_Two",
       "Mattel_Intellivision_II", "INTV_SystemIII", "Magnavox_Odyssey2", "Magnavox_Odyssey100",

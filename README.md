@@ -24,6 +24,9 @@ Ricostruzioni vettoriali di home computer e console. Scegli un modello, ingrandi
 
 ## Consultazione
 
+[Altre famiglie di personal computer](COMPUTER.md) raccoglie i modelli, le fonti e le note sui disegni.
+
+
 La barra in alto apre i cataloghi [Computer](https://zurillion.github.io/RetroAssets/), [Console](https://zurillion.github.io/RetroAssets/?catalogo=console), [Tastiere](https://zurillion.github.io/RetroAssets/?catalogo=tastiere) e [Controller](https://zurillion.github.io/RetroAssets/?catalogo=controller). Ogni scheda di periferica corrisponde a un abbinamento con un sistema. Filtra per tipo, marchio o anno del sistema. Con **Mostra sistema** passi dalla periferica alla tavola completa.
 
 Fra i controller trovi il [volante del Telstar Arcade](https://zurillion.github.io/RetroAssets/?catalogo=controller#Coleco_Telstar_Arcade/volante), joystick, comandi a disco e a manopole, gamepad, mouse, il [gamepad del CD32](https://zurillion.github.io/RetroAssets/?catalogo=controller#Amiga_CD32/comandi), la trackball, il trackpad e il Vector Pad. Le frecce scorrono i risultati filtrati. Dal dettaglio puoi ingrandire il disegno, scaricare l’SVG o passare a un’altra vista.
@@ -64,7 +67,7 @@ Per 410 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 971 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 976 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -76,7 +79,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 1495 disegni, varianti comprese. Su 862 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 617 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1500 disegni, varianti comprese. Su 867 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 617 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Il catalogo riunisce [217 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [486 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le sette [schede condivise](CONSOLE.md#console-e-computer) mantengono le stesse viste in Computer e in Console. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [185 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. I [Game & Watch](CONSOLE.md#game--watch) sono disponibili come [14 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=0) oppure come [63 modelli](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=1) in ordine cronologico. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -310,6 +313,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1978 | [Olivetti P6066](https://zurillion.github.io/RetroAssets/#Olivetti_P6066) · [Tavola e fonti](SERIE3.md#olivetti) |
 | 1978 | [Atari 2600 · Light Sixer](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Light) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1978 | [Magnavox Odyssey²](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey2) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| 1978 | [Exidy Sorcerer](https://zurillion.github.io/RetroAssets/?split=1&power=1#Exidy_Sorcerer) · [Tavola e fonti](COMPUTER.md) |
 | Gennaio 1978 | [IBM 5110 Model 1](https://zurillion.github.io/RetroAssets/#IBM_5110_1) · [Tavola e fonti](SERIE3.md#ibm) |
 | Gennaio 1978 | [IBM 5110 Model 2](https://zurillion.github.io/RetroAssets/#IBM_5110_2) · [Tavola e fonti](SERIE3.md#ibm) |
 | Febbraio 1978 | [Science of Cambridge MK14](https://zurillion.github.io/RetroAssets/#Science_of_Cambridge_MK14) · [Tavola e fonti](PERCORSI2.md) |
@@ -412,6 +416,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1982 | [Atari 5200 SuperSystem](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_5200) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Novembre 1982 | [Fujitsu FM-7](https://zurillion.github.io/RetroAssets/#Fujitsu_FM7) · [Tavola e fonti](PERCORSI2.md) |
 | Novembre 1982 | [Nintendo Game & Watch · Mickey & Donald · DM-53](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_DM53) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Novembre 1982 | [Sord M5](https://zurillion.github.io/RetroAssets/?split=1&power=1#Sord_M5_JP) · [Tavola e fonti](COMPUTER.md) |
 | Dicembre 1982 | [Nintendo Game & Watch · Green House · GH-54](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_GH54) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | 1983 | [Sharp MZ-721 · ottobre nel Regno Unito](SERIE.md) |
 | 1983 | [IBM 5160 XT e PCjr · annunci di marzo e novembre](SERIE.md) |
@@ -435,12 +440,14 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1983 | [Mattel Intellivision · Intellivision II](https://zurillion.github.io/RetroAssets/?catalogo=console#Mattel_Intellivision_II) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1983 | [Philips Videopac G7200](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7200) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1983 | [Philips Videopac+ G7400](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7400) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| 1983 | [CGL M5](https://zurillion.github.io/RetroAssets/?split=1&power=1#Sord_M5_CGL) · [Tavola e fonti](COMPUTER.md) |
 | Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
 | Gennaio 1983 | [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1) · Due lettori Twiggy e ProFile esterno. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
 | Marzo 1983 | [Atari 1200XL](https://www.atarimuseum.de/xl.htm) · primo modello della serie XL. Le proporzioni della scocca seguono le [specifiche Atari del dicembre 1982](https://atarimuseum.ctrl-alt-rees.com/computers/8bits/1200xl/1200XL_Test_Spec-23DEC82.pdf#page=2), la disposizione dei comandi è ricavata dalle fotografie |
 | Marzo 1983 | [Nintendo Game & Watch · Donkey Kong II · JR-55](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_JR55) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Marzo 1983 | [Nintendo Game & Watch · Mario Bros. · MW-56](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWBros) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Marzo 1983 | [Camputers Lynx 48K](https://zurillion.github.io/RetroAssets/?split=1&power=1#Camputers_Lynx_48K) · [Tavola e fonti](COMPUTER.md) |
 | Aprile 1983 | [Osborne Executive](OSBORNE.md) · Presentazione. |
 | Aprile 1983 | [TRS-80 Model 4](https://zurillion.github.io/RetroAssets/#TRS-80_M4) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
 | Aprile 1983 | [Nintendo Game & Watch · Donkey Kong Jr. · CJ-71](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWTableTop_CJ71) · [Configurazione e fonti](CONSOLE.md#game--watch) |
@@ -503,6 +510,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1984 | [NEC PC-6601SR](https://zurillion.github.io/RetroAssets/#NEC_PC6601SR) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1984 | [Sharp X1 turbo](https://zurillion.github.io/RetroAssets/#Sharp_X1_X1turbo) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1984 | [Fujitsu FM-77](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77) · [Tavola e fonti](SERIE3.md#giappone) |
+| Estate 1984 | [Tatung Einstein TC-01](https://zurillion.github.io/RetroAssets/?split=1&power=1#Tatung_Einstein_TC01) · [Tavola e fonti](COMPUTER.md) |
 | Gennaio 1984 | [Apple Macintosh](https://zurillion.github.io/RetroAssets/#Macintosh_128K) · Il 128K, il 512K e il 512Ke beige condividono il frontale USA con mela incassata e tastiera M0110. Ora hanno date e schede distinte. [Cronologia e varianti hardware](https://earlymacintosh.org/). |
 | Gennaio 1984 | [Commodore SX-64](https://zurillion.github.io/RetroAssets/#Commodore_SX-64) · [CES con il nome SX-64](https://www.commodore.ca/gallery/magazines/gazette/Compute-Gazette-Issue-79.pdf#page=20). [Unità frontale sul sostegno](https://www.zimmers.net/cbmpics/csx64s.html) con CRT a colori da 5″ spento, vano superiore e floppy da 5¼″. [Tastiera USA](https://commons.wikimedia.org/wiki/File:Commodore_SX-64.jpg) vista dall’alto. Scala e cavo stimati. |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |

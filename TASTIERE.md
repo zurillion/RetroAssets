@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 557 computer con tastiera separata e 414 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 557 computer con tastiera separata e 419 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -582,6 +582,11 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [CGL M5](https://zurillion.github.io/RetroAssets/#Sord_M5_CGL/tastiera) | 770 | 894 | 86,1% |
+| [Sord M5](https://zurillion.github.io/RetroAssets/#Sord_M5_JP/tastiera) | 770 | 894 | 86,1% |
+| [Tatung Einstein TC-01](https://zurillion.github.io/RetroAssets/#Tatung_Einstein_TC01/tastiera) | 699 | 1020 | 68,5% |
+| [Camputers Lynx 48K](https://zurillion.github.io/RetroAssets/#Camputers_Lynx_48K/tastiera) | 792 | 900 | 88,0% |
+| [Exidy Sorcerer](https://zurillion.github.io/RetroAssets/#Exidy_Sorcerer/tastiera) | 1001 | 1100 | 91,0% |
 | [Philips Videopac G7000](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7000/tastiera) | ≈ 222 | ≈ 318 | 69,7% |
 | [Mattel Aquarius](https://zurillion.github.io/RetroAssets/#Mattel_Aquarius/tastiera) | ≈ 202 | ≈ 340 | 59,5% |
 | [Cambridge Z88](https://zurillion.github.io/RetroAssets/#Cambridge_Z88/tastiera) | 285 | 294 | 96,9% |

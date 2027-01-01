@@ -356,6 +356,11 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+  "Sord_M5_CGL":556,
+  "Sord_M5_JP":556,
+  "Tatung_Einstein_TC01":852,
+  "Camputers_Lynx_48K":790,
+  "Exidy_Sorcerer":966,
     "Fujitsu_FM8":980,
     "NEC_PC6001_mkII":730,
     "NEC_PC6001_Originale":686,

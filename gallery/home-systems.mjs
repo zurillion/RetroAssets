@@ -311,3 +311,13 @@ pair("DEC52",'Digital · CRT a colori',{
 pair("NeXTMega",'NeXT MegaPixel Display 17″',{
   nx22: "NeXTcube_Dimension",
 });
+
+pair("Trinitron","Sony Trinitron",{
+  exidy: "Exidy_Sorcerer",
+  sord: "Sord_M5_JP Sord_M5_CGL"
+});
+
+pair("Ferguson","Ferguson TX",{
+  lynx48: "Camputers_Lynx_48K",
+  einstein: "Tatung_Einstein_TC01"
+});

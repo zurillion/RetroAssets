@@ -7,6 +7,10 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  exidy:['Exidy Standard Monitor',64,30,'#e6e9eb','#16191b','#16191b'],
+  lynx48:['Lynx BASIC',32,31,white,black,black],
+  einstein:['Tatung MOS',40,24,white,'#382ea1','#382ea1',6],
+  sord:['Sord BASIC-I',32,24,white,'#254397','#254397'],
   alto:['Xerox Alto · Executive',76,101,black,'#eceee3','#eceee3',8,8],
   ibm5100:['IBM 5100 · BASIC',64,16,'#c8e9ff','#111818','#111818',8,12],
   hp85:['HP-85 · BASIC',32,16,'#d7f0ff','#10151b','#10151b',8,12],
@@ -239,6 +243,17 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'exidy':
+      lines(0,0,'EXIDY STANDARD MONITOR','','VERSION 1.0','COPYRIGHT (C) 1978 BY EXIDY INC.','','THE TOP OF RAM IS 7FFF HEX.','STACK BEGINS FROM 7F90 HEX.','','>');
+      block(1,8); break;
+    case 'einstein':
+      center(8,'*** EINSTEIN ***');
+      center(11,'Insert disc in drive 0'); center(12,'and press Ctrl-BREAK to load');
+      center(16,'TATUNG/XTAL MOS'); break;
+    case 'sord':case 'lynx48':
+      line(0,0,'LIST'); line(0,2,'10 PRINT "'+(key==='sord'?'SORD M5':'LYNX 48K')+'"');
+      line(0,4,'RUN'); line(0,5,key==='sord'?'SORD M5':'LYNX 48K');
+      block(0,7); break;
     case 'mz80b':
       line(0,0,'** MONITOR SB-1510 **');
       rect(0,2*ch+3,33*cw,2,fg);

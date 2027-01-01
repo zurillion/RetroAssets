@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **[Sorcerer, Lynx, Einstein e M5](COMPUTER.md)** · Nella scheda del Sorcerer il fregio è nel frontale. Sul TC-01 la mensola copre le unità in pianta. Conserva i due marchi e le legende distinte del M5.
+
 - **[Game & Watch](CONSOLE.md#game--watch)** · 60 classici, Ball RGW-001 e due anniversari. Le 11 famiglie e i tre modelli singoli conservano gli indirizzi storici. Usa la sigla di serie per i nuovi prefissi. I 15 Multi Screen hanno un dettaglio doppio e due indipendenti. Le legende sono tracciati. I display a segmenti usano data-projected-lcd nel disegno, quelli a colori usano gallery/console-screen.mjs. Verifica la coppia, i due dettagli e le varianti accese.
 
 - **[Apple USB](TASTIERE.md)** · Verifica insieme M2452, M7803 e A1048 sui 34 abbinamenti. Mantieni `piano-usb` e `matrice-usb` nella stessa proiezione. Il controllo misura ingombri e sovrapposizioni e confronta i dettagli con l’insieme spento e acceso. Per le torri e il Mac mini rigenera anche le composizioni con monitor.

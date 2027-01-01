@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Tatung_Einstein_TC01","Tatung","Tatung Einstein TC-01","#d4be99","","","","Regno Unito"],
+  ["Camputers_Lynx_48K","Camputers","Camputers Lynx 48K","#be9c77","","","","Regno Unito"],
+  ["Exidy_Sorcerer","Exidy","Exidy Sorcerer","#c49869","","","","USA"],
+  ["Sord_M5","Sord","Sord M5","#9aa999","","","RetroAssets Sord M5 CGL M5"],
   ["Sega_MarkIII","Sega","Sega Mark III","#6d92b4","","","Console Ingresso frontale per le My Card e pulsante Pause giallo. "],
   ["Sega_MegaCD","Sega","Sega Mega-CD","#6d92b4","","","Console Sega Mega-CD "],
   ["Sega_32X","Sega","Sega Mega Drive 32X","#6d92b4","","","Console Sega Mega Drive 32X "],
@@ -817,6 +821,7 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  "Sord_M5": {"cover":"JP","comparison":"logo","variants":[["JP","Sord M5","#d8b454","Sord Computer Systems","Giappone","M-5"],["CGL","CGL M5","#559994","CGL Home Computer","Regno Unito","CGL M5"]]},
   Sega_SG1000: {
     pageId: "Sega_SG1000_varianti", cover: "", comparison: null, sharedParts: false,
     variants: [
@@ -2794,6 +2799,12 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  "Sord_M5_CGL": "1983",
+  "Sord_M5_JP": "1982-11",
+  "Tatung_Einstein_TC01": "1984",
+  "Camputers_Lynx_48K": "1983-03",
+  "Exidy_Sorcerer": "1978",
+  "Sord_M5": "1982-11",
   Sega_SG1000_II: "1984-07",
   Sega_MarkIII: "1985-10",
   Sega_Master_System_JP: "1987-10",
