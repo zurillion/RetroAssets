@@ -16,7 +16,10 @@ function pair(display, name, profiles) {
       models.push(id);
     }
   }
-  if(display) homeDisplays[display]={name,models};
+  if(display) {
+    const group=homeDisplays[display] ??= {name,models:[]};
+    group.models.push(...models);
+  }
 }
 pair(null,null,{
   petOrig: 'Commodore_PET_2001_Sanyo Commodore_PET_2001_Blue Commodore_PET_2001_Black',
@@ -181,3 +184,21 @@ for (const [id,[scene,display]] of Object.entries(gameSystems)) {
   home[id]=scene;
   if (display) homeDisplays[display].models.push(id);
 }
+
+pair(null,null,{
+  percorso: "IBM_5110_1 IBM_5110_2 IBM_5120 IBM_PS2_25_8086 IBM_PS2_25_286 IBM_PS2_25_SX IBM_PS2_Portable_P70 IBM_PS2_Portable_P75 IBM_5140 IBM_PS2_L40SX IBM_PS2_CL57SX IBM_PS2_N33SX IBM_PS2_N51SX IBM_ThinkPad_300 IBM_ThinkPad_700C_Mono IBM_ThinkPad_720C IBM_ThinkPad_750C IBM_ThinkPad_755CD IBM_ThinkPad_760CD IBM_ThinkPad_500 IBM_ThinkPad_220 IBM_ThinkPad_850 IBM_ThinkPad_360 IBM_ThinkPad_365XD IBM_ThinkPad_700T IBM_ThinkPad701C_S",
+});
+
+pair("IBM5154",'IBM 5154 Enhanced Color Display',{
+  iAT: "IBM_5162",
+});
+
+pair("IBM8513",'IBM 8513',{
+  psvga: "IBM_PS2_30_286 IBM_PS2_35_SX IBM_PS2_40SX IBM_PS2_50_Z IBM_PS2_55SX IBM_PS2_57_SX IBM_PS2_65SX IBM_PS2_70_486",
+  percorso: "IBM_PS2_53 IBM_PS2_56_SLC IBM_PS2_E IBM_PS2_57_Ultimedia IBM_PS2_56_486 IBM_PS2_35_SLC",
+});
+
+pair("IBM8514",'IBM 8514',{
+  percorso: "IBM_PS2_76 IBM_PS2_77 IBM_PS2_85",
+  psvga: "IBM_PS2_90XP IBM_PS2_95XP",
+});

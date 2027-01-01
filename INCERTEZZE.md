@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [IBM](SERIE3.md#ibm) · Mese da confermare per IBM PS/2 Model 56 486SLC3, IBM PS/2 N33 SX, IBM PS/2 N51 SX, IBM ThinkPad 500, IBM ThinkPad 220, IBM ThinkPad 850, IBM ThinkPad 360. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
+
 - [Gamma Apple](APPLE-GAMMA.md) · Manca il mese per Europlus e Bell & Howell. La presenza dei Macintosh ED, Plus ED e SE SuperDrive è attestata con precisione diversa a seconda del mercato. Per LC 630 e 9500/132 la cronologia segue il documento Apple sulle presentazioni. Restano da verificare alcune serigrafie dei Power Macintosh venduti in Giappone, la posizione del marchio DOS sul Quadra 610 e i vani opzionali sui server. Gli schermi riproducono scene illustrative.
 
 - [Macintosh Performa](PERFORMA.md) · Apple cita il 576 tra i modelli compatibili con Macintosh Processor Upgrade. La sua targhetta e il 1994 sono ricostruzioni basate sulla serie 570. La brochure australiana del 5300 Director’s Edition permette di attribuirgli il 1995, ma il mese di distribuzione resta incerto. Le date del 6200CD e del 6300CD seguono le rispettive schede Apple. Il documento dedicato distingue date, dotazioni dei singoli mercati e tastiere rappresentative.

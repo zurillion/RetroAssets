@@ -109,6 +109,7 @@ const sets={z88,z88Tiny,mz80b,appleEarly:{'@':'3844545c404038','^':'103844000000
     7c42427c484442 78444242424478 7e404078404040 3c42021c02423c 3c42423c42423c`),'*':'00185438541800'},
   gem:{...terminal,...atari},acorn:{...terminal,...atari,'^':'10386c00000000','$':'103c5038147810'}};
 export function bitmap(c,style,width=8){
+  if(width===6 && c==='$') return [32,120,160,112,40,240,32];
   if(width===6 && c==='©') return [120,132,180,164,180,132,120];
   const bytes=sets[style]?.[c];
   if(bytes) return bytes.match(/../g).map(v=>parseInt(v,16));

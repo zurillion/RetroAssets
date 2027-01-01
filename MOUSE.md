@@ -1,6 +1,6 @@
 # Mouse e proporzioni
 
-Il mouse è presente su 344 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Sono disponibili 315 dettagli. Le configurazioni che usano lo stesso mouse possono condividerne il disegno. Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
+Il mouse è presente su 366 configurazioni della [galleria](https://zurillion.github.io/RetroAssets/). Sono disponibili 337 dettagli. Le configurazioni che usano lo stesso mouse possono condividerne il disegno. Il dettaglio **Mouse** mostra il modello da vicino e permette di scaricarne l’SVG. Nelle tavole complete si conserva la scala del computer sia con il monitor sia senza.
 
 Le misure sono larghezza × lunghezza del corpo in millimetri, escluso il cavo. Per i modelli Commodore e per i mouse ottici Apple le misure sono stime. Gli abbinamenti descrivono una configurazione tipica, con possibili variazioni per lotto, paese e periodo di vendita.
 

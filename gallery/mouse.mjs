@@ -152,6 +152,7 @@ function type(id) {
   if (id==='Sharp_CompactXVI') return 'xvi';
   if (id==='Sharp_X68000') return 'x68';
   if (id==='Be_BeBox') return 'ps2';
+  if (/^IBM_PS2_(Portable_|L40|CL57|N33|N51)/.test(id)) return;
   if (id.startsWith('IBM_PS2_')) return 'ps2';
   if (id.startsWith('Apple_IIGS')) return 'adb';
   if (id.startsWith('NeXT')) return id.startsWith('NeXTstationTurbo')?'nextADB':'next';

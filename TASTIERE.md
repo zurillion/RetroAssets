@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 417 computer con tastiera separata e 347 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 442 computer con tastiera separata e 367 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -141,6 +141,31 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [HP Integral PC](https://zurillion.github.io/RetroAssets/#HP_Integral/tastiera) | 420 | 420 | 100,0% |
 | [Coleco ADAM](https://zurillion.github.io/RetroAssets/#Coleco_ADAM/tastiera) | 360 | 462 | 77,9% |
 | [Xerox 8010 Star Information System](https://zurillion.github.io/RetroAssets/#Xerox_Star/tastiera) | 535 | 358 | 149,4% |
+| [IBM PS/2 Model 25](https://zurillion.github.io/RetroAssets/#IBM_PS2_25_8086/tastiera) | 380 | 350 | 108,6% |
+| [IBM PS/2 Model 25 286](https://zurillion.github.io/RetroAssets/#IBM_PS2_25_286/tastiera) | 380 | 350 | 108,6% |
+| [IBM PS/2 Model 25 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_25_SX/tastiera) | 380 | 350 | 108,6% |
+| [IBM PC XT 286 5162](https://zurillion.github.io/RetroAssets/#IBM_5162/tastiera) | 492 | 504 | 97,6% |
+| [IBM PS/2 Model 30 286](https://zurillion.github.io/RetroAssets/#IBM_PS2_30_286/tastiera) | 492 | 406 | 121,2% |
+| [IBM PS/2 Model 35 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_35_SX/tastiera) | 492 | 406 | 121,2% |
+| [IBM PS/2 Model 40 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_40SX/tastiera) | 492 | 406 | 121,2% |
+| [IBM PS/2 Model 50 Z](https://zurillion.github.io/RetroAssets/#IBM_PS2_50_Z/tastiera) | 492 | 360 | 136,7% |
+| [IBM PS/2 Model 53](https://zurillion.github.io/RetroAssets/#IBM_PS2_53/tastiera) | 492 | 360 | 136,7% |
+| [IBM PS/2 Model 55 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_55SX/tastiera) | 492 | 406 | 121,2% |
+| [IBM PS/2 Model 56 SLC](https://zurillion.github.io/RetroAssets/#IBM_PS2_56_SLC/tastiera) | 492 | 360 | 136,7% |
+| [IBM PS/2 Model 57 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_57_SX/tastiera) | 492 | 406 | 121,2% |
+| [IBM PS/2 Model 65 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_65SX/tastiera) | 492 | 318 | 154,7% |
+| [IBM PS/2 Model 70 486](https://zurillion.github.io/RetroAssets/#IBM_PS2_70_486/tastiera) | 492 | 360 | 136,7% |
+| [IBM PS/2 Model 76](https://zurillion.github.io/RetroAssets/#IBM_PS2_76/tastiera) | 492 | 360 | 136,7% |
+| [IBM PS/2 Model 77](https://zurillion.github.io/RetroAssets/#IBM_PS2_77/tastiera) | 492 | 406 | 121,2% |
+| [IBM PS/2 Model 85](https://zurillion.github.io/RetroAssets/#IBM_PS2_85/tastiera) | 492 | 243 | 202,5% |
+| [IBM PS/2 Model 90 XP 486](https://zurillion.github.io/RetroAssets/#IBM_PS2_90XP/tastiera) | 492 | 438 | 112,3% |
+| [IBM PS/2 Model 95 XP 486](https://zurillion.github.io/RetroAssets/#IBM_PS2_95XP/tastiera) | 492 | 243 | 202,5% |
+| [IBM PS/2 E](https://zurillion.github.io/RetroAssets/#IBM_PS2_E/tastiera) | 380 | 305 | 124,6% |
+| [IBM PS/2 Model 57 Ultimedia](https://zurillion.github.io/RetroAssets/#IBM_PS2_57_Ultimedia/tastiera) | 492 | 406 | 121,2% |
+| [IBM PS/2 Model 56 486SLC3](https://zurillion.github.io/RetroAssets/#IBM_PS2_56_486/tastiera) | 492 | 360 | 136,7% |
+| [IBM PS/2 Model 35 SLC](https://zurillion.github.io/RetroAssets/#IBM_PS2_35_SLC/tastiera) | 492 | 406 | 121,2% |
+| [IBM PS/2 P70](https://zurillion.github.io/RetroAssets/#IBM_PS2_Portable_P70/tastiera) | 466 | 465 | 100,2% |
+| [IBM PS/2 P75](https://zurillion.github.io/RetroAssets/#IBM_PS2_Portable_P75/tastiera) | 466 | 465 | 100,2% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -725,6 +750,26 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [MOS Technology KIM-1](https://zurillion.github.io/RetroAssets/#MOS_KIM1/tastiera) | 60.5 | 208 | 29,1% |
 | [Processor Technology Sol-20](https://zurillion.github.io/RetroAssets/#Processor_Technology_Sol20/tastiera) | 414 | 483 | 85,7% |
 | [Olivetti P6060](https://zurillion.github.io/RetroAssets/#Olivetti_P6060/tastiera) | 477 | 650 | 73,4% |
+| [IBM 5110 Model 1](https://zurillion.github.io/RetroAssets/#IBM_5110_1/tastiera) | 357 | 460 | 77,6% |
+| [IBM 5110 Model 2](https://zurillion.github.io/RetroAssets/#IBM_5110_2/tastiera) | 357 | 460 | 77,6% |
+| [IBM 5120](https://zurillion.github.io/RetroAssets/#IBM_5120/tastiera) | 357 | 570 | 62,6% |
+| [IBM PC Convertible 5140](https://zurillion.github.io/RetroAssets/#IBM_5140/tastiera) | 328 | 369 | 88,9% |
+| [IBM PS/2 L40 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_L40SX/tastiera) | 306 | 318 | 96,2% |
+| [IBM PS/2 CL57 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_CL57SX/tastiera) | 318 | 330 | 96,4% |
+| [IBM PS/2 N33 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_N33SX/tastiera) | 285 | 297 | 96,0% |
+| [IBM PS/2 N51 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_N51SX/tastiera) | 293 | 305 | 96,1% |
+| [IBM ThinkPad 300](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_300/tastiera) | 286 | 298 | 96,0% |
+| [IBM ThinkPad 700](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_700C_Mono/tastiera) | 285 | 297 | 96,0% |
+| [IBM ThinkPad 720C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_720C/tastiera) | 285 | 297 | 96,0% |
+| [IBM ThinkPad 750C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_750C/tastiera) | 285 | 297 | 96,0% |
+| [IBM ThinkPad 755CD](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_755CD/tastiera) | 285 | 297 | 96,0% |
+| [IBM ThinkPad 760CD](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_760CD/tastiera) | 285 | 297 | 96,0% |
+| [IBM ThinkPad 500](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_500/tastiera) | 249 | 261 | 95,4% |
+| [IBM ThinkPad 220](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_220/tastiera) | 231 | 243 | 95,1% |
+| [IBM ThinkPad 850](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_850/tastiera) | 306 | 318 | 96,2% |
+| [IBM ThinkPad 360](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_360/tastiera) | 285 | 297 | 96,0% |
+| [IBM ThinkPad 365XD](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_365XD/tastiera) | 285 | 297 | 96,0% |
+| [IBM ThinkPad 701CS](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C_S/tastiera) | 292 | 246 | 118,7% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

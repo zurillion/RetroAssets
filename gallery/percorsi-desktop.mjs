@@ -1,6 +1,11 @@
 // Esempi di interfaccia e sessioni dimostrative alla risoluzione logica.
 import {fixed} from './screen-type.mjs';
 
+const externalDisplays=new Set([
+  "IBM_PS2_53", "IBM_PS2_56_SLC", "IBM_PS2_76", "IBM_PS2_77", "IBM_PS2_85", "IBM_PS2_E", "IBM_PS2_57_Ultimedia", "IBM_PS2_56_486", "IBM_PS2_35_SLC",
+  // monitor esterni
+]);
+
 export const percorsi = {
   Olivetti_Envision_P75: ["olipilot", 640, 480, "OliPilot · Ingresso", "#ebe2d5", ""],
   Be_BeBox: ["be", 800, 600, "BeOS · Tracker", "#285592", ""],
@@ -25,6 +30,41 @@ export const percorsi = {
   Processor_Technology_Sol20: ["sol", 512, 208, "SOLOS · Terminale", "#102520", ""],
   Olivetti_P6060: ["p6060", 256, 16, "Plasma · 32 caratteri", "#280e08", ""],
   Xerox_Star: ["star", 1024, 808, "Star · Documenti e cartelle", "#c1c6c2", ""],
+  'IBM_5110_1': ["ibasic", 512, 192, "BASIC · 64 colonne", "#101c1b", ""],
+  'IBM_5110_2': ["ibasic", 512, 192, "BASIC · 64 colonne", "#101c1b", ""],
+  'IBM_5120': ["ibasic", 512, 192, "BASIC · 64 colonne", "#101c1b", ""],
+  'IBM_PS2_25_8086': ["command", 640, 400, "MS-DOS 3.30", "#101923", "#b0d7eb"],
+  'IBM_PS2_25_286': ["command", 640, 480, "MS-DOS 5.0", "#101923", "#b0d7eb"],
+  'IBM_PS2_25_SX': ["command", 640, 480, "MS-DOS 5.0", "#101923", "#b0d7eb"],
+  'IBM_PS2_53': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_56_SLC': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_76': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_77': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_85': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_E': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_57_Ultimedia': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_56_486': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_35_SLC': ["command", 640, 400, "MS-DOS 5.00", "#0c1015", "#d8d9d1"],
+  'IBM_PS2_Portable_P70': ["command", 640, 480, "MS-DOS 4.00", "#29141a", "#ea6a26"],
+  'IBM_PS2_Portable_P75': ["command", 640, 480, "MS-DOS 5.00", "#29141a", "#ffa55a"],
+  'IBM_5140': ["command", 640, 200, "MS-DOS 3.20", "#adb5a0", "#273338"],
+  'IBM_PS2_L40SX': ["command", 640, 480, "MS-DOS 5.00", "#a1a79a", "#232a32"],
+  'IBM_PS2_CL57SX': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'IBM_PS2_N33SX': ["command", 640, 480, "MS-DOS 5.00", "#a1a79a", "#232a32"],
+  'IBM_PS2_N51SX': ["command", 640, 480, "MS-DOS 5.00", "#a1a79a", "#232a32"],
+  'IBM_ThinkPad_300': ["command", 640, 480, "MS-DOS 6.00", "#a1a79a", "#232a32"],
+  'IBM_ThinkPad_700C_Mono': ["command", 640, 480, "MS-DOS 6.00", "#a1a79a", "#232a32"],
+  'IBM_ThinkPad_720C': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'IBM_ThinkPad_750C': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'IBM_ThinkPad_755CD': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'IBM_ThinkPad_760CD': ["winretro", 800, 600, "Windows 95", "#067e7e", ""],
+  'IBM_ThinkPad_500': ["command", 640, 480, "MS-DOS 6.00", "#a1a79a", "#232a32"],
+  'IBM_ThinkPad_220': ["command", 640, 480, "MS-DOS 6.00", "#a1a79a", "#232a32"],
+  'IBM_ThinkPad_850': ["aix", 640, 480, "AIX · aixterm", "#3c5a75", ""],
+  'IBM_ThinkPad_360': ["command", 640, 480, "MS-DOS 6.00", "#a1a79a", "#232a32"],
+  'IBM_ThinkPad_365XD': ["winretro", 800, 600, "Windows 95", "#067e7e", ""],
+  'IBM_ThinkPad_700T': ["penpoint", 640, 480, "PenPoint · Notebook", "#a6ac9c", ""],
+  'IBM_ThinkPad701C_S': ["winretro", 640, 480, "Windows 3.11", "#297484", ""],
   // profili
 };
 
@@ -321,12 +361,73 @@ export function percorsoScreen(id) {
     }
 
     // fine 44
+    case 'ibasic':
+    case 'command':
+    case 'terminal47': {
+      const c=variant||'#dcebcf', basic=type==='ibasic';
+      const textRows=basic?['    LOAD','    0100 FOR I=1 TO 5','    0110 PRINT I,I*I','    0120 NEXT I','    0130 END','    RUN','          1         1','          2         4','          3         9','          4        16','          5        25','    END','    _']:
+        type==='terminal47'?label.split(' · ')[0].split('/'):
+        ['','C:\\>VER','',''+label.split(' · ')[0].replace('DOS ','DOS Version '),'','C:\\>DIR','',' Volume in drive C is SYSTEM',' Directory of C:\\','','COMMAND  COM','AUTOEXEC BAT','CONFIG   SYS','DOS          <DIR>','','C:\\>_'];
+      const size=Math.max(1,Math.floor(w/382));
+      const dy=h/(basic?16:h<120?8:25);
+      art+='<g transform="scale(1 '+(dy/(size*10))+')">';
+      textRows.forEach((s,i)=>txt(s,size*4,(i+.16)*10*size,size,c));
+      art+='</g>';
+      break;
+    }
+    case 'winretro':
+    case 'penpoint':
+    case 'aix': {
+      const pen=type==='penpoint',unix=type==='aix';
+      const modern=label.includes('95')||label.includes('98');
+      const white=pen?'#d8dcc7':'#ffffff',face=pen?'#a1a494':'#c3c4c6',blue=pen?'#353b38':'#02087d';
+      const win=(x,y,a,b,title,body)=>{
+        rect(x+3,y+3,a,b,'#101019');
+        rect(x,y,a,b,face);
+        border(x,y,a,b,'#12151c',0,1.3);
+        rect(x+4,y+4,a-8,20,blue);
+        center(title,x+a/2,y+7,2,white);
+        rect(x+5,y+5,18,17,face);
+        move(x+9,y+13,'h10',ink,2);
+        [0,1].forEach(i=>{rect(x+a-43+19*i,y+5,18,17,face);move(x+a-38+i*19,y+13,'h8',ink,1.3)});
+        rect(x+5,y+26,a-10,b-32,body);
+      };
+      if(pen){
+        win(33,21,w-71,h-47,'Notebook',white);
+        txt('Page     Edit     View     Arrange     Help',51,54,2);
+        for(let i=0;i<11;i++){move(55,100+i*29,'h500','#83877a',1);rect(564,87+i*29,23,20,face,3);}
+        txt('Table of Contents',77,108,3);txt('1   Notes',77,170,2);txt('2   Calendar',77,228,2);
+        stroke('M80 279q22 15 46-17t35 2q-9 24-37 52q40-43 75-44',ink,2.4);
+      }else if(unix){
+        win(50,39,w-108,h-133,'aixterm','#141726');
+        ['AIX Version 4','','$ uname -s','AIX','$ ls','bin      dev      home     tmp      usr','$ _'].forEach((s,i)=>txt(s,67,86+i*24,2,'#dde4df'));
+        rect(110,h-67,w-220,51,face,3);for(let i=0;i<8;i++)icon(126+45*i,h-57,i,1.18);
+      }else{
+        const x=36,y=28;
+        win(x,y,w-72,h-98,modern?'My Computer':'Program Manager',modern?white:face);
+        rect(x+6,y+26,w-84,22,white);
+        txt(modern?'File   Edit   View   Help':'File   Options   Window   Help',x+15,y+29,2,'#080809');
+        if(!modern)win(66,98,w-132,Math.min(203,h-174),'Main',white);
+        const icons=modern?['Drive A','Drive C','Control Panel','Printers']:['File Manager','Control Panel','Print Manager','Clipboard','MS-DOS Prompt','Windows Setup'];
+        icons.forEach((s,i)=>{
+          const dx=modern?116+i*131:138+(i%4)*120,dy=modern?104:140+Math.floor(i/4)*75;
+          rect(dx-17,dy,34,27,'#9295ac');rect(dx-15,dy+2,29,23,white);
+          icon(dx-13,dy+3,i,1,blue);
+          if(!i)rect(dx-41,dy+32,82,13,blue);
+          center(s,dx,dy+34,1,i?ink:white);
+        });
+        if(modern){rect(0,h-31,w,31,face);border(3,h-28,77,24,'#434346');txt('Start',11,h-24,2);txt('12:00',w-51,h-21,1)}
+        else ['Accessories','Games','Startup'].forEach((s,i)=>{icon(83+101*i,h-134,i+2,1.17);center(s,96+101*i,h-100,1)});
+        stroke('M381 255v25l7-7 6 10 4-2-6-10h10Z',ink,2);
+      }
+      break;
+    }
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }
   // I CRT della collezione usano un'apertura centrata. I pannelli integrati
   // e i due schermi creati per Envision e BeBox hanno coordinate da 0 a 100.
-  const standardCRT=['sega','pc8001','fm7','mtx','adam','sol'].includes(type);
+  const standardCRT=externalDisplays.has(id)||['sega','pc8001','fm7','mtx','adam','sol'].includes(type);
   const bezel=standardCRT ? '<rect x="-261" y="-193" width="522" height="386" rx="18" fill="'+paper+'"/>' : '';
   const aperture=standardCRT ? 'x="-226" y="-166" width="452" height="332"' : 'width="100" height="100"';
   return bezel+'<svg '+aperture+' viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-label="'+label+'"><defs>'+font.defs()+'</defs>'+art+'</svg>';

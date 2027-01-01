@@ -26,6 +26,26 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  'IBM_5162':[405],
+  'IBM_PS2_30_286':[329, false, true],
+  'IBM_PS2_35_SX':[329, false, true],
+  'IBM_PS2_40SX':[329, false, true],
+  'IBM_PS2_50_Z':[329, false, true],
+  'IBM_PS2_53':[329, false, true],
+  'IBM_PS2_55SX':[329, false, true],
+  'IBM_PS2_56_SLC':[329, false, true],
+  'IBM_PS2_57_SX':[329, false, true],
+  'IBM_PS2_65SX':[329, true, true],
+  'IBM_PS2_70_486':[329, false, true],
+  'IBM_PS2_76':[425, false, true],
+  'IBM_PS2_77':[425, false, true],
+  'IBM_PS2_85':[425, true, true],
+  'IBM_PS2_90XP':[425, false, true],
+  'IBM_PS2_95XP':[425, true, true],
+  'IBM_PS2_E':[329, false, true],
+  'IBM_PS2_57_Ultimedia':[329, false, true],
+  'IBM_PS2_56_486':[329, false, true],
+  'IBM_PS2_35_SLC':[329, false, true],
   SGI_O2:[485,true,true], Be_BeBox:[420,true,true], Olivetti_Envision_P75:[562],
   Sun_3_60:[478,false,true], Sun_SPARCstation_1:[410,false,true], Sun_SPARCstation_IPC:[410,false,true],
   Sun_SPARCstation_10:[487,false,true], Sun_SPARCstation_20:[487,false,true], Sun_Ultra_1:[487,false,true],
@@ -126,7 +146,7 @@ function keyboardCable(id,h,kw,cw,offset) {
 function desktopStation(id,view) {
   const [width,side=false,mouse=false]=desks[id];
   const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
-  const kb=id.startsWith('Sharp_')
+  const kb=['Sharp_X68000','Sharp_X1','Sharp_CompactXVI','Sharp_MZ2500'].includes(id)
     ? device('SVG/'+id,'kb',null,1,'tastiera-inclinata')
     : device('SVG/More/'+id+'_tastiera','kb',null,1);
   const tv=device('gallery/monitors/'+view.display,'crt',width);
@@ -144,7 +164,7 @@ function desktopStation(id,view) {
   const half=Math.ceil(Math.max(span,kb.width)/2)+6;
   const offset=side?(pc.width+18)/2:0;
   const wire=keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
-  const frontPort=id.startsWith('Sharp_') || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
+  const frontPort=['Sharp_X68000','Sharp_X1','Sharp_CompactXVI','Sharp_MZ2500'].includes(id) || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
   let body=frontPort?'':wire;
   body+='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
   body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+(frontPort?wire:'')+kb.at(h+15);
