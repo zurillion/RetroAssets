@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **[Compaq Contura Aero 4/25](https://zurillion.github.io/RetroAssets/#Compaq_Contura_Aero_4_25)** · La tastiera USA chiara a 76 tasti è l’ultimo gruppo della base (tastiera-aero). La cerniera e gli indicatori restano sopra la fila Esc. Il controllo automatico confronta la matrice con il dettaglio nelle due viste, accesa e spenta, come per l’Echos.
+
 - **[Apple](SERIE3.md#apple)** · Aggiunti 196 profili a configurazioni esistenti. I desktop visti dall’alto usano la quota del frontale. Verificare sempre le proporzioni con Mostra monitor attivo e disattivo.
 
 - **[Workstation](SERIE3.md#workstation)** · 33 configurazioni. Vedi riferimenti, dettagli e limiti delle ricostruzioni.

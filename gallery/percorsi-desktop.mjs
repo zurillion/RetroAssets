@@ -152,7 +152,7 @@ export const percorsi = {
   'Compaq_LTE_Elite_4_50CX': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   'Compaq_LTE_5000': ["winretro", 640, 480, "Windows 95", "#067e7e", ""],
   'Compaq_Contura_3_25': ["command", 640, 480, "MS-DOS 5.00", "#354153", "#d7e4f3"],
-  'Compaq_Contura_Aero_4_25': ["command", 640, 480, "MS-DOS 5.00", "#697370", "#20292b"],
+  'Compaq_Contura_Aero_4_25': ["command", 640, 480, "MS-DOS 5.00", "#243458", "#b4c6de"],
   'Compaq_Presario_425': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   'Compaq_Presario_433': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   'Compaq_Presario_460': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],

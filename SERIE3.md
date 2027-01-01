@@ -688,7 +688,7 @@ Colore · trackball. [Fonte](https://www.macdat.net/files/pdf/compaq/service_man
 
 ### [Compaq Contura Aero 4/25](https://zurillion.github.io/RetroAssets/#Compaq_Contura_Aero_4_25) · 1994
 
-Subnotebook · monocromatico. [Fonte](https://www.computinghistory.org.uk/det/32328/Compaq-Contura-2820D/) · [Riscontro 1](https://remember.the-aero.org/aero/ads/compaq1.htm) · [Riscontro 2](https://arvutimuuseum.ut.ee/index.php?id=172&m=eksponaadid)
+La versione monocromatica ha le scritte sul lato sinistro della cornice del display da 8″. La zona sopra la tastiera ospita la cerniera, le spie e il tasto di accensione. Sulla destra del poggiapolsi si trova la trackball Easy-Point. Le frecce sono disposte a T rovesciata. Ho ricostruito la tastiera USA a 76 tasti e le legende secondarie azzurre. Sono indicativi alcuni simboli Fn, la curvatura del poggiapolsi, il colore a riposo del display e il lato esterno del coperchio. [Bollettino Compaq](https://remember.the-aero.org/aero/ads/oldwebsite/aero_ev.html) · [Esemplare 4/25 di Tartu](https://arvutimuuseum.ut.ee/index.php?id=172&m=eksponaadid) · [Confronto fra portatili su PC World, maggio 1994](https://vintageapple.org/pcworld/pdf/PC_World_9405_May_1994.pdf#page=8)
 
 ### [Compaq Presario 460](https://zurillion.github.io/RetroAssets/#Compaq_Presario_460) · Settembre 1994
 

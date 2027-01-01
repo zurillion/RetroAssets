@@ -1178,7 +1178,7 @@ for(const id of others){
     'Compaq_LTE_Elite_4_50CX': 78,
     'Compaq_LTE_5000': 78,
     'Compaq_Contura_3_25': 78,
-    'Compaq_Contura_Aero_4_25': 78,
+    'Compaq_Contura_Aero_4_25': 76,
     'Compaq_Presario_425': 101,
     'Compaq_Presario_433': 101,
     'Compaq_Presario_460': 101,
@@ -1219,13 +1219,13 @@ for(const id of others){
     // fine percorsi
   };
   // L'intera matrice deve restare in primo piano, anche a schermo acceso.
-  if (id==='Olivetti_Echos_44_Color') {
+  if (id==='Olivetti_Echos_44_Color' || id==='Compaq_Contura_Aero_4_25') {
     const keyboard=read('SVG/More/'+id+'_tastiera.svg').toString().split('</defs>').at(-1).split('</svg>')[0].trim();
     for (const file of ['SVG/'+id+'.svg', 'SVG/Accesi/'+id+'_acceso.svg']) {
       const drawing=read(file).toString();
       const last=drawing.indexOf(keyboard);
       check(last>=0 && /^(?:\s*<\/g>)*\s*<\/svg>\s*$/.test(drawing.slice(last+keyboard.length)),
-        'Elemento sovrapposto alla tastiera Echos · '+file);
+        'Elemento sovrapposto alla tastiera · '+file);
     }
   }
   if (seriesKeys[id]) {
