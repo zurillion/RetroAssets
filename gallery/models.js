@@ -42,7 +42,7 @@ const models = [
   ["Olivetti_M111", "Olivetti", "Olivetti M111", "#c4d2cc", "", "", "Ivrea M111 NEC V30", "Italia · QWERTY"],
   ["Olivetti_M316", "Olivetti", "Olivetti M316", "#aec4da", "", "", "Ivrea M316 Portatile 386SX", "Italia · QWERTY"],
   ["Olivetti_Philos_33_Color", "Olivetti", "Olivetti Philos 33 Color", "#aec4da", "", "", "Ivrea Philos 33 Color LCD a colori", "Italia · QWERTY"],
-  ["Olivetti_Echos_44_Color", "Olivetti", "Olivetti Echos 44 Color", "#c2bfd6", "", "", "Ivrea Echos 44 Color LCD a colori", "Italia · QWERTY"],
+  ["Olivetti_Echos_44_Color", "Olivetti", "Olivetti Echos 44 Color", "#c2bfd6", "", "", "Ivrea Echos 44 Color LCD a colori terracotta trackball 486DX2 Michele De Lucchi", "Italia · QWERTY"],
   ["Olivetti_M290", "Olivetti", "Olivetti M290", "#c4d2cc", "", "", "Ivrea M290 80286", "Italia · QWERTY"],
   ["Olivetti_M380", "Olivetti", "Olivetti M380", "#d4c6b7", "", "", "Ivrea M380 C 80386", "Italia · QWERTY"],
   ["Olivetti_M300", "Olivetti", "Olivetti M300", "#aec4da", "", "", "Ivrea M300-02 386SX", "Italia · QWERTY"],

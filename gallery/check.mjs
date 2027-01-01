@@ -1069,7 +1069,7 @@ for(const id of others){
     'Olivetti_M316': 96,
     'Olivetti_Quaderno_33': 64,
     'Olivetti_Philos_33_Color': 96,
-    'Olivetti_Echos_44_Color': 79,
+    'Olivetti_Echos_44_Color': 83,
     'TRS-80_Model_II': 75,
     'TRS-80_Model_16': 75,
     'TRS-80_Model_12': 75,
@@ -1142,6 +1142,16 @@ for(const id of others){
     'Toshiba_Libretto_110CT': 80,
     // fine percorsi
   };
+  // L'intera matrice deve restare in primo piano, anche a schermo acceso.
+  if (id==='Olivetti_Echos_44_Color') {
+    const keyboard=read('SVG/More/'+id+'_tastiera.svg').toString().split('</defs>').at(-1).split('</svg>')[0].trim();
+    for (const file of ['SVG/'+id+'.svg', 'SVG/Accesi/'+id+'_acceso.svg']) {
+      const drawing=read(file).toString();
+      const last=drawing.indexOf(keyboard);
+      check(last>=0 && /^(?:\s*<\/g>)*\s*<\/svg>\s*$/.test(drawing.slice(last+keyboard.length)),
+        'Elemento sovrapposto alla tastiera Echos · '+file);
+    }
+  }
   if (seriesKeys[id]) {
     const keys=read('SVG/More/'+id+'_tastiera.svg').toString().match(/id="tasto-\d+"/g);
     check(keys?.length===seriesKeys[id],'Numero tasti · '+id);

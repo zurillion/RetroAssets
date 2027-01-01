@@ -841,7 +841,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Olivetti M316](https://zurillion.github.io/RetroAssets/#Olivetti_M316/tastiera) | 291 | 310 | 93,9% |
 | [Olivetti Quaderno 33](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno_33/tastiera) | 198 | 210 | 94,3% |
 | [Olivetti Philos 33 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Philos_33_Color/tastiera) | 284 | 303 | 93,7% |
-| [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color/tastiera) | 286 | 305 | 93,8% |
+| [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color/tastiera) | 266 | 286 | 93,0% |
 | [Tandy 102](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100_102/tastiera) | 282 | 304 | 92,8% |
 | [Tandy 200](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100_200/tastiera) | 282 | 304 | 92,8% |
 | [Tandy 600](https://zurillion.github.io/RetroAssets/#Tandy_600/tastiera) | 305 | 343 | 88,9% |

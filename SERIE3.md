@@ -302,7 +302,7 @@ Pannello a colori e base con tastiera italiana. Stime per tastiera, spessore e i
 
 ### [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color) · 1994
 
-Pannello a colori e base con tastiera italiana. Stime per tastiera, spessore e indicatori. [Fonte](https://artsandculture.google.com/asset/associazione-archivio-storico-olivetti-computer-portatile-olivetti-echos-design-di-michele-de-lucchi/lgFMn9ltoAcUKg?hl=it) · [Riscontro 1](https://www.domusweb.it/it/speciali/guest-editor/michele-de-lucchi/gallery/2018/11/26/michele-bauman.html)
+Edizione terracotta con trackball sul poggiapolsi e sigla sulla cornice dell’LCD. Scocca da 286 × 216 mm e display da 9,4″ secondo la [scheda Olivetti](https://classic.technology/wp-content/uploads/2022/02/olivettiechos.pdf#page=4). Ho seguito la [foto di copertina della prova e la pianta dei tasti di MCmicrocomputer, n. 144, pp. 206–208](https://www.digitanto.it/mc-online/PDF/Articoli/144_206_211_0.pdf#page=2) per la disposizione italiana. Nello schema si contano 83 tasti fisici. Il testo ne indica 99, un dato che non coincide con il disegno. La misura del blocco tastiera è stimata. Pittogrammi e indicazioni minute sono ricostruzioni.
 
 ## Radio Shack e Tandy
 
