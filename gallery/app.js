@@ -28,7 +28,7 @@ const mode = new URLSearchParams(location.search).get('catalogo');
 const consoles = mode==='console';
 const isConsole = item => consoleFamilies.has(item.id);
 const grouped = catalogueAll.filter(item=>consoles ? isConsole(item) :
-  !isConsole(item) || item.id==='Amiga_CD32' || item.id==='Mattel_Aquarius')
+  !isConsole(item) || sharedFamilies.has(item.id))
   .map((item,i)=>({...item,number:i+1}));
 const singles = numberByAddition(grouped.flatMap(item => item.variants || [item]));
 const split = $('split');

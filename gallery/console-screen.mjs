@@ -9,6 +9,7 @@ const modes={
   dceu:[640,480,'Dreamcast · avvio PAL'],
   satwest:[640,448,'Saturn · orbite'],
   mdmini:[1280,720,'Mega Drive Mini · raccolta'],
+  divers:[640,480,'Divers 2000 Series · avvio del televisore'],
   pecd:[256,224,'PC Engine CD-ROM² · eclisse'],
   pcfx:[320,240,'PC-FX · satellite'],
   pcemini:[1280,720,'PC Engine mini · raccolta'],
@@ -175,7 +176,7 @@ const modes={
 export function consoleMode(key) {
   if (!Object.hasOwn(modes,key)) return null;
   const [w,h,title]=modes[key];
-  return {key,w,h,label:['ctg','ctg15','block','board','ball','octo','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','gw','racing','ivc','epoch','arc'].includes(key)?title:title+' · '+w+' × '+h};
+  return {key,w,h,label:['ctg','ctg15','block','board','ball','octo','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','gw','racing','ivc','epoch','arc','ody100','ody200','glcd','combat','rzn','divers'].includes(key)?title:title+' · '+w+' × '+h};
 }
 
 export function consoleScreen(key,internal) {
@@ -207,6 +208,15 @@ export function consoleScreen(key,internal) {
       for(let i=0;i<122;i++)box((i*417)%w,(i*i*73)%h,i%3+1,i%3+1,'#b1ccfc');
       art+='<defs><radialGradient id="orb" cx=".28" cy=".2" r=".75"><stop stop-color="#aceafa"/><stop offset="1" stop-color="#2532a4"/></radialGradient></defs><circle cx="320" cy="170" r="95" fill="url(#orb)"/><ellipse cx="320" cy="170" rx="157" ry="15" fill="none" stroke="#dacaa0" stroke-width="8" transform="rotate(-32 320 170)"/>';
       text('SEGA  SATURN',310,white,5);
+      break;
+    case 'divers':
+      bg='#0b1431';
+      text('DIVERS',161,'#e1f8fe',7);
+      text('2000 SERIES',238,'#93b7d9',3);
+      text('CX-1',296,white,4);
+      box(139,396,362,14,'#5e839c');
+      box(141,398,358,10,'#121d37');
+      box(143,400,242,6,'#a9eeef');
       break;
     case 'pcemini': return consoleScreen('classic',internal).replace(consoleMode('classic').label,label).replaceAll('#192643','#273541');
     case 'pecd': case 'pcfx': {
@@ -303,10 +313,30 @@ export function consoleScreen(key,internal) {
         const c=['#e09036','#5aac91','#3d9bce','#ad6989','#ae904f','#8e85dc'][j];
         const r=small?14:palm?25:19;
         art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
-        box(x-7*n,y-2*n,14*n,4*n);box(x-2*n,y-7*n,4*n,14*n);
+        const s=small?1:palm?2.5:2;
+        const icon=(u,v,a,b,ink=white)=>box(x+(u-7)*s,y+(v-7)*s,a*s,b*s,ink);
+        switch(j){
+          case 0:
+            icon(0,4,14,7);icon(1,6,5,1,c);icon(3,4.7,1,4,c);icon(8,7,2,2,c);icon(11,5,2,2,c);
+            break;
+          case 1:
+            icon(3,2,9,2);icon(3,2,1.5,9);icon(10.5,2,1.5,8);icon(0,9,4.5,3);icon(7.5,8,4.5,3);
+            break;
+          case 2:
+            icon(1,4,12,8);icon(4,2,6,3);icon(5,3,4,1,c);icon(1,7,12,1,c);icon(6,7,2,2);
+            break;
+          case 3:
+            for(let u=0;u<8;u++)icon(4+u,2+u*.64,1,10-u*1.28);
+            break;
+          case 4:
+            icon(0,3,14,9);icon(4,1,5,3);icon(4,5,6,5,c);icon(5,6,4,3);
+            break;
+          case 5:
+            for(const [i,u] of [3,9,5].entries()){icon(1,2+4*i,12,1);icon(u,1+4*i,2,3)}
+        }
         text(['Games','Music','Tools','Video','Photo','Setup'][j],y+r+6,small||palm?'#20283c':white,n,x)
       }
-      if(small){box(0,189,w,19,tint);text('Options',194,white,1,9,false);text('Exit',194,white,1,149,false)}
+      if(small){box(0,189,w,19,tint);text('Options',194,white,1,9,false);text('Exit',194,white,1,137,false)}
       break;
     }
     case 'cdsx': case 'nuon': {
@@ -336,7 +366,7 @@ export function consoleScreen(key,internal) {
       break;
     case 'playd':
       bg='#c6cbbb';box(4,4,392,232,'#1c201c');box(7,7,386,226,bg);
-      text('MON   18    APR',31,'#151b18',3);text('12:45',82,'#151b18',10);
+      text('MON   18    APR',31,'#151b18',3);text('12:45',88,'#151b18',8);
       for(let x=28;x<=374;x+=8)box(x,181,3,x%40===28?20:9,'#141714');
       break;
     case 'alpha':
@@ -352,7 +382,7 @@ export function consoleScreen(key,internal) {
       }
       box(468,508,44,55,'#09abcc');box(463,482,54,30,'#47ebff');box(486,488,27,15,'#2c2046');
       box(479,551,9,21,'#1fcbb6');box(498,551,9,21,'#1fcbb6');
-      text('1UP  014250',28,white,5,85,false);text('HIGH  052600',28,'#ffb13c',5,596,false);
+      text('1UP  014250',28,white,4,50,false);text('HIGH  052600',28,'#ffb13c',4,590,false);
       break;
     case 'deck': case 'steam15': case 'rogpc': case 'lego': case 'legos':
     case 'ouy': case 'shieldp': case 'shieldtv': case 'vcsnew':
@@ -360,11 +390,23 @@ export function consoleScreen(key,internal) {
       const eve=key.startsWith('ever'), shield=key.startsWith('shield');
       const accent=eve?'#e42742':shield?'#8fba3b':key==='vcsnew'?'#d64538':key==='ouy'?'#f7944c':'#3e94d8';
       const rows=key==='ouy'?['PLAY','DISCOVER','MAKE','MANAGE']:eve?['GAMES','FAVOURITES','SYSTEM']:['HOME','LIBRARY','SETTINGS'];
-      const scale=Math.max(1,Math.floor(w/256)), H=Math.round(.12*h);
+      const scale=Math.max(1,Math.floor(w/318)), H=Math.round(.12*h);
       bg=eve?'#171424':shield?'#141c1a':'#122130';
       box(0,0,w,H,'#0c101b');box(0,H,w,Math.max(3,scale),accent);
-      for(const [i,t] of rows.entries())text(t,Math.floor(.04*h),i?'#dddde7':accent,scale,Math.round((.055+.192*i)*w),false);
-      text('12:45',Math.floor(.04*h),white,scale,Math.round(.88*w),false);
+      const ty=Math.floor((H-8*scale)/2), edge=Math.round(.05*w);
+      let tx=edge;
+      for(const [i,t] of rows.entries()){
+        text(t,ty,i?'#dddde7':accent,scale,tx,false);
+        tx+=(t.length+2)*8*scale;
+      }
+      const battery=['deck','rogpc','lego','legos','shieldp','ever','everexp'].includes(key);
+      if(battery){
+        const x=w-edge-14*scale;
+        box(x,ty,13*scale,8*scale,white);box(x+scale,ty+scale,11*scale,6*scale,bg);
+        box(x+2*scale,ty+2*scale,8*scale,4*scale,'#83deae');
+        box(x+13*scale,ty+2*scale,scale,4*scale);
+      }
+      text('12:45',ty,white,scale,w-edge-(battery?64:40)*scale,false);
       const covers=['#235cb0','#b03c50','#3d9579','#5a439c','#8d5741'];
       for(let i=0;i<5;i++){
         const x=Math.round(w*(.05+.184*i)),y=Math.round(h*.252),W=Math.round(w*.16),H=Math.round(h*.5);
@@ -375,7 +417,7 @@ export function consoleScreen(key,internal) {
           const step=W/20,ht=Math.ceil((.24+.19*Math.sin(i+j/4)+.09*Math.cos(j/2))*H);
           box(x+j*step,y+H-ht,step+.1,ht,'#0c1421');
         }
-        text(['ORBIT','DRIFT','SURF','NIGHT','DUNE'][i],y+H*.85,white,scale,x+W/2);
+        text(['ORBIT','DRIFT','SURF','NIGHT','DUNE'][i],y+H*.8,white,scale,x+W/2);
       }
       box(w*.046,h*.867,w*.17,h*.015,accent);box(w*.22,h*.867,w*.732,h*.015,'#455064');
       break;

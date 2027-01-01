@@ -894,17 +894,17 @@ const groups = {
   Sega_MegaDriveMini: {
     cover: "JP", comparison: null, sharedParts: false,
     variants: [
-      ["JP","Prima serie · Giappone","#9385ce","Console in miniatura e pad a sei tasti in scala originale.","",""],
-      ["II","Mini 2 · Giappone","#ac6475","Seconda versione miniaturizzata con porte USB.","",""],
+      ["JP","Prima serie · Giappone","#9385ce","Console da 154 mm e pad a sei pulsanti da 140 mm.","",""],
+      ["II","Mini 2 · Giappone","#ac6475","Seconda versione da 120,8 mm con porte USB e pad da 140 mm.","",""],
     ]
   },
   Sega_GearMicro: {
     cover: "Black", comparison: null, sharedParts: false,
     variants: [
-      ["Black","Nera","#777799","Formato tascabile con piccolo LCD e tasti integrati.","",""],
-      ["Blue","Blu","#468ce3","Formato tascabile con piccolo LCD e tasti integrati.","",""],
-      ["Yellow","Gialla","#dbb434","Formato tascabile con piccolo LCD e tasti integrati.","",""],
-      ["Red","Rossa","#dd4844","Formato tascabile con piccolo LCD e tasti integrati.","",""],
+      ["Black","Nera","#777799","Formato tascabile da 80 × 43 mm con piccolo LCD da 1,15 pollici.","",""],
+      ["Blue","Blu","#468ce3","Formato tascabile da 80 × 43 mm con piccolo LCD da 1,15 pollici.","",""],
+      ["Yellow","Gialla","#dbb434","Formato tascabile da 80 × 43 mm con piccolo LCD da 1,15 pollici.","",""],
+      ["Red","Rossa","#dd4844","Formato tascabile da 80 × 43 mm con piccolo LCD da 1,15 pollici.","",""],
     ]
   },
   NEC_PC_Engine: {
@@ -2689,14 +2689,14 @@ const releases = {
   Sega_MegaCD_JP: "1991-12",
   Sega_MegaCD_US: "1992-10",
   Sega_MegaCD_II: "1993",
-  Sega_32X_Base: "1995",
-  Sega_32X_CD: "1995",
+  Sega_32X_Base: "1995-01",
+  Sega_32X_CD: "1995-01",
   Sega_MegaJet: "1994-03",
   Victor_Wondermega_M1: "1992-04",
   Victor_Wondermega_M2: "1993-07",
-  Victor_Wondermega_XEYE: "1994",
-  Sega_Game_Gear_white: "1991",
-  Sega_Game_Gear_coke: "1994",
+  Victor_Wondermega_XEYE: "1994-09",
+  Sega_Game_Gear_white: "1991-04",
+  Sega_Game_Gear_coke: "1994-08",
   Sega_Game_Gear_kids: "1996-03",
   Sega_Saturn_us1: "1995-05",
   Sega_Saturn_us2: "1996",
@@ -2705,9 +2705,9 @@ const releases = {
   Sega_Saturn_v: "1994-11",
   Sega_Saturn_hi: "1995-04",
   Sega_Dreamcast_pal: "1999-10",
-  Sega_Dreamcast_sports: "2000",
+  Sega_Dreamcast_sports: "2000-09",
   Sega_Dreamcast_r7: "2001-09",
-  Fuji_Divers: "2000",
+  Fuji_Divers: "2000-05",
   Sega_MegaDriveMini_JP: "2019-09",
   Sega_MegaDriveMini_II: "2022-10",
   Sega_GearMicro_Black: "2020-10",
@@ -4116,7 +4116,8 @@ function compareModels(a,b,mode) {
 }
 
 // Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
-// CD32 e Aquarius mantengono anche la scheda in Computer.
+// I sistemi ibridi condividono disegni e indirizzi tra i due cataloghi.
+const sharedFamilies = new Set(['Amiga_CD32', 'Mattel_Aquarius', 'Atari_XEGS', 'Commodore_CDTV', 'Amstrad_MegaPC', 'Amiga_CD32SX1', 'Sega_TeraDrive']);
 const consoleFamilies = new Set([
   'Sega_MarkIII',
   'Sega_MegaCD',
@@ -4193,6 +4194,9 @@ const consoleFamilies = new Set([
   'NVIDIA_ShieldPortable',
   'NVIDIA_ShieldTV',
   'Alienware_SteamMachine',
+  'Atari_XEGS',
+  'Commodore_CDTV',
+  'Amstrad_MegaPC',
   'Nintendo_Switch',
   'Nintendo_SwitchLite',
   'Nintendo_SwitchOLED',
