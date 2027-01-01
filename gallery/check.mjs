@@ -1390,6 +1390,31 @@ for(const id of others){
     'General_Processor_Modello_T': 77, // Posizioni visibili, inclusi i copritasti senza legenda.
     // fine percorsi
   };
+  if (id==='MOS_KIM1' || id==='Science_of_Cambridge_MK14') {
+    const kim=id==='MOS_KIM1';
+    const svg=read('SVG/'+id+'.svg').toString();
+    const powered=read('SVG/Accesi/'+id+'_acceso.svg').toString();
+    const detail=key=>read('SVG/More/'+id+'_'+key+'.svg').toString().split('</defs>').at(-1).split('</svg>')[0].trim();
+    const pcb=detail('circuito');
+    const expected=kim?[1,8,10,0,3]:[0,5,7,4,2];
+    for (const [i,n] of [8,14,16,18,40].entries()) {
+      check(pcb.split('data-package="DIP-'+n+'"').length-1===expected[i],id+' · integrati DIP-'+n);
+    }
+    const contacts=kim?{P1:22,P2:22,J1:15}:{'bordo-1B':32,'bordo-1A':16};
+    for (const [name,n] of Object.entries(contacts)) {
+      check(pcb.includes('id="'+name+'" data-contatti="'+n+'"'),id+' · contatti del connettore '+name);
+    }
+    const chips=[...pcb.matchAll(/data-package="DIP-40"[^>]*aria-label="([^"]+)"><g transform="translate\(([\d.]+) ([\d.]+)\) rotate\((\d+)\)/g)]
+      .sort((a,b)=>a[3]-b[3]).map(m=>m[1]+' '+m[4]);
+    const positions=kim?['U1 · MCS 6502 180','U3 · MCS 6530 0','U2 · MCS 6530 0']:['IC8 · INS8154N 0','IC1 · INS8060N 0'];
+    check(chips.join()===positions.join(),id+' · ordine dall’alto e orientamento dei DIP a 40 pin');
+    const display=detail('schermo');
+    check(kim?display.split('aria-label="MAN 72"').length===7:display.split('id="lente-').length===9,id+' · cifre del display');
+    check(svg.includes(display),id+' · display diverso dal dettaglio');
+    for (const drawing of [svg,powered]) {
+      check(drawing.includes(pcb) && drawing.includes(detail('tastiera')),id+' · circuito o tastiera diversi dai dettagli');
+    }
+  }
   if (id==='NE_Z80_Kit') {
     const base='SVG/More/NE_Z80_Kit_';
     const cpu=read(base+'circuito.svg').toString();

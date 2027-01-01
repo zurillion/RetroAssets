@@ -209,7 +209,8 @@ export function percorsoScreen(id) {
     stroke(paths[i%paths.length],c,1.35);
     art+='</g>';
   };
-  rect(0,0,w,h,paper);
+  // Le lenti dell’MK14 e le sei custodie del KIM-1 sono disegnate sulla scheda.
+  if(type!=='kim1' && type!=='mk14') rect(0,0,w,h,paper);
   switch(type) {
     // inizio 41
     case 'olipilot': {
@@ -399,11 +400,12 @@ export function percorsoScreen(id) {
       const glyphs=['00111111','00000110','01011011','01001111','01100110','01101101',
         '01111101','00000111','01111111','01101111','01110111'];
       const value=mk?'0010  33':'0200A9';
+      // Il KIM-1 separa indirizzo e dato. Centri in mm dal bordo sinistro.
+      const centriKIM=[137.27,148.02,158.84,169.61,183.58,194.39];
       for(let i=0;i<value.length;i++){
-        const step=mk?32:40;
-        const x=i*step+step/2;
+        const x=mk ? i*32+16 : (centriKIM[i]-132)*w/67.5;
         const mask=value[i]===' '?0:parseInt(glyphs[parseInt(value[i],16)],2);
-        art+='<g transform="translate('+x+' '+(h/2)+') skewX(-5)">';
+        art+='<g transform="translate('+x+' '+(h/2)+') skewX(-5)'+(mk?' scale(.78 1)':'')+'">';
         ['M-6 -13H6','M8 -11V-2','M8 2V11','M-6 13H6','M-8 2V11','M-8 -11V-2','M-6 0H6'].forEach((d,j)=>{
           if(mask&(1<<j)){
             stroke(d,'#7c1523',6);stroke(d,'#ee322b',3.3);stroke(d,'#ffb294',1.25);

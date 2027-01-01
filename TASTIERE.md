@@ -884,8 +884,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Memotech MTX512](https://zurillion.github.io/RetroAssets/#Memotech_MTX512/tastiera) | 421 | 473 | 89,0% |
 | [NEC PC-8001](https://zurillion.github.io/RetroAssets/#NEC_PC8001/tastiera) | 406 | 422 | 96,2% |
 | [Fujitsu FM-7](https://zurillion.github.io/RetroAssets/#Fujitsu_FM7/tastiera) | 431 | 431 | 100,0% |
-| [Science of Cambridge MK14](https://zurillion.github.io/RetroAssets/#Science_of_Cambridge_MK14/tastiera) | 109 | 145 | 75,2% |
-| [MOS Technology KIM-1](https://zurillion.github.io/RetroAssets/#MOS_KIM1/tastiera) | 60.5 | 208 | 29,1% |
+| [Science of Cambridge MK14](https://zurillion.github.io/RetroAssets/#Science_of_Cambridge_MK14/tastiera) | 88.74 | 114.3 | 77,6% |
+| [MOS Technology KIM-1](https://zurillion.github.io/RetroAssets/#MOS_KIM1/tastiera) | 60.74 | 210 | 28,9% |
 | [Processor Technology Sol-20](https://zurillion.github.io/RetroAssets/#Processor_Technology_Sol20/tastiera) | 414 | 483 | 85,7% |
 | [Olivetti P6060](https://zurillion.github.io/RetroAssets/#Olivetti_P6060/tastiera) | 477 | 650 | 73,4% |
 | [IBM 5110 Model 1](https://zurillion.github.io/RetroAssets/#IBM_5110_1/tastiera) | 357 | 460 | 77,6% |
