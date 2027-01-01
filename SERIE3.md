@@ -701,3 +701,141 @@ Subnotebook · monocromatico. [Fonte](https://www.computinghistory.org.uk/det/32
 ### [Compaq LTE 5000](https://zurillion.github.io/RetroAssets/#Compaq_LTE_5000) · Settembre 1995
 
 Pentium · unità modulari. [Fonte](https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/supportinformation/papers/jun5kwp.pdf#page=1) · [Riscontro 1](https://en.wikipedia.org/wiki/Compaq_LTE_5000_series) · [Riscontro 2](https://www.manualslib.com/manual/273406/Compaq-Lte-5000.html)
+
+## Workstation
+
+Le workstation sono illustrate in configurazioni di lavoro compatibili. Il telaio non identifica tutti gli aggiornamenti di CPU, grafica e disco. Per le famiglie Sun e SGI le tastiere e i monitor derivano dai disegni di serie già presenti. Sui sistemi HP e Digital vengono aggiunti due CRT di riferimento, i mouse a tre tasti e le tastiere di famiglia. Misure dei monitor, connettori, prese d’aria e alcune legende sono ricostruzioni per confronto, in particolare su VAXstation 2000, DECstation 5000 e Visualize. Il sistema grafico è un esempio illustrativo e non indica necessariamente la versione installata alla vendita.
+
+Il [manuale NeXTdimension](https://levenez.com/NeXTSTEP/NeXTdimension.pdf#page=3) documenta anche il collegamento simultaneo di due CRT. Nella variante abilitare i monitor e l’accensione per vedere il Workspace in scala di grigi e la scala cromatica sul secondo tubo. Il cubo e la tastiera derivano dalle tavole NeXTcube originali della raccolta.
+
+### [Sun-3/50](https://zurillion.github.io/RetroAssets/#Sun_3_50) · 1986
+
+Motorola 68020 · 15 MHz. [Fonte](https://museum.cs.kuleuven.be/sun3/sun3-50-E.html) · [Riscontro 1](https://archive.computerhistory.org/resources/access/text/2013/04/102723238-05-01-acc.pdf#page=976) · [Riscontro 2](https://computer-zoo.de/sun-microsystem-3-series.html)
+
+### [DEC VAXstation 2000](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_2000) · 1987
+
+MicroVAX II · VMS. [Fonte](https://www.esocop.org/model.php?id=646) · [Riscontro 1](https://vtda.org/docs/computing/DEC/MKEX-1018-08-1195_DEC_Cap_Ref_1195.pdf#page=6) · [Riscontro 2](https://www.barrettmanor.com/tech/)
+
+### [Sun-3/80](https://zurillion.github.io/RetroAssets/#Sun_3_80) · 1989
+
+68030 · sun3x. [Fonte](https://www.computinghistory.org.uk/det/39666/Sun-3-80/) · [Riscontro 1](https://archive.computerhistory.org/resources/access/text/2013/04/102723238-05-01-acc.pdf#page=976) · [Riscontro 2](https://medium.com/asecuritysite-when-bob-met-alice/the-rise-and-fall-of-sun-and-apollo-and-for-uuid-meet-ulid-6b1e97a4ee64)
+
+### [DEC VAXstation 3100](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_3100) · Gennaio 1989
+
+VAX · VMS. [Fonte](https://gwdg.de/about-us/gwdg-news/specials/sonderausgabe-40-jahre.pdf#page=198) · [Riscontro 1](https://vtda.org/docs/computing/DEC/MKEX-1018-08-1195_DEC_Cap_Ref_1195.pdf#page=6) · [Riscontro 2](https://hampage.hu/vax/e_1989.html)
+
+### [DEC DECstation 3100](https://zurillion.github.io/RetroAssets/#DEC_DECstation_3100) · Aprile 1989
+
+MIPS R2000 · ULTRIX. [Fonte](https://www.vaxbarn.com/collection/workstation/dec-decstation3100) · [Riscontro 1](https://bitsavers.org/pdf/datapro/datapro_reports_70s-90s/DEC/M09-325-60_9202_DEC_DECstation.pdf#page=2) · [Riscontro 2](https://www.ebay.com/itm/177393526396)
+
+### [Sun SPARCstation 1+](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_1_Plus) · 1990
+
+sun4c · 25 MHz. [Fonte](https://www.homecomputermuseum.de/sammlung/detailansicht?cHash=f4a12f65a39a27f97f2e49182c0d95a0&tx_compges_computer%5Baction%5D=show&tx_compges_computer%5Bcomputer%5D=190&tx_compges_computer%5Bcontroller%5D=Computer) · [Riscontro 1](https://archive.computerhistory.org/resources/access/text/2013/04/102723238-05-01-acc.pdf#page=976) · [Riscontro 2](https://blog.pizzabox.computer/pizzaboxes/sparcstation)
+
+### [Sun SPARCstation 2](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_2) · 1990
+
+sun4c · 40 MHz. [Fonte](https://www.computinghistory.org.uk/det/39664/Sun-Microsystems-SPARCstation-2/) · [Riscontro 1](https://en.wikipedia.org/wiki/SPARCstation_2) · [Riscontro 2](https://www.oldsilicon.com/sun-pizza-boxes/sparcstation-2/)
+
+### [HP 9000 425t](https://zurillion.github.io/RetroAssets/#HP_9000_425t) · 1990
+
+Motorola 68040. [Fonte](https://www.hpmuseum.net/display_item.php?hw=437) · [Riscontro 1](https://www.hpmuseum.net/exhibit.php?cat=13&class=1)
+
+### [DEC DECstation 5000/200](https://zurillion.github.io/RetroAssets/#DEC_DECstation_5000_200) · 1990
+
+MIPS R3000 · ULTRIX. [Fonte](https://bitsavers.org/pdf/datapro/datapro_reports_70s-90s/DEC/M09-325-60_9202_DEC_DECstation.pdf#page=2) · [Riscontro 1](https://blog.pizzabox.computer/pizzaboxes/decstation/)
+
+### [Sun SPARCstation IPX](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_IPX) · 1991
+
+sun4c · 40 MHz. [Fonte](https://www.computinghistory.org.uk/det/26763/Sun-SPARCStation-IPX/) · [Riscontro 1](https://en.wikipedia.org/wiki/SPARCstation_2) · [Riscontro 2](https://www.oldsilicon.com/home-old)
+
+### [NeXTcube con NeXTdimension](https://zurillion.github.io/RetroAssets/#NeXTcube_Dimension) · 1991
+
+Il secondo display MegaPixel Color è pilotato dalla scheda NeXTdimension. La scocca rimane quella del NeXTcube. Attivare il monitor per vedere la configurazione a due schermi. [Fonte](https://levenez.com/NeXTSTEP/NeXTdimension.pdf#page=3) · [Riscontro 1](https://www.johnmiranda.com/next.htm)
+
+### [DEC VAXstation 4000 VLC](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_4000_VLC) · Ottobre 1991
+
+VAX · profilo basso. [Fonte](https://www.zx.net.nz/mirror/www.xanthos.se/_joachim/VLC.html) · [Riscontro 1](https://vtda.org/docs/computing/DEC/MKEX-1018-08-1195_DEC_Cap_Ref_1195.pdf#page=6) · [Riscontro 2](https://www.manualslib.com/manual/1743140/Digital-Equipment-Vaxstation-4000-60.html)
+
+### [Silicon Graphics Indigo R4000](https://zurillion.github.io/RetroAssets/#SGI_Indigo_R4000) · 1992
+
+R4000 · Elan. [Fonte](https://www.vaxbarn.com/index.php/collection/workstation/sgi-indigo) · [Riscontro 1](https://archive.irixnet.org/megarat-indigo/docs/indigo_service.PDF#page=3) · [Riscontro 2](https://hardware.majix.org/computers/sgi.indigo/indigo4k.shtml)
+
+### [Silicon Graphics Crimson](https://zurillion.github.io/RetroAssets/#SGI_Crimson) · 1992
+
+R4000 · IRIS. [Fonte](https://www.vdheijden-messerli.net/sgistuff/nekochan/Crimson%20Field%20Service%20Handbook.pdf#page=9) · [Riscontro 1](https://en.wikipedia.org/wiki/SGI_Onyx) · [Riscontro 2](https://archive.irixnet.org/sgistuff/hardware/systems/crimson.html)
+
+### [HP 9000 735](https://zurillion.github.io/RetroAssets/#HP_9000_700_735) · 1992
+
+PA-7100. [Fonte](https://www.openpa.net/systems/hp-9000_735_755.html) · [Riscontro 1](https://www.hpmuseum.net/exhibit.php?cat=13&class=1) · [Riscontro 2](https://commons.wikimedia.org/wiki/File%3AHP-HP9000-735-99-Workstation_02.jpg)
+
+### [HP 9000 715](https://zurillion.github.io/RetroAssets/#HP_9000_700_715) · 1992
+
+PA-RISC · prima serie. [Fonte](https://www.openpa.net/systems/hp-9000_715.html) · [Riscontro 1](https://www.hpmuseum.net/exhibit.php?cat=13&class=1) · [Riscontro 2](https://r-device.jp/?pid=182774607)
+
+### [DEC Personal DECstation 5000/25](https://zurillion.github.io/RetroAssets/#DEC_DECstation_Personal_25) · 1992
+
+MIPS R3000 · ULTRIX. [Fonte](https://vaxbarn.com/collection/workstation/dec-decstation5025) · [Riscontro 1](https://bitsavers.org/pdf/datapro/datapro_reports_70s-90s/DEC/M09-325-60_9202_DEC_DECstation.pdf#page=2) · [Riscontro 2](https://mitmuseum.mit.edu/collections/object/2006.010.001)
+
+### [Sun SPARCclassic](https://zurillion.github.io/RetroAssets/#Sun_SPARCclassic) · Novembre 1992
+
+microSPARC · 50 MHz. [Fonte](https://www.homecomputermuseum.nl/en/collectie/sun-microsystems/sun-sparcclassic-2/) · [Riscontro 1](https://en.wikipedia.org/wiki/SPARCstation_2) · [Riscontro 2](https://www.computinghistory.org.uk/det/6751/Sun-SPARCclassic/)
+
+### [Sun SPARCstation LX](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_LX) · Novembre 1992
+
+microSPARC · 50 MHz. [Fonte](https://www.computinghistory.org.uk/det/20670/Sun-SPARCstation-LX/) · [Riscontro 1](https://en.wikipedia.org/wiki/SPARCstation_2)
+
+### [Silicon Graphics ONYX](https://zurillion.github.io/RetroAssets/#SGI_Onyx) · 1993
+
+Deskside · RealityEngine. [Fonte](https://www.rcsri.org/collection/sgi-onyx/) · [Riscontro 1](https://en.wikipedia.org/wiki/SGI_Onyx) · [Riscontro 2](https://gigazine.net/gsc_news/en/20220408-computers-3d-animation-final-fantasy-vii-1996/)
+
+### [HP 9000 712/60](https://zurillion.github.io/RetroAssets/#HP_9000_700_712_60) · 1994
+
+PA-7100LC · 60 MHz. [Fonte](https://www.openpa.net/systems/hp-9000_712.html) · [Riscontro 1](https://www.hpmuseum.net/exhibit.php?cat=13&class=1) · [Riscontro 2](https://blog.pizzabox.computer/pizzaboxes/hp712/)
+
+### [Sun SPARCstation 5](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_5) · Marzo 1994
+
+microSPARC II. [Fonte](https://www.computinghistory.org.uk/det/541/sun-sparcstation-5/) · [Riscontro 1](https://en.wikipedia.org/wiki/SPARCstation_2) · [Riscontro 2](https://www.nextdayautomation.com/products/used-sun-microsystems-sparcstation-5-workstation-110mhz-cpu-256mb-ram)
+
+### [DEC AlphaStation 200](https://zurillion.github.io/RetroAssets/#DEC_AlphaStation_200) · Novembre 1994
+
+Alpha 21064. [Fonte](https://www.esocop.org/model.php?id=672) · [Riscontro 1](https://www.nextgov.com/digital-government/1996/03/digital-extends-alpha-line/246435/?oref=ng-homepage-noscript-river) · [Riscontro 2](https://www.agc88.fr/agc/ordiProfessionnel.php)
+
+### [Sun Ultra 2](https://zurillion.github.io/RetroAssets/#Sun_Ultra_2) · 1996
+
+UltraSPARC · doppio socket. [Fonte](https://www.computinghistory.org.uk/det/39667/Sun-Ultra-2/) · [Riscontro 1](https://www.artisantg.com/info/Oracle_Sun_Microsystems_UltraSPARC_II_Manual_20167195215.pdf#page=2) · [Riscontro 2](https://www.nextdayautomation.com/products/used-sun-microsystems-ultra-2-creator-workstation-2x-300mhz-cpu-512mb-ram-w-creator2d)
+
+### [DEC AlphaStation 255](https://zurillion.github.io/RetroAssets/#DEC_AlphaStation_255) · 1996
+
+Alpha 21064A. [Fonte](https://new.vaxbarn.com/index.php/collection/workstation/dec-as255) · [Riscontro 1](https://www.nextgov.com/digital-government/1996/03/digital-extends-alpha-line/246435/?oref=ng-homepage-noscript-river) · [Riscontro 2](https://forums.irixnet.org/thread-457-newpost.html)
+
+### [HP Visualize B180L](https://zurillion.github.io/RetroAssets/#HP_Visualize_B180L) · 1997
+
+PA-7300LC. [Fonte](https://ftpmirror.infania.net/sites/bitsavers/pdf/hp/pa-risc/OpenPA_PA-RISC_Print_2024.pdf#page=170) · [Riscontro 1](https://www.openpa.net/systems/hp-visualize_c200_c240_c360.html) · [Riscontro 2](https://store.flagshiptech.com/hp-a4323a-b180l-180mhz-workstation-with-512mb-memory-4gb-hdd-dvd-rom/)
+
+### [Silicon Graphics OCTANE](https://zurillion.github.io/RetroAssets/#SGI_Octane_Prima) · Febbraio 1997
+
+R10000 · teal. [Fonte](https://collection.sciencemuseumgroup.org.uk/objects/co8646951/sgi-octane-computer-graphics-workstation-1997) · [Riscontro 1](https://www.hpcwire.com/2000/06/30/sgi-introduces-new-octane2-system/) · [Riscontro 2](https://www.phoronix.com/news/Linux-5.5-MIPS-SGI-Octane)
+
+### [HP Visualize C360](https://zurillion.github.io/RetroAssets/#HP_Visualize_C360) · 1998
+
+PA-8500. [Fonte](https://www.openpa.net/systems/hp-visualize_c200_c240_c360.html) · [Riscontro 1](https://www.jmcserv.com/Photo_Configs/HPVisualize.htm)
+
+### [Sun Ultra 5](https://zurillion.github.io/RetroAssets/#Sun_Ultra_5) · Gennaio 1998
+
+UltraSPARC IIi · desktop. [Fonte](https://burn.net/syshbk/Systems/U5/documents/u5-jtf.pdf#page=5) · [Riscontro 1](https://www.artisantg.com/info/Oracle_Sun_Microsystems_UltraSPARC_II_Manual_20167195215.pdf#page=2) · [Riscontro 2](https://www.ebay.com/itm/364960181113)
+
+### [Sun Ultra 10](https://zurillion.github.io/RetroAssets/#Sun_Ultra_10) · Gennaio 1998
+
+UltraSPARC IIi · tower. [Fonte](https://www.homecomputermuseum.nl/en/collectie/sun-microsystems/sun-ultra-10/) · [Riscontro 1](https://www.artisantg.com/info/Oracle_Sun_Microsystems_UltraSPARC_II_Manual_20167195215.pdf#page=2) · [Riscontro 2](https://www.3scom.jp/products/index.php/item?cell003=%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0&cell004=%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&id=27&label=1&name=Ultra+10)
+
+### [Silicon Graphics OCTANE2](https://zurillion.github.io/RetroAssets/#SGI_Octane_Due) · 2000
+
+R12000 · blu. [Fonte](https://www.computinghistory.org.uk/det/43264/SGI-Octane-2/) · [Riscontro 1](https://www.hpcwire.com/2000/06/30/sgi-introduces-new-octane2-system/) · [Riscontro 2](https://www.ebay.com/b/SGI-Vintage-Workstations/162075/bn_5608416)
+
+### [Silicon Graphics O2+](https://zurillion.github.io/RetroAssets/#SGI_O2_Plus) · 2001
+
+Scocca viola. [Fonte](https://archive.irixnet.org/sgistuff/hardware/systems/o2.html) · [Riscontro 1](https://www.hpcwire.com/2000/06/30/sgi-introduces-new-octane2-system/) · [Riscontro 2](https://www.rescienceinc.com/product-page/sgi-silicon-graphics-o2-for-part)
+
+### [Silicon Graphics Fuel](https://zurillion.github.io/RetroAssets/#SGI_Fuel) · 2002
+
+R14000A. [Fonte](https://en.wikipedia.org/wiki/SGI_Fuel) · [Riscontro 1](https://www.hpcwire.com/2002/02/01/sgi-introduces-silicon-graphics-fuel-visual-workstation/) · [Riscontro 2](https://www.junglekey.fr/wiki/definition.php?terme=SGI_Fuel)

@@ -98,6 +98,14 @@ export function* homePowered(){
       // Una vista ruotata può avere una matrice diversa, come la WonderSwan in verticale.
       const mode=visible && consoleMode(svg.match(/data-console-mode="([^"]+)"/)?.[1]);
       if(visible) svg=svg.replace(marker,()=>(mode ? consoleScreen(mode.key,internal) : raster(id,internal))+marker);
+      if (id==='NeXTcube_Dimension' && visible) {
+        const second='<svg x="-306" y="-227.32" width="612" height="454.64" viewBox="0 0 1120 832" aria-label="NeXTdimension · gradazioni RGB">'+
+          '<rect width="1120" height="832" fill="#575674"/><rect x="73" y="47" width="975" height="730" fill="#1e1e21"/>'+
+          '<rect x="76" y="50" width="969" height="27" fill="#aaa"/><rect x="84" y="86" width="952" height="678" fill="#111"/>'+
+          Array.from({length:24},(_,j)=>'<rect x="'+(91+j*39)+'" y="102" width="39" height="500" fill="hsl('+j*15+',70%,54%)"/>'+
+          '<rect x="'+(91+j*39)+'" y="619" width="39" height="128" fill="hsl(0,0%,'+Math.round(j*100/23)+'%)"/>').join('')+'</svg>';
+        svg=svg.replace('<g id="dimension-raster"/>',second);
+      }
       // Il secondo LCD è indipendente dal TV e dall'eventuale schermo principale.
       let lcd;
       svg=svg.replace(/<g data-lcd="(\w+)"\/>/g,(_,key)=>{

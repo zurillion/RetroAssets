@@ -26,6 +26,38 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  'Sun_3_50':[478, false, true],
+  'Sun_3_80':[410, false, true],
+  'Sun_SPARCstation_1_Plus':[410, false, true],
+  'Sun_SPARCstation_2':[410, false, true],
+  'Sun_SPARCstation_IPX':[410, false, true],
+  'Sun_SPARCclassic':[487, false, true],
+  'Sun_SPARCstation_LX':[487, false, true],
+  'Sun_SPARCstation_5':[487, false, true],
+  'Sun_Ultra_2':[487, false, true],
+  'Sun_Ultra_5':[487, false, true],
+  'Sun_Ultra_10':[487, true, true],
+  'SGI_Indigo_R4000':[480, true, true],
+  'SGI_Crimson':[480, true, true],
+  'SGI_Octane_Prima':[485, true, true],
+  'SGI_Octane_Due':[485, true, true],
+  'SGI_O2_Plus':[485, true, true],
+  'SGI_Fuel':[485, true, true],
+  'SGI_Onyx':[485, true, true],
+  'HP_9000_700_712_60':[486, false, true],
+  'HP_9000_700_735':[486, false, true],
+  'HP_9000_700_715':[486, false, true],
+  'HP_9000_425t':[486, false, true],
+  'HP_Visualize_B180L':[486, false, true],
+  'HP_Visualize_C360':[486, false, true],
+  'DEC_VAXstation_2000':[482, false, true],
+  'DEC_VAXstation_3100':[482, false, true],
+  'DEC_VAXstation_4000_VLC':[482, false, true],
+  'DEC_DECstation_3100':[482, false, true],
+  'DEC_DECstation_5000_200':[482, false, true],
+  'DEC_DECstation_Personal_25':[482, false, true],
+  'DEC_AlphaStation_200':[482, false, true],
+  'DEC_AlphaStation_255':[482, false, true],
   'Compaq_Deskpro_386_8086':[386],
   'Compaq_Deskpro_386_286':[386],
   'Compaq_Deskpro_386_386s':[420],
@@ -427,6 +459,19 @@ function nextStation(id,view) {
   const part=(name,prefix)=>device('SVG/More/'+id+'_'+name,prefix,null,1);
   const crt=device('gallery/monitors/'+view.display,'crt',null,1);
   const unit=part('frontale','pc'), kb=part('tastiera','kb');
+  if (id==='NeXTcube_Dimension') {
+    const color=device('gallery/monitors/NeXTColor','dimension',null,1);
+    const y=crt.h;
+    const left=-crt.width-unit.width-50;
+    const unitAt=left+unit.width/2+12;
+    const body='<path d="M-128 811q0 70 56 70T0 956" fill="none" stroke="#19191d" stroke-width="8"/>'+
+      '<g id="computer" transform="translate('+unitAt+' '+(y-unit.h)+')">'+unit.at(0)+'</g>'+
+      '<g transform="translate('+(-crt.width/2-8)+' 0)">'+crt.at(0)+'</g>'+
+      '<g transform="translate('+(color.width/2+8)+' 0)">'+color.at(y-color.h)+'</g>'+kb.at(y+66);
+    const w=color.width+36-left, h=y+kb.h+84;
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(w*2)+'" height="'+(h*2)+'" viewBox="'+left+' -10 '+w+' '+h+'"><title>NeXTcube con NeXTdimension e due monitor MegaPixel</title>'+body+'</svg>';
+    return withMouse(svg,id,kb.width/2,h-18,true);
+  }
   const slab=id.startsWith('NeXTstation');
   const audio=id.endsWith('Color')?part('soundbox','audio'):null;
   const offset=(x,body)=>`<g transform="translate(${x} 0)">${body}</g>`;

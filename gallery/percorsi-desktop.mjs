@@ -158,6 +158,20 @@ export const percorsi = {
   'Compaq_Presario_460': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   'Compaq_Presario_520CDTV': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   'Compaq_Presario_850': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'HP_9000_700_712_60': ["ws52", 1280, 1024, "HP-UX · X11", "#39676c", "HP-UX"],
+  'HP_9000_700_735': ["ws52", 1280, 1024, "HP-UX · X11", "#39676c", "HP-UX"],
+  'HP_9000_700_715': ["ws52", 1280, 1024, "HP-UX · X11", "#39676c", "HP-UX"],
+  'HP_9000_425t': ["ws52", 1280, 1024, "HP-UX · X11", "#39676c", "HP-UX"],
+  'HP_Visualize_B180L': ["ws52", 1280, 1024, "HP-UX · X11", "#39676c", "HP-UX"],
+  'HP_Visualize_C360': ["ws52", 1280, 1024, "HP-UX · X11", "#39676c", "HP-UX"],
+  'DEC_VAXstation_2000': ["ws52", 1024, 864, "VAX/VMS · DECwindows", "#627685", "VAX/VMS"],
+  'DEC_VAXstation_3100': ["ws52", 1024, 864, "VAX/VMS · DECwindows", "#627685", "VAX/VMS"],
+  'DEC_VAXstation_4000_VLC': ["ws52", 1024, 864, "VAX/VMS · DECwindows", "#627685", "VAX/VMS"],
+  'DEC_DECstation_3100': ["ws52", 1280, 1024, "ULTRIX · DECwindows", "#495e80", "ULTRIX"],
+  'DEC_DECstation_5000_200': ["ws52", 1280, 1024, "ULTRIX · DECwindows", "#495e80", "ULTRIX"],
+  'DEC_DECstation_Personal_25': ["ws52", 1280, 1024, "ULTRIX · DECwindows", "#495e80", "ULTRIX"],
+  'DEC_AlphaStation_200': ["ws52", 1280, 1024, "Digital UNIX · DECwindows", "#495e80", "Digital UNIX"],
+  'DEC_AlphaStation_255': ["ws52", 1280, 1024, "Digital UNIX · DECwindows", "#495e80", "Digital UNIX"],
   // profili
 };
 
@@ -553,6 +567,47 @@ export function percorsoScreen(id) {
       const star=variant==='star',z=w===640?2:1, c=star?ink:'#87ebac';
       const lines=star?['CP/M  Version 2.2','','A>']:variant==='MZ-80A'?['** MONITOR **','*L','LOADING  BASIC']:['IPL is looking for a program','on the CMT.'];
       lines.forEach((s,j)=>txt(s,6,4+j*z*10,z,c));
+      break;
+    }
+
+    case 'ws52': {
+      const hp=variant==='HP-UX', digital=variant==='Digital UNIX', vms=variant==='VAX/VMS';
+      const base=hp?'#91b6b8':digital?'#a1a1b3':'#bcbdbf',bar=hp?'#415879':'#406395';
+      function window52(title,x,y,a,b,inside){
+        rect(x+7,y+7,a,b,'#111a2b',3);
+        rect(x,y,a,b,base,3);
+        stroke('M'+x+' '+(y+b)+'v-'+b+'h'+a,'#edf5ff',2);
+        rect(x+6,y+5,a-12,31,bar);
+        center(title,x+a/2,y+12,2,'#fbfff7');
+        [11,a-28].forEach(dx=>{rect(x+dx,y+11,16,16,base);rect(x+dx+3,y+15,10,3,'#334252');});
+        rect(x+8,y+40,a-16,b-48,inside);
+      }
+      window52(hp?'HP VUE - File Manager':digital?'File Manager':'Session Manager',36,32,w-72,193,'#e1e3e1');
+      txt('Session    Applications    Options    Help',58,83,2);
+      for(let j=0;j<6;j++){
+        rect(70+j*134,123,52,43,'#3b4c6a',1);
+        rect(73+j*134,116,22,10,'#829fb8');rect(73+j*134,121,46,36,'#829fb8');
+        txt(['home','bin','lib','local','share','user'][j],75+j*134,177,1.9);
+      }
+      window52(variant+' - '+(vms?'DECterm':'Terminal'),100,266,w*.63,436,'#f5f4e9');
+      const lines=vms?['$ SHOW TIME','','$ DIRECTORY','','  LOGIN.COM     NOTES.TXT     DEMO.DIR','','$']:['$ uname -s',variant,'$ pwd',hp?'/users/guest':'/usr/users/guest','$ ls','bin      demo      notes      src','$'];
+      lines.forEach((s,j)=>txt(s,128,330+j*27,2.4));
+      rect(158,490,14,23);
+      window52('Clock',w-246,346,208,233,'#deded7');
+      const cx=w-142,cy=478;
+      art+='<circle cx="'+cx+'" cy="'+cy+'" r="78" fill="#fcfcfa" stroke="#24304b" stroke-width="4"/>';
+      for(let i=0;i<12;i++){
+        const a=i*Math.PI/6;rect(cx+Math.sin(a)*67-2,cy+Math.cos(a)*67-2,5,5);
+      }
+      move(cx-28,cy-24,'l28 24l53 -33',ink,5);
+      move(cx,cy,'l-20 53','#983536',2);
+      if(hp||digital){
+        rect(w/2-350,h-137,700,110,base,3);
+        for(let i=0;i<10;i++){
+          const x=w/2-340+i*69;rect(x,h-122,58,77,'#516979',3);
+          rect(x+3,h-119,52,71,'#bec2bf',2);icon(x+11,h-104,i%5,2);
+        }
+      }
       break;
     }
 

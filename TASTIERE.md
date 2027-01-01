@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 521 computer con tastiera separata e 409 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 554 computer con tastiera separata e 409 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -245,6 +245,39 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Compaq Presario 460](https://zurillion.github.io/RetroAssets/#Compaq_Presario_460/tastiera) | 466 | 365 | 127,7% |
 | [Compaq Presario 520CDTV](https://zurillion.github.io/RetroAssets/#Compaq_Presario_520CDTV/tastiera) | 466 | 412 | 113,1% |
 | [Compaq Presario 850](https://zurillion.github.io/RetroAssets/#Compaq_Presario_850/tastiera) | 466 | 191 | 244,0% |
+| [Sun-3/50](https://zurillion.github.io/RetroAssets/#Sun_3_50/tastiera) | 464 | 438 | 105,9% |
+| [Sun-3/80](https://zurillion.github.io/RetroAssets/#Sun_3_80/tastiera) | 484 | 406 | 119,2% |
+| [Sun SPARCstation 1+](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_1_Plus/tastiera) | 484 | 406 | 119,2% |
+| [Sun SPARCstation 2](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_2/tastiera) | 484 | 406 | 119,2% |
+| [Sun SPARCstation IPX](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_IPX/tastiera) | 484 | 241 | 200,8% |
+| [Sun SPARCclassic](https://zurillion.github.io/RetroAssets/#Sun_SPARCclassic/tastiera) | 514 | 241 | 213,3% |
+| [Sun SPARCstation LX](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_LX/tastiera) | 514 | 241 | 213,3% |
+| [Sun SPARCstation 5](https://zurillion.github.io/RetroAssets/#Sun_SPARCstation_5/tastiera) | 514 | 411 | 125,1% |
+| [Sun Ultra 2](https://zurillion.github.io/RetroAssets/#Sun_Ultra_2/tastiera) | 514 | 454 | 113,2% |
+| [Sun Ultra 5](https://zurillion.github.io/RetroAssets/#Sun_Ultra_5/tastiera) | 514 | 424 | 121,2% |
+| [Sun Ultra 10](https://zurillion.github.io/RetroAssets/#Sun_Ultra_10/tastiera) | 514 | 190 | 270,5% |
+| [Silicon Graphics Indigo R4000](https://zurillion.github.io/RetroAssets/#SGI_Indigo_R4000/tastiera) | 470 | 236 | 199,2% |
+| [Silicon Graphics Crimson](https://zurillion.github.io/RetroAssets/#SGI_Crimson/tastiera) | 470 | 427 | 110,1% |
+| [Silicon Graphics OCTANE](https://zurillion.github.io/RetroAssets/#SGI_Octane_Prima/tastiera) | 470 | 289 | 162,6% |
+| [Silicon Graphics OCTANE2](https://zurillion.github.io/RetroAssets/#SGI_Octane_Due/tastiera) | 470 | 289 | 162,6% |
+| [Silicon Graphics O2+](https://zurillion.github.io/RetroAssets/#SGI_O2_Plus/tastiera) | 470 | 230 | 204,3% |
+| [Silicon Graphics Fuel](https://zurillion.github.io/RetroAssets/#SGI_Fuel/tastiera) | 470 | 215 | 218,6% |
+| [Silicon Graphics ONYX](https://zurillion.github.io/RetroAssets/#SGI_Onyx/tastiera) | 470 | 431 | 109,0% |
+| [HP 9000 712/60](https://zurillion.github.io/RetroAssets/#HP_9000_700_712_60/tastiera) | 465 | 399 | 116,5% |
+| [HP 9000 735](https://zurillion.github.io/RetroAssets/#HP_9000_700_735/tastiera) | 465 | 434 | 107,1% |
+| [HP 9000 715](https://zurillion.github.io/RetroAssets/#HP_9000_700_715/tastiera) | 465 | 414 | 112,3% |
+| [HP 9000 425t](https://zurillion.github.io/RetroAssets/#HP_9000_425t/tastiera) | 465 | 376 | 123,7% |
+| [HP Visualize B180L](https://zurillion.github.io/RetroAssets/#HP_Visualize_B180L/tastiera) | 466 | 450 | 103,6% |
+| [HP Visualize C360](https://zurillion.github.io/RetroAssets/#HP_Visualize_C360/tastiera) | 466 | 460 | 101,3% |
+| [DEC VAXstation 2000](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_2000/tastiera) | 482 | 295 | 163,4% |
+| [DEC VAXstation 3100](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_3100/tastiera) | 482 | 466 | 103,4% |
+| [DEC VAXstation 4000 VLC](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_4000_VLC/tastiera) | 482 | 318 | 151,6% |
+| [DEC DECstation 3100](https://zurillion.github.io/RetroAssets/#DEC_DECstation_3100/tastiera) | 482 | 466 | 103,4% |
+| [DEC DECstation 5000/200](https://zurillion.github.io/RetroAssets/#DEC_DECstation_5000_200/tastiera) | 482 | 455 | 105,9% |
+| [DEC Personal DECstation 5000/25](https://zurillion.github.io/RetroAssets/#DEC_DECstation_Personal_25/tastiera) | 482 | 397 | 121,4% |
+| [DEC AlphaStation 200](https://zurillion.github.io/RetroAssets/#DEC_AlphaStation_200/tastiera) | 466 | 417 | 111,8% |
+| [DEC AlphaStation 255](https://zurillion.github.io/RetroAssets/#DEC_AlphaStation_255/tastiera) | 466 | 408 | 114,2% |
+| [NeXTcube con NeXTdimension](https://zurillion.github.io/RetroAssets/#NeXTcube_Dimension/tastiera) | 896 | 610 | 146,9% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |

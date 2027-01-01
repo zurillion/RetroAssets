@@ -386,6 +386,7 @@ for (const card of list) {
       "TRS-80_Model_12", "Tandy_6000HD", "TRS-80_Model_100_102", "TRS-80_Model_100_200", "Tandy_1000_A", "Tandy_1000_HD", "Tandy_1000_EX", "Tandy_1000_SX", "Tandy_1000_AX", "Tandy_1000_HX", "Tandy_1000_TX", "Tandy_1000_SL", "Tandy_1000_TL", "Tandy_1000_PC_1000", "Tandy_1000_SL_2", "Tandy_1000_SL_E", "Tandy_1000_TL_2", "Tandy_1000_TL_3", "Tandy_1000_RSX", "Tandy_1000_RSX_HD", "Tandy_1400_LT", "Tandy_3000", "Tandy_Sensation", "TRS-80_Model_100_varianti", "Tandy_1000_varianti",
       "NEC_PC6601SR", "NEC_PC9801_PC9801RA", "NEC_PC9821", "Sharp_X1_X1turbo", "Fujitsu_FM77_FM77", "Fujitsu_FM77_FM77AV", "Fujitsu_FMTowns_1989_FMTOWNSIIMX", "Fujitsu_FMR50", "Sharp_MZ80A", "Fujitsu_FMTowns_1989_UX", "NEC_PC8201A", "NEC_PC8401A", "Toshiba_T1000", "Toshiba_T1200", "Toshiba_T3100", "Toshiba_T3200", "Toshiba_T5200", "Toshiba_T4400C", "Toshiba_J3100SS001", "Toshiba_Libretto_110CT", "Sharp_X1_varianti", "Fujitsu_FM77", "Fujitsu_FMTowns_1989_varianti",
       "Compaq_Deskpro_386_386s", "Compaq_Deskpro_386_386_25", "Compaq_Deskpro_386_XL_566", "Compaq_LTE_Lite_4_25C", "Compaq_LTE_Elite_4_50CX", "Compaq_Contura_Aero_4_25", "Compaq_Presario_850", "Compaq_Portable_varianti", "Compaq_Deskpro_386_varianti", "Compaq_Presario",
+      "Sun_3_50", "Sun_3_80", "Sun_SPARCstation_1_Plus", "Sun_SPARCstation_2", "Sun_SPARCstation_IPX", "Sun_Ultra_2", "SGI_Indigo_R4000", "SGI_Crimson", "SGI_Octane_Due", "SGI_O2_Plus", "SGI_Fuel", "SGI_Onyx", "HP_9000_700_712_60", "HP_9000_700_735", "HP_9000_700_715", "HP_9000_425t", "HP_Visualize_B180L", "HP_Visualize_C360", "DEC_VAXstation_2000", "DEC_DECstation_5000_200", "DEC_DECstation_Personal_25", "DEC_AlphaStation_255", "NeXTcube_Dimension", "Sun_SPARCstation_1_varianti", "SGI_Indigo_varianti", "SGI_O2_varianti", "HP_9000_700", "HP_Visualize", "DEC_VAXstation", "NeXTcube_varianti",
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -1166,6 +1167,38 @@ for(const id of others){
     'Compaq_Presario_460': 101,
     'Compaq_Presario_520CDTV': 101,
     'Compaq_Presario_850': 101,
+    'Sun_3_50': 102,
+    'Sun_3_80': 108,
+    'Sun_SPARCstation_1_Plus': 108,
+    'Sun_SPARCstation_2': 108,
+    'Sun_SPARCstation_IPX': 108,
+    'Sun_SPARCclassic': 118,
+    'Sun_SPARCstation_LX': 118,
+    'Sun_SPARCstation_5': 118,
+    'Sun_Ultra_2': 118,
+    'Sun_Ultra_5': 118,
+    'Sun_Ultra_10': 118,
+    'SGI_Indigo_R4000': 101,
+    'SGI_Crimson': 101,
+    'SGI_Octane_Prima': 101,
+    'SGI_Octane_Due': 101,
+    'SGI_O2_Plus': 101,
+    'SGI_Fuel': 101,
+    'SGI_Onyx': 101,
+    'HP_9000_700_712_60': 102,
+    'HP_9000_700_735': 102,
+    'HP_9000_700_715': 102,
+    'HP_9000_425t': 102,
+    'HP_Visualize_B180L': 101,
+    'HP_Visualize_C360': 101,
+    'DEC_VAXstation_2000': 105,
+    'DEC_VAXstation_3100': 105,
+    'DEC_VAXstation_4000_VLC': 108,
+    'DEC_DECstation_3100': 105,
+    'DEC_DECstation_5000_200': 108,
+    'DEC_DECstation_Personal_25': 108,
+    'DEC_AlphaStation_200': 101,
+    'DEC_AlphaStation_255': 101,
     // fine percorsi
   };
   // L'intera matrice deve restare in primo piano, anche a schermo acceso.
@@ -1312,6 +1345,9 @@ for(const id of others){
   if (id.startsWith('Commodore_Educator_64')) {
     for (const path of [source,powered[source]?.path].filter(Boolean))
       checkSymmetry(path,['scocca','cornice','fascia','piano-tasti','promemoria','bordo-frontale','zoccolo']);
+  }
+  if (id==='NeXTcube_Dimension') {
+    check(read(powered[source].path).toString().includes('NeXTdimension · gradazioni RGB'), 'Secondo monitor NeXTdimension spento');
   }
   const p=homeScene(id);
   checkScreen(source, p);

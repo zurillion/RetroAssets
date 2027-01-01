@@ -8,6 +8,9 @@ const modes={
   ipc:['SunOS 4.1.1 · OpenWindows',1152,900],
   ss10:['SunOS 4.1.3 · OpenWindows',1152,900],
   ss20:['Solaris 2.3 · OpenWindows',1152,900],
+  sun26:['Solaris 2.6 · CDE',1152,900],
+  irix64:['IRIX 6.4 · Indigo Magic',1280,1024],
+  irix65:['IRIX 6.5 · Indigo Magic',1280,1024],
   ultra:['Solaris 2.5 · CDE',1152,900],
   pi35:['IRIX 4.0 · Personal IRIS',1280,1024],
   iris:['IRIX 4.0 · Indigo',1280,1024],
@@ -48,7 +51,7 @@ export function unixScreen(key){
   const pointer=(x,y)=>move(x,y,path('M0 0L2 25L8 19L14 30L19 27L13 17L22 17Z',black,white,1.5));
   let art='';
   function iris(){
-    const magic=key==='indy'||key==='impact'||key==='o2',compact=w===1024;
+    const magic=key==='indy'||key==='impact'||key==='o2'||key==='irix64'||key==='irix65',compact=w===1024;
     const frame=(x,y,a,b,title,body,bg,active=true)=>move(x,y,bevel(0,0,a,b,active?'#ccc7bf':'#8d8a85')+
       bevel(5,5,a-10,23,active?'#b9b5b3':'#898683')+text(title,a/2,21,black,1.15,true)+
       [5,a-46,a-25].map((p,i)=>bevel(p,5,20,23)+box(p+5,i===2?10:15,10,i===2?11:3,low)).join('')+
@@ -87,7 +90,7 @@ export function unixScreen(key){
     art+=pointer(x0-17,y0+61);
   }
   function sun(){
-    const mono=key==='sun3',cde=key==='ultra';
+    const mono=key==='sun3',cde=(key==='ultra'||key==='sun26');
     const bg=mono?'#fff':cde?'#b4b6c8':'#3e9fbb';
     const titlebar=cde?'#9695af':mono?white:'#c5c5c5';
     const panel=(x,y,a,b,title,body,hot=false)=>{
@@ -103,7 +106,7 @@ export function unixScreen(key){
     const clock=move(0,0,box(0,0,82,82,low,41)+box(2,2,78,78,white,39)+
       many(12,i=>box(39+35*Math.cos(i*Math.PI/6),39+35*Math.sin(i*Math.PI/6),3,3,black))+
       path('M17 29L41 41L67 22','none',black,3));
-    const version={sun3:'3.4',ss1:'4.0.3',ipc:'4.1.1',ss10:'4.1.3',ss20:'5.3',ultra:'5.5'}[key];
+    const version={sun3:'3.4',ss1:'4.0.3',ipc:'4.1.1',ss10:'4.1.3',ss20:'5.3',ultra:'5.5',sun26:'5.6'}[key];
     const session=['SunOS Release '+version,'','% hostname',key,'% pwd','/home/guest','% ls','bin      demos      docs      src','%'];
     if(mono){
       art='<defs><pattern id="sun-weave" width="4" height="4" patternUnits="userSpaceOnUse">'+box(0,0,4,4,white)+box(0,0,2,2,black)+box(2,2,2,2,black)+'</pattern></defs>'+box(0,0,w,h,'#aaa')+box(0,0,w,h,'url(#sun-weave)');
@@ -128,7 +131,7 @@ export function unixScreen(key){
     }
     art+=pointer(mono?133:877,mono?455:181);
   }
-  if(key==='sun3'||key==='ss1'||key==='ss10'||key==='ss20'||key==='ipc'||key==='ultra') sun();
+  if(key==='sun3'||key==='ss1'||key==='ss10'||key==='ss20'||key==='ipc'||(key==='ultra'||key==='sun26')) sun();
   else iris();
   const defs=[...used].map(c=>'<path id="uni'+c.charCodeAt(0)+'" d="'+glyphs[c][1]+'"/>').join('')+fixedType.defs();
   return '<svg x="-240" y="-174" width="480" height="348" preserveAspectRatio="none" viewBox="0 0 '+w+' '+h+'" aria-label="'+label+'"><defs>'+defs+'</defs>'+art+'</svg>';

@@ -14,6 +14,8 @@ const models = {
   iris: ['Silicon Graphics Personal IRIS',66,104,'platinum'],
   xvi: ['Sharp Compact XVI',63,97,'black'],
   x68: ['Sharp X68000 · mouse e trackball',73,105,'ivory'],
+  decvs: ['Digital VSXXX-AA',88,88,'ivory'],
+  hph: ['HP HIL · tre pulsanti',68,104,'ivory'],
   ps2: ['IBM PS/2 Mouse',62,103,'ivory'],
   next: ['NeXT Mouse · due pulsanti',60,86,'black'],
   nextADB: ['NeXT ADB Mouse',68,84,'black'],
@@ -144,11 +146,15 @@ const compactPerforma = new Set([
 ]);
 
 function type(id) {
+  if (["DEC_VAXstation_2000", "DEC_VAXstation_3100", "DEC_VAXstation_4000_VLC", "DEC_DECstation_3100", "DEC_DECstation_5000_200", "DEC_DECstation_Personal_25", "DEC_AlphaStation_200", "DEC_AlphaStation_255"].includes(id)) return "decvs";
+  if (["HP_9000_700_712_60", "HP_9000_700_735", "HP_9000_700_715", "HP_9000_425t", "HP_Visualize_B180L", "HP_Visualize_C360"].includes(id)) return "hph";
   if (["Compaq_Deskpro_386_XL_566", "Compaq_Presario_425", "Compaq_Presario_433", "Compaq_Presario_460", "Compaq_Presario_520CDTV", "Compaq_Presario_850"].includes(id)) return "ps2";
   if (["Sharp_X68000_ACE", "Sharp_X68000_EXPERT", "Sharp_X68000_SUPER", "Sharp_X68000_XVI", "Sharp_X68000_X68030"].includes(id)) return "xvi";
   if (['Sun_3_60','Sun_SPARCstation_1','Sun_SPARCstation_IPC'].includes(id)) return 'sun4';
+  if (['Sun_3_50','Sun_3_80','Sun_SPARCstation_1_Plus','Sun_SPARCstation_2','Sun_SPARCstation_IPX'].includes(id)) return 'sun4';
   if (id.startsWith('Sun_')) return 'sun5';
-  if (id==='SGI_Indigo') return 'indigo';
+  if (id==='SGI_Indigo'||id==='SGI_Indigo_R4000') return 'indigo';
+  if (id==='SGI_Crimson'||id==='SGI_Onyx') return 'iris';
   if (id==='SGI_Personal_IRIS_4D35') return 'iris';
   if (id.startsWith('SGI_')) return 'granite';
   if (id==='Sharp_CompactXVI') return 'xvi';
@@ -218,7 +224,16 @@ function design(id) {
   }
   const apple='M13 8C12 4 16 1 19 1Q19 7 13 8ZM13 10C8 8 4 8 2 13C-1 19 5 30 9 29Q13 27 17 29C20 30 23 25 24 22C19 20 18 15 23 12Q20 6 13 10Z';
   let shape='';
-  if (kind==='ps2') {
+  if (kind==='decvs') {
+    shape=rect(1,1,86,86,43,side,dark)+rect(2,2,84,82,41,dome,edge)+
+      path('M11 27Q44 9 77 27L72 43Q44 33 16 43Z',dark,edge)+
+      path('M12 27L32 20L34 37L16 42Z',key,dark)+
+      path('M33 20Q44 17 55 20L53 37H35Z',key,dark)+
+      path('M56 20L76 27L72 42L54 37Z',key,dark);
+  } else if (kind==='hph') {
+    shape=rect(1,1,66,102,6,side,dark)+rect(2,2,64,98,5,top,edge)+
+      rect(5,42,58,56,28,dome,edge)+[4,24,44].map(x=>rect(x,3,19,32,1.8,key,dark)).join('');
+  } else if (kind==='ps2') {
     shape=path('M1 3Q31 -2 61 3L57 77Q55 103 31 102Q7 103 5 77Z',side,dark)+
       path('M10 2L27 1V29Q26 37 19 37Q11 36 11 29Z',cap,dark)+
       path('M35 1L52 2L51 29Q51 36 43 37Q36 37 35 29Z',cap,dark)+'<g transform="translate(23 86) scale(0.16666666666666666 0.16666666666666666)" ><path d="M0 0H18v2.8H0ZM21 0H47v2.8H21ZM54 0H69v2.8H54ZM81 0H96v2.8H81ZM0 4H18v2.8H0ZM21 4H51v2.8H21ZM54 4H70.7v2.8H54ZM79.3 4H96v2.8H79.3ZM4 8H14v2.8H4ZM25 8H34v2.8H25ZM42 8H52v2.8H42ZM58 8H72.4v2.8H58ZM77.6 8H92v2.8H77.6ZM4 12H14v2.8H4ZM25 12H49v2.8H25ZM58 12H74.1v2.8H58ZM75.9 12H92v2.8H75.9ZM4 16H14v2.8H4ZM25 16H49v2.8H25ZM58 16H67v2.8H58ZM71 16H79v2.8H71ZM83 16H92v2.8H83ZM4 20H14v2.8H4ZM25 20H34v2.8H25ZM42 20H52v2.8H42ZM58 20H67v2.8H58ZM72 20H78v2.8H72ZM83 20H92v2.8H83ZM0 24H18v2.8H0ZM21 24H51v2.8H21ZM54 24H70v2.8H54ZM73 24H77v2.8H73ZM80 24H96v2.8H80ZM0 28H18v2.8H0ZM21 28H47v2.8H21ZM54 28H70v2.8H54ZM74 28H76v2.8H74ZM80 28H96v2.8H80Z" fill="#a8a298" stroke="none" stroke-width="1"/></g>';
@@ -364,7 +379,7 @@ function scaleOf(id) {
   if (type(id)==='iris') return 1;
   if (type(id)==='xvi') return 1;
   if (type(id)==='x68') return 1;
-  if (type(id)==='ps2') return 1;
+  if (['ps2','hph','decvs'].includes(type(id))) return 1;
   if (systems[id]) return /_(128K|512K|ED|Plus_|SE)/.test(id) ? 500/246 : 2;
   if (id.startsWith('Atari')) {
     if (/Mega_STE|TT030/.test(id)) return 2600/495;
@@ -476,5 +491,5 @@ export const mouseNames=Object.fromEntries(mice.map(id=>[id,mouseName(id)]));
 
 export const mouseSizes=Object.fromEntries(mice.map(id=>{
   const [name,w,h]=models[type(id)];
-  return [id,{w,h,estimated:type(id)==='sun5' || type(id)==='sun4' || type(id)==='granite' || type(id)==='indigo' || type(id)==='iris' || type(id)==='xvi' || type(id)==='x68' || type(id)==='ps2' || type(id)==='nextADB' || name.startsWith('Thomson') || name.startsWith('Acorn') || name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
+  return [id,{w,h,estimated:['decvs','hph'].includes(type(id)) || type(id)==='sun5' || type(id)==='sun4' || type(id)==='granite' || type(id)==='indigo' || type(id)==='iris' || type(id)==='xvi' || type(id)==='x68' || type(id)==='ps2' || type(id)==='nextADB' || name.startsWith('Thomson') || name.startsWith('Acorn') || name.startsWith('Commodore') || name.includes('M5769') || name.includes('A9M0050') || name.includes('A1152') || name==='Apple Mouse · bianco'}];
 }));

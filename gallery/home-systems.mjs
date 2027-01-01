@@ -272,3 +272,42 @@ pair("IBM5153",'IBM 5153 Color Display',{
 pair("SVGA41",'SVGA 17″',{
   percorso: "Compaq_Deskpro_386_386s Compaq_Deskpro_386_386_25 Compaq_Deskpro_386_486_25 Compaq_Deskpro_386_XL_566 Compaq_Presario_850",
 });
+
+
+pair("SunMono",'Sun Monochrome',{
+  sun3: "Sun_3_50",
+});
+
+pair("SunColor",'Sun Color Monitor',{
+  ss1: "Sun_3_80 Sun_SPARCstation_1_Plus",
+  ipc: "Sun_SPARCstation_2 Sun_SPARCstation_IPX",
+});
+
+pair("SunGDM",'Sun GDM-20D10',{
+  ss10: "Sun_SPARCclassic Sun_SPARCstation_LX",
+  ss20: "Sun_SPARCstation_5",
+  ultra: "Sun_Ultra_2",
+  sun26: "Sun_Ultra_5 Sun_Ultra_10",
+});
+
+pair("IRISColor",'Silicon Graphics Color Monitor',{
+  iris: "SGI_Indigo_R4000 SGI_Crimson",
+});
+
+pair("SGIColor",'Silicon Graphics Granite',{
+  irix64: "SGI_Octane_Prima",
+  irix65: "SGI_Octane_Due SGI_O2_Plus SGI_Fuel",
+  impact: "SGI_Onyx",
+});
+
+pair("HP52",'HP · CRT a colori',{
+  percorso: "HP_9000_700_712_60 HP_9000_700_735 HP_9000_700_715 HP_9000_425t HP_Visualize_B180L HP_Visualize_C360",
+});
+
+pair("DEC52",'Digital · CRT a colori',{
+  percorso: "DEC_VAXstation_2000 DEC_VAXstation_3100 DEC_VAXstation_4000_VLC DEC_DECstation_3100 DEC_DECstation_5000_200 DEC_DECstation_Personal_25 DEC_AlphaStation_200 DEC_AlphaStation_255",
+});
+
+pair("NeXTMega",'NeXT MegaPixel Display 17″',{
+  nx22: "NeXTcube_Dimension",
+});
