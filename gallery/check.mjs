@@ -213,9 +213,22 @@ for (const [id,[scene,tv]] of Object.entries(gameSystems)) {
       const tablet=dock.indexOf('id="tablet-inserito"');
       check(tablet>=0 && tablet<dock.indexOf('id="fronte-base"') && !dock.includes('data-lcd='),'Tablet dietro la base · '+id);
       check(empty.includes('id="base-vuota"') && !empty.includes('tablet-inserito'),'Base vuota · '+id);
-      check(powered[part+'dock.svg'] && !station.includes('data-lcd=') &&
-        station.includes('id="pc-base-tv"') && station.includes('id="grip-'),'Base e impugnatura · '+id);
+      const [inDock,handheld]=station.split('<g id="modalita-portatile"');
+      check(powered[part+'dock.svg'] && !inDock.includes('data-lcd=') &&
+        inDock.includes('id="pc-base-tv"') && inDock.includes('id="grip-'),'Base e impugnatura · '+id);
+      check(handheld?.includes('<g data-lcd="'+scene+'"/>') && station.split('data-lcd=').length===2,
+        'Vista portatile sotto la base · '+id);
+      const lit=read(powered[display].path).toString().split('<g id="modalita-portatile"');
+      check(lit[0].includes('aria-label="'+powered[display].label+'"') &&
+        lit[1]?.includes('aria-label="'+powered[full].label+'"'),'TV e portatile accesi · '+id);
     }
+  }
+  if (scene==='wiiu') {
+    // Il menu del GamePad condivide i quattro vertici del vetro anche nella vista col TV.
+    const panel=read(part+'schermo.svg').toString().split('</defs>').at(-1).split('</svg>')[0].trim();
+    check(panel.includes('data-projected-lcd="wpad"') &&
+      [full,display,part+'wiipad.svg'].every(file=>read(file).toString().replaceAll('url(#pc-','url(#').includes(panel)),
+      'Piano dello schermo Wii U · '+id);
   }
   if (['nds','dsi','ctr','wiiu','gwleft'].includes(scene)) {
     const dual=scene==='wiiu'?display:full;
@@ -243,6 +256,25 @@ for (const game of computers.filter(g=>g.id.startsWith('Microsoft_Xbox'))) {
       check(views.some(v=>v.key==='cdrom')===!/(Digital|SeriesS)/.test(id),'Lettore Xbox · '+id);
   }
 }
+// I tracciati del pad usano coppie di coordinate assolute, anche nella vista
+// inclinata. Includiamo i punti di controllo per verificare lo spazio libero.
+function checkTouchpad(file) {
+  const svg=read(file).toString();
+  function extent(id) {
+    const group=svg.split('<g id="'+id+'">')[1]?.split('</g>')[0] || '';
+    const x=[];
+    for (const [,d] of group.matchAll(/<path d="([^"]+)"/g)) {
+      for (const [,v] of d.matchAll(/(-?[\d.]+) -?[\d.]+/g)) x.push(Number(v));
+    }
+    check(x.length>0,'Tracciato mancante · '+id+' · '+file);
+    return [Math.min(...x),Math.max(...x)];
+  }
+  const [left,right]=extent('superficie-touch');
+  const [,share]=extent('menu-sinistro'), [options]=extent('menu-destro');
+  check(share<left && right<options,'Comandi sovrapposti al touchpad · '+file);
+  check(svg.includes('id="pulsante-ps"'),'Pulsante PS · '+file);
+}
+
 // Conserva i link ai primi due disegni anche nelle schede con varianti.
 for (const id of ['Sony_PlayStation','Sony_PlayStation2']) {
   const family=consoles.find(card=>card.id===id+'_varianti');
@@ -253,6 +285,16 @@ for (const [id,[scene,tv]] of Object.entries(gameSystems)) {
   const game=computers.find(item=>item.id===id);
   for (const view of game?.views.slice(1) || [])
     check(view.path==='SVG/More/'+id+'_'+view.key+'.svg','Dettaglio PlayStation · '+view.path);
+  const pad=game?.views.find(v=>v.key==='gamepad');
+  if (pad) {
+    for (const file of ['SVG/'+id+'.svg',pad.path]) {
+      const drawing=read(file).toString();
+      check(drawing.includes('id="pad-scocca"') &&
+        drawing.includes('<g id="sedi-tasti"><g clip-path="url(#pad-scocca)">'),'Sedi del pad Sony · '+file);
+      if (scene==='ps4' || scene==='ps5') checkTouchpad(file);
+    }
+    if (game.views.some(v=>v.key==='edge')) checkTouchpad('SVG/More/'+id+'_edge.svg');
+  }
   if (['ps3','ps4','ps5','vitatv','psclassic'].includes(scene)) {
     check(tv==='Wide','Formato panoramico · '+id);
     const source=expectedViews[id]?.path;

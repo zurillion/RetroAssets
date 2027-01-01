@@ -398,7 +398,13 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
     const offset=width*.40;
     h=y+Math.max(pc.h,grip.h);
     const beside=(part,x)=>`<g transform="translate(${x} 0)">${part.at(h-part.h)}</g>`;
-    body=tv.at(0)+beside(pc,-offset)+beside(grip,offset);
+    // Seconda configurazione dello stesso apparecchio, con i Joy-Con sui binari
+    // o sugli attacchi magnetici. Il display nel dock rimane coperto.
+    const handheld=device('SVG/'+id,'portatile',width);
+    body=tv.at(0)+'<g id="modalita-tv">'+beside(pc,-offset)+beside(grip,offset)+'</g>'+
+      '<g id="modalita-portatile" aria-label="Vista separata in modalità portatile">'+
+      handheld.at(h+30)+'</g>';
+    h+=30+handheld.h;
     span=width*1.52;
   }
   if(separate) {
@@ -412,7 +418,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   const w=Math.ceil(Math.max(span,view.display==='Wide'?1100:800))+24;
   h+=24;
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${2*w}" height="${2*h}" viewBox="${-w/2} -12 ${w} ${h}" role="img" aria-labelledby="titolo">
-<title id="titolo">${pc.title || id} con ${view.name}</title>
+<title id="titolo">${pc.title || id} con ${view.name}${docked?' e in modalità portatile':''}</title>
 ${body.trimEnd()}
 </svg>
 `.replace(/[ \t]+$/gm,'');

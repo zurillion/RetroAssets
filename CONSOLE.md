@@ -261,6 +261,8 @@ PocketStation è una scheda di memoria con comandi e display propri. Xperia PLAY
 
 ### Criteri delle tavole Sony
 
+Nel [DualShock 4](https://zurillion.github.io/RetroAssets/?catalogo=console#Sony_PlayStation4_Original/gamepad) SHARE e OPTIONS sono ai lati del touchpad, sopra i rispettivi tasti. Per pulsante PS, incavi e profilo delle impugnature ho confrontato la [vista frontale del CUH-ZCT2U](<https://www.pawnamerica.com/Product/Sony_DualShock_4_CUH_ZCT2U_for_the_PlayStation_4_Video_Game_Controller_25121060684>). Le viste di insieme e i dettagli conservano la stessa disposizione. Il DualSense ha il tasto PS sagomato. Il dettaglio dei comandi di Portal accosta le due impugnature per mostrarle più da vicino.
+
 Porte, pulsanti e marchi sono tracciati vettoriali. Le posizioni degli accessori, le lunghezze dei cavi e la scala relativa del televisore sono illustrative. Il TV LCD 16:9 è un abbinamento generico. Le schermate di accensione sono composizioni originali ispirate ai menu dei dispositivi. Le icone, il paesaggio e il titolo Horizons sono esempi grafici. La risoluzione indica la matrice della scena disegnata.
 
 ## Xbox
@@ -381,6 +383,8 @@ Il [primo Color TV-Game 6](<https://blog.beforemario.com/2011/04/nintendo-color-
 
 I modelli di partenza sono [Famicom](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo#Nintendo_Famicom), [NES](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo#Nintendo_NES) e [Super Nintendo europeo](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo#Nintendo_SNES). Nelle viste giapponesi il Disk System e il [Satellaview](https://www.nintendo.co.jp/kessan/annual0603e.pdf#page=13) sono sotto la console. Nelle versioni Classic Mini cambiano i rapporti fra console e controller.
 
+Il [dettaglio dell’innesto BS-X](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_Satellaview/innesto) separa il Memory Pack dalla cartuccia e allinea quest’ultima al vano superiore. Il ricevitore Satellaview si collega invece sotto il Super Famicom. [Fotografie dei tre componenti](https://superfamicom.org/blog/2008/04/pictures-of-the-satellaview-hardware-and-carts/).
+
 | Scheda | Configurazione | Accendi | Riferimenti |
 |---|---|---|---|
 | 1986 · [Nintendo Famicom Disk System](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_DiskSystem) | HVC-022 sotto il Family Computer con RAM Adapter, lettore frontale e due controller distinti. | [Volo al tramonto](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=1&power=1#Nintendo_DiskSystem) | [Fonte](<https://www.nintendo.com/jp/famicom/hardware/disksystem.html>) |
@@ -481,7 +485,7 @@ La vista completa accende entrambi gli LCD. **Schermo superiore** e **Touch scre
 
 ### Wii e Wii U
 
-Il telecomando Wii e il Nunchuk si possono osservare separatamente. La Family Edition è in posizione orizzontale. Con **Mostra monitor** e **Accendi**, il Wii U GamePad mostra il menu dei software mentre il televisore mostra la piazza.
+Le viste Basic e Premium proiettano sulla stessa scena scocca, [GamePad](<https://www.voomwa.com/products/wii-u-console-refurbished>), levette e tasti. Anche le icone del menu seguono il piano del vetro. Il telecomando Wii e il Nunchuk si possono osservare separatamente. La Family Edition è in posizione orizzontale. Con **Mostra monitor** e **Accendi**, il Wii U GamePad mostra il menu dei software mentre il televisore mostra la piazza.
 
 | Scheda | Configurazione | Accendi | Riferimenti |
 |---|---|---|---|
@@ -496,7 +500,7 @@ Il telecomando Wii e il Nunchuk si possono osservare separatamente. La Family Ed
 
 ### Switch e Switch 2
 
-La vista completa mostra la console portatile con i comandi ai lati dello schermo. **Mostra monitor** inserisce il tablet nella base e mostra i Joy-Con sull’impugnatura accanto alla base. Con **Accendi** il menu appare solo sul televisore. I dettagli distinguono la base vuota da quella con il tablet inserito. La Lite mostra solo lo schermo integrato. Le coppie di Joy-Con 2 vendute separatamente illustrano abbinamenti possibili con la console standard. Il [controller Pro](<https://www.nintendo.com/en-gb/Hardware/Nintendo-Switch-2/Nintendo-Switch-2-accessories/Nintendo-Switch-2-Accessories-2785629.html>) è fra i dettagli dei modelli di lancio.
+La vista completa mostra la console portatile con i comandi ai lati dello schermo. Con **Mostra monitor** la tavola illustra due modi di usare la stessa console. In alto si vedono TV, tablet inserito nella base e Joy-Con sull’impugnatura. Sotto compare la console in modalità portatile, con i Joy-Con agganciati. **Accendi** illumina sia il televisore sia lo schermo della vista portatile. Lo schermo nella base resta coperto. I dettagli distinguono la base vuota da quella con il tablet inserito. La Lite mostra solo lo schermo integrato. Le coppie di Joy-Con 2 vendute separatamente illustrano abbinamenti possibili con la console standard. Il [controller Pro](<https://www.nintendo.com/en-gb/Hardware/Nintendo-Switch-2/Nintendo-Switch-2-accessories/Nintendo-Switch-2-Accessories-2785629.html>) è fra i dettagli dei modelli di lancio.
 
 | Scheda | Configurazione | Accendi | Riferimenti |
 |---|---|---|---|
@@ -524,7 +528,7 @@ Per i sistemi da tavolo le prese seguono l’inclinazione del frontale e le supe
 
 ## Sega e derivati
 
-Sui Mega Drive il pad resta a grandezza naturale anche nelle edizioni Mini. I cavi sono abbreviati. Il Mega-CD a cassetto è sotto la console, il secondo è a destra. Le configurazioni 32X seguono il lancio britannico del gennaio 1995. Si vedono soltanto i collegamenti del controller. Il lettering promozionale, il circuito Skeleton e la decorazione del Kid’s Gear sono interpretazioni grafiche. Per il Divers ho raffigurato il televisore e il pad. La confezione comprendeva anche tastiera, fotocamera e telecomando. L’avvio con il nome del televisore e l’indicatore di caricamento riprende la descrizione di PC Watch. Il carattere e i colori sono stimati. Per il mese di distribuzione ho seguito la stampa giapponese e il catalogo Suruga-ya. Le scene a schermo sono ricostruzioni o illustrazioni originali.
+Sui Mega Drive il pad resta a grandezza naturale anche nelle edizioni Mini. I cavi sono abbreviati. Il Mega-CD a cassetto è sotto la console, il secondo è a destra. Le configurazioni 32X seguono il lancio britannico del gennaio 1995. Sul [32X](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_32X_Base/innesto) e sul [32X con Mega-CD II](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_32X_CD/innesto) la vista esplosa allinea il connettore, il distanziale e il vano cartucce. La vista completa segue le fotografie del [modulo PAL](https://www.sega-32x.de/pal32x.htm) e del [gruppo assemblato](https://en.retrogamesupply.com/products/power-supply-all-in-one-for-sega-megadrive-genesis-32x). I cavi posteriori sono omessi. Il lettering promozionale, il circuito Skeleton e la decorazione del Kid’s Gear sono interpretazioni grafiche. Per il Divers ho raffigurato il televisore e il pad. La confezione comprendeva anche tastiera, fotocamera e telecomando. L’avvio con il nome del televisore e l’indicatore di caricamento riprende la descrizione di PC Watch. Il carattere e i colori sono stimati. Per il mese di distribuzione ho seguito la stampa giapponese e il catalogo Suruga-ya. Le scene a schermo sono ricostruzioni o illustrazioni originali.
 
 | Modello e configurazione | Uscita | Aspetto rappresentato | Riferimento |
 |---|---|---|---|
@@ -591,6 +595,8 @@ Le combinazioni con CD-ROM² mostrano un solo controller. La base IFU-30 è aper
 
 
 ## Console storiche
+
+Per i joystick di Videopac e Odyssey² il riferimento per leva, guida e impugnatura è il [G7400 del Centre for Computing History](https://www.computinghistory.org.uk/det/61004/Philips-Videopac-G7400/). Le manopole del Color TV-Game 15 hanno un passacavo sul davanti. I due cavi rientrano nei fianchi della console. [Vista del collegamento sinistro](https://www.ebay.com/itm/145232049446) e [secondo esemplare](https://www.ebay.com/itm/363686217789).
 
 I controller a membrana della CreatiVision sono affiancati. La G7200 mostra il tubo incorporato in bianco e nero. Per le Odyssey dedicate e i Game & Watch ho adottato coordinate illustrative. I quadranti mostrano l’ora, le decorazioni e le legende minute sono semplificate, in particolare sui comandi e sulla tastiera giapponese. La data del Channel F System II segue la commercializzazione indicata da Consollection. Il confronto delle larghezze in TASTIERE.md usa stime per questa serie.
 

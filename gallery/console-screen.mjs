@@ -838,8 +838,9 @@ export function consoleScreen(key,internal) {
         }
         text('H O R I Z O N S',newUI?280:390,fg,newUI?4:3,classic?480:77,classic);
         if(!classic){
-          round(76,newUI?331:435,170,41,20,white);
-          text('Start',newUI?358:462,dark,2,162);
+          const buttonY=newUI?331:435;
+          round(76,buttonY,170,41,20,white);
+          text('Start',buttonY+(41-7*2)/2,dark,2,161);
         }
       }else{
         const y=height*.36;

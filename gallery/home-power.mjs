@@ -107,7 +107,8 @@ export function* homePowered(){
         svg=svg.replace('<g id="dimension-raster"/>',second);
       }
       // Il secondo LCD è indipendente dal TV e dall'eventuale schermo principale.
-      let lcd;
+      // Il GamePad contiene già il menu in prospettiva sul piano della cornice.
+      let lcd=consoleMode(svg.match(/data-projected-lcd="(\w+)"/)?.[1]);
       svg=svg.replace(/<g data-lcd="(\w+)"\/>/g,(_,key)=>{
         lcd=consoleMode(key);
         if (!lcd) throw new Error('Modalità LCD sconosciuta · '+key);
