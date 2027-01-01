@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="2085" viewBox="120.288 59.288 239.424 166.424" role="img" aria-labelledby="titolo"><title id="titolo">Nintendo Game &amp; Watch · Fire · RC-04 · schermo</title><desc>Silver · Cornice blu e display senza fondale.</desc>
+<defs><linearGradient id="f11" x2="0" y2="1"><stop offset="0" stop-color="#152b4d"/><stop offset="0.5" stop-color="#21457a"/><stop offset="1" stop-color="#476591"/></linearGradient><radialGradient id="f12" cx=".32" cy=".2" r=".86"><stop offset="0" stop-color="#b4b7a3"/><stop offset="0.5" stop-color="#a5ad94"/><stop offset="1" stop-color="#878a73"/></radialGradient><linearGradient id="f13" x2="0" y2="1"><stop offset="0" stop-color="#09080a"/><stop offset="1" stop-color="#585545"/></linearGradient><clipPath id="vetro-single"><rect x="139" y="80" width="202" height="126" rx="1.8"/></clipPath><linearGradient id="f14" x2="0" y2="1"><stop offset="0" stop-color="#121218" stop-opacity="0.5"/><stop offset="0.048" stop-color="#121218" stop-opacity="0.15"/><stop offset="0.16" stop-color="#121218" stop-opacity="0"/><stop offset="0.92" stop-color="#121218" stop-opacity="0"/><stop offset="1" stop-color="#121218" stop-opacity="0.13"/></linearGradient><linearGradient id="f15" x2="1" y2="0"><stop offset="0" stop-color="#121218" stop-opacity="0.23"/><stop offset="0.04" stop-color="#121218" stop-opacity="0"/><stop offset="0.958" stop-color="#121218" stop-opacity="0"/><stop offset="1" stop-color="#121218" stop-opacity="0.1"/></linearGradient><linearGradient id="f16" x2=".6" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/><stop offset="0.46" stop-color="#ffffff" stop-opacity="0.033"/><stop offset="0.47" stop-color="#ffffff" stop-opacity="0.014"/><stop offset="0.69" stop-color="#ffffff" stop-opacity="0.04"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/></linearGradient></defs>
+<path d="M133 63L347 63Q356 63 356 72L356 213Q356 222 347 222L133 222Q124 222 124 213L124 72Q124 63 133 63Z" fill="url(#f11)" stroke="#16161a" stroke-width="0.81" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 67L345 67Q352 67 352 74L352 211Q352 218 345 218L135 218Q128 218 128 211L128 74Q128 67 135 67Z" fill="none" stroke="#122643" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M137 73L343 73Q347 73 347 77L347 209Q347 213 343 213L137 213Q133 213 133 209L133 77Q133 73 137 73Z" fill="#191718"/>
+<path d="M139 77L341 77Q344 77 344 80L344 206Q344 209 341 209L139 209Q136 209 136 206L136 80Q136 77 139 77Z" fill="url(#f13)" stroke="#121218" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.8 80L339.2 80Q341 80 341 81.8L341 204.2Q341 206 339.2 206L140.8 206Q139 206 139 204.2L139 81.8Q139 80 140.8 80Z" fill="url(#f12)"/>
+<g clip-path="url(#vetro-single)"><g opacity="0.37"></g></g><g data-projected-lcd="glcd"><g data-power="on" opacity="0"><svg x="139" y="80" width="202" height="126" viewBox="0 0 240 160" preserveAspectRatio="none" aria-label="Game and Watch · ora a segmenti"><path d="M118.284 74.5C118.284 73.552 119.052 72.784 120 72.784C120.948 72.784 121.716 73.552 121.716 74.5C121.716 75.448 120.948 76.216 120 76.216C119.052 76.216 118.284 75.448 118.284 74.5Z" fill="#2b2d26"/>
+<path d="M118.284 85.5C118.284 84.552 119.052 83.784 120 83.784C120.948 83.784 121.716 84.552 121.716 85.5C121.716 86.448 120.948 87.216 120 87.216C119.052 87.216 118.284 86.448 118.284 85.5Z" fill="#2b2d26"/>
+<path d="M83.7 66.8L85.24 65.392L93.16 65.392L94.7 66.8L93.16 68.208L85.24 68.208Z" fill="#3740330c"/>
+<path d="M95.8 67.9L97.208 69.44L97.208 77.36L95.8 78.9L94.392 77.36L94.392 69.44Z" fill="#2b2d26"/>
+<path d="M95.8 81.1L97.208 82.64L97.208 90.56L95.8 92.1L94.392 90.56L94.392 82.64Z" fill="#2b2d26"/>
+<path d="M83.7 93.2L85.24 91.792L93.16 91.792L94.7 93.2L93.16 94.608L85.24 94.608Z" fill="#3740330c"/>
+<path d="M82.6 81.1L84.008 82.64L84.008 90.56L82.6 92.1L81.192 90.56L81.192 82.64Z" fill="#3740330c"/>
+<path d="M82.6 67.9L84.008 69.44L84.008 77.36L82.6 78.9L81.192 77.36L81.192 69.44Z" fill="#3740330c"/>
+<path d="M83.7 80L85.24 78.592L93.16 78.592L94.7 80L93.16 81.408L85.24 81.408Z" fill="#3740330c"/>
+<path d="M102.4 66.8L103.94 65.392L111.86 65.392L113.4 66.8L111.86 68.208L103.94 68.208Z" fill="#2b2d26"/>
+<path d="M114.5 67.9L115.908 69.44L115.908 77.36L114.5 78.9L113.092 77.36L113.092 69.44Z" fill="#2b2d26"/>
+<path d="M114.5 81.1L115.908 82.64L115.908 90.56L114.5 92.1L113.092 90.56L113.092 82.64Z" fill="#2b2d26"/>
+<path d="M102.4 93.2L103.94 91.792L111.86 91.792L113.4 93.2L111.86 94.608L103.94 94.608Z" fill="#2b2d26"/>
+<path d="M101.3 81.1L102.708 82.64L102.708 90.56L101.3 92.1L99.892 90.56L99.892 82.64Z" fill="#2b2d26"/>
+<path d="M101.3 67.9L102.708 69.44L102.708 77.36L101.3 78.9L99.892 77.36L99.892 69.44Z" fill="#2b2d26"/>
+<path d="M102.4 80L103.94 78.592L111.86 78.592L113.4 80L111.86 81.408L103.94 81.408Z" fill="#3740330c"/>
+<path d="M126.6 66.8L128.14 65.392L136.06 65.392L137.6 66.8L136.06 68.208L128.14 68.208Z" fill="#2b2d26"/>
+<path d="M138.7 67.9L140.108 69.44L140.108 77.36L138.7 78.9L137.292 77.36L137.292 69.44Z" fill="#2b2d26"/>
+<path d="M138.7 81.1L140.108 82.64L140.108 90.56L138.7 92.1L137.292 90.56L137.292 82.64Z" fill="#3740330c"/>
+<path d="M126.6 93.2L128.14 91.792L136.06 91.792L137.6 93.2L136.06 94.608L128.14 94.608Z" fill="#2b2d26"/>
+<path d="M125.5 81.1L126.908 82.64L126.908 90.56L125.5 92.1L124.092 90.56L124.092 82.64Z" fill="#2b2d26"/>
+<path d="M125.5 67.9L126.908 69.44L126.908 77.36L125.5 78.9L124.092 77.36L124.092 69.44Z" fill="#3740330c"/>
+<path d="M126.6 80L128.14 78.592L136.06 78.592L137.6 80L136.06 81.408L128.14 81.408Z" fill="#2b2d26"/>
+<path d="M145.3 66.8L146.84 65.392L154.76 65.392L156.3 66.8L154.76 68.208L146.84 68.208Z" fill="#2b2d26"/>
+<path d="M157.4 67.9L158.808 69.44L158.808 77.36L157.4 78.9L155.992 77.36L155.992 69.44Z" fill="#2b2d26"/>
+<path d="M157.4 81.1L158.808 82.64L158.808 90.56L157.4 92.1L155.992 90.56L155.992 82.64Z" fill="#2b2d26"/>
+<path d="M145.3 93.2L146.84 91.792L154.76 91.792L156.3 93.2L154.76 94.608L146.84 94.608Z" fill="#2b2d26"/>
+<path d="M144.2 81.1L145.608 82.64L145.608 90.56L144.2 92.1L142.792 90.56L142.792 82.64Z" fill="#2b2d26"/>
+<path d="M144.2 67.9L145.608 69.44L145.608 77.36L144.2 78.9L142.792 77.36L142.792 69.44Z" fill="#2b2d26"/>
+<path d="M145.3 80L146.84 78.592L154.76 78.592L156.3 80L154.76 81.408L146.84 81.408Z" fill="#2b2d26"/>
+</svg></g></g><path d="M140.3 80L339.7 80Q341 80 341 81.3L341 204.7Q341 206 339.7 206L140.3 206Q139 206 139 204.7L139 81.3Q139 80 140.3 80Z" fill="url(#f14)"/>
+<path d="M140 80L340 80Q341 80 341 81L341 205Q341 206 340 206L140 206Q139 206 139 205L139 81Q139 80 140 80Z" fill="url(#f15)"/>
+<path d="M140.3 80.4L339.7 80.4Q340.7 80.4 340.7 81.4L340.7 204.6Q340.7 205.6 339.7 205.6L140.3 205.6Q139.3 205.6 139.3 204.6L139.3 81.4Q139.3 80.4 140.3 80.4Z" fill="url(#f16)"/>
+</svg>

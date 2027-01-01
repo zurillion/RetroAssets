@@ -76,9 +76,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 1443 disegni, varianti comprese. Su 862 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 565 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1495 disegni, varianti comprese. Su 862 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 617 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Il catalogo riunisce [212 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [434 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le sette [schede condivise](CONSOLE.md#console-e-computer) mantengono le stesse viste in Computer e in Console. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [133 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Il catalogo riunisce [217 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [486 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le sette [schede condivise](CONSOLE.md#console-e-computer) mantengono le stesse viste in Computer e in Console. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [185 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. I [Game & Watch](CONSOLE.md#game--watch) sono disponibili come [14 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=0) oppure come [63 modelli](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=1) in ordine cronologico. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -332,9 +332,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1980 | [Hewlett-Packard HP-85](https://zurillion.github.io/RetroAssets/#HP_85) · [Tavola e fonti](PERCORSI.md) |
 | Febbraio 1980 | [IBM 5120](https://zurillion.github.io/RetroAssets/#IBM_5120) · [Tavola e fonti](SERIE3.md#ibm) |
 | Marzo 1980 | [Philips P2000M](https://zurillion.github.io/RetroAssets/#Philips_P2000M) · [Fonti](PHILIPS.md) |
-| Aprile 1980 | [Nintendo Game & Watch Ball](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBall) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Aprile 1980 | [Nintendo Game & Watch · Ball · AC-01](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWBall) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Giugno 1980 | [Nintendo Game & Watch · Flagman · FL-02](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSilver_FL02) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Luglio 1980 | [TRS-80 Pocket Computer](https://zurillion.github.io/RetroAssets/#Tandy_TRS80_PC1) · [Tavola e fonti](MOBILI.md) |
 | Luglio 1980 | [Apple II J-Plus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus_J_Plus) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · Giappone · Katakana. |
+| Luglio 1980 | [Nintendo Game & Watch · Vermin · MT-03](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSilver_MT03) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Luglio 1980 | [Nintendo Game & Watch · Fire · RC-04](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSilver_RC04) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Ottobre 1980 | [Nintendo Game & Watch · Judge · IP-05](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSilver_IP05) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Dicembre 1980 | [Nintendo Computer TV-Game](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_ComputerTV) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | 1981 | [Philips P2000T](https://zurillion.github.io/RetroAssets/#Philips_P2000T) · [Fonti](PHILIPS.md) |
 | 1981 | [Sharp MZ-80B · aprile in Giappone](SERIE.md#sharp--mz-x1-e-x68000) |
@@ -351,19 +355,28 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1981 | [PET 4032 Fat 40](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_017_1981_Oct.pdf#page=142) · anno della versione da 12″. [CBM 8096](https://collection.sciencemuseumgroup.org.uk/objects/co8411188) · data indicativa del museo, [targhetta specifica](https://www.vintagecomputer.net/commodore/8096/CBM_8096_label.jpg). |
 | 1981 | [CBM 8032-SK](https://www.iser.fau.de/2023/03/10/neuzugang-commodore-8032-sk-mit-ext-525-floppylaufwerk-i1901/) · anno indicativo dell’esemplare ISER, tastiera separata. |
 | 1981 | [VTech CreatiVision](https://zurillion.github.io/RetroAssets/?catalogo=console#VTech_CreatiVision) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| Gennaio 1981 | [Nintendo Game & Watch · Manhole · MH-06](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWGold_MH06) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Febbraio 1981 | [Nintendo Game & Watch · Helmet · CN-07](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWGold_CN07) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Marzo 1981 | [Sinclair ZX81](https://www.computinghistory.org.uk/cgi-bin/sitewise.pl?act=det&layout=layout_wap.htm&p=5447) |
 | Aprile 1981 | [Osborne 1](OSBORNE.md) · Presentazione. |
 | Aprile 1981 | [Xerox 8010 Star Information System](https://zurillion.github.io/RetroAssets/#Xerox_Star) · [Tavola e fonti](PERCORSI2.md) |
+| Aprile 1981 | [Nintendo Game & Watch · Lion · LN-08](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWGold_LN08) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Maggio 1981 | [Commodore VIC-20](https://www.computinghistory.org.uk/det/10388/VIC-20%20Released%20in%20Europe%20%26%20US) · uscita con il nome VIC-20 |
 | Maggio 1981 | [Fujitsu FM-8](https://zurillion.github.io/RetroAssets/#Fujitsu_FM8) · [Tavola e fonti](SERIE3.md#giappone) |
 | Giugno 1981 | [TI-99/4A](https://www.vrcmct.org/computers/p/ti-994a) |
+| Giugno 1981 | [Nintendo Game & Watch · Parachute · PR-21](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_PR21) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Luglio 1981 | [Epoch Cassette Vision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Epoch_Cassette_Vision) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
-| Luglio 1981 | [Nintendo Game & Watch Octopus](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWOctopus) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Luglio 1981 | [Nintendo Game & Watch · Octopus · OC-22](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWOctopus) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Agosto 1981 | [Nintendo Game & Watch · Popeye · PP-23](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_PP23) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Settembre 1981 | [NEC PC-8801](https://zurillion.github.io/RetroAssets/#NEC_PC8801_PC8801) · [Tavola e fonti](SERIE3.md#giappone) |
+| Settembre 1981 | [Nintendo Game & Watch · Chef · FP-24](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_FP24) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Ottobre 1981 | [Nintendo Game & Watch · Mickey Mouse · MC-25](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_MC25) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Ottobre 1981 | [Nintendo Game & Watch · Egg · EG-26](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_EG26) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Novembre 1981 | [NEC PC-6001](https://zurillion.github.io/RetroAssets/#NEC_PC6001_Originale) · [Tavola e fonti](SERIE3.md#giappone) |
 | Dicembre 1981 | [Acorn BBC Micro Model B](https://www.computinghistory.org.uk/det/1345/Acorn-BBC-Micro-Model-B/) · lancio nel Regno Unito |
 | Dicembre 1981 | [Acorn BBC Micro Model A](https://zurillion.github.io/RetroAssets/#BBC_Model_A) · 16 KB, avvio senza DFS. La scocca è comune al B. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/BBCMicros.html). |
 | Dicembre 1981 | [Sharp PC-1500](https://zurillion.github.io/RetroAssets/#Sharp_PC1500) · [Tavola e fonti](MOBILI.md) |
+| Dicembre 1981 | [Nintendo Game & Watch · Fire · FR-27](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_FR27) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | 1982 | [Sharp X1](SERIE.md) |
 | 1982 | [Olivetti M20 · presentazione del 31 marzo](SERIE.md) |
 | 1982 | [Thomson TO7](https://zurillion.github.io/RetroAssets/#Thomson_TO7) · AZERTY a membrana. [Fonti](THOMSON.md). |
@@ -379,9 +392,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1982 | [Olivetti M20 BC](https://zurillion.github.io/RetroAssets/#Olivetti_M20_BC) · [Tavola e fonti](SERIE3.md#olivetti) |
 | 1982 | [Sharp MZ-80A](https://zurillion.github.io/RetroAssets/#Sharp_MZ80A) · [Tavola e fonti](SERIE3.md#giappone) |
 | Gennaio 1982 | [TRS-80 Model 16](https://zurillion.github.io/RetroAssets/#TRS-80_Model_16) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
+| Febbraio 1982 | [Nintendo Game & Watch · Turtle Bridge · TL-28](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_TL28) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Marzo 1982 | [Nintendo Game & Watch · Fire Attack · ID-29](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_ID29) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Aprile 1982 | [GRiD Compass 1101](https://zurillion.github.io/RetroAssets/#GRiD_Compass1101) · [Tavola e fonti](MOBILI.md) |
-| Giugno 1982 | [Nintendo Game & Watch · Donkey Kong](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_DK52) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| Aprile 1982 | [Nintendo Game & Watch · Snoopy Tennis · SP-30](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWWide_SP30) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Maggio 1982 | [Nintendo Game & Watch · Oil Panic · OP-51](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_OP51) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Giugno 1982 | [Nintendo Game & Watch · Donkey Kong · DK-52](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_DK52) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Luglio 1982 | [Timex Sinclair 1000](https://www.timexsinclair.com/computers/timex-sinclair-1000/) · [Membrana USA](https://loadzx.com/timexcomputerworld/ts1000/) con DELETE ed ENTER. |
 | Luglio 1982 | [Epson HX-20](https://zurillion.github.io/RetroAssets/#Epson_HX20) · [Tavola e fonti](PERCORSI.md) |
 | Luglio 1982 | [Sharp MZ-2000](https://zurillion.github.io/RetroAssets/#Sharp_MZ2000) · [Tavola e fonti](SERIE3.md#giappone) |
@@ -390,9 +407,12 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1982 | [Jupiter ACE](OTTO-BIT.md) · Annuncio della vendita per corrispondenza. |
 | Settembre 1982 | [HP-75C](https://zurillion.github.io/RetroAssets/#HP_75C) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1982 | [NEC PC-9801](https://zurillion.github.io/RetroAssets/#NEC_PC9801) · [Tavola e fonti](PERCORSI.md) |
+| Ottobre 1982 | [Nintendo Game & Watch · Donkey Kong Jr. · DJ-101](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_DJ101) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Novembre 1982 | [Commodore MAX Machine](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/2060781.html) |
 | Novembre 1982 | [Atari 5200 SuperSystem](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_5200) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Novembre 1982 | [Fujitsu FM-7](https://zurillion.github.io/RetroAssets/#Fujitsu_FM7) · [Tavola e fonti](PERCORSI2.md) |
+| Novembre 1982 | [Nintendo Game & Watch · Mickey & Donald · DM-53](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_DM53) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Dicembre 1982 | [Nintendo Game & Watch · Green House · GH-54](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_GH54) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | 1983 | [Sharp MZ-721 · ottobre nel Regno Unito](SERIE.md) |
 | 1983 | [IBM 5160 XT e PCjr · annunci di marzo e novembre](SERIE.md) |
 | 1983 | [Olivetti M10 e M24](SERIE.md) |
@@ -419,12 +439,15 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
 | Gennaio 1983 | [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1) · Due lettori Twiggy e ProFile esterno. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
 | Marzo 1983 | [Atari 1200XL](https://www.atarimuseum.de/xl.htm) · primo modello della serie XL. Le proporzioni della scocca seguono le [specifiche Atari del dicembre 1982](https://atarimuseum.ctrl-alt-rees.com/computers/8bits/1200xl/1200XL_Test_Spec-23DEC82.pdf#page=2), la disposizione dei comandi è ricavata dalle fotografie |
-| Marzo 1983 | [Nintendo Game & Watch Mario Bros.](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBros) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Marzo 1983 | [Nintendo Game & Watch · Donkey Kong II · JR-55](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_JR55) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Marzo 1983 | [Nintendo Game & Watch · Mario Bros. · MW-56](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWBros) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Aprile 1983 | [Osborne Executive](OSBORNE.md) · Presentazione. |
 | Aprile 1983 | [TRS-80 Model 4](https://zurillion.github.io/RetroAssets/#TRS-80_M4) · Debutto della famiglia, tre configurazioni con CRT integrato. [Fonti](RADIOSHACK.md). |
-| Aprile 1983 | [Nintendo Game & Watch Table Top · Donkey Kong Jr. · CJ-71](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_GWTableTop_CJ71) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| Aprile 1983 | [Nintendo Game & Watch · Donkey Kong Jr. · CJ-71](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWTableTop_CJ71) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Aprile 1983 | [Nintendo Game & Watch · Mario's Cement Factory · CM-72](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWTableTop_CM72) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Maggio 1983 | [Atari 2800](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2800) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | Giugno 1983 | [Mattel Aquarius](https://zurillion.github.io/RetroAssets/?catalogo=console#Mattel_Aquarius) · [Configurazione e fonti](CONSOLE.md) |
+| Giugno 1983 | [Nintendo Game & Watch · Mario's Cement Factory · ML-102](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_ML102) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Luglio 1983 | [Nintendo Famicom](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_Famicom) · [Configurazione e fonti](CONSOLE.md) |
 | Luglio 1983 | [Sega SG-1000](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_SG1000) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Luglio 1983 | [Sega SC-3000 · Nero](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Nero) · [Tavola e fonti](PERCORSI2.md) |
@@ -432,9 +455,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1983 | [Sega SC-3000 · Rosso](https://zurillion.github.io/RetroAssets/#Sega_SC3000_Rosso) · [Tavola e fonti](PERCORSI2.md) |
 | Luglio 1983 | [TRS-80 Model 16B](https://zurillion.github.io/RetroAssets/#TRS-80_Model_16B) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
 | Luglio 1983 | [NEC PC-6001mkII](https://zurillion.github.io/RetroAssets/#NEC_PC6001_mkII) · [Tavola e fonti](SERIE3.md#giappone) |
-| Luglio 1983 | [Nintendo Game & Watch Table Top · Snoopy · SM-73](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_GWTableTop_SM73) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| Luglio 1983 | [Nintendo Game & Watch · Snoopy · SM-73](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWTableTop_SM73) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Agosto 1983 | [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) |
-| Agosto 1983 | [Nintendo Game & Watch Panorama Screen · Popeye · PG-92](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_GWPanorama_PG92) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| Agosto 1983 | [Nintendo Game & Watch · Manhole · NH-103](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_NH103) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Agosto 1983 | [Nintendo Game & Watch · Rain Shower · LP-57](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWBook_LP57) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Agosto 1983 | [Nintendo Game & Watch · Popeye · PG-74](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWTableTop_PG74) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Agosto 1983 | [Nintendo Game & Watch · Snoopy · SM-91](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWPanorama_SM91) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Agosto 1983 | [Nintendo Game & Watch · Popeye · PG-92](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWPanorama_PG92) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Settembre 1983 | [Timex Sinclair 1500](https://www.timexsinclair.com/computers/timex-sinclair-1500/) · Consegne rinviate da luglio. [Tastiera e scocca](https://loadzx.com/timexcomputerworld/ts1500/). |
 | Settembre 1983 | [TRS-80 Colour Computer 2](https://zurillion.github.io/RetroAssets/#TRS-80_Color_Computer_2) · Data della famiglia, versioni con scocca lunga. [Fonti](RADIOSHACK.md). |
 | Settembre 1983 | [Color Computer 2 · USA](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US) · Esordio della famiglia, incluse due revisioni successive. [Fonti](RADIOSHACK.md). |
@@ -442,14 +469,18 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1983 | [Coleco ADAM](https://zurillion.github.io/RetroAssets/#Coleco_ADAM) · [Tavola e fonti](PERCORSI2.md) |
 | Ottobre 1983 | [Compaq Portable Plus](https://zurillion.github.io/RetroAssets/#Compaq_Portable_Plus) · [Tavola e fonti](SERIE3.md#compaq) |
 | Ottobre 1983 | [Casio PV-2000](https://zurillion.github.io/RetroAssets/?catalogo=console#Casio_PV2000) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| Ottobre 1983 | [Nintendo Game & Watch · Lifeboat · TC-58](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWBook_TC58) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Ottobre 1983 | [Nintendo Game & Watch · Donkey Kong Jr. · CJ-93](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWPanorama_CJ93) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Novembre 1983 | [Dragon 64](OTTO-BIT.md) · Distribuzione britannica secondo Dragon User. |
 | Novembre 1983 | [Timex Sinclair 2068](https://www.timexsinclair.com/computers/timex-sinclair-2068/) · [Versione americana](https://loadzx.com/timexcomputerworld/ts2068/). |
 | Novembre 1983 | [Atari 600XL](https://www.atarimuseum.de/600xl.htm) · presentato al Summer CES di giugno. Per il mercato statunitense si segue il mese indicato dal museo, mentre [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta ottobre o novembre |
 | Novembre 1983 | [TRS-80 Model 4P](https://zurillion.github.io/RetroAssets/#TRS-80_4P) · Trasportabile con CRT da 9″ e tastiera staccabile. [Fonti](RADIOSHACK.md). |
 | Novembre 1983 | [Tandy 2000](https://zurillion.github.io/RetroAssets/#Tandy_2000) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
+| Novembre 1983 | [Nintendo Game & Watch · Mario's Bombs Away · TB-94](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWPanorama_TB94) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Dicembre 1983 | [Philips P2000C](https://zurillion.github.io/RetroAssets/#Philips_P2000C) · [Fonti](PHILIPS.md) |
 | Dicembre 1983 | [Apple III Plus](APPLE-CLASSICI.md) · Tastiera rivista. |
 | Dicembre 1983 | [Atari 800XL](https://www.atarimuseum.de/800xl.htm) · presentato al Summer CES di giugno. [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta un annuncio sulle spedizioni a novembre. La galleria segue la disponibilità nei negozi statunitensi a dicembre |
+| Dicembre 1983 | [Nintendo Game & Watch · Pinball · PB-59](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_PB59) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | 1984 | [Sharp MZ-821 · ottobre](SERIE.md) |
 | 1984 | [IBM Portable e AT · febbraio e agosto](SERIE.md) |
 | 1984 | [Sony HB-75P e Yamaha CX5M](SERIE.md) |
@@ -480,20 +511,25 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Gennaio 1984 | [Apple Lisa 2/10](https://zurillion.github.io/RetroAssets/#Lisa_2_10) · Disco interno Widget da 10 MB. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
 | Febbraio 1984 | [Oric Atmos](https://www.computinghistory.org.uk/det/527/oric-atmos/) · versione da 48 KB, presentata a gennaio al [Which Computer? Show](https://www.defence-force.org/computing/oric/library/lib_magazine/oricowner/files/OricOwner_06.pdf#page=5) |
 | Febbraio 1984 | [HP-71B](https://zurillion.github.io/RetroAssets/#HP_71B) · [Tavola e fonti](MOBILI.md) |
-| Febbraio 1984 | [Nintendo Game & Watch Panorama Screen · Mickey Mouse · DC-95](https://zurillion.github.io/RetroAssets/?catalogo=console#Nintendo_GWPanorama_DC95) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| Febbraio 1984 | [Nintendo Game & Watch · Mickey Mouse · DC-95](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWPanorama_DC95) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Febbraio 1984 | [Nintendo Game & Watch · Spitball Sparky · BU-201](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSuperColor_BU201) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Febbraio 1984 | [Nintendo Game & Watch · Crab Grab · UD-202](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSuperColor_UD202) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Aprile 1984 | [Apple IIc](https://www.apple2history.org/history/ah08/) · presentato negli Stati Uniti il 24 aprile |
 | Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore 16](https://www.commodore.ca/gallery/magazines/ahoy/Ahoy-issue-09.pdf#page=7), [Commodore 116](https://retronomicon.wordpress.com/2011/06/24/commodore-c-116/) e [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · per i tre Commodore si usa la data di presentazione al CES di giugno. Il Plus/4 era stato annunciato a gennaio come Commodore 264 |
 | Giugno 1984 | [Compaq Deskpro 8086](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_8086) · [Tavola e fonti](SERIE3.md#compaq) |
-| Luglio 1984 | [Nintendo Game & Watch Boxing](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBoxing) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Luglio 1984 | [Sega SG-1000 · SG-1000 II](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_SG1000_II) · [Configurazione e fonti](CONSOLE.md#sega-e-derivati) |
 | Luglio 1984 | [Epoch Super Cassette Vision](https://zurillion.github.io/RetroAssets/?catalogo=console#Epoch_SuperCassetteVision) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| Luglio 1984 | [Nintendo Game & Watch · Boxing · BX-301](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWBoxing) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Agosto 1984 | [Nintendo Game & Watch · Donkey Kong 3 · AK-302](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWMicro_AK302) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Settembre 1984 | [Acorn Electron + Plus 1](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus1) · Espansione posteriore con due vani cartuccia. [Fonte](https://www.acornelectron.co.uk/info/electron/acorn_computers/Acorn-Electron-Plus-1.html). |
 | Settembre 1984 | [Macintosh 512K](https://zurillion.github.io/RetroAssets/#Macintosh_512K) · [Scheda e fonti](APPLE-GAMMA.md#macintosh-68k) · Fat Mac · 400 KB. |
+| Settembre 1984 | [Nintendo Game & Watch · Donkey Kong Circus · MK-96](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWPanorama_MK96) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Ottobre 1984 | [Philips, Radiola e Schneider VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000) · [Foto e datazione](PHILIPS.md) |
 | 1984 | [Philips e Phonola VG-8000](https://zurillion.github.io/RetroAssets/#Philips_VG-8000) · [MSX e MSX2](PHILIPS.md#msx-e-msx2) |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
 | Ottobre 1984 | [ZX Spectrum+](https://www.homecomputermuseum.nl/en/collectie/sinclair/sinclair-zx-spectrum-plus/) · [Tastiera britannica, marchio in rilievo e arcobaleno](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg). |
 | Novembre 1984 | [Osborne 4 Vixen](OSBORNE.md) · Data del Centre for Computing History. |
+| Novembre 1984 | [Nintendo Game & Watch · Donkey Kong Hockey · HK-303](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWMicro_HK303) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | 1985 | [Gradiente Expert XP-800](https://zurillion.github.io/RetroAssets/#Gradiente_Expert_XP800) · [Tavola e fonti](PERCORSI.md) |
 | 1985 | [Microbee PC85](https://zurillion.github.io/RetroAssets/#Microbee_PC85) · [Tavola e fonti](PERCORSI.md) |
 | 1985 | [Amstrad CPC 472 senza Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_UK) · [Tavola e fonti](AMSTRAD-PC.md) |
@@ -507,6 +543,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1985 | [NEC PC-8401A](https://zurillion.github.io/RetroAssets/#NEC_PC8401A) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1985 | [INTV System III](https://zurillion.github.io/RetroAssets/?catalogo=console#INTV_SystemIII) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | Gennaio 1985 | [NEC PC-8801mkIISR](https://zurillion.github.io/RetroAssets/#NEC_PC8801mkIISR) · [Tavola e fonti](PERCORSI.md) |
+| Febbraio 1985 | [Nintendo Game & Watch · Black Jack · BJ-60](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_BJ60) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Marzo 1985 | [Apple IIe Enhanced](https://zurillion.github.io/RetroAssets/#Apple_IIe_Enhanced) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · 65C02 · Spia Enhanced. |
 | Aprile 1985 | [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES) · [Fonti](PHILIPS.md) |
 | 1985 | [VG-8010 e Phonola VG-8020](PHILIPS.md#msx-e-msx2) |
@@ -527,6 +564,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
 | Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |
 | Luglio 1985 | [NEC PC-9801VM](https://zurillion.github.io/RetroAssets/#NEC_PC9801_PC9801VM) · [Tavola e fonti](SERIE3.md#giappone) |
+| Luglio 1985 | [Nintendo Game & Watch · Tropical Fish · TF-104](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_TF104) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Agosto 1985 | [Amstrad CPC 6128](https://amstrad.com/product/cpc6128/) · data indicata da Amstrad. [Tastiera QWERTY](https://retro-computing.org/?id=245&page=item), disco da 3″ e CTM 644. |
 | Settembre 1985 | [Amstrad PCW 8256](https://www.computinghistory.org.uk/det/528/Amstrad-PCW-8256/) · lettore verticale e CRT verde. |
 | Settembre 1985 | [Sinclair ZX Spectrum 128K](https://www.computinghistory.org.uk/det/2584/sinclair-zx-spectrum-128/) · debutto in Spagna, seguito dal lancio britannico nel gennaio 1986 |
@@ -576,10 +614,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Commodore 64C](https://www.c64-wiki.com/wiki/C64C) · prima tastiera, mese di vendita incerto |
 | Aprile 1986 | [Macintosh 512Ke beige](https://zurillion.github.io/RetroAssets/#Macintosh_512Ke_Beige) · [Scheda e fonti](APPLE-GAMMA.md#macintosh-68k) · ROM Plus · 800 KB. |
 | Aprile 1986 | [IBM PC Convertible 5140](https://zurillion.github.io/RetroAssets/#IBM_5140) · [Tavola e fonti](SERIE3.md#ibm) |
+| Aprile 1986 | [Nintendo Game & Watch · Squish · MG-61](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_MG61) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Giugno 1986 | [Nintendo Game & Watch · Super Mario Bros. · YM-801](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWCrystal_YM801) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Luglio 1986 | [Color Computer 3](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo3) · 128 KB con video RGB e CM-8. [Fonti](RADIOSHACK.md). |
 | Seconda metà 1986 | [Commodore 128DCR](https://www.ricomputermuseum.org/collections-gallery/small-systems-at-ricm/commodore-128d) · versione in acciaio, mese incerto |
 | Luglio 1986 | [Sharp Twin Famicom · Rossa · AN-500R](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sharp_Twin_Famicom_Red) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Luglio 1986 | [Sharp Twin Famicom · Nera · AN-500B](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sharp_Twin_Famicom_Black) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| Luglio 1986 | [Nintendo Game & Watch · Climber · DR-802](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWCrystal_DR802) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Settembre 1986 | [Apple IIGS](APPLE-CLASSICI.md) · Tastiera e mouse ADB. |
 | Settembre 1986 | [ZX Spectrum +2](https://z00m.speccy.cz/files/ZXF11.pdf#page=18) · [Grigio, con comandi sul registratore](https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus2_(retouched).jpg). |
 | Settembre 1986 | [Acorn BBC Master Compact](https://zurillion.github.io/RetroAssets/#BBC_Master_Compact) · Unità disco da 3½″ separata. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/MasterCompact.html). |
@@ -588,6 +629,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1986 | [Fujitsu FM77AV40](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77AV40) · [Tavola e fonti](SERIE3.md#giappone) |
 | Novembre 1986 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV) · Postazione Domesday, Philips VP415 e trackerball. [Fonte](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html). |
 | Novembre 1986 | [NEC PC-8801FH](https://zurillion.github.io/RetroAssets/#NEC_PC8801_PC8801FH) · [Tavola e fonti](SERIE3.md#giappone) |
+| Novembre 1986 | [Nintendo Game & Watch · Balloon Fight · BF-803](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWCrystal_BF803) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Dicembre 1986 | [Atari 520STFM](https://atari-computermuseum.de/1040st.htm) · Regno Unito |
 | 1987 | [Philips NMS 8220, NMS 8255 e versioni Phonola degli NMS 8245 e 8280](PHILIPS.md#msx-e-msx2) |
 | 1987 | [Sun-3/60 · luglio](SERIE.md) |
@@ -629,10 +671,12 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Giugno 1987 | [Cambridge Computer Z88](https://zurillion.github.io/RetroAssets/#Cambridge_Z88) · Prime spedizioni britanniche a fine giugno, vendita nei negozi a settembre. [Cronologia e riferimenti a Popular Computing Weekly](https://nosher.net/archives/computers/camb_z88_percw_apr87). [Manuale, specifiche](https://cambridgez88.jira.com/wiki/spaces/UG/pages/35913799/Appendix%2BF%2B-%2BSpecification) · 294 × 210 × 23 mm, 64 tasti. [Tastiera UK](https://zurillion.github.io/RetroAssets/#Cambridge_Z88/tastiera) e [promemoria](https://zurillion.github.io/RetroAssets/#Cambridge_Z88/promemoria) ricostruiti dalle foto. |
 | Giugno 1987 | [Acorn Archimedes A305](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A305) · 512 KB, dischetto e tastiera BBC. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A300.html). |
 | Giugno 1987 | [Acorn Archimedes A310](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A310) · 1 MB, dischetto e tastiera BBC. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A300.html). |
+| Giugno 1987 | [Nintendo Game & Watch · Bomb Sweeper · BD-62](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_BD62) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Luglio 1987 | [Atari 800XE](https://www.atarimuseum.de/65xe.htm) · disponibilità in Germania Ovest |
 | Fine estate 1987 | [Commodore 64 Aldi](https://retroport.de/aldi-verkaufsversion/) · distribuzione tedesca |
 | Luglio 1987 | [Canon Cat](https://zurillion.github.io/RetroAssets/#Canon_Cat) · [Tavola e fonti](PERCORSI2.md) |
 | Agosto 1987 | [IBM PS/2 Model 25](https://zurillion.github.io/RetroAssets/#IBM_PS2_25_8086) · [Tavola e fonti](SERIE3.md#ibm) |
+| Agosto 1987 | [Nintendo Game & Watch · Super Mario Bros. · YM-901-S](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWDiskun) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Settembre 1987 | [Philips NMS 8245](PHILIPS.md#msx-e-msx2) |
 | Settembre 1987 | [Philips NMS 9100 XT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_XT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
@@ -657,7 +701,11 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1988 | [NEC PC-9801RA](https://zurillion.github.io/RetroAssets/#NEC_PC9801_PC9801RA) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1988 | [Compaq Deskpro 386s](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_386s) · [Tavola e fonti](SERIE3.md#compaq) |
 | 1988 | [Compaq Deskpro 386/25](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_386_25) · [Tavola e fonti](SERIE3.md#compaq) |
+| Gennaio 1988 | [Nintendo Game & Watch · Safebuster · JB-63](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_JB63) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Marzo 1988 | [Sharp X68000 ACE](https://zurillion.github.io/RetroAssets/#Sharp_X68000_ACE) · [Tavola e fonti](SERIE3.md#giappone) |
+| Marzo 1988 | [Nintendo Game & Watch · Super Mario Bros. · YM-105](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_YM105) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Marzo 1988 | [Nintendo Game & Watch · Climber · DR-106](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_DR106) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Marzo 1988 | [Nintendo Game & Watch · Balloon Fight · BF-107](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_BF107) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Giugno 1988 | [Philips NMS 9100 AT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Giugno 1988 | [IBM PS/2 Model 70 · annuncio del 2 giugno](SERIE.md#ibm--personal-system2) |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |
@@ -672,6 +720,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1988 | [IBM PS/2 Model 30 286](https://zurillion.github.io/RetroAssets/#IBM_PS2_30_286) · [Tavola e fonti](SERIE3.md#ibm) |
 | Ottobre 1988 | [NeXT Computer](https://zurillion.github.io/RetroAssets/#NeXT_Computer) · Presentazione del cubo con 68030 a 25 MHz e unità magneto-ottica, sistema 1.0 del 1989. [Fonti](NEXT.md). |
 | Ottobre 1988 | [Sega Mega Drive · Model 1 · Giappone](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Mega_Drive_JP) · [Configurazione e fonti](CONSOLE.md#sega-e-derivati) |
+| Ottobre 1988 | [Nintendo Game & Watch · Gold Cliff · MV-64](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_MV64) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Dicembre 1988 | [NEC PC Engine CD-ROM² · PC Engine + Interface Unit](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCEDisc_IFU) · [Configurazione e fonti](CONSOLE.md#nec-e-pc-engine) |
 | 1989 | [SPARCstation 1 · aprile](SERIE.md) |
 | 1989 | [Atari Lynx I](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Lynx_I) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
@@ -711,6 +760,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1989 | [Apple Macintosh SE FDHD](https://zurillion.github.io/RetroAssets/#Macintosh_SE_FDHD) · [Lettore da 1,44 MB](https://everymac.com/systems/apple/mac_classic/specs/mac_se_fdhd.html). Il disegno riproduce la dicitura FDHD. Alcuni [esemplari](https://macdat.net/macintosh/compactmac/se.php) riportano invece SuperDrive. |
 | Agosto 1989 | [Sega Mega Drive · Genesis · USA](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Mega_Drive_Genesis) · [Configurazione e fonti](CONSOLE.md#sega-e-derivati) |
 | Agosto 1989 | [NEC TurboGrafx-16 · USA](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_TurboGrafx16) · [Configurazione e fonti](CONSOLE.md#nec-e-pc-engine) |
+| Agosto 1989 | [Nintendo Game & Watch · Zelda · ZL-65](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_ZL65) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Settembre 1989 | [Atari Portfolio](https://atarimuseum.de/hpc004.htm) · vendita negli USA dal 12 settembre, dopo la presentazione di aprile |
 | Settembre 1989 | [Atari 1040STE](https://atari-computermuseum.de/1040ste.htm) · Germania occidentale |
 | Settembre 1989 | [Atari STacy](https://www.atarimuseum.de/stacy.htm) · LST-1124 da 1 MB nel Regno Unito |
@@ -823,6 +873,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1991 | [Compaq Portable 486](https://zurillion.github.io/RetroAssets/#Compaq_Portable_486) · [Tavola e fonti](SERIE3.md#compaq) |
 | Ottobre 1991 | [DEC VAXstation 4000 VLC](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_4000_VLC) · [Tavola e fonti](SERIE3.md#workstation) |
 | Ottobre 1991 | [Philips CD-i 910](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_CDi_910) · [Configurazione e fonti](CONSOLE.md#multimedia-e-sistemi-ibridi) |
+| Ottobre 1991 | [Nintendo Game & Watch · Mario the Juggler · MB-108](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_MB108) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
 | Dicembre 1991 | [Sega Mega-CD · Mega Drive + Mega-CD · Giappone](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_MegaCD_JP) · [Configurazione e fonti](CONSOLE.md#sega-e-derivati) |
 | Dicembre 1991 | [NEC PC Engine CD-ROM² · CoreGrafx II + Super CD-ROM²](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCEDisc_Super) · [Configurazione e fonti](CONSOLE.md#nec-e-pc-engine) |
@@ -1485,6 +1536,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 2009 | [Sony PSP go · Pearl White](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&monitor=0#Sony_PSPgo_White) · [Configurazione e fonti](CONSOLE.md#playstation) |
 | Marzo 2010 | [Nintendo DSi XL · Bordeaux](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_DSiXL_Wine) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Marzo 2010 | [Nintendo DSi XL · Marrone scuro](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_DSiXL_Brown) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Aprile 2010 | [Nintendo Game & Watch · Ball · RGW-001](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSilver_RGW001) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Giugno 2010 | [Microsoft Xbox 360 S · 250 GB · Kinect](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&monitor=0#Microsoft_Xbox360S_Gloss) · [Configurazione e fonti](CONSOLE.md#xbox) |
 | Agosto 2010 | [Microsoft Xbox 360 S · 4 GB · opaca](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&monitor=0#Microsoft_Xbox360S_Matte) · [Configurazione e fonti](CONSOLE.md#xbox) |
 | Agosto 2010 | [Caanoo](https://zurillion.github.io/RetroAssets/?catalogo=console#GPH_Caanoo) · [Configurazione e fonti](CONSOLE.md#console-portatili) |
@@ -1577,13 +1629,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 2020 | [Sony PlayStation 5 · PS5 · Digital Edition](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&monitor=0#Sony_PlayStation5_Digital) · [Configurazione e fonti](CONSOLE.md#playstation) |
 | Novembre 2020 | [Microsoft Xbox Series S · Robot White · 512 GB](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&monitor=0#Microsoft_XboxSeriesS_White) · [Configurazione e fonti](CONSOLE.md#xbox) |
 | Novembre 2020 | [Microsoft Xbox Series X · Carbon Black · 1 TB](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&monitor=0#Microsoft_XboxSeriesX_Black) · [Configurazione e fonti](CONSOLE.md#xbox) |
-| Novembre 2020 | [Nintendo Game & Watch Super Mario Bros.](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWMario) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Novembre 2020 | [Nintendo Game & Watch · Super Mario Bros. · HXA-001](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWMario) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Dicembre 2020 | [Atari VCS 800 · Black Walnut](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_VCS800) · [Configurazione e fonti](CONSOLE.md#sistemi-contemporanei) |
 | Maggio 2021 | [Nintendo Switch Lite · Blu](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_SwitchLite_Blue) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Ottobre 2021 | [Nintendo Switch OLED · Bianco](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_SwitchOLED_White) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Ottobre 2021 | [Nintendo Switch OLED · Neon](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_SwitchOLED_Neon) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Novembre 2021 | [Microsoft Xbox Series X · Halo Infinite](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&monitor=0#Microsoft_XboxSeriesX_Halo) · [Configurazione e fonti](CONSOLE.md#xbox) |
-| Novembre 2021 | [Nintendo Game & Watch The Legend of Zelda](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWZelda) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Novembre 2021 | [Nintendo Game & Watch · The Legend of Zelda · HXB-001](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWZelda) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Dicembre 2021 | [Analogue Pocket · Black](https://zurillion.github.io/RetroAssets/?catalogo=console#Analogue_Pocket) · [Configurazione e fonti](CONSOLE.md#sistemi-contemporanei) |
 | Dicembre 2021 | [Evercade VS](https://zurillion.github.io/RetroAssets/?catalogo=console#Blaze_EvercadeVS) · [Configurazione e fonti](CONSOLE.md#sistemi-contemporanei) |
 | Febbraio 2022 | [Valve Steam Deck · LCD](https://zurillion.github.io/RetroAssets/?catalogo=console#Valve_SteamDeck_LCD) · [Configurazione e fonti](CONSOLE.md#sistemi-contemporanei) |

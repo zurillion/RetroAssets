@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1173" viewBox="141.272 62.272 369.456 144.456" role="img" aria-labelledby="titolo"><title id="titolo">Nintendo Game &amp; Watch · Donkey Kong Hockey · HK-303 · schermo</title><desc>Micro Vs. System · Due controller rotondi e plancia blu.</desc>
+<defs><linearGradient id="f1" x2="0" y2="1"><stop offset="0" stop-color="#f5f1e4"/><stop offset="0.12" stop-color="#f1ead8"/><stop offset="0.58" stop-color="#eee6d0"/><stop offset="0.87" stop-color="#dbd4bf"/><stop offset="1" stop-color="#a29c8d"/></linearGradient><linearGradient id="f2" x2="1" y2="0"><stop offset="0" stop-color="#918c7f"/><stop offset="0.012" stop-color="#efe7d2"/><stop offset="0.038" stop-color="#cdc6b3"/><stop offset="0.65" stop-color="#aba696"/><stop offset="0.971" stop-color="#a29c8d"/><stop offset="0.99" stop-color="#bab3a2"/><stop offset="1" stop-color="#69655c"/></linearGradient><linearGradient id="f9" x2=".6" y2="1"><stop offset="0" stop-color="#f0e9d6"/><stop offset="0.21" stop-color="#efe7d2"/><stop offset="0.74" stop-color="#eee6d0"/><stop offset="1" stop-color="#d4cdb9"/></linearGradient><linearGradient id="f10" x2="0" y2="1"><stop offset="0" stop-color="#8c887b"/><stop offset="1" stop-color="#ffffff"/></linearGradient><radialGradient id="f11" cx=".32" cy=".2" r=".86"><stop offset="0" stop-color="#adb697"/><stop offset="0.5" stop-color="#a5ad94"/><stop offset="1" stop-color="#878a73"/></radialGradient><linearGradient id="f12" x2="0" y2="1"><stop offset="0" stop-color="#09080a"/><stop offset="1" stop-color="#585545"/></linearGradient><clipPath id="vetro-single"><rect x="171" y="89" width="310" height="86" rx="1.8"/></clipPath><linearGradient id="f13" x2="0" y2="1"><stop offset="0" stop-color="#121218" stop-opacity="0.5"/><stop offset="0.048" stop-color="#121218" stop-opacity="0.15"/><stop offset="0.16" stop-color="#121218" stop-opacity="0"/><stop offset="0.92" stop-color="#121218" stop-opacity="0"/><stop offset="1" stop-color="#121218" stop-opacity="0.13"/></linearGradient><linearGradient id="f14" x2="1" y2="0"><stop offset="0" stop-color="#121218" stop-opacity="0.23"/><stop offset="0.04" stop-color="#121218" stop-opacity="0"/><stop offset="0.958" stop-color="#121218" stop-opacity="0"/><stop offset="1" stop-color="#121218" stop-opacity="0.1"/></linearGradient><linearGradient id="f15" x2=".6" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/><stop offset="0.46" stop-color="#ffffff" stop-opacity="0.033"/><stop offset="0.47" stop-color="#ffffff" stop-opacity="0.014"/><stop offset="0.69" stop-color="#ffffff" stop-opacity="0.04"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/></linearGradient></defs>
+<path d="M159 70L493 70Q505 70 505 82L505 189Q505 201 493 201L159 201Q147 201 147 189L147 82Q147 70 159 70Z" fill="url(#f2)" stroke="#6d6a60" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159 68L493 68Q505 68 505 80L505 184Q505 196 493 196L159 196Q147 196 147 184L147 80Q147 68 159 68Z" fill="url(#f1)" stroke="#8c887b" stroke-width="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160 72L492 72Q501 72 501 81L501 183Q501 192 492 192L160 192Q151 192 151 183L151 81Q151 72 160 72Z" fill="url(#f9)" stroke="#f3eede" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167 81L485 81Q490 81 490 86L490 178Q490 183 485 183L167 183Q162 183 162 178L162 86Q162 81 167 81Z" fill="url(#f10)" stroke="#16161a" stroke-width="0.48" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M171 86L481 86Q484 86 484 89L484 175Q484 178 481 178L171 178Q168 178 168 175L168 89Q168 86 171 86Z" fill="url(#f12)" stroke="#121218" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172.8 89L479.2 89Q481 89 481 90.8L481 173.2Q481 175 479.2 175L172.8 175Q171 175 171 173.2L171 90.8Q171 89 172.8 89Z" fill="url(#f11)"/>
+<g clip-path="url(#vetro-single)"><g opacity="0.76"><path d="M192.958 112.112L207.167 112.112Q211.042 112.112 211.042 113.725L211.042 152.425Q211.042 154.037 207.167 154.037L192.958 154.037Q189.083 154.037 189.083 152.425L189.083 113.725Q189.083 112.112 192.958 112.112Z" fill="none" stroke="#ac502f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199.417 107.275L199.417 159.95" fill="none" stroke="#685134" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M443.542 112.112L457.75 112.112Q461.625 112.112 461.625 113.725L461.625 152.425Q461.625 154.037 457.75 154.037L443.542 154.037Q439.667 154.037 439.667 152.425L439.667 113.725Q439.667 112.112 443.542 112.112Z" fill="none" stroke="#ac502f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450 107.275L450 159.95" fill="none" stroke="#685134" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M173.583 99.213L478.417 99.213" fill="none" stroke="#367479" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M173.583 164.787L478.417 164.787" fill="none" stroke="#367479" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g></g><g data-projected-lcd="boxing"><g data-power="on"><svg x="171" y="89" width="310" height="86" viewBox="0 0 320 100" preserveAspectRatio="none" aria-label="Micro Vs. System · orologio"><path d="M157.878 43.2C157.878 42.028 158.828 41.078 160 41.078C161.172 41.078 162.122 42.028 162.122 43.2C162.122 44.372 161.172 45.322 160 45.322C158.828 45.322 157.878 44.372 157.878 43.2Z" fill="#2b2d26"/>
+<path d="M157.878 56.8C157.878 55.628 158.828 54.678 160 54.678C161.172 54.678 162.122 55.628 162.122 56.8C162.122 57.972 161.172 58.922 160 58.922C158.828 58.922 157.878 57.972 157.878 56.8Z" fill="#2b2d26"/>
+<path d="M115.12 33.68L117.024 31.939L126.816 31.939L128.72 33.68L126.816 35.421L117.024 35.421Z" fill="#3740330c"/>
+<path d="M130.08 35.04L131.821 36.944L131.821 46.736L130.08 48.64L128.339 46.736L128.339 36.944Z" fill="#2b2d26"/>
+<path d="M130.08 51.36L131.821 53.264L131.821 63.056L130.08 64.96L128.339 63.056L128.339 53.264Z" fill="#2b2d26"/>
+<path d="M115.12 66.32L117.024 64.579L126.816 64.579L128.72 66.32L126.816 68.061L117.024 68.061Z" fill="#3740330c"/>
+<path d="M113.76 51.36L115.501 53.264L115.501 63.056L113.76 64.96L112.019 63.056L112.019 53.264Z" fill="#3740330c"/>
+<path d="M113.76 35.04L115.501 36.944L115.501 46.736L113.76 48.64L112.019 46.736L112.019 36.944Z" fill="#3740330c"/>
+<path d="M115.12 50L117.024 48.259L126.816 48.259L128.72 50L126.816 51.741L117.024 51.741Z" fill="#3740330c"/>
+<path d="M138.24 33.68L140.144 31.939L149.936 31.939L151.84 33.68L149.936 35.421L140.144 35.421Z" fill="#2b2d26"/>
+<path d="M153.2 35.04L154.941 36.944L154.941 46.736L153.2 48.64L151.459 46.736L151.459 36.944Z" fill="#2b2d26"/>
+<path d="M153.2 51.36L154.941 53.264L154.941 63.056L153.2 64.96L151.459 63.056L151.459 53.264Z" fill="#2b2d26"/>
+<path d="M138.24 66.32L140.144 64.579L149.936 64.579L151.84 66.32L149.936 68.061L140.144 68.061Z" fill="#2b2d26"/>
+<path d="M136.88 51.36L138.621 53.264L138.621 63.056L136.88 64.96L135.139 63.056L135.139 53.264Z" fill="#2b2d26"/>
+<path d="M136.88 35.04L138.621 36.944L138.621 46.736L136.88 48.64L135.139 46.736L135.139 36.944Z" fill="#2b2d26"/>
+<path d="M138.24 50L140.144 48.259L149.936 48.259L151.84 50L149.936 51.741L140.144 51.741Z" fill="#3740330c"/>
+<path d="M168.16 33.68L170.064 31.939L179.856 31.939L181.76 33.68L179.856 35.421L170.064 35.421Z" fill="#2b2d26"/>
+<path d="M183.12 35.04L184.861 36.944L184.861 46.736L183.12 48.64L181.379 46.736L181.379 36.944Z" fill="#2b2d26"/>
+<path d="M183.12 51.36L184.861 53.264L184.861 63.056L183.12 64.96L181.379 63.056L181.379 53.264Z" fill="#3740330c"/>
+<path d="M168.16 66.32L170.064 64.579L179.856 64.579L181.76 66.32L179.856 68.061L170.064 68.061Z" fill="#2b2d26"/>
+<path d="M166.8 51.36L168.541 53.264L168.541 63.056L166.8 64.96L165.059 63.056L165.059 53.264Z" fill="#2b2d26"/>
+<path d="M166.8 35.04L168.541 36.944L168.541 46.736L166.8 48.64L165.059 46.736L165.059 36.944Z" fill="#3740330c"/>
+<path d="M168.16 50L170.064 48.259L179.856 48.259L181.76 50L179.856 51.741L170.064 51.741Z" fill="#2b2d26"/>
+<path d="M191.28 33.68L193.184 31.939L202.976 31.939L204.88 33.68L202.976 35.421L193.184 35.421Z" fill="#2b2d26"/>
+<path d="M206.24 35.04L207.981 36.944L207.981 46.736L206.24 48.64L204.499 46.736L204.499 36.944Z" fill="#2b2d26"/>
+<path d="M206.24 51.36L207.981 53.264L207.981 63.056L206.24 64.96L204.499 63.056L204.499 53.264Z" fill="#2b2d26"/>
+<path d="M191.28 66.32L193.184 64.579L202.976 64.579L204.88 66.32L202.976 68.061L193.184 68.061Z" fill="#2b2d26"/>
+<path d="M189.92 51.36L191.661 53.264L191.661 63.056L189.92 64.96L188.179 63.056L188.179 53.264Z" fill="#2b2d26"/>
+<path d="M189.92 35.04L191.661 36.944L191.661 46.736L189.92 48.64L188.179 46.736L188.179 36.944Z" fill="#2b2d26"/>
+<path d="M191.28 50L193.184 48.259L202.976 48.259L204.88 50L202.976 51.741L193.184 51.741Z" fill="#2b2d26"/>
+</svg></g></g><path d="M172.3 89L479.7 89Q481 89 481 90.3L481 173.7Q481 175 479.7 175L172.3 175Q171 175 171 173.7L171 90.3Q171 89 172.3 89Z" fill="url(#f13)"/>
+<path d="M172 89L480 89Q481 89 481 90L481 174Q481 175 480 175L172 175Q171 175 171 174L171 90Q171 89 172 89Z" fill="url(#f14)"/>
+<path d="M172.3 89.4L479.7 89.4Q480.7 89.4 480.7 90.4L480.7 173.6Q480.7 174.6 479.7 174.6L172.3 174.6Q171.3 174.6 171.3 173.6L171.3 90.4Q171.3 89.4 172.3 89.4Z" fill="url(#f15)"/>
+</svg>

@@ -258,14 +258,51 @@ for (const [id,[scene,tv]] of Object.entries(gameSystems)) {
       [full,display,part+'wiipad.svg'].every(file=>read(file).toString().replaceAll('url(#pc-','url(#').includes(panel)),
       'Piano dello schermo Wii U · '+id);
   }
-  if (['nds','dsi','ctr','wiiu','gwleft'].includes(scene)) {
+  if (['nds','dsi','ctr','wiiu','gwleft','gwupper'].includes(scene)) {
     const dual=scene==='wiiu'?display:full;
-    const second=part+({wiiu:'wiipad',gwleft:'destro'}[scene] || 'touch')+'.svg';
+    const second=part+({wiiu:'wiipad',gwleft:'destro',gwupper:'inferiore'}[scene] || 'touch')+'.svg';
     const screens=read(powered[dual].path).toString();
     check(powered[second]?.label && [dual,second].every(k=>screens.includes('aria-label="'+powered[k].label+'"')) &&
       powered[dual].label!==powered[second].label,'Due schermi indipendenti · '+id);
   }
 }
+
+// I Game & Watch hanno le serigrafie tracciate. Il vetro di ogni dettaglio
+// deve coincidere con quello della vista completa, anche a console accesa.
+const watches = computers.filter(item=>item.id.startsWith('Nintendo_GW'));
+const doubleScreens = {gwupper:['superiore','inferiore'], gwleft:['sinistro','destro']};
+const historical = watches.filter(item=>item.year<'2000');
+check(historical.length===60 && historical.filter(item=>doubleScreens[gameSystems[item.id]?.[0]]).length===15,
+  'Game & Watch · 45 modelli classici a un LCD e 15 a due LCD');
+for (const {id,name,views} of watches) {
+  const full='SVG/'+id+'.svg', part='SVG/More/'+id+'_';
+  const scene=gameSystems[id]?.[0], pair=doubleScreens[scene];
+  check(/\b[A-Z]{2,3}-\d{2,3}(-S)?$/.test(name),'Sigla Game & Watch · '+id);
+  check(views.some(view=>view.key==='comandi') && views.some(view=>view.key==='schermo'),
+    'Dettagli della plancia e dello schermo · '+id);
+  const original=read(full).toString();
+  check(!/<text\b/.test(original),'Serigrafie indipendenti dai font · '+id);
+  const together=part+'schermo.svg';
+  check(powered[full]?.label && powered[together]?.label===powered[full].label,'Orologio Game & Watch · '+id);
+  if (!pair) continue;
+  const panels=pair.map(key=>part+key+'.svg');
+  check(panels.every(path=>views.some(view=>view.path===path) && powered[path]?.label),
+    'Dettagli Multi Screen · '+id);
+  for (const file of panels) {
+    if (!paths.has(file)) continue;
+    const panel=read(file).toString().split('</defs>').at(-1).split('</svg>').slice(0,-1).join('</svg>').trim();
+    check([full,together].every(path=>read(path).toString().includes(panel)),
+      'Stesso LCD nella coppia e nel dettaglio · '+file);
+    if (powered[file]) {
+      const label=powered[file].label;
+      const lcd=read(powered[file].path).toString();
+      check(lcd.includes('aria-label="'+label+'"') && lcd.split('data-projected-lcd=').length===2 &&
+        [full,together].every(path=>powered[path] && read(powered[path].path).toString().includes('aria-label="'+label+'"')),
+        'LCD separato anche da acceso · '+file);
+    }
+  }
+}
+
 
 // I loghi Wii sono contorni pieni. Verifica il margine su tutti e quattro
 // i lati, sia sul disegno in prospettiva che sul particolare ortogonale.
@@ -680,6 +717,7 @@ for (const [id,,,,,base] of models) {
       const expectedLabel = view.key==='monitor' && /^Olivetti_M1[05]$/.test(name) ? 'Schermo LCD'
         : view.key==='guida' && name==='Amstrad_PDA600' ? 'Guida dei comandi'
         : view.key==='diffusori' && name==='Amstrad_PC9000_9486i' ? 'Diffusori multimediali'
+        : view.key==='schermo' && doubleScreens[gameSystems[name]?.[0]] ? 'Entrambi gli schermi'
         : partLabels[view.key];
       check(view.label === expectedLabel, 'Etichetta errata · ' + view.path);
       details.set(view.key, view.path);

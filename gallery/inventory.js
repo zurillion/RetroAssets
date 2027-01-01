@@ -766,16 +766,68 @@ const inventory = [
   "SVG/Nintendo_GBC_Kiwi.svg",
   "SVG/Nintendo_GBC_Teal.svg",
   "SVG/Nintendo_GWBall.svg",
+  "SVG/Nintendo_GWBook_LP57.svg",
+  "SVG/Nintendo_GWBook_TC58.svg",
   "SVG/Nintendo_GWBoxing.svg",
   "SVG/Nintendo_GWBros.svg",
+  "SVG/Nintendo_GWCrystal_BF803.svg",
+  "SVG/Nintendo_GWCrystal_DR802.svg",
+  "SVG/Nintendo_GWCrystal_YM801.svg",
+  "SVG/Nintendo_GWDiskun.svg",
+  "SVG/Nintendo_GWGold_CN07.svg",
+  "SVG/Nintendo_GWGold_LN08.svg",
+  "SVG/Nintendo_GWGold_MH06.svg",
   "SVG/Nintendo_GWMario.svg",
+  "SVG/Nintendo_GWMicro_AK302.svg",
+  "SVG/Nintendo_GWMicro_HK303.svg",
+  "SVG/Nintendo_GWNewWide_BF107.svg",
+  "SVG/Nintendo_GWNewWide_DJ101.svg",
+  "SVG/Nintendo_GWNewWide_DR106.svg",
+  "SVG/Nintendo_GWNewWide_MB108.svg",
+  "SVG/Nintendo_GWNewWide_ML102.svg",
+  "SVG/Nintendo_GWNewWide_NH103.svg",
+  "SVG/Nintendo_GWNewWide_TF104.svg",
+  "SVG/Nintendo_GWNewWide_YM105.svg",
   "SVG/Nintendo_GWOctopus.svg",
+  "SVG/Nintendo_GWPanorama_CJ93.svg",
   "SVG/Nintendo_GWPanorama_DC95.svg",
+  "SVG/Nintendo_GWPanorama_MK96.svg",
   "SVG/Nintendo_GWPanorama_PG92.svg",
+  "SVG/Nintendo_GWPanorama_SM91.svg",
+  "SVG/Nintendo_GWPanorama_TB94.svg",
+  "SVG/Nintendo_GWSilver_FL02.svg",
+  "SVG/Nintendo_GWSilver_IP05.svg",
+  "SVG/Nintendo_GWSilver_MT03.svg",
+  "SVG/Nintendo_GWSilver_RC04.svg",
+  "SVG/Nintendo_GWSilver_RGW001.svg",
+  "SVG/Nintendo_GWSuperColor_BU201.svg",
+  "SVG/Nintendo_GWSuperColor_UD202.svg",
   "SVG/Nintendo_GWTableTop_CJ71.svg",
+  "SVG/Nintendo_GWTableTop_CM72.svg",
+  "SVG/Nintendo_GWTableTop_PG74.svg",
   "SVG/Nintendo_GWTableTop_SM73.svg",
+  "SVG/Nintendo_GWWide_EG26.svg",
+  "SVG/Nintendo_GWWide_FP24.svg",
+  "SVG/Nintendo_GWWide_FR27.svg",
+  "SVG/Nintendo_GWWide_ID29.svg",
+  "SVG/Nintendo_GWWide_MC25.svg",
+  "SVG/Nintendo_GWWide_PP23.svg",
+  "SVG/Nintendo_GWWide_PR21.svg",
+  "SVG/Nintendo_GWWide_SP30.svg",
+  "SVG/Nintendo_GWWide_TL28.svg",
   "SVG/Nintendo_GWZelda.svg",
+  "SVG/Nintendo_GW_BD62.svg",
+  "SVG/Nintendo_GW_BJ60.svg",
   "SVG/Nintendo_GW_DK52.svg",
+  "SVG/Nintendo_GW_DM53.svg",
+  "SVG/Nintendo_GW_GH54.svg",
+  "SVG/Nintendo_GW_JB63.svg",
+  "SVG/Nintendo_GW_JR55.svg",
+  "SVG/Nintendo_GW_MG61.svg",
+  "SVG/Nintendo_GW_MV64.svg",
+  "SVG/Nintendo_GW_OP51.svg",
+  "SVG/Nintendo_GW_PB59.svg",
+  "SVG/Nintendo_GW_ZL65.svg",
   "SVG/Nintendo_GameBoyLight_Gold.svg",
   "SVG/Nintendo_GameBoyLight_SilverLight.svg",
   "SVG/Nintendo_GameBoyPocket_Black.svg",
@@ -5380,6 +5432,14 @@ const inventory = [
   "SVG/More/Nintendo_GBC_Teal_schermo.svg",
   "SVG/More/Nintendo_GWBall_comandi.svg",
   "SVG/More/Nintendo_GWBall_schermo.svg",
+  "SVG/More/Nintendo_GWBook_LP57_comandi.svg",
+  "SVG/More/Nintendo_GWBook_LP57_destro.svg",
+  "SVG/More/Nintendo_GWBook_LP57_schermo.svg",
+  "SVG/More/Nintendo_GWBook_LP57_sinistro.svg",
+  "SVG/More/Nintendo_GWBook_TC58_comandi.svg",
+  "SVG/More/Nintendo_GWBook_TC58_destro.svg",
+  "SVG/More/Nintendo_GWBook_TC58_schermo.svg",
+  "SVG/More/Nintendo_GWBook_TC58_sinistro.svg",
   "SVG/More/Nintendo_GWBoxing_comandi.svg",
   "SVG/More/Nintendo_GWBoxing_gamepad.svg",
   "SVG/More/Nintendo_GWBoxing_schermo.svg",
@@ -5387,23 +5447,149 @@ const inventory = [
   "SVG/More/Nintendo_GWBros_destro.svg",
   "SVG/More/Nintendo_GWBros_schermo.svg",
   "SVG/More/Nintendo_GWBros_sinistro.svg",
+  "SVG/More/Nintendo_GWCrystal_BF803_comandi.svg",
+  "SVG/More/Nintendo_GWCrystal_BF803_schermo.svg",
+  "SVG/More/Nintendo_GWCrystal_DR802_comandi.svg",
+  "SVG/More/Nintendo_GWCrystal_DR802_schermo.svg",
+  "SVG/More/Nintendo_GWCrystal_YM801_comandi.svg",
+  "SVG/More/Nintendo_GWCrystal_YM801_schermo.svg",
+  "SVG/More/Nintendo_GWDiskun_comandi.svg",
+  "SVG/More/Nintendo_GWDiskun_schermo.svg",
+  "SVG/More/Nintendo_GWGold_CN07_comandi.svg",
+  "SVG/More/Nintendo_GWGold_CN07_schermo.svg",
+  "SVG/More/Nintendo_GWGold_LN08_comandi.svg",
+  "SVG/More/Nintendo_GWGold_LN08_schermo.svg",
+  "SVG/More/Nintendo_GWGold_MH06_comandi.svg",
+  "SVG/More/Nintendo_GWGold_MH06_schermo.svg",
   "SVG/More/Nintendo_GWMario_comandi.svg",
   "SVG/More/Nintendo_GWMario_schermo.svg",
+  "SVG/More/Nintendo_GWMicro_AK302_comandi.svg",
+  "SVG/More/Nintendo_GWMicro_AK302_gamepad.svg",
+  "SVG/More/Nintendo_GWMicro_AK302_schermo.svg",
+  "SVG/More/Nintendo_GWMicro_HK303_comandi.svg",
+  "SVG/More/Nintendo_GWMicro_HK303_gamepad.svg",
+  "SVG/More/Nintendo_GWMicro_HK303_schermo.svg",
+  "SVG/More/Nintendo_GWNewWide_BF107_comandi.svg",
+  "SVG/More/Nintendo_GWNewWide_BF107_schermo.svg",
+  "SVG/More/Nintendo_GWNewWide_DJ101_comandi.svg",
+  "SVG/More/Nintendo_GWNewWide_DJ101_schermo.svg",
+  "SVG/More/Nintendo_GWNewWide_DR106_comandi.svg",
+  "SVG/More/Nintendo_GWNewWide_DR106_schermo.svg",
+  "SVG/More/Nintendo_GWNewWide_MB108_comandi.svg",
+  "SVG/More/Nintendo_GWNewWide_MB108_schermo.svg",
+  "SVG/More/Nintendo_GWNewWide_ML102_comandi.svg",
+  "SVG/More/Nintendo_GWNewWide_ML102_schermo.svg",
+  "SVG/More/Nintendo_GWNewWide_NH103_comandi.svg",
+  "SVG/More/Nintendo_GWNewWide_NH103_schermo.svg",
+  "SVG/More/Nintendo_GWNewWide_TF104_comandi.svg",
+  "SVG/More/Nintendo_GWNewWide_TF104_schermo.svg",
+  "SVG/More/Nintendo_GWNewWide_YM105_comandi.svg",
+  "SVG/More/Nintendo_GWNewWide_YM105_schermo.svg",
   "SVG/More/Nintendo_GWOctopus_comandi.svg",
   "SVG/More/Nintendo_GWOctopus_schermo.svg",
+  "SVG/More/Nintendo_GWPanorama_CJ93_comandi.svg",
+  "SVG/More/Nintendo_GWPanorama_CJ93_schermo.svg",
   "SVG/More/Nintendo_GWPanorama_DC95_comandi.svg",
   "SVG/More/Nintendo_GWPanorama_DC95_schermo.svg",
+  "SVG/More/Nintendo_GWPanorama_MK96_comandi.svg",
+  "SVG/More/Nintendo_GWPanorama_MK96_schermo.svg",
   "SVG/More/Nintendo_GWPanorama_PG92_comandi.svg",
   "SVG/More/Nintendo_GWPanorama_PG92_schermo.svg",
+  "SVG/More/Nintendo_GWPanorama_SM91_comandi.svg",
+  "SVG/More/Nintendo_GWPanorama_SM91_schermo.svg",
+  "SVG/More/Nintendo_GWPanorama_TB94_comandi.svg",
+  "SVG/More/Nintendo_GWPanorama_TB94_schermo.svg",
+  "SVG/More/Nintendo_GWSilver_FL02_comandi.svg",
+  "SVG/More/Nintendo_GWSilver_FL02_schermo.svg",
+  "SVG/More/Nintendo_GWSilver_IP05_comandi.svg",
+  "SVG/More/Nintendo_GWSilver_IP05_schermo.svg",
+  "SVG/More/Nintendo_GWSilver_MT03_comandi.svg",
+  "SVG/More/Nintendo_GWSilver_MT03_schermo.svg",
+  "SVG/More/Nintendo_GWSilver_RC04_comandi.svg",
+  "SVG/More/Nintendo_GWSilver_RC04_schermo.svg",
+  "SVG/More/Nintendo_GWSilver_RGW001_comandi.svg",
+  "SVG/More/Nintendo_GWSilver_RGW001_schermo.svg",
+  "SVG/More/Nintendo_GWSuperColor_BU201_comandi.svg",
+  "SVG/More/Nintendo_GWSuperColor_BU201_schermo.svg",
+  "SVG/More/Nintendo_GWSuperColor_UD202_comandi.svg",
+  "SVG/More/Nintendo_GWSuperColor_UD202_schermo.svg",
   "SVG/More/Nintendo_GWTableTop_CJ71_comandi.svg",
   "SVG/More/Nintendo_GWTableTop_CJ71_schermo.svg",
+  "SVG/More/Nintendo_GWTableTop_CM72_comandi.svg",
+  "SVG/More/Nintendo_GWTableTop_CM72_schermo.svg",
+  "SVG/More/Nintendo_GWTableTop_PG74_comandi.svg",
+  "SVG/More/Nintendo_GWTableTop_PG74_schermo.svg",
   "SVG/More/Nintendo_GWTableTop_SM73_comandi.svg",
   "SVG/More/Nintendo_GWTableTop_SM73_schermo.svg",
+  "SVG/More/Nintendo_GWWide_EG26_comandi.svg",
+  "SVG/More/Nintendo_GWWide_EG26_schermo.svg",
+  "SVG/More/Nintendo_GWWide_FP24_comandi.svg",
+  "SVG/More/Nintendo_GWWide_FP24_schermo.svg",
+  "SVG/More/Nintendo_GWWide_FR27_comandi.svg",
+  "SVG/More/Nintendo_GWWide_FR27_schermo.svg",
+  "SVG/More/Nintendo_GWWide_ID29_comandi.svg",
+  "SVG/More/Nintendo_GWWide_ID29_schermo.svg",
+  "SVG/More/Nintendo_GWWide_MC25_comandi.svg",
+  "SVG/More/Nintendo_GWWide_MC25_schermo.svg",
+  "SVG/More/Nintendo_GWWide_PP23_comandi.svg",
+  "SVG/More/Nintendo_GWWide_PP23_schermo.svg",
+  "SVG/More/Nintendo_GWWide_PR21_comandi.svg",
+  "SVG/More/Nintendo_GWWide_PR21_schermo.svg",
+  "SVG/More/Nintendo_GWWide_SP30_comandi.svg",
+  "SVG/More/Nintendo_GWWide_SP30_schermo.svg",
+  "SVG/More/Nintendo_GWWide_TL28_comandi.svg",
+  "SVG/More/Nintendo_GWWide_TL28_schermo.svg",
   "SVG/More/Nintendo_GWZelda_comandi.svg",
   "SVG/More/Nintendo_GWZelda_schermo.svg",
+  "SVG/More/Nintendo_GW_BD62_comandi.svg",
+  "SVG/More/Nintendo_GW_BD62_inferiore.svg",
+  "SVG/More/Nintendo_GW_BD62_schermo.svg",
+  "SVG/More/Nintendo_GW_BD62_superiore.svg",
+  "SVG/More/Nintendo_GW_BJ60_comandi.svg",
+  "SVG/More/Nintendo_GW_BJ60_inferiore.svg",
+  "SVG/More/Nintendo_GW_BJ60_schermo.svg",
+  "SVG/More/Nintendo_GW_BJ60_superiore.svg",
   "SVG/More/Nintendo_GW_DK52_chiusa.svg",
   "SVG/More/Nintendo_GW_DK52_comandi.svg",
+  "SVG/More/Nintendo_GW_DK52_inferiore.svg",
   "SVG/More/Nintendo_GW_DK52_schermo.svg",
+  "SVG/More/Nintendo_GW_DK52_superiore.svg",
+  "SVG/More/Nintendo_GW_DM53_comandi.svg",
+  "SVG/More/Nintendo_GW_DM53_inferiore.svg",
+  "SVG/More/Nintendo_GW_DM53_schermo.svg",
+  "SVG/More/Nintendo_GW_DM53_superiore.svg",
+  "SVG/More/Nintendo_GW_GH54_comandi.svg",
+  "SVG/More/Nintendo_GW_GH54_inferiore.svg",
+  "SVG/More/Nintendo_GW_GH54_schermo.svg",
+  "SVG/More/Nintendo_GW_GH54_superiore.svg",
+  "SVG/More/Nintendo_GW_JB63_comandi.svg",
+  "SVG/More/Nintendo_GW_JB63_inferiore.svg",
+  "SVG/More/Nintendo_GW_JB63_schermo.svg",
+  "SVG/More/Nintendo_GW_JB63_superiore.svg",
+  "SVG/More/Nintendo_GW_JR55_comandi.svg",
+  "SVG/More/Nintendo_GW_JR55_inferiore.svg",
+  "SVG/More/Nintendo_GW_JR55_schermo.svg",
+  "SVG/More/Nintendo_GW_JR55_superiore.svg",
+  "SVG/More/Nintendo_GW_MG61_comandi.svg",
+  "SVG/More/Nintendo_GW_MG61_inferiore.svg",
+  "SVG/More/Nintendo_GW_MG61_schermo.svg",
+  "SVG/More/Nintendo_GW_MG61_superiore.svg",
+  "SVG/More/Nintendo_GW_MV64_comandi.svg",
+  "SVG/More/Nintendo_GW_MV64_inferiore.svg",
+  "SVG/More/Nintendo_GW_MV64_schermo.svg",
+  "SVG/More/Nintendo_GW_MV64_superiore.svg",
+  "SVG/More/Nintendo_GW_OP51_comandi.svg",
+  "SVG/More/Nintendo_GW_OP51_inferiore.svg",
+  "SVG/More/Nintendo_GW_OP51_schermo.svg",
+  "SVG/More/Nintendo_GW_OP51_superiore.svg",
+  "SVG/More/Nintendo_GW_PB59_comandi.svg",
+  "SVG/More/Nintendo_GW_PB59_inferiore.svg",
+  "SVG/More/Nintendo_GW_PB59_schermo.svg",
+  "SVG/More/Nintendo_GW_PB59_superiore.svg",
+  "SVG/More/Nintendo_GW_ZL65_comandi.svg",
+  "SVG/More/Nintendo_GW_ZL65_inferiore.svg",
+  "SVG/More/Nintendo_GW_ZL65_schermo.svg",
+  "SVG/More/Nintendo_GW_ZL65_superiore.svg",
   "SVG/More/Nintendo_GameBoyLight_Gold_comandi.svg",
   "SVG/More/Nintendo_GameBoyLight_Gold_schermo.svg",
   "SVG/More/Nintendo_GameBoyLight_SilverLight_comandi.svg",
@@ -8745,7 +8931,7 @@ const inventory = [
   "SVG/More/iMac_G5_iSight_20_tastierino.svg",
   "SVG/More/iMac_G5_iSight_20_unita.svg"
 ];
-const additionOrder = ["ASUS_ROGAlly_X","ASUS_ROGAlly_Z1","Alienware_SteamMachine","Analogue_Duo","Analogue_MegaSg","Analogue_Nt","Analogue_Pocket","Analogue_SuperNt","Atari_2600Plus","Atari_7800Plus","Atari_VCS800","Blaze_Evercade","Blaze_EvercadeAlpha","Blaze_EvercadeEXP","Blaze_EvercadeVS","Lenovo_LegionGo_Go","Lenovo_LegionGo_S","MSI_Claw","NVIDIA_ShieldPortable","NVIDIA_ShieldTV","OUYA","Panic_Playdate","Valve_SteamDeck_LCD","Valve_SteamDeck_OLED","Amiga_CD32SX1","Bandai_Pippin_Black","Bandai_Pippin_Gold","Fujitsu_FM_Towns_Marty_II","GoldStar_3DO","Katz_KMP2000","Philips_CDiPortable_350","Philips_CDiPortable_360","Philips_CDiPortable_370","Philips_CDi_210","Philips_CDi_220","Philips_CDi_450_550","Philips_CDi_470","Philips_CDi_910","Samsung_Nuon","Sanyo_TRY","Sega_TeraDrive_1","Sega_TeraDrive_2","Sega_TeraDrive_3","Bandai_WonderSwan_Color","Bandai_WonderSwan_Crystal","Bit_Gamate","GPH_Caanoo","GPH_GP2X_F100","GPH_GP2X_F200","GPH_Wiz","GamePark_GP32","Hartung_GameMaster","Nokia_NGage_Original","Nokia_NGage_QD","SNK_Neo_Geo_Pocket","SNK_Neo_Geo_Pocket_Color_Slim","Tapwave_Zodiac_1","Tapwave_Zodiac_2","Tiger_Gizmondo","Tiger_RZone_Visore","Tiger_RZone_XPG","Welback_MegaDuck","Atari_2600_Light","Atari_2800","Atari_5200_Two","Bandai_SuperVision8000","Casio_PV2000","Coleco_Telstar6040","Coleco_TelstarCombat","Commodore_C64GS","Epoch_SuperCassetteVision","Fairchild_Channel_F_II","INTV_SystemIII","Magnavox_Odyssey100","Magnavox_Odyssey2","Magnavox_Odyssey200","Mattel_Intellivision_II","Nintendo_GWPanorama_DC95","Nintendo_GWPanorama_PG92","Nintendo_GWTableTop_CJ71","Nintendo_GWTableTop_SM73","Philips_G7200","Philips_G7400","VTech_CreatiVision","NEC_Duo_duo","NEC_Duo_r","NEC_Duo_rx","NEC_Duo_usa","NEC_PCEDisc_IFU","NEC_PCEDisc_Super","NEC_PCEMini_EU","NEC_PCEMini_JP","NEC_PCEMini_US","NEC_PCE_LT","NEC_PCFX","NEC_PC_Engine_Core","NEC_PC_Engine_CoreII","NEC_Shuttle","NEC_TurboGrafx16","Fuji_Divers","Sega_32X_Base","Sega_32X_CD","Sega_Dreamcast_pal","Sega_Dreamcast_r7","Sega_Dreamcast_sports","Sega_Game_Gear_coke","Sega_Game_Gear_kids","Sega_Game_Gear_white","Sega_GearMicro_Black","Sega_GearMicro_Blue","Sega_GearMicro_Red","Sega_GearMicro_Yellow","Sega_MarkIII","Sega_Master_System_II","Sega_Master_System_JP","Sega_MegaCD_II","Sega_MegaCD_JP","Sega_MegaCD_US","Sega_MegaDriveMini_II","Sega_MegaDriveMini_JP","Sega_MegaJet","Sega_Mega_Drive_Genesis","Sega_Mega_Drive_Genesis3","Sega_Mega_Drive_GenesisII","Sega_Mega_Drive_II","Sega_Mega_Drive_JP","Sega_SG1000_II","Sega_Saturn_hi","Sega_Saturn_jp","Sega_Saturn_sk","Sega_Saturn_us1","Sega_Saturn_us2","Sega_Saturn_v","Victor_Wondermega_M1","Victor_Wondermega_M2","Victor_Wondermega_XEYE","DEC_AlphaStation_200","DEC_AlphaStation_255","DEC_DECstation_3100","DEC_DECstation_5000_200","DEC_DECstation_Personal_25","DEC_VAXstation_2000","DEC_VAXstation_3100","DEC_VAXstation_4000_VLC","HP_9000_425t","HP_9000_700_712_60","HP_9000_700_715","HP_9000_700_735","HP_Visualize_B180L","HP_Visualize_C360","NeXTcube_Dimension","SGI_Crimson","SGI_Fuel","SGI_Indigo_R4000","SGI_O2_Plus","SGI_Octane_Due","SGI_Octane_Prima","SGI_Onyx","Sun_3_50","Sun_3_80","Sun_SPARCclassic","Sun_SPARCstation_1_Plus","Sun_SPARCstation_2","Sun_SPARCstation_5","Sun_SPARCstation_IPX","Sun_SPARCstation_LX","Sun_Ultra_10","Sun_Ultra_2","Sun_Ultra_5","Compaq_Contura_3_25","Compaq_Contura_Aero_4_25","Compaq_Deskpro_386_286","Compaq_Deskpro_386_386_25","Compaq_Deskpro_386_386s","Compaq_Deskpro_386_486_25","Compaq_Deskpro_386_8086","Compaq_Deskpro_386_XL_566","Compaq_LTE_286","Compaq_LTE_386s_20","Compaq_LTE_5000","Compaq_LTE_Elite_4_50CX","Compaq_LTE_Lite_4_25C","Compaq_LTE_Original","Compaq_Portable_386","Compaq_Portable_486","Compaq_Portable_486c","Compaq_Portable_II","Compaq_Portable_III","Compaq_Portable_Plus","Compaq_Presario_425","Compaq_Presario_433","Compaq_Presario_460","Compaq_Presario_520CDTV","Compaq_Presario_850","Fujitsu_FM77_FM77","Fujitsu_FM77_FM77AV","Fujitsu_FM77_FM77AV40","Fujitsu_FM8","Fujitsu_FMR50","Fujitsu_FMTowns_1989_FMTOWNSIIMX","Fujitsu_FMTowns_1989_UX","NEC_PC6001_Originale","NEC_PC6001_mkII","NEC_PC6601SR","NEC_PC8201A","NEC_PC8401A","NEC_PC8801_PC8801","NEC_PC8801_PC8801FH","NEC_PC9801_PC9801RA","NEC_PC9801_PC9801VM","NEC_PC9821","NEC_PC98DO","Sharp_MZ2000","Sharp_MZ80A","Sharp_X1_X1turbo","Sharp_X1_twin","Sharp_X68000_ACE","Sharp_X68000_EXPERT","Sharp_X68000_SUPER","Sharp_X68000_X68030","Sharp_X68000_XVI","Toshiba_J3100SS001","Toshiba_Libretto_110CT","Toshiba_Libretto_30","Toshiba_Libretto_70CT","Toshiba_T1000","Toshiba_T1200","Toshiba_T3100","Toshiba_T3200","Toshiba_T4400C","Toshiba_T5100","Toshiba_T5200","TRS-80_Model_100_102","TRS-80_Model_100_200","TRS-80_Model_12","TRS-80_Model_16","TRS-80_Model_16B","TRS-80_Model_II","Tandy_1000_A","Tandy_1000_AX","Tandy_1000_EX","Tandy_1000_HD","Tandy_1000_HX","Tandy_1000_PC_1000","Tandy_1000_RL","Tandy_1000_RLX","Tandy_1000_RLX_HD","Tandy_1000_RL_HD","Tandy_1000_RSX","Tandy_1000_RSX_HD","Tandy_1000_SL","Tandy_1000_SL_2","Tandy_1000_SL_E","Tandy_1000_SX","Tandy_1000_TL","Tandy_1000_TL_2","Tandy_1000_TL_3","Tandy_1000_TX","Tandy_1400_LT","Tandy_2000","Tandy_3000","Tandy_600","Tandy_6000HD","Tandy_Sensation","Olivetti_ETV300","Olivetti_Echos_44_Color","Olivetti_M111","Olivetti_M19","Olivetti_M20_BC","Olivetti_M24_SP","Olivetti_M250","Olivetti_M280","Olivetti_M290_S","Olivetti_M290_base","Olivetti_M300_02","Olivetti_M300_05","Olivetti_M316","Olivetti_M380_C","Olivetti_M380_XP","Olivetti_M4_464S","Olivetti_P203","Olivetti_P602","Olivetti_P6066","Olivetti_P652","Olivetti_PCS_11","Olivetti_PCS_286","Olivetti_PCS_386SX","Olivetti_PCS_86","Olivetti_Philos_33_Color","Olivetti_Quaderno_33","IBM_5110_1","IBM_5110_2","IBM_5120","IBM_5140","IBM_5162","IBM_PS2_25_286","IBM_PS2_25_8086","IBM_PS2_25_SX","IBM_PS2_30_286","IBM_PS2_35_SLC","IBM_PS2_35_SX","IBM_PS2_40SX","IBM_PS2_50_Z","IBM_PS2_53","IBM_PS2_55SX","IBM_PS2_56_486","IBM_PS2_56_SLC","IBM_PS2_57_SX","IBM_PS2_57_Ultimedia","IBM_PS2_65SX","IBM_PS2_70_486","IBM_PS2_76","IBM_PS2_77","IBM_PS2_85","IBM_PS2_90XP","IBM_PS2_95XP","IBM_PS2_CL57SX","IBM_PS2_E","IBM_PS2_L40SX","IBM_PS2_N33SX","IBM_PS2_N51SX","IBM_PS2_Portable_P70","IBM_PS2_Portable_P75","IBM_ThinkPad701C_S","IBM_ThinkPad_220","IBM_ThinkPad_300","IBM_ThinkPad_360","IBM_ThinkPad_365XD","IBM_ThinkPad_500","IBM_ThinkPad_700C_Mono","IBM_ThinkPad_700T","IBM_ThinkPad_720C","IBM_ThinkPad_750C","IBM_ThinkPad_755CD","IBM_ThinkPad_760CD","IBM_ThinkPad_850","Apple_IIGS_Woz","Apple_IIPlus_Bell_Howell","Apple_IIPlus_Europlus","Apple_IIPlus_J_Plus","Apple_IIe_Enhanced","Apple_IIe_Platinum","Apple_Network_Server_500_132","Apple_Network_Server_700at150MHz","Apple_Network_Server_700at200MHz","Apple_Workgroup_Server_60","Apple_Workgroup_Server_60_25","Apple_Workgroup_Server_6150_60","Apple_Workgroup_Server_6150_66","Apple_Workgroup_Server_7250_120","Apple_Workgroup_Server_7350_180","Apple_Workgroup_Server_80","Apple_Workgroup_Server_8150_110","Apple_Workgroup_Server_8150_80","Apple_Workgroup_Server_8550_132","Apple_Workgroup_Server_8550_200","Apple_Workgroup_Server_9150_120","Apple_Workgroup_Server_9150_80","Apple_Workgroup_Server_95","Apple_Workgroup_Server_9650_233","Apple_Workgroup_Server_9650_350","Apple_Xserve_G4","Apple_Xserve_G4_Cluster","Apple_Xserve_G4_Slot_Load","Apple_Xserve_G5","Apple_Xserve_G5_Cluster","Macintosh_512K","Macintosh_512Ke_Beige","Macintosh_ED","Macintosh_LC_630","Macintosh_LC_630_DOS","Macintosh_LC_originale_HD","Macintosh_Plus_ED","Macintosh_Quadra_610_DOS","Macintosh_SE_SuperDrive","Power_Macintosh_4400_200","Power_Macintosh_4400_200_PC","Power_Macintosh_5260_100","Power_Macintosh_5260_120","Power_Macintosh_5400_200","Power_Macintosh_5500_250","Power_Macintosh_6100_66","Power_Macintosh_6100_66_DOS","Power_Macintosh_6200_75","Power_Macintosh_6300_120","Power_Macintosh_6300_160","Power_Macintosh_6400_200","Power_Macintosh_6500_225","Power_Macintosh_6500_250","Power_Macintosh_6500_300","Power_Macintosh_7100_80","Power_Macintosh_7200_120","Power_Macintosh_7200_120_PC","Power_Macintosh_7200_90","Power_Macintosh_7215_90","Power_Macintosh_7220_200","Power_Macintosh_7220_200_PC","Power_Macintosh_7300_166","Power_Macintosh_7300_180","Power_Macintosh_7300_180_PC","Power_Macintosh_7600_132","Power_Macintosh_7600_200","Power_Macintosh_8100_100","Power_Macintosh_8100_110","Power_Macintosh_8115_110","Power_Macintosh_8200_100","Power_Macintosh_8200_120","Power_Macintosh_8500_132","Power_Macintosh_8500_150","Power_Macintosh_8500_180","Power_Macintosh_8515_120","Power_Macintosh_8600_250","Power_Macintosh_8600_300","Power_Macintosh_9500_132","Power_Macintosh_9500_150","Power_Macintosh_9500_180MP","Power_Macintosh_9500_200","Power_Macintosh_9515_132","Power_Macintosh_9600_200MP","Power_Macintosh_9600_233","Power_Macintosh_9600_300","Power_Macintosh_9600_350","Macintosh_Performa_200","Macintosh_Performa_250","Macintosh_Performa_275","Macintosh_Performa_405","Macintosh_Performa_410","Macintosh_Performa_430","Macintosh_Performa_466","Macintosh_Performa_467","Macintosh_Performa_476","Macintosh_Performa_520","Macintosh_Performa_5200CD","Macintosh_Performa_5210CD","Macintosh_Performa_5215CD","Macintosh_Performa_5220CD","Macintosh_Performa_5260CD","Macintosh_Performa_5260_120","Macintosh_Performa_5270CD","Macintosh_Performa_5280_120","Macintosh_Performa_5300CD","Macintosh_Performa_5300CD_DE","Macintosh_Performa_5320CD","Macintosh_Performa_5400CD","Macintosh_Performa_5400_160","Macintosh_Performa_5410CD","Macintosh_Performa_5420CD","Macintosh_Performa_5430CD","Macintosh_Performa_5440CD","Macintosh_Performa_550","Macintosh_Performa_560","Macintosh_Performa_575","Macintosh_Performa_576","Macintosh_Performa_577","Macintosh_Performa_578","Macintosh_Performa_580CD","Macintosh_Performa_588CD","Macintosh_Performa_600_base","Macintosh_Performa_6110CD","Macintosh_Performa_6112CD","Macintosh_Performa_6115CD","Macintosh_Performa_6116CD","Macintosh_Performa_6117CD","Macintosh_Performa_6118CD","Macintosh_Performa_6205CD","Macintosh_Performa_6210CD","Macintosh_Performa_6214CD","Macintosh_Performa_6216CD","Macintosh_Performa_6218CD","Macintosh_Performa_6220CD","Macintosh_Performa_6230CD","Macintosh_Performa_6260CD","Macintosh_Performa_6290CD","Macintosh_Performa_630CD_DOS","Macintosh_Performa_630_base","Macintosh_Performa_6310CD","Macintosh_Performa_631CD","Macintosh_Performa_6320CD","Macintosh_Performa_635CD","Macintosh_Performa_636","Macintosh_Performa_636CD","Macintosh_Performa_637CD","Macintosh_Performa_638CD","Macintosh_Performa_6400_200","Macintosh_Performa_6400_200_VEE","Macintosh_Performa_640CD_DOS","Macintosh_Performa_6410","Macintosh_Performa_6420","Kenbak_1","MOS_KIM1","Olivetti_P6060","Processor_Technology_Sol20","Science_of_Cambridge_MK14","Xerox_Star","Coleco_ADAM","Fujitsu_FM7","Memotech_MTX512","NEC_PC8001","Sega_SC3000_Bianco","Sega_SC3000_HBianco","Sega_SC3000_HNero","Sega_SC3000_Nero","Sega_SC3000_Rosso","Compaq_iPAQ_H3650","Nokia_9000","Sharp_Zaurus_SLC700","Sony_CLIE_UX50","Sony_PCG_C1","Be_BeBox","Canon_Cat","HP_Integral","Olivetti_Envision_P75","SGI_O2","Epson_PX8","GRiD_Compass1101","HP_71B","HP_75C","IBM_ThinkPad701C","Poqet_PC","Sharp_PC1500","Tandy_TRS80_PC1","Toshiba_Libretto_100CT","Toshiba_Libretto_20","Toshiba_Libretto_50CT","EO_Communicator_440","EO_Communicator_880","GRiD_GRiDPad1900","Motorola_Envoy","Motorola_Marco","Sharp_ExpertPad_7000","Sharp_ExpertPad_7100","Sony_MagicLink_PIC1000","Handspring_VisorEdge_Blue","Handspring_VisorEdge_Red","Handspring_VisorEdge_Silver","Handspring_Visor_DeluxeBlue","Handspring_Visor_DeluxeGraphite","Handspring_Visor_DeluxeGreen","Handspring_Visor_DeluxeIce","Handspring_Visor_DeluxeOrange","Handspring_Visor_Original","Palm_III_III","Palm_III_IIIc","Palm_III_IIIx","Palm_PalmPilot_Personal","Palm_PalmPilot_Professional","Palm_Pilot_1000","Palm_Pilot_5000","Palm_V_V","Palm_V_Vx","Palm_m100","Palm_m505","HP_620LX","HP_Jornada_680","HP_Jornada_720","HP_OmniGo_100","HP_OmniGo_120","HP_Palmtop_100LX","HP_Palmtop_200LX","HP_Palmtop_95LX","Acorn_PocketBook_I","Acorn_PocketBook_II","Psion_MC400","Psion_OrganiserI","Psion_OrganiserII_CM","Psion_OrganiserII_LZ","Psion_OrganiserII_XP","Psion_Revo_8MB","Psion_Revo_Plus","Psion_Series3_3","Psion_Series3_3a","Psion_Series3_3c","Psion_Series3_3mx","Psion_Series5_5","Psion_Series5_5Green","Psion_Series5_5mx","Psion_Series7","Psion_Siena","Psion_WorkaboutMX","Psion_netBook","Apple_Newton_100","Apple_Newton_110","Apple_Newton_120","Apple_Newton_130","Apple_Newton_2000","Apple_Newton_2100","Apple_Newton_Clear","Apple_Newton_OMP","Apple_eMate300","Amstrad_PC1000_1286","Amstrad_PC1000_1386","Amstrad_PC2000_2086HD","Amstrad_PC2000_2086S","Amstrad_PC2000_2286","Amstrad_PC2000_2386","Amstrad_PC3000_3086","Amstrad_PC3000_3286","Amstrad_PC3000_3386SX","Amstrad_PC5000_5086","Amstrad_PC5000_5286","Amstrad_PC6486SX","Amstrad_PC7000_7286","Amstrad_PC7000_7386SX","Amstrad_PC7000_7486SLC","Amstrad_PC8486","Amstrad_PC9000_9486","Amstrad_PC9000_9486i","Amstrad_PC9000_9555i","Amstrad_ACL386SX","Amstrad_ALT286","Amstrad_ALT386SX","Amstrad_ANB386SX","Amstrad_NC100","Amstrad_NC150","Amstrad_NC200","Amstrad_PDA600","Amstrad_Integra","Amstrad_MegaPC","Amstrad_PC4386SX","Computer_Devices_DOT","Amstrad_CPC_472_ES","Amstrad_CPC_472_UK","Amstrad_PCW_10","Amstrad_PCW_16","Amstrad_PCW_8512","Amstrad_PCW_9256","Amstrad_PCW_9512Plus","Amstrad_PC1512DD_HD10","Amstrad_PC1512DD_HD20","Amstrad_PC1512DD_SD","Amstrad_PC1640_DD","Amstrad_PC1640_HD20","Amstrad_PC1640_HD30","Amstrad_PC1640_SD","Amstrad_PPC512_D","Amstrad_PPC512_S","Amstrad_PPC640_D","Amstrad_PPC640_S","Amstrad_PC20","Sinclair_APC386SX","Sinclair_PC200","Sinclair_PC500","Elektronika_BK0010","Gradiente_Expert_XP800","Microbee_PC85","TRS-80_Model_100","Epson_HX20","Toshiba_T1100","IBM_ThinkPad_700C","Kaypro_II","Compaq_Portable","Compaq_Deskpro_386","Tandy_1000","Amstrad_PC1512DD","NEC_PC8801mkIISR","NEC_PC9801","Fujitsu_FMTowns_1989","Olivetti_P101","Xerox_Alto","R2E_Micral_N","IBM_5100","HP_85","Philips_VG-8000_Philips","Philips_VG-8000_Phonola","Philips_VG-8010_Philips","Philips_VG-8010_Phonola","Philips_VG-8010_FR","Philips_NMS8220","Philips_VG-8235_Philips","Philips_VG-8235_Phonola","Philips_NMS8245_Philips","Philips_NMS8245_Phonola","Philips_NMS8280_Philips","Philips_NMS8280_Phonola","Philips_NMS8280_Singolo","Philips_NMS8250_8255","Philips_VG-8020_Phonola","Philips_VG5000_Philips","Philips_VG5000_Radiola","Philips_VG5000_Schneider","Philips_P2000T","Philips_P2000M","Philips_P2000C","Philips_YES","Philips_NMS9100_XT_9105","Philips_NMS9100_XT_9110","Philips_NMS9100_XT_9111","Philips_NMS9100_AT_9120","Philips_NMS9100_AT_9126","Nintendo_Satellaview","Nintendo_PokemonMini_Blue","Nintendo_PokemonMini_Purple","Nintendo_PokemonMini_Green","Nintendo_GWBoxing","Nintendo_GWBros","Nintendo_GWZelda","Nintendo_GWMario","Nintendo_GWOctopus","Nintendo_GWBall","Nintendo_ComputerTV","Nintendo_Block","Nintendo_CTG15","Nintendo_CTG6_S","Nintendo_CTG6_V","Nintendo_iQue","Nintendo_SFCMini","Nintendo_SNESMiniUS","Nintendo_SNESMini","Nintendo_SNES101","Nintendo_SFCJr","Nintendo_SNESUS","Nintendo_SFC","Nintendo_NES101","Nintendo_AVFamicom","Nintendo_NESMini","Nintendo_FamicomMini","Nintendo_DiskSystem","Nintendo_WiiU_Basic","Nintendo_WiiU_Premium","Nintendo_Wii_White","Nintendo_Wii_Black","Nintendo_Wii_Red","Nintendo_Wii_Family","Nintendo_Wii_Blue","Nintendo_Wii_Mini","Nintendo_Micro_Silver","Nintendo_Micro_Black","Nintendo_Micro_Pink","Nintendo_Micro_FC","Nintendo_GBASP_Cobalt","Nintendo_GBASP_Silver","Nintendo_GBASP_Classic","Nintendo_GBASP_Pearl","Nintendo_GBASP_Graphite","Nintendo_GameBoyLight_Gold","Nintendo_GameBoyLight_SilverLight","Nintendo_GameBoyPocket_Silver","Nintendo_GameBoyPocket_Red","Nintendo_GameBoyPocket_Black","Nintendo_New2DSXL_Black","Nintendo_New2DSXL_White","Nintendo_New3DSXL_Blue","Nintendo_New3DSXL_Black","Nintendo_New3DS_White","Nintendo_New3DS_Black","Nintendo_2DS_Blue","Nintendo_2DS_Red","Nintendo_3DSXL_Red","Nintendo_3DSXL_Blue","Nintendo_3DS_Aqua","Nintendo_3DS_Black","Nintendo_DSiXL_Wine","Nintendo_DSiXL_Brown","Nintendo_DSi_Black","Nintendo_DSi_White","Nintendo_DSi_Blue","Nintendo_DSLite_White","Nintendo_DSLite_Black","Nintendo_DSLite_Pink","Nintendo_DS_Silver","Nintendo_DS_Blue","Nintendo_Switch2_Launch","Nintendo_Switch2_Pastel","Nintendo_Switch2_Deep","Nintendo_Switch2_Zelda","Nintendo_SwitchOLED_White","Nintendo_SwitchOLED_Neon","Nintendo_SwitchOLED_Kingdom","Nintendo_SwitchOLED_Mario","Nintendo_SwitchLite_Turquoise","Nintendo_SwitchLite_Grey","Nintendo_SwitchLite_Yellow","Nintendo_SwitchLite_Coral","Nintendo_SwitchLite_Blue","Nintendo_SwitchLite_Hyrule","Nintendo_Switch_Neon","Nintendo_Switch_Grey","Nintendo_Switch_Island","Nintendo_GBA_Glacier","Nintendo_GBA_White","Nintendo_GBA_Black","Nintendo_GameCube_Jet","Nintendo_GameCube_Spice","Nintendo_GameCube_Platinum","Nintendo_GameCube_Pearl","Nintendo_GameCube_Player","Nintendo_GameCube_Q","Nintendo_64_Ice","Nintendo_64_Grape","Nintendo_64_Jungle","Nintendo_64_Smoke","Nintendo_64_Fire","Nintendo_64_Watermelon","Nintendo_64_DD","Nintendo_64_PikaBlue","Nintendo_64_PikaOrange","Nintendo_Game_Boy_Red","Nintendo_Game_Boy_Yellow","Nintendo_Game_Boy_Black","Nintendo_Game_Boy_Green","Nintendo_Game_Boy_Blue","Nintendo_Game_Boy_Clear","Microsoft_XboxAlly_White","Microsoft_XboxAlly_X","Microsoft_XboxAlly_X20","Microsoft_XboxSeriesX_Black","Microsoft_XboxSeriesX_Digital","Microsoft_XboxSeriesX_Galaxy","Microsoft_XboxSeriesX_Halo","Microsoft_XboxSeriesX_X25","Microsoft_XboxSeriesS_White","Microsoft_XboxSeriesS_Carbon","Microsoft_XboxOneX_Black","Microsoft_XboxOneX_Scorpio","Microsoft_XboxOneX_White","Microsoft_XboxOneX_Gold","Microsoft_XboxOneS_White","Microsoft_XboxOneS_Blue","Microsoft_XboxOneS_Grey","Microsoft_XboxOneS_Military","Microsoft_XboxOneS_Digital","Microsoft_XboxOne_DayOne","Microsoft_XboxOne_White","Microsoft_XboxOne_AW","Microsoft_XboxOne_Elite","Microsoft_XboxOne_Forza","Microsoft_Xbox360E_Black","Microsoft_Xbox360E_Blue","Microsoft_Xbox360S_Gloss","Microsoft_Xbox360S_Matte","Microsoft_Xbox360S_White","Microsoft_Xbox360S_StarWars","Microsoft_Xbox360_Core","Microsoft_Xbox360_Pro","Microsoft_Xbox360_Arcade","Microsoft_Xbox360_Elite","Microsoft_Xbox360_Halo","Microsoft_Xbox360_Red","Microsoft_Xbox_Skeleton","Microsoft_Xbox_Crystal","Microsoft_Xbox_Halo","Microsoft_Xbox_Kasumi","Sony_XperiaPlay_Black","Sony_XperiaPlay_White","Sony_PocketStation_White","Sony_PocketStation_Crystal","Sony_Portal_White","Sony_Portal_Anniversary","Sony_Portal_Black","Sony_VitaTV_JP","Sony_VitaTV_TV","Sony_Vita_OLED","Sony_Vita_3G","Sony_Vita_Slim","Sony_Vita_Aqua","Sony_PSPgo_Black","Sony_PSPgo_White","Sony_PSP_1000","Sony_PSP_2000","Sony_PSP_3000","Sony_PSP_Red","Sony_PSP_Blue","Sony_PSP_Street","Sony_PSP_Ice","Sony_PlayStation5_Disc","Sony_PlayStation5_Digital","Sony_PlayStation5_Slim","Sony_PlayStation5_SlimDigital","Sony_PlayStation5_Matte","Sony_PlayStation5_Slim30","Sony_PlayStation5_Pro","Sony_PlayStation5_ProDrive","Sony_PlayStation5_Pro30","Sony_PlayStation4_Original","Sony_PlayStation4_Matte","Sony_PlayStation4_Anniversary","Sony_PlayStation4_Slim","Sony_PlayStation4_Glacier","Sony_PlayStation4_Pro","Sony_PlayStation4_Million","Sony_PlayStation3_60GB","Sony_PlayStation3_20GB","Sony_PlayStation3_White","Sony_PlayStation3_Slim","Sony_PlayStation3_SuperSlim","Sony_PlayStation3_Garnet","Sony_Bravia","Sony_PSX","Sony_Classic","Sony_OneLCD","Sony_One","Sony_PlayStation2_JP","Sony_PlayStation2_Silver","Sony_PlayStation2_Slim","Sony_PlayStation2_Slim90000","Sony_PlayStation_Yaroze","Sony_PlayStation_DualShock","Tiger_GameCom_Original","Tiger_GameCom_PocketPro","Casio_Loopy","Sega_MultiMega_PAL","Sega_MultiMega_CDX","Bandai_Playdia","Pioneer_LaserActive_Sega","Pioneer_LaserActive_NEC","Sega_Pico","Fujitsu_FM_Towns_Marty","Watara_Supervision_Original","Watara_Supervision_QuickShot","NEC_Handheld_GT","NEC_Handheld_Express","NEC_SuperGrafx","Sharp_Twin_Famicom_Red","Sharp_Twin_Famicom_Black","Casio_PV1000","Entex_Adventure_Vision","Arcadia_Leonardo","Arcadia_Emerson","Epoch_Cassette_Vision","MB_Microvision","Nintendo_Racing_112","Interton_VC4000","Bally_Arcade_Professional","Bally_Arcade_Astrocade","RCA_Studio_II","Nintendo_GBA","Microsoft_Xbox","Nintendo_GameCube","SNK_Neo_Geo_Pocket_Color","Bandai_WonderSwan","Nintendo_GBC_Atomic","Nintendo_GBC_Berry","Nintendo_GBC_Grape","Nintendo_GBC_Kiwi","Nintendo_GBC_Dandelion","Nintendo_GBC_Teal","Sega_Nomad","Atari_Lynx_I","Atari_Lynx_II","Nintendo_GW_DK52","Nintendo_Virtual_Boy","Bandai_Pippin_Atmark","Bandai_Pippin_World","SNK_Neo_Geo_CD_Front","SNK_Neo_Geo_CD_Top","SNK_Neo_Geo_CD_CDZ","Philips_CDi_450","Panasonic_3DO_FZ1","Panasonic_3DO_FZ10","Atari_Jaguar_Base","Atari_Jaguar_CD","Amstrad_GX4000","Atari_7800","Sega_SG1000","Atari_5200","Coleco_Telstar_Arcade","Fairchild_Channel_F","Atari_Home_Pong","Zanussi_Ping_O_Tronic","Sega_Dreamcast","Sega_Saturn","Nintendo_64","Sony_PlayStation2","Sony_PlayStation","GCE_Vectrex","Sega_Game_Gear","Nintendo_Game_Boy","SNK_Neo_Geo_AES","Nintendo_SNES","Sega_Mega_Drive","NEC_PC_Engine","Sega_Master_System","Nintendo_NES","Nintendo_Famicom","Mattel_Aquarius","ColecoVision","Mattel_Intellivision","Philips_G7000","Magnavox_Odyssey","Atari_2600_Heavy","Atari_2600_Woody","Atari_2600_Vader","Atari_2600_Jr","Cambridge_Z88","Sharp_MZ2500","Sharp_MZ80B","IBM_PS2_70","IBM_PS2_60","Olivetti_Quaderno","Olivetti_M240","Olivetti_M28","Olivetti_M15Plus","Sun_Ultra_1","Sun_SPARCstation_20","Sun_SPARCstation_10","Sun_SPARCstation_IPC","Sun_SPARCstation_1","Sun_3_60","SGI_Indigo2Impact","SGI_Indy","SGI_Indigo2","SGI_Indigo","SGI_Personal_IRIS_4D35","Sharp_CompactXVI","Sharp_X68000","Sharp_X1","Sharp_MZ821","Sharp_MZ721","Sharp_MZ80K","IBM_PS2_80","IBM_PS2_50","IBM_PS2_30","IBM_5170","IBM_5155","IBM_PCjr_4860","IBM_5160","IBM_5150","Panasonic_FSA1GT","Panasonic_FSA1WX","Sony_HBF1XD","Philips_NMS8250","Yamaha_CX5M","Sony_HB75P","Olivetti_Prodest_PC1","Olivetti_M15","Olivetti_M21","Olivetti_M24","Olivetti_M10","Olivetti_M20","Enterprise_128","Enterprise_64","IMSAI_8080","MITS_Altair_8800","Apple_IIGS","Apple_IIIPlus","Apple_III","Apple_IIPlus","Apple_II","Apple_1","Osborne_Vixen","Osborne_Executive","Osborne_1_Beige","Osborne_1_A","Oric_Telestrat","Dragon_64","Jupiter_Ace","Commodore_CBM_256_80","Commodore_CBM_128_80","Commodore_MMF_9000","Commodore_SuperPET","Commodore_CBM_8096SK_Filetti","Commodore_CBM_8096SK_CBM","Commodore_PET_4016","Commodore_CBM_4032B","Commodore_CBM_4032","Commodore_CBM_4016","Commodore_CBM_4008","Commodore_CBM_3032","Commodore_CBM_3016","Commodore_CBM_3008","Commodore_PET_2001B","Commodore_PET_2001N_8N","Commodore_PET_2001N_16N","Commodore_PET_2001N_32N","Commodore_PET_2001_Sanyo","Commodore_PET_2001_Blue","Commodore_PET_2001_Black","Commodore_PET_2001_JP","Commodore_B128","Commodore_CBM_720","Commodore_CBM_710","Commodore_CBM_610","Commodore_CBM_8296D","Commodore_CBM_8296","Commodore_CBM_8032SK","Commodore_CBM_8096","Commodore_CBM_8032","Commodore_PET_4032","Amstrad_PCW_9512","Amstrad_PCW_8256","Amstrad_CPC_6128Plus","Amstrad_CPC_464Plus","Amstrad_CPC_6128","Amstrad_CPC_664","TRS-80_CoCo3","TRS-80_CoCo2_US_Melted","TRS-80_CoCo2_US_Full","TRS-80_CoCo2_US_Tandy","TRS-80_MC10","TRS-80_White","TRS-80_TDP100","TRS-80_4D","TRS-80_4P","TRS-80_M4_Cassette","TRS-80_M4_Disk","TRS-80_M4_Dual","TRS-80_M3_Cassette","TRS-80_M3_Disk","TRS-80_M3_Dual","TRS-80_Expanded","NeXTstationTurboColor","NeXTstationTurbo","NeXTstationColor","NeXTstation","NeXTcubeTurbo","NeXTcube","NeXT_Computer","Thomson_TO9plus","Thomson_TO9","Thomson_TO8D","Thomson_TO8","Thomson_MO6","Thomson_MO5NR","Thomson_MO5E_Export","Thomson_MO5E_Etendu","Thomson_MO5_Gomma","Thomson_MO5_Meccanico","Thomson_MO5_Platini","Thomson_TO770_Gomma","Thomson_TO770_Meccanico","Thomson_TO7","Olivetti_Prodest_PC_128","Acorn_A7000plus","Acorn_RiscPC_StrongARM","Acorn_A7000","Acorn_RiscPC_700","Acorn_RiscPC_Duo600","Acorn_RiscPC_600","Acorn_A4000","Acorn_A3020","Acorn_A3010","Acorn_A4","Acorn_A5000","Acorn_Archimedes_A540","Acorn_A3000","Acorn_Archimedes_A440rev1","Acorn_Archimedes_A420rev1","Acorn_Archimedes_A410rev1","Acorn_Archimedes_A440","Acorn_Archimedes_A310","Acorn_Archimedes_A305","BBC_Export_US","BBC_Export_DE","Acorn_Elk_Plus3","Acorn_Elk_Plus1","BBC_Master_AIV","Olivetti_Prodest_PC_128S","BBC_Master_Compact","BBC_Master_512","BBC_Master_ET","BBC_Master_Turbo","BBC_Master_128","BBC_Bplus_128","BBC_Bplus_64","BBC_Model_A","Acorn_Atom","PowerBook_DuoDockII_280c","PowerBook_DuoDock_230","PowerBook_JLPGA_170","Macintosh_XL","Lisa_1","Lisa_2","Lisa_2_5","Lisa_2_10","Mac_mini_G4","iMac_G5_17","iMac_G5_20","iMac_G5_iSight_17","iMac_G5_iSight_20","eMac_700","eMac_1420","iMac_G4_15","iMac_G4_17","iMac_G4_20","iBook_G4_12","iBook_G4_14","iBook_G3_12","iBook_G3_14","iBook_Clamshell_Blueberry","iBook_Clamshell_Tangerine","iBook_Clamshell_SE_Graphite","iBook_Clamshell_FW_Indigo","iBook_Clamshell_FW_Key_Lime","iBook_Clamshell_FW_SE_Graphite","iBook_Clamshell_FW_SE_Key_Lime","iMac_G3_Bondi_Blue","iMac_G3_Tray_Blueberry","iMac_G3_Tray_Lime","iMac_G3_Tray_Tangerine","iMac_G3_Tray_Strawberry","iMac_G3_Tray_Grape","iMac_G3_Slot_Blueberry","iMac_G3_Slot_Lime","iMac_G3_Slot_Tangerine","iMac_G3_Slot_Strawberry","iMac_G3_Slot_Grape","iMac_G3_Graphite","iMac_G3_Indigo","iMac_G3_Ruby","iMac_G3_Sage","iMac_G3_Snow","iMac_G3_Flower_Power","iMac_G3_Blue_Dalmatian","PowerBook_G4_Aluminium_17","PowerBook_G4_Aluminium_15","PowerBook_G4_Aluminium_12","PowerBook_G4_Titanium","PowerBook_G3_Pismo","PowerBook_G3_Lombard","PowerBook_G3_Wallstreet","PowerBook_G3_Kanga","PowerBook_3400c","PowerBook_2400c","PowerBook_1400c","PowerBook_1400cs","PowerBook_5300ce","PowerBook_5300c","PowerBook_5300cs","PowerBook_5300","PowerBook_190cs","PowerBook_190","PowerBook_Duo_2300c","PowerBook_550c","PowerBook_540c","PowerBook_540","PowerBook_520c","PowerBook_520","PowerBook_Duo_280c","PowerBook_Duo_280","PowerBook_Duo_270c","PowerBook_Duo_250","PowerBook_Duo_230","PowerBook_Duo_210","PowerBook_180c","PowerBook_180","PowerBook_165c","PowerBook_165","PowerBook_160","PowerBook_150","PowerBook_145B","PowerBook_145","PowerBook_170","PowerBook_140","PowerBook_100","Macintosh_Portable_M5126","Macintosh_Portable_M5120","Power_Macintosh_G5","Power_Macintosh_G4_Mirrored_Drive_Doors","Power_Macintosh_G4_Quicksilver","Power_Macintosh_G4_Cube","Power_Macintosh_G4_Graphite","Power_Macintosh_G3_Blue_and_White","Power_Macintosh_G3_Minitower","Power_Macintosh_G3_Desktop","Power_Macintosh_6500","Power_Macintosh_4400","Power_Macintosh_9600","Power_Macintosh_8600","Power_Macintosh_9500","Power_Macintosh_8500","Power_Macintosh_7300","Power_Macintosh_7600","Power_Macintosh_7500","Power_Macintosh_7200","Power_Macintosh_8100","Power_Macintosh_7100","Power_Macintosh_6100","Macintosh_Performa_6400","Macintosh_Performa_6360","Macintosh_Performa_6300","Macintosh_Performa_6200","Macintosh_Performa_630","Macintosh_Performa_600","Macintosh_Performa_475","Macintosh_Performa_460","Macintosh_Performa_450","Macintosh_Performa_400","Macintosh_Quadra_630","Macintosh_Centris_660AV","Macintosh_Centris_650","Macintosh_Centris_610","Macintosh_Quadra_650","Macintosh_Quadra_610","Macintosh_Quadra_605","Macintosh_Quadra_660AV","Macintosh_Quadra_840AV","Macintosh_Quadra_800","Macintosh_Quadra_950","Macintosh_Quadra_900","Macintosh_Quadra_700","Macintosh_LC_475","Macintosh_LC_IIIPlus","Macintosh_LC_III","Macintosh_LC_II","Macintosh_LC_originale","Macintosh_IIvx","Macintosh_IIvi","Macintosh_IIsi","Macintosh_IIfx","Macintosh_IIci","Macintosh_IIcx","Macintosh_IIx","Macintosh_II","Power_Macintosh_G3_AIO","Twentieth_Anniversary_Macintosh","Power_Macintosh_5500_225","Power_Macintosh_5500_275","Macintosh_Performa_5400_180","Power_Macintosh_5400_120","Power_Macintosh_5400_180","Power_Macintosh_5300","Power_Macintosh_5200","Macintosh_LC_580","Macintosh_TV","Macintosh_LC_575","Macintosh_LC_550","Macintosh_LC_520","Macintosh_Color_ClassicII","Macintosh_Color_Classic","Macintosh_ClassicII","Macintosh_Classic","Macintosh_SE30","Macintosh_SE_Dual","Macintosh_SE_HD","Macintosh_SE_FDHD","Macintosh_Plus_Beige","Macintosh_Plus_Platino","Macintosh_128K","Macintosh_512Ke","ZX_Spectrum_Portogallo","Timex_Sinclair_1000","Timex_Sinclair_1500","Timex_Sinclair_2068","Timex_Computer_2048","Timex_Computer_2068_Silver","Timex_Computer_2068_Black","ZX_Spectrum_Plus2","ZX_Spectrum_Plus2_AB","ZX_Spectrum_Plus3","ZX_Spectrum_Issue_1","ZX_Spectrum_Plus","Commodore_Educator_64","Commodore_Educator_64_PET","Commodore_Educator_64_4064","Commodore_SX-64","Commodore_VIC-20_1001","Commodore_VIC-20_PET","Commodore_VIC-20_Eurostile","Commodore_128_D","Commodore_128_DCR","Commodore_CDTV","Amiga_CD32","Amiga_4000","Amiga_4000_030","Amiga_4000_T","Amiga_3000","Amiga_3000_UX","Amiga_3000_T","Amiga_2000","Amiga_2000_2500","Amiga_2000_1500","Amiga_1000","Amiga_1200","Amiga_1200_HD","Amiga_600","Amiga_600_HD","Commodore_64_Silver_Label","Commodore_64_C","Commodore_64_C_seconda_serie","Commodore_64_Aldi","Commodore_64_G","Atari_Portfolio","Atari_ATW800","Atari_STacy_1","Atari_STacy_2","Atari_STacy_4","Atari_ST_Book","Atari_Mega_STE","Atari_TT030","Atari_Mega_ST_ST2","Atari_Mega_ST_ST4","Atari_Mega_ST_1","Atari_Mega_ST_2","Atari_Mega_ST_4","Atari_XEGS","Atari_Falcon030","Atari_ST_260ST","Atari_65XE","Atari_130XE","Atari_1200XL","Atari_800XE","Atari_600XL","Atari_800XL","Atari_400","Amiga_500_Prima_serie","Amiga_500","Amiga_500_A500","Amiga_500_Plus","Apple_IIc","Apple_IIc_Plus","Commodore_116","Commodore_16","Oric_Atmos","BBC_Micro","Atari_ST_520ST","Atari_ST_520STplus","Atari_ST_520STM","Atari_ST_520STF","Atari_ST_1040STF","Atari_ST_520STFM","Atari_ST_1040STFM","Atari_ST_1040STE","Atari_ST_520STE","Commodore_128","ZX_Spectrum_128K_Colori_48K","ZX_Spectrum_128K","Commodore_Plus_4","Commodore_VIC-20_VC_Strisce","Commodore_VIC-20_Strisce","Commodore_VIC-20_VC_Color","Commodore_VIC-20_VIC_Color","Commodore_VIC-20_Computer","Commodore_MAX_Machine","ZX81","Acorn_Electron","Philips_VG-8020","Amstrad_CPC_464","TRS-80_Color_Computer_2","TRS-80_Color_Computer_2_64K","TRS-80_Color_Computer_1","TRS-80_Color_Computer_1_Logo_SX","TRS-80_Model_I","TRS-80_Model_I_Keypad","Sinclair_QL","Apple_IIe","Atari_800","TI-99_4A","ZX80","DK_Tronics","Commodore_64","Oric-1","Dragon_32","ZX_Spectrum_48K"];
+const additionOrder = ["Nintendo_GWBook_LP57","Nintendo_GWBook_TC58","Nintendo_GWCrystal_BF803","Nintendo_GWCrystal_DR802","Nintendo_GWCrystal_YM801","Nintendo_GWDiskun","Nintendo_GWGold_CN07","Nintendo_GWGold_LN08","Nintendo_GWGold_MH06","Nintendo_GWMicro_AK302","Nintendo_GWMicro_HK303","Nintendo_GWNewWide_BF107","Nintendo_GWNewWide_DJ101","Nintendo_GWNewWide_DR106","Nintendo_GWNewWide_MB108","Nintendo_GWNewWide_ML102","Nintendo_GWNewWide_NH103","Nintendo_GWNewWide_TF104","Nintendo_GWNewWide_YM105","Nintendo_GWPanorama_CJ93","Nintendo_GWPanorama_MK96","Nintendo_GWPanorama_SM91","Nintendo_GWPanorama_TB94","Nintendo_GWSilver_FL02","Nintendo_GWSilver_IP05","Nintendo_GWSilver_MT03","Nintendo_GWSilver_RC04","Nintendo_GWSilver_RGW001","Nintendo_GWSuperColor_BU201","Nintendo_GWSuperColor_UD202","Nintendo_GWTableTop_CM72","Nintendo_GWTableTop_PG74","Nintendo_GWWide_EG26","Nintendo_GWWide_FP24","Nintendo_GWWide_FR27","Nintendo_GWWide_ID29","Nintendo_GWWide_MC25","Nintendo_GWWide_PP23","Nintendo_GWWide_PR21","Nintendo_GWWide_SP30","Nintendo_GWWide_TL28","Nintendo_GW_BD62","Nintendo_GW_BJ60","Nintendo_GW_DM53","Nintendo_GW_GH54","Nintendo_GW_JB63","Nintendo_GW_JR55","Nintendo_GW_MG61","Nintendo_GW_MV64","Nintendo_GW_OP51","Nintendo_GW_PB59","Nintendo_GW_ZL65","ASUS_ROGAlly_X","ASUS_ROGAlly_Z1","Alienware_SteamMachine","Analogue_Duo","Analogue_MegaSg","Analogue_Nt","Analogue_Pocket","Analogue_SuperNt","Atari_2600Plus","Atari_7800Plus","Atari_VCS800","Blaze_Evercade","Blaze_EvercadeAlpha","Blaze_EvercadeEXP","Blaze_EvercadeVS","Lenovo_LegionGo_Go","Lenovo_LegionGo_S","MSI_Claw","NVIDIA_ShieldPortable","NVIDIA_ShieldTV","OUYA","Panic_Playdate","Valve_SteamDeck_LCD","Valve_SteamDeck_OLED","Amiga_CD32SX1","Bandai_Pippin_Black","Bandai_Pippin_Gold","Fujitsu_FM_Towns_Marty_II","GoldStar_3DO","Katz_KMP2000","Philips_CDiPortable_350","Philips_CDiPortable_360","Philips_CDiPortable_370","Philips_CDi_210","Philips_CDi_220","Philips_CDi_450_550","Philips_CDi_470","Philips_CDi_910","Samsung_Nuon","Sanyo_TRY","Sega_TeraDrive_1","Sega_TeraDrive_2","Sega_TeraDrive_3","Bandai_WonderSwan_Color","Bandai_WonderSwan_Crystal","Bit_Gamate","GPH_Caanoo","GPH_GP2X_F100","GPH_GP2X_F200","GPH_Wiz","GamePark_GP32","Hartung_GameMaster","Nokia_NGage_Original","Nokia_NGage_QD","SNK_Neo_Geo_Pocket","SNK_Neo_Geo_Pocket_Color_Slim","Tapwave_Zodiac_1","Tapwave_Zodiac_2","Tiger_Gizmondo","Tiger_RZone_Visore","Tiger_RZone_XPG","Welback_MegaDuck","Atari_2600_Light","Atari_2800","Atari_5200_Two","Bandai_SuperVision8000","Casio_PV2000","Coleco_Telstar6040","Coleco_TelstarCombat","Commodore_C64GS","Epoch_SuperCassetteVision","Fairchild_Channel_F_II","INTV_SystemIII","Magnavox_Odyssey100","Magnavox_Odyssey2","Magnavox_Odyssey200","Mattel_Intellivision_II","Nintendo_GWPanorama_DC95","Nintendo_GWPanorama_PG92","Nintendo_GWTableTop_CJ71","Nintendo_GWTableTop_SM73","Philips_G7200","Philips_G7400","VTech_CreatiVision","NEC_Duo_duo","NEC_Duo_r","NEC_Duo_rx","NEC_Duo_usa","NEC_PCEDisc_IFU","NEC_PCEDisc_Super","NEC_PCEMini_EU","NEC_PCEMini_JP","NEC_PCEMini_US","NEC_PCE_LT","NEC_PCFX","NEC_PC_Engine_Core","NEC_PC_Engine_CoreII","NEC_Shuttle","NEC_TurboGrafx16","Fuji_Divers","Sega_32X_Base","Sega_32X_CD","Sega_Dreamcast_pal","Sega_Dreamcast_r7","Sega_Dreamcast_sports","Sega_Game_Gear_coke","Sega_Game_Gear_kids","Sega_Game_Gear_white","Sega_GearMicro_Black","Sega_GearMicro_Blue","Sega_GearMicro_Red","Sega_GearMicro_Yellow","Sega_MarkIII","Sega_Master_System_II","Sega_Master_System_JP","Sega_MegaCD_II","Sega_MegaCD_JP","Sega_MegaCD_US","Sega_MegaDriveMini_II","Sega_MegaDriveMini_JP","Sega_MegaJet","Sega_Mega_Drive_Genesis","Sega_Mega_Drive_Genesis3","Sega_Mega_Drive_GenesisII","Sega_Mega_Drive_II","Sega_Mega_Drive_JP","Sega_SG1000_II","Sega_Saturn_hi","Sega_Saturn_jp","Sega_Saturn_sk","Sega_Saturn_us1","Sega_Saturn_us2","Sega_Saturn_v","Victor_Wondermega_M1","Victor_Wondermega_M2","Victor_Wondermega_XEYE","DEC_AlphaStation_200","DEC_AlphaStation_255","DEC_DECstation_3100","DEC_DECstation_5000_200","DEC_DECstation_Personal_25","DEC_VAXstation_2000","DEC_VAXstation_3100","DEC_VAXstation_4000_VLC","HP_9000_425t","HP_9000_700_712_60","HP_9000_700_715","HP_9000_700_735","HP_Visualize_B180L","HP_Visualize_C360","NeXTcube_Dimension","SGI_Crimson","SGI_Fuel","SGI_Indigo_R4000","SGI_O2_Plus","SGI_Octane_Due","SGI_Octane_Prima","SGI_Onyx","Sun_3_50","Sun_3_80","Sun_SPARCclassic","Sun_SPARCstation_1_Plus","Sun_SPARCstation_2","Sun_SPARCstation_5","Sun_SPARCstation_IPX","Sun_SPARCstation_LX","Sun_Ultra_10","Sun_Ultra_2","Sun_Ultra_5","Compaq_Contura_3_25","Compaq_Contura_Aero_4_25","Compaq_Deskpro_386_286","Compaq_Deskpro_386_386_25","Compaq_Deskpro_386_386s","Compaq_Deskpro_386_486_25","Compaq_Deskpro_386_8086","Compaq_Deskpro_386_XL_566","Compaq_LTE_286","Compaq_LTE_386s_20","Compaq_LTE_5000","Compaq_LTE_Elite_4_50CX","Compaq_LTE_Lite_4_25C","Compaq_LTE_Original","Compaq_Portable_386","Compaq_Portable_486","Compaq_Portable_486c","Compaq_Portable_II","Compaq_Portable_III","Compaq_Portable_Plus","Compaq_Presario_425","Compaq_Presario_433","Compaq_Presario_460","Compaq_Presario_520CDTV","Compaq_Presario_850","Fujitsu_FM77_FM77","Fujitsu_FM77_FM77AV","Fujitsu_FM77_FM77AV40","Fujitsu_FM8","Fujitsu_FMR50","Fujitsu_FMTowns_1989_FMTOWNSIIMX","Fujitsu_FMTowns_1989_UX","NEC_PC6001_Originale","NEC_PC6001_mkII","NEC_PC6601SR","NEC_PC8201A","NEC_PC8401A","NEC_PC8801_PC8801","NEC_PC8801_PC8801FH","NEC_PC9801_PC9801RA","NEC_PC9801_PC9801VM","NEC_PC9821","NEC_PC98DO","Sharp_MZ2000","Sharp_MZ80A","Sharp_X1_X1turbo","Sharp_X1_twin","Sharp_X68000_ACE","Sharp_X68000_EXPERT","Sharp_X68000_SUPER","Sharp_X68000_X68030","Sharp_X68000_XVI","Toshiba_J3100SS001","Toshiba_Libretto_110CT","Toshiba_Libretto_30","Toshiba_Libretto_70CT","Toshiba_T1000","Toshiba_T1200","Toshiba_T3100","Toshiba_T3200","Toshiba_T4400C","Toshiba_T5100","Toshiba_T5200","TRS-80_Model_100_102","TRS-80_Model_100_200","TRS-80_Model_12","TRS-80_Model_16","TRS-80_Model_16B","TRS-80_Model_II","Tandy_1000_A","Tandy_1000_AX","Tandy_1000_EX","Tandy_1000_HD","Tandy_1000_HX","Tandy_1000_PC_1000","Tandy_1000_RL","Tandy_1000_RLX","Tandy_1000_RLX_HD","Tandy_1000_RL_HD","Tandy_1000_RSX","Tandy_1000_RSX_HD","Tandy_1000_SL","Tandy_1000_SL_2","Tandy_1000_SL_E","Tandy_1000_SX","Tandy_1000_TL","Tandy_1000_TL_2","Tandy_1000_TL_3","Tandy_1000_TX","Tandy_1400_LT","Tandy_2000","Tandy_3000","Tandy_600","Tandy_6000HD","Tandy_Sensation","Olivetti_ETV300","Olivetti_Echos_44_Color","Olivetti_M111","Olivetti_M19","Olivetti_M20_BC","Olivetti_M24_SP","Olivetti_M250","Olivetti_M280","Olivetti_M290_S","Olivetti_M290_base","Olivetti_M300_02","Olivetti_M300_05","Olivetti_M316","Olivetti_M380_C","Olivetti_M380_XP","Olivetti_M4_464S","Olivetti_P203","Olivetti_P602","Olivetti_P6066","Olivetti_P652","Olivetti_PCS_11","Olivetti_PCS_286","Olivetti_PCS_386SX","Olivetti_PCS_86","Olivetti_Philos_33_Color","Olivetti_Quaderno_33","IBM_5110_1","IBM_5110_2","IBM_5120","IBM_5140","IBM_5162","IBM_PS2_25_286","IBM_PS2_25_8086","IBM_PS2_25_SX","IBM_PS2_30_286","IBM_PS2_35_SLC","IBM_PS2_35_SX","IBM_PS2_40SX","IBM_PS2_50_Z","IBM_PS2_53","IBM_PS2_55SX","IBM_PS2_56_486","IBM_PS2_56_SLC","IBM_PS2_57_SX","IBM_PS2_57_Ultimedia","IBM_PS2_65SX","IBM_PS2_70_486","IBM_PS2_76","IBM_PS2_77","IBM_PS2_85","IBM_PS2_90XP","IBM_PS2_95XP","IBM_PS2_CL57SX","IBM_PS2_E","IBM_PS2_L40SX","IBM_PS2_N33SX","IBM_PS2_N51SX","IBM_PS2_Portable_P70","IBM_PS2_Portable_P75","IBM_ThinkPad701C_S","IBM_ThinkPad_220","IBM_ThinkPad_300","IBM_ThinkPad_360","IBM_ThinkPad_365XD","IBM_ThinkPad_500","IBM_ThinkPad_700C_Mono","IBM_ThinkPad_700T","IBM_ThinkPad_720C","IBM_ThinkPad_750C","IBM_ThinkPad_755CD","IBM_ThinkPad_760CD","IBM_ThinkPad_850","Apple_IIGS_Woz","Apple_IIPlus_Bell_Howell","Apple_IIPlus_Europlus","Apple_IIPlus_J_Plus","Apple_IIe_Enhanced","Apple_IIe_Platinum","Apple_Network_Server_500_132","Apple_Network_Server_700at150MHz","Apple_Network_Server_700at200MHz","Apple_Workgroup_Server_60","Apple_Workgroup_Server_60_25","Apple_Workgroup_Server_6150_60","Apple_Workgroup_Server_6150_66","Apple_Workgroup_Server_7250_120","Apple_Workgroup_Server_7350_180","Apple_Workgroup_Server_80","Apple_Workgroup_Server_8150_110","Apple_Workgroup_Server_8150_80","Apple_Workgroup_Server_8550_132","Apple_Workgroup_Server_8550_200","Apple_Workgroup_Server_9150_120","Apple_Workgroup_Server_9150_80","Apple_Workgroup_Server_95","Apple_Workgroup_Server_9650_233","Apple_Workgroup_Server_9650_350","Apple_Xserve_G4","Apple_Xserve_G4_Cluster","Apple_Xserve_G4_Slot_Load","Apple_Xserve_G5","Apple_Xserve_G5_Cluster","Macintosh_512K","Macintosh_512Ke_Beige","Macintosh_ED","Macintosh_LC_630","Macintosh_LC_630_DOS","Macintosh_LC_originale_HD","Macintosh_Plus_ED","Macintosh_Quadra_610_DOS","Macintosh_SE_SuperDrive","Power_Macintosh_4400_200","Power_Macintosh_4400_200_PC","Power_Macintosh_5260_100","Power_Macintosh_5260_120","Power_Macintosh_5400_200","Power_Macintosh_5500_250","Power_Macintosh_6100_66","Power_Macintosh_6100_66_DOS","Power_Macintosh_6200_75","Power_Macintosh_6300_120","Power_Macintosh_6300_160","Power_Macintosh_6400_200","Power_Macintosh_6500_225","Power_Macintosh_6500_250","Power_Macintosh_6500_300","Power_Macintosh_7100_80","Power_Macintosh_7200_120","Power_Macintosh_7200_120_PC","Power_Macintosh_7200_90","Power_Macintosh_7215_90","Power_Macintosh_7220_200","Power_Macintosh_7220_200_PC","Power_Macintosh_7300_166","Power_Macintosh_7300_180","Power_Macintosh_7300_180_PC","Power_Macintosh_7600_132","Power_Macintosh_7600_200","Power_Macintosh_8100_100","Power_Macintosh_8100_110","Power_Macintosh_8115_110","Power_Macintosh_8200_100","Power_Macintosh_8200_120","Power_Macintosh_8500_132","Power_Macintosh_8500_150","Power_Macintosh_8500_180","Power_Macintosh_8515_120","Power_Macintosh_8600_250","Power_Macintosh_8600_300","Power_Macintosh_9500_132","Power_Macintosh_9500_150","Power_Macintosh_9500_180MP","Power_Macintosh_9500_200","Power_Macintosh_9515_132","Power_Macintosh_9600_200MP","Power_Macintosh_9600_233","Power_Macintosh_9600_300","Power_Macintosh_9600_350","Macintosh_Performa_200","Macintosh_Performa_250","Macintosh_Performa_275","Macintosh_Performa_405","Macintosh_Performa_410","Macintosh_Performa_430","Macintosh_Performa_466","Macintosh_Performa_467","Macintosh_Performa_476","Macintosh_Performa_520","Macintosh_Performa_5200CD","Macintosh_Performa_5210CD","Macintosh_Performa_5215CD","Macintosh_Performa_5220CD","Macintosh_Performa_5260CD","Macintosh_Performa_5260_120","Macintosh_Performa_5270CD","Macintosh_Performa_5280_120","Macintosh_Performa_5300CD","Macintosh_Performa_5300CD_DE","Macintosh_Performa_5320CD","Macintosh_Performa_5400CD","Macintosh_Performa_5400_160","Macintosh_Performa_5410CD","Macintosh_Performa_5420CD","Macintosh_Performa_5430CD","Macintosh_Performa_5440CD","Macintosh_Performa_550","Macintosh_Performa_560","Macintosh_Performa_575","Macintosh_Performa_576","Macintosh_Performa_577","Macintosh_Performa_578","Macintosh_Performa_580CD","Macintosh_Performa_588CD","Macintosh_Performa_600_base","Macintosh_Performa_6110CD","Macintosh_Performa_6112CD","Macintosh_Performa_6115CD","Macintosh_Performa_6116CD","Macintosh_Performa_6117CD","Macintosh_Performa_6118CD","Macintosh_Performa_6205CD","Macintosh_Performa_6210CD","Macintosh_Performa_6214CD","Macintosh_Performa_6216CD","Macintosh_Performa_6218CD","Macintosh_Performa_6220CD","Macintosh_Performa_6230CD","Macintosh_Performa_6260CD","Macintosh_Performa_6290CD","Macintosh_Performa_630CD_DOS","Macintosh_Performa_630_base","Macintosh_Performa_6310CD","Macintosh_Performa_631CD","Macintosh_Performa_6320CD","Macintosh_Performa_635CD","Macintosh_Performa_636","Macintosh_Performa_636CD","Macintosh_Performa_637CD","Macintosh_Performa_638CD","Macintosh_Performa_6400_200","Macintosh_Performa_6400_200_VEE","Macintosh_Performa_640CD_DOS","Macintosh_Performa_6410","Macintosh_Performa_6420","Kenbak_1","MOS_KIM1","Olivetti_P6060","Processor_Technology_Sol20","Science_of_Cambridge_MK14","Xerox_Star","Coleco_ADAM","Fujitsu_FM7","Memotech_MTX512","NEC_PC8001","Sega_SC3000_Bianco","Sega_SC3000_HBianco","Sega_SC3000_HNero","Sega_SC3000_Nero","Sega_SC3000_Rosso","Compaq_iPAQ_H3650","Nokia_9000","Sharp_Zaurus_SLC700","Sony_CLIE_UX50","Sony_PCG_C1","Be_BeBox","Canon_Cat","HP_Integral","Olivetti_Envision_P75","SGI_O2","Epson_PX8","GRiD_Compass1101","HP_71B","HP_75C","IBM_ThinkPad701C","Poqet_PC","Sharp_PC1500","Tandy_TRS80_PC1","Toshiba_Libretto_100CT","Toshiba_Libretto_20","Toshiba_Libretto_50CT","EO_Communicator_440","EO_Communicator_880","GRiD_GRiDPad1900","Motorola_Envoy","Motorola_Marco","Sharp_ExpertPad_7000","Sharp_ExpertPad_7100","Sony_MagicLink_PIC1000","Handspring_VisorEdge_Blue","Handspring_VisorEdge_Red","Handspring_VisorEdge_Silver","Handspring_Visor_DeluxeBlue","Handspring_Visor_DeluxeGraphite","Handspring_Visor_DeluxeGreen","Handspring_Visor_DeluxeIce","Handspring_Visor_DeluxeOrange","Handspring_Visor_Original","Palm_III_III","Palm_III_IIIc","Palm_III_IIIx","Palm_PalmPilot_Personal","Palm_PalmPilot_Professional","Palm_Pilot_1000","Palm_Pilot_5000","Palm_V_V","Palm_V_Vx","Palm_m100","Palm_m505","HP_620LX","HP_Jornada_680","HP_Jornada_720","HP_OmniGo_100","HP_OmniGo_120","HP_Palmtop_100LX","HP_Palmtop_200LX","HP_Palmtop_95LX","Acorn_PocketBook_I","Acorn_PocketBook_II","Psion_MC400","Psion_OrganiserI","Psion_OrganiserII_CM","Psion_OrganiserII_LZ","Psion_OrganiserII_XP","Psion_Revo_8MB","Psion_Revo_Plus","Psion_Series3_3","Psion_Series3_3a","Psion_Series3_3c","Psion_Series3_3mx","Psion_Series5_5","Psion_Series5_5Green","Psion_Series5_5mx","Psion_Series7","Psion_Siena","Psion_WorkaboutMX","Psion_netBook","Apple_Newton_100","Apple_Newton_110","Apple_Newton_120","Apple_Newton_130","Apple_Newton_2000","Apple_Newton_2100","Apple_Newton_Clear","Apple_Newton_OMP","Apple_eMate300","Amstrad_PC1000_1286","Amstrad_PC1000_1386","Amstrad_PC2000_2086HD","Amstrad_PC2000_2086S","Amstrad_PC2000_2286","Amstrad_PC2000_2386","Amstrad_PC3000_3086","Amstrad_PC3000_3286","Amstrad_PC3000_3386SX","Amstrad_PC5000_5086","Amstrad_PC5000_5286","Amstrad_PC6486SX","Amstrad_PC7000_7286","Amstrad_PC7000_7386SX","Amstrad_PC7000_7486SLC","Amstrad_PC8486","Amstrad_PC9000_9486","Amstrad_PC9000_9486i","Amstrad_PC9000_9555i","Amstrad_ACL386SX","Amstrad_ALT286","Amstrad_ALT386SX","Amstrad_ANB386SX","Amstrad_NC100","Amstrad_NC150","Amstrad_NC200","Amstrad_PDA600","Amstrad_Integra","Amstrad_MegaPC","Amstrad_PC4386SX","Computer_Devices_DOT","Amstrad_CPC_472_ES","Amstrad_CPC_472_UK","Amstrad_PCW_10","Amstrad_PCW_16","Amstrad_PCW_8512","Amstrad_PCW_9256","Amstrad_PCW_9512Plus","Amstrad_PC1512DD_HD10","Amstrad_PC1512DD_HD20","Amstrad_PC1512DD_SD","Amstrad_PC1640_DD","Amstrad_PC1640_HD20","Amstrad_PC1640_HD30","Amstrad_PC1640_SD","Amstrad_PPC512_D","Amstrad_PPC512_S","Amstrad_PPC640_D","Amstrad_PPC640_S","Amstrad_PC20","Sinclair_APC386SX","Sinclair_PC200","Sinclair_PC500","Elektronika_BK0010","Gradiente_Expert_XP800","Microbee_PC85","TRS-80_Model_100","Epson_HX20","Toshiba_T1100","IBM_ThinkPad_700C","Kaypro_II","Compaq_Portable","Compaq_Deskpro_386","Tandy_1000","Amstrad_PC1512DD","NEC_PC8801mkIISR","NEC_PC9801","Fujitsu_FMTowns_1989","Olivetti_P101","Xerox_Alto","R2E_Micral_N","IBM_5100","HP_85","Philips_VG-8000_Philips","Philips_VG-8000_Phonola","Philips_VG-8010_Philips","Philips_VG-8010_Phonola","Philips_VG-8010_FR","Philips_NMS8220","Philips_VG-8235_Philips","Philips_VG-8235_Phonola","Philips_NMS8245_Philips","Philips_NMS8245_Phonola","Philips_NMS8280_Philips","Philips_NMS8280_Phonola","Philips_NMS8280_Singolo","Philips_NMS8250_8255","Philips_VG-8020_Phonola","Philips_VG5000_Philips","Philips_VG5000_Radiola","Philips_VG5000_Schneider","Philips_P2000T","Philips_P2000M","Philips_P2000C","Philips_YES","Philips_NMS9100_XT_9105","Philips_NMS9100_XT_9110","Philips_NMS9100_XT_9111","Philips_NMS9100_AT_9120","Philips_NMS9100_AT_9126","Nintendo_Satellaview","Nintendo_PokemonMini_Blue","Nintendo_PokemonMini_Purple","Nintendo_PokemonMini_Green","Nintendo_GWBoxing","Nintendo_GWBros","Nintendo_GWZelda","Nintendo_GWMario","Nintendo_GWOctopus","Nintendo_GWBall","Nintendo_ComputerTV","Nintendo_Block","Nintendo_CTG15","Nintendo_CTG6_S","Nintendo_CTG6_V","Nintendo_iQue","Nintendo_SFCMini","Nintendo_SNESMiniUS","Nintendo_SNESMini","Nintendo_SNES101","Nintendo_SFCJr","Nintendo_SNESUS","Nintendo_SFC","Nintendo_NES101","Nintendo_AVFamicom","Nintendo_NESMini","Nintendo_FamicomMini","Nintendo_DiskSystem","Nintendo_WiiU_Basic","Nintendo_WiiU_Premium","Nintendo_Wii_White","Nintendo_Wii_Black","Nintendo_Wii_Red","Nintendo_Wii_Family","Nintendo_Wii_Blue","Nintendo_Wii_Mini","Nintendo_Micro_Silver","Nintendo_Micro_Black","Nintendo_Micro_Pink","Nintendo_Micro_FC","Nintendo_GBASP_Cobalt","Nintendo_GBASP_Silver","Nintendo_GBASP_Classic","Nintendo_GBASP_Pearl","Nintendo_GBASP_Graphite","Nintendo_GameBoyLight_Gold","Nintendo_GameBoyLight_SilverLight","Nintendo_GameBoyPocket_Silver","Nintendo_GameBoyPocket_Red","Nintendo_GameBoyPocket_Black","Nintendo_New2DSXL_Black","Nintendo_New2DSXL_White","Nintendo_New3DSXL_Blue","Nintendo_New3DSXL_Black","Nintendo_New3DS_White","Nintendo_New3DS_Black","Nintendo_2DS_Blue","Nintendo_2DS_Red","Nintendo_3DSXL_Red","Nintendo_3DSXL_Blue","Nintendo_3DS_Aqua","Nintendo_3DS_Black","Nintendo_DSiXL_Wine","Nintendo_DSiXL_Brown","Nintendo_DSi_Black","Nintendo_DSi_White","Nintendo_DSi_Blue","Nintendo_DSLite_White","Nintendo_DSLite_Black","Nintendo_DSLite_Pink","Nintendo_DS_Silver","Nintendo_DS_Blue","Nintendo_Switch2_Launch","Nintendo_Switch2_Pastel","Nintendo_Switch2_Deep","Nintendo_Switch2_Zelda","Nintendo_SwitchOLED_White","Nintendo_SwitchOLED_Neon","Nintendo_SwitchOLED_Kingdom","Nintendo_SwitchOLED_Mario","Nintendo_SwitchLite_Turquoise","Nintendo_SwitchLite_Grey","Nintendo_SwitchLite_Yellow","Nintendo_SwitchLite_Coral","Nintendo_SwitchLite_Blue","Nintendo_SwitchLite_Hyrule","Nintendo_Switch_Neon","Nintendo_Switch_Grey","Nintendo_Switch_Island","Nintendo_GBA_Glacier","Nintendo_GBA_White","Nintendo_GBA_Black","Nintendo_GameCube_Jet","Nintendo_GameCube_Spice","Nintendo_GameCube_Platinum","Nintendo_GameCube_Pearl","Nintendo_GameCube_Player","Nintendo_GameCube_Q","Nintendo_64_Ice","Nintendo_64_Grape","Nintendo_64_Jungle","Nintendo_64_Smoke","Nintendo_64_Fire","Nintendo_64_Watermelon","Nintendo_64_DD","Nintendo_64_PikaBlue","Nintendo_64_PikaOrange","Nintendo_Game_Boy_Red","Nintendo_Game_Boy_Yellow","Nintendo_Game_Boy_Black","Nintendo_Game_Boy_Green","Nintendo_Game_Boy_Blue","Nintendo_Game_Boy_Clear","Microsoft_XboxAlly_White","Microsoft_XboxAlly_X","Microsoft_XboxAlly_X20","Microsoft_XboxSeriesX_Black","Microsoft_XboxSeriesX_Digital","Microsoft_XboxSeriesX_Galaxy","Microsoft_XboxSeriesX_Halo","Microsoft_XboxSeriesX_X25","Microsoft_XboxSeriesS_White","Microsoft_XboxSeriesS_Carbon","Microsoft_XboxOneX_Black","Microsoft_XboxOneX_Scorpio","Microsoft_XboxOneX_White","Microsoft_XboxOneX_Gold","Microsoft_XboxOneS_White","Microsoft_XboxOneS_Blue","Microsoft_XboxOneS_Grey","Microsoft_XboxOneS_Military","Microsoft_XboxOneS_Digital","Microsoft_XboxOne_DayOne","Microsoft_XboxOne_White","Microsoft_XboxOne_AW","Microsoft_XboxOne_Elite","Microsoft_XboxOne_Forza","Microsoft_Xbox360E_Black","Microsoft_Xbox360E_Blue","Microsoft_Xbox360S_Gloss","Microsoft_Xbox360S_Matte","Microsoft_Xbox360S_White","Microsoft_Xbox360S_StarWars","Microsoft_Xbox360_Core","Microsoft_Xbox360_Pro","Microsoft_Xbox360_Arcade","Microsoft_Xbox360_Elite","Microsoft_Xbox360_Halo","Microsoft_Xbox360_Red","Microsoft_Xbox_Skeleton","Microsoft_Xbox_Crystal","Microsoft_Xbox_Halo","Microsoft_Xbox_Kasumi","Sony_XperiaPlay_Black","Sony_XperiaPlay_White","Sony_PocketStation_White","Sony_PocketStation_Crystal","Sony_Portal_White","Sony_Portal_Anniversary","Sony_Portal_Black","Sony_VitaTV_JP","Sony_VitaTV_TV","Sony_Vita_OLED","Sony_Vita_3G","Sony_Vita_Slim","Sony_Vita_Aqua","Sony_PSPgo_Black","Sony_PSPgo_White","Sony_PSP_1000","Sony_PSP_2000","Sony_PSP_3000","Sony_PSP_Red","Sony_PSP_Blue","Sony_PSP_Street","Sony_PSP_Ice","Sony_PlayStation5_Disc","Sony_PlayStation5_Digital","Sony_PlayStation5_Slim","Sony_PlayStation5_SlimDigital","Sony_PlayStation5_Matte","Sony_PlayStation5_Slim30","Sony_PlayStation5_Pro","Sony_PlayStation5_ProDrive","Sony_PlayStation5_Pro30","Sony_PlayStation4_Original","Sony_PlayStation4_Matte","Sony_PlayStation4_Anniversary","Sony_PlayStation4_Slim","Sony_PlayStation4_Glacier","Sony_PlayStation4_Pro","Sony_PlayStation4_Million","Sony_PlayStation3_60GB","Sony_PlayStation3_20GB","Sony_PlayStation3_White","Sony_PlayStation3_Slim","Sony_PlayStation3_SuperSlim","Sony_PlayStation3_Garnet","Sony_Bravia","Sony_PSX","Sony_Classic","Sony_OneLCD","Sony_One","Sony_PlayStation2_JP","Sony_PlayStation2_Silver","Sony_PlayStation2_Slim","Sony_PlayStation2_Slim90000","Sony_PlayStation_Yaroze","Sony_PlayStation_DualShock","Tiger_GameCom_Original","Tiger_GameCom_PocketPro","Casio_Loopy","Sega_MultiMega_PAL","Sega_MultiMega_CDX","Bandai_Playdia","Pioneer_LaserActive_Sega","Pioneer_LaserActive_NEC","Sega_Pico","Fujitsu_FM_Towns_Marty","Watara_Supervision_Original","Watara_Supervision_QuickShot","NEC_Handheld_GT","NEC_Handheld_Express","NEC_SuperGrafx","Sharp_Twin_Famicom_Red","Sharp_Twin_Famicom_Black","Casio_PV1000","Entex_Adventure_Vision","Arcadia_Leonardo","Arcadia_Emerson","Epoch_Cassette_Vision","MB_Microvision","Nintendo_Racing_112","Interton_VC4000","Bally_Arcade_Professional","Bally_Arcade_Astrocade","RCA_Studio_II","Nintendo_GBA","Microsoft_Xbox","Nintendo_GameCube","SNK_Neo_Geo_Pocket_Color","Bandai_WonderSwan","Nintendo_GBC_Atomic","Nintendo_GBC_Berry","Nintendo_GBC_Grape","Nintendo_GBC_Kiwi","Nintendo_GBC_Dandelion","Nintendo_GBC_Teal","Sega_Nomad","Atari_Lynx_I","Atari_Lynx_II","Nintendo_GW_DK52","Nintendo_Virtual_Boy","Bandai_Pippin_Atmark","Bandai_Pippin_World","SNK_Neo_Geo_CD_Front","SNK_Neo_Geo_CD_Top","SNK_Neo_Geo_CD_CDZ","Philips_CDi_450","Panasonic_3DO_FZ1","Panasonic_3DO_FZ10","Atari_Jaguar_Base","Atari_Jaguar_CD","Amstrad_GX4000","Atari_7800","Sega_SG1000","Atari_5200","Coleco_Telstar_Arcade","Fairchild_Channel_F","Atari_Home_Pong","Zanussi_Ping_O_Tronic","Sega_Dreamcast","Sega_Saturn","Nintendo_64","Sony_PlayStation2","Sony_PlayStation","GCE_Vectrex","Sega_Game_Gear","Nintendo_Game_Boy","SNK_Neo_Geo_AES","Nintendo_SNES","Sega_Mega_Drive","NEC_PC_Engine","Sega_Master_System","Nintendo_NES","Nintendo_Famicom","Mattel_Aquarius","ColecoVision","Mattel_Intellivision","Philips_G7000","Magnavox_Odyssey","Atari_2600_Heavy","Atari_2600_Woody","Atari_2600_Vader","Atari_2600_Jr","Cambridge_Z88","Sharp_MZ2500","Sharp_MZ80B","IBM_PS2_70","IBM_PS2_60","Olivetti_Quaderno","Olivetti_M240","Olivetti_M28","Olivetti_M15Plus","Sun_Ultra_1","Sun_SPARCstation_20","Sun_SPARCstation_10","Sun_SPARCstation_IPC","Sun_SPARCstation_1","Sun_3_60","SGI_Indigo2Impact","SGI_Indy","SGI_Indigo2","SGI_Indigo","SGI_Personal_IRIS_4D35","Sharp_CompactXVI","Sharp_X68000","Sharp_X1","Sharp_MZ821","Sharp_MZ721","Sharp_MZ80K","IBM_PS2_80","IBM_PS2_50","IBM_PS2_30","IBM_5170","IBM_5155","IBM_PCjr_4860","IBM_5160","IBM_5150","Panasonic_FSA1GT","Panasonic_FSA1WX","Sony_HBF1XD","Philips_NMS8250","Yamaha_CX5M","Sony_HB75P","Olivetti_Prodest_PC1","Olivetti_M15","Olivetti_M21","Olivetti_M24","Olivetti_M10","Olivetti_M20","Enterprise_128","Enterprise_64","IMSAI_8080","MITS_Altair_8800","Apple_IIGS","Apple_IIIPlus","Apple_III","Apple_IIPlus","Apple_II","Apple_1","Osborne_Vixen","Osborne_Executive","Osborne_1_Beige","Osborne_1_A","Oric_Telestrat","Dragon_64","Jupiter_Ace","Commodore_CBM_256_80","Commodore_CBM_128_80","Commodore_MMF_9000","Commodore_SuperPET","Commodore_CBM_8096SK_Filetti","Commodore_CBM_8096SK_CBM","Commodore_PET_4016","Commodore_CBM_4032B","Commodore_CBM_4032","Commodore_CBM_4016","Commodore_CBM_4008","Commodore_CBM_3032","Commodore_CBM_3016","Commodore_CBM_3008","Commodore_PET_2001B","Commodore_PET_2001N_8N","Commodore_PET_2001N_16N","Commodore_PET_2001N_32N","Commodore_PET_2001_Sanyo","Commodore_PET_2001_Blue","Commodore_PET_2001_Black","Commodore_PET_2001_JP","Commodore_B128","Commodore_CBM_720","Commodore_CBM_710","Commodore_CBM_610","Commodore_CBM_8296D","Commodore_CBM_8296","Commodore_CBM_8032SK","Commodore_CBM_8096","Commodore_CBM_8032","Commodore_PET_4032","Amstrad_PCW_9512","Amstrad_PCW_8256","Amstrad_CPC_6128Plus","Amstrad_CPC_464Plus","Amstrad_CPC_6128","Amstrad_CPC_664","TRS-80_CoCo3","TRS-80_CoCo2_US_Melted","TRS-80_CoCo2_US_Full","TRS-80_CoCo2_US_Tandy","TRS-80_MC10","TRS-80_White","TRS-80_TDP100","TRS-80_4D","TRS-80_4P","TRS-80_M4_Cassette","TRS-80_M4_Disk","TRS-80_M4_Dual","TRS-80_M3_Cassette","TRS-80_M3_Disk","TRS-80_M3_Dual","TRS-80_Expanded","NeXTstationTurboColor","NeXTstationTurbo","NeXTstationColor","NeXTstation","NeXTcubeTurbo","NeXTcube","NeXT_Computer","Thomson_TO9plus","Thomson_TO9","Thomson_TO8D","Thomson_TO8","Thomson_MO6","Thomson_MO5NR","Thomson_MO5E_Export","Thomson_MO5E_Etendu","Thomson_MO5_Gomma","Thomson_MO5_Meccanico","Thomson_MO5_Platini","Thomson_TO770_Gomma","Thomson_TO770_Meccanico","Thomson_TO7","Olivetti_Prodest_PC_128","Acorn_A7000plus","Acorn_RiscPC_StrongARM","Acorn_A7000","Acorn_RiscPC_700","Acorn_RiscPC_Duo600","Acorn_RiscPC_600","Acorn_A4000","Acorn_A3020","Acorn_A3010","Acorn_A4","Acorn_A5000","Acorn_Archimedes_A540","Acorn_A3000","Acorn_Archimedes_A440rev1","Acorn_Archimedes_A420rev1","Acorn_Archimedes_A410rev1","Acorn_Archimedes_A440","Acorn_Archimedes_A310","Acorn_Archimedes_A305","BBC_Export_US","BBC_Export_DE","Acorn_Elk_Plus3","Acorn_Elk_Plus1","BBC_Master_AIV","Olivetti_Prodest_PC_128S","BBC_Master_Compact","BBC_Master_512","BBC_Master_ET","BBC_Master_Turbo","BBC_Master_128","BBC_Bplus_128","BBC_Bplus_64","BBC_Model_A","Acorn_Atom","PowerBook_DuoDockII_280c","PowerBook_DuoDock_230","PowerBook_JLPGA_170","Macintosh_XL","Lisa_1","Lisa_2","Lisa_2_5","Lisa_2_10","Mac_mini_G4","iMac_G5_17","iMac_G5_20","iMac_G5_iSight_17","iMac_G5_iSight_20","eMac_700","eMac_1420","iMac_G4_15","iMac_G4_17","iMac_G4_20","iBook_G4_12","iBook_G4_14","iBook_G3_12","iBook_G3_14","iBook_Clamshell_Blueberry","iBook_Clamshell_Tangerine","iBook_Clamshell_SE_Graphite","iBook_Clamshell_FW_Indigo","iBook_Clamshell_FW_Key_Lime","iBook_Clamshell_FW_SE_Graphite","iBook_Clamshell_FW_SE_Key_Lime","iMac_G3_Bondi_Blue","iMac_G3_Tray_Blueberry","iMac_G3_Tray_Lime","iMac_G3_Tray_Tangerine","iMac_G3_Tray_Strawberry","iMac_G3_Tray_Grape","iMac_G3_Slot_Blueberry","iMac_G3_Slot_Lime","iMac_G3_Slot_Tangerine","iMac_G3_Slot_Strawberry","iMac_G3_Slot_Grape","iMac_G3_Graphite","iMac_G3_Indigo","iMac_G3_Ruby","iMac_G3_Sage","iMac_G3_Snow","iMac_G3_Flower_Power","iMac_G3_Blue_Dalmatian","PowerBook_G4_Aluminium_17","PowerBook_G4_Aluminium_15","PowerBook_G4_Aluminium_12","PowerBook_G4_Titanium","PowerBook_G3_Pismo","PowerBook_G3_Lombard","PowerBook_G3_Wallstreet","PowerBook_G3_Kanga","PowerBook_3400c","PowerBook_2400c","PowerBook_1400c","PowerBook_1400cs","PowerBook_5300ce","PowerBook_5300c","PowerBook_5300cs","PowerBook_5300","PowerBook_190cs","PowerBook_190","PowerBook_Duo_2300c","PowerBook_550c","PowerBook_540c","PowerBook_540","PowerBook_520c","PowerBook_520","PowerBook_Duo_280c","PowerBook_Duo_280","PowerBook_Duo_270c","PowerBook_Duo_250","PowerBook_Duo_230","PowerBook_Duo_210","PowerBook_180c","PowerBook_180","PowerBook_165c","PowerBook_165","PowerBook_160","PowerBook_150","PowerBook_145B","PowerBook_145","PowerBook_170","PowerBook_140","PowerBook_100","Macintosh_Portable_M5126","Macintosh_Portable_M5120","Power_Macintosh_G5","Power_Macintosh_G4_Mirrored_Drive_Doors","Power_Macintosh_G4_Quicksilver","Power_Macintosh_G4_Cube","Power_Macintosh_G4_Graphite","Power_Macintosh_G3_Blue_and_White","Power_Macintosh_G3_Minitower","Power_Macintosh_G3_Desktop","Power_Macintosh_6500","Power_Macintosh_4400","Power_Macintosh_9600","Power_Macintosh_8600","Power_Macintosh_9500","Power_Macintosh_8500","Power_Macintosh_7300","Power_Macintosh_7600","Power_Macintosh_7500","Power_Macintosh_7200","Power_Macintosh_8100","Power_Macintosh_7100","Power_Macintosh_6100","Macintosh_Performa_6400","Macintosh_Performa_6360","Macintosh_Performa_6300","Macintosh_Performa_6200","Macintosh_Performa_630","Macintosh_Performa_600","Macintosh_Performa_475","Macintosh_Performa_460","Macintosh_Performa_450","Macintosh_Performa_400","Macintosh_Quadra_630","Macintosh_Centris_660AV","Macintosh_Centris_650","Macintosh_Centris_610","Macintosh_Quadra_650","Macintosh_Quadra_610","Macintosh_Quadra_605","Macintosh_Quadra_660AV","Macintosh_Quadra_840AV","Macintosh_Quadra_800","Macintosh_Quadra_950","Macintosh_Quadra_900","Macintosh_Quadra_700","Macintosh_LC_475","Macintosh_LC_IIIPlus","Macintosh_LC_III","Macintosh_LC_II","Macintosh_LC_originale","Macintosh_IIvx","Macintosh_IIvi","Macintosh_IIsi","Macintosh_IIfx","Macintosh_IIci","Macintosh_IIcx","Macintosh_IIx","Macintosh_II","Power_Macintosh_G3_AIO","Twentieth_Anniversary_Macintosh","Power_Macintosh_5500_225","Power_Macintosh_5500_275","Macintosh_Performa_5400_180","Power_Macintosh_5400_120","Power_Macintosh_5400_180","Power_Macintosh_5300","Power_Macintosh_5200","Macintosh_LC_580","Macintosh_TV","Macintosh_LC_575","Macintosh_LC_550","Macintosh_LC_520","Macintosh_Color_ClassicII","Macintosh_Color_Classic","Macintosh_ClassicII","Macintosh_Classic","Macintosh_SE30","Macintosh_SE_Dual","Macintosh_SE_HD","Macintosh_SE_FDHD","Macintosh_Plus_Beige","Macintosh_Plus_Platino","Macintosh_128K","Macintosh_512Ke","ZX_Spectrum_Portogallo","Timex_Sinclair_1000","Timex_Sinclair_1500","Timex_Sinclair_2068","Timex_Computer_2048","Timex_Computer_2068_Silver","Timex_Computer_2068_Black","ZX_Spectrum_Plus2","ZX_Spectrum_Plus2_AB","ZX_Spectrum_Plus3","ZX_Spectrum_Issue_1","ZX_Spectrum_Plus","Commodore_Educator_64","Commodore_Educator_64_PET","Commodore_Educator_64_4064","Commodore_SX-64","Commodore_VIC-20_1001","Commodore_VIC-20_PET","Commodore_VIC-20_Eurostile","Commodore_128_D","Commodore_128_DCR","Commodore_CDTV","Amiga_CD32","Amiga_4000","Amiga_4000_030","Amiga_4000_T","Amiga_3000","Amiga_3000_UX","Amiga_3000_T","Amiga_2000","Amiga_2000_2500","Amiga_2000_1500","Amiga_1000","Amiga_1200","Amiga_1200_HD","Amiga_600","Amiga_600_HD","Commodore_64_Silver_Label","Commodore_64_C","Commodore_64_C_seconda_serie","Commodore_64_Aldi","Commodore_64_G","Atari_Portfolio","Atari_ATW800","Atari_STacy_1","Atari_STacy_2","Atari_STacy_4","Atari_ST_Book","Atari_Mega_STE","Atari_TT030","Atari_Mega_ST_ST2","Atari_Mega_ST_ST4","Atari_Mega_ST_1","Atari_Mega_ST_2","Atari_Mega_ST_4","Atari_XEGS","Atari_Falcon030","Atari_ST_260ST","Atari_65XE","Atari_130XE","Atari_1200XL","Atari_800XE","Atari_600XL","Atari_800XL","Atari_400","Amiga_500_Prima_serie","Amiga_500","Amiga_500_A500","Amiga_500_Plus","Apple_IIc","Apple_IIc_Plus","Commodore_116","Commodore_16","Oric_Atmos","BBC_Micro","Atari_ST_520ST","Atari_ST_520STplus","Atari_ST_520STM","Atari_ST_520STF","Atari_ST_1040STF","Atari_ST_520STFM","Atari_ST_1040STFM","Atari_ST_1040STE","Atari_ST_520STE","Commodore_128","ZX_Spectrum_128K_Colori_48K","ZX_Spectrum_128K","Commodore_Plus_4","Commodore_VIC-20_VC_Strisce","Commodore_VIC-20_Strisce","Commodore_VIC-20_VC_Color","Commodore_VIC-20_VIC_Color","Commodore_VIC-20_Computer","Commodore_MAX_Machine","ZX81","Acorn_Electron","Philips_VG-8020","Amstrad_CPC_464","TRS-80_Color_Computer_2","TRS-80_Color_Computer_2_64K","TRS-80_Color_Computer_1","TRS-80_Color_Computer_1_Logo_SX","TRS-80_Model_I","TRS-80_Model_I_Keypad","Sinclair_QL","Apple_IIe","Atari_800","TI-99_4A","ZX80","DK_Tronics","Commodore_64","Oric-1","Dragon_32","ZX_Spectrum_48K"];
 const previewIds = [
   "ASUS_ROGAlly_X",
   "ASUS_ROGAlly_Z1",
@@ -9513,16 +9699,68 @@ const previewIds = [
   "Nintendo_GBC_Kiwi",
   "Nintendo_GBC_Teal",
   "Nintendo_GWBall",
+  "Nintendo_GWBook_LP57",
+  "Nintendo_GWBook_TC58",
   "Nintendo_GWBoxing",
   "Nintendo_GWBros",
+  "Nintendo_GWCrystal_BF803",
+  "Nintendo_GWCrystal_DR802",
+  "Nintendo_GWCrystal_YM801",
+  "Nintendo_GWDiskun",
+  "Nintendo_GWGold_CN07",
+  "Nintendo_GWGold_LN08",
+  "Nintendo_GWGold_MH06",
   "Nintendo_GWMario",
+  "Nintendo_GWMicro_AK302",
+  "Nintendo_GWMicro_HK303",
+  "Nintendo_GWNewWide_BF107",
+  "Nintendo_GWNewWide_DJ101",
+  "Nintendo_GWNewWide_DR106",
+  "Nintendo_GWNewWide_MB108",
+  "Nintendo_GWNewWide_ML102",
+  "Nintendo_GWNewWide_NH103",
+  "Nintendo_GWNewWide_TF104",
+  "Nintendo_GWNewWide_YM105",
   "Nintendo_GWOctopus",
+  "Nintendo_GWPanorama_CJ93",
   "Nintendo_GWPanorama_DC95",
+  "Nintendo_GWPanorama_MK96",
   "Nintendo_GWPanorama_PG92",
+  "Nintendo_GWPanorama_SM91",
+  "Nintendo_GWPanorama_TB94",
+  "Nintendo_GWSilver_FL02",
+  "Nintendo_GWSilver_IP05",
+  "Nintendo_GWSilver_MT03",
+  "Nintendo_GWSilver_RC04",
+  "Nintendo_GWSilver_RGW001",
+  "Nintendo_GWSuperColor_BU201",
+  "Nintendo_GWSuperColor_UD202",
   "Nintendo_GWTableTop_CJ71",
+  "Nintendo_GWTableTop_CM72",
+  "Nintendo_GWTableTop_PG74",
   "Nintendo_GWTableTop_SM73",
+  "Nintendo_GWWide_EG26",
+  "Nintendo_GWWide_FP24",
+  "Nintendo_GWWide_FR27",
+  "Nintendo_GWWide_ID29",
+  "Nintendo_GWWide_MC25",
+  "Nintendo_GWWide_PP23",
+  "Nintendo_GWWide_PR21",
+  "Nintendo_GWWide_SP30",
+  "Nintendo_GWWide_TL28",
   "Nintendo_GWZelda",
+  "Nintendo_GW_BD62",
+  "Nintendo_GW_BJ60",
   "Nintendo_GW_DK52",
+  "Nintendo_GW_DM53",
+  "Nintendo_GW_GH54",
+  "Nintendo_GW_JB63",
+  "Nintendo_GW_JR55",
+  "Nintendo_GW_MG61",
+  "Nintendo_GW_MV64",
+  "Nintendo_GW_OP51",
+  "Nintendo_GW_PB59",
+  "Nintendo_GW_ZL65",
   "Nintendo_GameBoyLight_Gold",
   "Nintendo_GameBoyLight_SilverLight",
   "Nintendo_GameBoyPocket_Black",
@@ -25824,14 +26062,503 @@ const powerViews = {
     "label": "PV-2000 · pista · 256 × 192",
     "thumb": "gallery/thumbs/Accesi/Casio_PV2000_monitor_acceso.webp"
   },
-  "SVG/Nintendo_GWPanorama_DC95.svg": {
-    "path": "SVG/Accesi/Nintendo_GWPanorama_DC95_acceso.svg",
+  "SVG/Nintendo_GWBall.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBall_acceso.svg",
     "label": "Game and Watch · ora a segmenti",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GWPanorama_DC95_acceso.webp"
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBall_acceso.webp"
   },
-  "SVG/More/Nintendo_GWPanorama_DC95_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GWPanorama_DC95_schermo_acceso.svg",
+  "SVG/More/Nintendo_GWBall_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBall_schermo_acceso.svg",
     "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWSilver_FL02.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_FL02_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWSilver_FL02_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWSilver_FL02_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_FL02_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWSilver_MT03.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_MT03_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWSilver_MT03_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWSilver_MT03_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_MT03_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWSilver_RC04.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_RC04_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWSilver_RC04_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWSilver_RC04_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_RC04_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWSilver_IP05.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_IP05_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWSilver_IP05_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWSilver_IP05_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_IP05_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWSilver_RGW001.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_RGW001_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWSilver_RGW001_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWSilver_RGW001_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSilver_RGW001_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWGold_MH06.svg": {
+    "path": "SVG/Accesi/Nintendo_GWGold_MH06_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWGold_MH06_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWGold_MH06_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWGold_MH06_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWGold_CN07.svg": {
+    "path": "SVG/Accesi/Nintendo_GWGold_CN07_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWGold_CN07_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWGold_CN07_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWGold_CN07_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWGold_LN08.svg": {
+    "path": "SVG/Accesi/Nintendo_GWGold_LN08_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWGold_LN08_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWGold_LN08_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWGold_LN08_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_PR21.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_PR21_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_PR21_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_PR21_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_PR21_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWOctopus.svg": {
+    "path": "SVG/Accesi/Nintendo_GWOctopus_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWOctopus_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWOctopus_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWOctopus_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_PP23.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_PP23_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_PP23_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_PP23_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_PP23_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_FP24.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_FP24_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_FP24_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_FP24_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_FP24_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_MC25.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_MC25_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_MC25_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_MC25_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_MC25_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_EG26.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_EG26_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_EG26_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_EG26_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_EG26_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_FR27.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_FR27_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_FR27_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_FR27_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_FR27_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_TL28.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_TL28_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_TL28_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_TL28_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_TL28_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_ID29.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_ID29_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_ID29_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_ID29_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_ID29_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWWide_SP30.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_SP30_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWWide_SP30_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWWide_SP30_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWWide_SP30_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWNewWide_DJ101.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_DJ101_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWNewWide_DJ101_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWNewWide_DJ101_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_DJ101_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWNewWide_ML102.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_ML102_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWNewWide_ML102_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWNewWide_ML102_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_ML102_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWNewWide_NH103.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_NH103_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWNewWide_NH103_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWNewWide_NH103_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_NH103_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWNewWide_TF104.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_TF104_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWNewWide_TF104_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWNewWide_TF104_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_TF104_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWNewWide_YM105.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_YM105_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWNewWide_YM105_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWNewWide_YM105_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_YM105_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWNewWide_DR106.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_DR106_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWNewWide_DR106_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWNewWide_DR106_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_DR106_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWNewWide_BF107.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_BF107_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWNewWide_BF107_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWNewWide_BF107_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_BF107_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWNewWide_MB108.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_MB108_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWNewWide_MB108_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWNewWide_MB108_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWNewWide_MB108_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GW_OP51.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_OP51_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_OP51_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_OP51_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_OP51_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_OP51_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_OP51_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_OP51_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_OP51_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_DK52.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_DK52_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_DK52_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_DK52_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_DK52_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_DK52_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_DK52_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_DK52_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_DK52_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_DM53.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_DM53_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_DM53_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_DM53_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_DM53_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_DM53_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_DM53_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_DM53_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_DM53_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_GH54.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_GH54_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_GH54_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_GH54_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_GH54_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_GH54_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_GH54_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_GH54_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_GH54_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_JR55.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_JR55_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_JR55_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_JR55_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_JR55_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_JR55_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_JR55_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_JR55_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_JR55_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_PB59.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_PB59_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_PB59_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_PB59_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_PB59_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_PB59_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_PB59_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_PB59_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_PB59_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_BJ60.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_BJ60_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_BJ60_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_BJ60_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_BJ60_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_BJ60_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_BJ60_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_BJ60_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_BJ60_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_MG61.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_MG61_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_MG61_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_MG61_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_MG61_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_MG61_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_MG61_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_MG61_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_MG61_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_BD62.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_BD62_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_BD62_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_BD62_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_BD62_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_BD62_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_BD62_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_BD62_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_BD62_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_JB63.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_JB63_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_JB63_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_JB63_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_JB63_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_JB63_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_JB63_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_JB63_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_JB63_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_MV64.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_MV64_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_MV64_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_MV64_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_MV64_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_MV64_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_MV64_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_MV64_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_MV64_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GW_ZL65.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_ZL65_acceso.svg",
+    "label": "Multi Screen · LCD superiore",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_ZL65_acceso.webp"
+  },
+  "SVG/More/Nintendo_GW_ZL65_inferiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_ZL65_inferiore_acceso.svg",
+    "label": "Multi Screen · LCD inferiore"
+  },
+  "SVG/More/Nintendo_GW_ZL65_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_ZL65_schermo_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/More/Nintendo_GW_ZL65_superiore.svg": {
+    "path": "SVG/Accesi/Nintendo_GW_ZL65_superiore_acceso.svg",
+    "label": "Multi Screen · LCD superiore"
+  },
+  "SVG/Nintendo_GWBros.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBros_acceso.svg",
+    "label": "Multi Screen · LCD sinistro",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBros_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWBros_destro.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBros_destro_acceso.svg",
+    "label": "Multi Screen · LCD destro"
+  },
+  "SVG/More/Nintendo_GWBros_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBros_schermo_acceso.svg",
+    "label": "Multi Screen · LCD sinistro"
+  },
+  "SVG/More/Nintendo_GWBros_sinistro.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBros_sinistro_acceso.svg",
+    "label": "Multi Screen · LCD sinistro"
+  },
+  "SVG/Nintendo_GWBook_LP57.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBook_LP57_acceso.svg",
+    "label": "Multi Screen · LCD sinistro",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBook_LP57_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWBook_LP57_destro.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBook_LP57_destro_acceso.svg",
+    "label": "Multi Screen · LCD destro"
+  },
+  "SVG/More/Nintendo_GWBook_LP57_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBook_LP57_schermo_acceso.svg",
+    "label": "Multi Screen · LCD sinistro"
+  },
+  "SVG/More/Nintendo_GWBook_LP57_sinistro.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBook_LP57_sinistro_acceso.svg",
+    "label": "Multi Screen · LCD sinistro"
+  },
+  "SVG/Nintendo_GWBook_TC58.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBook_TC58_acceso.svg",
+    "label": "Multi Screen · LCD sinistro",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBook_TC58_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWBook_TC58_destro.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBook_TC58_destro_acceso.svg",
+    "label": "Multi Screen · LCD destro"
+  },
+  "SVG/More/Nintendo_GWBook_TC58_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBook_TC58_schermo_acceso.svg",
+    "label": "Multi Screen · LCD sinistro"
+  },
+  "SVG/More/Nintendo_GWBook_TC58_sinistro.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBook_TC58_sinistro_acceso.svg",
+    "label": "Multi Screen · LCD sinistro"
   },
   "SVG/Nintendo_GWTableTop_CJ71.svg": {
     "path": "SVG/Accesi/Nintendo_GWTableTop_CJ71_acceso.svg",
@@ -25840,6 +26567,42 @@ const powerViews = {
   },
   "SVG/More/Nintendo_GWTableTop_CJ71_schermo.svg": {
     "path": "SVG/Accesi/Nintendo_GWTableTop_CJ71_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWTableTop_CM72.svg": {
+    "path": "SVG/Accesi/Nintendo_GWTableTop_CM72_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWTableTop_CM72_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWTableTop_CM72_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWTableTop_CM72_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWTableTop_SM73.svg": {
+    "path": "SVG/Accesi/Nintendo_GWTableTop_SM73_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWTableTop_SM73_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWTableTop_SM73_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWTableTop_SM73_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWTableTop_PG74.svg": {
+    "path": "SVG/Accesi/Nintendo_GWTableTop_PG74_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWTableTop_PG74_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWTableTop_PG74_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWTableTop_PG74_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWPanorama_SM91.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_SM91_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWPanorama_SM91_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWPanorama_SM91_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_SM91_schermo_acceso.svg",
     "label": "Game and Watch · ora a segmenti"
   },
   "SVG/Nintendo_GWPanorama_PG92.svg": {
@@ -25851,14 +26614,140 @@ const powerViews = {
     "path": "SVG/Accesi/Nintendo_GWPanorama_PG92_schermo_acceso.svg",
     "label": "Game and Watch · ora a segmenti"
   },
-  "SVG/Nintendo_GWTableTop_SM73.svg": {
-    "path": "SVG/Accesi/Nintendo_GWTableTop_SM73_acceso.svg",
+  "SVG/Nintendo_GWPanorama_CJ93.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_CJ93_acceso.svg",
     "label": "Game and Watch · ora a segmenti",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GWTableTop_SM73_acceso.webp"
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWPanorama_CJ93_acceso.webp"
   },
-  "SVG/More/Nintendo_GWTableTop_SM73_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GWTableTop_SM73_schermo_acceso.svg",
+  "SVG/More/Nintendo_GWPanorama_CJ93_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_CJ93_schermo_acceso.svg",
     "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWPanorama_TB94.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_TB94_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWPanorama_TB94_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWPanorama_TB94_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_TB94_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWPanorama_DC95.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_DC95_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWPanorama_DC95_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWPanorama_DC95_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_DC95_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWPanorama_MK96.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_MK96_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWPanorama_MK96_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWPanorama_MK96_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWPanorama_MK96_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWSuperColor_BU201.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSuperColor_BU201_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWSuperColor_BU201_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWSuperColor_BU201_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSuperColor_BU201_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWSuperColor_UD202.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSuperColor_UD202_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWSuperColor_UD202_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWSuperColor_UD202_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWSuperColor_UD202_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWBoxing.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBoxing_acceso.svg",
+    "label": "Micro Vs. System · orologio",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBoxing_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWBoxing_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWBoxing_schermo_acceso.svg",
+    "label": "Micro Vs. System · orologio"
+  },
+  "SVG/Nintendo_GWMicro_AK302.svg": {
+    "path": "SVG/Accesi/Nintendo_GWMicro_AK302_acceso.svg",
+    "label": "Micro Vs. System · orologio",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWMicro_AK302_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWMicro_AK302_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWMicro_AK302_schermo_acceso.svg",
+    "label": "Micro Vs. System · orologio"
+  },
+  "SVG/Nintendo_GWMicro_HK303.svg": {
+    "path": "SVG/Accesi/Nintendo_GWMicro_HK303_acceso.svg",
+    "label": "Micro Vs. System · orologio",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWMicro_HK303_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWMicro_HK303_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWMicro_HK303_schermo_acceso.svg",
+    "label": "Micro Vs. System · orologio"
+  },
+  "SVG/Nintendo_GWCrystal_YM801.svg": {
+    "path": "SVG/Accesi/Nintendo_GWCrystal_YM801_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWCrystal_YM801_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWCrystal_YM801_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWCrystal_YM801_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWCrystal_DR802.svg": {
+    "path": "SVG/Accesi/Nintendo_GWCrystal_DR802_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWCrystal_DR802_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWCrystal_DR802_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWCrystal_DR802_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWCrystal_BF803.svg": {
+    "path": "SVG/Accesi/Nintendo_GWCrystal_BF803_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWCrystal_BF803_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWCrystal_BF803_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWCrystal_BF803_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWDiskun.svg": {
+    "path": "SVG/Accesi/Nintendo_GWDiskun_acceso.svg",
+    "label": "Game and Watch · ora a segmenti",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWDiskun_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWDiskun_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWDiskun_schermo_acceso.svg",
+    "label": "Game and Watch · ora a segmenti"
+  },
+  "SVG/Nintendo_GWMario.svg": {
+    "path": "SVG/Accesi/Nintendo_GWMario_acceso.svg",
+    "label": "Game and Watch · giorno · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWMario_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWMario_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWMario_schermo_acceso.svg",
+    "label": "Game and Watch · giorno · 320 × 240"
+  },
+  "SVG/Nintendo_GWZelda.svg": {
+    "path": "SVG/Accesi/Nintendo_GWZelda_acceso.svg",
+    "label": "Game and Watch · tramonto · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/Nintendo_GWZelda_acceso.webp"
+  },
+  "SVG/More/Nintendo_GWZelda_schermo.svg": {
+    "path": "SVG/Accesi/Nintendo_GWZelda_schermo_acceso.svg",
+    "label": "Game and Watch · tramonto · 320 × 240"
   },
   "SVG/SNK_Neo_Geo_Pocket.svg": {
     "path": "SVG/Accesi/SNK_Neo_Geo_Pocket_acceso.svg",
@@ -28126,68 +29015,6 @@ const powerViews = {
     "label": "Computer TV-Game · scacchiera",
     "thumb": "gallery/thumbs/Accesi/Nintendo_ComputerTV_monitor_acceso.webp"
   },
-  "SVG/Nintendo_GWBall.svg": {
-    "path": "SVG/Accesi/Nintendo_GWBall_acceso.svg",
-    "label": "Ball · orologio",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBall_acceso.webp"
-  },
-  "SVG/More/Nintendo_GWBall_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GWBall_schermo_acceso.svg",
-    "label": "Ball · orologio"
-  },
-  "SVG/Nintendo_GWOctopus.svg": {
-    "path": "SVG/Accesi/Nintendo_GWOctopus_acceso.svg",
-    "label": "Octopus · fondale",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GWOctopus_acceso.webp"
-  },
-  "SVG/More/Nintendo_GWOctopus_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GWOctopus_schermo_acceso.svg",
-    "label": "Octopus · fondale"
-  },
-  "SVG/Nintendo_GWMario.svg": {
-    "path": "SVG/Accesi/Nintendo_GWMario_acceso.svg",
-    "label": "Game and Watch · giorno · 320 × 240",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GWMario_acceso.webp"
-  },
-  "SVG/More/Nintendo_GWMario_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GWMario_schermo_acceso.svg",
-    "label": "Game and Watch · giorno · 320 × 240"
-  },
-  "SVG/Nintendo_GWZelda.svg": {
-    "path": "SVG/Accesi/Nintendo_GWZelda_acceso.svg",
-    "label": "Game and Watch · tramonto · 320 × 240",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GWZelda_acceso.webp"
-  },
-  "SVG/More/Nintendo_GWZelda_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GWZelda_schermo_acceso.svg",
-    "label": "Game and Watch · tramonto · 320 × 240"
-  },
-  "SVG/Nintendo_GWBros.svg": {
-    "path": "SVG/Accesi/Nintendo_GWBros_acceso.svg",
-    "label": "Multi Screen · LCD sinistro",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBros_acceso.webp"
-  },
-  "SVG/More/Nintendo_GWBros_destro.svg": {
-    "path": "SVG/Accesi/Nintendo_GWBros_destro_acceso.svg",
-    "label": "Multi Screen · LCD destro"
-  },
-  "SVG/More/Nintendo_GWBros_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GWBros_schermo_acceso.svg",
-    "label": "Multi Screen · LCD sinistro"
-  },
-  "SVG/More/Nintendo_GWBros_sinistro.svg": {
-    "path": "SVG/Accesi/Nintendo_GWBros_sinistro_acceso.svg",
-    "label": "Multi Screen · LCD sinistro"
-  },
-  "SVG/Nintendo_GWBoxing.svg": {
-    "path": "SVG/Accesi/Nintendo_GWBoxing_acceso.svg",
-    "label": "Micro Vs. System · orologio",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GWBoxing_acceso.webp"
-  },
-  "SVG/More/Nintendo_GWBoxing_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GWBoxing_schermo_acceso.svg",
-    "label": "Micro Vs. System · orologio"
-  },
   "SVG/Nintendo_PokemonMini_Blue.svg": {
     "path": "SVG/Accesi/Nintendo_PokemonMini_Blue_acceso.svg",
     "label": "Pokémon mini · orologio a punti · 96 × 72",
@@ -30331,15 +31158,6 @@ const powerViews = {
   "SVG/More/Nintendo_Virtual_Boy_schermo.svg": {
     "path": "SVG/Accesi/Nintendo_Virtual_Boy_schermo_acceso.svg",
     "label": "Virtual Boy · vista monoculare · 384 × 224"
-  },
-  "SVG/Nintendo_GW_DK52.svg": {
-    "path": "SVG/Accesi/Nintendo_GW_DK52_acceso.svg",
-    "label": "Multi Screen · due LCD a segmenti",
-    "thumb": "gallery/thumbs/Accesi/Nintendo_GW_DK52_acceso.webp"
-  },
-  "SVG/More/Nintendo_GW_DK52_schermo.svg": {
-    "path": "SVG/Accesi/Nintendo_GW_DK52_schermo_acceso.svg",
-    "label": "Multi Screen · due LCD a segmenti"
   },
   "SVG/Atari_Lynx_I.svg": {
     "path": "SVG/Accesi/Atari_Lynx_I_acceso.svg",
@@ -33852,17 +34670,69 @@ const assetVersions = {
   "SVG/Nintendo_GBC_Grape.svg": "3e56712d19da",
   "SVG/Nintendo_GBC_Kiwi.svg": "f89c6d1f6f40",
   "SVG/Nintendo_GBC_Teal.svg": "45edc4e6d28a",
-  "SVG/Nintendo_GWBall.svg": "1654c3541531",
-  "SVG/Nintendo_GWBoxing.svg": "375f6b6ce800",
-  "SVG/Nintendo_GWBros.svg": "043fb5de40f5",
-  "SVG/Nintendo_GWMario.svg": "dcc4ef94c8b7",
-  "SVG/Nintendo_GWOctopus.svg": "b624fff329f6",
-  "SVG/Nintendo_GWPanorama_DC95.svg": "cbe38f198f18",
-  "SVG/Nintendo_GWPanorama_PG92.svg": "af4de3c94373",
-  "SVG/Nintendo_GWTableTop_CJ71.svg": "6c8886fad00a",
-  "SVG/Nintendo_GWTableTop_SM73.svg": "bc929d8978a9",
-  "SVG/Nintendo_GWZelda.svg": "ac61115ae2a6",
-  "SVG/Nintendo_GW_DK52.svg": "58cca6fc68e4",
+  "SVG/Nintendo_GWBall.svg": "4ae8d1a7e1c9",
+  "SVG/Nintendo_GWBook_LP57.svg": "27ee6b9da88b",
+  "SVG/Nintendo_GWBook_TC58.svg": "28c408e4f060",
+  "SVG/Nintendo_GWBoxing.svg": "7616a5250b46",
+  "SVG/Nintendo_GWBros.svg": "2066ed69e461",
+  "SVG/Nintendo_GWCrystal_BF803.svg": "ea17ce064f2a",
+  "SVG/Nintendo_GWCrystal_DR802.svg": "f5b22eba34d5",
+  "SVG/Nintendo_GWCrystal_YM801.svg": "2fdac0f1bbfa",
+  "SVG/Nintendo_GWDiskun.svg": "b8a54bcd66e1",
+  "SVG/Nintendo_GWGold_CN07.svg": "6b04781fb113",
+  "SVG/Nintendo_GWGold_LN08.svg": "827c484ccd9a",
+  "SVG/Nintendo_GWGold_MH06.svg": "8b62e7c91f01",
+  "SVG/Nintendo_GWMario.svg": "b37713fe0390",
+  "SVG/Nintendo_GWMicro_AK302.svg": "89b8763775f2",
+  "SVG/Nintendo_GWMicro_HK303.svg": "9e99a712aa57",
+  "SVG/Nintendo_GWNewWide_BF107.svg": "c77e139f1101",
+  "SVG/Nintendo_GWNewWide_DJ101.svg": "6b99aeff83e3",
+  "SVG/Nintendo_GWNewWide_DR106.svg": "ea51e0117c39",
+  "SVG/Nintendo_GWNewWide_MB108.svg": "d93011f9eba4",
+  "SVG/Nintendo_GWNewWide_ML102.svg": "ee4cec37f4a1",
+  "SVG/Nintendo_GWNewWide_NH103.svg": "5568db365dc4",
+  "SVG/Nintendo_GWNewWide_TF104.svg": "a0534eefe0f1",
+  "SVG/Nintendo_GWNewWide_YM105.svg": "bdfa900195e6",
+  "SVG/Nintendo_GWOctopus.svg": "b18688c3b39f",
+  "SVG/Nintendo_GWPanorama_CJ93.svg": "ec50c3c5cad0",
+  "SVG/Nintendo_GWPanorama_DC95.svg": "2dd47408a41b",
+  "SVG/Nintendo_GWPanorama_MK96.svg": "dd85f24347fb",
+  "SVG/Nintendo_GWPanorama_PG92.svg": "63108fbe24d3",
+  "SVG/Nintendo_GWPanorama_SM91.svg": "dda1487323cf",
+  "SVG/Nintendo_GWPanorama_TB94.svg": "734f486f72e6",
+  "SVG/Nintendo_GWSilver_FL02.svg": "33ee2e536061",
+  "SVG/Nintendo_GWSilver_IP05.svg": "1943fea34a0b",
+  "SVG/Nintendo_GWSilver_MT03.svg": "d951876dfa09",
+  "SVG/Nintendo_GWSilver_RC04.svg": "d9f5a08a0875",
+  "SVG/Nintendo_GWSilver_RGW001.svg": "4e8c12da9402",
+  "SVG/Nintendo_GWSuperColor_BU201.svg": "e237dc4795a1",
+  "SVG/Nintendo_GWSuperColor_UD202.svg": "72fcc8dd284a",
+  "SVG/Nintendo_GWTableTop_CJ71.svg": "6935e5d25dd3",
+  "SVG/Nintendo_GWTableTop_CM72.svg": "74121ace02e3",
+  "SVG/Nintendo_GWTableTop_PG74.svg": "fe260e02c777",
+  "SVG/Nintendo_GWTableTop_SM73.svg": "b146662e1c33",
+  "SVG/Nintendo_GWWide_EG26.svg": "0402213bc141",
+  "SVG/Nintendo_GWWide_FP24.svg": "23a8141ba4ca",
+  "SVG/Nintendo_GWWide_FR27.svg": "45b0c1d84365",
+  "SVG/Nintendo_GWWide_ID29.svg": "0aea18c39364",
+  "SVG/Nintendo_GWWide_MC25.svg": "efee47e8aac0",
+  "SVG/Nintendo_GWWide_PP23.svg": "c9c0ad42a080",
+  "SVG/Nintendo_GWWide_PR21.svg": "312c6c0edb82",
+  "SVG/Nintendo_GWWide_SP30.svg": "19e4677a0f26",
+  "SVG/Nintendo_GWWide_TL28.svg": "cb4bdb4eedca",
+  "SVG/Nintendo_GWZelda.svg": "9080a9c5b7ff",
+  "SVG/Nintendo_GW_BD62.svg": "80d9560f2fea",
+  "SVG/Nintendo_GW_BJ60.svg": "b6469ff46b15",
+  "SVG/Nintendo_GW_DK52.svg": "300a65b8ad43",
+  "SVG/Nintendo_GW_DM53.svg": "fca5f7d2455a",
+  "SVG/Nintendo_GW_GH54.svg": "72b62c32c59c",
+  "SVG/Nintendo_GW_JB63.svg": "01d6ec4de8e5",
+  "SVG/Nintendo_GW_JR55.svg": "08129ae3560f",
+  "SVG/Nintendo_GW_MG61.svg": "eae12a2cc916",
+  "SVG/Nintendo_GW_MV64.svg": "1c039ca242d4",
+  "SVG/Nintendo_GW_OP51.svg": "ee2103167b7c",
+  "SVG/Nintendo_GW_PB59.svg": "7a521283e86a",
+  "SVG/Nintendo_GW_ZL65.svg": "dfa963dbc18d",
   "SVG/Nintendo_GameBoyLight_Gold.svg": "d03034e46ffe",
   "SVG/Nintendo_GameBoyLight_SilverLight.svg": "567aad90da99",
   "SVG/Nintendo_GameBoyPocket_Black.svg": "263cda815354",
@@ -38465,32 +39335,166 @@ const assetVersions = {
   "SVG/More/Nintendo_GBC_Kiwi_schermo.svg": "afcb9af7c681",
   "SVG/More/Nintendo_GBC_Teal_comandi.svg": "ae6ef074d71e",
   "SVG/More/Nintendo_GBC_Teal_schermo.svg": "104c94fd85eb",
-  "SVG/More/Nintendo_GWBall_comandi.svg": "d854993b18c0",
-  "SVG/More/Nintendo_GWBall_schermo.svg": "cc1bb1b4bd15",
-  "SVG/More/Nintendo_GWBoxing_comandi.svg": "7588935e13cd",
-  "SVG/More/Nintendo_GWBoxing_gamepad.svg": "57e3b8519277",
-  "SVG/More/Nintendo_GWBoxing_schermo.svg": "5ddf74d73a21",
-  "SVG/More/Nintendo_GWBros_comandi.svg": "07dac5cb6649",
-  "SVG/More/Nintendo_GWBros_destro.svg": "ceb408b275c1",
-  "SVG/More/Nintendo_GWBros_schermo.svg": "c83595a7a909",
-  "SVG/More/Nintendo_GWBros_sinistro.svg": "6fbfecf3cc33",
-  "SVG/More/Nintendo_GWMario_comandi.svg": "80ebeb154e44",
-  "SVG/More/Nintendo_GWMario_schermo.svg": "2bb1029ccc85",
-  "SVG/More/Nintendo_GWOctopus_comandi.svg": "22b17f2eafed",
-  "SVG/More/Nintendo_GWOctopus_schermo.svg": "054b4701b634",
-  "SVG/More/Nintendo_GWPanorama_DC95_comandi.svg": "f4dd79eb23c2",
-  "SVG/More/Nintendo_GWPanorama_DC95_schermo.svg": "8ee4232af522",
-  "SVG/More/Nintendo_GWPanorama_PG92_comandi.svg": "e93dc8f24f9a",
-  "SVG/More/Nintendo_GWPanorama_PG92_schermo.svg": "cb1721672b4d",
-  "SVG/More/Nintendo_GWTableTop_CJ71_comandi.svg": "66595bd88d55",
-  "SVG/More/Nintendo_GWTableTop_CJ71_schermo.svg": "52bbe1bd7918",
-  "SVG/More/Nintendo_GWTableTop_SM73_comandi.svg": "ba9c8e7ae351",
-  "SVG/More/Nintendo_GWTableTop_SM73_schermo.svg": "742e60e08de1",
-  "SVG/More/Nintendo_GWZelda_comandi.svg": "d7608433e01f",
-  "SVG/More/Nintendo_GWZelda_schermo.svg": "bec5305e3c0b",
-  "SVG/More/Nintendo_GW_DK52_chiusa.svg": "4ddb3955de31",
-  "SVG/More/Nintendo_GW_DK52_comandi.svg": "73f290510351",
-  "SVG/More/Nintendo_GW_DK52_schermo.svg": "408236d6aa91",
+  "SVG/More/Nintendo_GWBall_comandi.svg": "a6231933e259",
+  "SVG/More/Nintendo_GWBall_schermo.svg": "284eb8e8750f",
+  "SVG/More/Nintendo_GWBook_LP57_comandi.svg": "2e4bb591ac35",
+  "SVG/More/Nintendo_GWBook_LP57_destro.svg": "65bd05a30cdc",
+  "SVG/More/Nintendo_GWBook_LP57_schermo.svg": "6f6a8d717903",
+  "SVG/More/Nintendo_GWBook_LP57_sinistro.svg": "c6a3704cb04e",
+  "SVG/More/Nintendo_GWBook_TC58_comandi.svg": "b8ba7f29ceb2",
+  "SVG/More/Nintendo_GWBook_TC58_destro.svg": "39fab7d2a04c",
+  "SVG/More/Nintendo_GWBook_TC58_schermo.svg": "a9f34ec31466",
+  "SVG/More/Nintendo_GWBook_TC58_sinistro.svg": "11283d7f7281",
+  "SVG/More/Nintendo_GWBoxing_comandi.svg": "01658c2f5b0d",
+  "SVG/More/Nintendo_GWBoxing_gamepad.svg": "4d14d9d198f8",
+  "SVG/More/Nintendo_GWBoxing_schermo.svg": "c390970794b4",
+  "SVG/More/Nintendo_GWBros_comandi.svg": "687007a3ec7b",
+  "SVG/More/Nintendo_GWBros_destro.svg": "4b86bbcb16c3",
+  "SVG/More/Nintendo_GWBros_schermo.svg": "10c3a7c68e0c",
+  "SVG/More/Nintendo_GWBros_sinistro.svg": "bc1dc844fbc9",
+  "SVG/More/Nintendo_GWCrystal_BF803_comandi.svg": "daab171bfd39",
+  "SVG/More/Nintendo_GWCrystal_BF803_schermo.svg": "1793db6ede4f",
+  "SVG/More/Nintendo_GWCrystal_DR802_comandi.svg": "eb301ceaf30c",
+  "SVG/More/Nintendo_GWCrystal_DR802_schermo.svg": "eee05657f9bd",
+  "SVG/More/Nintendo_GWCrystal_YM801_comandi.svg": "f316dba9cc20",
+  "SVG/More/Nintendo_GWCrystal_YM801_schermo.svg": "3f91d5033f6e",
+  "SVG/More/Nintendo_GWDiskun_comandi.svg": "61ebdb799903",
+  "SVG/More/Nintendo_GWDiskun_schermo.svg": "1f35f77942d6",
+  "SVG/More/Nintendo_GWGold_CN07_comandi.svg": "271506806e37",
+  "SVG/More/Nintendo_GWGold_CN07_schermo.svg": "3e33143649af",
+  "SVG/More/Nintendo_GWGold_LN08_comandi.svg": "fc838b48fc9e",
+  "SVG/More/Nintendo_GWGold_LN08_schermo.svg": "8e272655dba9",
+  "SVG/More/Nintendo_GWGold_MH06_comandi.svg": "a05b4b697183",
+  "SVG/More/Nintendo_GWGold_MH06_schermo.svg": "2c65d7a27c61",
+  "SVG/More/Nintendo_GWMario_comandi.svg": "d349e2ca6952",
+  "SVG/More/Nintendo_GWMario_schermo.svg": "156baeb9254a",
+  "SVG/More/Nintendo_GWMicro_AK302_comandi.svg": "8153d01b9bc2",
+  "SVG/More/Nintendo_GWMicro_AK302_gamepad.svg": "c4ae9a23f39c",
+  "SVG/More/Nintendo_GWMicro_AK302_schermo.svg": "a4309d4f94ef",
+  "SVG/More/Nintendo_GWMicro_HK303_comandi.svg": "3f552e40ccfb",
+  "SVG/More/Nintendo_GWMicro_HK303_gamepad.svg": "6f2173625fed",
+  "SVG/More/Nintendo_GWMicro_HK303_schermo.svg": "cc46c42e992c",
+  "SVG/More/Nintendo_GWNewWide_BF107_comandi.svg": "5ce2924cf113",
+  "SVG/More/Nintendo_GWNewWide_BF107_schermo.svg": "a83a9b3b6dce",
+  "SVG/More/Nintendo_GWNewWide_DJ101_comandi.svg": "153168f47095",
+  "SVG/More/Nintendo_GWNewWide_DJ101_schermo.svg": "670d24c29ae6",
+  "SVG/More/Nintendo_GWNewWide_DR106_comandi.svg": "b5bacd5bae63",
+  "SVG/More/Nintendo_GWNewWide_DR106_schermo.svg": "aef1ed0c8f32",
+  "SVG/More/Nintendo_GWNewWide_MB108_comandi.svg": "a1aa7dfa2625",
+  "SVG/More/Nintendo_GWNewWide_MB108_schermo.svg": "c4fac69a69a0",
+  "SVG/More/Nintendo_GWNewWide_ML102_comandi.svg": "7f4cc57f8586",
+  "SVG/More/Nintendo_GWNewWide_ML102_schermo.svg": "d4b2eb7ff1ab",
+  "SVG/More/Nintendo_GWNewWide_NH103_comandi.svg": "d07652743a97",
+  "SVG/More/Nintendo_GWNewWide_NH103_schermo.svg": "66a9f45ecdf1",
+  "SVG/More/Nintendo_GWNewWide_TF104_comandi.svg": "88ccff3e863a",
+  "SVG/More/Nintendo_GWNewWide_TF104_schermo.svg": "135a8ec21004",
+  "SVG/More/Nintendo_GWNewWide_YM105_comandi.svg": "3d0bd074d779",
+  "SVG/More/Nintendo_GWNewWide_YM105_schermo.svg": "6f6216642089",
+  "SVG/More/Nintendo_GWOctopus_comandi.svg": "bb2adb49ed93",
+  "SVG/More/Nintendo_GWOctopus_schermo.svg": "9e3e5c87695b",
+  "SVG/More/Nintendo_GWPanorama_CJ93_comandi.svg": "7c3fd60f0b61",
+  "SVG/More/Nintendo_GWPanorama_CJ93_schermo.svg": "1cdd1d054703",
+  "SVG/More/Nintendo_GWPanorama_DC95_comandi.svg": "6c0d290ea240",
+  "SVG/More/Nintendo_GWPanorama_DC95_schermo.svg": "6dfa2ea719bf",
+  "SVG/More/Nintendo_GWPanorama_MK96_comandi.svg": "c70f8b512e74",
+  "SVG/More/Nintendo_GWPanorama_MK96_schermo.svg": "dea942c5095b",
+  "SVG/More/Nintendo_GWPanorama_PG92_comandi.svg": "2d57c44f6ba7",
+  "SVG/More/Nintendo_GWPanorama_PG92_schermo.svg": "48f7904aa000",
+  "SVG/More/Nintendo_GWPanorama_SM91_comandi.svg": "73989c479766",
+  "SVG/More/Nintendo_GWPanorama_SM91_schermo.svg": "a2db5b1b9800",
+  "SVG/More/Nintendo_GWPanorama_TB94_comandi.svg": "5ba1d432fcc0",
+  "SVG/More/Nintendo_GWPanorama_TB94_schermo.svg": "0a06d15bd9a3",
+  "SVG/More/Nintendo_GWSilver_FL02_comandi.svg": "61b0bf25c0bc",
+  "SVG/More/Nintendo_GWSilver_FL02_schermo.svg": "b0792628dc62",
+  "SVG/More/Nintendo_GWSilver_IP05_comandi.svg": "5fca995dc2cc",
+  "SVG/More/Nintendo_GWSilver_IP05_schermo.svg": "e91c0c5dadf2",
+  "SVG/More/Nintendo_GWSilver_MT03_comandi.svg": "66153f8ee339",
+  "SVG/More/Nintendo_GWSilver_MT03_schermo.svg": "c24df49b9989",
+  "SVG/More/Nintendo_GWSilver_RC04_comandi.svg": "911c3b0a0d1b",
+  "SVG/More/Nintendo_GWSilver_RC04_schermo.svg": "1fa937aaa929",
+  "SVG/More/Nintendo_GWSilver_RGW001_comandi.svg": "42afbbcd2a48",
+  "SVG/More/Nintendo_GWSilver_RGW001_schermo.svg": "98a9f9686770",
+  "SVG/More/Nintendo_GWSuperColor_BU201_comandi.svg": "4ad580d4acd3",
+  "SVG/More/Nintendo_GWSuperColor_BU201_schermo.svg": "5921abc0907b",
+  "SVG/More/Nintendo_GWSuperColor_UD202_comandi.svg": "f081b91cd6a6",
+  "SVG/More/Nintendo_GWSuperColor_UD202_schermo.svg": "e392adb94ff1",
+  "SVG/More/Nintendo_GWTableTop_CJ71_comandi.svg": "41feb7093086",
+  "SVG/More/Nintendo_GWTableTop_CJ71_schermo.svg": "90bf4584fc18",
+  "SVG/More/Nintendo_GWTableTop_CM72_comandi.svg": "7962bfa9303c",
+  "SVG/More/Nintendo_GWTableTop_CM72_schermo.svg": "a274dbbb8c0d",
+  "SVG/More/Nintendo_GWTableTop_PG74_comandi.svg": "e3fadf4ddcbb",
+  "SVG/More/Nintendo_GWTableTop_PG74_schermo.svg": "80dbbe0ad111",
+  "SVG/More/Nintendo_GWTableTop_SM73_comandi.svg": "3ebb9959e5d4",
+  "SVG/More/Nintendo_GWTableTop_SM73_schermo.svg": "5b04abdb8e47",
+  "SVG/More/Nintendo_GWWide_EG26_comandi.svg": "dd9651e180e7",
+  "SVG/More/Nintendo_GWWide_EG26_schermo.svg": "da487ec8c53d",
+  "SVG/More/Nintendo_GWWide_FP24_comandi.svg": "1637893a74e1",
+  "SVG/More/Nintendo_GWWide_FP24_schermo.svg": "3ce3b975193e",
+  "SVG/More/Nintendo_GWWide_FR27_comandi.svg": "fcf21b013e6d",
+  "SVG/More/Nintendo_GWWide_FR27_schermo.svg": "e3edc7f90acc",
+  "SVG/More/Nintendo_GWWide_ID29_comandi.svg": "46abddae76bc",
+  "SVG/More/Nintendo_GWWide_ID29_schermo.svg": "9189d86c4ce8",
+  "SVG/More/Nintendo_GWWide_MC25_comandi.svg": "72aebe5517f2",
+  "SVG/More/Nintendo_GWWide_MC25_schermo.svg": "8238ccd0f7a6",
+  "SVG/More/Nintendo_GWWide_PP23_comandi.svg": "861f38f4ec79",
+  "SVG/More/Nintendo_GWWide_PP23_schermo.svg": "7be02d6c51ce",
+  "SVG/More/Nintendo_GWWide_PR21_comandi.svg": "dca4d6371b72",
+  "SVG/More/Nintendo_GWWide_PR21_schermo.svg": "f1d759b30904",
+  "SVG/More/Nintendo_GWWide_SP30_comandi.svg": "4566de06f9da",
+  "SVG/More/Nintendo_GWWide_SP30_schermo.svg": "14b3850ea4d2",
+  "SVG/More/Nintendo_GWWide_TL28_comandi.svg": "e8c77ab69270",
+  "SVG/More/Nintendo_GWWide_TL28_schermo.svg": "a58e79b364a5",
+  "SVG/More/Nintendo_GWZelda_comandi.svg": "eceb63bd539d",
+  "SVG/More/Nintendo_GWZelda_schermo.svg": "5c412213cb42",
+  "SVG/More/Nintendo_GW_BD62_comandi.svg": "1a6c4cd4c19e",
+  "SVG/More/Nintendo_GW_BD62_inferiore.svg": "f8f053089e9f",
+  "SVG/More/Nintendo_GW_BD62_schermo.svg": "2f680d2e251e",
+  "SVG/More/Nintendo_GW_BD62_superiore.svg": "d8c319a8b2cf",
+  "SVG/More/Nintendo_GW_BJ60_comandi.svg": "d20c74acce9a",
+  "SVG/More/Nintendo_GW_BJ60_inferiore.svg": "20b22c1880da",
+  "SVG/More/Nintendo_GW_BJ60_schermo.svg": "f6848bafb6b3",
+  "SVG/More/Nintendo_GW_BJ60_superiore.svg": "72dd99065d72",
+  "SVG/More/Nintendo_GW_DK52_chiusa.svg": "53592aae33e2",
+  "SVG/More/Nintendo_GW_DK52_comandi.svg": "e45487ea4190",
+  "SVG/More/Nintendo_GW_DK52_inferiore.svg": "7d7c7782740c",
+  "SVG/More/Nintendo_GW_DK52_schermo.svg": "f34340939745",
+  "SVG/More/Nintendo_GW_DK52_superiore.svg": "dc4f1d0211f0",
+  "SVG/More/Nintendo_GW_DM53_comandi.svg": "52c5b477ecf0",
+  "SVG/More/Nintendo_GW_DM53_inferiore.svg": "0785a28847c7",
+  "SVG/More/Nintendo_GW_DM53_schermo.svg": "ce81c71882a7",
+  "SVG/More/Nintendo_GW_DM53_superiore.svg": "f3e5ceb0c1f5",
+  "SVG/More/Nintendo_GW_GH54_comandi.svg": "d6a06e1e0e93",
+  "SVG/More/Nintendo_GW_GH54_inferiore.svg": "e8c39284fb1e",
+  "SVG/More/Nintendo_GW_GH54_schermo.svg": "c0ffcff3d71f",
+  "SVG/More/Nintendo_GW_GH54_superiore.svg": "4f5a4188eb6f",
+  "SVG/More/Nintendo_GW_JB63_comandi.svg": "b1ac9247aad0",
+  "SVG/More/Nintendo_GW_JB63_inferiore.svg": "f00931f0bf0c",
+  "SVG/More/Nintendo_GW_JB63_schermo.svg": "462286a29a19",
+  "SVG/More/Nintendo_GW_JB63_superiore.svg": "43682da2c519",
+  "SVG/More/Nintendo_GW_JR55_comandi.svg": "49ca52273898",
+  "SVG/More/Nintendo_GW_JR55_inferiore.svg": "509f8eadba99",
+  "SVG/More/Nintendo_GW_JR55_schermo.svg": "535d421a1b89",
+  "SVG/More/Nintendo_GW_JR55_superiore.svg": "a10f809c24ca",
+  "SVG/More/Nintendo_GW_MG61_comandi.svg": "f417d137b5c3",
+  "SVG/More/Nintendo_GW_MG61_inferiore.svg": "2f3b8c665360",
+  "SVG/More/Nintendo_GW_MG61_schermo.svg": "0b23590296c1",
+  "SVG/More/Nintendo_GW_MG61_superiore.svg": "24ae15d0ef50",
+  "SVG/More/Nintendo_GW_MV64_comandi.svg": "28b923e650eb",
+  "SVG/More/Nintendo_GW_MV64_inferiore.svg": "ac6bb24ce4f3",
+  "SVG/More/Nintendo_GW_MV64_schermo.svg": "44063814bdc6",
+  "SVG/More/Nintendo_GW_MV64_superiore.svg": "b6eb18b79e7d",
+  "SVG/More/Nintendo_GW_OP51_comandi.svg": "c13ba6cb8d0d",
+  "SVG/More/Nintendo_GW_OP51_inferiore.svg": "31b0418472a9",
+  "SVG/More/Nintendo_GW_OP51_schermo.svg": "d98a803fa256",
+  "SVG/More/Nintendo_GW_OP51_superiore.svg": "d40e2d3d3358",
+  "SVG/More/Nintendo_GW_PB59_comandi.svg": "d7058cb90cd6",
+  "SVG/More/Nintendo_GW_PB59_inferiore.svg": "fcb97b1bd46f",
+  "SVG/More/Nintendo_GW_PB59_schermo.svg": "adc167de55e4",
+  "SVG/More/Nintendo_GW_PB59_superiore.svg": "9c534b59c0e6",
+  "SVG/More/Nintendo_GW_ZL65_comandi.svg": "2a416379fe2c",
+  "SVG/More/Nintendo_GW_ZL65_inferiore.svg": "fd6cc4f45a14",
+  "SVG/More/Nintendo_GW_ZL65_schermo.svg": "705fdf247843",
+  "SVG/More/Nintendo_GW_ZL65_superiore.svg": "c5ede28c1253",
   "SVG/More/Nintendo_GameBoyLight_Gold_comandi.svg": "fe25f6d26414",
   "SVG/More/Nintendo_GameBoyLight_Gold_schermo.svg": "4826144bdcfa",
   "SVG/More/Nintendo_GameBoyLight_SilverLight_comandi.svg": "01a03e64b16d",
@@ -47368,18 +48372,225 @@ const assetVersions = {
   "gallery/thumbs/Accesi/Bandai_SuperVision8000_monitor_acceso.webp": "b60f3109fb52",
   "SVG/Accesi/Casio_PV2000_monitor_acceso.svg": "e21f7b3bd3a8",
   "gallery/thumbs/Accesi/Casio_PV2000_monitor_acceso.webp": "aeef94a6ff02",
-  "SVG/Accesi/Nintendo_GWPanorama_DC95_acceso.svg": "ce9557d5e56a",
-  "gallery/thumbs/Accesi/Nintendo_GWPanorama_DC95_acceso.webp": "63d0180eeb61",
-  "SVG/Accesi/Nintendo_GWPanorama_DC95_schermo_acceso.svg": "a93b03d24cf3",
-  "SVG/Accesi/Nintendo_GWTableTop_CJ71_acceso.svg": "74f3df34aa50",
-  "gallery/thumbs/Accesi/Nintendo_GWTableTop_CJ71_acceso.webp": "fec8521994a9",
-  "SVG/Accesi/Nintendo_GWTableTop_CJ71_schermo_acceso.svg": "222dabd56810",
-  "SVG/Accesi/Nintendo_GWPanorama_PG92_acceso.svg": "857fa5fac766",
-  "gallery/thumbs/Accesi/Nintendo_GWPanorama_PG92_acceso.webp": "fa1f0b608331",
-  "SVG/Accesi/Nintendo_GWPanorama_PG92_schermo_acceso.svg": "7543d8924885",
-  "SVG/Accesi/Nintendo_GWTableTop_SM73_acceso.svg": "dd877031b48c",
-  "gallery/thumbs/Accesi/Nintendo_GWTableTop_SM73_acceso.webp": "2d4bf89a5db0",
-  "SVG/Accesi/Nintendo_GWTableTop_SM73_schermo_acceso.svg": "ca0054ce07c3",
+  "SVG/Accesi/Nintendo_GWBall_acceso.svg": "4ee058d5f156",
+  "gallery/thumbs/Accesi/Nintendo_GWBall_acceso.webp": "44207021d955",
+  "SVG/Accesi/Nintendo_GWBall_schermo_acceso.svg": "824401671cb1",
+  "SVG/Accesi/Nintendo_GWSilver_FL02_acceso.svg": "cb7859d84a25",
+  "gallery/thumbs/Accesi/Nintendo_GWSilver_FL02_acceso.webp": "baa20e5f6b59",
+  "SVG/Accesi/Nintendo_GWSilver_FL02_schermo_acceso.svg": "3063c429217f",
+  "SVG/Accesi/Nintendo_GWSilver_MT03_acceso.svg": "fae97521f760",
+  "gallery/thumbs/Accesi/Nintendo_GWSilver_MT03_acceso.webp": "ce51bc0bebf6",
+  "SVG/Accesi/Nintendo_GWSilver_MT03_schermo_acceso.svg": "fc3f5e2478cc",
+  "SVG/Accesi/Nintendo_GWSilver_RC04_acceso.svg": "c405036477bf",
+  "gallery/thumbs/Accesi/Nintendo_GWSilver_RC04_acceso.webp": "dc7c751da0b7",
+  "SVG/Accesi/Nintendo_GWSilver_RC04_schermo_acceso.svg": "4a67f9b37048",
+  "SVG/Accesi/Nintendo_GWSilver_IP05_acceso.svg": "e6f1abf7c32f",
+  "gallery/thumbs/Accesi/Nintendo_GWSilver_IP05_acceso.webp": "ce2df62e1aa3",
+  "SVG/Accesi/Nintendo_GWSilver_IP05_schermo_acceso.svg": "de8dace79d60",
+  "SVG/Accesi/Nintendo_GWSilver_RGW001_acceso.svg": "6ebbcc862760",
+  "gallery/thumbs/Accesi/Nintendo_GWSilver_RGW001_acceso.webp": "5da28ed325b5",
+  "SVG/Accesi/Nintendo_GWSilver_RGW001_schermo_acceso.svg": "de9e789afc28",
+  "SVG/Accesi/Nintendo_GWGold_MH06_acceso.svg": "e625e949bfb2",
+  "gallery/thumbs/Accesi/Nintendo_GWGold_MH06_acceso.webp": "7dd53235b791",
+  "SVG/Accesi/Nintendo_GWGold_MH06_schermo_acceso.svg": "d70d252cef82",
+  "SVG/Accesi/Nintendo_GWGold_CN07_acceso.svg": "68fcd830413c",
+  "gallery/thumbs/Accesi/Nintendo_GWGold_CN07_acceso.webp": "3aacb57226c9",
+  "SVG/Accesi/Nintendo_GWGold_CN07_schermo_acceso.svg": "7f65b6aba6c2",
+  "SVG/Accesi/Nintendo_GWGold_LN08_acceso.svg": "3d5ea4e030d3",
+  "gallery/thumbs/Accesi/Nintendo_GWGold_LN08_acceso.webp": "afad9ebb8d13",
+  "SVG/Accesi/Nintendo_GWGold_LN08_schermo_acceso.svg": "5eb397a03fce",
+  "SVG/Accesi/Nintendo_GWWide_PR21_acceso.svg": "c147f51dff4f",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_PR21_acceso.webp": "b764ada17cd5",
+  "SVG/Accesi/Nintendo_GWWide_PR21_schermo_acceso.svg": "897ef0d271b0",
+  "SVG/Accesi/Nintendo_GWOctopus_acceso.svg": "faeff7555f0d",
+  "gallery/thumbs/Accesi/Nintendo_GWOctopus_acceso.webp": "07e032c17607",
+  "SVG/Accesi/Nintendo_GWOctopus_schermo_acceso.svg": "27de01544808",
+  "SVG/Accesi/Nintendo_GWWide_PP23_acceso.svg": "c97fa5323189",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_PP23_acceso.webp": "ded8b2e72a25",
+  "SVG/Accesi/Nintendo_GWWide_PP23_schermo_acceso.svg": "e52e57a72d9c",
+  "SVG/Accesi/Nintendo_GWWide_FP24_acceso.svg": "f99031828dcd",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_FP24_acceso.webp": "8cfc0cbffbb8",
+  "SVG/Accesi/Nintendo_GWWide_FP24_schermo_acceso.svg": "5f5c949212f3",
+  "SVG/Accesi/Nintendo_GWWide_MC25_acceso.svg": "4c6ad6ad46c7",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_MC25_acceso.webp": "53784d5e11a7",
+  "SVG/Accesi/Nintendo_GWWide_MC25_schermo_acceso.svg": "6b76ebf778d6",
+  "SVG/Accesi/Nintendo_GWWide_EG26_acceso.svg": "84a5cbe109ad",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_EG26_acceso.webp": "e6174607f69b",
+  "SVG/Accesi/Nintendo_GWWide_EG26_schermo_acceso.svg": "03128be943da",
+  "SVG/Accesi/Nintendo_GWWide_FR27_acceso.svg": "8eafc3f31059",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_FR27_acceso.webp": "47fda8a57622",
+  "SVG/Accesi/Nintendo_GWWide_FR27_schermo_acceso.svg": "ba594d2c6773",
+  "SVG/Accesi/Nintendo_GWWide_TL28_acceso.svg": "e993bf3e3bab",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_TL28_acceso.webp": "1a3d53a2963a",
+  "SVG/Accesi/Nintendo_GWWide_TL28_schermo_acceso.svg": "d01284f7af3c",
+  "SVG/Accesi/Nintendo_GWWide_ID29_acceso.svg": "575f993df3b3",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_ID29_acceso.webp": "5004a5128e09",
+  "SVG/Accesi/Nintendo_GWWide_ID29_schermo_acceso.svg": "c363392cc9c1",
+  "SVG/Accesi/Nintendo_GWWide_SP30_acceso.svg": "067ce5d1740c",
+  "gallery/thumbs/Accesi/Nintendo_GWWide_SP30_acceso.webp": "1cede9bb76fb",
+  "SVG/Accesi/Nintendo_GWWide_SP30_schermo_acceso.svg": "69b4cfd3ecac",
+  "SVG/Accesi/Nintendo_GWNewWide_DJ101_acceso.svg": "63cfb0cab8df",
+  "gallery/thumbs/Accesi/Nintendo_GWNewWide_DJ101_acceso.webp": "a75511f7b003",
+  "SVG/Accesi/Nintendo_GWNewWide_DJ101_schermo_acceso.svg": "d957bb7e140a",
+  "SVG/Accesi/Nintendo_GWNewWide_ML102_acceso.svg": "e27e4873e0f7",
+  "gallery/thumbs/Accesi/Nintendo_GWNewWide_ML102_acceso.webp": "962842844e1d",
+  "SVG/Accesi/Nintendo_GWNewWide_ML102_schermo_acceso.svg": "e7907649eb8d",
+  "SVG/Accesi/Nintendo_GWNewWide_NH103_acceso.svg": "958d3dcc774a",
+  "gallery/thumbs/Accesi/Nintendo_GWNewWide_NH103_acceso.webp": "2f2f6c96659e",
+  "SVG/Accesi/Nintendo_GWNewWide_NH103_schermo_acceso.svg": "4221aab6c747",
+  "SVG/Accesi/Nintendo_GWNewWide_TF104_acceso.svg": "ebf55375ae94",
+  "gallery/thumbs/Accesi/Nintendo_GWNewWide_TF104_acceso.webp": "65c1bdf33a5d",
+  "SVG/Accesi/Nintendo_GWNewWide_TF104_schermo_acceso.svg": "33d082df8b2c",
+  "SVG/Accesi/Nintendo_GWNewWide_YM105_acceso.svg": "8df518390df7",
+  "gallery/thumbs/Accesi/Nintendo_GWNewWide_YM105_acceso.webp": "d1596234f0fb",
+  "SVG/Accesi/Nintendo_GWNewWide_YM105_schermo_acceso.svg": "074604599f2e",
+  "SVG/Accesi/Nintendo_GWNewWide_DR106_acceso.svg": "302063470e92",
+  "gallery/thumbs/Accesi/Nintendo_GWNewWide_DR106_acceso.webp": "d76e213876f5",
+  "SVG/Accesi/Nintendo_GWNewWide_DR106_schermo_acceso.svg": "e01820bc8cb6",
+  "SVG/Accesi/Nintendo_GWNewWide_BF107_acceso.svg": "c33897b2d35e",
+  "gallery/thumbs/Accesi/Nintendo_GWNewWide_BF107_acceso.webp": "73e8190404b9",
+  "SVG/Accesi/Nintendo_GWNewWide_BF107_schermo_acceso.svg": "3309c9d8c614",
+  "SVG/Accesi/Nintendo_GWNewWide_MB108_acceso.svg": "74e7cd31930e",
+  "gallery/thumbs/Accesi/Nintendo_GWNewWide_MB108_acceso.webp": "78f2ae4ffcf1",
+  "SVG/Accesi/Nintendo_GWNewWide_MB108_schermo_acceso.svg": "832de4dac8e8",
+  "SVG/Accesi/Nintendo_GW_OP51_acceso.svg": "0da63cd99ddc",
+  "gallery/thumbs/Accesi/Nintendo_GW_OP51_acceso.webp": "3a3d78e42b80",
+  "SVG/Accesi/Nintendo_GW_OP51_inferiore_acceso.svg": "9122d4ab9fc1",
+  "SVG/Accesi/Nintendo_GW_OP51_schermo_acceso.svg": "231d90407cf8",
+  "SVG/Accesi/Nintendo_GW_OP51_superiore_acceso.svg": "f1e80e572343",
+  "SVG/Accesi/Nintendo_GW_DK52_acceso.svg": "c0b909bc2349",
+  "gallery/thumbs/Accesi/Nintendo_GW_DK52_acceso.webp": "bf1eadf220bc",
+  "SVG/Accesi/Nintendo_GW_DK52_inferiore_acceso.svg": "889cf221d6cf",
+  "SVG/Accesi/Nintendo_GW_DK52_schermo_acceso.svg": "263de00fb7ad",
+  "SVG/Accesi/Nintendo_GW_DK52_superiore_acceso.svg": "76d5891abbcb",
+  "SVG/Accesi/Nintendo_GW_DM53_acceso.svg": "00380fa825fb",
+  "gallery/thumbs/Accesi/Nintendo_GW_DM53_acceso.webp": "dc4799399478",
+  "SVG/Accesi/Nintendo_GW_DM53_inferiore_acceso.svg": "44523d9ba117",
+  "SVG/Accesi/Nintendo_GW_DM53_schermo_acceso.svg": "f36787e594f4",
+  "SVG/Accesi/Nintendo_GW_DM53_superiore_acceso.svg": "b189ed482f48",
+  "SVG/Accesi/Nintendo_GW_GH54_acceso.svg": "5a95990a8aac",
+  "gallery/thumbs/Accesi/Nintendo_GW_GH54_acceso.webp": "6b7be060db60",
+  "SVG/Accesi/Nintendo_GW_GH54_inferiore_acceso.svg": "d3e0adc42304",
+  "SVG/Accesi/Nintendo_GW_GH54_schermo_acceso.svg": "e3d577edc306",
+  "SVG/Accesi/Nintendo_GW_GH54_superiore_acceso.svg": "f5ad551322fa",
+  "SVG/Accesi/Nintendo_GW_JR55_acceso.svg": "a556632569a0",
+  "gallery/thumbs/Accesi/Nintendo_GW_JR55_acceso.webp": "8f17b378a6c2",
+  "SVG/Accesi/Nintendo_GW_JR55_inferiore_acceso.svg": "b557e5c9621f",
+  "SVG/Accesi/Nintendo_GW_JR55_schermo_acceso.svg": "14b3fc283293",
+  "SVG/Accesi/Nintendo_GW_JR55_superiore_acceso.svg": "48364322c53b",
+  "SVG/Accesi/Nintendo_GW_PB59_acceso.svg": "8970777a63f2",
+  "gallery/thumbs/Accesi/Nintendo_GW_PB59_acceso.webp": "b2b77147a555",
+  "SVG/Accesi/Nintendo_GW_PB59_inferiore_acceso.svg": "2592641e3b3e",
+  "SVG/Accesi/Nintendo_GW_PB59_schermo_acceso.svg": "5def8492af51",
+  "SVG/Accesi/Nintendo_GW_PB59_superiore_acceso.svg": "ca6fa7cd4eb5",
+  "SVG/Accesi/Nintendo_GW_BJ60_acceso.svg": "afd1d464dce5",
+  "gallery/thumbs/Accesi/Nintendo_GW_BJ60_acceso.webp": "b491d3edaca8",
+  "SVG/Accesi/Nintendo_GW_BJ60_inferiore_acceso.svg": "567dbd155be8",
+  "SVG/Accesi/Nintendo_GW_BJ60_schermo_acceso.svg": "9160ce7e4473",
+  "SVG/Accesi/Nintendo_GW_BJ60_superiore_acceso.svg": "c2a8f2b480fa",
+  "SVG/Accesi/Nintendo_GW_MG61_acceso.svg": "f9637f095fb9",
+  "gallery/thumbs/Accesi/Nintendo_GW_MG61_acceso.webp": "f93594d88caa",
+  "SVG/Accesi/Nintendo_GW_MG61_inferiore_acceso.svg": "ab2486b81fa4",
+  "SVG/Accesi/Nintendo_GW_MG61_schermo_acceso.svg": "f705e581a0e8",
+  "SVG/Accesi/Nintendo_GW_MG61_superiore_acceso.svg": "b2ba87b49ebf",
+  "SVG/Accesi/Nintendo_GW_BD62_acceso.svg": "c40b648a5a0d",
+  "gallery/thumbs/Accesi/Nintendo_GW_BD62_acceso.webp": "19f24d5c134c",
+  "SVG/Accesi/Nintendo_GW_BD62_inferiore_acceso.svg": "436233ca404d",
+  "SVG/Accesi/Nintendo_GW_BD62_schermo_acceso.svg": "6b68a9806d88",
+  "SVG/Accesi/Nintendo_GW_BD62_superiore_acceso.svg": "2bbc133f95e5",
+  "SVG/Accesi/Nintendo_GW_JB63_acceso.svg": "735bfe82766e",
+  "gallery/thumbs/Accesi/Nintendo_GW_JB63_acceso.webp": "63d7d6043a99",
+  "SVG/Accesi/Nintendo_GW_JB63_inferiore_acceso.svg": "5ab2717dd615",
+  "SVG/Accesi/Nintendo_GW_JB63_schermo_acceso.svg": "85c6da4a6a1c",
+  "SVG/Accesi/Nintendo_GW_JB63_superiore_acceso.svg": "d4fa737e6f95",
+  "SVG/Accesi/Nintendo_GW_MV64_acceso.svg": "d0f31be313e6",
+  "gallery/thumbs/Accesi/Nintendo_GW_MV64_acceso.webp": "d3171f4a89e7",
+  "SVG/Accesi/Nintendo_GW_MV64_inferiore_acceso.svg": "5c1516b128e2",
+  "SVG/Accesi/Nintendo_GW_MV64_schermo_acceso.svg": "85b760346b29",
+  "SVG/Accesi/Nintendo_GW_MV64_superiore_acceso.svg": "2b8ba36121f9",
+  "SVG/Accesi/Nintendo_GW_ZL65_acceso.svg": "8d65edd7ae39",
+  "gallery/thumbs/Accesi/Nintendo_GW_ZL65_acceso.webp": "9ef08430ffe0",
+  "SVG/Accesi/Nintendo_GW_ZL65_inferiore_acceso.svg": "140e36e0f111",
+  "SVG/Accesi/Nintendo_GW_ZL65_schermo_acceso.svg": "e7e29e14a148",
+  "SVG/Accesi/Nintendo_GW_ZL65_superiore_acceso.svg": "aef85e0deb5a",
+  "SVG/Accesi/Nintendo_GWBros_acceso.svg": "b8f033d937e5",
+  "gallery/thumbs/Accesi/Nintendo_GWBros_acceso.webp": "50196cf6d916",
+  "SVG/Accesi/Nintendo_GWBros_destro_acceso.svg": "c7c8e995735a",
+  "SVG/Accesi/Nintendo_GWBros_schermo_acceso.svg": "fbf5cda6ab9b",
+  "SVG/Accesi/Nintendo_GWBros_sinistro_acceso.svg": "7e6c4937ef9d",
+  "SVG/Accesi/Nintendo_GWBook_LP57_acceso.svg": "b37e323b2a2e",
+  "gallery/thumbs/Accesi/Nintendo_GWBook_LP57_acceso.webp": "eae59401f57a",
+  "SVG/Accesi/Nintendo_GWBook_LP57_destro_acceso.svg": "13f8ad859af7",
+  "SVG/Accesi/Nintendo_GWBook_LP57_schermo_acceso.svg": "f0d8ee6a013b",
+  "SVG/Accesi/Nintendo_GWBook_LP57_sinistro_acceso.svg": "45e7bb5153ea",
+  "SVG/Accesi/Nintendo_GWBook_TC58_acceso.svg": "a67d4d1f6c02",
+  "gallery/thumbs/Accesi/Nintendo_GWBook_TC58_acceso.webp": "5c1aa10285dd",
+  "SVG/Accesi/Nintendo_GWBook_TC58_destro_acceso.svg": "348737ab3d5c",
+  "SVG/Accesi/Nintendo_GWBook_TC58_schermo_acceso.svg": "24dcf693d48a",
+  "SVG/Accesi/Nintendo_GWBook_TC58_sinistro_acceso.svg": "bac20c4fc16d",
+  "SVG/Accesi/Nintendo_GWTableTop_CJ71_acceso.svg": "0d9a15c6004b",
+  "gallery/thumbs/Accesi/Nintendo_GWTableTop_CJ71_acceso.webp": "8ba1fedd5204",
+  "SVG/Accesi/Nintendo_GWTableTop_CJ71_schermo_acceso.svg": "f4eb86ccec2a",
+  "SVG/Accesi/Nintendo_GWTableTop_CM72_acceso.svg": "a35eb9fa7f18",
+  "gallery/thumbs/Accesi/Nintendo_GWTableTop_CM72_acceso.webp": "1c848f38ac18",
+  "SVG/Accesi/Nintendo_GWTableTop_CM72_schermo_acceso.svg": "ff1232e8a14c",
+  "SVG/Accesi/Nintendo_GWTableTop_SM73_acceso.svg": "c4bb96f11f74",
+  "gallery/thumbs/Accesi/Nintendo_GWTableTop_SM73_acceso.webp": "1298b916c3b3",
+  "SVG/Accesi/Nintendo_GWTableTop_SM73_schermo_acceso.svg": "0ff69b91f240",
+  "SVG/Accesi/Nintendo_GWTableTop_PG74_acceso.svg": "39a67669e619",
+  "gallery/thumbs/Accesi/Nintendo_GWTableTop_PG74_acceso.webp": "c19da808ee3a",
+  "SVG/Accesi/Nintendo_GWTableTop_PG74_schermo_acceso.svg": "fbbf49248004",
+  "SVG/Accesi/Nintendo_GWPanorama_SM91_acceso.svg": "8318d9ce2624",
+  "gallery/thumbs/Accesi/Nintendo_GWPanorama_SM91_acceso.webp": "96dd923e7e44",
+  "SVG/Accesi/Nintendo_GWPanorama_SM91_schermo_acceso.svg": "7a84ee85d597",
+  "SVG/Accesi/Nintendo_GWPanorama_PG92_acceso.svg": "e2e41a54e621",
+  "gallery/thumbs/Accesi/Nintendo_GWPanorama_PG92_acceso.webp": "1f7d450d7f39",
+  "SVG/Accesi/Nintendo_GWPanorama_PG92_schermo_acceso.svg": "e9858670c5d8",
+  "SVG/Accesi/Nintendo_GWPanorama_CJ93_acceso.svg": "f25ad35b6fda",
+  "gallery/thumbs/Accesi/Nintendo_GWPanorama_CJ93_acceso.webp": "4c0ed8f97108",
+  "SVG/Accesi/Nintendo_GWPanorama_CJ93_schermo_acceso.svg": "196b489c9c82",
+  "SVG/Accesi/Nintendo_GWPanorama_TB94_acceso.svg": "a13629beb6f8",
+  "gallery/thumbs/Accesi/Nintendo_GWPanorama_TB94_acceso.webp": "dc8f4ec53d67",
+  "SVG/Accesi/Nintendo_GWPanorama_TB94_schermo_acceso.svg": "0873619feea1",
+  "SVG/Accesi/Nintendo_GWPanorama_DC95_acceso.svg": "c583fbf27095",
+  "gallery/thumbs/Accesi/Nintendo_GWPanorama_DC95_acceso.webp": "006820aa8a9f",
+  "SVG/Accesi/Nintendo_GWPanorama_DC95_schermo_acceso.svg": "a3c69938611b",
+  "SVG/Accesi/Nintendo_GWPanorama_MK96_acceso.svg": "00c8219663f7",
+  "gallery/thumbs/Accesi/Nintendo_GWPanorama_MK96_acceso.webp": "7b05bcd3feff",
+  "SVG/Accesi/Nintendo_GWPanorama_MK96_schermo_acceso.svg": "165f69917c85",
+  "SVG/Accesi/Nintendo_GWSuperColor_BU201_acceso.svg": "32747c934b7e",
+  "gallery/thumbs/Accesi/Nintendo_GWSuperColor_BU201_acceso.webp": "f596cde72874",
+  "SVG/Accesi/Nintendo_GWSuperColor_BU201_schermo_acceso.svg": "fb0c56a76d59",
+  "SVG/Accesi/Nintendo_GWSuperColor_UD202_acceso.svg": "d93d79777d2f",
+  "gallery/thumbs/Accesi/Nintendo_GWSuperColor_UD202_acceso.webp": "1c338c15ce6d",
+  "SVG/Accesi/Nintendo_GWSuperColor_UD202_schermo_acceso.svg": "347edb46aa28",
+  "SVG/Accesi/Nintendo_GWBoxing_acceso.svg": "c9bef122ae21",
+  "gallery/thumbs/Accesi/Nintendo_GWBoxing_acceso.webp": "18d6f40b83b5",
+  "SVG/Accesi/Nintendo_GWBoxing_schermo_acceso.svg": "163cea0407dc",
+  "SVG/Accesi/Nintendo_GWMicro_AK302_acceso.svg": "346a4d57dcec",
+  "gallery/thumbs/Accesi/Nintendo_GWMicro_AK302_acceso.webp": "02f7a143f8a9",
+  "SVG/Accesi/Nintendo_GWMicro_AK302_schermo_acceso.svg": "3d7ed7c29234",
+  "SVG/Accesi/Nintendo_GWMicro_HK303_acceso.svg": "86829457614e",
+  "gallery/thumbs/Accesi/Nintendo_GWMicro_HK303_acceso.webp": "d02b570b3899",
+  "SVG/Accesi/Nintendo_GWMicro_HK303_schermo_acceso.svg": "7ca9096a13ed",
+  "SVG/Accesi/Nintendo_GWCrystal_YM801_acceso.svg": "2f221484fd20",
+  "gallery/thumbs/Accesi/Nintendo_GWCrystal_YM801_acceso.webp": "49fc38167648",
+  "SVG/Accesi/Nintendo_GWCrystal_YM801_schermo_acceso.svg": "79d841d49b7e",
+  "SVG/Accesi/Nintendo_GWCrystal_DR802_acceso.svg": "12709d0a9540",
+  "gallery/thumbs/Accesi/Nintendo_GWCrystal_DR802_acceso.webp": "89b6aa898d3d",
+  "SVG/Accesi/Nintendo_GWCrystal_DR802_schermo_acceso.svg": "d7deb1dd2d4a",
+  "SVG/Accesi/Nintendo_GWCrystal_BF803_acceso.svg": "edb7420673d1",
+  "gallery/thumbs/Accesi/Nintendo_GWCrystal_BF803_acceso.webp": "a923ed0b3aa0",
+  "SVG/Accesi/Nintendo_GWCrystal_BF803_schermo_acceso.svg": "86dbc5c222fd",
+  "SVG/Accesi/Nintendo_GWDiskun_acceso.svg": "f59870a835a8",
+  "gallery/thumbs/Accesi/Nintendo_GWDiskun_acceso.webp": "acbaa61fa9ec",
+  "SVG/Accesi/Nintendo_GWDiskun_schermo_acceso.svg": "8e3c2c5f7ac5",
+  "SVG/Accesi/Nintendo_GWMario_acceso.svg": "8ba11a68f8ba",
+  "gallery/thumbs/Accesi/Nintendo_GWMario_acceso.webp": "684aa748e5ff",
+  "SVG/Accesi/Nintendo_GWMario_schermo_acceso.svg": "a7fc381042ab",
+  "SVG/Accesi/Nintendo_GWZelda_acceso.svg": "41a8e44b9c7d",
+  "gallery/thumbs/Accesi/Nintendo_GWZelda_acceso.webp": "5855543dc644",
+  "SVG/Accesi/Nintendo_GWZelda_schermo_acceso.svg": "92625b7e3290",
   "SVG/Accesi/SNK_Neo_Geo_Pocket_acceso.svg": "7f0ffc53b137",
   "gallery/thumbs/Accesi/SNK_Neo_Geo_Pocket_acceso.webp": "7bf14a769485",
   "SVG/Accesi/SNK_Neo_Geo_Pocket_comandi_acceso.svg": "d14cfe9f6864",
@@ -48181,26 +49392,6 @@ const assetVersions = {
   "gallery/thumbs/Accesi/Nintendo_Block_monitor_acceso.webp": "666f24601ec7",
   "SVG/Accesi/Nintendo_ComputerTV_monitor_acceso.svg": "56ffc428c778",
   "gallery/thumbs/Accesi/Nintendo_ComputerTV_monitor_acceso.webp": "7cff13f77fbe",
-  "SVG/Accesi/Nintendo_GWBall_acceso.svg": "5f066a8c7518",
-  "gallery/thumbs/Accesi/Nintendo_GWBall_acceso.webp": "5cb58607e08c",
-  "SVG/Accesi/Nintendo_GWBall_schermo_acceso.svg": "d68fb6a4cf14",
-  "SVG/Accesi/Nintendo_GWOctopus_acceso.svg": "06dae237cf2a",
-  "gallery/thumbs/Accesi/Nintendo_GWOctopus_acceso.webp": "92b7eadfed9f",
-  "SVG/Accesi/Nintendo_GWOctopus_schermo_acceso.svg": "49ea457f2da4",
-  "SVG/Accesi/Nintendo_GWMario_acceso.svg": "f152b889e5ff",
-  "gallery/thumbs/Accesi/Nintendo_GWMario_acceso.webp": "0ea3c578c4d3",
-  "SVG/Accesi/Nintendo_GWMario_schermo_acceso.svg": "3dcaf9b6fd57",
-  "SVG/Accesi/Nintendo_GWZelda_acceso.svg": "e63697a426e1",
-  "gallery/thumbs/Accesi/Nintendo_GWZelda_acceso.webp": "fa24893b186a",
-  "SVG/Accesi/Nintendo_GWZelda_schermo_acceso.svg": "c7136b55e259",
-  "SVG/Accesi/Nintendo_GWBros_acceso.svg": "486479ffbb0d",
-  "gallery/thumbs/Accesi/Nintendo_GWBros_acceso.webp": "2ad51b7b4a20",
-  "SVG/Accesi/Nintendo_GWBros_destro_acceso.svg": "c653ca001df2",
-  "SVG/Accesi/Nintendo_GWBros_schermo_acceso.svg": "60043c0a0c4a",
-  "SVG/Accesi/Nintendo_GWBros_sinistro_acceso.svg": "b394c5221518",
-  "SVG/Accesi/Nintendo_GWBoxing_acceso.svg": "95f9933104cd",
-  "gallery/thumbs/Accesi/Nintendo_GWBoxing_acceso.webp": "fad7ef54da4a",
-  "SVG/Accesi/Nintendo_GWBoxing_schermo_acceso.svg": "e211b7c109fd",
   "SVG/Accesi/Nintendo_PokemonMini_Blue_acceso.svg": "e0a854e3aa3d",
   "gallery/thumbs/Accesi/Nintendo_PokemonMini_Blue_acceso.webp": "78640e436cf8",
   "SVG/Accesi/Nintendo_PokemonMini_Blue_comandi_acceso.svg": "65c19a5474b1",
@@ -49021,9 +50212,6 @@ const assetVersions = {
   "SVG/Accesi/Nintendo_Virtual_Boy_acceso.svg": "2d4a57f286f6",
   "gallery/thumbs/Accesi/Nintendo_Virtual_Boy_acceso.webp": "a376a80f436a",
   "SVG/Accesi/Nintendo_Virtual_Boy_schermo_acceso.svg": "14783cac0d42",
-  "SVG/Accesi/Nintendo_GW_DK52_acceso.svg": "00ca50db9574",
-  "gallery/thumbs/Accesi/Nintendo_GW_DK52_acceso.webp": "9da3d1a905ce",
-  "SVG/Accesi/Nintendo_GW_DK52_schermo_acceso.svg": "1230c28cfbcb",
   "SVG/Accesi/Atari_Lynx_I_acceso.svg": "38d88a688434",
   "gallery/thumbs/Accesi/Atari_Lynx_I_acceso.webp": "00edf7396aee",
   "SVG/Accesi/Atari_Lynx_I_comandi_acceso.svg": "3d3a418b7735",
@@ -50840,17 +52028,69 @@ const assetVersions = {
   "gallery/thumbs/Nintendo_GBC_Grape.webp": "ec2e0c01cace",
   "gallery/thumbs/Nintendo_GBC_Kiwi.webp": "e23a3d55ef3b",
   "gallery/thumbs/Nintendo_GBC_Teal.webp": "9a5d53d749ef",
-  "gallery/thumbs/Nintendo_GWBall.webp": "3da4b1e9fa0b",
-  "gallery/thumbs/Nintendo_GWBoxing.webp": "8ef1903d421a",
-  "gallery/thumbs/Nintendo_GWBros.webp": "9862c3c08497",
-  "gallery/thumbs/Nintendo_GWMario.webp": "76c056281bb8",
-  "gallery/thumbs/Nintendo_GWOctopus.webp": "dcfb3ae46d6d",
-  "gallery/thumbs/Nintendo_GWPanorama_DC95.webp": "a96b22ae71f7",
-  "gallery/thumbs/Nintendo_GWPanorama_PG92.webp": "f1b305ea3190",
-  "gallery/thumbs/Nintendo_GWTableTop_CJ71.webp": "f4189ed8d149",
-  "gallery/thumbs/Nintendo_GWTableTop_SM73.webp": "be1862134189",
-  "gallery/thumbs/Nintendo_GWZelda.webp": "b1f50949d2a0",
-  "gallery/thumbs/Nintendo_GW_DK52.webp": "2f89266dfb2f",
+  "gallery/thumbs/Nintendo_GWBall.webp": "17300cecba53",
+  "gallery/thumbs/Nintendo_GWBook_LP57.webp": "1d0016c0135c",
+  "gallery/thumbs/Nintendo_GWBook_TC58.webp": "828cd5c84c27",
+  "gallery/thumbs/Nintendo_GWBoxing.webp": "cba682c04a81",
+  "gallery/thumbs/Nintendo_GWBros.webp": "f413dbba0a9c",
+  "gallery/thumbs/Nintendo_GWCrystal_BF803.webp": "685d48fbde78",
+  "gallery/thumbs/Nintendo_GWCrystal_DR802.webp": "1adbe4a3619b",
+  "gallery/thumbs/Nintendo_GWCrystal_YM801.webp": "ecd135a828b9",
+  "gallery/thumbs/Nintendo_GWDiskun.webp": "cf7b4b49a848",
+  "gallery/thumbs/Nintendo_GWGold_CN07.webp": "e069d759879a",
+  "gallery/thumbs/Nintendo_GWGold_LN08.webp": "3ef1027bd22e",
+  "gallery/thumbs/Nintendo_GWGold_MH06.webp": "6558624aeeba",
+  "gallery/thumbs/Nintendo_GWMario.webp": "5269211ee324",
+  "gallery/thumbs/Nintendo_GWMicro_AK302.webp": "7d11ffdb396c",
+  "gallery/thumbs/Nintendo_GWMicro_HK303.webp": "e82853faa2ef",
+  "gallery/thumbs/Nintendo_GWNewWide_BF107.webp": "44ddc6d489e6",
+  "gallery/thumbs/Nintendo_GWNewWide_DJ101.webp": "eecfb1562fd9",
+  "gallery/thumbs/Nintendo_GWNewWide_DR106.webp": "45ed9a404288",
+  "gallery/thumbs/Nintendo_GWNewWide_MB108.webp": "fa3c3358b160",
+  "gallery/thumbs/Nintendo_GWNewWide_ML102.webp": "7df2073933f6",
+  "gallery/thumbs/Nintendo_GWNewWide_NH103.webp": "0d36cfbebbd7",
+  "gallery/thumbs/Nintendo_GWNewWide_TF104.webp": "726b15f8ea7c",
+  "gallery/thumbs/Nintendo_GWNewWide_YM105.webp": "94ba3c68d50e",
+  "gallery/thumbs/Nintendo_GWOctopus.webp": "15fb0431c4aa",
+  "gallery/thumbs/Nintendo_GWPanorama_CJ93.webp": "8dec3d56dbd8",
+  "gallery/thumbs/Nintendo_GWPanorama_DC95.webp": "722ba252de49",
+  "gallery/thumbs/Nintendo_GWPanorama_MK96.webp": "bad1f718038d",
+  "gallery/thumbs/Nintendo_GWPanorama_PG92.webp": "67be9c4931a2",
+  "gallery/thumbs/Nintendo_GWPanorama_SM91.webp": "a7bbd6d18b07",
+  "gallery/thumbs/Nintendo_GWPanorama_TB94.webp": "64ec537c7f3c",
+  "gallery/thumbs/Nintendo_GWSilver_FL02.webp": "d53df51376db",
+  "gallery/thumbs/Nintendo_GWSilver_IP05.webp": "2be5d9611a18",
+  "gallery/thumbs/Nintendo_GWSilver_MT03.webp": "1347a19f3a46",
+  "gallery/thumbs/Nintendo_GWSilver_RC04.webp": "7b3360c2d4a8",
+  "gallery/thumbs/Nintendo_GWSilver_RGW001.webp": "8105b3ca4a1d",
+  "gallery/thumbs/Nintendo_GWSuperColor_BU201.webp": "df60d4bc6c15",
+  "gallery/thumbs/Nintendo_GWSuperColor_UD202.webp": "285a7cc22a72",
+  "gallery/thumbs/Nintendo_GWTableTop_CJ71.webp": "04893606bcef",
+  "gallery/thumbs/Nintendo_GWTableTop_CM72.webp": "2842afc5040f",
+  "gallery/thumbs/Nintendo_GWTableTop_PG74.webp": "ef392c737502",
+  "gallery/thumbs/Nintendo_GWTableTop_SM73.webp": "5e02ce7508bd",
+  "gallery/thumbs/Nintendo_GWWide_EG26.webp": "451c6d95a859",
+  "gallery/thumbs/Nintendo_GWWide_FP24.webp": "e258a7b99bfe",
+  "gallery/thumbs/Nintendo_GWWide_FR27.webp": "7e0f17dcdd2e",
+  "gallery/thumbs/Nintendo_GWWide_ID29.webp": "5e71b36da899",
+  "gallery/thumbs/Nintendo_GWWide_MC25.webp": "4c109c5f1b54",
+  "gallery/thumbs/Nintendo_GWWide_PP23.webp": "b488a9287b84",
+  "gallery/thumbs/Nintendo_GWWide_PR21.webp": "e4bdccb6e2b6",
+  "gallery/thumbs/Nintendo_GWWide_SP30.webp": "43ab8a6953d4",
+  "gallery/thumbs/Nintendo_GWWide_TL28.webp": "e8cd626d8930",
+  "gallery/thumbs/Nintendo_GWZelda.webp": "ebc649c475df",
+  "gallery/thumbs/Nintendo_GW_BD62.webp": "10502da6d4dd",
+  "gallery/thumbs/Nintendo_GW_BJ60.webp": "f1c4d8892e94",
+  "gallery/thumbs/Nintendo_GW_DK52.webp": "e30b138e7a75",
+  "gallery/thumbs/Nintendo_GW_DM53.webp": "4fda6448acae",
+  "gallery/thumbs/Nintendo_GW_GH54.webp": "0e8ad4007f3c",
+  "gallery/thumbs/Nintendo_GW_JB63.webp": "4d4f5ed27d6c",
+  "gallery/thumbs/Nintendo_GW_JR55.webp": "73ebece02658",
+  "gallery/thumbs/Nintendo_GW_MG61.webp": "79b4342b2188",
+  "gallery/thumbs/Nintendo_GW_MV64.webp": "9cc362e689c1",
+  "gallery/thumbs/Nintendo_GW_OP51.webp": "42859a7b0ceb",
+  "gallery/thumbs/Nintendo_GW_PB59.webp": "1c76cf6e7991",
+  "gallery/thumbs/Nintendo_GW_ZL65.webp": "aacd76072e90",
   "gallery/thumbs/Nintendo_GameBoyLight_Gold.webp": "0765f3269f75",
   "gallery/thumbs/Nintendo_GameBoyLight_SilverLight.webp": "dc1a9499cb4c",
   "gallery/thumbs/Nintendo_GameBoyPocket_Black.webp": "a74aa4583c18",
