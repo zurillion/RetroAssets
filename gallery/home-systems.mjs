@@ -202,3 +202,24 @@ pair("IBM8514",'IBM 8514',{
   percorso: "IBM_PS2_76 IBM_PS2_77 IBM_PS2_85",
   psvga: "IBM_PS2_90XP IBM_PS2_95XP",
 });
+
+pair(null,null,{
+  percorso: "Olivetti_P6066 Olivetti_ETV300 Olivetti_M111 Olivetti_M316 Olivetti_Quaderno_33 Olivetti_Philos_33_Color Olivetti_Echos_44_Color",
+  panel: "Olivetti_P602 Olivetti_P652 Olivetti_P203",
+});
+
+pair("Olivetti20",'Olivetti M20 · 12″',{
+  om20: "Olivetti_M20_BC",
+});
+
+pair("Olivetti24",'Olivetti M24 · 12″',{
+  om24: "Olivetti_M24_SP Olivetti_M19",
+});
+
+pair("Olivetti240",'Olivetti M240 · CRT verde',{
+  om240: "Olivetti_M280 Olivetti_M250 Olivetti_M290_base",
+});
+
+pair("SVGA41",'SVGA 17″',{
+  percorso: "Olivetti_M290_S Olivetti_M380_C Olivetti_M380_XP Olivetti_M300_02 Olivetti_M300_05 Olivetti_PCS_286 Olivetti_PCS_386SX Olivetti_PCS_86 Olivetti_PCS_11 Olivetti_M4_464S",
+});

@@ -76,7 +76,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 1153 disegni, varianti comprese. Su 674 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 466 hanno il display integrato. Su Programma 101, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1179 disegni, varianti comprese. Su 690 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 473 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -274,10 +274,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Uscita | Modelli e fonti |
 |---|---|
 | Ottobre 1965 | [Olivetti Programma 101](https://zurillion.github.io/RetroAssets/#Olivetti_P101) · [Tavola e fonti](PERCORSI.md) |
+| 1967 | [Olivetti Programma 203](https://zurillion.github.io/RetroAssets/#Olivetti_P203) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1971 | [Olivetti P602](https://zurillion.github.io/RetroAssets/#Olivetti_P602) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Settembre 1971 | [Kenbak-1](https://zurillion.github.io/RetroAssets/#Kenbak_1) · [Tavola e fonti](PERCORSI2.md) |
 | Settembre 1972 | [Magnavox Odyssey](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey) · [Configurazione e fonti](CONSOLE.md) |
 | 1973 | [Xerox Alto](https://zurillion.github.io/RetroAssets/#Xerox_Alto) · [Tavola e fonti](PERCORSI.md) |
 | 1973 | [R2E Micral N](https://zurillion.github.io/RetroAssets/#R2E_Micral_N) · [Tavola e fonti](PERCORSI.md) |
+| 1973 | [Olivetti P652](https://zurillion.github.io/RetroAssets/#Olivetti_P652) · [Tavola e fonti](SERIE3.md#olivetti) |
 | 1974 | [Zanussi Ping-O-Tronic](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Zanussi_Ping_O_Tronic) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1975 | [Atari Home Pong](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Home_Pong) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1975 | [IBM 5100](https://zurillion.github.io/RetroAssets/#IBM_5100) · [Tavola e fonti](PERCORSI.md) |
@@ -300,6 +303,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1978 | [TRS-80 Model I · Expansion Interface](https://zurillion.github.io/RetroAssets/#TRS-80_Expanded) · Configurazione espansa con due Mini Disk, mese incerto. [Fonti](RADIOSHACK.md). |
 | 1978 | [Bally Professional Arcade](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bally_Arcade_Professional) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1978 | [Interton VC 4000](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Interton_VC4000) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
+| 1978 | [Olivetti P6066](https://zurillion.github.io/RetroAssets/#Olivetti_P6066) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Gennaio 1978 | [IBM 5110 Model 1](https://zurillion.github.io/RetroAssets/#IBM_5110_1) · [Tavola e fonti](SERIE3.md#ibm) |
 | Gennaio 1978 | [IBM 5110 Model 2](https://zurillion.github.io/RetroAssets/#IBM_5110_2) · [Tavola e fonti](SERIE3.md#ibm) |
 | Febbraio 1978 | [Science of Cambridge MK14](https://zurillion.github.io/RetroAssets/#Science_of_Cambridge_MK14) · [Tavola e fonti](PERCORSI2.md) |
@@ -359,6 +363,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1982 | [Emerson Arcadia 2001](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Arcadia_Emerson) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1982 | [Entex Adventure Vision](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Entex_Adventure_Vision) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1982 | [Kaypro II](https://zurillion.github.io/RetroAssets/#Kaypro_II) · [Tavola e fonti](PERCORSI.md) |
+| 1982 | [Olivetti M20 BC](https://zurillion.github.io/RetroAssets/#Olivetti_M20_BC) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Aprile 1982 | [ZX Spectrum](https://zurillion.github.io/RetroAssets/#ZX_Spectrum) · [Lancio della famiglia 16K e 48K](https://www.computinghistory.org.uk/pages/cache/FULL-54307.htm). [Issue 1 con gomma chiara e serie successive con gomma scura](https://rk.nvg.ntnu.no/sinclair/computers/zxspectrum/spec48versions.htm). La RAM non si distingue dal colore. Il suffisso 48K conserva il vecchio collegamento. |
 | Aprile 1982 | [GRiD Compass 1101](https://zurillion.github.io/RetroAssets/#GRiD_Compass1101) · [Tavola e fonti](MOBILI.md) |
 | Giugno 1982 | [Nintendo Game & Watch · Donkey Kong](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_DK52) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
@@ -387,6 +392,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1983 | [Sega SC-3000H · Nero](https://zurillion.github.io/RetroAssets/#Sega_SC3000_HNero) · [Tavola e fonti](PERCORSI2.md) |
 | 1983 | [Sega SC-3000H · Bianco](https://zurillion.github.io/RetroAssets/#Sega_SC3000_HBianco) · [Tavola e fonti](PERCORSI2.md) |
 | 1983 | [Memotech MTX512](https://zurillion.github.io/RetroAssets/#Memotech_MTX512) · [Tavola e fonti](PERCORSI2.md) |
+| 1983 | [Olivetti ETV 300](https://zurillion.github.io/RetroAssets/#Olivetti_ETV300) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Gennaio 1983 | [Apple IIe](https://www.apple2history.org/appendix/ahb/ahb3/), [Oric-1](https://www.computinghistory.org.uk/det/57349/Tangerine%20announces%20the%20Oric-1) |
 | Entro febbraio 1983 | [Tastiera DK’Tronics per ZX Spectrum](https://www.computinghistory.org.uk/det/36799/DK%27tronics%20Keyboard%20for%20Spectrum/) |
 | Gennaio 1983 | [Apple Lisa originale](https://zurillion.github.io/RetroAssets/#Lisa_1) · Due lettori Twiggy e ProFile esterno. [Fonte](https://mirrors.apple2.org.za/www.bitsavers.org/pdf/apple/lisa/marketing/Lisa_Sales_Marketing_Binder_Feb84.pdf). |
@@ -454,6 +460,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1985 | [Amstrad CPC 472 senza Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_UK) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1985 | [Amstrad PCW 8512](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_8512) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1985 | [HP Integral PC](https://zurillion.github.io/RetroAssets/#HP_Integral) · [Tavola e fonti](PERCORSI2.md) |
+| 1985 | [Olivetti M24 SP](https://zurillion.github.io/RetroAssets/#Olivetti_M24_SP) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Gennaio 1985 | [NEC PC-8801mkIISR](https://zurillion.github.io/RetroAssets/#NEC_PC8801mkIISR) · [Tavola e fonti](PERCORSI.md) |
 | Marzo 1985 | [Apple IIe Enhanced](https://zurillion.github.io/RetroAssets/#Apple_IIe_Enhanced) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · 65C02 · Spia Enhanced. |
 | Aprile 1985 | [Philips :YES](https://zurillion.github.io/RetroAssets/#Philips_YES) · [Fonti](PHILIPS.md) |
@@ -491,6 +498,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Amstrad CPC 472 con Ñ](https://zurillion.github.io/RetroAssets/#Amstrad_CPC_472_ES) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1986 | [Psion Organiser II CM](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_CM) · [Tavola e fonti](MOBILI.md) |
 | 1986 | [Psion Organiser II XP](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_XP) · [Tavola e fonti](MOBILI.md) |
+| 1986 | [Olivetti M19](https://zurillion.github.io/RetroAssets/#Olivetti_M19) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
@@ -543,6 +551,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1987 | [Amstrad PC1640 HD30](https://zurillion.github.io/RetroAssets/#Amstrad_PC1640_HD30) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1987 | [Macintosh ED](https://zurillion.github.io/RetroAssets/#Macintosh_ED) · [Scheda e fonti](APPLE-GAMMA.md#macintosh-68k) · 512K/800 · M0001D · Platino. Anno indicativo. |
 | 1987 | [Macintosh Plus ED](https://zurillion.github.io/RetroAssets/#Macintosh_Plus_ED) · [Scheda e fonti](APPLE-GAMMA.md#macintosh-68k) · Serie scolastica · Platino. Anno indicativo. |
+| 1987 | [Olivetti M280](https://zurillion.github.io/RetroAssets/#Olivetti_M280) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Gennaio 1987 | [Apple IIe Platinum](https://zurillion.github.io/RetroAssets/#Apple_IIe_Platinum) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · 65C02 · Tastierino numerico. |
 | Marzo 1987 | [Apple Macintosh SE](https://zurillion.github.io/RetroAssets/#Macintosh_SE) · [Due lettori da 800 KB o un lettore e disco rigido](https://macdat.net/macintosh/compactmac/se.php). Per SE e SE/30 è stata scelta la tastiera ADB statunitense [Apple M0116](https://commons.wikimedia.org/wiki/File:Apple_(Standard)_Keyboard_M0116.jpg). Tinte, proporzioni, caratteri e percorso del cavo sono stimati dalle foto. |
 | Marzo 1987 | [Apple Macintosh II](https://zurillion.github.io/RetroAssets/#Macintosh_II) · [Presentato il 2 marzo](https://support.apple.com/en-euro/112188). Cabinet largo con due lettori da 800 KB. Per la serie II le viste mostrano scocca e tastiera USA collegate, con il frontale riportato in basso alla stessa scala. Dimensioni del cabinet dalle schede Apple, tinte, scanalature, scritte e percorso del cavo ADB stimati dalle fotografie. Tastiera Apple M0116 fino al IIfx incluso. |
@@ -570,6 +579,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1988 | [Amstrad PPC512D](https://zurillion.github.io/RetroAssets/#Amstrad_PPC512_D) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1988 | [Amstrad PPC640S](https://zurillion.github.io/RetroAssets/#Amstrad_PPC640_S) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1988 | [Amstrad PPC640D](https://zurillion.github.io/RetroAssets/#Amstrad_PPC640_D) · [Tavola e fonti](AMSTRAD-PC.md) |
+| 1988 | [Olivetti M290](https://zurillion.github.io/RetroAssets/#Olivetti_M290_base) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Giugno 1988 | [Philips NMS 9100 AT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Giugno 1988 | [IBM PS/2 Model 70 · annuncio del 2 giugno](SERIE.md#ibm--personal-system2) |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |
@@ -588,6 +598,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1989 | [Amstrad PC2286/40](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2286) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1989 | [Amstrad PC2386/65](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2386) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1989 | [Psion Organiser II LZ](https://zurillion.github.io/RetroAssets/#Psion_OrganiserII_LZ) · [Tavola e fonti](MOBILI.md) |
+| 1989 | [Olivetti M250](https://zurillion.github.io/RetroAssets/#Olivetti_M250) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1989 | [Olivetti M290S](https://zurillion.github.io/RetroAssets/#Olivetti_M290_S) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1989 | [Olivetti M380 C](https://zurillion.github.io/RetroAssets/#Olivetti_M380_C) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1989 | [Olivetti M380 XP](https://zurillion.github.io/RetroAssets/#Olivetti_M380_XP) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1989 | [Olivetti M300-02](https://zurillion.github.io/RetroAssets/#Olivetti_M300_02) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1989 | [Olivetti PCS 286](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_286) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1989 | [Olivetti M111](https://zurillion.github.io/RetroAssets/#Olivetti_M111) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Gennaio 1989 | [Apple Macintosh SE/30](https://zurillion.github.io/RetroAssets/#Macintosh_SE30) · [Presentato il 19 gennaio](https://everymac.com/systems/apple/mac_classic/specs/mac_se30.html). Cinque feritoie sopra il lettore e sigla accanto alla mela. |
 | Febbraio 1989 | [Fujitsu FM TOWNS](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989) · [Tavola e fonti](PERCORSI.md) |
 | Marzo 1989 | [Apple Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx) · [Presentato il 7 marzo](https://support.apple.com/en-us/112192). Cabinet a tre slot in posizione orizzontale, cinque scanalature sul frontale. |
@@ -620,6 +637,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1990 | [Amstrad ALT-286](https://zurillion.github.io/RetroAssets/#Amstrad_ALT286) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1990 | [Amstrad ALT-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ALT386SX) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1990 | [Macintosh SE SuperDrive](https://zurillion.github.io/RetroAssets/#Macintosh_SE_SuperDrive) · [Scheda e fonti](APPLE-GAMMA.md#macintosh-68k) · Lettore da 1,44 MB e disco interno. Anno indicativo. |
+| 1990 | [Olivetti M300-05](https://zurillion.github.io/RetroAssets/#Olivetti_M300_05) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1990 | [Olivetti PCS 386SX](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_386SX) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1990 | [Olivetti M316](https://zurillion.github.io/RetroAssets/#Olivetti_M316) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Gennaio 1990 | [Atari STacy 2 e 4](https://www.atarimuseum.de/stacy.htm) · disponibilità professionale USA dopo il debutto britannico di dicembre 1989 |
 | Gennaio 1990 | [IBM PS/2 Model 70 486](https://zurillion.github.io/RetroAssets/#IBM_PS2_70_486) · [Tavola e fonti](SERIE3.md#ibm) |
 | Marzo 1990 | [Apple Macintosh IIfx](https://zurillion.github.io/RetroAssets/#Macintosh_IIfx) · [Presentato il 19 marzo](https://support.apple.com/en-ca/112196). Versione con due lettori da 1,44 MB nel cabinet largo a sei slot. |
@@ -654,6 +674,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1991 | [Amstrad ACL-386SX](https://zurillion.github.io/RetroAssets/#Amstrad_ACL386SX) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1991 | [IBM PS/2 N33 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_N33SX) · [Tavola e fonti](SERIE3.md#ibm) |
 | 1991 | [IBM PS/2 N51 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_N51SX) · [Tavola e fonti](SERIE3.md#ibm) |
+| 1991 | [Olivetti PCS 86](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_86) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Febbraio 1991 | [Macintosh Portable Backlit](https://zurillion.github.io/RetroAssets/#Macintosh_Portable_M5126) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_portable_bl.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 6.0.7, trackball. |
 | Marzo 1991 | [NeXTstation Color](https://zurillion.github.io/RetroAssets/#NeXTstationColor) · Prime consegne il 12 marzo, 4096 colori e Sound Box. [Fonti](NEXT.md). |
 | Marzo 1991 | [Amstrad PC4386SX](https://zurillion.github.io/RetroAssets/#Amstrad_PC4386SX) · [Tavola e fonti](AMSTRAD-PC.md) |
@@ -736,6 +757,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1993 | [IBM PS/2 Model 56 486SLC3](https://zurillion.github.io/RetroAssets/#IBM_PS2_56_486) · [Tavola e fonti](SERIE3.md#ibm) |
 | 1993 | [IBM ThinkPad 500](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_500) · [Tavola e fonti](SERIE3.md#ibm) |
 | 1993 | [IBM ThinkPad 220](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_220) · [Tavola e fonti](SERIE3.md#ibm) |
+| 1993 | [Olivetti PCS 11](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_11) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1993 | [Olivetti M4 464S](https://zurillion.github.io/RetroAssets/#Olivetti_M4_464S) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1993 | [Olivetti Quaderno 33](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno_33) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1993 | [Olivetti Philos 33 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Philos_33_Color) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Febbraio 1993 | [Apple Macintosh Color Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Color_Classic) · [Presentato il 10 febbraio](https://support.apple.com/en-by/112200). Per entrambi i Color Classic la scala segue le dimensioni Apple. Il frontale riprende il [modello con adesivo QuickTime](https://www.mac-museum.com/var/media/091cf10/l/1993-macintosh-color-classic_03.jpg). Curvature, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh LC III](https://zurillion.github.io/RetroAssets/#Macintosh_LC_III) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112230). Frontale con scanalatura continua. Per LC, LC II e LC III la scocca segue le misure Apple. Tastiera Apple Keyboard II M0487 USA e frontale in scala. Tinte, feritoie, scritte e percorso del cavo ADB stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh Quadra 800](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_800) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112217). Torre compatta con il vano superiore chiuso e due pulsanti in basso a destra. |
@@ -806,6 +831,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1994 | [Apple Newton MessagePad 110 Developer Edition](https://zurillion.github.io/RetroAssets/#Apple_Newton_Clear) · [Tavola e fonti](MOBILI.md) |
 | 1994 | [Macintosh Performa 576](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_576) · [Scheda e fonti](PERFORMA.md#serie-500) · anno stimato dalla serie 570, targhetta ricostruita. |
 | 1994 | [IBM ThinkPad 360](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_360) · [Tavola e fonti](SERIE3.md#ibm) |
+| 1994 | [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color) · [Tavola e fonti](SERIE3.md#olivetti) |
 | Gennaio 1994 | [Amstrad PC9486](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1994 | [Macintosh Performa 560](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_560) · [Scheda e fonti](PERFORMA.md#serie-500) · Money Edition · Gestione finanziaria. |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |

@@ -382,6 +382,7 @@ for (const card of list) {
       'Sega_SC3000_HNero', 'Sega_SC3000_HBianco', 'Memotech_MTX512',
       'Olivetti_P6060',
       "IBM_PS2_56_486", "IBM_PS2_N33SX", "IBM_PS2_N51SX", "IBM_ThinkPad_500", "IBM_ThinkPad_220", "IBM_ThinkPad_850", "IBM_ThinkPad_360", "IBM_ThinkPad_700C_varianti",
+      "Olivetti_P6066", "Olivetti_P602", "Olivetti_P652", "Olivetti_P203", "Olivetti_ETV300", "Olivetti_M20_BC", "Olivetti_M24_SP", "Olivetti_M19", "Olivetti_M280", "Olivetti_M250", "Olivetti_M290_base", "Olivetti_M290_S", "Olivetti_M380_C", "Olivetti_M380_XP", "Olivetti_M300_02", "Olivetti_M300_05", "Olivetti_PCS_286", "Olivetti_PCS_386SX", "Olivetti_PCS_86", "Olivetti_PCS_11", "Olivetti_M4_464S", "Olivetti_M111", "Olivetti_M316", "Olivetti_Quaderno_33", "Olivetti_Philos_33_Color", "Olivetti_Echos_44_Color", "Olivetti_M20_varianti", "Olivetti_M24_varianti", "Olivetti_M290", "Olivetti_M380", "Olivetti_M300", "Olivetti_PCS", "Olivetti_Quaderno_varianti",
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -732,7 +733,7 @@ for(const id of others){
     checkSymmetry(path,['ponte']);
     check(read(path).toString().match(/id="tasto-\d+"/g)?.length===(id==='Apple_III'?74:75),'Tastiera Apple III · '+id);
   }
-  if (id==='Olivetti_P101' || id==='R2E_Micral_N') {
+  if (['Olivetti_P101','Olivetti_P203','Olivetti_P602','Olivetti_P652','R2E_Micral_N'].includes(id)) {
     const source='SVG/'+id+'.svg';
     check(!!powered[source]?.thumb, 'Accensione assente · '+id);
     if (id==='R2E_Micral_N') {
@@ -1041,6 +1042,32 @@ for(const id of others){
     'IBM_ThinkPad_360': 84,
     'IBM_ThinkPad_365XD': 84,
     'IBM_ThinkPad701C_S': 85,
+    'Olivetti_P6066': 98,
+    'Olivetti_P602': 44,
+    'Olivetti_P652': 50,
+    'Olivetti_P203': 52,
+    'Olivetti_ETV300': 52,
+    'Olivetti_M20_BC': 72,
+    'Olivetti_M24_SP': 102,
+    'Olivetti_M19': 102,
+    'Olivetti_M280': 102,
+    'Olivetti_M250': 102,
+    'Olivetti_M290_base': 102,
+    'Olivetti_M290_S': 102,
+    'Olivetti_M380_C': 102,
+    'Olivetti_M380_XP': 102,
+    'Olivetti_M300_02': 102,
+    'Olivetti_M300_05': 102,
+    'Olivetti_PCS_286': 102,
+    'Olivetti_PCS_386SX': 102,
+    'Olivetti_PCS_86': 102,
+    'Olivetti_PCS_11': 102,
+    'Olivetti_M4_464S': 102,
+    'Olivetti_M111': 79,
+    'Olivetti_M316': 96,
+    'Olivetti_Quaderno_33': 64,
+    'Olivetti_Philos_33_Color': 96,
+    'Olivetti_Echos_44_Color': 79,
     // fine percorsi
   };
   if (seriesKeys[id]) {

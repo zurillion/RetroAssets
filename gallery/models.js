@@ -1,5 +1,22 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Olivetti_P6066", "Olivetti", "Olivetti P6066", "#c4d2cc", "", "", "Ivrea P6066 Plasma a 32 caratteri · BASIC", "QWERTY · BASIC"],
+  ["Olivetti_P602", "Olivetti", "Olivetti P602", "#d4c6b7", "", "", "Ivrea P602 Calcolatore programmabile · scheda magnetica", "Tastiera di calcolo"],
+  ["Olivetti_P652", "Olivetti", "Olivetti P652", "#aec4da", "", "", "Ivrea P652 Calcolatore programmabile · scheda magnetica", "Tastiera di calcolo"],
+  ["Olivetti_P203", "Olivetti", "Olivetti Programma 203", "#c4d2cc", "", "", "Ivrea Programma 203 Tekne 3 · unità di calcolo della famiglia P101", "Italia · QZERTY"],
+  ["Olivetti_ETV300", "Olivetti", "Olivetti ETV 300", "#d6b3ac", "", "", "Ivrea ETV 300 Videoscrittura · ET 225", "Italia · QZERTY"],
+  ["Olivetti_M19", "Olivetti", "Olivetti M19", "#d6b3ac", "", "", "Ivrea M19 8088 · 4,77 MHz", "Internazionale"],
+  ["Olivetti_M280", "Olivetti", "Olivetti M280", "#d6b3ac", "", "", "Ivrea M280 80286", "Italia · QWERTY"],
+  ["Olivetti_M250", "Olivetti", "Olivetti M250", "#d4c6b7", "", "", "Ivrea M250 80286", "Italia · QWERTY"],
+  ["Olivetti_M4_464S", "Olivetti", "Olivetti M4 464S", "#c4d2cc", "", "", "Ivrea M4 464S 80486", "Italia · QWERTY"],
+  ["Olivetti_M111", "Olivetti", "Olivetti M111", "#c4d2cc", "", "", "Ivrea M111 NEC V30", "Italia · QWERTY"],
+  ["Olivetti_M316", "Olivetti", "Olivetti M316", "#aec4da", "", "", "Ivrea M316 Portatile 386SX", "Italia · QWERTY"],
+  ["Olivetti_Philos_33_Color", "Olivetti", "Olivetti Philos 33 Color", "#aec4da", "", "", "Ivrea Philos 33 Color LCD a colori", "Italia · QWERTY"],
+  ["Olivetti_Echos_44_Color", "Olivetti", "Olivetti Echos 44 Color", "#c2bfd6", "", "", "Ivrea Echos 44 Color LCD a colori", "Italia · QWERTY"],
+  ["Olivetti_M290", "Olivetti", "Olivetti M290", "#c4d2cc", "", "", "Ivrea M290 80286", "Italia · QWERTY"],
+  ["Olivetti_M380", "Olivetti", "Olivetti M380", "#d4c6b7", "", "", "Ivrea M380 C 80386", "Italia · QWERTY"],
+  ["Olivetti_M300", "Olivetti", "Olivetti M300", "#aec4da", "", "", "Ivrea M300-02 386SX", "Italia · QWERTY"],
+  ["Olivetti_PCS", "Olivetti", "Olivetti PCS", "#c2bfd6", "", "", "Ivrea PCS 286 80286", "Italia · QWERTY"],
   ["IBM_5120", "IBM", "IBM 5120", "#c7d7e5", "", "", "IBM 5110 3 Computing System PALM APL BASIC", "USA · APL e BASIC"],
   ["IBM_5162", "IBM", "IBM PC XT 286 5162", "#c7d7e5", "", "", "80286 · unità da 5¼″", "USA"],
   ["IBM_PS2_40SX", "IBM", "IBM PS/2 Model 40 SX", "#bbd1da", "", "", "Personal System/2 386SX · ISA 40SX desktop", "USA"],
@@ -667,6 +684,36 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  "Olivetti_M20": {pageId:"Olivetti_M20_varianti", cover:"", comparison:"targhetta", modelPrefix:"Olivetti", variants:[
+    ["", "M20 ST", "#d4c6b7", "Scientific Technical · PCOS", "USA · ASCII + BASIC"],
+    ["BC", "M20 BC", "#d4c6b7", "Business Computer · PCOS", "USA · ASCII", "Ivrea M20 BC Business Computer · PCOS"],
+  ]},
+  "Olivetti_M24": {pageId:"Olivetti_M24_varianti", cover:"", comparison:"targhetta", modelPrefix:"Olivetti", variants:[
+    ["", "M24", "#d4c6b7", "8086 · 8 MHz", "Internazionale"],
+    ["SP", "M24 SP", "#d4c6b7", "8086 · 10 MHz", "Internazionale", "Ivrea M24 SP 8086 · 10 MHz"],
+  ]},
+  "Olivetti_M290": {cover:"base", comparison:"targhetta", modelPrefix:"Olivetti", variants:[
+    ["base", "M290", "#c4d2cc", "80286", "Italia · QWERTY", "Ivrea M290 80286"],
+    ["S", "M290S", "#aec4da", "80286", "Italia · QWERTY", "Ivrea M290S 80286"],
+  ]},
+  "Olivetti_M380": {cover:"C", comparison:"targhetta", modelPrefix:"Olivetti", variants:[
+    ["C", "M380 C", "#d4c6b7", "80386", "Italia · QWERTY", "Ivrea M380 C 80386"],
+    ["XP", "M380 XP", "#d4c6b7", "80386", "Italia · QWERTY", "Ivrea M380 XP 80386"],
+  ]},
+  "Olivetti_M300": {cover:"02", comparison:"targhetta", modelPrefix:"Olivetti", variants:[
+    ["02", "M300-02", "#aec4da", "386SX", "Italia · QWERTY", "Ivrea M300-02 386SX"],
+    ["05", "M300-05", "#d6b3ac", "386SX", "Italia · QWERTY", "Ivrea M300-05 386SX"],
+  ]},
+  "Olivetti_PCS": {cover:"286", comparison:"targhetta", modelPrefix:"Olivetti", variants:[
+    ["286", "PCS 286", "#c2bfd6", "80286", "Italia · QWERTY", "Ivrea PCS 286 80286"],
+    ["386SX", "PCS 386SX", "#c2bfd6", "386SX", "Italia · QWERTY", "Ivrea PCS 386SX 386SX"],
+    ["86", "PCS 86", "#aec4da", "8086", "Italia · QWERTY", "Ivrea PCS 86 8086"],
+    ["11", "PCS 11", "#c2bfd6", "386SX", "Italia · QWERTY", "Ivrea PCS 11 386SX"],
+  ]},
+  "Olivetti_Quaderno": {pageId:"Olivetti_Quaderno_varianti", cover:"", comparison:"schermo", modelPrefix:"Olivetti", variants:[
+    ["", "Quaderno", "#d4c6b7", "V30 · A5", "Italia · QWERTY"],
+    ["33", "Quaderno 33", "#d4c6b7", "386SX · A5", "Italia · QWERTY", "Ivrea Quaderno 33 386SX · A5"],
+  ]},
   "IBM_5110": {cover:"1", comparison:"comandi", modelPrefix:"IBM 5110", variants:[
     ["1", "Model 1", "#c7d7e5", "Model 1 · cartuccia a nastro", "USA · APL e BASIC", "IBM 5110 1 Computing System PALM APL BASIC"],
     ["2", "Model 2", "#c7d7e5", "Model 2 · senza nastro", "USA · APL e BASIC", "IBM 5110 2 Computing System PALM APL BASIC"],
@@ -2096,6 +2143,32 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Olivetti_P6066': '1978',
+  'Olivetti_P602': '1971',
+  'Olivetti_P652': '1973',
+  'Olivetti_P203': '1967',
+  'Olivetti_ETV300': '1983',
+  'Olivetti_M20_BC': '1982',
+  'Olivetti_M24_SP': '1985',
+  'Olivetti_M19': '1986',
+  'Olivetti_M280': '1987',
+  'Olivetti_M250': '1989',
+  'Olivetti_M290_base': '1988',
+  'Olivetti_M290_S': '1989',
+  'Olivetti_M380_C': '1989',
+  'Olivetti_M380_XP': '1989',
+  'Olivetti_M300_02': '1989',
+  'Olivetti_M300_05': '1990',
+  'Olivetti_PCS_286': '1989',
+  'Olivetti_PCS_386SX': '1990',
+  'Olivetti_PCS_86': '1991',
+  'Olivetti_PCS_11': '1993',
+  'Olivetti_M4_464S': '1993',
+  'Olivetti_M111': '1989',
+  'Olivetti_M316': '1990',
+  'Olivetti_Quaderno_33': '1993',
+  'Olivetti_Philos_33_Color': '1993',
+  'Olivetti_Echos_44_Color': '1994',
   'IBM_5110_1': '1978-01',
   'IBM_5110_2': '1978-01',
   'IBM_5120': '1980-02',

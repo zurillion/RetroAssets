@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 442 computer con tastiera separata e 367 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 458 computer con tastiera separata e 377 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -166,6 +166,22 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [IBM PS/2 Model 35 SLC](https://zurillion.github.io/RetroAssets/#IBM_PS2_35_SLC/tastiera) | 492 | 406 | 121,2% |
 | [IBM PS/2 P70](https://zurillion.github.io/RetroAssets/#IBM_PS2_Portable_P70/tastiera) | 466 | 465 | 100,2% |
 | [IBM PS/2 P75](https://zurillion.github.io/RetroAssets/#IBM_PS2_Portable_P75/tastiera) | 466 | 465 | 100,2% |
+| [Olivetti ETV 300](https://zurillion.github.io/RetroAssets/#Olivetti_ETV300/tastiera) | 392 | 505 | 77,6% |
+| [Olivetti M24 SP](https://zurillion.github.io/RetroAssets/#Olivetti_M24_SP/tastiera) | 468 | 398 | 117,6% |
+| [Olivetti M19](https://zurillion.github.io/RetroAssets/#Olivetti_M19/tastiera) | 468 | 398 | 117,6% |
+| [Olivetti M280](https://zurillion.github.io/RetroAssets/#Olivetti_M280/tastiera) | 468 | 360 | 130,0% |
+| [Olivetti M250](https://zurillion.github.io/RetroAssets/#Olivetti_M250/tastiera) | 468 | 360 | 130,0% |
+| [Olivetti M290](https://zurillion.github.io/RetroAssets/#Olivetti_M290_base/tastiera) | 468 | 360 | 130,0% |
+| [Olivetti M290S](https://zurillion.github.io/RetroAssets/#Olivetti_M290_S/tastiera) | 468 | 360 | 130,0% |
+| [Olivetti M380 C](https://zurillion.github.io/RetroAssets/#Olivetti_M380_C/tastiera) | 468 | 421 | 111,2% |
+| [Olivetti M380 XP](https://zurillion.github.io/RetroAssets/#Olivetti_M380_XP/tastiera) | 468 | 421 | 111,2% |
+| [Olivetti M300-02](https://zurillion.github.io/RetroAssets/#Olivetti_M300_02/tastiera) | 468 | 363 | 128,9% |
+| [Olivetti M300-05](https://zurillion.github.io/RetroAssets/#Olivetti_M300_05/tastiera) | 468 | 363 | 128,9% |
+| [Olivetti PCS 286](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_286/tastiera) | 468 | 363 | 128,9% |
+| [Olivetti PCS 386SX](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_386SX/tastiera) | 468 | 363 | 128,9% |
+| [Olivetti PCS 86](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_86/tastiera) | 468 | 363 | 128,9% |
+| [Olivetti PCS 11](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_11/tastiera) | 468 | 363 | 128,9% |
+| [Olivetti M4 464S](https://zurillion.github.io/RetroAssets/#Olivetti_M4_464S/tastiera) | 468 | 363 | 128,9% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -770,6 +786,16 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [IBM ThinkPad 360](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_360/tastiera) | 285 | 297 | 96,0% |
 | [IBM ThinkPad 365XD](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_365XD/tastiera) | 285 | 297 | 96,0% |
 | [IBM ThinkPad 701CS](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C_S/tastiera) | 292 | 246 | 118,7% |
+| [Olivetti P6066](https://zurillion.github.io/RetroAssets/#Olivetti_P6066/tastiera) | 477 | 650 | 73,4% |
+| [Olivetti P602](https://zurillion.github.io/RetroAssets/#Olivetti_P602/tastiera) | 217 | 470 | 46,2% |
+| [Olivetti P652](https://zurillion.github.io/RetroAssets/#Olivetti_P652/tastiera) | 217 | 470 | 46,2% |
+| [Olivetti Programma 203](https://zurillion.github.io/RetroAssets/#Olivetti_P203/tastiera) | 392 | 910 | 43,1% |
+| [Olivetti M20 BC](https://zurillion.github.io/RetroAssets/#Olivetti_M20_BC/tastiera) | 380 | 430 | 88,4% |
+| [Olivetti M111](https://zurillion.github.io/RetroAssets/#Olivetti_M111/tastiera) | 294 | 313 | 93,9% |
+| [Olivetti M316](https://zurillion.github.io/RetroAssets/#Olivetti_M316/tastiera) | 291 | 310 | 93,9% |
+| [Olivetti Quaderno 33](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno_33/tastiera) | 198 | 210 | 94,3% |
+| [Olivetti Philos 33 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Philos_33_Color/tastiera) | 284 | 303 | 93,7% |
+| [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color/tastiera) | 286 | 305 | 93,8% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

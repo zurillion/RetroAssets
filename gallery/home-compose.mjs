@@ -26,6 +26,21 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  'Olivetti_M24_SP':[335],
+  'Olivetti_M19':[335],
+  'Olivetti_M280':[340],
+  'Olivetti_M250':[340],
+  'Olivetti_M290_base':[340],
+  'Olivetti_M290_S':[420],
+  'Olivetti_M380_C':[420],
+  'Olivetti_M380_XP':[420],
+  'Olivetti_M300_02':[420],
+  'Olivetti_M300_05':[420],
+  'Olivetti_PCS_286':[420],
+  'Olivetti_PCS_386SX':[420],
+  'Olivetti_PCS_86':[420],
+  'Olivetti_PCS_11':[420],
+  'Olivetti_M4_464S':[420],
   'IBM_5162':[405],
   'IBM_PS2_30_286':[329, false, true],
   'IBM_PS2_35_SX':[329, false, true],
@@ -199,7 +214,7 @@ export function homeStation(id,view) {
       '<clipPath id="passaggio"><path d="M192 420H245V580H80V529H192Z"/></clipPath>'+
       '<g clip-path="url(#passaggio)"><g transform="translate(165 0)">'+cord.at(444)+'</g></g>'+keyboard+'</svg>\n';
   }
-  if (id==='Olivetti_M20') {
+  if (id==='Olivetti_M20' || id==='Olivetti_M20_BC') {
     // La base e il CRT dell’M20 condividono la proiezione e l’origine verticale.
     const tv=device('gallery/monitors/'+view.display,'crt',null,1);
     const pc=device('SVG/'+id,'pc',null,1);
@@ -261,6 +276,7 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+    "Olivetti_M20_BC":860,
     'Philips_VG-8000_Philips':800, 'Philips_VG-8000_Phonola':800,
     'Philips_VG-8010_Philips':800, 'Philips_VG-8010_Phonola':800, 'Philips_VG-8010_FR':800,
     'Philips_VG-8020_Phonola':800, Philips_NMS8220:800,

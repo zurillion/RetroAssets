@@ -193,3 +193,113 @@ Display a colori. Lettore CD e poggiapolsi profondo. [Fonte](https://groups.csai
 ### [IBM ThinkPad 365XD](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_365XD) · Maggio 1996
 
 Display a colori. Lettore CD e poggiapolsi profondo. [Fonte](https://oldthinkpad.com/static/pdf/twbook.pdf#page=21) · [Riscontro 1](https://pt.wallapop.com/item/portatil-ibm-thinkpad-365-xd-vintage-708572487)
+
+## Olivetti
+
+Le macchine da tavolo programmabili sono disegnate con carta e comandi di calcolo. Su P203, P602 e P652 il comando di accensione interviene sulle spie. La configurazione ETV 300 mostra un sistema di videoscrittura. Per i PC ho usato tastiere di generazione coerente, secondo la disponibilità delle fotografie. I monitor sono abbinamenti illustrativi. La sigla commerciale da sola non identifica sempre quali unità e quale layout fossero montati.
+
+La documentazione della [Fondazione Natale Capellaro](https://www.museotecnologicamente.it/olivetti-p203-1967/) e le [fotografie dell’Archivio Storico Olivetti](https://www.storiaolivetti.it/immagine/1281/) permettono di confrontare le due estremità del percorso. Le fonti divergono su alcuni anni, in particolare per la P6066. Le varianti con solo il disco sostituito non sono aggiunte senza un riscontro commerciale.
+
+### [Olivetti Programma 203](https://zurillion.github.io/RetroAssets/#Olivetti_P203) · 1967
+
+Tavola funzionale dei due moduli della P203. La Tekne 3 con carrello è accostata alla sezione programmabile derivata dalla Programma 101. L’ingombro del mobile è stimato. [Fonte](https://www.museotecnologicamente.it/olivetti-p203-1967/) · [Riscontro 1](https://onlinesammlung.museumsstiftung.de/detail/collection/5b195a53-7db3-4445-8d99-a419d48ee0ef)
+
+### [Olivetti P602](https://zurillion.github.io/RetroAssets/#Olivetti_P602) · 1971
+
+Il gruppo azzurro e rosso attraversa il piano dei comandi. La stampante occupa il modulo sinistro. Legende di programmazione parzialmente interpretate. [Fonte](https://ceres.mcu.es/pages/ResultSearch?MuseumsRolSearch=18&MuseumsSearch=&hipertextSearch=1&listaMuseos=null&search=simpleSelection&simpleSearch=0&txtSimpleSearch=Olivetti+P602) · [Riscontro 1](https://www.1000bit.it/scheda.asp?id=644)
+
+### [Olivetti P652](https://zurillion.github.io/RetroAssets/#Olivetti_P652) · 1973
+
+Blocco numerico ocra, comandi sul piano centrale e lettore di schede. Legende di programmazione parzialmente interpretate. [Fonte](https://www.museotecnologicamente.it/olivetti-p-652-1965/) · [Riscontro 1](https://www.liveauctioneers.com/price-result/olivetti-p-652-personal-computer-1973/)
+
+### [Olivetti P6066](https://zurillion.github.io/RetroAssets/#Olivetti_P6066) · 1978
+
+Coperchio chiaro, plancia scura e unità integrate. La cronologia segue il 1978 dell’archivio Olivetti. Il museo di Prato anticipa la produzione al 1977. [Fonte](https://www.museodelcalcolatore.it/singolo.php?cod=16&ord=4) · [Riscontro 1](https://www.storiaolivetti.it/immagine/1992/) · [Riscontro 2](https://www.catawiki.com/en/l/56303923-olivetti-rare-vintage-computer-model-p6066-printer-model-pr-2400)
+
+### [Olivetti M20 BC](https://zurillion.github.io/RetroAssets/#Olivetti_M20_BC) · 1982
+
+Targhetta BC rossa. Sono conservati il telaio a cuneo, i due lettori e il monitor orientabile della serie M20. [Fonte](https://www.esocop.org/model.php?id=452) · [Riscontro 1](https://mupin.it/olivetti-m20/)
+
+### [Olivetti ETV 300](https://zurillion.github.io/RetroAssets/#Olivetti_ETV300) · 1983
+
+Sistema di videoscrittura con CRT a fosfori verdi, unità a due floppy e macchina per scrivere ET 225 collegata. [Fonte](https://collection.sciencemuseumgroup.org.uk/objects/co38496/olivetti-et225-etv-300-word-processor-system) · [Riscontro 1](https://www.pinterest.com/pin/349451252330006628/)
+
+### [Olivetti M24 SP](https://zurillion.github.io/RetroAssets/#Olivetti_M24_SP) · 1985
+
+Frontale antracite, tastiera con fascia superiore scura e lettore da 5¼″. [Fonte](https://archivio.unita.news/assets/derived/1985/09/19/issue_full.pdf#page=19) · [Riscontro 1](https://www.sba.unipi.it/it/olivetti-m24-sp)
+
+### [Olivetti M19](https://zurillion.github.io/RetroAssets/#Olivetti_M19) · 1986
+
+Due lettori affiancati e presa d’aria alla base. [Fonte](https://www.museodelcalcolatore.it/singolo.php?cod=127) · [Riscontro 1](https://www.sba.unipi.it/it/olivetti-m19)
+
+### [Olivetti M280](https://zurillion.github.io/RetroAssets/#Olivetti_M280) · 1987
+
+Fascia comandi orizzontale, spie affiancate e sportelli sul lato destro. [Fonte](https://www.museodelcalcolatore.it/singolo.php?cod=44&ord=1) · [Riscontro 1](https://www.museodelcalcolatore.it/singolo.php?cod=44)
+
+### [Olivetti M290](https://zurillion.github.io/RetroAssets/#Olivetti_M290_base) · 1988
+
+Fascia inferiore a feritoie verticali e vani sovrapposti. La configurazione illustrata impiega un lettore da 3½″. [Fonte](https://www.museodelcalcolatore.it/oli_singolo.php?cod=332&ord=1) · [Riscontro 1](https://www.computinghistory.org.uk/det/41372/Olivetti-M290/)
+
+### [Olivetti M250](https://zurillion.github.io/RetroAssets/#Olivetti_M250) · 1989
+
+Fascia comandi orizzontale, spie affiancate e sportelli sul lato destro. [Fonte](https://www.iser.fau.de/2024/05/27/neuzugang-olivetti-m250/)
+
+### [Olivetti M290S](https://zurillion.github.io/RetroAssets/#Olivetti_M290_S) · 1989
+
+Fascia inferiore a feritoie verticali e vani sovrapposti. La configurazione illustrata impiega un lettore da 3½″. [Fonte](https://www.museodelcalcolatore.it/singolo.php?cod=106) · [Riscontro 1](https://www.computinghistory.org.uk/det/16711/Olivetti-M290S/)
+
+### [Olivetti M380 C](https://zurillion.github.io/RetroAssets/#Olivetti_M380_C) · 1989
+
+Fascia inferiore a feritoie verticali e vani sovrapposti. La configurazione illustrata impiega il floppy da 5¼″. [Fonte](https://www.museodelcalcolatore.it/oli_singolo.php?cod=353&ord=1) · [Riscontro 1](https://www.computinghistory.org.uk/det/11088/Olivetti-M380-C-%28Pandora-Project%29/)
+
+### [Olivetti M380 XP](https://zurillion.github.io/RetroAssets/#Olivetti_M380_XP) · 1989
+
+Fascia inferiore a feritoie verticali e vani sovrapposti. La configurazione illustrata impiega un lettore da 3½″. [Fonte](https://www.vintads.it/file.php?cod=3482) · [Riscontro 1](https://www.museodelcalcolatore.it/oli_singolo.php?cod=353&ord=1)
+
+### [Olivetti M300-02](https://zurillion.github.io/RetroAssets/#Olivetti_M300_02) · 1989
+
+Desktop compatto con lettore da 3½″. I particolari del frontale e la disposizione delle baie sono ricostruiti per famiglia. [Fonte](https://www.museodelcalcolatore.it/oli_singolo.php?cod=352&ord=1) · [Riscontro 1](https://olivrea.de/olivetti-m300-02/)
+
+### [Olivetti PCS 286](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_286) · 1989
+
+Desktop compatto con lettore da 3½″. I particolari del frontale e la disposizione delle baie sono ricostruiti per famiglia. [Fonte](https://museo.isii.it/pcs286-olivetti/) · [Riscontro 1](https://medium.com/intersectionality/my-first-encounter-with-a-computer-and-how-i-nearly-destroyed-it-b82a1fdf9b98)
+
+### [Olivetti M111](https://zurillion.github.io/RetroAssets/#Olivetti_M111) · 1989
+
+Pannello monocromatico e base con tastiera italiana. Stime per tastiera, spessore e indicatori. [Fonte](https://www.museodelcalcolatore.it/singolo.php?cod=50)
+
+### [Olivetti M300-05](https://zurillion.github.io/RetroAssets/#Olivetti_M300_05) · 1990
+
+Desktop compatto con lettore da 3½″. I particolari del frontale e la disposizione delle baie sono ricostruiti per famiglia. [Fonte](https://arvutimuuseum.ee/co00029/) · [Riscontro 1](https://olivrea.de/olivetti-m300/)
+
+### [Olivetti PCS 386SX](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_386SX) · 1990
+
+Desktop compatto con lettore da 3½″. I particolari del frontale e la disposizione delle baie sono ricostruiti per famiglia. [Fonte](https://www.vintads.it/file.php?cod=3489) · [Riscontro 1](https://pcrebuilding.altervista.org/1/19/TECHNET/Olivetti%2BPCS%2B386%2BSX%3A%2Bdisassemblaggio.html)
+
+### [Olivetti M316](https://zurillion.github.io/RetroAssets/#Olivetti_M316) · 1990
+
+Pannello monocromatico e base con tastiera italiana. Stime per tastiera, spessore e indicatori. [Fonte](https://www.museodelcalcolatore.it/oli_singolo.php?cod=351&ord=1) · [Riscontro 1](https://www.ebay.com/b/Olivetti-Vintage-Computers-Mainframes/162075/bn_27473882)
+
+### [Olivetti PCS 86](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_86) · 1991
+
+Desktop compatto con lettore da 3½″. I particolari del frontale e la disposizione delle baie sono ricostruiti per famiglia. [Fonte](https://olivettimemorial.altervista.org/?p=501) · [Riscontro 1](https://es.wallapop.com/item/ordenador-olivetti-pcs86-1116901175)
+
+### [Olivetti PCS 11](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_11) · 1993
+
+Desktop compatto con lettore da 3½″. I particolari del frontale e la disposizione delle baie sono ricostruiti per famiglia. [Fonte](https://www.museodelcalcolatore.it/singolo.php?cod=108) · [Riscontro 1](https://www.wda-fr.org/forum/viewtopic.php?t=1058)
+
+### [Olivetti M4 464S](https://zurillion.github.io/RetroAssets/#Olivetti_M4_464S) · 1993
+
+Desktop compatto con lettore da 3½″. I particolari del frontale e la disposizione delle baie sono ricostruiti per famiglia. [Fonte](https://www.1000bit.it/scheda.asp?id=1884) · [Riscontro 1](https://olivrea.de/olivetti-m4-464/)
+
+### [Olivetti Quaderno 33](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno_33) · 1993
+
+La versione 33 porta il tastierino a sinistra e il dispositivo di puntamento a destra, sopra le lettere. [Fonte](https://www.storiaolivetti.it/immagine/1281/)
+
+### [Olivetti Philos 33 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Philos_33_Color) · 1993
+
+Pannello a colori e base con tastiera italiana. Stime per tastiera, spessore e indicatori. [Fonte](https://www.museotecnologicamente.it/olivetti-philos-33-color-1993/) · [Riscontro 1](https://www.mi.sanu.ac.rs/novi_sajt/muzej/Philos44.php)
+
+### [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color) · 1994
+
+Pannello a colori e base con tastiera italiana. Stime per tastiera, spessore e indicatori. [Fonte](https://artsandculture.google.com/asset/associazione-archivio-storico-olivetti-computer-portatile-olivetti-echos-design-di-michele-de-lucchi/lgFMn9ltoAcUKg?hl=it) · [Riscontro 1](https://www.domusweb.it/it/speciali/guest-editor/michele-de-lucchi/gallery/2018/11/26/michele-bauman.html)

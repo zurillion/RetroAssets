@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Olivetti](SERIE3.md#olivetti) · Mese da confermare per Olivetti P6066, Olivetti P602, Olivetti P652, Olivetti Programma 203, Olivetti ETV 300, Olivetti M20 BC, Olivetti M24 SP, Olivetti M19, Olivetti M280, Olivetti M250, Olivetti M290, Olivetti M290S, Olivetti M380 C, Olivetti M380 XP, Olivetti M300-02, Olivetti M300-05, Olivetti PCS 286, Olivetti PCS 386SX, Olivetti PCS 86, Olivetti PCS 11, Olivetti M4 464S, Olivetti M111, Olivetti M316, Olivetti Quaderno 33, Olivetti Philos 33 Color, Olivetti Echos 44 Color. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
+
 - [IBM](SERIE3.md#ibm) · Mese da confermare per IBM PS/2 Model 56 486SLC3, IBM PS/2 N33 SX, IBM PS/2 N51 SX, IBM ThinkPad 500, IBM ThinkPad 220, IBM ThinkPad 850, IBM ThinkPad 360. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
 
 - [Gamma Apple](APPLE-GAMMA.md) · Manca il mese per Europlus e Bell & Howell. La presenza dei Macintosh ED, Plus ED e SE SuperDrive è attestata con precisione diversa a seconda del mercato. Per LC 630 e 9500/132 la cronologia segue il documento Apple sulle presentazioni. Restano da verificare alcune serigrafie dei Power Macintosh venduti in Giappone, la posizione del marchio DOS sul Quadra 610 e i vani opzionali sui server. Gli schermi riproducono scene illustrative.

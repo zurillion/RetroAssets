@@ -65,6 +65,23 @@ export const percorsi = {
   'IBM_ThinkPad_365XD': ["winretro", 800, 600, "Windows 95", "#067e7e", ""],
   'IBM_ThinkPad_700T': ["penpoint", 640, 480, "PenPoint · Notebook", "#a6ac9c", ""],
   'IBM_ThinkPad701C_S': ["winretro", 640, 480, "Windows 3.11", "#297484", ""],
+  'Olivetti_P6066': ["p6060", 256, 16, "Plasma · 32 caratteri", "#280e08", ""],
+  'Olivetti_ETV300': ["terminal47", 640, 400, "OLIVETTI ETV 300//   1    DOCUMENTI/   2    ARCHIVIO/   3    STAMPA//   _", "#10211c", "#88f7a5"],
+  'Olivetti_M290_S': ["command", 640, 400, "MS-DOS 4.01", "#0c1015", "#d8d9d1"],
+  'Olivetti_M380_C': ["command", 640, 400, "MS-DOS 4.01", "#0c1015", "#d8d9d1"],
+  'Olivetti_M380_XP': ["command", 640, 400, "MS-DOS 4.01", "#0c1015", "#d8d9d1"],
+  'Olivetti_M300_02': ["command", 640, 400, "MS-DOS 4.01", "#0c1015", "#d8d9d1"],
+  'Olivetti_M300_05': ["command", 640, 400, "MS-DOS 4.01", "#0c1015", "#d8d9d1"],
+  'Olivetti_PCS_286': ["command", 640, 400, "MS-DOS 4.01", "#0c1015", "#d8d9d1"],
+  'Olivetti_PCS_386SX': ["command", 640, 400, "MS-DOS 4.01", "#0c1015", "#d8d9d1"],
+  'Olivetti_PCS_86': ["command", 640, 400, "MS-DOS 4.01", "#0c1015", "#d8d9d1"],
+  'Olivetti_PCS_11': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Olivetti_M4_464S': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Olivetti_M111': ["command", 640, 200, "MS-DOS 3.30", "#a0aa98", "#1c3135"],
+  'Olivetti_M316': ["command", 640, 480, "MS-DOS 4.01", "#a0aa98", "#1c3135"],
+  'Olivetti_Quaderno_33': ["command", 640, 480, "MS-DOS 5.00", "#699ed1", "#233657"],
+  'Olivetti_Philos_33_Color': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Olivetti_Echos_44_Color': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   // profili
 };
 
