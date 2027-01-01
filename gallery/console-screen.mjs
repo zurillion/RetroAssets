@@ -22,6 +22,18 @@ const modes={
   sv8:[256,192,'Super Vision 8000 · bersagli'],
   pv2:[256,192,'PV-2000 · pista'],
   glcd:[240,160,'Game and Watch · ora a segmenti'],
+  ngMono:[160,152,'Neo Geo Pocket · strada monocromatica'],
+  wsc:[224,144,'WonderSwan Color · valle'],
+  wscPortrait:[144,224,'WonderSwan Color · valle in verticale'],
+  ngage:[176,208,'N-Gage · applicazioni'],
+  gp32:[320,240,'GP32 · avvio'],
+  gph:[320,240,'GPH · libreria'],
+  giz:[320,240,'Gizmondo · menu'],
+  rzn:[240,156,'R-Zone · proiezione LCD'],
+  palmz:[480,320,'Zodiac · applicazioni'],
+  gamate:[160,150,'Gamate · labirinto'],
+  duck:[160,144,'Mega Duck · laguna'],
+  gmast:[64,64,'Game Master · blocchi'],
 
   ctg:[320,240,'Color TV-Game 6 · campo'],
   ctg15:[320,240,'Color TV-Game 15 · doppio'],
@@ -224,6 +236,55 @@ export function consoleScreen(key,internal) {
       for(let x=0;x<w;x+=8){let y=h-28-Math.floor(Math.sin(x*.06)*13);box(x,y,8,h-y,tint);box(x,y,8,2,white)}
       for(let j=0;j<7;j++){box(19+32*j,42+(j%3)*16,22,6,tint);box(26+32*j,38+(j%3)*16,8,4)}
       box(122,h-67,14,15);box(114,h-60,30,9);box(127,h-104,3,14,'#ffe66e');break;
+    }
+    case 'gmast': case 'gamate': case 'ngMono': case 'duck': case 'rzn': {
+      const r=key==='rzn', ink=r?'#ed373b':'#313e30', mid=r?'#a00d12':'#718068';
+      bg=r?'#1a080b':'#adb28a';
+      if(key==='gmast'||key==='gamate'){
+        const s=w===64?4:8;
+        for(let i=0;i<Math.floor(w/s);i++){
+          let height=(i*17)%7+2;
+          for(let j=0;j<height;j++)if(j!==2||i%4)box(i*s,h-s*(j+1),s-1,s-1,ink);
+        }
+        for(const [x,y] of [[4,3],[5,3],[6,3],[6,4]])box(s*x,s*y,s-1,s-1,ink);
+      }else{
+        for(let x=0;x<w;x+=5){const y=Math.round(36+Math.sin(x*.08)*10);box(x,y,5,60-y,mid)}
+        for(let i=0;i<92;i++){
+          const x=w/2+Math.round(Math.sin(i/26)*14);
+          box(0,60+i,w,1,i%10<5?mid:ink);
+          box(x-12-i,60+i,24+2*i,1,bg);
+          if(i%20<12)box(x,60+i,3,1,ink);
+        }
+        box(w/2-19,109,38,21,ink);box(w/2-14,101,28,12,ink);box(w/2-10,104,20,7,bg);
+        box(w/2-15,121,8,4,mid);box(w/2+7,121,8,4,mid);
+      }
+      break;
+    }
+    case 'wsc': case 'wscPortrait':
+      bg='#4d9bea';
+      for(let x=0;x<w;x+=4){
+        const y=Math.round(h*.43+Math.sin(x*.049)*14+Math.cos(x*.17)*5);
+        box(x,y,4,h-y,'#447a80');box(x,y,4,3,'#87cc7c');
+      }
+      for(let j=0;j<7;j++){box(j*34-2,h-34-j%2*4,32,34+j%2*4,'#88512c');box(j*34-2,h-37-j%2*4,32,6,'#a4db3c')}
+      text('012480',8,white,1,9,false);
+      box(31,h-76,22,14,'#dc3a30');box(33,h-71,10,6,'#ffec8a');break;
+    case 'ngage': case 'palmz': case 'gp32': case 'gph': case 'giz': {
+      const small=key==='ngage',palm=key==='palmz',n=small?1:2;
+      bg=palm?'#ededdb':small?'#d8e6e9':key==='giz'?'#272526':'#214167';
+      const tint=key==='giz'?'#eb5219':key==='gp32'?'#4487b5':'#3077a5';
+      box(0,0,w,Math.round(h*.14),tint);
+      text(({ngage:'Menu',palmz:'Applications',gp32:'GP32',gph:'Games',giz:'gizmondo'})[key],10,white,n,12,false);
+      for(let j=0;j<6;j++){
+        const x=Math.round(w*(1+2*(j%3))/6),y=Math.round(h*(j<3?.32:.65));
+        const c=['#e09036','#5aac91','#3d9bce','#ad6989','#ae904f','#8e85dc'][j];
+        const r=small?14:palm?25:19;
+        art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+        box(x-7*n,y-2*n,14*n,4*n);box(x-2*n,y-7*n,4*n,14*n);
+        text(['Games','Music','Tools','Video','Photo','Setup'][j],y+r+6,small||palm?'#20283c':white,n,x)
+      }
+      if(small){box(0,189,w,19,tint);text('Options',194,white,1,9,false);text('Exit',194,white,1,149,false)}
+      break;
     }
 
     case 'nx': case 'nx2': case 'classic':

@@ -86,6 +86,8 @@ const history = JSON.parse(read('gallery/additions.json')).flat();
 compare(additionOrder,history,'Registro delle aggiunte');
 const knownIds = new Set(computers.map(c=>c.id));
 const recent = history.filter(id=>knownIds.has(id));
+for (const id of ['SNK_Neo_Geo_Pocket','SNK_Neo_Geo_Pocket_Color','SNK_Neo_Geo_Pocket_Color_Slim'])
+  compare(computers.find(c=>c.id===id).views.map(v=>v.key).sort(),['','comandi','schermo'],'Dettagli della singola Neo Geo Pocket · '+id);
 const parents = new Map(list.flatMap(card=>(card.variants || [card]).map(v=>[v.id,card.id])));
 const sortedIds = cards => cards.slice().reverse().sort((a,b)=>compareModels(a,b,'original')).map(card=>card.id);
 compare(sortedIds(numberByAddition(computers)), recent, 'Ordine di aggiunta a varianti separate');
@@ -334,7 +336,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
-      "Sega_Master_System_II", "Sega_Mega_Drive_II", "Sega_Mega_Drive_GenesisII", "Sega_Mega_Drive_Genesis3", "Sega_MegaCD_II", "Sega_32X_Base", "Sega_32X_CD", "Victor_Wondermega_XEYE", "Sega_Game_Gear_white", "Sega_Game_Gear_coke", "Sega_Saturn_us2", "Sega_Dreamcast_sports", "Fuji_Divers", "Atari_2600_Light", "Atari_5200_Two", "Mattel_Intellivision_II", "INTV_SystemIII", "Magnavox_Odyssey2", "Magnavox_Odyssey100", "Magnavox_Odyssey200", "Philips_G7200", "Philips_G7400", "Fairchild_Channel_F_II", "VTech_CreatiVision", "Coleco_Telstar6040", "Coleco_TelstarCombat", "Bandai_SuperVision8000", "Sega_Master_System_varianti", "Sega_32X", "Mattel_Intellivision_varianti", "Fairchild_Channel_F_varianti",
+      "Sega_Master_System_II", "Sega_Mega_Drive_II", "Sega_Mega_Drive_GenesisII", "Sega_Mega_Drive_Genesis3", "Sega_MegaCD_II", "Sega_32X_Base", "Sega_32X_CD", "Victor_Wondermega_XEYE", "Sega_Game_Gear_white", "Sega_Game_Gear_coke", "Sega_Saturn_us2", "Sega_Dreamcast_sports", "Fuji_Divers", "Atari_2600_Light", "Atari_5200_Two", "Mattel_Intellivision_II", "INTV_SystemIII", "Magnavox_Odyssey2", "Magnavox_Odyssey100", "Magnavox_Odyssey200", "Philips_G7200", "Philips_G7400", "Fairchild_Channel_F_II", "VTech_CreatiVision", "Coleco_Telstar6040", "Coleco_TelstarCombat", "Bandai_SuperVision8000", "Tiger_RZone_Visore", "Tiger_RZone_XPG", "Bit_Gamate", "Welback_MegaDuck", "Hartung_GameMaster", "Sega_Master_System_varianti", "Sega_32X", "Mattel_Intellivision_varianti", "Fairchild_Channel_F_varianti", "Tiger_RZone",
       "Apple_IIPlus_Europlus", "Apple_IIPlus_Bell_Howell", "Apple_IIPlus_varianti", "Macintosh_ED", "Macintosh_Plus_ED", "Macintosh_SE_SuperDrive", "Macintosh_Performa_576", "Macintosh_Performa_5300CD_DE", "Macintosh_Performa_serie_5300", "Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
       'Sony_PlayStation_Yaroze', 'Sony_PlayStation_DualShock', 'Sony_OneLCD', 'Sony_PlayStation3_Garnet', 'Sony_PlayStation5_Matte', 'Sony_PSP_Street',
       'Bally_Arcade', 'Bally_Arcade_Professional', 'Bally_Arcade_Astrocade', 'Interton_VC4000',

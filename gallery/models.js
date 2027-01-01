@@ -31,6 +31,18 @@ const models = [
   ["Casio_PV2000","Casio","Casio PV-2000","#b28561","","","Console Computer da gioco giapponese con membrana e comandi di gioco integrati. "],
   ["Nintendo_GWPanorama","Nintendo","Nintendo Game & Watch Panorama Screen","#9c76af","","","Console Nintendo Game & Watch Panorama Screen "],
   ["Nintendo_GWTableTop","Nintendo","Nintendo Game & Watch Table Top","#a07554","","","Console Nintendo Game & Watch Table Top "],
+  ["SNK_Neo_Geo_Pocket","SNK","Neo Geo Pocket","#989bae","","","Console Prima versione monocromatica con leva a microswitch. "],
+  ["Nokia_NGage","Nokia","Nokia N-Gage","#708aa6","","","Console Nokia N-Gage "],
+  ["GPH_GP2X","GamePark Holdings","GP2X","#70859d","","","Console GP2X "],
+  ["Tiger_RZone","Tiger Electronics","Tiger R-Zone","#ae4946","","","Console Tiger R-Zone "],
+  ["Tapwave_Zodiac","Tapwave","Tapwave Zodiac","#a7aab1","","","Console Tapwave Zodiac "],
+  ["GamePark_GP32","Game Park","Game Park GP32","#acb4c5","","","Console Prima serie coreana con scocca chiara e due pulsanti azione. "],
+  ["GPH_Wiz","GamePark Holdings","GP2X Wiz","#706594","","","Console Display AMOLED e quattro tasti azione separati. "],
+  ["GPH_Caanoo","GamePark Holdings","Caanoo","#6687ad","","","Console Joystick analogico e schermo tattile da 3,5 pollici. "],
+  ["Tiger_Gizmondo","Tiger Telematics","Gizmondo","#8f9ba2","","","Console Edizione britannica con cinque tasti multimediali sul bordo alto. "],
+  ["Bit_Gamate","Bit Corporation","Gamate","#91928f","","","Console LCD a quattro toni con croce direzionale e due pulsanti. "],
+  ["Welback_MegaDuck","Welback","Mega Duck WG-108","#609e94","","","Console Edizione Mega Duck chiara, comandi verde petrolio. "],
+  ["Hartung_GameMaster","Hartung","Hartung Game Master","#9a8b81","","","Console Portatile europea con LCD monocromatico quadrato. "],
   ["Sun_3_50", "Sun Microsystems", "Sun-3/50", "#bbbcd3", "", "", "Sun-3/50 Sun 3/50 Motorola 68020 · 15 MHz", "USA"],
   ["Sun_3_80", "Sun Microsystems", "Sun-3/80", "#bbbcd3", "", "", "Sun-3/80 Sun 3/80 68030 · sun3x", "USA"],
   ["Sun_SPARCstation_2", "Sun Microsystems", "Sun SPARCstation 2", "#bbbcd3", "", "", "Sun SPARCstation 2 Sun SPARCstation 2 sun4c · 40 MHz", "USA"],
@@ -938,6 +950,49 @@ const groups = {
     variants: [
       ["CJ71","Donkey Kong Jr. · CJ-71","#a07554","Mobile da tavolo, leva a sfera e indicazione oraria.","",""],
       ["SM73","Snoopy · SM-73","#f18c42","Mobile da tavolo, leva a sfera e indicazione oraria.","",""],
+    ]
+  },
+  SNK_Neo_Geo_Pocket_Color: {
+    pageId: "SNK_Neo_Geo_Pocket_Color_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Prima serie","#4383ca","Prima serie","","Console SNK NGPC"],
+      ["Slim","New Neo Geo Pocket Color","#adb6c2","Edizione giapponese compatta, finitura argento.","",""],
+    ]
+  },
+  Bandai_WonderSwan: {
+    pageId: "Bandai_WonderSwan_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","SW-001 · monocromatica","#b59346","SW-001 · monocromatica","","Console SW-001 Pearl White"],
+      ["Color","WonderSwan Color","#5486c2","Serie a colori, plastica blu traslucida e doppia croce.","",""],
+      ["Crystal","SwanCrystal","#ad6173","Schermo TFT su scocca rosso vino.","",""],
+    ]
+  },
+  Nokia_NGage: {
+    cover: "Original", comparison: null, sharedParts: false,
+    variants: [
+      ["Original","N-Gage","#708aa6","Forma allungata, telefono e tastiera numerica ai lati dello schermo verticale.","",""],
+      ["QD","N-Gage QD","#be7c4c","Bordo ovale in gomma e tasti di gioco evidenziati.","",""],
+    ]
+  },
+  GPH_GP2X: {
+    cover: "F100", comparison: null, sharedParts: false,
+    variants: [
+      ["F100","F-100","#70859d","Finitura nera e leva digitale.","",""],
+      ["F200","F-200","#aab0bc","Finitura bianca, schermo sensibile al tocco e quattro direzioni separate.","",""],
+    ]
+  },
+  Tiger_RZone: {
+    cover: "Visore", comparison: null, sharedParts: false,
+    variants: [
+      ["Visore","Visore","#ae4946","Visore monoculare con controller cablato e fascia. Proiezione illustrativa.","",""],
+      ["XPG","X.P.G.","#ae4946","Xtreme Pocket Gear, specchio sollevato e controlli integrati.","",""],
+    ]
+  },
+  Tapwave_Zodiac: {
+    cover: "1", comparison: null, sharedParts: false,
+    variants: [
+      ["1","Zodiac 1","#a7aab1","32 MB, finitura grigia.","",""],
+      ["2","Zodiac 2","#6c737a","128 MB, finitura grafite.","",""],
     ]
   },
   "Sun_SPARCstation_1": {sharedParts:false, pageId:"Sun_SPARCstation_1_varianti", cover:"", comparison:"frontale", modelPrefix:"Sun", variants:[
@@ -2611,6 +2666,25 @@ const releases = {
   Nintendo_GWTableTop_CJ71: "1983-04",
   Nintendo_GWPanorama_PG92: "1983-08",
   Nintendo_GWTableTop_SM73: "1983-07",
+  SNK_Neo_Geo_Pocket: "1998-10",
+  SNK_Neo_Geo_Pocket_Color_Slim: "1999-10",
+  Bandai_WonderSwan_Color: "2000-12",
+  Bandai_WonderSwan_Crystal: "2002-07",
+  Nokia_NGage_Original: "2003-10",
+  GPH_GP2X_F100: "2005-11",
+  Tiger_RZone_Visore: "1995",
+  Tapwave_Zodiac_1: "2003-11",
+  Nokia_NGage_QD: "2004-05",
+  GPH_GP2X_F200: "2007-10",
+  Tiger_RZone_XPG: "1996",
+  Tapwave_Zodiac_2: "2003-11",
+  GamePark_GP32: "2001-11",
+  GPH_Wiz: "2009-05",
+  GPH_Caanoo: "2010-08",
+  Tiger_Gizmondo: "2005-03",
+  Bit_Gamate: "1990",
+  Welback_MegaDuck: "1993",
+  Hartung_GameMaster: "1990",
   'Sun_3_50': '1986',
   'Sun_3_80': '1989',
   'Sun_SPARCstation_1_Plus': '1990',
@@ -3947,6 +4021,18 @@ const consoleFamilies = new Set([
   'Casio_PV2000',
   'Nintendo_GWPanorama',
   'Nintendo_GWTableTop',
+  'SNK_Neo_Geo_Pocket',
+  'Nokia_NGage',
+  'GPH_GP2X',
+  'Tiger_RZone',
+  'Tapwave_Zodiac',
+  'GamePark_GP32',
+  'GPH_Wiz',
+  'GPH_Caanoo',
+  'Tiger_Gizmondo',
+  'Bit_Gamate',
+  'Welback_MegaDuck',
+  'Hartung_GameMaster',
   'Nintendo_Switch',
   'Nintendo_SwitchLite',
   'Nintendo_SwitchOLED',
@@ -4054,8 +4140,8 @@ const consoleFamilies = new Set([
   'Atari_Lynx',
   'Sega_Nomad',
   'Nintendo_GBC',
-  'Bandai_WonderSwan',
-  'SNK_Neo_Geo_Pocket_Color',
+  'Bandai_WonderSwan_varianti',
+  'SNK_Neo_Geo_Pocket_Color_varianti',
   'Nintendo_GameCube_varianti',
   'Microsoft_Xbox_varianti',
   'Nintendo_GBA_varianti',
@@ -4186,6 +4272,8 @@ function catalogue(paths) {
     }
     const details = parts.filter(f => f.startsWith(prefix)).map(f => f.slice(prefix.length))
       .filter(s => {
+        // Un modello distinto può iniziare con lo stesso nome, come Neo Geo Pocket Color.
+        if (s.includes('_') && bases.some(other => other.startsWith(prefix) && (prefix+s).startsWith(other+'_'))) return false;
         if (root === 'TRS-80_Model_I' && ['tastierino','targhetta','targhetta_orizzontale'].includes(s))
           return base ? s !== 'targhetta' : s === 'targhetta';
         if (root === 'TRS-80_Color_Computer_2' && ['targhetta','targhetta_64K'].includes(s))
