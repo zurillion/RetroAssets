@@ -7,6 +7,11 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  p6040:['P 6040 · LED',16,1,'#ff5538','#2b0d13','#2b0d13',6],
+  gpt:['Modello T · BASIC',64,16,'#a2f6a0','#26362b','#26362b',6,12],
+  nekit:['LX.384 · Monitor',8,1,'#ff4226','#42141f','#42141f'],
+  nevideo:['LX.388 · BASIC',32,16,'#85f1b3','#203936','#203936'],
+  olm22:['M22 · Dimostrazione',80,25,'#304b40','#748958','#748958'],
   ti79:['TI-99/4',32,24,'#15141c','#42ebf5','#42ebf5'],
   cc40:['CC-40 · BASIC',31,1,'#243636','#8d9d89','#8d9d89',6],
   ti74:['TI-74 · BASIC',31,1,'#2c3b42','#a2afa9','#a2afa9',6],
@@ -246,6 +251,27 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'p6040':line(6,0,'3.14159265');break;
+    case 'nekit':{
+      // Otto moduli fisici a sette segmenti, separati da cornici.
+      const bars=['M2 1H6','M6.5 1.5V3.5','M6.5 4.5V6.5','M2 7H6','M1.5 4.5V6.5','M1.5 1.5V3.5','M2 4H6'];
+      const masks=[63,63,63,63,0,0,113,113];
+      const digits=masks.map((mask,i)=>'<g transform="translate('+i*8+' 0)">'+bars.map((d,k)=>'<path d="'+d+'" stroke="'+((mask>>k)&1?fg:bg)+'" stroke-width=".61"/>').join('')+'</g>').join('');
+      return '<svg width="100" height="100" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-label="'+label+'" fill="none">'+digits+'</svg>';
+    }
+    case 'gpt':
+      lines(0,0,'10 PRINT "GENERAL PROCESSOR"','20 PRINT "MODELLO T"','RUN','GENERAL PROCESSOR','MODELLO T','','OK');block(0,7);break;
+    case 'nevideo':
+      lines(0,0,'10 PRINT "NUOVA ELETTRONICA"','20 FOR I=1 TO 5','30 PRINT I;I*I','40 NEXT I','RUN','NUOVA ELETTRONICA',' 1  1',' 2  4',' 3  9',' 4  16',' 5  25','','READY');block(0,13);break;
+    case 'olm22':{
+      art+='<g transform="translate(139 4) scale(16 11)">'+type.text('M22',0,0,1,fg)+'</g>';
+      rect(0,83,640,117,fg);rect(5,86,630,111,bg);
+      ['INSIDE M22','KEYBOARD','SCREEN','DISKETTE','SILICON DISK','HARD DISK','PRINTERS','SOFTWARE','EXPANSIONS','FULL TOUR'].forEach((item,i)=>{
+        const x=i%5*126+9,y=i<5?90:143;
+        rect(x,y,118,49,fg);rect(x+2,y+2,114,45,bg);
+        line(i%5*16+2,i<5?13:20,item);line(i%5*16+2,i<5?15:22,'F'+(i+1));
+      });break;
+    }
     case 'cc40':case 'ti74':
       line(0,0,key==='cc40'?'TEXAS INSTRUMENTS CC-40':'3.141592654');
       block(key==='cc40'?23:11,0); break;
@@ -975,7 +1001,7 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const lcdPanel=is("cc40","ti74",'nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
+  const lcdPanel=is("p6040","nekit","olm22","cc40","ti74",'nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
   const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdPanel?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
   const pad=key==='om28'?0.846:key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdPanel?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 

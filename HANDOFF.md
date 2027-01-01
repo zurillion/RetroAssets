@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **[Computer italiani da tavolo, in kit e portatili](COMPUTER.md)** · Scheda famiglia NE_Z80, con tastiera, schermo e ingrandimenti propri di ciascun allestimento. La sigla LX.384 indica il modulo con le otto cifre a sette segmenti. La M22 ha un dettaglio del drive laterale.
+
 - **[Texas Instruments](COMPUTER.md)** · Il TI-99/4 resta autonomo. La famiglia TI-99/4A_varianti conserva il collegamento TI-99_4A e i dettagli della versione in metallo. La beige ha il suo interruttore. I due LCD mostrano un esempio di sessione BASIC.
 
 - **[Sorcerer, Lynx, Einstein e M5](COMPUTER.md)** · Nella scheda del Sorcerer il fregio è nel frontale. Sul TC-01 la mensola copre le unità in pianta. Conserva i due marchi e le legende distinte del M5.

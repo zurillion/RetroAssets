@@ -195,3 +195,7 @@ Sorcerer e CGL M5 hanno solo l’anno. Per Einstein è nota l’estate del 1984.
 ## Texas Instruments
 
 TI-99/4A beige e TI-74 BASICALC sono datati al solo anno. Sui portatili le scritte più minute e gli annunciatori del display sono semplificati. [Fonti e tavole](COMPUTER.md).
+
+## Computer italiani da tavolo, in kit e portatili
+
+P 6040, Modello T e M22 hanno precisione annuale. Le date Z80 sono quelle dei fascicoli. Alcune legende del Modello T, il dettaglio laterale M22 e le serigrafie dei circuiti sono interpretazioni fotografiche. Le piste stampate dello Z80 sono illustrative e non costituiscono uno schema elettrico. [Fonti e tavole](COMPUTER.md).

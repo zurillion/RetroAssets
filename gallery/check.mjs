@@ -484,6 +484,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      "Olivetti_P6040", "General_Processor_Modello_T", "Olivetti_M22",
       "TI-99_4A_Beige", "TI_74",
       "Exidy_Sorcerer", "Tatung_Einstein_TC01", "Sord_M5_CGL",
       "Sega_Master_System_II", "Sega_Mega_Drive_II", "Sega_Mega_Drive_GenesisII", "Sega_Mega_Drive_Genesis3",
@@ -1486,6 +1487,11 @@ for(const id of others){
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
   const portablePPC=id.startsWith('Amstrad_PPC');
   const portableLCD=portablePPC || (home[id]==='percorso' && !expectedViews[id]) || home[id]==='pocket' || [
+      "Olivetti_M22",
+      "NE_Z80_Video",
+      "NE_Z80_Kit",
+      "General_Processor_Modello_T",
+      "Olivetti_P6040",
       "TI_74",
       "TI_CC40",
     'Amstrad_NC100', 'Amstrad_NC150', 'Amstrad_NC200', 'Amstrad_ALT286', 'Amstrad_ALT386SX', 'Amstrad_ACL386SX', 'Amstrad_ANB386SX', 'Amstrad_PDA600',

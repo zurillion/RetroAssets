@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Olivetti_M22","Olivetti","M22","#e1cad2","","","M 22 portatile","QWERTY · 85 tasti"],
+  ["General_Processor_Modello_T","General Processor","Modello T","#daa574","","","Firenze Z80 Gianni Becattini","QWERTY · 76 tasti"],
+  ["Olivetti_P6040","Olivetti","P 6040","#d6ae90","","","P6040","BASIC · tasti chiari"],
+  ["NE_Z80","Nuova Elettronica","Z80","#bccda6","","","RetroAssets Kit esadecimale Mobile con monitor"],
   ["TI_74","Texas Instruments","Texas Instruments TI-74 BASICALC","#849bc2","","","Basicalc TI74","USA"],
   ["TI_CC40","Texas Instruments","Texas Instruments Compact Computer 40","#87afa7","","","CC-40 CC40","USA"],
   ["TI-99_4","Texas Instruments","TI-99/4","#bc957a","","","Texas Instruments 99/4 home computer","USA"],
@@ -824,6 +828,7 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  "NE_Z80": {"cover":"Video","comparison":"tastiera","sharedParts":false,"variants":[["Kit","Kit esadecimale","#bccda6","Moduli LX.382 e LX.384","Esadecimale"],["Video","Mobile con monitor","#abcfd9","CRT, floppy e tastiera LX.387","QWERTY"]]},
   "TI-99_4A": {"pageId":"TI-99_4A_varianti","cover":"","comparison":"tastiera","sharedParts":false,"variants":[["","Alluminio satinato","#f3d9a1","Tasti neri","USA"],["Beige","Beige","#c1b992","Interruttore sul piano delle cartucce","USA","TI-99/4A Beige QI"]]},
   "Sord_M5": {"cover":"JP","comparison":"logo","variants":[["JP","Sord M5","#d8b454","Sord Computer Systems","Giappone","M-5"],["CGL","CGL M5","#559994","CGL Home Computer","Regno Unito","CGL M5"]]},
   Sega_SG1000: {
@@ -2803,6 +2808,12 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  "Olivetti_M22": "1986",
+  "NE_Z80_Video": "1980-09",
+  "NE_Z80_Kit": "1979-10",
+  "General_Processor_Modello_T": "1979",
+  "Olivetti_P6040": "1977",
+  "NE_Z80": "1979-10",
   "TI_74": "1986",
   "TI_CC40": "1983-03",
   "TI-99_4A_Beige": "1983",

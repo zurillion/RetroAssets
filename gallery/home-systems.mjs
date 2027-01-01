@@ -331,3 +331,11 @@ pair(null,null,{
   cc40: "TI_CC40",
   ti74: "TI_74"
 });
+
+pair(null,null,{
+  p6040: "Olivetti_P6040",
+  gpt: "General_Processor_Modello_T",
+  nekit: "NE_Z80_Kit",
+  nevideo: "NE_Z80_Video",
+  olm22: "Olivetti_M22"
+});

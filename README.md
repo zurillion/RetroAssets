@@ -67,7 +67,7 @@ Per 410 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 980 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 985 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -79,7 +79,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 1504 disegni, varianti comprese. Su 869 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 619 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1509 disegni, varianti comprese. Su 869 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 624 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Il catalogo riunisce [217 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [486 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le sette [schede condivise](CONSOLE.md#console-e-computer) mantengono le stesse viste in Computer e in Console. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [185 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. I [Game & Watch](CONSOLE.md#game--watch) sono disponibili come [14 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=0) oppure come [63 modelli](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=1) in ordine cronologico. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -300,6 +300,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1977 | [Coleco Telstar Arcade](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Coleco_Telstar_Arcade) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1977 | [Nintendo Color TV-Game 6 · CTG-6V · arancio](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_CTG6_V) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | 1977 | [Coleco Telstar Combat!](https://zurillion.github.io/RetroAssets/?catalogo=console#Coleco_TelstarCombat) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| 1977 | [P 6040](https://zurillion.github.io/RetroAssets/?split=1&power=1#Olivetti_P6040) · [Tavola e fonti](COMPUTER.md) |
 | Gennaio 1977 | [RCA Studio II](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#RCA_Studio_II) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Giugno 1977 | [Apple II](APPLE-CLASSICI.md) · Prime macchine complete. |
 | 1977–1978 | [Commodore PET 2001-8](PET.md) · Sanyo, Blue Label, Black Label e versione giapponese con katakana. |
@@ -327,11 +328,13 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1979 | [Bell & Howell Apple II Plus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus_Bell_Howell) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · Black Apple · Serie scolastica. |
 | 1979 | [Fairchild Channel F · System II](https://zurillion.github.io/RetroAssets/?catalogo=console#Fairchild_Channel_F_II) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1979 | [Bandai Super Vision 8000](https://zurillion.github.io/RetroAssets/?catalogo=console#Bandai_SuperVision8000) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| 1979 | [Modello T](https://zurillion.github.io/RetroAssets/?split=1&power=1#General_Processor_Modello_T) · [Tavola e fonti](COMPUTER.md) |
 | Aprile 1979 | [Nintendo Color TV-Game Block Kuzushi](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Block) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Maggio 1979 | [TRS-80 Model II](https://zurillion.github.io/RetroAssets/#TRS-80_Model_II) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
 | Giugno 1979 | [Apple II Plus](APPLE-CLASSICI.md) · Applesoft in ROM. |
 | Settembre 1979 | [NEC PC-8001](https://zurillion.github.io/RetroAssets/#NEC_PC8001) · [Tavola e fonti](PERCORSI2.md) |
 | Ottobre 1979 | [TI-99/4](https://zurillion.github.io/RetroAssets/?split=1&power=1#TI-99_4) · [Tavola e fonti](COMPUTER.md) |
+| Ottobre 1979 | [Z80 · Kit esadecimale](https://zurillion.github.io/RetroAssets/?split=1&power=1#NE_Z80_Kit) · [Tavola e fonti](COMPUTER.md) |
 | Novembre 1979 | [Atari 400](https://www.atari-history.com/computers/atari-400-800/) e [Atari 800](https://www.faqs.org/faqs/atari-8-bit/faq/section-102.html) |
 | 1980 | [Atari 2600 · Woody](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Woody) · [Configurazione e fonti](CONSOLE.md) |
 | 1980 | [Hewlett-Packard HP-85](https://zurillion.github.io/RetroAssets/#HP_85) · [Tavola e fonti](PERCORSI.md) |
@@ -343,6 +346,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Luglio 1980 | [Apple II J-Plus](https://zurillion.github.io/RetroAssets/#Apple_IIPlus_J_Plus) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · Giappone · Katakana. |
 | Luglio 1980 | [Nintendo Game & Watch · Vermin · MT-03](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSilver_MT03) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Luglio 1980 | [Nintendo Game & Watch · Fire · RC-04](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSilver_RC04) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Settembre 1980 | [Z80 · Mobile con monitor](https://zurillion.github.io/RetroAssets/?split=1&power=1#NE_Z80_Video) · [Tavola e fonti](COMPUTER.md) |
 | Ottobre 1980 | [Nintendo Game & Watch · Judge · IP-05](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSilver_IP05) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Dicembre 1980 | [Nintendo Computer TV-Game](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_ComputerTV) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | 1981 | [Philips P2000T](https://zurillion.github.io/RetroAssets/#Philips_P2000T) · [Fonti](PHILIPS.md) |
@@ -604,6 +608,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Toshiba T3100](https://zurillion.github.io/RetroAssets/#Toshiba_T3100) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1986 | [Sun-3/50](https://zurillion.github.io/RetroAssets/#Sun_3_50) · [Tavola e fonti](SERIE3.md#workstation) |
 | 1986 | [Texas Instruments TI-74 BASICALC](https://zurillion.github.io/RetroAssets/?split=1&power=1#TI_74) · [Tavola e fonti](COMPUTER.md) |
+| 1986 | [M22](https://zurillion.github.io/RetroAssets/?split=1&power=1#Olivetti_M22) · [Tavola e fonti](COMPUTER.md) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |

@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 557 computer con tastiera separata e 423 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 557 computer con tastiera separata e 428 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -582,6 +582,11 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [M22](https://zurillion.github.io/RetroAssets/#Olivetti_M22/tastiera) | 724 | 900 | 80,4% |
+| [Z80 · Mobile con monitor](https://zurillion.github.io/RetroAssets/#NE_Z80_Video/tastiera) | 596 | 1040 | 57,3% |
+| [Z80 · Kit esadecimale](https://zurillion.github.io/RetroAssets/#NE_Z80_Kit/tastiera) | 460 | 1170 | 39,3% |
+| [Modello T](https://zurillion.github.io/RetroAssets/#General_Processor_Modello_T/tastiera) | 690 | 1089 | 63,4% |
+| [P 6040](https://zurillion.github.io/RetroAssets/#Olivetti_P6040/tastiera) | 661 | 790 | 83,7% |
 | [Texas Instruments TI-74 BASICALC](https://zurillion.github.io/RetroAssets/#TI_74/tastiera) | 1040 | 1080 | 96,3% |
 | [Texas Instruments Compact Computer 40](https://zurillion.github.io/RetroAssets/#TI_CC40/tastiera) | 970 | 1000 | 97,0% |
 | [TI-99/4A Beige](https://zurillion.github.io/RetroAssets/#TI-99_4A_Beige/tastiera) | 680 | 1100 | 61,8% |
