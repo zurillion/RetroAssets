@@ -139,7 +139,7 @@ const penComputers = new Set([
   // palmari senza tastiera
 ]);
 const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) && !isServerPanel(id) &&
-  (!gameSystems[id] || ["Philips_G7000","Mattel_Aquarius","Magnavox_Odyssey2","Philips_G7200","Philips_G7400","Casio_PV2000","VTech_CreatiVision"].includes(id));
+  (!gameSystems[id] || ["Philips_G7000","Mattel_Aquarius","Magnavox_Odyssey2","Philips_G7200","Philips_G7400","Casio_PV2000","VTech_CreatiVision","Sega_TeraDrive_1","Sega_TeraDrive_2","Sega_TeraDrive_3"].includes(id));
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
 compare(keyboards.map(item=>item.id).sort(),computers.filter(c=>hasKeyboard(c.id)).map(c=>c.id).sort(),
@@ -336,7 +336,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
-      "Sega_Master_System_II", "Sega_Mega_Drive_II", "Sega_Mega_Drive_GenesisII", "Sega_Mega_Drive_Genesis3", "Sega_MegaCD_II", "Sega_32X_Base", "Sega_32X_CD", "Victor_Wondermega_XEYE", "Sega_Game_Gear_white", "Sega_Game_Gear_coke", "Sega_Saturn_us2", "Sega_Dreamcast_sports", "Fuji_Divers", "Atari_2600_Light", "Atari_5200_Two", "Mattel_Intellivision_II", "INTV_SystemIII", "Magnavox_Odyssey2", "Magnavox_Odyssey100", "Magnavox_Odyssey200", "Philips_G7200", "Philips_G7400", "Fairchild_Channel_F_II", "VTech_CreatiVision", "Coleco_Telstar6040", "Coleco_TelstarCombat", "Bandai_SuperVision8000", "Tiger_RZone_Visore", "Tiger_RZone_XPG", "Bit_Gamate", "Welback_MegaDuck", "Hartung_GameMaster", "Sega_Master_System_varianti", "Sega_32X", "Mattel_Intellivision_varianti", "Fairchild_Channel_F_varianti", "Tiger_RZone",
+      "Sega_Master_System_II", "Sega_Mega_Drive_II", "Sega_Mega_Drive_GenesisII", "Sega_Mega_Drive_Genesis3", "Sega_MegaCD_II", "Sega_32X_Base", "Sega_32X_CD", "Victor_Wondermega_XEYE", "Sega_Game_Gear_white", "Sega_Game_Gear_coke", "Sega_Saturn_us2", "Sega_Dreamcast_sports", "Fuji_Divers", "Atari_2600_Light", "Atari_5200_Two", "Mattel_Intellivision_II", "INTV_SystemIII", "Magnavox_Odyssey2", "Magnavox_Odyssey100", "Magnavox_Odyssey200", "Philips_G7200", "Philips_G7400", "Fairchild_Channel_F_II", "VTech_CreatiVision", "Coleco_Telstar6040", "Coleco_TelstarCombat", "Bandai_SuperVision8000", "Tiger_RZone_Visore", "Tiger_RZone_XPG", "Bit_Gamate", "Welback_MegaDuck", "Hartung_GameMaster", "Philips_CDi_210", "Philips_CDi_220", "Philips_CDi_470", "Philips_CDi_450_550", "Philips_CDiPortable_360", "Philips_CDiPortable_350", "Philips_CDiPortable_370", "GoldStar_3DO", "Fujitsu_FM_Towns_Marty_II", "Amiga_CD32SX1", "Samsung_Nuon", "Bandai_Pippin_Black", "Bandai_Pippin_Gold", "Sega_Master_System_varianti", "Sega_32X", "Mattel_Intellivision_varianti", "Fairchild_Channel_F_varianti", "Tiger_RZone", "Philips_CDi_450_varianti", "Philips_CDiPortable", "Fujitsu_FM_Towns_Marty_varianti", "Bandai_Pippin",
       "Apple_IIPlus_Europlus", "Apple_IIPlus_Bell_Howell", "Apple_IIPlus_varianti", "Macintosh_ED", "Macintosh_Plus_ED", "Macintosh_SE_SuperDrive", "Macintosh_Performa_576", "Macintosh_Performa_5300CD_DE", "Macintosh_Performa_serie_5300", "Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
       'Sony_PlayStation_Yaroze', 'Sony_PlayStation_DualShock', 'Sony_OneLCD', 'Sony_PlayStation3_Garnet', 'Sony_PlayStation5_Matte', 'Sony_PSP_Street',
       'Bally_Arcade', 'Bally_Arcade_Professional', 'Bally_Arcade_Astrocade', 'Interton_VC4000',
@@ -654,8 +654,9 @@ for (const id of macs) {
     if (p.lcd.control) check(paths.has('SVG/More/'+id+'_'+p.lcd.control+'.svg'),'Puntatore integrato assente · '+id);
   } else if (!expectedViews[id]) check(powered['SVG/More/'+id+'_unita.svg']?.label === p.label,'Unità spenta · '+id);
 }
+check(computers.find(c=>c.id==='Amiga_CD32SX1').views.some(v=>v.key==='espansione'), 'Modulo SX-1 mancante');
 const modular = [...drawings].filter(id => /^(Apple_Workgroup_Server_|PowerBook_DuoDock|Mac_mini_|Macintosh_(II|Centris_|Quadra_|LC_(originale|II|475|630)|Performa_[46])|Power_Macintosh_(?!5[2345]00|5260|G3_AIO))/.test(id));
-const retro = [...drawings].filter(id => /^(Amiga_|Commodore_CDTV|Atari_(ATW|Falcon|Mega|Portfolio|ST|TT))/.test(id));
+const retro = [...drawings].filter(id => !gameSystems[id] && /^(Amiga_|Commodore_CDTV|Atari_(ATW|Falcon|Mega|Portfolio|ST|TT))/.test(id));
 compare(Object.keys(stations).sort(),retro.sort(),'Profilo Amiga o Atari');
 for (const id of retro) {
   const laptop = /^Atari_(Portfolio|STacy|ST_Book)/.test(id);

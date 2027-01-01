@@ -43,6 +43,17 @@ const models = [
   ["Bit_Gamate","Bit Corporation","Gamate","#91928f","","","Console LCD a quattro toni con croce direzionale e due pulsanti. "],
   ["Welback_MegaDuck","Welback","Mega Duck WG-108","#609e94","","","Console Edizione Mega Duck chiara, comandi verde petrolio. "],
   ["Hartung_GameMaster","Hartung","Hartung Game Master","#9a8b81","","","Console Portatile europea con LCD monocromatico quadrato. "],
+  ["Philips_CDi_210","Philips","Philips CD-i 210","#699da3","","","Console Cassetto a vista e display semplificato. "],
+  ["Philips_CDi_220","Philips","Philips CD-i 220","#699da3","","","Console Serie Matchline con sportello davanti al cassetto. "],
+  ["Philips_CDi_470","Philips","Philips CD-i 470","#699da3","","","Console Formato mini Hi-Fi largo 26 centimetri. "],
+  ["Philips_CDi_910","Philips","Philips CD-i 910","#699da3","","","Console Primo lettore da salotto statunitense. "],
+  ["Philips_CDiPortable","Philips","Philips CD-i portatili","#699da3","","","Console Philips CD-i portatili "],
+  ["GoldStar_3DO","GoldStar","GoldStar 3DO","#699da3","GDO-101M","","Console Lettore a cassetto, controller arrotondato a tre tasti. "],
+  ["Sanyo_TRY","Sanyo","Sanyo TRY 3DO","#699da3","IMP-21J","","Console Versione giapponese con plancia rialzata e marchio TRY. "],
+  ["Amiga_CD32SX1","Commodore","Amiga CD32 con SX-1","#699da3","Paravision","","Console Modulo Microbotics SX-1 sul connettore posteriore, con pad CD32. "],
+  ["Sega_TeraDrive","Sega","Sega TeraDrive","#699da3","","","Console Sega TeraDrive "],
+  ["Samsung_Nuon","Samsung","Samsung DVD-N501","#699da3","NUON","","Console Lettore DVD con due porte NUON a sinistra e controller traslucido. "],
+  ["Katz_KMP2000","Katz Media","Katz Media KMP 2000","#699da3","Pippin","","Console Versione per installazioni professionali con adesivo Katz Media. "],
   ["Sun_3_50", "Sun Microsystems", "Sun-3/50", "#bbbcd3", "", "", "Sun-3/50 Sun 3/50 Motorola 68020 · 15 MHz", "USA"],
   ["Sun_3_80", "Sun Microsystems", "Sun-3/80", "#bbbcd3", "", "", "Sun-3/80 Sun 3/80 68030 · sun3x", "USA"],
   ["Sun_SPARCstation_2", "Sun Microsystems", "Sun SPARCstation 2", "#bbbcd3", "", "", "Sun SPARCstation 2 Sun SPARCstation 2 sun4c · 40 MHz", "USA"],
@@ -993,6 +1004,45 @@ const groups = {
     variants: [
       ["1","Zodiac 1","#a7aab1","32 MB, finitura grigia.","",""],
       ["2","Zodiac 2","#6c737a","128 MB, finitura grafite.","",""],
+    ]
+  },
+  Philips_CDi_450: {
+    pageId: "Philips_CDi_450_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","CD-i 450","#568187","CD-i 450","","Console CDi450 CD-i Compact Disc Interactive"],
+      ["550","CD-i 550","#699da3","Il lettore 450 abbinato al modulo Digital Video, visibile nei dettagli.","",""],
+    ]
+  },
+  Philips_CDiPortable: {
+    cover: "360", comparison: null, sharedParts: false,
+    variants: [
+      ["360","CD-i 360","#699da3","Primo modello con schermo Philips.","",""],
+      ["350","CD-i 350","#699da3","Variante con pannello Sharp.","",""],
+      ["370","CD-i 370","#699da3","Progetto LG con decodifica Digital Video integrata.","",""],
+    ]
+  },
+  Fujitsu_FM_Towns_Marty: {
+    pageId: "Fujitsu_FM_Towns_Marty_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Prima serie","#9eabd6","Prima serie","","Console Towns Marty"],
+      ["II","Marty 2","#699da3","Seconda edizione, con plastiche grigie più scure.","",""],
+    ]
+  },
+  Sega_TeraDrive: {
+    cover: "1", comparison: null, sharedParts: false,
+    variants: [
+      ["1","Model 1","#699da3","640 KB e un floppy. Tastiera JIS a 106 tasti e pad Mega Drive.","",""],
+      ["2","Model 2","#699da3","1 MB e due floppy. Tastiera JIS a 106 tasti e pad Mega Drive.","",""],
+      ["3","Model 3","#699da3","2,5 MB, un floppy e disco rigido da 30 MB. Tastiera JIS a 106 tasti e pad Mega Drive.","",""],
+    ]
+  },
+  Bandai_Pippin: {
+    cover: "Atmark", comparison: "console", sharedParts: false,
+    variants: [
+      ["Atmark","Atmark","#437aba","Atmark giapponese platino e controller AppleJack con trackball centrale."],
+      ["World","@WORLD","#6e6c6d","@WORLD nera per gli Stati Uniti e controller AppleJack."],
+      ["Black","Atmark nera","#706e76","Finitura scura della PA-82001 con marchio giapponese.","",""],
+      ["Gold","@WORLD dorata","#caab59","Esemplare da presentazione di Gil Amelio. Controller nero di riferimento.","",""],
     ]
   },
   "Sun_SPARCstation_1": {sharedParts:false, pageId:"Sun_SPARCstation_1_varianti", cover:"", comparison:"frontale", modelPrefix:"Sun", variants:[
@@ -1965,13 +2015,6 @@ const groups = {
       ["CDZ", "CDZ", "#cfb77a", "CDZ con due pulsanti triangolari e coperchio arrotondato."],
     ]
   },
-  Bandai_Pippin: {
-    cover: "Atmark", comparison: "console",
-    variants: [
-      ["Atmark", "Atmark", "#437aba", "Atmark giapponese platino e controller AppleJack con trackball centrale."],
-      ["World", "@WORLD", "#6e6c6d", "@WORLD nera per gli Stati Uniti e controller AppleJack."],
-    ]
-  },
   Atari_Lynx: {
     cover: "I", comparison: null,
     variants: [
@@ -2685,6 +2728,25 @@ const releases = {
   Bit_Gamate: "1990",
   Welback_MegaDuck: "1993",
   Hartung_GameMaster: "1990",
+  Philips_CDi_210: "1993",
+  Philips_CDi_220: "1992",
+  Philips_CDi_470: "1996",
+  Philips_CDi_910: "1991-10",
+  Philips_CDi_450_550: "1994",
+  Philips_CDiPortable_360: "1993",
+  Philips_CDiPortable_350: "1993",
+  Philips_CDiPortable_370: "1996",
+  GoldStar_3DO: "1994",
+  Sanyo_TRY: "1995-03",
+  Fujitsu_FM_Towns_Marty_II: "1994",
+  Amiga_CD32SX1: "1994",
+  Sega_TeraDrive_1: "1991-05",
+  Sega_TeraDrive_2: "1991-05",
+  Sega_TeraDrive_3: "1991-05",
+  Samsung_Nuon: "2001",
+  Bandai_Pippin_Black: "1996",
+  Bandai_Pippin_Gold: "1996",
+  Katz_KMP2000: "1997-03",
   'Sun_3_50': '1986',
   'Sun_3_80': '1989',
   'Sun_SPARCstation_1_Plus': '1990',
@@ -4033,6 +4095,17 @@ const consoleFamilies = new Set([
   'Bit_Gamate',
   'Welback_MegaDuck',
   'Hartung_GameMaster',
+  'Philips_CDi_210',
+  'Philips_CDi_220',
+  'Philips_CDi_470',
+  'Philips_CDi_910',
+  'Philips_CDiPortable',
+  'GoldStar_3DO',
+  'Sanyo_TRY',
+  'Amiga_CD32SX1',
+  'Sega_TeraDrive',
+  'Samsung_Nuon',
+  'Katz_KMP2000',
   'Nintendo_Switch',
   'Nintendo_SwitchLite',
   'Nintendo_SwitchOLED',
@@ -4115,7 +4188,7 @@ const consoleFamilies = new Set([
   'NEC_SuperGrafx',
   'NEC_Handheld',
   'Watara_Supervision',
-  'Fujitsu_FM_Towns_Marty',
+  'Fujitsu_FM_Towns_Marty_varianti',
   'Sega_Pico',
   'Pioneer_LaserActive',
   'Bandai_Playdia',
@@ -4132,7 +4205,7 @@ const consoleFamilies = new Set([
   'Amstrad_GX4000',
   'Atari_Jaguar',
   'Panasonic_3DO',
-  'Philips_CDi_450',
+  'Philips_CDi_450_varianti',
   'SNK_Neo_Geo_CD',
   'Bandai_Pippin',
   'Nintendo_Virtual_Boy',

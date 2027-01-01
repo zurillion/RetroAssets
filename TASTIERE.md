@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 554 computer con tastiera separata e 414 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 557 computer con tastiera separata e 414 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -947,3 +947,11 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Philips Videopac+ G7400](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7400/tastiera) | ≈ 225 | ≈ 350 | 64,3% |
 | [Casio PV-2000](https://zurillion.github.io/RetroAssets/?catalogo=console#Casio_PV2000/tastiera) | ≈ 276 | ≈ 330 | 83,6% |
 | [VTech CreatiVision](https://zurillion.github.io/RetroAssets/?catalogo=console#VTech_CreatiVision/tastiera) | ≈ 244 | ≈ 330 | 73,9% |
+
+### Tastiere separate · sistemi ibridi
+
+| Modello | Tastiera | Corpo | Rapporto |
+|---|---:|---:|---:|
+| [Sega TeraDrive · Model 1](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_TeraDrive_1/tastiera) | ≈ 465 | ≈ 360 | 129,2% |
+| [Sega TeraDrive · Model 2](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_TeraDrive_2/tastiera) | ≈ 465 | ≈ 360 | 129,2% |
+| [Sega TeraDrive · Model 3](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_TeraDrive_3/tastiera) | ≈ 465 | ≈ 360 | 129,2% |

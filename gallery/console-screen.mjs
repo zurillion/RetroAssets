@@ -34,6 +34,8 @@ const modes={
   gamate:[160,150,'Gamate · labirinto'],
   duck:[160,144,'Mega Duck · laguna'],
   gmast:[64,64,'Game Master · blocchi'],
+  cdsx:[320,256,'CD32 · disco audio'],
+  nuon:[720,480,'NUON · luci sul lettore DVD'],
 
   ctg:[320,240,'Color TV-Game 6 · campo'],
   ctg15:[320,240,'Color TV-Game 15 · doppio'],
@@ -284,6 +286,21 @@ export function consoleScreen(key,internal) {
         text(['Games','Music','Tools','Video','Photo','Setup'][j],y+r+6,small||palm?'#20283c':white,n,x)
       }
       if(small){box(0,189,w,19,tint);text('Options',194,white,1,9,false);text('Exit',194,white,1,149,false)}
+      break;
+    }
+    case 'cdsx': case 'nuon': {
+      const cd=key==='cdsx';bg=cd?'#10152c':'#080828';
+      for(let j=0;j<90;j++){
+        const a=j*.07,r=cd?74:112+35*Math.sin(a*7);
+        const x=(cd?104:360)+r*Math.sin(a),y=h/2+r*Math.cos(a);
+        const color='hsl('+Math.floor(a*57)+' 69% 65%)';
+        if(cd)path('M104 128L'+x+' '+y+'L'+(x+6*Math.cos(a))+' '+(y-6*Math.sin(a))+'Z',color);
+        else art+='<circle cx="'+x+'" cy="'+y+'" r="'+(20+14*Math.cos(a*4))+'" fill="none" stroke="'+color+'" stroke-width="3"/>';
+      }
+      if(cd){
+        art+='<circle cx="104" cy="128" r="20" fill="#192441"/><circle cx="104" cy="128" r="8" fill="#070919"/>';
+        text('TRACK',80,white,2,239);text('01',110,'#82e2d9',4,239);text('00:00',156,white,2,239);
+      }else text('NUON',215,white,5);
       break;
     }
 
