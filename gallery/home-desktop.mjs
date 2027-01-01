@@ -263,10 +263,15 @@ export function raster(id,internal) {
     }
     case 'p6040':line(6,0,'3.14159265');break;
     case 'nekit':{
-      // Otto moduli fisici a sette segmenti, separati da cornici.
-      const bars=['M2 1H6','M6.5 1.5V3.5','M6.5 4.5V6.5','M2 7H6','M1.5 4.5V6.5','M1.5 1.5V3.5','M2 4H6'];
-      const masks=[63,63,63,63,0,0,113,113];
-      const digits=masks.map((mask,i)=>'<g transform="translate('+i*8+' 0)">'+bars.map((d,k)=>'<path d="'+d+'" stroke="'+((mask>>k)&1?fg:bg)+'" stroke-width=".61"/>').join('')+'</g>').join('');
+      // Otto moduli fisici a sette segmenti. Esempio n0100-Cd dal fascicolo 71.
+      const bars=['M2.1 .76h3.8','M6.24 1.14v2.48','M6.24 4.38v2.48','M2.1 7.24h3.8','M1.76 4.38v2.48','M1.76 1.14v2.48','M2.1 4h3.8'];
+      const masks=[84,63,6,63,63,64,57,94];
+      const digits=masks.map((mask,i)=>{
+        const stroke=(d,color,width,opacity)=>'<path d="'+d+'" stroke="'+color+'" stroke-width="'+width+'" opacity="'+opacity+'" stroke-linecap="round"/>';
+        return '<g transform="translate('+(i*8+.32)+' 0) skewX(-4.5)">'+bars.map((d,k)=>
+          (mask>>k)&1 ? stroke(d,fg,.99,.14)+stroke(d,fg,.56,1)+stroke(d,'#ffc075',.22,.7) : stroke(d,'#320b16',.54,.56)
+        ).join('')+'</g>';
+      }).join('');
       return '<svg width="100" height="100" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-label="'+label+'" fill="none">'+digits+'</svg>';
     }
     case 'gpt':

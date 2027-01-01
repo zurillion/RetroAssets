@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **Kit Z80** · I due moduli separati hanno la stessa scala di 5 unità SVG per mm. Le piste lato componenti seguono le scansioni e i rilievi di Andrea Genovese. Conserva le posizioni di piazzole, pin e tacche nei particolari e nelle viste accese. [Fonti](COMPUTER.md#computer-italiani-da-tavolo-in-kit-e-portatili).
+
 - **[MSX europei e MSX2 giapponesi](COMPUTER.md)** · Sony con tastiera staccata e presa frontale. National nero con stampante e tastiera 50-on. Conserva la distinzione tra hiragana sul Sony e katakana sul National e le due tastiere europee.
 
 - **Vetro dei monitor Digital** · DEC52 e HP52 seguono il bordo arrotondato del tubo anche da accesi. Per la bombatura usa sfumature leggere. Le due linee sovrapposte sono state rimosse anche sugli altri schermi con lo stesso disegno. Le tastiere dei tre PC desktop Commodore, del C386SX-LT e di Olivetti M22 hanno entrambe le barre sul tasto del backslash.

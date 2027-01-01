@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 561 computer con tastiera separata e 432 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 562 computer con tastiera separata e 431 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -48,10 +48,13 @@ Per gli Olivetti M15 e M15 Plus la tastiera da 78 tasti è estraibile. Nel diseg
 
 Per il [PC IBM](SERIE.md#rilievo-del-frontale-5150) il corpo della Model F del 5150 misura circa 465 mm nel disegno. Con i due comandi laterali si arriva a 495 mm. La stima tiene conto della [foto frontale IBM](https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/arc/cf/ul/g/0b/2e/1981_IBM%20PC_5150_Keyboard.jpg) e dell’ingombro indicativo di 500 × 200 mm riportato nell’annuncio.
 
+Sul kit di Nuova Elettronica il confronto è fra la scheda tastiera LX.384 e la scheda CPU LX.382, entrambe in pianta. [Fonti e tavola](COMPUTER.md#computer-italiani-da-tavolo-in-kit-e-portatili).
+
 Si confrontano le larghezze esterne della periferica e del corpo macchina frontale, senza mouse o monitor esterno. Per le torri conta la larghezza della facciata.
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Z80 · Kit esadecimale](https://zurillion.github.io/RetroAssets/#NE_Z80_Kit/tastiera) | 680 | 1000 | 68,0% |
 | [Hit Bit HB-F900](https://zurillion.github.io/RetroAssets/#Sony_HBF900/tastiera) | 409 | 360 | 113,6% |
 | [PC 20-III](https://zurillion.github.io/RetroAssets/#Commodore_PC_20_III/tastiera) | 479 | 369 | 129,8% |
 | [PC 10-II](https://zurillion.github.io/RetroAssets/#Commodore_PC_10_II/tastiera) | 475 | 495 | 96,0% |
@@ -592,7 +595,6 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [C386SX-LT](https://zurillion.github.io/RetroAssets/#Commodore_C386SX_LT/tastiera) | 748 | 884 | 84,6% |
 | [M22](https://zurillion.github.io/RetroAssets/#Olivetti_M22/tastiera) | 724 | 900 | 80,4% |
 | [Z80 · Mobile con monitor](https://zurillion.github.io/RetroAssets/#NE_Z80_Video/tastiera) | 596 | 1040 | 57,3% |
-| [Z80 · Kit esadecimale](https://zurillion.github.io/RetroAssets/#NE_Z80_Kit/tastiera) | 460 | 1170 | 39,3% |
 | [Modello T](https://zurillion.github.io/RetroAssets/#General_Processor_Modello_T/tastiera) | 690 | 1089 | 63,4% |
 | [P 6040](https://zurillion.github.io/RetroAssets/#Olivetti_P6040/tastiera) | 661 | 790 | 83,7% |
 | [Texas Instruments TI-74 BASICALC](https://zurillion.github.io/RetroAssets/#TI_74/tastiera) | 1040 | 1080 | 96,3% |

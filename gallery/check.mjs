@@ -1386,8 +1386,25 @@ for(const id of others){
     'DEC_DECstation_Personal_25': 108,
     'DEC_AlphaStation_200': 101,
     'DEC_AlphaStation_255': 101,
+    'NE_Z80_Kit': 18,
     // fine percorsi
   };
+  if (id==='NE_Z80_Kit') {
+    const base='SVG/More/NE_Z80_Kit_';
+    const cpu=read(base+'circuito.svg').toString();
+    const panel=read(base+'tastiera.svg').toString();
+    // Conteggio degli integrati per numero di piedini, lato componenti.
+    for (const [svg, expected, board] of [[cpu,[6,1,2,4,1,1],'LX.382'],[panel,[3,1,0,0,0,0],'LX.384']]) {
+      const packages=[14,16,18,20,24,40].map(n=>svg.split('data-package="DIP-'+n+'"').length-1);
+      check(packages.every((count,i)=>count===expected[i]),'Numero o piedinatura degli integrati · '+board);
+    }
+    check(panel.split('aria-label="TIL 321"').length===9,'LX.384 · otto display');
+    const svg=read('SVG/'+id+'.svg').toString();
+    for (const detail of [cpu,panel]) {
+      const body=detail.split('</defs>').at(-1).split('</svg>')[0].trim();
+      check(svg.includes(body),'Kit Z80 · difformità tra le schede e la vista completa');
+    }
+  }
   // L'intera matrice deve restare in primo piano, anche a schermo acceso.
   if (id==='Olivetti_Echos_44_Color' || id==='Compaq_Contura_Aero_4_25') {
     const keyboard=read('SVG/More/'+id+'_tastiera.svg').toString().split('</defs>').at(-1).split('</svg>')[0].trim();
