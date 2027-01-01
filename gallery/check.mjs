@@ -1387,9 +1387,49 @@ for(const id of others){
     'DEC_AlphaStation_200': 101,
     'DEC_AlphaStation_255': 101,
     'NE_Z80_Kit': 18,
+    'TI_74': 62, // Inclusi Reset, Off e On. Enter è un solo tasto a L.
     'General_Processor_Modello_T': 77, // Posizioni visibili, inclusi i copritasti senza legenda.
     // fine percorsi
   };
+  if (id==='General_Processor_Modello_T' || id==='TI_74') {
+    const parts=id==='TI_74'?['logo','tastiera']:['logo'];
+    for (const part of parts) {
+      const detail=read('SVG/More/'+id+'_'+part+'.svg').toString().split('</defs>').at(-1).split('</svg>')[0].trim();
+      for (const path of ['SVG/'+id+'.svg','SVG/Accesi/'+id+'_acceso.svg'])
+        check(detail && read(path).toString().includes(detail),path+' · differenza dal dettaglio '+part);
+    }
+  }
+  if (id==='TI_74') {
+    const keyboard=read('SVG/More/TI_74_tastiera.svg').toString();
+    // Le legende usano coordinate assolute locali. Anche i punti di controllo
+    // delle Bézier devono stare sulla faccia piana, all'interno dello smusso.
+    const keys=[...keyboard.matchAll(/<g id="tasto-\d+" aria-label="([^"]+)"[^>]*>([\s\S]*?)\n<\/g>/g)];
+    check(keys.length===62 && keyboard.split('data-legenda=').length-1===115,'TI-74 · tasti e legende');
+    for (const [,name,key] of keys) {
+      const legends=[...key.matchAll(/<path data-legenda="[^"]+" aria-label="([^"]+)" d="([^"]+)"/g)];
+      const controls=['ON','OFF','RESET'].includes(name);
+      check(controls ? !legends.length : legends[0]?.[1]===name && legends.length<=2,'TI-74 · legende su '+name);
+      if (controls) continue;
+      const face=key.match(/<rect class="faccia" x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/);
+      // Entrambe le scritte di Enter sono sul braccio orizzontale.
+      const area=name==='ENTER'?[3.1,58.07,82.85,27.93]:face?.slice(1).map(Number);
+      check(area,'TI-74 · faccia mancante su '+name);
+      if (!area) continue;
+      const [x,y,w,h]=area;
+      const boxes=legends.map(([,text,d])=>{
+        const coords=[...d.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)];
+        const xs=coords.map(p=>+p[1]),ys=coords.map(p=>+p[2]);
+        const l=Math.min(...xs),t=Math.min(...ys),r=Math.max(...xs),b=Math.max(...ys);
+        check(coords.length && /^[MLQCZ\d .-]+$/.test(d) && l>=x+2 && t>=y+2 && r<=x+w-2 && b<=y+h-2+1e-6,
+          'TI-74 · legenda sul bordo del tasto '+name+' · '+text);
+        return {l,t,r,b};
+      });
+      if (boxes.length===2) {
+        const [a,b]=boxes;
+        check(a.r+1<=b.l || a.b+1<=b.t,'TI-74 · legende sovrapposte su '+name);
+      }
+    }
+  }
   if (id==='MOS_KIM1' || id==='Science_of_Cambridge_MK14') {
     const kim=id==='MOS_KIM1';
     const svg=read('SVG/'+id+'.svg').toString();

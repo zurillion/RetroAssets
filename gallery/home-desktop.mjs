@@ -2,7 +2,7 @@ import {consoleMode,consoleScreen} from './console-screen.mjs';
 import {z88Mode,z88Screen} from './z88-desktop.mjs';
 import {unixMode,unixScreen} from './unix-desktop.mjs';
 import {armScreen, armMode} from './acorn-desktop.mjs';
-import {fixed} from './screen-type.mjs';
+import {bitmap,fixed} from './screen-type.mjs';
 import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
@@ -18,7 +18,7 @@ const profiles={
   olm22:['M22 · Dimostrazione',80,25,'#304b40','#748958','#748958'],
   ti79:['TI-99/4',32,24,'#15141c','#42ebf5','#42ebf5'],
   cc40:['CC-40 · BASIC',31,1,'#243636','#8d9d89','#8d9d89',6],
-  ti74:['TI-74 · BASIC',31,1,'#2c3b42','#a2afa9','#a2afa9',6],
+  ti74:['TI-74 · BASIC',31,1,'#47505b','#b7bfbd','#b7bfbd',6],
   exidy:['Exidy Standard Monitor',64,30,'#e6e9eb','#16191b','#16191b'],
   lynx48:['Lynx BASIC',32,31,white,black,black],
   einstein:['Tatung MOS',40,24,white,'#382ea1','#382ea1',6],
@@ -292,9 +292,26 @@ export function raster(id,internal) {
         line(i%5*16+2,i<5?13:20,item);line(i%5*16+2,i<5?15:22,'F'+(i+1));
       });break;
     }
-    case 'cc40':case 'ti74':
-      line(0,0,key==='cc40'?'TEXAS INSTRUMENTS CC-40':'3.141592654');
-      block(key==='cc40'?23:11,0); break;
+    case 'cc40':
+      line(0,0,'TEXAS INSTRUMENTS CC-40');
+      block(23,0); break;
+    case 'ti74': {
+      // Celle LCD di 5 × 7 punti, con una riga separata per il cursore.
+      const sample='3.141592654';
+      const digits={'3':[248,8,16,48,8,136,112],'.':[0,0,0,0,0,96,96]};
+      let active='',matrix='';
+      for (let col=0;col<cols;col++) {
+        const char=sample[col];
+        const bits=char ? digits[char] ?? bitmap(char,style,cw) : [];
+        for (let j=0;j<ch;j++) for (let i=0;i<5;i++) {
+          const dot='M'+(col*cw+i)+' '+j+'h.8v.8h-.8Z';
+          if (j===7 ? col===sample.length : bits[j] & (128>>i)) active+=dot;
+          else if (col===sample.length) matrix+=dot;
+        }
+      }
+      return `<svg width="100" height="100" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-label="${label}">
+<g fill="${fg}" aria-label="${sample}"><path d="${matrix}" opacity=".28"/><path d="${active}" opacity=".85"/></g></svg>`;
+    }
     case 'exidy':
       lines(0,0,'EXIDY STANDARD MONITOR','','VERSION 1.0','COPYRIGHT (C) 1978 BY EXIDY INC.','','THE TOP OF RAM IS 7FFF HEX.','STACK BEGINS FROM 7F90 HEX.','','>');
       block(1,8); break;
@@ -1021,7 +1038,7 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const lcdPanel=is("c386lt","p6040","nekit","olm22","cc40","ti74",'nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
+  const lcdPanel=is("c386lt","p6040","nekit","olm22","cc40",'nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
   const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdPanel?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
   const pad=key==='om28'?0.846:key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdPanel?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 

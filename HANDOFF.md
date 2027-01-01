@@ -12,7 +12,7 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 - **[KIM-1 e MK14](PERCORSI2.md)** · Conserva i due pettini laterali, i 22 integrati e la separazione fra indirizzo e dato del KIM-1. Nell’MK14 con memoria espansa, il processore è in IC1 accanto al quarzo e l’INS8154 in IC8 in alto. Le piste rappresentano il lato componenti. Verifica gli ingrandimenti e l’allineamento dei segmenti in `gallery/percorsi-desktop.mjs` dopo ogni modifica ai display.
 
-- **[General Processor Modello T](COMPUTER.md)** · Esemplare bordeaux con piano metallico, marchio GP a doppia linea, frecce in colonna e BRK accanto a Shift. L’intera tastiera usa la proiezione del piano. Conserva l’avvio a 64 colonne sul vetro nelle due viste accese.
+- **[General Processor Modello T](COMPUTER.md)** · Esemplare bordeaux con piano metallico, marchio GP a due fasce continue con scritta minuscola ricostruita dal primo piano, frecce in colonna e BRK accanto a Shift. L’intera tastiera usa la proiezione del piano. Conserva l’avvio a 64 colonne sul vetro nelle due viste accese.
 
 - **Kit Z80** · I due moduli separati hanno la stessa scala di 5 unità SVG per mm. Le piste lato componenti seguono le scansioni e i rilievi di Andrea Genovese. Conserva le posizioni di piazzole, pin e tacche nei particolari e nelle viste accese. [Fonti](COMPUTER.md#computer-italiani-da-tavolo-in-kit-e-portatili).
 
@@ -24,7 +24,7 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 - **[Computer italiani da tavolo, in kit e portatili](COMPUTER.md)** · Scheda famiglia NE_Z80, con tastiera, schermo e ingrandimenti propri di ciascun allestimento. La sigla LX.384 indica il modulo con le otto cifre a sette segmenti. La M22 ha un dettaglio del drive laterale.
 
-- **[Texas Instruments](COMPUTER.md)** · Il TI-99/4 resta autonomo. La famiglia TI-99/4A_varianti conserva il collegamento TI-99_4A e i dettagli della versione in metallo. La beige ha il suo interruttore. I due LCD mostrano un esempio di sessione BASIC.
+- **[Texas Instruments](COMPUTER.md)** · Il TI-99/4 resta autonomo. La famiglia TI-99/4A_varianti conserva il collegamento TI-99_4A e i dettagli della versione in metallo. La beige ha il suo interruttore. Sul TI-74 conserva i 62 comandi e le 115 legende in coordinate locali. CON è stampato sopra RUN. Solo RESET, OFF e ON sono ribassati. Il display a 31 posizioni mostra π in modalità BASIC.
 
 - **[Sorcerer, Lynx, Einstein e M5](COMPUTER.md)** · Nella scheda del Sorcerer il fregio è nel frontale. Sul TC-01 la mensola copre le unità in pianta. Conserva i due marchi e le legende distinte del M5.
 

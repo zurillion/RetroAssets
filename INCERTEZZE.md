@@ -194,7 +194,7 @@ Sorcerer e CGL M5 hanno solo l’anno. Per Einstein è nota l’estate del 1984.
 
 ## Texas Instruments
 
-TI-99/4A beige e TI-74 BASICALC sono datati al solo anno. Sui portatili le scritte più minute e gli annunciatori del display sono semplificati. [Fonti e tavole](COMPUTER.md).
+TI-99/4A beige e TI-74 BASICALC sono datati al solo anno. Per il TI-74 la foto frontale e il manuale confermano le legende. Il colore del metallo e il contrasto dell’LCD sono stimati dalle fotografie. Sul CC-40 le scritte minute e gli indicatori del display restano semplificati. [Fonti e tavole](COMPUTER.md).
 
 ## Computer italiani da tavolo, in kit e portatili
 
