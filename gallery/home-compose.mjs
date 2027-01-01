@@ -356,6 +356,8 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+  "TI-99_4A_Beige":760,
+  "TI-99_4":760,
   "Sord_M5_CGL":556,
   "Sord_M5_JP":556,
   "Tatung_Einstein_TC01":852,

@@ -484,6 +484,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      "TI-99_4A_Beige", "TI_74",
       "Exidy_Sorcerer", "Tatung_Einstein_TC01", "Sord_M5_CGL",
       "Sega_Master_System_II", "Sega_Mega_Drive_II", "Sega_Mega_Drive_GenesisII", "Sega_Mega_Drive_Genesis3",
       "Sega_MegaCD_II", "Sega_Saturn_us2", "Atari_2600_Light", "Atari_5200_Two",
@@ -1485,6 +1486,8 @@ for(const id of others){
   const swivel=id.startsWith('Commodore_CBM_8096SK_') || /^Commodore_CBM_(128_80|256_80|7[12]0|8032SK|8296D?)$/.test(id);
   const portablePPC=id.startsWith('Amstrad_PPC');
   const portableLCD=portablePPC || (home[id]==='percorso' && !expectedViews[id]) || home[id]==='pocket' || [
+      "TI_74",
+      "TI_CC40",
     'Amstrad_NC100', 'Amstrad_NC150', 'Amstrad_NC200', 'Amstrad_ALT286', 'Amstrad_ALT386SX', 'Amstrad_ACL386SX', 'Amstrad_ANB386SX', 'Amstrad_PDA600',
     'TRS-80_Model_100','Epson_HX20','Toshiba_T1100','IBM_ThinkPad_700C'].includes(id);
   const fmUX=id==='Fujitsu_FMTowns_1989_UX';

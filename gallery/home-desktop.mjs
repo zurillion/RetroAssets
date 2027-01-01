@@ -7,6 +7,9 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  ti79:['TI-99/4',32,24,'#15141c','#42ebf5','#42ebf5'],
+  cc40:['CC-40 · BASIC',31,1,'#243636','#8d9d89','#8d9d89',6],
+  ti74:['TI-74 · BASIC',31,1,'#2c3b42','#a2afa9','#a2afa9',6],
   exidy:['Exidy Standard Monitor',64,30,'#e6e9eb','#16191b','#16191b'],
   lynx48:['Lynx BASIC',32,31,white,black,black],
   einstein:['Tatung MOS',40,24,white,'#382ea1','#382ea1',6],
@@ -243,6 +246,9 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'cc40':case 'ti74':
+      line(0,0,key==='cc40'?'TEXAS INSTRUMENTS CC-40':'3.141592654');
+      block(key==='cc40'?23:11,0); break;
     case 'exidy':
       lines(0,0,'EXIDY STANDARD MONITOR','','VERSION 1.0','COPYRIGHT (C) 1978 BY EXIDY INC.','','THE TOP OF RAM IS 7FFF HEX.','STACK BEGINS FROM 7F90 HEX.','','>');
       block(1,8); break;
@@ -925,13 +931,13 @@ export function raster(id,internal) {
       if(y) lines(0,0,'MEMORY SIZE?','RADIO SHACK LEVEL II BASIC');
       lines(0,y,'READY','>');rect(6,(y+2)*12-2,6,2,fg);break;
     }
-    case 'ti':
+    case 'ti79':case 'ti':
       ['#f54238','#26ae52',black,'#ddd943','#25ba5c','#fafafa','#3648de','#38cddb','#a939ad','#fa5195','#a5d752','#ccc','#585add','#e17975','#ddbd45','#d7393c'].forEach((c,i)=>{
         rect(i*16,6,16,21,c);rect(i*16,153,16,21,c);
       });
       art+='<path d="M121 40h9v5h8l4 7-6 4-5 8-7-5-3-6-4 3-6-8h10Z" fill="'+fg+'"/>';
       line(15,6,'ti',bg);center(9,'TEXAS INSTRUMENTS');center(11,'HOME COMPUTER');
-      center(17,'READY-PRESS ANY KEY TO BEGIN');center(23,'©1981 TEXAS INSTRUMENTS');break;
+      center(17,'READY-PRESS ANY KEY TO BEGIN');center(23,key==='ti79'?'©1979 TEXAS INSTRUMENTS':'©1981 TEXAS INSTRUMENTS');break;
     case 'mx16':
       lines(0,0,'Ok','10 PRINT "MSX"','RUN','MSX','Ok');block(0,5);
       ['color','auto','goto','list','run'].forEach((s,i)=>line(i*8,23,s));break;
@@ -969,7 +975,7 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const lcdPanel=is('nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
+  const lcdPanel=is("cc40","ti74",'nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
   const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdPanel?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
   const pad=key==='om28'?0.846:key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdPanel?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 

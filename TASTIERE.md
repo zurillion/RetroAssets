@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 557 computer con tastiera separata e 419 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 557 computer con tastiera separata e 423 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -582,6 +582,10 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Texas Instruments TI-74 BASICALC](https://zurillion.github.io/RetroAssets/#TI_74/tastiera) | 1040 | 1080 | 96,3% |
+| [Texas Instruments Compact Computer 40](https://zurillion.github.io/RetroAssets/#TI_CC40/tastiera) | 970 | 1000 | 97,0% |
+| [TI-99/4A Beige](https://zurillion.github.io/RetroAssets/#TI-99_4A_Beige/tastiera) | 680 | 1100 | 61,8% |
+| [TI-99/4](https://zurillion.github.io/RetroAssets/#TI-99_4/tastiera) | 687 | 1100 | 62,5% |
 | [CGL M5](https://zurillion.github.io/RetroAssets/#Sord_M5_CGL/tastiera) | 770 | 894 | 86,1% |
 | [Sord M5](https://zurillion.github.io/RetroAssets/#Sord_M5_JP/tastiera) | 770 | 894 | 86,1% |
 | [Tatung Einstein TC-01](https://zurillion.github.io/RetroAssets/#Tatung_Einstein_TC01/tastiera) | 699 | 1020 | 68,5% |

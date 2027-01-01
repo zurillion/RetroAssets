@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["TI_74","Texas Instruments","Texas Instruments TI-74 BASICALC","#849bc2","","","Basicalc TI74","USA"],
+  ["TI_CC40","Texas Instruments","Texas Instruments Compact Computer 40","#87afa7","","","CC-40 CC40","USA"],
+  ["TI-99_4","Texas Instruments","TI-99/4","#bc957a","","","Texas Instruments 99/4 home computer","USA"],
   ["Tatung_Einstein_TC01","Tatung","Tatung Einstein TC-01","#d4be99","","","","Regno Unito"],
   ["Camputers_Lynx_48K","Camputers","Camputers Lynx 48K","#be9c77","","","","Regno Unito"],
   ["Exidy_Sorcerer","Exidy","Exidy Sorcerer","#c49869","","","","USA"],
@@ -821,6 +824,7 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  "TI-99_4A": {"pageId":"TI-99_4A_varianti","cover":"","comparison":"tastiera","sharedParts":false,"variants":[["","Alluminio satinato","#f3d9a1","Tasti neri","USA"],["Beige","Beige","#c1b992","Interruttore sul piano delle cartucce","USA","TI-99/4A Beige QI"]]},
   "Sord_M5": {"cover":"JP","comparison":"logo","variants":[["JP","Sord M5","#d8b454","Sord Computer Systems","Giappone","M-5"],["CGL","CGL M5","#559994","CGL Home Computer","Regno Unito","CGL M5"]]},
   Sega_SG1000: {
     pageId: "Sega_SG1000_varianti", cover: "", comparison: null, sharedParts: false,
@@ -2799,6 +2803,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  "TI_74": "1986",
+  "TI_CC40": "1983-03",
+  "TI-99_4A_Beige": "1983",
+  "TI-99_4": "1979-10",
   "Sord_M5_CGL": "1983",
   "Sord_M5_JP": "1982-11",
   "Tatung_Einstein_TC01": "1984",

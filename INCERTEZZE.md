@@ -191,3 +191,7 @@ I rapporti di scala sono stimati dalle fotografie quando non si dispone delle mi
 ## Sorcerer, Lynx, Einstein e M5
 
 Sorcerer e CGL M5 hanno solo l’anno. Per Einstein è nota l’estate del 1984. Alcuni microglifi dei tasti Einstein e M5 sono ricostruzioni visive. Le schermate sono illustrative. [Fonti e tavole](COMPUTER.md).
+
+## Texas Instruments
+
+TI-99/4A beige e TI-74 BASICALC sono datati al solo anno. Sui portatili le scritte più minute e gli annunciatori del display sono semplificati. [Fonti e tavole](COMPUTER.md).

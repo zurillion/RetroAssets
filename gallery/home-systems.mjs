@@ -321,3 +321,13 @@ pair("Ferguson","Ferguson TX",{
   lynx48: "Camputers_Lynx_48K",
   einstein: "Tatung_Einstein_TC01"
 });
+
+pair("TIColor","Texas Instruments PHA4100A",{
+  ti79: "TI-99_4",
+  ti: "TI-99_4A_Beige"
+});
+
+pair(null,null,{
+  cc40: "TI_CC40",
+  ti74: "TI_74"
+});
