@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["National_FS4500","National","FS-4500","#9ac6be","","","National FS4500 MSX2 ワープロ パソコン","QWERTY · 日本語 50音"],
+  ["Sony_HBF900","Sony","Hit Bit HB-F900","#9fb0c5","","","HB-F900(B) HIT BIT PRO AV MSX2","QWERTY · 日本語 50音"],
+  ["Toshiba_HX10","Toshiba","HX-10","#a8c6df","","","HX10 MSX HX-10 64K","QWERTY · 64K"],
+  ["Canon_V20","Canon","V-20","#b4c3ce","","","V20 MSX","QWERTY · Europa"],
   ["Commodore_C386SX_LT","Commodore","C386SX-LT","#afc6e0","","","C386SX LT C386SX-LT 386 SX","QWERTY · USA"],
   ["Commodore_PC_20_III","Commodore","PC 20-III","#ceccc3","","","PC20-III PC-20 III","QWERTY · USA"],
   ["Commodore_PC_10_II","Commodore","PC 10-II","#d8cbb1","","","PC10-II PC-10 II","QWERTY · USA"],
@@ -2812,6 +2816,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  "National_FS4500": "1986-03",
+  "Sony_HBF900": "1986-10",
+  "Toshiba_HX10": "1984-05",
+  "Canon_V20": "1985",
   "Commodore_C386SX_LT": "1990-12",
   "Commodore_PC_20_III": "1988-04",
   "Commodore_PC_10_II": "1986",

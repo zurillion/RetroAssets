@@ -203,3 +203,7 @@ P 6040, Modello T e M22 hanno precisione annuale. Le date Z80 sono quelle dei fa
 ## I PC compatibili di Commodore
 
 PC-I e PC 10-II sono datati al solo anno. Le combinazioni di tastiera e monitor variavano per mercato. Proporzioni desunte dal passo dei tasti e dai drive. Il C386SX-LT è documentato con più scocche. Le schermate DOS sono esempi. [Fonti e tavole](COMPUTER.md).
+
+## MSX europei e MSX2 giapponesi
+
+Canon V-20 europeo datato al solo anno. Sul Toshiba la data si riferisce al modello di base, non al singolo mercato. Per Sony e National alcune scritte minute, i simboli secondari, i rapporti di scala e gli abbinamenti con i monitor sono ricostruzioni fotografiche. [Fonti e tavole](COMPUTER.md).

@@ -484,6 +484,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      "Canon_V20",
       "Commodore_PC_I", "Commodore_PC_10_II",
       "Olivetti_P6040", "General_Processor_Modello_T", "Olivetti_M22",
       "TI-99_4A_Beige", "TI_74",

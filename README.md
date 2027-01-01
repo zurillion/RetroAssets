@@ -67,7 +67,7 @@ Per 410 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 989 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 993 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -79,7 +79,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 1513 disegni, varianti comprese. Su 872 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 625 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1517 disegni, varianti comprese. Su 876 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 625 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Il catalogo riunisce [217 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [486 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le sette [schede condivise](CONSOLE.md#console-e-computer) mantengono le stesse viste in Computer e in Console. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [185 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. I [Game & Watch](CONSOLE.md#game--watch) sono disponibili come [14 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=0) oppure come [63 modelli](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=1) in ordine cronologico. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -530,6 +530,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1984 | [Nintendo Game & Watch · Spitball Sparky · BU-201](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSuperColor_BU201) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Febbraio 1984 | [Nintendo Game & Watch · Crab Grab · UD-202](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWSuperColor_UD202) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Aprile 1984 | [Apple IIc](https://www.apple2history.org/history/ah08/) · presentato negli Stati Uniti il 24 aprile |
+| Maggio 1984 | [HX-10](https://zurillion.github.io/RetroAssets/?split=1&power=1#Toshiba_HX10) · [Tavola e fonti](COMPUTER.md) |
 | Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore 16](https://www.commodore.ca/gallery/magazines/ahoy/Ahoy-issue-09.pdf#page=7), [Commodore 116](https://retronomicon.wordpress.com/2011/06/24/commodore-c-116/) e [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · per i tre Commodore si usa la data di presentazione al CES di giugno. Il Plus/4 era stato annunciato a gennaio come Commodore 264 |
 | Giugno 1984 | [Compaq Deskpro 8086](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_8086) · [Tavola e fonti](SERIE3.md#compaq) |
 | Luglio 1984 | [Sega SG-1000 · SG-1000 II](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_SG1000_II) · [Configurazione e fonti](CONSOLE.md#sega-e-derivati) |
@@ -557,6 +558,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1985 | [Fujitsu FM77AV](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77AV) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1985 | [NEC PC-8401A](https://zurillion.github.io/RetroAssets/#NEC_PC8401A) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1985 | [INTV System III](https://zurillion.github.io/RetroAssets/?catalogo=console#INTV_SystemIII) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| 1985 | [V-20](https://zurillion.github.io/RetroAssets/?split=1&power=1#Canon_V20) · [Tavola e fonti](COMPUTER.md) |
 | Gennaio 1985 | [NEC PC-8801mkIISR](https://zurillion.github.io/RetroAssets/#NEC_PC8801mkIISR) · [Tavola e fonti](PERCORSI.md) |
 | Febbraio 1985 | [Nintendo Game & Watch · Black Jack · BJ-60](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_BJ60) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Marzo 1985 | [Apple IIe Enhanced](https://zurillion.github.io/RetroAssets/#Apple_IIe_Enhanced) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · 65C02 · Spia Enhanced. |
@@ -615,6 +617,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Philips NMS 8250](SERIE.md) |
 | Febbraio 1986 | [Nintendo Famicom Disk System](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_DiskSystem) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Febbraio 1986 | [Compaq Portable II](https://zurillion.github.io/RetroAssets/#Compaq_Portable_II) · [Tavola e fonti](SERIE3.md#compaq) |
+| Marzo 1986 | [FS-4500](https://zurillion.github.io/RetroAssets/?split=1&power=1#National_FS4500) · [Tavola e fonti](COMPUTER.md) |
 | Aprile 1986 | [Oric Telestrat](OTTO-BIT.md) · Disponibilità prevista in Francia a fine mese. |
 | 1986 | [Thomson TO9+](https://zurillion.github.io/RetroAssets/#Thomson_TO9plus) · AZERTY separata · 81 tasti. [Fonti](THOMSON.md). |
 | 1986 | [Thomson TO8](https://zurillion.github.io/RetroAssets/#Thomson_TO8) · AZERTY · 81 tasti. [Fonti](THOMSON.md). |
@@ -645,6 +648,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1986 | [Apple IIGS Woz Limited Edition](https://zurillion.github.io/RetroAssets/#Apple_IIGS_Woz) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · Firma di Steve Wozniak. |
 | Settembre 1986 | [IBM PC XT 286 5162](https://zurillion.github.io/RetroAssets/#IBM_5162) · [Tavola e fonti](SERIE3.md#ibm) |
 | Ottobre 1986 | [Fujitsu FM77AV40](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77AV40) · [Tavola e fonti](SERIE3.md#giappone) |
+| Ottobre 1986 | [Hit Bit HB-F900](https://zurillion.github.io/RetroAssets/?split=1&power=1#Sony_HBF900) · [Tavola e fonti](COMPUTER.md) |
 | Novembre 1986 | [Acorn BBC Master AIV · Domesday](https://zurillion.github.io/RetroAssets/#BBC_Master_AIV) · Postazione Domesday, Philips VP415 e trackerball. [Fonte](https://www.beebmaster.co.uk/Domesday/DomesdayMachine.html). |
 | Novembre 1986 | [NEC PC-8801FH](https://zurillion.github.io/RetroAssets/#NEC_PC8801_PC8801FH) · [Tavola e fonti](SERIE3.md#giappone) |
 | Novembre 1986 | [Nintendo Game & Watch · Balloon Fight · BF-803](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWCrystal_BF803) · [Configurazione e fonti](CONSOLE.md#game--watch) |

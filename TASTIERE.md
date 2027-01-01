@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 560 computer con tastiera separata e 429 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 561 computer con tastiera separata e 432 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -52,6 +52,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [Hit Bit HB-F900](https://zurillion.github.io/RetroAssets/#Sony_HBF900/tastiera) | 409 | 360 | 113,6% |
 | [PC 20-III](https://zurillion.github.io/RetroAssets/#Commodore_PC_20_III/tastiera) | 479 | 369 | 129,8% |
 | [PC 10-II](https://zurillion.github.io/RetroAssets/#Commodore_PC_10_II/tastiera) | 475 | 495 | 96,0% |
 | [PC-I](https://zurillion.github.io/RetroAssets/#Commodore_PC_I/tastiera) | 479 | 315 | 152,1% |
@@ -585,6 +586,9 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [FS-4500](https://zurillion.github.io/RetroAssets/#National_FS4500/tastiera) | 799 | 906 | 88,2% |
+| [HX-10](https://zurillion.github.io/RetroAssets/#Toshiba_HX10/tastiera) | 873 | 912 | 95,7% |
+| [V-20](https://zurillion.github.io/RetroAssets/#Canon_V20/tastiera) | 956 | 1000 | 95,6% |
 | [C386SX-LT](https://zurillion.github.io/RetroAssets/#Commodore_C386SX_LT/tastiera) | 748 | 884 | 84,6% |
 | [M22](https://zurillion.github.io/RetroAssets/#Olivetti_M22/tastiera) | 724 | 900 | 80,4% |
 | [Z80 · Mobile con monitor](https://zurillion.github.io/RetroAssets/#NE_Z80_Video/tastiera) | 596 | 1040 | 57,3% |

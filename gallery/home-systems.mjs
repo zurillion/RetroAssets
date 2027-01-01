@@ -349,3 +349,12 @@ pair("CBM1901","Commodore 1901",{
 pair(null,null,{
   c386lt: "Commodore_C386SX_LT"
 });
+
+pair("Trinitron","Sony Trinitron",{
+  mxsony: "Canon_V20 Toshiba_HX10"
+});
+
+pair("KX14","Sony KX-14CP1",{
+  mxjp: "Sony_HBF900",
+  mxplain: "National_FS4500"
+});

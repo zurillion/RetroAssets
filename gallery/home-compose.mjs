@@ -26,6 +26,7 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  "Sony_HBF900":[340],
   "Commodore_PC_20_III":[360],
   "Commodore_PC_10_II":[360],
   "Commodore_PC_I":[327],
@@ -233,6 +234,13 @@ function keyboardCable(id,h,kw,cw,offset) {
     return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="'+(light?'#908f86':'#242429')+'" stroke-width="3.3"/>'+
       '<path d="'+d+'" stroke="'+(light?'#eeeae1':'#73727a')+'" stroke-width="1.25"/></g>';
   }
+  if (id==='Sony_HBF900') {
+    // Dalla presa circolare anteriore alla KBD-13, nelle coordinate del frontale e della tastiera.
+    const y=h-19.5, d='M157 '+y+'c0 20 -11.5 16 -11.5 39';
+    return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="#19191e" stroke-width="3.8"/>'+
+      '<path d="'+d+'" stroke="#4e4e53" stroke-width="1.4"/>'+
+      '<circle cx="157" cy="'+y+'" r="6.7" fill="#23232a" stroke="#44444a"/></g>';
+  }
   const dark=/^(SGI_|Philips_|Gradiente_)/.test(id);
   const x=offset ? Math.min(kw*.3,offset-18) : -kw*.26;
   const end=offset || -cw*.17;
@@ -262,7 +270,7 @@ function desktopStation(id,view) {
   const offset=side?(pc.width+18)/2:0;
   const wire=id==='NEC_PC6601SR'?'':keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
   const twinTower=id.startsWith('Sharp_X68000_');
-  const frontPort=twinTower || ['Sharp_X68000','Sharp_X1','Sharp_CompactXVI','Sharp_MZ2500'].includes(id) || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
+  const frontPort=id==='Sony_HBF900' || twinTower || ['Sharp_X68000','Sharp_X1','Sharp_CompactXVI','Sharp_MZ2500'].includes(id) || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
   let body=frontPort?'':wire;
   body+='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
   body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+(frontPort?wire:'')+kb.at(h+15);
@@ -359,6 +367,9 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+  "National_FS4500":760,
+  "Toshiba_HX10":740,
+  "Canon_V20":804,
   "TI-99_4A_Beige":760,
   "TI-99_4":760,
   "Sord_M5_CGL":556,
