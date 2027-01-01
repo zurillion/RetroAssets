@@ -727,7 +727,7 @@ for(const id of others){
       check(tilted && powered[tilted]?.label===powered[main]?.label,'Supervision · schermo inclinato');
       if (powered[tilted]) checkScreen(tilted,{w:160,h:160,label:powered[tilted].label});
     }
-    if (id==='Bandai_WonderSwan') {
+    if (['Bandai_WonderSwan','Bandai_WonderSwan_Crystal','Bandai_WonderSwan_Color'].includes(id)) {
       const portrait=game.views.find(view=>view.key==='verticale')?.path;
       check(powered[portrait]?.label?.endsWith('144 × 224'),'WonderSwan · modalità verticale');
       if (powered[portrait]) checkScreen(portrait,{w:144,h:224,label:powered[portrait].label});

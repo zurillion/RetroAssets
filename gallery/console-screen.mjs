@@ -36,6 +36,27 @@ const modes={
   gmast:[64,64,'Game Master · blocchi'],
   cdsx:[320,256,'CD32 · disco audio'],
   nuon:[720,480,'NUON · luci sul lettore DVD'],
+  deck:[1280,800,'Steam Deck · libreria'],
+  rogpc:[1920,1080,'PC portatile · raccolta'],
+  lego:[2560,1600,'Legion Go · raccolta'],
+  legos:[1920,1200,'Legion Go S · raccolta'],
+  apock:[1600,1440,'Analogue Pocket · cartuccia'],
+  ntclassic:[256,240,'Analogue Nt · isole'],
+  ntsuper:[256,224,'Super Nt · volo'],
+  sgclassic:[320,224,'Mega Sg · pista'],
+  duoclass:[256,224,'Analogue Duo · orbita'],
+  playd:[400,240,'Playdate · orologio'],
+  ever:[480,272,'Evercade · raccolta'],
+  everexp:[800,480,'Evercade EXP · raccolta'],
+  evervs:[1920,1080,'Evercade VS · raccolta'],
+  alpha:[1024,768,'Evercade Alpha · arrampicata'],
+  vcsnew:[1920,1080,'Atari VCS · raccolta'],
+  a26plus:[160,192,'2600+ · pista'],
+  a78plus:[320,192,'7800+ · traversata'],
+  ouy:[1280,720,'OUYA · menu'],
+  shieldp:[1280,720,'SHIELD Portable · giochi'],
+  shieldtv:[1920,1080,'SHIELD TV · raccolta'],
+  steam15:[1920,1080,'Steam Machine · libreria'],
 
   ctg:[320,240,'Color TV-Game 6 · campo'],
   ctg15:[320,240,'Color TV-Game 15 · doppio'],
@@ -301,6 +322,62 @@ export function consoleScreen(key,internal) {
         art+='<circle cx="104" cy="128" r="20" fill="#192441"/><circle cx="104" cy="128" r="8" fill="#070919"/>';
         text('TRACK',80,white,2,239);text('01',110,'#82e2d9',4,239);text('00:00',156,white,2,239);
       }else text('NUON',215,white,5);
+      break;
+    }
+    case 'ntclassic': case 'ntsuper': case 'sgclassic': case 'duoclass': case 'a26plus': case 'a78plus': {
+      const mode={ntclassic:'nes',ntsuper:'snes',sgclassic:'md',duoclass:'pce',a26plus:'vcs',a78plus:'a78'}[key];
+      return consoleScreen(mode,internal).replace(consoleMode(mode).label,label);
+    }
+    case 'apock':
+      bg='#0c0d0e';
+      text('analogue',123,white,16,112,false);
+      box(105,405,1380,125,white);text('Play Cartridge',426,bg,11,139,false);
+      for(const [j,t] of ['Library','openFPGA','Memories','Tools','Settings'].entries())text(t,580+122*j,white,11,139,false);
+      break;
+    case 'playd':
+      bg='#c6cbbb';box(4,4,392,232,'#1c201c');box(7,7,386,226,bg);
+      text('MON   18    APR',31,'#151b18',3);text('12:45',82,'#151b18',10);
+      for(let x=28;x<=374;x+=8)box(x,181,3,x%40===28?20:9,'#141714');
+      break;
+    case 'alpha':
+      bg='#10102c';
+      for(let i=0;i<5;i++){
+        const y=701-i*127;
+        for(let x=0;x<w;x+=54){
+          if(x<(i%2?175:15)||x>w-(i%2?65:165))continue;
+          box(x,y,52,29,'#5f62a2');box(x,y,52,5,'#aab8f3');
+        }
+        let x=i%2?774:243;box(x,y-118,9,119,'#d58c40');box(x+49,y-118,9,119,'#d58c40');
+        for(let j=1;j<6;j++)box(x,y-22*j,57,6,'#e1ac55');
+      }
+      box(468,508,44,55,'#09abcc');box(463,482,54,30,'#47ebff');box(486,488,27,15,'#2c2046');
+      box(479,551,9,21,'#1fcbb6');box(498,551,9,21,'#1fcbb6');
+      text('1UP  014250',28,white,5,85,false);text('HIGH  052600',28,'#ffb13c',5,596,false);
+      break;
+    case 'deck': case 'steam15': case 'rogpc': case 'lego': case 'legos':
+    case 'ouy': case 'shieldp': case 'shieldtv': case 'vcsnew':
+    case 'ever': case 'everexp': case 'evervs': {
+      const eve=key.startsWith('ever'), shield=key.startsWith('shield');
+      const accent=eve?'#e42742':shield?'#8fba3b':key==='vcsnew'?'#d64538':key==='ouy'?'#f7944c':'#3e94d8';
+      const rows=key==='ouy'?['PLAY','DISCOVER','MAKE','MANAGE']:eve?['GAMES','FAVOURITES','SYSTEM']:['HOME','LIBRARY','SETTINGS'];
+      const scale=Math.max(1,Math.floor(w/256)), H=Math.round(.12*h);
+      bg=eve?'#171424':shield?'#141c1a':'#122130';
+      box(0,0,w,H,'#0c101b');box(0,H,w,Math.max(3,scale),accent);
+      for(const [i,t] of rows.entries())text(t,Math.floor(.04*h),i?'#dddde7':accent,scale,Math.round((.055+.192*i)*w),false);
+      text('12:45',Math.floor(.04*h),white,scale,Math.round(.88*w),false);
+      const covers=['#235cb0','#b03c50','#3d9579','#5a439c','#8d5741'];
+      for(let i=0;i<5;i++){
+        const x=Math.round(w*(.05+.184*i)),y=Math.round(h*.252),W=Math.round(w*.16),H=Math.round(h*.5);
+        if(!i)box(x-4*scale,y-4*scale,W+8*scale,H+8*scale,white);
+        box(x,y,W,H,covers[i]);
+        art+='<circle cx="'+(x+W*.46)+'" cy="'+(y+H*.41)+'" r="'+(W*.28)+'" fill="'+['#e78253','#ffc276','#9bd7d1','#f5e68b','#eeab63'][i]+'"/>';
+        for(let j=0;j<20;j++){
+          const step=W/20,ht=Math.ceil((.24+.19*Math.sin(i+j/4)+.09*Math.cos(j/2))*H);
+          box(x+j*step,y+H-ht,step+.1,ht,'#0c1421');
+        }
+        text(['ORBIT','DRIFT','SURF','NIGHT','DUNE'][i],y+H*.85,white,scale,x+W/2);
+      }
+      box(w*.046,h*.867,w*.17,h*.015,accent);box(w*.22,h*.867,w*.732,h*.015,'#455064');
       break;
     }
 
