@@ -9,6 +9,9 @@ const modes={
   dceu:[640,480,'Dreamcast · avvio PAL'],
   satwest:[640,448,'Saturn · orbite'],
   mdmini:[1280,720,'Mega Drive Mini · raccolta'],
+  pecd:[256,224,'PC Engine CD-ROM² · eclisse'],
+  pcfx:[320,240,'PC-FX · satellite'],
+  pcemini:[1280,720,'PC Engine mini · raccolta'],
 
   ctg:[320,240,'Color TV-Game 6 · campo'],
   ctg15:[320,240,'Color TV-Game 15 · doppio'],
@@ -160,6 +163,21 @@ export function consoleScreen(key,internal) {
       art+='<defs><radialGradient id="orb" cx=".28" cy=".2" r=".75"><stop stop-color="#aceafa"/><stop offset="1" stop-color="#2532a4"/></radialGradient></defs><circle cx="320" cy="170" r="95" fill="url(#orb)"/><ellipse cx="320" cy="170" rx="157" ry="15" fill="none" stroke="#dacaa0" stroke-width="8" transform="rotate(-32 320 170)"/>';
       text('SEGA  SATURN',310,white,5);
       break;
+    case 'pcemini': return consoleScreen('classic',internal).replace(consoleMode('classic').label,label).replaceAll('#192643','#273541');
+    case 'pecd': case 'pcfx': {
+      const fx=key==='pcfx';
+      bg=fx?'#100930':'#0a1b40';
+      for(let j=0;j<93;j++)box((13+j*147)%w,(j*j*17)%h,j%3===0?2:1,1,j%2?'#aabde5':white);
+      for(let i=0;i<41;i++){
+        const color=fx?'hsl('+(274+i)+' 74% '+(29+i)+'%)':'hsl('+(187+i)+' 84% '+(25+i)+'%)';
+        art+='<circle cx="'+(w*.61-i*.6)+'" cy="'+(h*.42-i*.4)+'" r="'+(65-i*1.47)+'" fill="'+color+'"/>';
+      }
+      if(!fx)art+='<circle cx="158" cy="106" r="63" fill="#060828"/>';
+      for(let j=0;j<38;j++)box(0,h-38+j,w,1,'hsl(220 52% '+(49-j)+'%)');
+      path('M17 150L50 124L49 136L84 141L51 146L48 157Z','#faf6db');
+      box(14,147,19,3,'#ec904a');box(7,151,15,1,'#e32e51');
+      break;
+    }
 
     case 'nx': case 'nx2': case 'classic':
     case 'wii': case 'wiiu': case 'wpad':

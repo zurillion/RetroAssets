@@ -8,6 +8,13 @@ const models = [
   ["Fuji_Divers","Fuji","Divers 2000 Series CX-1","#6d92b4","","","Console Televisore con Dreamcast integrata e controller coordinato. "],
   ["Sega_MegaDriveMini","Sega","Sega Mega Drive Mini","#6d92b4","","","Console Sega Mega Drive Mini "],
   ["Sega_GearMicro","Sega","Sega Game Gear Micro","#6d92b4","","","Console Sega Game Gear Micro "],
+  ["NEC_TurboGrafx16","NEC","NEC TurboGrafx-16","#82a4c4","USA","","Console Profilo americano allargato con TurboPad e scritta multicolore. "],
+  ["NEC_Shuttle","NEC","NEC PC Engine Shuttle","#82a4c4","","","Console Corpo sagomato, sportellino fumé sopra la HuCard e pad ad ali. "],
+  ["NEC_PCEDisc","NEC","NEC PC Engine CD-ROM²","#82a4c4","","","Console NEC PC Engine CD-ROM² "],
+  ["NEC_Duo","NEC","NEC PC Engine Duo","#82a4c4","","","Console NEC PC Engine Duo "],
+  ["NEC_PCE_LT","NEC","NEC PC Engine LT","#82a4c4","","","Console LCD a colori ribaltabile, comandi integrati e tasti del sintonizzatore. Vista aperta. "],
+  ["NEC_PCFX","NEC","NEC PC-FX","#82a4c4","","","Console Unità verticale a caricamento superiore con FX-PAD a sei pulsanti. "],
+  ["NEC_PCEMini","NEC","NEC PC Engine mini","#82a4c4","","","Console NEC PC Engine mini "],
   ["Sun_3_50", "Sun Microsystems", "Sun-3/50", "#bbbcd3", "", "", "Sun-3/50 Sun 3/50 Motorola 68020 · 15 MHz", "USA"],
   ["Sun_3_80", "Sun Microsystems", "Sun-3/80", "#bbbcd3", "", "", "Sun-3/80 Sun 3/80 68030 · sun3x", "USA"],
   ["Sun_SPARCstation_2", "Sun Microsystems", "Sun SPARCstation 2", "#bbbcd3", "", "", "Sun SPARCstation 2 Sun SPARCstation 2 sun4c · 40 MHz", "USA"],
@@ -838,6 +845,38 @@ const groups = {
       ["Blue","Blu","#468ce3","Formato tascabile con piccolo LCD e tasti integrati.","",""],
       ["Yellow","Gialla","#dbb434","Formato tascabile con piccolo LCD e tasti integrati.","",""],
       ["Red","Rossa","#dd4844","Formato tascabile con piccolo LCD e tasti integrati.","",""],
+    ]
+  },
+  NEC_PC_Engine: {
+    pageId: "NEC_PC_Engine_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","PI-TG001 · Giappone","#d8654c","PI-TG001 · Giappone","","Console Hudson Soft PI-TG001 Japan TurboGrafx"],
+      ["Core","CoreGrafx","#82a4c4","Prima CoreGrafx, grafite e azzurro con porta AV.","",""],
+      ["CoreII","CoreGrafx II","#d78557","Scocca grigia e grafica arancio, due selettori turbo sul pad.","",""],
+    ]
+  },
+  NEC_PCEDisc: {
+    cover: "IFU", comparison: null, sharedParts: false,
+    variants: [
+      ["IFU","PC Engine + Interface Unit","#c5afa6","CDR-30 a sinistra, console a destra sulla base IFU-30, coperchio di trasporto rimosso.","",""],
+      ["Super","CoreGrafx II + Super CD-ROM²","#c07355","Lettore collegato dietro al corpo della console.","",""],
+    ]
+  },
+  NEC_Duo: {
+    cover: "duo", comparison: null, sharedParts: false,
+    variants: [
+      ["duo","Duo · Giappone","#836c9e","Lettore e alloggiamento HuCard riuniti nel telaio scuro.","",""],
+      ["usa","TurboDuo · USA","#836c9e","Marchio americano e TurboPad.","",""],
+      ["r","Duo-R","#bfaedf","Guscio chiaro curvo con pad a due pulsanti.","",""],
+      ["rx","Duo-RX","#bfaedf","Variante con sfumatura fredda, tasto viola e Arcade Pad 6.","",""],
+    ]
+  },
+  NEC_PCEMini: {
+    cover: "JP", comparison: null, sharedParts: false,
+    variants: [
+      ["JP","PC Engine mini · Giappone","#c06f62","Riproduzione bianca con comando USB.","",""],
+      ["US","TurboGrafx-16 mini · USA","#c97740","Scocca americana rettangolare con controller turbo.","",""],
+      ["EU","CoreGrafx mini · Europa","#5794cf","Finitura antracite con marchio blu e selettori turbo.","",""],
     ]
   },
   "Sun_SPARCstation_1": {sharedParts:false, pageId:"Sun_SPARCstation_1_varianti", cover:"", comparison:"frontale", modelPrefix:"Sun", variants:[
@@ -2483,6 +2522,21 @@ const releases = {
   Sega_GearMicro_Blue: "2020-10",
   Sega_GearMicro_Yellow: "2020-10",
   Sega_GearMicro_Red: "2020-10",
+  NEC_PC_Engine_Core: "1989-12",
+  NEC_PC_Engine_CoreII: "1991-06",
+  NEC_TurboGrafx16: "1989-08",
+  NEC_Shuttle: "1989-11",
+  NEC_PCEDisc_IFU: "1988-12",
+  NEC_PCEDisc_Super: "1991-12",
+  NEC_Duo_duo: "1991-09",
+  NEC_Duo_usa: "1992-10",
+  NEC_Duo_r: "1993-03",
+  NEC_Duo_rx: "1994-06",
+  NEC_PCE_LT: "1991-12",
+  NEC_PCFX: "1994-12",
+  NEC_PCEMini_JP: "2020-03",
+  NEC_PCEMini_US: "2020-05",
+  NEC_PCEMini_EU: "2020-06",
   'Sun_3_50': '1986',
   'Sun_3_80': '1989',
   'Sun_SPARCstation_1_Plus': '1990',
@@ -3796,6 +3850,13 @@ const consoleFamilies = new Set([
   'Fuji_Divers',
   'Sega_MegaDriveMini',
   'Sega_GearMicro',
+  'NEC_TurboGrafx16',
+  'NEC_Shuttle',
+  'NEC_PCEDisc',
+  'NEC_Duo',
+  'NEC_PCE_LT',
+  'NEC_PCFX',
+  'NEC_PCEMini',
   'Nintendo_Switch',
   'Nintendo_SwitchLite',
   'Nintendo_SwitchOLED',
@@ -3918,7 +3979,7 @@ const consoleFamilies = new Set([
   'Nintendo_Famicom',
   'Nintendo_NES',
   'Sega_Master_System_varianti',
-  'NEC_PC_Engine',
+  'NEC_PC_Engine_varianti',
   'Sega_Mega_Drive_varianti',
   'Nintendo_SNES',
   'SNK_Neo_Geo_AES',

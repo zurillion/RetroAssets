@@ -624,6 +624,10 @@ const inventory = [
   "SVG/Microsoft_Xbox_Skeleton.svg",
   "SVG/Motorola_Envoy.svg",
   "SVG/Motorola_Marco.svg",
+  "SVG/NEC_Duo_duo.svg",
+  "SVG/NEC_Duo_r.svg",
+  "SVG/NEC_Duo_rx.svg",
+  "SVG/NEC_Duo_usa.svg",
   "SVG/NEC_Handheld_Express.svg",
   "SVG/NEC_Handheld_GT.svg",
   "SVG/NEC_PC6001_Originale.svg",
@@ -640,8 +644,19 @@ const inventory = [
   "SVG/NEC_PC9801_PC9801VM.svg",
   "SVG/NEC_PC9821.svg",
   "SVG/NEC_PC98DO.svg",
+  "SVG/NEC_PCEDisc_IFU.svg",
+  "SVG/NEC_PCEDisc_Super.svg",
+  "SVG/NEC_PCEMini_EU.svg",
+  "SVG/NEC_PCEMini_JP.svg",
+  "SVG/NEC_PCEMini_US.svg",
+  "SVG/NEC_PCE_LT.svg",
+  "SVG/NEC_PCFX.svg",
   "SVG/NEC_PC_Engine.svg",
+  "SVG/NEC_PC_Engine_Core.svg",
+  "SVG/NEC_PC_Engine_CoreII.svg",
+  "SVG/NEC_Shuttle.svg",
   "SVG/NEC_SuperGrafx.svg",
+  "SVG/NEC_TurboGrafx16.svg",
   "SVG/NeXT_Computer.svg",
   "SVG/NeXTcube.svg",
   "SVG/NeXTcubeTurbo.svg",
@@ -4745,6 +4760,26 @@ const inventory = [
   "SVG/More/Motorola_Marco_chiuso.svg",
   "SVG/More/Motorola_Marco_schermo.svg",
   "SVG/More/Motorola_Marco_stilo.svg",
+  "SVG/More/NEC_Duo_duo_cartuccia.svg",
+  "SVG/More/NEC_Duo_duo_cdrom.svg",
+  "SVG/More/NEC_Duo_duo_console.svg",
+  "SVG/More/NEC_Duo_duo_gamepad.svg",
+  "SVG/More/NEC_Duo_duo_logo.svg",
+  "SVG/More/NEC_Duo_r_cartuccia.svg",
+  "SVG/More/NEC_Duo_r_cdrom.svg",
+  "SVG/More/NEC_Duo_r_console.svg",
+  "SVG/More/NEC_Duo_r_gamepad.svg",
+  "SVG/More/NEC_Duo_r_logo.svg",
+  "SVG/More/NEC_Duo_rx_cartuccia.svg",
+  "SVG/More/NEC_Duo_rx_cdrom.svg",
+  "SVG/More/NEC_Duo_rx_console.svg",
+  "SVG/More/NEC_Duo_rx_gamepad.svg",
+  "SVG/More/NEC_Duo_rx_logo.svg",
+  "SVG/More/NEC_Duo_usa_cartuccia.svg",
+  "SVG/More/NEC_Duo_usa_cdrom.svg",
+  "SVG/More/NEC_Duo_usa_console.svg",
+  "SVG/More/NEC_Duo_usa_gamepad.svg",
+  "SVG/More/NEC_Duo_usa_logo.svg",
   "SVG/More/NEC_Handheld_Express_comandi.svg",
   "SVG/More/NEC_Handheld_Express_logo.svg",
   "SVG/More/NEC_Handheld_Express_schermo.svg",
@@ -4802,14 +4837,54 @@ const inventory = [
   "SVG/More/NEC_PC98DO_lettore.svg",
   "SVG/More/NEC_PC98DO_targhetta.svg",
   "SVG/More/NEC_PC98DO_tastiera.svg",
+  "SVG/More/NEC_PCEDisc_IFU_cartuccia.svg",
+  "SVG/More/NEC_PCEDisc_IFU_cdrom.svg",
+  "SVG/More/NEC_PCEDisc_IFU_console.svg",
+  "SVG/More/NEC_PCEDisc_IFU_gamepad.svg",
+  "SVG/More/NEC_PCEDisc_IFU_logo.svg",
+  "SVG/More/NEC_PCEDisc_Super_cartuccia.svg",
+  "SVG/More/NEC_PCEDisc_Super_cdrom.svg",
+  "SVG/More/NEC_PCEDisc_Super_console.svg",
+  "SVG/More/NEC_PCEDisc_Super_gamepad.svg",
+  "SVG/More/NEC_PCEDisc_Super_logo.svg",
+  "SVG/More/NEC_PCEMini_EU_cartuccia.svg",
+  "SVG/More/NEC_PCEMini_EU_console.svg",
+  "SVG/More/NEC_PCEMini_EU_gamepad.svg",
+  "SVG/More/NEC_PCEMini_EU_logo.svg",
+  "SVG/More/NEC_PCEMini_JP_cartuccia.svg",
+  "SVG/More/NEC_PCEMini_JP_console.svg",
+  "SVG/More/NEC_PCEMini_JP_gamepad.svg",
+  "SVG/More/NEC_PCEMini_JP_logo.svg",
+  "SVG/More/NEC_PCEMini_US_cartuccia.svg",
+  "SVG/More/NEC_PCEMini_US_console.svg",
+  "SVG/More/NEC_PCEMini_US_gamepad.svg",
+  "SVG/More/NEC_PCEMini_US_logo.svg",
+  "SVG/More/NEC_PCE_LT_comandi.svg",
+  "SVG/More/NEC_PCE_LT_schermo.svg",
+  "SVG/More/NEC_PCFX_console.svg",
+  "SVG/More/NEC_PCFX_gamepad.svg",
+  "SVG/More/NEC_PC_Engine_CoreII_cartuccia.svg",
+  "SVG/More/NEC_PC_Engine_CoreII_console.svg",
+  "SVG/More/NEC_PC_Engine_CoreII_gamepad.svg",
+  "SVG/More/NEC_PC_Engine_CoreII_logo.svg",
+  "SVG/More/NEC_PC_Engine_Core_cartuccia.svg",
+  "SVG/More/NEC_PC_Engine_Core_console.svg",
+  "SVG/More/NEC_PC_Engine_Core_gamepad.svg",
+  "SVG/More/NEC_PC_Engine_Core_logo.svg",
   "SVG/More/NEC_PC_Engine_cartuccia.svg",
   "SVG/More/NEC_PC_Engine_console.svg",
   "SVG/More/NEC_PC_Engine_gamepad.svg",
   "SVG/More/NEC_PC_Engine_logo.svg",
+  "SVG/More/NEC_Shuttle_console.svg",
+  "SVG/More/NEC_Shuttle_gamepad.svg",
   "SVG/More/NEC_SuperGrafx_cartuccia.svg",
   "SVG/More/NEC_SuperGrafx_console.svg",
   "SVG/More/NEC_SuperGrafx_gamepad.svg",
   "SVG/More/NEC_SuperGrafx_logo.svg",
+  "SVG/More/NEC_TurboGrafx16_cartuccia.svg",
+  "SVG/More/NEC_TurboGrafx16_console.svg",
+  "SVG/More/NEC_TurboGrafx16_gamepad.svg",
+  "SVG/More/NEC_TurboGrafx16_logo.svg",
   "SVG/More/NeXT_Computer_cursori.svg",
   "SVG/More/NeXT_Computer_fianco.svg",
   "SVG/More/NeXT_Computer_frontale.svg",
@@ -8355,7 +8430,7 @@ const inventory = [
   "SVG/More/iMac_G5_iSight_20_tastierino.svg",
   "SVG/More/iMac_G5_iSight_20_unita.svg"
 ];
-const additionOrder = ["Fuji_Divers","Sega_32X_Base","Sega_32X_CD","Sega_Dreamcast_pal","Sega_Dreamcast_r7","Sega_Dreamcast_sports","Sega_Game_Gear_coke","Sega_Game_Gear_kids","Sega_Game_Gear_white","Sega_GearMicro_Black","Sega_GearMicro_Blue","Sega_GearMicro_Red","Sega_GearMicro_Yellow","Sega_MarkIII","Sega_Master_System_II","Sega_Master_System_JP","Sega_MegaCD_II","Sega_MegaCD_JP","Sega_MegaCD_US","Sega_MegaDriveMini_II","Sega_MegaDriveMini_JP","Sega_MegaJet","Sega_Mega_Drive_Genesis","Sega_Mega_Drive_Genesis3","Sega_Mega_Drive_GenesisII","Sega_Mega_Drive_II","Sega_Mega_Drive_JP","Sega_SG1000_II","Sega_Saturn_hi","Sega_Saturn_jp","Sega_Saturn_sk","Sega_Saturn_us1","Sega_Saturn_us2","Sega_Saturn_v","Victor_Wondermega_M1","Victor_Wondermega_M2","Victor_Wondermega_XEYE","DEC_AlphaStation_200","DEC_AlphaStation_255","DEC_DECstation_3100","DEC_DECstation_5000_200","DEC_DECstation_Personal_25","DEC_VAXstation_2000","DEC_VAXstation_3100","DEC_VAXstation_4000_VLC","HP_9000_425t","HP_9000_700_712_60","HP_9000_700_715","HP_9000_700_735","HP_Visualize_B180L","HP_Visualize_C360","NeXTcube_Dimension","SGI_Crimson","SGI_Fuel","SGI_Indigo_R4000","SGI_O2_Plus","SGI_Octane_Due","SGI_Octane_Prima","SGI_Onyx","Sun_3_50","Sun_3_80","Sun_SPARCclassic","Sun_SPARCstation_1_Plus","Sun_SPARCstation_2","Sun_SPARCstation_5","Sun_SPARCstation_IPX","Sun_SPARCstation_LX","Sun_Ultra_10","Sun_Ultra_2","Sun_Ultra_5","Compaq_Contura_3_25","Compaq_Contura_Aero_4_25","Compaq_Deskpro_386_286","Compaq_Deskpro_386_386_25","Compaq_Deskpro_386_386s","Compaq_Deskpro_386_486_25","Compaq_Deskpro_386_8086","Compaq_Deskpro_386_XL_566","Compaq_LTE_286","Compaq_LTE_386s_20","Compaq_LTE_5000","Compaq_LTE_Elite_4_50CX","Compaq_LTE_Lite_4_25C","Compaq_LTE_Original","Compaq_Portable_386","Compaq_Portable_486","Compaq_Portable_486c","Compaq_Portable_II","Compaq_Portable_III","Compaq_Portable_Plus","Compaq_Presario_425","Compaq_Presario_433","Compaq_Presario_460","Compaq_Presario_520CDTV","Compaq_Presario_850","Fujitsu_FM77_FM77","Fujitsu_FM77_FM77AV","Fujitsu_FM77_FM77AV40","Fujitsu_FM8","Fujitsu_FMR50","Fujitsu_FMTowns_1989_FMTOWNSIIMX","Fujitsu_FMTowns_1989_UX","NEC_PC6001_Originale","NEC_PC6001_mkII","NEC_PC6601SR","NEC_PC8201A","NEC_PC8401A","NEC_PC8801_PC8801","NEC_PC8801_PC8801FH","NEC_PC9801_PC9801RA","NEC_PC9801_PC9801VM","NEC_PC9821","NEC_PC98DO","Sharp_MZ2000","Sharp_MZ80A","Sharp_X1_X1turbo","Sharp_X1_twin","Sharp_X68000_ACE","Sharp_X68000_EXPERT","Sharp_X68000_SUPER","Sharp_X68000_X68030","Sharp_X68000_XVI","Toshiba_J3100SS001","Toshiba_Libretto_110CT","Toshiba_Libretto_30","Toshiba_Libretto_70CT","Toshiba_T1000","Toshiba_T1200","Toshiba_T3100","Toshiba_T3200","Toshiba_T4400C","Toshiba_T5100","Toshiba_T5200","TRS-80_Model_100_102","TRS-80_Model_100_200","TRS-80_Model_12","TRS-80_Model_16","TRS-80_Model_16B","TRS-80_Model_II","Tandy_1000_A","Tandy_1000_AX","Tandy_1000_EX","Tandy_1000_HD","Tandy_1000_HX","Tandy_1000_PC_1000","Tandy_1000_RL","Tandy_1000_RLX","Tandy_1000_RLX_HD","Tandy_1000_RL_HD","Tandy_1000_RSX","Tandy_1000_RSX_HD","Tandy_1000_SL","Tandy_1000_SL_2","Tandy_1000_SL_E","Tandy_1000_SX","Tandy_1000_TL","Tandy_1000_TL_2","Tandy_1000_TL_3","Tandy_1000_TX","Tandy_1400_LT","Tandy_2000","Tandy_3000","Tandy_600","Tandy_6000HD","Tandy_Sensation","Olivetti_ETV300","Olivetti_Echos_44_Color","Olivetti_M111","Olivetti_M19","Olivetti_M20_BC","Olivetti_M24_SP","Olivetti_M250","Olivetti_M280","Olivetti_M290_S","Olivetti_M290_base","Olivetti_M300_02","Olivetti_M300_05","Olivetti_M316","Olivetti_M380_C","Olivetti_M380_XP","Olivetti_M4_464S","Olivetti_P203","Olivetti_P602","Olivetti_P6066","Olivetti_P652","Olivetti_PCS_11","Olivetti_PCS_286","Olivetti_PCS_386SX","Olivetti_PCS_86","Olivetti_Philos_33_Color","Olivetti_Quaderno_33","IBM_5110_1","IBM_5110_2","IBM_5120","IBM_5140","IBM_5162","IBM_PS2_25_286","IBM_PS2_25_8086","IBM_PS2_25_SX","IBM_PS2_30_286","IBM_PS2_35_SLC","IBM_PS2_35_SX","IBM_PS2_40SX","IBM_PS2_50_Z","IBM_PS2_53","IBM_PS2_55SX","IBM_PS2_56_486","IBM_PS2_56_SLC","IBM_PS2_57_SX","IBM_PS2_57_Ultimedia","IBM_PS2_65SX","IBM_PS2_70_486","IBM_PS2_76","IBM_PS2_77","IBM_PS2_85","IBM_PS2_90XP","IBM_PS2_95XP","IBM_PS2_CL57SX","IBM_PS2_E","IBM_PS2_L40SX","IBM_PS2_N33SX","IBM_PS2_N51SX","IBM_PS2_Portable_P70","IBM_PS2_Portable_P75","IBM_ThinkPad701C_S","IBM_ThinkPad_220","IBM_ThinkPad_300","IBM_ThinkPad_360","IBM_ThinkPad_365XD","IBM_ThinkPad_500","IBM_ThinkPad_700C_Mono","IBM_ThinkPad_700T","IBM_ThinkPad_720C","IBM_ThinkPad_750C","IBM_ThinkPad_755CD","IBM_ThinkPad_760CD","IBM_ThinkPad_850","Apple_IIGS_Woz","Apple_IIPlus_Bell_Howell","Apple_IIPlus_Europlus","Apple_IIPlus_J_Plus","Apple_IIe_Enhanced","Apple_IIe_Platinum","Apple_Network_Server_500_132","Apple_Network_Server_700at150MHz","Apple_Network_Server_700at200MHz","Apple_Workgroup_Server_60","Apple_Workgroup_Server_60_25","Apple_Workgroup_Server_6150_60","Apple_Workgroup_Server_6150_66","Apple_Workgroup_Server_7250_120","Apple_Workgroup_Server_7350_180","Apple_Workgroup_Server_80","Apple_Workgroup_Server_8150_110","Apple_Workgroup_Server_8150_80","Apple_Workgroup_Server_8550_132","Apple_Workgroup_Server_8550_200","Apple_Workgroup_Server_9150_120","Apple_Workgroup_Server_9150_80","Apple_Workgroup_Server_95","Apple_Workgroup_Server_9650_233","Apple_Workgroup_Server_9650_350","Apple_Xserve_G4","Apple_Xserve_G4_Cluster","Apple_Xserve_G4_Slot_Load","Apple_Xserve_G5","Apple_Xserve_G5_Cluster","Macintosh_512K","Macintosh_512Ke_Beige","Macintosh_ED","Macintosh_LC_630","Macintosh_LC_630_DOS","Macintosh_LC_originale_HD","Macintosh_Plus_ED","Macintosh_Quadra_610_DOS","Macintosh_SE_SuperDrive","Power_Macintosh_4400_200","Power_Macintosh_4400_200_PC","Power_Macintosh_5260_100","Power_Macintosh_5260_120","Power_Macintosh_5400_200","Power_Macintosh_5500_250","Power_Macintosh_6100_66","Power_Macintosh_6100_66_DOS","Power_Macintosh_6200_75","Power_Macintosh_6300_120","Power_Macintosh_6300_160","Power_Macintosh_6400_200","Power_Macintosh_6500_225","Power_Macintosh_6500_250","Power_Macintosh_6500_300","Power_Macintosh_7100_80","Power_Macintosh_7200_120","Power_Macintosh_7200_120_PC","Power_Macintosh_7200_90","Power_Macintosh_7215_90","Power_Macintosh_7220_200","Power_Macintosh_7220_200_PC","Power_Macintosh_7300_166","Power_Macintosh_7300_180","Power_Macintosh_7300_180_PC","Power_Macintosh_7600_132","Power_Macintosh_7600_200","Power_Macintosh_8100_100","Power_Macintosh_8100_110","Power_Macintosh_8115_110","Power_Macintosh_8200_100","Power_Macintosh_8200_120","Power_Macintosh_8500_132","Power_Macintosh_8500_150","Power_Macintosh_8500_180","Power_Macintosh_8515_120","Power_Macintosh_8600_250","Power_Macintosh_8600_300","Power_Macintosh_9500_132","Power_Macintosh_9500_150","Power_Macintosh_9500_180MP","Power_Macintosh_9500_200","Power_Macintosh_9515_132","Power_Macintosh_9600_200MP","Power_Macintosh_9600_233","Power_Macintosh_9600_300","Power_Macintosh_9600_350","Macintosh_Performa_200","Macintosh_Performa_250","Macintosh_Performa_275","Macintosh_Performa_405","Macintosh_Performa_410","Macintosh_Performa_430","Macintosh_Performa_466","Macintosh_Performa_467","Macintosh_Performa_476","Macintosh_Performa_520","Macintosh_Performa_5200CD","Macintosh_Performa_5210CD","Macintosh_Performa_5215CD","Macintosh_Performa_5220CD","Macintosh_Performa_5260CD","Macintosh_Performa_5260_120","Macintosh_Performa_5270CD","Macintosh_Performa_5280_120","Macintosh_Performa_5300CD","Macintosh_Performa_5300CD_DE","Macintosh_Performa_5320CD","Macintosh_Performa_5400CD","Macintosh_Performa_5400_160","Macintosh_Performa_5410CD","Macintosh_Performa_5420CD","Macintosh_Performa_5430CD","Macintosh_Performa_5440CD","Macintosh_Performa_550","Macintosh_Performa_560","Macintosh_Performa_575","Macintosh_Performa_576","Macintosh_Performa_577","Macintosh_Performa_578","Macintosh_Performa_580CD","Macintosh_Performa_588CD","Macintosh_Performa_600_base","Macintosh_Performa_6110CD","Macintosh_Performa_6112CD","Macintosh_Performa_6115CD","Macintosh_Performa_6116CD","Macintosh_Performa_6117CD","Macintosh_Performa_6118CD","Macintosh_Performa_6205CD","Macintosh_Performa_6210CD","Macintosh_Performa_6214CD","Macintosh_Performa_6216CD","Macintosh_Performa_6218CD","Macintosh_Performa_6220CD","Macintosh_Performa_6230CD","Macintosh_Performa_6260CD","Macintosh_Performa_6290CD","Macintosh_Performa_630CD_DOS","Macintosh_Performa_630_base","Macintosh_Performa_6310CD","Macintosh_Performa_631CD","Macintosh_Performa_6320CD","Macintosh_Performa_635CD","Macintosh_Performa_636","Macintosh_Performa_636CD","Macintosh_Performa_637CD","Macintosh_Performa_638CD","Macintosh_Performa_6400_200","Macintosh_Performa_6400_200_VEE","Macintosh_Performa_640CD_DOS","Macintosh_Performa_6410","Macintosh_Performa_6420","Kenbak_1","MOS_KIM1","Olivetti_P6060","Processor_Technology_Sol20","Science_of_Cambridge_MK14","Xerox_Star","Coleco_ADAM","Fujitsu_FM7","Memotech_MTX512","NEC_PC8001","Sega_SC3000_Bianco","Sega_SC3000_HBianco","Sega_SC3000_HNero","Sega_SC3000_Nero","Sega_SC3000_Rosso","Compaq_iPAQ_H3650","Nokia_9000","Sharp_Zaurus_SLC700","Sony_CLIE_UX50","Sony_PCG_C1","Be_BeBox","Canon_Cat","HP_Integral","Olivetti_Envision_P75","SGI_O2","Epson_PX8","GRiD_Compass1101","HP_71B","HP_75C","IBM_ThinkPad701C","Poqet_PC","Sharp_PC1500","Tandy_TRS80_PC1","Toshiba_Libretto_100CT","Toshiba_Libretto_20","Toshiba_Libretto_50CT","EO_Communicator_440","EO_Communicator_880","GRiD_GRiDPad1900","Motorola_Envoy","Motorola_Marco","Sharp_ExpertPad_7000","Sharp_ExpertPad_7100","Sony_MagicLink_PIC1000","Handspring_VisorEdge_Blue","Handspring_VisorEdge_Red","Handspring_VisorEdge_Silver","Handspring_Visor_DeluxeBlue","Handspring_Visor_DeluxeGraphite","Handspring_Visor_DeluxeGreen","Handspring_Visor_DeluxeIce","Handspring_Visor_DeluxeOrange","Handspring_Visor_Original","Palm_III_III","Palm_III_IIIc","Palm_III_IIIx","Palm_PalmPilot_Personal","Palm_PalmPilot_Professional","Palm_Pilot_1000","Palm_Pilot_5000","Palm_V_V","Palm_V_Vx","Palm_m100","Palm_m505","HP_620LX","HP_Jornada_680","HP_Jornada_720","HP_OmniGo_100","HP_OmniGo_120","HP_Palmtop_100LX","HP_Palmtop_200LX","HP_Palmtop_95LX","Acorn_PocketBook_I","Acorn_PocketBook_II","Psion_MC400","Psion_OrganiserI","Psion_OrganiserII_CM","Psion_OrganiserII_LZ","Psion_OrganiserII_XP","Psion_Revo_8MB","Psion_Revo_Plus","Psion_Series3_3","Psion_Series3_3a","Psion_Series3_3c","Psion_Series3_3mx","Psion_Series5_5","Psion_Series5_5Green","Psion_Series5_5mx","Psion_Series7","Psion_Siena","Psion_WorkaboutMX","Psion_netBook","Apple_Newton_100","Apple_Newton_110","Apple_Newton_120","Apple_Newton_130","Apple_Newton_2000","Apple_Newton_2100","Apple_Newton_Clear","Apple_Newton_OMP","Apple_eMate300","Amstrad_PC1000_1286","Amstrad_PC1000_1386","Amstrad_PC2000_2086HD","Amstrad_PC2000_2086S","Amstrad_PC2000_2286","Amstrad_PC2000_2386","Amstrad_PC3000_3086","Amstrad_PC3000_3286","Amstrad_PC3000_3386SX","Amstrad_PC5000_5086","Amstrad_PC5000_5286","Amstrad_PC6486SX","Amstrad_PC7000_7286","Amstrad_PC7000_7386SX","Amstrad_PC7000_7486SLC","Amstrad_PC8486","Amstrad_PC9000_9486","Amstrad_PC9000_9486i","Amstrad_PC9000_9555i","Amstrad_ACL386SX","Amstrad_ALT286","Amstrad_ALT386SX","Amstrad_ANB386SX","Amstrad_NC100","Amstrad_NC150","Amstrad_NC200","Amstrad_PDA600","Amstrad_Integra","Amstrad_MegaPC","Amstrad_PC4386SX","Computer_Devices_DOT","Amstrad_CPC_472_ES","Amstrad_CPC_472_UK","Amstrad_PCW_10","Amstrad_PCW_16","Amstrad_PCW_8512","Amstrad_PCW_9256","Amstrad_PCW_9512Plus","Amstrad_PC1512DD_HD10","Amstrad_PC1512DD_HD20","Amstrad_PC1512DD_SD","Amstrad_PC1640_DD","Amstrad_PC1640_HD20","Amstrad_PC1640_HD30","Amstrad_PC1640_SD","Amstrad_PPC512_D","Amstrad_PPC512_S","Amstrad_PPC640_D","Amstrad_PPC640_S","Amstrad_PC20","Sinclair_APC386SX","Sinclair_PC200","Sinclair_PC500","Elektronika_BK0010","Gradiente_Expert_XP800","Microbee_PC85","TRS-80_Model_100","Epson_HX20","Toshiba_T1100","IBM_ThinkPad_700C","Kaypro_II","Compaq_Portable","Compaq_Deskpro_386","Tandy_1000","Amstrad_PC1512DD","NEC_PC8801mkIISR","NEC_PC9801","Fujitsu_FMTowns_1989","Olivetti_P101","Xerox_Alto","R2E_Micral_N","IBM_5100","HP_85","Philips_VG-8000_Philips","Philips_VG-8000_Phonola","Philips_VG-8010_Philips","Philips_VG-8010_Phonola","Philips_VG-8010_FR","Philips_NMS8220","Philips_VG-8235_Philips","Philips_VG-8235_Phonola","Philips_NMS8245_Philips","Philips_NMS8245_Phonola","Philips_NMS8280_Philips","Philips_NMS8280_Phonola","Philips_NMS8280_Singolo","Philips_NMS8250_8255","Philips_VG-8020_Phonola","Philips_VG5000_Philips","Philips_VG5000_Radiola","Philips_VG5000_Schneider","Philips_P2000T","Philips_P2000M","Philips_P2000C","Philips_YES","Philips_NMS9100_XT_9105","Philips_NMS9100_XT_9110","Philips_NMS9100_XT_9111","Philips_NMS9100_AT_9120","Philips_NMS9100_AT_9126","Nintendo_Satellaview","Nintendo_PokemonMini_Blue","Nintendo_PokemonMini_Purple","Nintendo_PokemonMini_Green","Nintendo_GWBoxing","Nintendo_GWBros","Nintendo_GWZelda","Nintendo_GWMario","Nintendo_GWOctopus","Nintendo_GWBall","Nintendo_ComputerTV","Nintendo_Block","Nintendo_CTG15","Nintendo_CTG6_S","Nintendo_CTG6_V","Nintendo_iQue","Nintendo_SFCMini","Nintendo_SNESMiniUS","Nintendo_SNESMini","Nintendo_SNES101","Nintendo_SFCJr","Nintendo_SNESUS","Nintendo_SFC","Nintendo_NES101","Nintendo_AVFamicom","Nintendo_NESMini","Nintendo_FamicomMini","Nintendo_DiskSystem","Nintendo_WiiU_Basic","Nintendo_WiiU_Premium","Nintendo_Wii_White","Nintendo_Wii_Black","Nintendo_Wii_Red","Nintendo_Wii_Family","Nintendo_Wii_Blue","Nintendo_Wii_Mini","Nintendo_Micro_Silver","Nintendo_Micro_Black","Nintendo_Micro_Pink","Nintendo_Micro_FC","Nintendo_GBASP_Cobalt","Nintendo_GBASP_Silver","Nintendo_GBASP_Classic","Nintendo_GBASP_Pearl","Nintendo_GBASP_Graphite","Nintendo_GameBoyLight_Gold","Nintendo_GameBoyLight_SilverLight","Nintendo_GameBoyPocket_Silver","Nintendo_GameBoyPocket_Red","Nintendo_GameBoyPocket_Black","Nintendo_New2DSXL_Black","Nintendo_New2DSXL_White","Nintendo_New3DSXL_Blue","Nintendo_New3DSXL_Black","Nintendo_New3DS_White","Nintendo_New3DS_Black","Nintendo_2DS_Blue","Nintendo_2DS_Red","Nintendo_3DSXL_Red","Nintendo_3DSXL_Blue","Nintendo_3DS_Aqua","Nintendo_3DS_Black","Nintendo_DSiXL_Wine","Nintendo_DSiXL_Brown","Nintendo_DSi_Black","Nintendo_DSi_White","Nintendo_DSi_Blue","Nintendo_DSLite_White","Nintendo_DSLite_Black","Nintendo_DSLite_Pink","Nintendo_DS_Silver","Nintendo_DS_Blue","Nintendo_Switch2_Launch","Nintendo_Switch2_Pastel","Nintendo_Switch2_Deep","Nintendo_Switch2_Zelda","Nintendo_SwitchOLED_White","Nintendo_SwitchOLED_Neon","Nintendo_SwitchOLED_Kingdom","Nintendo_SwitchOLED_Mario","Nintendo_SwitchLite_Turquoise","Nintendo_SwitchLite_Grey","Nintendo_SwitchLite_Yellow","Nintendo_SwitchLite_Coral","Nintendo_SwitchLite_Blue","Nintendo_SwitchLite_Hyrule","Nintendo_Switch_Neon","Nintendo_Switch_Grey","Nintendo_Switch_Island","Nintendo_GBA_Glacier","Nintendo_GBA_White","Nintendo_GBA_Black","Nintendo_GameCube_Jet","Nintendo_GameCube_Spice","Nintendo_GameCube_Platinum","Nintendo_GameCube_Pearl","Nintendo_GameCube_Player","Nintendo_GameCube_Q","Nintendo_64_Ice","Nintendo_64_Grape","Nintendo_64_Jungle","Nintendo_64_Smoke","Nintendo_64_Fire","Nintendo_64_Watermelon","Nintendo_64_DD","Nintendo_64_PikaBlue","Nintendo_64_PikaOrange","Nintendo_Game_Boy_Red","Nintendo_Game_Boy_Yellow","Nintendo_Game_Boy_Black","Nintendo_Game_Boy_Green","Nintendo_Game_Boy_Blue","Nintendo_Game_Boy_Clear","Microsoft_XboxAlly_White","Microsoft_XboxAlly_X","Microsoft_XboxAlly_X20","Microsoft_XboxSeriesX_Black","Microsoft_XboxSeriesX_Digital","Microsoft_XboxSeriesX_Galaxy","Microsoft_XboxSeriesX_Halo","Microsoft_XboxSeriesX_X25","Microsoft_XboxSeriesS_White","Microsoft_XboxSeriesS_Carbon","Microsoft_XboxOneX_Black","Microsoft_XboxOneX_Scorpio","Microsoft_XboxOneX_White","Microsoft_XboxOneX_Gold","Microsoft_XboxOneS_White","Microsoft_XboxOneS_Blue","Microsoft_XboxOneS_Grey","Microsoft_XboxOneS_Military","Microsoft_XboxOneS_Digital","Microsoft_XboxOne_DayOne","Microsoft_XboxOne_White","Microsoft_XboxOne_AW","Microsoft_XboxOne_Elite","Microsoft_XboxOne_Forza","Microsoft_Xbox360E_Black","Microsoft_Xbox360E_Blue","Microsoft_Xbox360S_Gloss","Microsoft_Xbox360S_Matte","Microsoft_Xbox360S_White","Microsoft_Xbox360S_StarWars","Microsoft_Xbox360_Core","Microsoft_Xbox360_Pro","Microsoft_Xbox360_Arcade","Microsoft_Xbox360_Elite","Microsoft_Xbox360_Halo","Microsoft_Xbox360_Red","Microsoft_Xbox_Skeleton","Microsoft_Xbox_Crystal","Microsoft_Xbox_Halo","Microsoft_Xbox_Kasumi","Sony_XperiaPlay_Black","Sony_XperiaPlay_White","Sony_PocketStation_White","Sony_PocketStation_Crystal","Sony_Portal_White","Sony_Portal_Anniversary","Sony_Portal_Black","Sony_VitaTV_JP","Sony_VitaTV_TV","Sony_Vita_OLED","Sony_Vita_3G","Sony_Vita_Slim","Sony_Vita_Aqua","Sony_PSPgo_Black","Sony_PSPgo_White","Sony_PSP_1000","Sony_PSP_2000","Sony_PSP_3000","Sony_PSP_Red","Sony_PSP_Blue","Sony_PSP_Street","Sony_PSP_Ice","Sony_PlayStation5_Disc","Sony_PlayStation5_Digital","Sony_PlayStation5_Slim","Sony_PlayStation5_SlimDigital","Sony_PlayStation5_Matte","Sony_PlayStation5_Slim30","Sony_PlayStation5_Pro","Sony_PlayStation5_ProDrive","Sony_PlayStation5_Pro30","Sony_PlayStation4_Original","Sony_PlayStation4_Matte","Sony_PlayStation4_Anniversary","Sony_PlayStation4_Slim","Sony_PlayStation4_Glacier","Sony_PlayStation4_Pro","Sony_PlayStation4_Million","Sony_PlayStation3_60GB","Sony_PlayStation3_20GB","Sony_PlayStation3_White","Sony_PlayStation3_Slim","Sony_PlayStation3_SuperSlim","Sony_PlayStation3_Garnet","Sony_Bravia","Sony_PSX","Sony_Classic","Sony_OneLCD","Sony_One","Sony_PlayStation2_JP","Sony_PlayStation2_Silver","Sony_PlayStation2_Slim","Sony_PlayStation2_Slim90000","Sony_PlayStation_Yaroze","Sony_PlayStation_DualShock","Tiger_GameCom_Original","Tiger_GameCom_PocketPro","Casio_Loopy","Sega_MultiMega_PAL","Sega_MultiMega_CDX","Bandai_Playdia","Pioneer_LaserActive_Sega","Pioneer_LaserActive_NEC","Sega_Pico","Fujitsu_FM_Towns_Marty","Watara_Supervision_Original","Watara_Supervision_QuickShot","NEC_Handheld_GT","NEC_Handheld_Express","NEC_SuperGrafx","Sharp_Twin_Famicom_Red","Sharp_Twin_Famicom_Black","Casio_PV1000","Entex_Adventure_Vision","Arcadia_Leonardo","Arcadia_Emerson","Epoch_Cassette_Vision","MB_Microvision","Nintendo_Racing_112","Interton_VC4000","Bally_Arcade_Professional","Bally_Arcade_Astrocade","RCA_Studio_II","Nintendo_GBA","Microsoft_Xbox","Nintendo_GameCube","SNK_Neo_Geo_Pocket_Color","Bandai_WonderSwan","Nintendo_GBC_Atomic","Nintendo_GBC_Berry","Nintendo_GBC_Grape","Nintendo_GBC_Kiwi","Nintendo_GBC_Dandelion","Nintendo_GBC_Teal","Sega_Nomad","Atari_Lynx_I","Atari_Lynx_II","Nintendo_GW_DK52","Nintendo_Virtual_Boy","Bandai_Pippin_Atmark","Bandai_Pippin_World","SNK_Neo_Geo_CD_Front","SNK_Neo_Geo_CD_Top","SNK_Neo_Geo_CD_CDZ","Philips_CDi_450","Panasonic_3DO_FZ1","Panasonic_3DO_FZ10","Atari_Jaguar_Base","Atari_Jaguar_CD","Amstrad_GX4000","Atari_7800","Sega_SG1000","Atari_5200","Coleco_Telstar_Arcade","Fairchild_Channel_F","Atari_Home_Pong","Zanussi_Ping_O_Tronic","Sega_Dreamcast","Sega_Saturn","Nintendo_64","Sony_PlayStation2","Sony_PlayStation","GCE_Vectrex","Sega_Game_Gear","Nintendo_Game_Boy","SNK_Neo_Geo_AES","Nintendo_SNES","Sega_Mega_Drive","NEC_PC_Engine","Sega_Master_System","Nintendo_NES","Nintendo_Famicom","Mattel_Aquarius","ColecoVision","Mattel_Intellivision","Philips_G7000","Magnavox_Odyssey","Atari_2600_Heavy","Atari_2600_Woody","Atari_2600_Vader","Atari_2600_Jr","Cambridge_Z88","Sharp_MZ2500","Sharp_MZ80B","IBM_PS2_70","IBM_PS2_60","Olivetti_Quaderno","Olivetti_M240","Olivetti_M28","Olivetti_M15Plus","Sun_Ultra_1","Sun_SPARCstation_20","Sun_SPARCstation_10","Sun_SPARCstation_IPC","Sun_SPARCstation_1","Sun_3_60","SGI_Indigo2Impact","SGI_Indy","SGI_Indigo2","SGI_Indigo","SGI_Personal_IRIS_4D35","Sharp_CompactXVI","Sharp_X68000","Sharp_X1","Sharp_MZ821","Sharp_MZ721","Sharp_MZ80K","IBM_PS2_80","IBM_PS2_50","IBM_PS2_30","IBM_5170","IBM_5155","IBM_PCjr_4860","IBM_5160","IBM_5150","Panasonic_FSA1GT","Panasonic_FSA1WX","Sony_HBF1XD","Philips_NMS8250","Yamaha_CX5M","Sony_HB75P","Olivetti_Prodest_PC1","Olivetti_M15","Olivetti_M21","Olivetti_M24","Olivetti_M10","Olivetti_M20","Enterprise_128","Enterprise_64","IMSAI_8080","MITS_Altair_8800","Apple_IIGS","Apple_IIIPlus","Apple_III","Apple_IIPlus","Apple_II","Apple_1","Osborne_Vixen","Osborne_Executive","Osborne_1_Beige","Osborne_1_A","Oric_Telestrat","Dragon_64","Jupiter_Ace","Commodore_CBM_256_80","Commodore_CBM_128_80","Commodore_MMF_9000","Commodore_SuperPET","Commodore_CBM_8096SK_Filetti","Commodore_CBM_8096SK_CBM","Commodore_PET_4016","Commodore_CBM_4032B","Commodore_CBM_4032","Commodore_CBM_4016","Commodore_CBM_4008","Commodore_CBM_3032","Commodore_CBM_3016","Commodore_CBM_3008","Commodore_PET_2001B","Commodore_PET_2001N_8N","Commodore_PET_2001N_16N","Commodore_PET_2001N_32N","Commodore_PET_2001_Sanyo","Commodore_PET_2001_Blue","Commodore_PET_2001_Black","Commodore_PET_2001_JP","Commodore_B128","Commodore_CBM_720","Commodore_CBM_710","Commodore_CBM_610","Commodore_CBM_8296D","Commodore_CBM_8296","Commodore_CBM_8032SK","Commodore_CBM_8096","Commodore_CBM_8032","Commodore_PET_4032","Amstrad_PCW_9512","Amstrad_PCW_8256","Amstrad_CPC_6128Plus","Amstrad_CPC_464Plus","Amstrad_CPC_6128","Amstrad_CPC_664","TRS-80_CoCo3","TRS-80_CoCo2_US_Melted","TRS-80_CoCo2_US_Full","TRS-80_CoCo2_US_Tandy","TRS-80_MC10","TRS-80_White","TRS-80_TDP100","TRS-80_4D","TRS-80_4P","TRS-80_M4_Cassette","TRS-80_M4_Disk","TRS-80_M4_Dual","TRS-80_M3_Cassette","TRS-80_M3_Disk","TRS-80_M3_Dual","TRS-80_Expanded","NeXTstationTurboColor","NeXTstationTurbo","NeXTstationColor","NeXTstation","NeXTcubeTurbo","NeXTcube","NeXT_Computer","Thomson_TO9plus","Thomson_TO9","Thomson_TO8D","Thomson_TO8","Thomson_MO6","Thomson_MO5NR","Thomson_MO5E_Export","Thomson_MO5E_Etendu","Thomson_MO5_Gomma","Thomson_MO5_Meccanico","Thomson_MO5_Platini","Thomson_TO770_Gomma","Thomson_TO770_Meccanico","Thomson_TO7","Olivetti_Prodest_PC_128","Acorn_A7000plus","Acorn_RiscPC_StrongARM","Acorn_A7000","Acorn_RiscPC_700","Acorn_RiscPC_Duo600","Acorn_RiscPC_600","Acorn_A4000","Acorn_A3020","Acorn_A3010","Acorn_A4","Acorn_A5000","Acorn_Archimedes_A540","Acorn_A3000","Acorn_Archimedes_A440rev1","Acorn_Archimedes_A420rev1","Acorn_Archimedes_A410rev1","Acorn_Archimedes_A440","Acorn_Archimedes_A310","Acorn_Archimedes_A305","BBC_Export_US","BBC_Export_DE","Acorn_Elk_Plus3","Acorn_Elk_Plus1","BBC_Master_AIV","Olivetti_Prodest_PC_128S","BBC_Master_Compact","BBC_Master_512","BBC_Master_ET","BBC_Master_Turbo","BBC_Master_128","BBC_Bplus_128","BBC_Bplus_64","BBC_Model_A","Acorn_Atom","PowerBook_DuoDockII_280c","PowerBook_DuoDock_230","PowerBook_JLPGA_170","Macintosh_XL","Lisa_1","Lisa_2","Lisa_2_5","Lisa_2_10","Mac_mini_G4","iMac_G5_17","iMac_G5_20","iMac_G5_iSight_17","iMac_G5_iSight_20","eMac_700","eMac_1420","iMac_G4_15","iMac_G4_17","iMac_G4_20","iBook_G4_12","iBook_G4_14","iBook_G3_12","iBook_G3_14","iBook_Clamshell_Blueberry","iBook_Clamshell_Tangerine","iBook_Clamshell_SE_Graphite","iBook_Clamshell_FW_Indigo","iBook_Clamshell_FW_Key_Lime","iBook_Clamshell_FW_SE_Graphite","iBook_Clamshell_FW_SE_Key_Lime","iMac_G3_Bondi_Blue","iMac_G3_Tray_Blueberry","iMac_G3_Tray_Lime","iMac_G3_Tray_Tangerine","iMac_G3_Tray_Strawberry","iMac_G3_Tray_Grape","iMac_G3_Slot_Blueberry","iMac_G3_Slot_Lime","iMac_G3_Slot_Tangerine","iMac_G3_Slot_Strawberry","iMac_G3_Slot_Grape","iMac_G3_Graphite","iMac_G3_Indigo","iMac_G3_Ruby","iMac_G3_Sage","iMac_G3_Snow","iMac_G3_Flower_Power","iMac_G3_Blue_Dalmatian","PowerBook_G4_Aluminium_17","PowerBook_G4_Aluminium_15","PowerBook_G4_Aluminium_12","PowerBook_G4_Titanium","PowerBook_G3_Pismo","PowerBook_G3_Lombard","PowerBook_G3_Wallstreet","PowerBook_G3_Kanga","PowerBook_3400c","PowerBook_2400c","PowerBook_1400c","PowerBook_1400cs","PowerBook_5300ce","PowerBook_5300c","PowerBook_5300cs","PowerBook_5300","PowerBook_190cs","PowerBook_190","PowerBook_Duo_2300c","PowerBook_550c","PowerBook_540c","PowerBook_540","PowerBook_520c","PowerBook_520","PowerBook_Duo_280c","PowerBook_Duo_280","PowerBook_Duo_270c","PowerBook_Duo_250","PowerBook_Duo_230","PowerBook_Duo_210","PowerBook_180c","PowerBook_180","PowerBook_165c","PowerBook_165","PowerBook_160","PowerBook_150","PowerBook_145B","PowerBook_145","PowerBook_170","PowerBook_140","PowerBook_100","Macintosh_Portable_M5126","Macintosh_Portable_M5120","Power_Macintosh_G5","Power_Macintosh_G4_Mirrored_Drive_Doors","Power_Macintosh_G4_Quicksilver","Power_Macintosh_G4_Cube","Power_Macintosh_G4_Graphite","Power_Macintosh_G3_Blue_and_White","Power_Macintosh_G3_Minitower","Power_Macintosh_G3_Desktop","Power_Macintosh_6500","Power_Macintosh_4400","Power_Macintosh_9600","Power_Macintosh_8600","Power_Macintosh_9500","Power_Macintosh_8500","Power_Macintosh_7300","Power_Macintosh_7600","Power_Macintosh_7500","Power_Macintosh_7200","Power_Macintosh_8100","Power_Macintosh_7100","Power_Macintosh_6100","Macintosh_Performa_6400","Macintosh_Performa_6360","Macintosh_Performa_6300","Macintosh_Performa_6200","Macintosh_Performa_630","Macintosh_Performa_600","Macintosh_Performa_475","Macintosh_Performa_460","Macintosh_Performa_450","Macintosh_Performa_400","Macintosh_Quadra_630","Macintosh_Centris_660AV","Macintosh_Centris_650","Macintosh_Centris_610","Macintosh_Quadra_650","Macintosh_Quadra_610","Macintosh_Quadra_605","Macintosh_Quadra_660AV","Macintosh_Quadra_840AV","Macintosh_Quadra_800","Macintosh_Quadra_950","Macintosh_Quadra_900","Macintosh_Quadra_700","Macintosh_LC_475","Macintosh_LC_IIIPlus","Macintosh_LC_III","Macintosh_LC_II","Macintosh_LC_originale","Macintosh_IIvx","Macintosh_IIvi","Macintosh_IIsi","Macintosh_IIfx","Macintosh_IIci","Macintosh_IIcx","Macintosh_IIx","Macintosh_II","Power_Macintosh_G3_AIO","Twentieth_Anniversary_Macintosh","Power_Macintosh_5500_225","Power_Macintosh_5500_275","Macintosh_Performa_5400_180","Power_Macintosh_5400_120","Power_Macintosh_5400_180","Power_Macintosh_5300","Power_Macintosh_5200","Macintosh_LC_580","Macintosh_TV","Macintosh_LC_575","Macintosh_LC_550","Macintosh_LC_520","Macintosh_Color_ClassicII","Macintosh_Color_Classic","Macintosh_ClassicII","Macintosh_Classic","Macintosh_SE30","Macintosh_SE_Dual","Macintosh_SE_HD","Macintosh_SE_FDHD","Macintosh_Plus_Beige","Macintosh_Plus_Platino","Macintosh_128K","Macintosh_512Ke","ZX_Spectrum_Portogallo","Timex_Sinclair_1000","Timex_Sinclair_1500","Timex_Sinclair_2068","Timex_Computer_2048","Timex_Computer_2068_Silver","Timex_Computer_2068_Black","ZX_Spectrum_Plus2","ZX_Spectrum_Plus2_AB","ZX_Spectrum_Plus3","ZX_Spectrum_Issue_1","ZX_Spectrum_Plus","Commodore_Educator_64","Commodore_Educator_64_PET","Commodore_Educator_64_4064","Commodore_SX-64","Commodore_VIC-20_1001","Commodore_VIC-20_PET","Commodore_VIC-20_Eurostile","Commodore_128_D","Commodore_128_DCR","Commodore_CDTV","Amiga_CD32","Amiga_4000","Amiga_4000_030","Amiga_4000_T","Amiga_3000","Amiga_3000_UX","Amiga_3000_T","Amiga_2000","Amiga_2000_2500","Amiga_2000_1500","Amiga_1000","Amiga_1200","Amiga_1200_HD","Amiga_600","Amiga_600_HD","Commodore_64_Silver_Label","Commodore_64_C","Commodore_64_C_seconda_serie","Commodore_64_Aldi","Commodore_64_G","Atari_Portfolio","Atari_ATW800","Atari_STacy_1","Atari_STacy_2","Atari_STacy_4","Atari_ST_Book","Atari_Mega_STE","Atari_TT030","Atari_Mega_ST_ST2","Atari_Mega_ST_ST4","Atari_Mega_ST_1","Atari_Mega_ST_2","Atari_Mega_ST_4","Atari_XEGS","Atari_Falcon030","Atari_ST_260ST","Atari_65XE","Atari_130XE","Atari_1200XL","Atari_800XE","Atari_600XL","Atari_800XL","Atari_400","Amiga_500_Prima_serie","Amiga_500","Amiga_500_A500","Amiga_500_Plus","Apple_IIc","Apple_IIc_Plus","Commodore_116","Commodore_16","Oric_Atmos","BBC_Micro","Atari_ST_520ST","Atari_ST_520STplus","Atari_ST_520STM","Atari_ST_520STF","Atari_ST_1040STF","Atari_ST_520STFM","Atari_ST_1040STFM","Atari_ST_1040STE","Atari_ST_520STE","Commodore_128","ZX_Spectrum_128K_Colori_48K","ZX_Spectrum_128K","Commodore_Plus_4","Commodore_VIC-20_VC_Strisce","Commodore_VIC-20_Strisce","Commodore_VIC-20_VC_Color","Commodore_VIC-20_VIC_Color","Commodore_VIC-20_Computer","Commodore_MAX_Machine","ZX81","Acorn_Electron","Philips_VG-8020","Amstrad_CPC_464","TRS-80_Color_Computer_2","TRS-80_Color_Computer_2_64K","TRS-80_Color_Computer_1","TRS-80_Color_Computer_1_Logo_SX","TRS-80_Model_I","TRS-80_Model_I_Keypad","Sinclair_QL","Apple_IIe","Atari_800","TI-99_4A","ZX80","DK_Tronics","Commodore_64","Oric-1","Dragon_32","ZX_Spectrum_48K"];
+const additionOrder = ["NEC_Duo_duo","NEC_Duo_r","NEC_Duo_rx","NEC_Duo_usa","NEC_PCEDisc_IFU","NEC_PCEDisc_Super","NEC_PCEMini_EU","NEC_PCEMini_JP","NEC_PCEMini_US","NEC_PCE_LT","NEC_PCFX","NEC_PC_Engine_Core","NEC_PC_Engine_CoreII","NEC_Shuttle","NEC_TurboGrafx16","Fuji_Divers","Sega_32X_Base","Sega_32X_CD","Sega_Dreamcast_pal","Sega_Dreamcast_r7","Sega_Dreamcast_sports","Sega_Game_Gear_coke","Sega_Game_Gear_kids","Sega_Game_Gear_white","Sega_GearMicro_Black","Sega_GearMicro_Blue","Sega_GearMicro_Red","Sega_GearMicro_Yellow","Sega_MarkIII","Sega_Master_System_II","Sega_Master_System_JP","Sega_MegaCD_II","Sega_MegaCD_JP","Sega_MegaCD_US","Sega_MegaDriveMini_II","Sega_MegaDriveMini_JP","Sega_MegaJet","Sega_Mega_Drive_Genesis","Sega_Mega_Drive_Genesis3","Sega_Mega_Drive_GenesisII","Sega_Mega_Drive_II","Sega_Mega_Drive_JP","Sega_SG1000_II","Sega_Saturn_hi","Sega_Saturn_jp","Sega_Saturn_sk","Sega_Saturn_us1","Sega_Saturn_us2","Sega_Saturn_v","Victor_Wondermega_M1","Victor_Wondermega_M2","Victor_Wondermega_XEYE","DEC_AlphaStation_200","DEC_AlphaStation_255","DEC_DECstation_3100","DEC_DECstation_5000_200","DEC_DECstation_Personal_25","DEC_VAXstation_2000","DEC_VAXstation_3100","DEC_VAXstation_4000_VLC","HP_9000_425t","HP_9000_700_712_60","HP_9000_700_715","HP_9000_700_735","HP_Visualize_B180L","HP_Visualize_C360","NeXTcube_Dimension","SGI_Crimson","SGI_Fuel","SGI_Indigo_R4000","SGI_O2_Plus","SGI_Octane_Due","SGI_Octane_Prima","SGI_Onyx","Sun_3_50","Sun_3_80","Sun_SPARCclassic","Sun_SPARCstation_1_Plus","Sun_SPARCstation_2","Sun_SPARCstation_5","Sun_SPARCstation_IPX","Sun_SPARCstation_LX","Sun_Ultra_10","Sun_Ultra_2","Sun_Ultra_5","Compaq_Contura_3_25","Compaq_Contura_Aero_4_25","Compaq_Deskpro_386_286","Compaq_Deskpro_386_386_25","Compaq_Deskpro_386_386s","Compaq_Deskpro_386_486_25","Compaq_Deskpro_386_8086","Compaq_Deskpro_386_XL_566","Compaq_LTE_286","Compaq_LTE_386s_20","Compaq_LTE_5000","Compaq_LTE_Elite_4_50CX","Compaq_LTE_Lite_4_25C","Compaq_LTE_Original","Compaq_Portable_386","Compaq_Portable_486","Compaq_Portable_486c","Compaq_Portable_II","Compaq_Portable_III","Compaq_Portable_Plus","Compaq_Presario_425","Compaq_Presario_433","Compaq_Presario_460","Compaq_Presario_520CDTV","Compaq_Presario_850","Fujitsu_FM77_FM77","Fujitsu_FM77_FM77AV","Fujitsu_FM77_FM77AV40","Fujitsu_FM8","Fujitsu_FMR50","Fujitsu_FMTowns_1989_FMTOWNSIIMX","Fujitsu_FMTowns_1989_UX","NEC_PC6001_Originale","NEC_PC6001_mkII","NEC_PC6601SR","NEC_PC8201A","NEC_PC8401A","NEC_PC8801_PC8801","NEC_PC8801_PC8801FH","NEC_PC9801_PC9801RA","NEC_PC9801_PC9801VM","NEC_PC9821","NEC_PC98DO","Sharp_MZ2000","Sharp_MZ80A","Sharp_X1_X1turbo","Sharp_X1_twin","Sharp_X68000_ACE","Sharp_X68000_EXPERT","Sharp_X68000_SUPER","Sharp_X68000_X68030","Sharp_X68000_XVI","Toshiba_J3100SS001","Toshiba_Libretto_110CT","Toshiba_Libretto_30","Toshiba_Libretto_70CT","Toshiba_T1000","Toshiba_T1200","Toshiba_T3100","Toshiba_T3200","Toshiba_T4400C","Toshiba_T5100","Toshiba_T5200","TRS-80_Model_100_102","TRS-80_Model_100_200","TRS-80_Model_12","TRS-80_Model_16","TRS-80_Model_16B","TRS-80_Model_II","Tandy_1000_A","Tandy_1000_AX","Tandy_1000_EX","Tandy_1000_HD","Tandy_1000_HX","Tandy_1000_PC_1000","Tandy_1000_RL","Tandy_1000_RLX","Tandy_1000_RLX_HD","Tandy_1000_RL_HD","Tandy_1000_RSX","Tandy_1000_RSX_HD","Tandy_1000_SL","Tandy_1000_SL_2","Tandy_1000_SL_E","Tandy_1000_SX","Tandy_1000_TL","Tandy_1000_TL_2","Tandy_1000_TL_3","Tandy_1000_TX","Tandy_1400_LT","Tandy_2000","Tandy_3000","Tandy_600","Tandy_6000HD","Tandy_Sensation","Olivetti_ETV300","Olivetti_Echos_44_Color","Olivetti_M111","Olivetti_M19","Olivetti_M20_BC","Olivetti_M24_SP","Olivetti_M250","Olivetti_M280","Olivetti_M290_S","Olivetti_M290_base","Olivetti_M300_02","Olivetti_M300_05","Olivetti_M316","Olivetti_M380_C","Olivetti_M380_XP","Olivetti_M4_464S","Olivetti_P203","Olivetti_P602","Olivetti_P6066","Olivetti_P652","Olivetti_PCS_11","Olivetti_PCS_286","Olivetti_PCS_386SX","Olivetti_PCS_86","Olivetti_Philos_33_Color","Olivetti_Quaderno_33","IBM_5110_1","IBM_5110_2","IBM_5120","IBM_5140","IBM_5162","IBM_PS2_25_286","IBM_PS2_25_8086","IBM_PS2_25_SX","IBM_PS2_30_286","IBM_PS2_35_SLC","IBM_PS2_35_SX","IBM_PS2_40SX","IBM_PS2_50_Z","IBM_PS2_53","IBM_PS2_55SX","IBM_PS2_56_486","IBM_PS2_56_SLC","IBM_PS2_57_SX","IBM_PS2_57_Ultimedia","IBM_PS2_65SX","IBM_PS2_70_486","IBM_PS2_76","IBM_PS2_77","IBM_PS2_85","IBM_PS2_90XP","IBM_PS2_95XP","IBM_PS2_CL57SX","IBM_PS2_E","IBM_PS2_L40SX","IBM_PS2_N33SX","IBM_PS2_N51SX","IBM_PS2_Portable_P70","IBM_PS2_Portable_P75","IBM_ThinkPad701C_S","IBM_ThinkPad_220","IBM_ThinkPad_300","IBM_ThinkPad_360","IBM_ThinkPad_365XD","IBM_ThinkPad_500","IBM_ThinkPad_700C_Mono","IBM_ThinkPad_700T","IBM_ThinkPad_720C","IBM_ThinkPad_750C","IBM_ThinkPad_755CD","IBM_ThinkPad_760CD","IBM_ThinkPad_850","Apple_IIGS_Woz","Apple_IIPlus_Bell_Howell","Apple_IIPlus_Europlus","Apple_IIPlus_J_Plus","Apple_IIe_Enhanced","Apple_IIe_Platinum","Apple_Network_Server_500_132","Apple_Network_Server_700at150MHz","Apple_Network_Server_700at200MHz","Apple_Workgroup_Server_60","Apple_Workgroup_Server_60_25","Apple_Workgroup_Server_6150_60","Apple_Workgroup_Server_6150_66","Apple_Workgroup_Server_7250_120","Apple_Workgroup_Server_7350_180","Apple_Workgroup_Server_80","Apple_Workgroup_Server_8150_110","Apple_Workgroup_Server_8150_80","Apple_Workgroup_Server_8550_132","Apple_Workgroup_Server_8550_200","Apple_Workgroup_Server_9150_120","Apple_Workgroup_Server_9150_80","Apple_Workgroup_Server_95","Apple_Workgroup_Server_9650_233","Apple_Workgroup_Server_9650_350","Apple_Xserve_G4","Apple_Xserve_G4_Cluster","Apple_Xserve_G4_Slot_Load","Apple_Xserve_G5","Apple_Xserve_G5_Cluster","Macintosh_512K","Macintosh_512Ke_Beige","Macintosh_ED","Macintosh_LC_630","Macintosh_LC_630_DOS","Macintosh_LC_originale_HD","Macintosh_Plus_ED","Macintosh_Quadra_610_DOS","Macintosh_SE_SuperDrive","Power_Macintosh_4400_200","Power_Macintosh_4400_200_PC","Power_Macintosh_5260_100","Power_Macintosh_5260_120","Power_Macintosh_5400_200","Power_Macintosh_5500_250","Power_Macintosh_6100_66","Power_Macintosh_6100_66_DOS","Power_Macintosh_6200_75","Power_Macintosh_6300_120","Power_Macintosh_6300_160","Power_Macintosh_6400_200","Power_Macintosh_6500_225","Power_Macintosh_6500_250","Power_Macintosh_6500_300","Power_Macintosh_7100_80","Power_Macintosh_7200_120","Power_Macintosh_7200_120_PC","Power_Macintosh_7200_90","Power_Macintosh_7215_90","Power_Macintosh_7220_200","Power_Macintosh_7220_200_PC","Power_Macintosh_7300_166","Power_Macintosh_7300_180","Power_Macintosh_7300_180_PC","Power_Macintosh_7600_132","Power_Macintosh_7600_200","Power_Macintosh_8100_100","Power_Macintosh_8100_110","Power_Macintosh_8115_110","Power_Macintosh_8200_100","Power_Macintosh_8200_120","Power_Macintosh_8500_132","Power_Macintosh_8500_150","Power_Macintosh_8500_180","Power_Macintosh_8515_120","Power_Macintosh_8600_250","Power_Macintosh_8600_300","Power_Macintosh_9500_132","Power_Macintosh_9500_150","Power_Macintosh_9500_180MP","Power_Macintosh_9500_200","Power_Macintosh_9515_132","Power_Macintosh_9600_200MP","Power_Macintosh_9600_233","Power_Macintosh_9600_300","Power_Macintosh_9600_350","Macintosh_Performa_200","Macintosh_Performa_250","Macintosh_Performa_275","Macintosh_Performa_405","Macintosh_Performa_410","Macintosh_Performa_430","Macintosh_Performa_466","Macintosh_Performa_467","Macintosh_Performa_476","Macintosh_Performa_520","Macintosh_Performa_5200CD","Macintosh_Performa_5210CD","Macintosh_Performa_5215CD","Macintosh_Performa_5220CD","Macintosh_Performa_5260CD","Macintosh_Performa_5260_120","Macintosh_Performa_5270CD","Macintosh_Performa_5280_120","Macintosh_Performa_5300CD","Macintosh_Performa_5300CD_DE","Macintosh_Performa_5320CD","Macintosh_Performa_5400CD","Macintosh_Performa_5400_160","Macintosh_Performa_5410CD","Macintosh_Performa_5420CD","Macintosh_Performa_5430CD","Macintosh_Performa_5440CD","Macintosh_Performa_550","Macintosh_Performa_560","Macintosh_Performa_575","Macintosh_Performa_576","Macintosh_Performa_577","Macintosh_Performa_578","Macintosh_Performa_580CD","Macintosh_Performa_588CD","Macintosh_Performa_600_base","Macintosh_Performa_6110CD","Macintosh_Performa_6112CD","Macintosh_Performa_6115CD","Macintosh_Performa_6116CD","Macintosh_Performa_6117CD","Macintosh_Performa_6118CD","Macintosh_Performa_6205CD","Macintosh_Performa_6210CD","Macintosh_Performa_6214CD","Macintosh_Performa_6216CD","Macintosh_Performa_6218CD","Macintosh_Performa_6220CD","Macintosh_Performa_6230CD","Macintosh_Performa_6260CD","Macintosh_Performa_6290CD","Macintosh_Performa_630CD_DOS","Macintosh_Performa_630_base","Macintosh_Performa_6310CD","Macintosh_Performa_631CD","Macintosh_Performa_6320CD","Macintosh_Performa_635CD","Macintosh_Performa_636","Macintosh_Performa_636CD","Macintosh_Performa_637CD","Macintosh_Performa_638CD","Macintosh_Performa_6400_200","Macintosh_Performa_6400_200_VEE","Macintosh_Performa_640CD_DOS","Macintosh_Performa_6410","Macintosh_Performa_6420","Kenbak_1","MOS_KIM1","Olivetti_P6060","Processor_Technology_Sol20","Science_of_Cambridge_MK14","Xerox_Star","Coleco_ADAM","Fujitsu_FM7","Memotech_MTX512","NEC_PC8001","Sega_SC3000_Bianco","Sega_SC3000_HBianco","Sega_SC3000_HNero","Sega_SC3000_Nero","Sega_SC3000_Rosso","Compaq_iPAQ_H3650","Nokia_9000","Sharp_Zaurus_SLC700","Sony_CLIE_UX50","Sony_PCG_C1","Be_BeBox","Canon_Cat","HP_Integral","Olivetti_Envision_P75","SGI_O2","Epson_PX8","GRiD_Compass1101","HP_71B","HP_75C","IBM_ThinkPad701C","Poqet_PC","Sharp_PC1500","Tandy_TRS80_PC1","Toshiba_Libretto_100CT","Toshiba_Libretto_20","Toshiba_Libretto_50CT","EO_Communicator_440","EO_Communicator_880","GRiD_GRiDPad1900","Motorola_Envoy","Motorola_Marco","Sharp_ExpertPad_7000","Sharp_ExpertPad_7100","Sony_MagicLink_PIC1000","Handspring_VisorEdge_Blue","Handspring_VisorEdge_Red","Handspring_VisorEdge_Silver","Handspring_Visor_DeluxeBlue","Handspring_Visor_DeluxeGraphite","Handspring_Visor_DeluxeGreen","Handspring_Visor_DeluxeIce","Handspring_Visor_DeluxeOrange","Handspring_Visor_Original","Palm_III_III","Palm_III_IIIc","Palm_III_IIIx","Palm_PalmPilot_Personal","Palm_PalmPilot_Professional","Palm_Pilot_1000","Palm_Pilot_5000","Palm_V_V","Palm_V_Vx","Palm_m100","Palm_m505","HP_620LX","HP_Jornada_680","HP_Jornada_720","HP_OmniGo_100","HP_OmniGo_120","HP_Palmtop_100LX","HP_Palmtop_200LX","HP_Palmtop_95LX","Acorn_PocketBook_I","Acorn_PocketBook_II","Psion_MC400","Psion_OrganiserI","Psion_OrganiserII_CM","Psion_OrganiserII_LZ","Psion_OrganiserII_XP","Psion_Revo_8MB","Psion_Revo_Plus","Psion_Series3_3","Psion_Series3_3a","Psion_Series3_3c","Psion_Series3_3mx","Psion_Series5_5","Psion_Series5_5Green","Psion_Series5_5mx","Psion_Series7","Psion_Siena","Psion_WorkaboutMX","Psion_netBook","Apple_Newton_100","Apple_Newton_110","Apple_Newton_120","Apple_Newton_130","Apple_Newton_2000","Apple_Newton_2100","Apple_Newton_Clear","Apple_Newton_OMP","Apple_eMate300","Amstrad_PC1000_1286","Amstrad_PC1000_1386","Amstrad_PC2000_2086HD","Amstrad_PC2000_2086S","Amstrad_PC2000_2286","Amstrad_PC2000_2386","Amstrad_PC3000_3086","Amstrad_PC3000_3286","Amstrad_PC3000_3386SX","Amstrad_PC5000_5086","Amstrad_PC5000_5286","Amstrad_PC6486SX","Amstrad_PC7000_7286","Amstrad_PC7000_7386SX","Amstrad_PC7000_7486SLC","Amstrad_PC8486","Amstrad_PC9000_9486","Amstrad_PC9000_9486i","Amstrad_PC9000_9555i","Amstrad_ACL386SX","Amstrad_ALT286","Amstrad_ALT386SX","Amstrad_ANB386SX","Amstrad_NC100","Amstrad_NC150","Amstrad_NC200","Amstrad_PDA600","Amstrad_Integra","Amstrad_MegaPC","Amstrad_PC4386SX","Computer_Devices_DOT","Amstrad_CPC_472_ES","Amstrad_CPC_472_UK","Amstrad_PCW_10","Amstrad_PCW_16","Amstrad_PCW_8512","Amstrad_PCW_9256","Amstrad_PCW_9512Plus","Amstrad_PC1512DD_HD10","Amstrad_PC1512DD_HD20","Amstrad_PC1512DD_SD","Amstrad_PC1640_DD","Amstrad_PC1640_HD20","Amstrad_PC1640_HD30","Amstrad_PC1640_SD","Amstrad_PPC512_D","Amstrad_PPC512_S","Amstrad_PPC640_D","Amstrad_PPC640_S","Amstrad_PC20","Sinclair_APC386SX","Sinclair_PC200","Sinclair_PC500","Elektronika_BK0010","Gradiente_Expert_XP800","Microbee_PC85","TRS-80_Model_100","Epson_HX20","Toshiba_T1100","IBM_ThinkPad_700C","Kaypro_II","Compaq_Portable","Compaq_Deskpro_386","Tandy_1000","Amstrad_PC1512DD","NEC_PC8801mkIISR","NEC_PC9801","Fujitsu_FMTowns_1989","Olivetti_P101","Xerox_Alto","R2E_Micral_N","IBM_5100","HP_85","Philips_VG-8000_Philips","Philips_VG-8000_Phonola","Philips_VG-8010_Philips","Philips_VG-8010_Phonola","Philips_VG-8010_FR","Philips_NMS8220","Philips_VG-8235_Philips","Philips_VG-8235_Phonola","Philips_NMS8245_Philips","Philips_NMS8245_Phonola","Philips_NMS8280_Philips","Philips_NMS8280_Phonola","Philips_NMS8280_Singolo","Philips_NMS8250_8255","Philips_VG-8020_Phonola","Philips_VG5000_Philips","Philips_VG5000_Radiola","Philips_VG5000_Schneider","Philips_P2000T","Philips_P2000M","Philips_P2000C","Philips_YES","Philips_NMS9100_XT_9105","Philips_NMS9100_XT_9110","Philips_NMS9100_XT_9111","Philips_NMS9100_AT_9120","Philips_NMS9100_AT_9126","Nintendo_Satellaview","Nintendo_PokemonMini_Blue","Nintendo_PokemonMini_Purple","Nintendo_PokemonMini_Green","Nintendo_GWBoxing","Nintendo_GWBros","Nintendo_GWZelda","Nintendo_GWMario","Nintendo_GWOctopus","Nintendo_GWBall","Nintendo_ComputerTV","Nintendo_Block","Nintendo_CTG15","Nintendo_CTG6_S","Nintendo_CTG6_V","Nintendo_iQue","Nintendo_SFCMini","Nintendo_SNESMiniUS","Nintendo_SNESMini","Nintendo_SNES101","Nintendo_SFCJr","Nintendo_SNESUS","Nintendo_SFC","Nintendo_NES101","Nintendo_AVFamicom","Nintendo_NESMini","Nintendo_FamicomMini","Nintendo_DiskSystem","Nintendo_WiiU_Basic","Nintendo_WiiU_Premium","Nintendo_Wii_White","Nintendo_Wii_Black","Nintendo_Wii_Red","Nintendo_Wii_Family","Nintendo_Wii_Blue","Nintendo_Wii_Mini","Nintendo_Micro_Silver","Nintendo_Micro_Black","Nintendo_Micro_Pink","Nintendo_Micro_FC","Nintendo_GBASP_Cobalt","Nintendo_GBASP_Silver","Nintendo_GBASP_Classic","Nintendo_GBASP_Pearl","Nintendo_GBASP_Graphite","Nintendo_GameBoyLight_Gold","Nintendo_GameBoyLight_SilverLight","Nintendo_GameBoyPocket_Silver","Nintendo_GameBoyPocket_Red","Nintendo_GameBoyPocket_Black","Nintendo_New2DSXL_Black","Nintendo_New2DSXL_White","Nintendo_New3DSXL_Blue","Nintendo_New3DSXL_Black","Nintendo_New3DS_White","Nintendo_New3DS_Black","Nintendo_2DS_Blue","Nintendo_2DS_Red","Nintendo_3DSXL_Red","Nintendo_3DSXL_Blue","Nintendo_3DS_Aqua","Nintendo_3DS_Black","Nintendo_DSiXL_Wine","Nintendo_DSiXL_Brown","Nintendo_DSi_Black","Nintendo_DSi_White","Nintendo_DSi_Blue","Nintendo_DSLite_White","Nintendo_DSLite_Black","Nintendo_DSLite_Pink","Nintendo_DS_Silver","Nintendo_DS_Blue","Nintendo_Switch2_Launch","Nintendo_Switch2_Pastel","Nintendo_Switch2_Deep","Nintendo_Switch2_Zelda","Nintendo_SwitchOLED_White","Nintendo_SwitchOLED_Neon","Nintendo_SwitchOLED_Kingdom","Nintendo_SwitchOLED_Mario","Nintendo_SwitchLite_Turquoise","Nintendo_SwitchLite_Grey","Nintendo_SwitchLite_Yellow","Nintendo_SwitchLite_Coral","Nintendo_SwitchLite_Blue","Nintendo_SwitchLite_Hyrule","Nintendo_Switch_Neon","Nintendo_Switch_Grey","Nintendo_Switch_Island","Nintendo_GBA_Glacier","Nintendo_GBA_White","Nintendo_GBA_Black","Nintendo_GameCube_Jet","Nintendo_GameCube_Spice","Nintendo_GameCube_Platinum","Nintendo_GameCube_Pearl","Nintendo_GameCube_Player","Nintendo_GameCube_Q","Nintendo_64_Ice","Nintendo_64_Grape","Nintendo_64_Jungle","Nintendo_64_Smoke","Nintendo_64_Fire","Nintendo_64_Watermelon","Nintendo_64_DD","Nintendo_64_PikaBlue","Nintendo_64_PikaOrange","Nintendo_Game_Boy_Red","Nintendo_Game_Boy_Yellow","Nintendo_Game_Boy_Black","Nintendo_Game_Boy_Green","Nintendo_Game_Boy_Blue","Nintendo_Game_Boy_Clear","Microsoft_XboxAlly_White","Microsoft_XboxAlly_X","Microsoft_XboxAlly_X20","Microsoft_XboxSeriesX_Black","Microsoft_XboxSeriesX_Digital","Microsoft_XboxSeriesX_Galaxy","Microsoft_XboxSeriesX_Halo","Microsoft_XboxSeriesX_X25","Microsoft_XboxSeriesS_White","Microsoft_XboxSeriesS_Carbon","Microsoft_XboxOneX_Black","Microsoft_XboxOneX_Scorpio","Microsoft_XboxOneX_White","Microsoft_XboxOneX_Gold","Microsoft_XboxOneS_White","Microsoft_XboxOneS_Blue","Microsoft_XboxOneS_Grey","Microsoft_XboxOneS_Military","Microsoft_XboxOneS_Digital","Microsoft_XboxOne_DayOne","Microsoft_XboxOne_White","Microsoft_XboxOne_AW","Microsoft_XboxOne_Elite","Microsoft_XboxOne_Forza","Microsoft_Xbox360E_Black","Microsoft_Xbox360E_Blue","Microsoft_Xbox360S_Gloss","Microsoft_Xbox360S_Matte","Microsoft_Xbox360S_White","Microsoft_Xbox360S_StarWars","Microsoft_Xbox360_Core","Microsoft_Xbox360_Pro","Microsoft_Xbox360_Arcade","Microsoft_Xbox360_Elite","Microsoft_Xbox360_Halo","Microsoft_Xbox360_Red","Microsoft_Xbox_Skeleton","Microsoft_Xbox_Crystal","Microsoft_Xbox_Halo","Microsoft_Xbox_Kasumi","Sony_XperiaPlay_Black","Sony_XperiaPlay_White","Sony_PocketStation_White","Sony_PocketStation_Crystal","Sony_Portal_White","Sony_Portal_Anniversary","Sony_Portal_Black","Sony_VitaTV_JP","Sony_VitaTV_TV","Sony_Vita_OLED","Sony_Vita_3G","Sony_Vita_Slim","Sony_Vita_Aqua","Sony_PSPgo_Black","Sony_PSPgo_White","Sony_PSP_1000","Sony_PSP_2000","Sony_PSP_3000","Sony_PSP_Red","Sony_PSP_Blue","Sony_PSP_Street","Sony_PSP_Ice","Sony_PlayStation5_Disc","Sony_PlayStation5_Digital","Sony_PlayStation5_Slim","Sony_PlayStation5_SlimDigital","Sony_PlayStation5_Matte","Sony_PlayStation5_Slim30","Sony_PlayStation5_Pro","Sony_PlayStation5_ProDrive","Sony_PlayStation5_Pro30","Sony_PlayStation4_Original","Sony_PlayStation4_Matte","Sony_PlayStation4_Anniversary","Sony_PlayStation4_Slim","Sony_PlayStation4_Glacier","Sony_PlayStation4_Pro","Sony_PlayStation4_Million","Sony_PlayStation3_60GB","Sony_PlayStation3_20GB","Sony_PlayStation3_White","Sony_PlayStation3_Slim","Sony_PlayStation3_SuperSlim","Sony_PlayStation3_Garnet","Sony_Bravia","Sony_PSX","Sony_Classic","Sony_OneLCD","Sony_One","Sony_PlayStation2_JP","Sony_PlayStation2_Silver","Sony_PlayStation2_Slim","Sony_PlayStation2_Slim90000","Sony_PlayStation_Yaroze","Sony_PlayStation_DualShock","Tiger_GameCom_Original","Tiger_GameCom_PocketPro","Casio_Loopy","Sega_MultiMega_PAL","Sega_MultiMega_CDX","Bandai_Playdia","Pioneer_LaserActive_Sega","Pioneer_LaserActive_NEC","Sega_Pico","Fujitsu_FM_Towns_Marty","Watara_Supervision_Original","Watara_Supervision_QuickShot","NEC_Handheld_GT","NEC_Handheld_Express","NEC_SuperGrafx","Sharp_Twin_Famicom_Red","Sharp_Twin_Famicom_Black","Casio_PV1000","Entex_Adventure_Vision","Arcadia_Leonardo","Arcadia_Emerson","Epoch_Cassette_Vision","MB_Microvision","Nintendo_Racing_112","Interton_VC4000","Bally_Arcade_Professional","Bally_Arcade_Astrocade","RCA_Studio_II","Nintendo_GBA","Microsoft_Xbox","Nintendo_GameCube","SNK_Neo_Geo_Pocket_Color","Bandai_WonderSwan","Nintendo_GBC_Atomic","Nintendo_GBC_Berry","Nintendo_GBC_Grape","Nintendo_GBC_Kiwi","Nintendo_GBC_Dandelion","Nintendo_GBC_Teal","Sega_Nomad","Atari_Lynx_I","Atari_Lynx_II","Nintendo_GW_DK52","Nintendo_Virtual_Boy","Bandai_Pippin_Atmark","Bandai_Pippin_World","SNK_Neo_Geo_CD_Front","SNK_Neo_Geo_CD_Top","SNK_Neo_Geo_CD_CDZ","Philips_CDi_450","Panasonic_3DO_FZ1","Panasonic_3DO_FZ10","Atari_Jaguar_Base","Atari_Jaguar_CD","Amstrad_GX4000","Atari_7800","Sega_SG1000","Atari_5200","Coleco_Telstar_Arcade","Fairchild_Channel_F","Atari_Home_Pong","Zanussi_Ping_O_Tronic","Sega_Dreamcast","Sega_Saturn","Nintendo_64","Sony_PlayStation2","Sony_PlayStation","GCE_Vectrex","Sega_Game_Gear","Nintendo_Game_Boy","SNK_Neo_Geo_AES","Nintendo_SNES","Sega_Mega_Drive","NEC_PC_Engine","Sega_Master_System","Nintendo_NES","Nintendo_Famicom","Mattel_Aquarius","ColecoVision","Mattel_Intellivision","Philips_G7000","Magnavox_Odyssey","Atari_2600_Heavy","Atari_2600_Woody","Atari_2600_Vader","Atari_2600_Jr","Cambridge_Z88","Sharp_MZ2500","Sharp_MZ80B","IBM_PS2_70","IBM_PS2_60","Olivetti_Quaderno","Olivetti_M240","Olivetti_M28","Olivetti_M15Plus","Sun_Ultra_1","Sun_SPARCstation_20","Sun_SPARCstation_10","Sun_SPARCstation_IPC","Sun_SPARCstation_1","Sun_3_60","SGI_Indigo2Impact","SGI_Indy","SGI_Indigo2","SGI_Indigo","SGI_Personal_IRIS_4D35","Sharp_CompactXVI","Sharp_X68000","Sharp_X1","Sharp_MZ821","Sharp_MZ721","Sharp_MZ80K","IBM_PS2_80","IBM_PS2_50","IBM_PS2_30","IBM_5170","IBM_5155","IBM_PCjr_4860","IBM_5160","IBM_5150","Panasonic_FSA1GT","Panasonic_FSA1WX","Sony_HBF1XD","Philips_NMS8250","Yamaha_CX5M","Sony_HB75P","Olivetti_Prodest_PC1","Olivetti_M15","Olivetti_M21","Olivetti_M24","Olivetti_M10","Olivetti_M20","Enterprise_128","Enterprise_64","IMSAI_8080","MITS_Altair_8800","Apple_IIGS","Apple_IIIPlus","Apple_III","Apple_IIPlus","Apple_II","Apple_1","Osborne_Vixen","Osborne_Executive","Osborne_1_Beige","Osborne_1_A","Oric_Telestrat","Dragon_64","Jupiter_Ace","Commodore_CBM_256_80","Commodore_CBM_128_80","Commodore_MMF_9000","Commodore_SuperPET","Commodore_CBM_8096SK_Filetti","Commodore_CBM_8096SK_CBM","Commodore_PET_4016","Commodore_CBM_4032B","Commodore_CBM_4032","Commodore_CBM_4016","Commodore_CBM_4008","Commodore_CBM_3032","Commodore_CBM_3016","Commodore_CBM_3008","Commodore_PET_2001B","Commodore_PET_2001N_8N","Commodore_PET_2001N_16N","Commodore_PET_2001N_32N","Commodore_PET_2001_Sanyo","Commodore_PET_2001_Blue","Commodore_PET_2001_Black","Commodore_PET_2001_JP","Commodore_B128","Commodore_CBM_720","Commodore_CBM_710","Commodore_CBM_610","Commodore_CBM_8296D","Commodore_CBM_8296","Commodore_CBM_8032SK","Commodore_CBM_8096","Commodore_CBM_8032","Commodore_PET_4032","Amstrad_PCW_9512","Amstrad_PCW_8256","Amstrad_CPC_6128Plus","Amstrad_CPC_464Plus","Amstrad_CPC_6128","Amstrad_CPC_664","TRS-80_CoCo3","TRS-80_CoCo2_US_Melted","TRS-80_CoCo2_US_Full","TRS-80_CoCo2_US_Tandy","TRS-80_MC10","TRS-80_White","TRS-80_TDP100","TRS-80_4D","TRS-80_4P","TRS-80_M4_Cassette","TRS-80_M4_Disk","TRS-80_M4_Dual","TRS-80_M3_Cassette","TRS-80_M3_Disk","TRS-80_M3_Dual","TRS-80_Expanded","NeXTstationTurboColor","NeXTstationTurbo","NeXTstationColor","NeXTstation","NeXTcubeTurbo","NeXTcube","NeXT_Computer","Thomson_TO9plus","Thomson_TO9","Thomson_TO8D","Thomson_TO8","Thomson_MO6","Thomson_MO5NR","Thomson_MO5E_Export","Thomson_MO5E_Etendu","Thomson_MO5_Gomma","Thomson_MO5_Meccanico","Thomson_MO5_Platini","Thomson_TO770_Gomma","Thomson_TO770_Meccanico","Thomson_TO7","Olivetti_Prodest_PC_128","Acorn_A7000plus","Acorn_RiscPC_StrongARM","Acorn_A7000","Acorn_RiscPC_700","Acorn_RiscPC_Duo600","Acorn_RiscPC_600","Acorn_A4000","Acorn_A3020","Acorn_A3010","Acorn_A4","Acorn_A5000","Acorn_Archimedes_A540","Acorn_A3000","Acorn_Archimedes_A440rev1","Acorn_Archimedes_A420rev1","Acorn_Archimedes_A410rev1","Acorn_Archimedes_A440","Acorn_Archimedes_A310","Acorn_Archimedes_A305","BBC_Export_US","BBC_Export_DE","Acorn_Elk_Plus3","Acorn_Elk_Plus1","BBC_Master_AIV","Olivetti_Prodest_PC_128S","BBC_Master_Compact","BBC_Master_512","BBC_Master_ET","BBC_Master_Turbo","BBC_Master_128","BBC_Bplus_128","BBC_Bplus_64","BBC_Model_A","Acorn_Atom","PowerBook_DuoDockII_280c","PowerBook_DuoDock_230","PowerBook_JLPGA_170","Macintosh_XL","Lisa_1","Lisa_2","Lisa_2_5","Lisa_2_10","Mac_mini_G4","iMac_G5_17","iMac_G5_20","iMac_G5_iSight_17","iMac_G5_iSight_20","eMac_700","eMac_1420","iMac_G4_15","iMac_G4_17","iMac_G4_20","iBook_G4_12","iBook_G4_14","iBook_G3_12","iBook_G3_14","iBook_Clamshell_Blueberry","iBook_Clamshell_Tangerine","iBook_Clamshell_SE_Graphite","iBook_Clamshell_FW_Indigo","iBook_Clamshell_FW_Key_Lime","iBook_Clamshell_FW_SE_Graphite","iBook_Clamshell_FW_SE_Key_Lime","iMac_G3_Bondi_Blue","iMac_G3_Tray_Blueberry","iMac_G3_Tray_Lime","iMac_G3_Tray_Tangerine","iMac_G3_Tray_Strawberry","iMac_G3_Tray_Grape","iMac_G3_Slot_Blueberry","iMac_G3_Slot_Lime","iMac_G3_Slot_Tangerine","iMac_G3_Slot_Strawberry","iMac_G3_Slot_Grape","iMac_G3_Graphite","iMac_G3_Indigo","iMac_G3_Ruby","iMac_G3_Sage","iMac_G3_Snow","iMac_G3_Flower_Power","iMac_G3_Blue_Dalmatian","PowerBook_G4_Aluminium_17","PowerBook_G4_Aluminium_15","PowerBook_G4_Aluminium_12","PowerBook_G4_Titanium","PowerBook_G3_Pismo","PowerBook_G3_Lombard","PowerBook_G3_Wallstreet","PowerBook_G3_Kanga","PowerBook_3400c","PowerBook_2400c","PowerBook_1400c","PowerBook_1400cs","PowerBook_5300ce","PowerBook_5300c","PowerBook_5300cs","PowerBook_5300","PowerBook_190cs","PowerBook_190","PowerBook_Duo_2300c","PowerBook_550c","PowerBook_540c","PowerBook_540","PowerBook_520c","PowerBook_520","PowerBook_Duo_280c","PowerBook_Duo_280","PowerBook_Duo_270c","PowerBook_Duo_250","PowerBook_Duo_230","PowerBook_Duo_210","PowerBook_180c","PowerBook_180","PowerBook_165c","PowerBook_165","PowerBook_160","PowerBook_150","PowerBook_145B","PowerBook_145","PowerBook_170","PowerBook_140","PowerBook_100","Macintosh_Portable_M5126","Macintosh_Portable_M5120","Power_Macintosh_G5","Power_Macintosh_G4_Mirrored_Drive_Doors","Power_Macintosh_G4_Quicksilver","Power_Macintosh_G4_Cube","Power_Macintosh_G4_Graphite","Power_Macintosh_G3_Blue_and_White","Power_Macintosh_G3_Minitower","Power_Macintosh_G3_Desktop","Power_Macintosh_6500","Power_Macintosh_4400","Power_Macintosh_9600","Power_Macintosh_8600","Power_Macintosh_9500","Power_Macintosh_8500","Power_Macintosh_7300","Power_Macintosh_7600","Power_Macintosh_7500","Power_Macintosh_7200","Power_Macintosh_8100","Power_Macintosh_7100","Power_Macintosh_6100","Macintosh_Performa_6400","Macintosh_Performa_6360","Macintosh_Performa_6300","Macintosh_Performa_6200","Macintosh_Performa_630","Macintosh_Performa_600","Macintosh_Performa_475","Macintosh_Performa_460","Macintosh_Performa_450","Macintosh_Performa_400","Macintosh_Quadra_630","Macintosh_Centris_660AV","Macintosh_Centris_650","Macintosh_Centris_610","Macintosh_Quadra_650","Macintosh_Quadra_610","Macintosh_Quadra_605","Macintosh_Quadra_660AV","Macintosh_Quadra_840AV","Macintosh_Quadra_800","Macintosh_Quadra_950","Macintosh_Quadra_900","Macintosh_Quadra_700","Macintosh_LC_475","Macintosh_LC_IIIPlus","Macintosh_LC_III","Macintosh_LC_II","Macintosh_LC_originale","Macintosh_IIvx","Macintosh_IIvi","Macintosh_IIsi","Macintosh_IIfx","Macintosh_IIci","Macintosh_IIcx","Macintosh_IIx","Macintosh_II","Power_Macintosh_G3_AIO","Twentieth_Anniversary_Macintosh","Power_Macintosh_5500_225","Power_Macintosh_5500_275","Macintosh_Performa_5400_180","Power_Macintosh_5400_120","Power_Macintosh_5400_180","Power_Macintosh_5300","Power_Macintosh_5200","Macintosh_LC_580","Macintosh_TV","Macintosh_LC_575","Macintosh_LC_550","Macintosh_LC_520","Macintosh_Color_ClassicII","Macintosh_Color_Classic","Macintosh_ClassicII","Macintosh_Classic","Macintosh_SE30","Macintosh_SE_Dual","Macintosh_SE_HD","Macintosh_SE_FDHD","Macintosh_Plus_Beige","Macintosh_Plus_Platino","Macintosh_128K","Macintosh_512Ke","ZX_Spectrum_Portogallo","Timex_Sinclair_1000","Timex_Sinclair_1500","Timex_Sinclair_2068","Timex_Computer_2048","Timex_Computer_2068_Silver","Timex_Computer_2068_Black","ZX_Spectrum_Plus2","ZX_Spectrum_Plus2_AB","ZX_Spectrum_Plus3","ZX_Spectrum_Issue_1","ZX_Spectrum_Plus","Commodore_Educator_64","Commodore_Educator_64_PET","Commodore_Educator_64_4064","Commodore_SX-64","Commodore_VIC-20_1001","Commodore_VIC-20_PET","Commodore_VIC-20_Eurostile","Commodore_128_D","Commodore_128_DCR","Commodore_CDTV","Amiga_CD32","Amiga_4000","Amiga_4000_030","Amiga_4000_T","Amiga_3000","Amiga_3000_UX","Amiga_3000_T","Amiga_2000","Amiga_2000_2500","Amiga_2000_1500","Amiga_1000","Amiga_1200","Amiga_1200_HD","Amiga_600","Amiga_600_HD","Commodore_64_Silver_Label","Commodore_64_C","Commodore_64_C_seconda_serie","Commodore_64_Aldi","Commodore_64_G","Atari_Portfolio","Atari_ATW800","Atari_STacy_1","Atari_STacy_2","Atari_STacy_4","Atari_ST_Book","Atari_Mega_STE","Atari_TT030","Atari_Mega_ST_ST2","Atari_Mega_ST_ST4","Atari_Mega_ST_1","Atari_Mega_ST_2","Atari_Mega_ST_4","Atari_XEGS","Atari_Falcon030","Atari_ST_260ST","Atari_65XE","Atari_130XE","Atari_1200XL","Atari_800XE","Atari_600XL","Atari_800XL","Atari_400","Amiga_500_Prima_serie","Amiga_500","Amiga_500_A500","Amiga_500_Plus","Apple_IIc","Apple_IIc_Plus","Commodore_116","Commodore_16","Oric_Atmos","BBC_Micro","Atari_ST_520ST","Atari_ST_520STplus","Atari_ST_520STM","Atari_ST_520STF","Atari_ST_1040STF","Atari_ST_520STFM","Atari_ST_1040STFM","Atari_ST_1040STE","Atari_ST_520STE","Commodore_128","ZX_Spectrum_128K_Colori_48K","ZX_Spectrum_128K","Commodore_Plus_4","Commodore_VIC-20_VC_Strisce","Commodore_VIC-20_Strisce","Commodore_VIC-20_VC_Color","Commodore_VIC-20_VIC_Color","Commodore_VIC-20_Computer","Commodore_MAX_Machine","ZX81","Acorn_Electron","Philips_VG-8020","Amstrad_CPC_464","TRS-80_Color_Computer_2","TRS-80_Color_Computer_2_64K","TRS-80_Color_Computer_1","TRS-80_Color_Computer_1_Logo_SX","TRS-80_Model_I","TRS-80_Model_I_Keypad","Sinclair_QL","Apple_IIe","Atari_800","TI-99_4A","ZX80","DK_Tronics","Commodore_64","Oric-1","Dragon_32","ZX_Spectrum_48K"];
 const previewIds = [
   "Acorn_A3000",
   "Acorn_A3010",
@@ -8981,6 +9056,10 @@ const previewIds = [
   "Microsoft_Xbox_Skeleton",
   "Motorola_Envoy",
   "Motorola_Marco",
+  "NEC_Duo_duo",
+  "NEC_Duo_r",
+  "NEC_Duo_rx",
+  "NEC_Duo_usa",
   "NEC_Handheld_Express",
   "NEC_Handheld_GT",
   "NEC_PC6001_Originale",
@@ -8997,8 +9076,19 @@ const previewIds = [
   "NEC_PC9801_PC9801VM",
   "NEC_PC9821",
   "NEC_PC98DO",
+  "NEC_PCEDisc_IFU",
+  "NEC_PCEDisc_Super",
+  "NEC_PCEMini_EU",
+  "NEC_PCEMini_JP",
+  "NEC_PCEMini_US",
+  "NEC_PCE_LT",
+  "NEC_PCFX",
   "NEC_PC_Engine",
+  "NEC_PC_Engine_Core",
+  "NEC_PC_Engine_CoreII",
+  "NEC_Shuttle",
   "NEC_SuperGrafx",
+  "NEC_TurboGrafx16",
   "NeXT_Computer",
   "NeXTcube",
   "NeXTcubeTurbo",
@@ -11798,6 +11888,36 @@ const monitorViews = {
     "path": "SVG/Monitor/Sega_Dreamcast_r7_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Sega_Dreamcast_r7_monitor.webp"
   },
+  "NEC_Duo_duo": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/NEC_Duo_duo_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_Duo_duo_monitor.webp"
+  },
+  "NEC_Duo_usa": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/NEC_Duo_usa_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_Duo_usa_monitor.webp"
+  },
+  "NEC_Duo_r": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/NEC_Duo_r_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_Duo_r_monitor.webp"
+  },
+  "NEC_Duo_rx": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/NEC_Duo_rx_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_Duo_rx_monitor.webp"
+  },
+  "NEC_PCFX": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/NEC_PCFX_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_PCFX_monitor.webp"
+  },
   "Nintendo_Wii_Mini": {
     "display": "KX14",
     "name": "Sony KX-14CP1",
@@ -13874,6 +13994,42 @@ const monitorViews = {
     "path": "SVG/Monitor/Sega_Master_System_JP_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Sega_Master_System_JP_monitor.webp"
   },
+  "NEC_PC_Engine_Core": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/NEC_PC_Engine_Core_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_PC_Engine_Core_monitor.webp"
+  },
+  "NEC_PC_Engine_CoreII": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/NEC_PC_Engine_CoreII_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_PC_Engine_CoreII_monitor.webp"
+  },
+  "NEC_TurboGrafx16": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/NEC_TurboGrafx16_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_TurboGrafx16_monitor.webp"
+  },
+  "NEC_Shuttle": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/NEC_Shuttle_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_Shuttle_monitor.webp"
+  },
+  "NEC_PCEDisc_IFU": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/NEC_PCEDisc_IFU_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_PCEDisc_IFU_monitor.webp"
+  },
+  "NEC_PCEDisc_Super": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/NEC_PCEDisc_Super_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_PCEDisc_Super_monitor.webp"
+  },
   "Nintendo_DiskSystem": {
     "display": "Trinitron",
     "name": "Sony Trinitron",
@@ -14371,6 +14527,24 @@ const monitorViews = {
     "name": "TV LCD 16:9",
     "path": "SVG/Monitor/Sega_MegaDriveMini_II_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Sega_MegaDriveMini_II_monitor.webp"
+  },
+  "NEC_PCEMini_JP": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/NEC_PCEMini_JP_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_PCEMini_JP_monitor.webp"
+  },
+  "NEC_PCEMini_US": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/NEC_PCEMini_US_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_PCEMini_US_monitor.webp"
+  },
+  "NEC_PCEMini_EU": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/NEC_PCEMini_EU_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/NEC_PCEMini_EU_monitor.webp"
   },
   "Nintendo_Switch_Neon": {
     "display": "Wide",
@@ -24665,6 +24839,189 @@ const powerViews = {
     "path": "SVG/Accesi/Sega_GearMicro_Red_schermo_acceso.svg",
     "label": "Game Gear · slalom · 160 × 144"
   },
+  "SVG/NEC_PC_Engine_Core.svg": {
+    "path": "SVG/Accesi/NEC_PC_Engine_Core_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_PC_Engine_Core_acceso.webp"
+  },
+  "SVG/Monitor/NEC_PC_Engine_Core_monitor.svg": {
+    "path": "SVG/Accesi/NEC_PC_Engine_Core_monitor_acceso.svg",
+    "label": "PC Engine · orbita · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_PC_Engine_Core_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_PC_Engine_Core_console.svg": {
+    "path": "SVG/Accesi/NEC_PC_Engine_Core_console_acceso.svg"
+  },
+  "SVG/NEC_PC_Engine_CoreII.svg": {
+    "path": "SVG/Accesi/NEC_PC_Engine_CoreII_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_PC_Engine_CoreII_acceso.webp"
+  },
+  "SVG/Monitor/NEC_PC_Engine_CoreII_monitor.svg": {
+    "path": "SVG/Accesi/NEC_PC_Engine_CoreII_monitor_acceso.svg",
+    "label": "PC Engine · orbita · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_PC_Engine_CoreII_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_PC_Engine_CoreII_console.svg": {
+    "path": "SVG/Accesi/NEC_PC_Engine_CoreII_console_acceso.svg"
+  },
+  "SVG/NEC_TurboGrafx16.svg": {
+    "path": "SVG/Accesi/NEC_TurboGrafx16_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_TurboGrafx16_acceso.webp"
+  },
+  "SVG/Monitor/NEC_TurboGrafx16_monitor.svg": {
+    "path": "SVG/Accesi/NEC_TurboGrafx16_monitor_acceso.svg",
+    "label": "PC Engine · orbita · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_TurboGrafx16_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_TurboGrafx16_console.svg": {
+    "path": "SVG/Accesi/NEC_TurboGrafx16_console_acceso.svg"
+  },
+  "SVG/NEC_Shuttle.svg": {
+    "path": "SVG/Accesi/NEC_Shuttle_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_Shuttle_acceso.webp"
+  },
+  "SVG/Monitor/NEC_Shuttle_monitor.svg": {
+    "path": "SVG/Accesi/NEC_Shuttle_monitor_acceso.svg",
+    "label": "PC Engine · orbita · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_Shuttle_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_Shuttle_console.svg": {
+    "path": "SVG/Accesi/NEC_Shuttle_console_acceso.svg"
+  },
+  "SVG/NEC_PCEDisc_IFU.svg": {
+    "path": "SVG/Accesi/NEC_PCEDisc_IFU_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEDisc_IFU_acceso.webp"
+  },
+  "SVG/Monitor/NEC_PCEDisc_IFU_monitor.svg": {
+    "path": "SVG/Accesi/NEC_PCEDisc_IFU_monitor_acceso.svg",
+    "label": "PC Engine CD-ROM² · eclisse · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEDisc_IFU_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_PCEDisc_IFU_cdrom.svg": {
+    "path": "SVG/Accesi/NEC_PCEDisc_IFU_cdrom_acceso.svg"
+  },
+  "SVG/More/NEC_PCEDisc_IFU_console.svg": {
+    "path": "SVG/Accesi/NEC_PCEDisc_IFU_console_acceso.svg"
+  },
+  "SVG/NEC_PCEDisc_Super.svg": {
+    "path": "SVG/Accesi/NEC_PCEDisc_Super_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEDisc_Super_acceso.webp"
+  },
+  "SVG/Monitor/NEC_PCEDisc_Super_monitor.svg": {
+    "path": "SVG/Accesi/NEC_PCEDisc_Super_monitor_acceso.svg",
+    "label": "PC Engine CD-ROM² · eclisse · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEDisc_Super_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_PCEDisc_Super_cdrom.svg": {
+    "path": "SVG/Accesi/NEC_PCEDisc_Super_cdrom_acceso.svg"
+  },
+  "SVG/More/NEC_PCEDisc_Super_console.svg": {
+    "path": "SVG/Accesi/NEC_PCEDisc_Super_console_acceso.svg"
+  },
+  "SVG/NEC_Duo_duo.svg": {
+    "path": "SVG/Accesi/NEC_Duo_duo_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_Duo_duo_acceso.webp"
+  },
+  "SVG/Monitor/NEC_Duo_duo_monitor.svg": {
+    "path": "SVG/Accesi/NEC_Duo_duo_monitor_acceso.svg",
+    "label": "PC Engine CD-ROM² · eclisse · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_Duo_duo_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_Duo_duo_console.svg": {
+    "path": "SVG/Accesi/NEC_Duo_duo_console_acceso.svg"
+  },
+  "SVG/NEC_Duo_usa.svg": {
+    "path": "SVG/Accesi/NEC_Duo_usa_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_Duo_usa_acceso.webp"
+  },
+  "SVG/Monitor/NEC_Duo_usa_monitor.svg": {
+    "path": "SVG/Accesi/NEC_Duo_usa_monitor_acceso.svg",
+    "label": "PC Engine CD-ROM² · eclisse · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_Duo_usa_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_Duo_usa_console.svg": {
+    "path": "SVG/Accesi/NEC_Duo_usa_console_acceso.svg"
+  },
+  "SVG/NEC_Duo_r.svg": {
+    "path": "SVG/Accesi/NEC_Duo_r_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_Duo_r_acceso.webp"
+  },
+  "SVG/Monitor/NEC_Duo_r_monitor.svg": {
+    "path": "SVG/Accesi/NEC_Duo_r_monitor_acceso.svg",
+    "label": "PC Engine CD-ROM² · eclisse · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_Duo_r_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_Duo_r_console.svg": {
+    "path": "SVG/Accesi/NEC_Duo_r_console_acceso.svg"
+  },
+  "SVG/NEC_Duo_rx.svg": {
+    "path": "SVG/Accesi/NEC_Duo_rx_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_Duo_rx_acceso.webp"
+  },
+  "SVG/Monitor/NEC_Duo_rx_monitor.svg": {
+    "path": "SVG/Accesi/NEC_Duo_rx_monitor_acceso.svg",
+    "label": "PC Engine CD-ROM² · eclisse · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_Duo_rx_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_Duo_rx_console.svg": {
+    "path": "SVG/Accesi/NEC_Duo_rx_console_acceso.svg"
+  },
+  "SVG/NEC_PCE_LT.svg": {
+    "path": "SVG/Accesi/NEC_PCE_LT_acceso.svg",
+    "label": "PC Engine · orbita · 256 × 224",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCE_LT_acceso.webp"
+  },
+  "SVG/More/NEC_PCE_LT_schermo.svg": {
+    "path": "SVG/Accesi/NEC_PCE_LT_schermo_acceso.svg",
+    "label": "PC Engine · orbita · 256 × 224"
+  },
+  "SVG/NEC_PCFX.svg": {
+    "path": "SVG/Accesi/NEC_PCFX_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCFX_acceso.webp"
+  },
+  "SVG/Monitor/NEC_PCFX_monitor.svg": {
+    "path": "SVG/Accesi/NEC_PCFX_monitor_acceso.svg",
+    "label": "PC-FX · satellite · 320 × 240",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCFX_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_PCFX_console.svg": {
+    "path": "SVG/Accesi/NEC_PCFX_console_acceso.svg"
+  },
+  "SVG/NEC_PCEMini_JP.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_JP_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEMini_JP_acceso.webp"
+  },
+  "SVG/Monitor/NEC_PCEMini_JP_monitor.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_JP_monitor_acceso.svg",
+    "label": "PC Engine mini · raccolta · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEMini_JP_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_PCEMini_JP_console.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_JP_console_acceso.svg"
+  },
+  "SVG/NEC_PCEMini_US.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_US_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEMini_US_acceso.webp"
+  },
+  "SVG/Monitor/NEC_PCEMini_US_monitor.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_US_monitor_acceso.svg",
+    "label": "PC Engine mini · raccolta · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEMini_US_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_PCEMini_US_console.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_US_console_acceso.svg"
+  },
+  "SVG/NEC_PCEMini_EU.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_EU_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEMini_EU_acceso.webp"
+  },
+  "SVG/Monitor/NEC_PCEMini_EU_monitor.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_EU_monitor_acceso.svg",
+    "label": "PC Engine mini · raccolta · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/NEC_PCEMini_EU_monitor_acceso.webp"
+  },
+  "SVG/More/NEC_PCEMini_EU_console.svg": {
+    "path": "SVG/Accesi/NEC_PCEMini_EU_console_acceso.svg"
+  },
   "SVG/Nintendo_Switch_Neon.svg": {
     "path": "SVG/Accesi/Nintendo_Switch_Neon_acceso.svg",
     "label": "Nintendo Switch · menu HOME · 1280 × 720",
@@ -31720,6 +32077,10 @@ const assetVersions = {
   "SVG/Microsoft_Xbox_Skeleton.svg": "851028b8d936",
   "SVG/Motorola_Envoy.svg": "3e20c8e2b110",
   "SVG/Motorola_Marco.svg": "c9d042b6a188",
+  "SVG/NEC_Duo_duo.svg": "6c4cff291f1e",
+  "SVG/NEC_Duo_r.svg": "62b88d828e97",
+  "SVG/NEC_Duo_rx.svg": "6413d76670a8",
+  "SVG/NEC_Duo_usa.svg": "c34e4a054c63",
   "SVG/NEC_Handheld_Express.svg": "297166c7f2cf",
   "SVG/NEC_Handheld_GT.svg": "bae878797daf",
   "SVG/NEC_PC6001_Originale.svg": "7d7e521349e5",
@@ -31736,8 +32097,19 @@ const assetVersions = {
   "SVG/NEC_PC9801_PC9801VM.svg": "3d6ed76b9dc5",
   "SVG/NEC_PC9821.svg": "991384cacd63",
   "SVG/NEC_PC98DO.svg": "802daba1e083",
+  "SVG/NEC_PCEDisc_IFU.svg": "3a3f67c8c4f1",
+  "SVG/NEC_PCEDisc_Super.svg": "15f341751384",
+  "SVG/NEC_PCEMini_EU.svg": "2d2a4a4a2b71",
+  "SVG/NEC_PCEMini_JP.svg": "57e4fdfa0fa3",
+  "SVG/NEC_PCEMini_US.svg": "46f16a62119f",
+  "SVG/NEC_PCE_LT.svg": "50732f524614",
+  "SVG/NEC_PCFX.svg": "676c50a28685",
   "SVG/NEC_PC_Engine.svg": "bab5d0b03aca",
+  "SVG/NEC_PC_Engine_Core.svg": "20e60785600e",
+  "SVG/NEC_PC_Engine_CoreII.svg": "cbbea7692af2",
+  "SVG/NEC_Shuttle.svg": "e25a77287fd1",
   "SVG/NEC_SuperGrafx.svg": "8ef8cd533538",
+  "SVG/NEC_TurboGrafx16.svg": "82be02304cfc",
   "SVG/NeXT_Computer.svg": "274529c97118",
   "SVG/NeXTcube.svg": "eb85102b612e",
   "SVG/NeXTcubeTurbo.svg": "657f861ab804",
@@ -35841,6 +36213,26 @@ const assetVersions = {
   "SVG/More/Motorola_Marco_chiuso.svg": "320e3385366f",
   "SVG/More/Motorola_Marco_schermo.svg": "99b53049057b",
   "SVG/More/Motorola_Marco_stilo.svg": "a1ade1e4305d",
+  "SVG/More/NEC_Duo_duo_cartuccia.svg": "7902bd7ef40d",
+  "SVG/More/NEC_Duo_duo_cdrom.svg": "7cdc42ada527",
+  "SVG/More/NEC_Duo_duo_console.svg": "d40e9503e516",
+  "SVG/More/NEC_Duo_duo_gamepad.svg": "3338056a7759",
+  "SVG/More/NEC_Duo_duo_logo.svg": "a665b0cbc667",
+  "SVG/More/NEC_Duo_r_cartuccia.svg": "1ad58ea3b3e6",
+  "SVG/More/NEC_Duo_r_cdrom.svg": "2b3f779c5a33",
+  "SVG/More/NEC_Duo_r_console.svg": "bcb2e23447fe",
+  "SVG/More/NEC_Duo_r_gamepad.svg": "4fe1cd174437",
+  "SVG/More/NEC_Duo_r_logo.svg": "e352b3118863",
+  "SVG/More/NEC_Duo_rx_cartuccia.svg": "f5d27c85a566",
+  "SVG/More/NEC_Duo_rx_cdrom.svg": "f49bcdaf026f",
+  "SVG/More/NEC_Duo_rx_console.svg": "e7466884d589",
+  "SVG/More/NEC_Duo_rx_gamepad.svg": "65ec3e535446",
+  "SVG/More/NEC_Duo_rx_logo.svg": "a3fb0e46dcb6",
+  "SVG/More/NEC_Duo_usa_cartuccia.svg": "2dc3656757e1",
+  "SVG/More/NEC_Duo_usa_cdrom.svg": "0ce5241e783a",
+  "SVG/More/NEC_Duo_usa_console.svg": "577f4fb1634f",
+  "SVG/More/NEC_Duo_usa_gamepad.svg": "9d1a318cdfd8",
+  "SVG/More/NEC_Duo_usa_logo.svg": "7a227a5be425",
   "SVG/More/NEC_Handheld_Express_comandi.svg": "49157eccbd73",
   "SVG/More/NEC_Handheld_Express_logo.svg": "985e1a879766",
   "SVG/More/NEC_Handheld_Express_schermo.svg": "118330a79304",
@@ -35898,14 +36290,54 @@ const assetVersions = {
   "SVG/More/NEC_PC98DO_lettore.svg": "4d82c9230640",
   "SVG/More/NEC_PC98DO_targhetta.svg": "48c12ccf7167",
   "SVG/More/NEC_PC98DO_tastiera.svg": "693bd25dbed1",
+  "SVG/More/NEC_PCEDisc_IFU_cartuccia.svg": "ac5062202848",
+  "SVG/More/NEC_PCEDisc_IFU_cdrom.svg": "2d397f713bc2",
+  "SVG/More/NEC_PCEDisc_IFU_console.svg": "847d7d98271c",
+  "SVG/More/NEC_PCEDisc_IFU_gamepad.svg": "1664a390a918",
+  "SVG/More/NEC_PCEDisc_IFU_logo.svg": "30b61e951c9a",
+  "SVG/More/NEC_PCEDisc_Super_cartuccia.svg": "063634e9f563",
+  "SVG/More/NEC_PCEDisc_Super_cdrom.svg": "b06c8b8a57a5",
+  "SVG/More/NEC_PCEDisc_Super_console.svg": "d529554ce2c7",
+  "SVG/More/NEC_PCEDisc_Super_gamepad.svg": "0cef6821f8ff",
+  "SVG/More/NEC_PCEDisc_Super_logo.svg": "4cadb0fda93f",
+  "SVG/More/NEC_PCEMini_EU_cartuccia.svg": "7f519c04792e",
+  "SVG/More/NEC_PCEMini_EU_console.svg": "8c3e0e012a4a",
+  "SVG/More/NEC_PCEMini_EU_gamepad.svg": "54b4ee48cd72",
+  "SVG/More/NEC_PCEMini_EU_logo.svg": "e3a3be3239bc",
+  "SVG/More/NEC_PCEMini_JP_cartuccia.svg": "1fc49f7c9f23",
+  "SVG/More/NEC_PCEMini_JP_console.svg": "ee2554b0d5a0",
+  "SVG/More/NEC_PCEMini_JP_gamepad.svg": "b41c4febf111",
+  "SVG/More/NEC_PCEMini_JP_logo.svg": "3bdb548d5838",
+  "SVG/More/NEC_PCEMini_US_cartuccia.svg": "f097733a0aa0",
+  "SVG/More/NEC_PCEMini_US_console.svg": "c3154a99b583",
+  "SVG/More/NEC_PCEMini_US_gamepad.svg": "cb308252a567",
+  "SVG/More/NEC_PCEMini_US_logo.svg": "01a6fedcd2ab",
+  "SVG/More/NEC_PCE_LT_comandi.svg": "dacfe03547bd",
+  "SVG/More/NEC_PCE_LT_schermo.svg": "11da6e412639",
+  "SVG/More/NEC_PCFX_console.svg": "f3487c86acfe",
+  "SVG/More/NEC_PCFX_gamepad.svg": "fffb54c2c21e",
+  "SVG/More/NEC_PC_Engine_CoreII_cartuccia.svg": "d545686c0e48",
+  "SVG/More/NEC_PC_Engine_CoreII_console.svg": "61abc24bf903",
+  "SVG/More/NEC_PC_Engine_CoreII_gamepad.svg": "15d97aab39f7",
+  "SVG/More/NEC_PC_Engine_CoreII_logo.svg": "c3531bd4387b",
+  "SVG/More/NEC_PC_Engine_Core_cartuccia.svg": "4b6c2d00bd1d",
+  "SVG/More/NEC_PC_Engine_Core_console.svg": "6b846d7f3e31",
+  "SVG/More/NEC_PC_Engine_Core_gamepad.svg": "dd00112cfeae",
+  "SVG/More/NEC_PC_Engine_Core_logo.svg": "8e3ecdb9b096",
   "SVG/More/NEC_PC_Engine_cartuccia.svg": "43fe549b15c2",
   "SVG/More/NEC_PC_Engine_console.svg": "fbd89b559fd9",
   "SVG/More/NEC_PC_Engine_gamepad.svg": "7e3d9b4da6c6",
   "SVG/More/NEC_PC_Engine_logo.svg": "c197de549a14",
+  "SVG/More/NEC_Shuttle_console.svg": "4f21a33eb6a8",
+  "SVG/More/NEC_Shuttle_gamepad.svg": "91dff53e192e",
   "SVG/More/NEC_SuperGrafx_cartuccia.svg": "c552302e55b4",
   "SVG/More/NEC_SuperGrafx_console.svg": "37f0bc05a191",
   "SVG/More/NEC_SuperGrafx_gamepad.svg": "e06e9b692523",
   "SVG/More/NEC_SuperGrafx_logo.svg": "eafb11f99c77",
+  "SVG/More/NEC_TurboGrafx16_cartuccia.svg": "aed102fa4f33",
+  "SVG/More/NEC_TurboGrafx16_console.svg": "365be5aeb000",
+  "SVG/More/NEC_TurboGrafx16_gamepad.svg": "bda14e67b18d",
+  "SVG/More/NEC_TurboGrafx16_logo.svg": "6b62789adfdd",
   "SVG/More/NeXT_Computer_cursori.svg": "2d9c9a02d4e6",
   "SVG/More/NeXT_Computer_fianco.svg": "06e5cc1456ce",
   "SVG/More/NeXT_Computer_frontale.svg": "d63adf5f590d",
@@ -40010,6 +40442,16 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Sega_Dreamcast_sports_monitor.webp": "4a56479b18bb",
   "SVG/Monitor/Sega_Dreamcast_r7_monitor.svg": "43adf206f8e1",
   "gallery/thumbs/Monitor/Sega_Dreamcast_r7_monitor.webp": "42f46b86c9e3",
+  "SVG/Monitor/NEC_Duo_duo_monitor.svg": "6c061f77691a",
+  "gallery/thumbs/Monitor/NEC_Duo_duo_monitor.webp": "34c4247b6486",
+  "SVG/Monitor/NEC_Duo_usa_monitor.svg": "fe9c0cd803ae",
+  "gallery/thumbs/Monitor/NEC_Duo_usa_monitor.webp": "713cac8c29e9",
+  "SVG/Monitor/NEC_Duo_r_monitor.svg": "98f0c09b558f",
+  "gallery/thumbs/Monitor/NEC_Duo_r_monitor.webp": "8c4ece5263c3",
+  "SVG/Monitor/NEC_Duo_rx_monitor.svg": "b9652d44923c",
+  "gallery/thumbs/Monitor/NEC_Duo_rx_monitor.webp": "645b01e0b6ba",
+  "SVG/Monitor/NEC_PCFX_monitor.svg": "8b1e335d6365",
+  "gallery/thumbs/Monitor/NEC_PCFX_monitor.webp": "068d867457bb",
   "SVG/Monitor/Nintendo_Wii_Mini_monitor.svg": "9a18c114ec1b",
   "gallery/thumbs/Monitor/Nintendo_Wii_Mini_monitor.webp": "ce384511fcd1",
   "SVG/Monitor/Nintendo_SFC_monitor.svg": "5cad7a5ff2eb",
@@ -40702,6 +41144,18 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Sega_MarkIII_monitor.webp": "e1a71e92e86f",
   "SVG/Monitor/Sega_Master_System_JP_monitor.svg": "6a364c1dad02",
   "gallery/thumbs/Monitor/Sega_Master_System_JP_monitor.webp": "dace0bc06a57",
+  "SVG/Monitor/NEC_PC_Engine_Core_monitor.svg": "15aa173b7747",
+  "gallery/thumbs/Monitor/NEC_PC_Engine_Core_monitor.webp": "52dfd0a1547b",
+  "SVG/Monitor/NEC_PC_Engine_CoreII_monitor.svg": "dc5a2a391b8c",
+  "gallery/thumbs/Monitor/NEC_PC_Engine_CoreII_monitor.webp": "bc9780fb0f9a",
+  "SVG/Monitor/NEC_TurboGrafx16_monitor.svg": "966f979e5a71",
+  "gallery/thumbs/Monitor/NEC_TurboGrafx16_monitor.webp": "5d6e36c1e95c",
+  "SVG/Monitor/NEC_Shuttle_monitor.svg": "a751b0b96350",
+  "gallery/thumbs/Monitor/NEC_Shuttle_monitor.webp": "c798c5677904",
+  "SVG/Monitor/NEC_PCEDisc_IFU_monitor.svg": "772846bc2062",
+  "gallery/thumbs/Monitor/NEC_PCEDisc_IFU_monitor.webp": "21d05f72b8dd",
+  "SVG/Monitor/NEC_PCEDisc_Super_monitor.svg": "9a47ff9d1bda",
+  "gallery/thumbs/Monitor/NEC_PCEDisc_Super_monitor.webp": "12c92eb67317",
   "SVG/Monitor/Nintendo_DiskSystem_monitor.svg": "907677016425",
   "gallery/thumbs/Monitor/Nintendo_DiskSystem_monitor.webp": "8d47061ab222",
   "SVG/Monitor/Nintendo_AVFamicom_monitor.svg": "a20ca337052f",
@@ -40868,6 +41322,12 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Sega_MegaDriveMini_JP_monitor.webp": "eb6cd7863328",
   "SVG/Monitor/Sega_MegaDriveMini_II_monitor.svg": "efdcd30638f2",
   "gallery/thumbs/Monitor/Sega_MegaDriveMini_II_monitor.webp": "7f73522d0894",
+  "SVG/Monitor/NEC_PCEMini_JP_monitor.svg": "6285fea1a493",
+  "gallery/thumbs/Monitor/NEC_PCEMini_JP_monitor.webp": "00afda1a23e7",
+  "SVG/Monitor/NEC_PCEMini_US_monitor.svg": "48c8e7beda6b",
+  "gallery/thumbs/Monitor/NEC_PCEMini_US_monitor.webp": "b15d4b094693",
+  "SVG/Monitor/NEC_PCEMini_EU_monitor.svg": "ba12743a5594",
+  "gallery/thumbs/Monitor/NEC_PCEMini_EU_monitor.webp": "9b520bb9476f",
   "SVG/Monitor/Nintendo_Switch_Neon_monitor.svg": "5a22ebd55895",
   "gallery/thumbs/Monitor/Nintendo_Switch_Neon_monitor.webp": "93ee06adf41d",
   "SVG/Monitor/Nintendo_Switch_Grey_monitor.svg": "31a4f650dba7",
@@ -44741,6 +45201,81 @@ const assetVersions = {
   "gallery/thumbs/Accesi/Sega_GearMicro_Red_acceso.webp": "10b27a422d6b",
   "SVG/Accesi/Sega_GearMicro_Red_comandi_acceso.svg": "b80cc56eabbe",
   "SVG/Accesi/Sega_GearMicro_Red_schermo_acceso.svg": "571e63c17a41",
+  "SVG/Accesi/NEC_PC_Engine_Core_acceso.svg": "08db6eb95b44",
+  "gallery/thumbs/Accesi/NEC_PC_Engine_Core_acceso.webp": "c4230953c40c",
+  "SVG/Accesi/NEC_PC_Engine_Core_monitor_acceso.svg": "2598be19c41a",
+  "gallery/thumbs/Accesi/NEC_PC_Engine_Core_monitor_acceso.webp": "760c4cb0f6fc",
+  "SVG/Accesi/NEC_PC_Engine_Core_console_acceso.svg": "abdc89ed58f0",
+  "SVG/Accesi/NEC_PC_Engine_CoreII_acceso.svg": "c2fa6e0ef204",
+  "gallery/thumbs/Accesi/NEC_PC_Engine_CoreII_acceso.webp": "20f0cf596507",
+  "SVG/Accesi/NEC_PC_Engine_CoreII_monitor_acceso.svg": "c7466a997229",
+  "gallery/thumbs/Accesi/NEC_PC_Engine_CoreII_monitor_acceso.webp": "58a3b12374cc",
+  "SVG/Accesi/NEC_PC_Engine_CoreII_console_acceso.svg": "200de08f3d2b",
+  "SVG/Accesi/NEC_TurboGrafx16_acceso.svg": "2e94aa69d43d",
+  "gallery/thumbs/Accesi/NEC_TurboGrafx16_acceso.webp": "2e26efea6f55",
+  "SVG/Accesi/NEC_TurboGrafx16_monitor_acceso.svg": "f997599477b1",
+  "gallery/thumbs/Accesi/NEC_TurboGrafx16_monitor_acceso.webp": "4438b0e9731f",
+  "SVG/Accesi/NEC_TurboGrafx16_console_acceso.svg": "c8de2f361d20",
+  "SVG/Accesi/NEC_Shuttle_acceso.svg": "94ae286d9ebc",
+  "gallery/thumbs/Accesi/NEC_Shuttle_acceso.webp": "8b30f3181764",
+  "SVG/Accesi/NEC_Shuttle_monitor_acceso.svg": "f3011a7faa1d",
+  "gallery/thumbs/Accesi/NEC_Shuttle_monitor_acceso.webp": "bec3a7e10aff",
+  "SVG/Accesi/NEC_Shuttle_console_acceso.svg": "862cb869c669",
+  "SVG/Accesi/NEC_PCEDisc_IFU_acceso.svg": "09acd99aedd3",
+  "gallery/thumbs/Accesi/NEC_PCEDisc_IFU_acceso.webp": "1e0ed1cacd1d",
+  "SVG/Accesi/NEC_PCEDisc_IFU_monitor_acceso.svg": "6d6f7bf8e965",
+  "gallery/thumbs/Accesi/NEC_PCEDisc_IFU_monitor_acceso.webp": "a29e74d310be",
+  "SVG/Accesi/NEC_PCEDisc_IFU_cdrom_acceso.svg": "7565faf7cf12",
+  "SVG/Accesi/NEC_PCEDisc_IFU_console_acceso.svg": "eefa18da5088",
+  "SVG/Accesi/NEC_PCEDisc_Super_acceso.svg": "2c462498f61e",
+  "gallery/thumbs/Accesi/NEC_PCEDisc_Super_acceso.webp": "30e021514c58",
+  "SVG/Accesi/NEC_PCEDisc_Super_monitor_acceso.svg": "93231de4ce5c",
+  "gallery/thumbs/Accesi/NEC_PCEDisc_Super_monitor_acceso.webp": "dfefc88fa3ce",
+  "SVG/Accesi/NEC_PCEDisc_Super_cdrom_acceso.svg": "3945a8065fc3",
+  "SVG/Accesi/NEC_PCEDisc_Super_console_acceso.svg": "f3791768b181",
+  "SVG/Accesi/NEC_Duo_duo_acceso.svg": "60e20b0f8b4e",
+  "gallery/thumbs/Accesi/NEC_Duo_duo_acceso.webp": "840d0a94eb9a",
+  "SVG/Accesi/NEC_Duo_duo_monitor_acceso.svg": "9b83372aefc3",
+  "gallery/thumbs/Accesi/NEC_Duo_duo_monitor_acceso.webp": "8a7304a91e4c",
+  "SVG/Accesi/NEC_Duo_duo_console_acceso.svg": "6c92f6f1d0f2",
+  "SVG/Accesi/NEC_Duo_usa_acceso.svg": "6d84e31299c8",
+  "gallery/thumbs/Accesi/NEC_Duo_usa_acceso.webp": "3bd39d4b2ffa",
+  "SVG/Accesi/NEC_Duo_usa_monitor_acceso.svg": "c49521ad4bf6",
+  "gallery/thumbs/Accesi/NEC_Duo_usa_monitor_acceso.webp": "542d46f334d8",
+  "SVG/Accesi/NEC_Duo_usa_console_acceso.svg": "0653e2ff2d30",
+  "SVG/Accesi/NEC_Duo_r_acceso.svg": "db4a7ad2d7c1",
+  "gallery/thumbs/Accesi/NEC_Duo_r_acceso.webp": "3573007edc14",
+  "SVG/Accesi/NEC_Duo_r_monitor_acceso.svg": "1920774363d9",
+  "gallery/thumbs/Accesi/NEC_Duo_r_monitor_acceso.webp": "4a08a852a7ff",
+  "SVG/Accesi/NEC_Duo_r_console_acceso.svg": "dbe8dda606f5",
+  "SVG/Accesi/NEC_Duo_rx_acceso.svg": "a5e03fe5ddac",
+  "gallery/thumbs/Accesi/NEC_Duo_rx_acceso.webp": "2dc7c97bb2a9",
+  "SVG/Accesi/NEC_Duo_rx_monitor_acceso.svg": "32d1d9144620",
+  "gallery/thumbs/Accesi/NEC_Duo_rx_monitor_acceso.webp": "ef7f96c7f67f",
+  "SVG/Accesi/NEC_Duo_rx_console_acceso.svg": "7f67fb3acf27",
+  "SVG/Accesi/NEC_PCE_LT_acceso.svg": "2bed9f4c8e82",
+  "gallery/thumbs/Accesi/NEC_PCE_LT_acceso.webp": "4a8388210496",
+  "SVG/Accesi/NEC_PCE_LT_schermo_acceso.svg": "739883532116",
+  "SVG/Accesi/NEC_PCFX_acceso.svg": "f6e2aa22442d",
+  "gallery/thumbs/Accesi/NEC_PCFX_acceso.webp": "889eefc318d4",
+  "SVG/Accesi/NEC_PCFX_monitor_acceso.svg": "7851a332d72c",
+  "gallery/thumbs/Accesi/NEC_PCFX_monitor_acceso.webp": "4c9453abc680",
+  "SVG/Accesi/NEC_PCFX_console_acceso.svg": "ea9301a35c48",
+  "SVG/Accesi/NEC_PCEMini_JP_acceso.svg": "cf560e14a961",
+  "gallery/thumbs/Accesi/NEC_PCEMini_JP_acceso.webp": "5a28df80c7c5",
+  "SVG/Accesi/NEC_PCEMini_JP_monitor_acceso.svg": "e9fc666ea5c2",
+  "gallery/thumbs/Accesi/NEC_PCEMini_JP_monitor_acceso.webp": "23283e9c4729",
+  "SVG/Accesi/NEC_PCEMini_JP_console_acceso.svg": "90c4e5e8c2cd",
+  "SVG/Accesi/NEC_PCEMini_US_acceso.svg": "36d28d91e61f",
+  "gallery/thumbs/Accesi/NEC_PCEMini_US_acceso.webp": "56e681c975ce",
+  "SVG/Accesi/NEC_PCEMini_US_monitor_acceso.svg": "29a2da4a31ad",
+  "gallery/thumbs/Accesi/NEC_PCEMini_US_monitor_acceso.webp": "73aa092fc108",
+  "SVG/Accesi/NEC_PCEMini_US_console_acceso.svg": "5360c246642b",
+  "SVG/Accesi/NEC_PCEMini_EU_acceso.svg": "5d0e4fc18bc3",
+  "gallery/thumbs/Accesi/NEC_PCEMini_EU_acceso.webp": "dce7ead39d4a",
+  "SVG/Accesi/NEC_PCEMini_EU_monitor_acceso.svg": "6ae7fd69a6a7",
+  "gallery/thumbs/Accesi/NEC_PCEMini_EU_monitor_acceso.webp": "a4a75de6b3bf",
+  "SVG/Accesi/NEC_PCEMini_EU_console_acceso.svg": "8377883e015e",
   "SVG/Accesi/Nintendo_Switch_Neon_acceso.svg": "37744076b951",
   "gallery/thumbs/Accesi/Nintendo_Switch_Neon_acceso.webp": "a2a6ac8ce62f",
   "SVG/Accesi/Nintendo_Switch_Neon_monitor_acceso.svg": "1e0fd7272e4b",
@@ -47770,6 +48305,10 @@ const assetVersions = {
   "gallery/thumbs/Microsoft_Xbox_Skeleton.webp": "6cddb4038d76",
   "gallery/thumbs/Motorola_Envoy.webp": "05fe774cc1cf",
   "gallery/thumbs/Motorola_Marco.webp": "93a150c6606d",
+  "gallery/thumbs/NEC_Duo_duo.webp": "3e47eabdb292",
+  "gallery/thumbs/NEC_Duo_r.webp": "e68cda692d03",
+  "gallery/thumbs/NEC_Duo_rx.webp": "056ae07141d3",
+  "gallery/thumbs/NEC_Duo_usa.webp": "cb98f15b2bf9",
   "gallery/thumbs/NEC_Handheld_Express.webp": "541a9928e8b5",
   "gallery/thumbs/NEC_Handheld_GT.webp": "9042d230f6cf",
   "gallery/thumbs/NEC_PC6001_Originale.webp": "fb520b116214",
@@ -47786,8 +48325,19 @@ const assetVersions = {
   "gallery/thumbs/NEC_PC9801_PC9801VM.webp": "a56f0eb04a68",
   "gallery/thumbs/NEC_PC9821.webp": "f67dd5abd659",
   "gallery/thumbs/NEC_PC98DO.webp": "398d4330e051",
+  "gallery/thumbs/NEC_PCEDisc_IFU.webp": "9467c5e6be2b",
+  "gallery/thumbs/NEC_PCEDisc_Super.webp": "eebc05f3db68",
+  "gallery/thumbs/NEC_PCEMini_EU.webp": "e6b414e42111",
+  "gallery/thumbs/NEC_PCEMini_JP.webp": "5daadec0fc57",
+  "gallery/thumbs/NEC_PCEMini_US.webp": "ea824a1aacfe",
+  "gallery/thumbs/NEC_PCE_LT.webp": "2d86b66ef8d9",
+  "gallery/thumbs/NEC_PCFX.webp": "99e0a68a1429",
   "gallery/thumbs/NEC_PC_Engine.webp": "fa33add3fbae",
+  "gallery/thumbs/NEC_PC_Engine_Core.webp": "b222cdf8fc97",
+  "gallery/thumbs/NEC_PC_Engine_CoreII.webp": "8559ac2fae0c",
+  "gallery/thumbs/NEC_Shuttle.webp": "7adac97fe1c9",
   "gallery/thumbs/NEC_SuperGrafx.webp": "2c3a7cc49fbd",
+  "gallery/thumbs/NEC_TurboGrafx16.webp": "d1c44542f53b",
   "gallery/thumbs/NeXT_Computer.webp": "7f8957eb1838",
   "gallery/thumbs/NeXTcube.webp": "f95ffd1fa1be",
   "gallery/thumbs/NeXTcubeTurbo.webp": "f95ffd1fa1be",

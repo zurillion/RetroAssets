@@ -563,3 +563,26 @@ Sui Mega Drive il pad resta a grandezza naturale anche nelle edizioni Mini. I ca
 | [Sega Game Gear Micro · Blu](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_GearMicro_Blue) | 2020-10 | Formato tascabile con piccolo LCD e tasti integrati. | [sega.jp](https://www.sega.jp/ggmicro/component.html) |
 | [Sega Game Gear Micro · Gialla](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_GearMicro_Yellow) | 2020-10 | Formato tascabile con piccolo LCD e tasti integrati. | [sega.jp](https://www.sega.jp/ggmicro/component.html) |
 | [Sega Game Gear Micro · Rossa](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_GearMicro_Red) | 2020-10 | Formato tascabile con piccolo LCD e tasti integrati. | [sega.jp](https://www.sega.jp/ggmicro/component.html) |
+
+
+## NEC e PC Engine
+
+Le combinazioni con CD-ROM² mostrano un solo controller. La base IFU-30 è aperta, senza il coperchio da trasporto. La PC Engine LT è rappresentata con LCD e comandi accostati sul piano della tavola. Forma delle feritoie, piedini e dimensioni delle unità collegate sono stime fotografiche. Per le mini si distingue la distribuzione effettiva dalle prime date annunciate.
+
+| Modello e configurazione | Uscita | Aspetto rappresentato | Riferimento |
+|---|---|---|---|
+| [NEC PC Engine · CoreGrafx](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PC_Engine_Core) | 1989-12 | Prima CoreGrafx, grafite e azzurro con porta AV. | [consolemods.org](https://consolemods.org/wiki/TG16%3ATurboGrafx-16_Model_Differences) |
+| [NEC PC Engine · CoreGrafx II](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PC_Engine_CoreII) | 1991-06 | Scocca grigia e grafica arancio, due selettori turbo sul pad. | [consolemods.org](https://consolemods.org/wiki/TG16%3ATurboGrafx-16_Model_Differences) |
+| [NEC TurboGrafx-16 · USA](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_TurboGrafx16) | 1989-08 | Profilo americano allargato con TurboPad e scritta multicolore. | [jnlgame.com](https://www.jnlgame.com/collections/nec-turbografx-16-tg16-video-games-consoles-accessories) |
+| [NEC PC Engine Shuttle](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_Shuttle) | 1989-11 | Corpo sagomato, sportellino fumé sopra la HuCard e pad ad ali. | [estarland.com](https://www.estarland.com/product-description/TurboGrafx/PC-Engine-Shuttle-System-Trade-In-Imported-TurboGrafx/42287) |
+| [NEC PC Engine CD-ROM² · PC Engine + Interface Unit](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCEDisc_IFU) | 1988-12 | CDR-30 a sinistra, console a destra sulla base IFU-30, coperchio di trasporto rimosso. | [famitsu.com](https://www.famitsu.com/article/202510/56155) |
+| [NEC PC Engine CD-ROM² · CoreGrafx II + Super CD-ROM²](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCEDisc_Super) | 1991-12 | Lettore collegato dietro al corpo della console. | [retro.chiba.tw](https://retro.chiba.tw/en/consoles/pc-engine-cd-rom2/) |
+| [NEC PC Engine Duo · Duo · Giappone](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_Duo_duo) | 1991-09 | Lettore e alloggiamento HuCard riuniti nel telaio scuro. | [consolemods.org](https://consolemods.org/wiki/TG16%3ATurboGrafx-16_Model_Differences) |
+| [NEC PC Engine Duo · TurboDuo · USA](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_Duo_usa) | 1992-10 | Marchio americano e TurboPad. | [archives.tg-16.com](https://archives.tg-16.com/turbo_force_0002.htm) |
+| [NEC PC Engine Duo · Duo-R](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_Duo_r) | 1993-03 | Guscio chiaro curvo con pad a due pulsanti. | [commons.wikimedia.org](https://commons.wikimedia.org/wiki/File%3APC-Engine-Duo-R.png) |
+| [NEC PC Engine Duo · Duo-RX](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_Duo_rx) | 1994-06 | Variante con sfumatura fredda, tasto viola e Arcade Pad 6. | [consolemods.org](https://consolemods.org/wiki/TG16%3ATurboGrafx-16_Model_Differences) |
+| [NEC PC Engine LT](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCE_LT) | 1991-12 | LCD a colori ribaltabile, comandi integrati e tasti del sintonizzatore. Vista aperta. | [gamopat-forum.com](https://www.gamopat-forum.com/t97931-sondage-quelle-console-portable-a-le-meilleur-design) |
+| [NEC PC-FX](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCFX) | 1994-12 | Unità verticale a caricamento superiore con FX-PAD a sei pulsanti. | [famitsu.com](https://www.famitsu.com/article/202512/61100) |
+| [NEC PC Engine mini · PC Engine mini · Giappone](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCEMini_JP) | 2020-03 | Riproduzione bianca con comando USB. | [konami.com](https://www.konami.com/games/eu/en/topics/15123/) |
+| [NEC PC Engine mini · TurboGrafx-16 mini · USA](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCEMini_US) | 2020-05 | Scocca americana rettangolare con controller turbo. | [konami.com](https://www.konami.com/games/pcemini/announce/us/en/) |
+| [NEC PC Engine mini · CoreGrafx mini · Europa](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PCEMini_EU) | 2020-06 | Finitura antracite con marchio blu e selettori turbo. | [konami.com](https://www.konami.com/games/eu/en/topics/15123/) |
