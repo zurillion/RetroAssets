@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **Vetro dei monitor Digital** · DEC52 e HP52 seguono il bordo arrotondato del tubo anche da accesi. Per la bombatura usa sfumature leggere. Le due linee sovrapposte sono state rimosse anche sugli altri schermi con lo stesso disegno. Le tastiere dei tre PC desktop Commodore, del C386SX-LT e di Olivetti M22 hanno entrambe le barre sul tasto del backslash.
+
 - **[I PC compatibili di Commodore](COMPUTER.md)** · Tre PC con tastiera, vista in pianta, frontale separato in scala e postazione con 1901. Il portatile include il coperchio esterno e il pannello delle spie.
 
 - **[Computer italiani da tavolo, in kit e portatili](COMPUTER.md)** · Scheda famiglia NE_Z80, con tastiera, schermo e ingrandimenti propri di ciascun allestimento. La sigla LX.384 indica il modulo con le otto cifre a sette segmenti. La M22 ha un dettaglio del drive laterale.
