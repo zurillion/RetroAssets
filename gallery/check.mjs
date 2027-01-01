@@ -239,6 +239,36 @@ for (const [id,[scene,tv]] of Object.entries(gameSystems)) {
   }
 }
 
+// I loghi Wii sono contorni pieni. Verifica il margine su tutti e quattro
+// i lati, sia sul disegno in prospettiva che sul particolare ortogonale.
+function checkWiiLogo(file) {
+  const svg=read(file).toString();
+  function bounds(id) {
+    const group=svg.split('<g id="'+id+'">')[1]?.split('</g>')[0] || '';
+    const x=[], y=[];
+    for (const [,d] of group.matchAll(/<path d="([^"]+)"/g)) {
+      for (const [,u,v] of d.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)) {
+        x.push(Number(u));
+        y.push(Number(v));
+      }
+    }
+    check(x.length>0,'Tracciato Wii mancante · '+id+' · '+file);
+    return [Math.min(...x),Math.min(...y),Math.max(...x),Math.max(...y)];
+  }
+  const [l,t,r,b]=bounds('profilo-rvl'), [x,y,X,Y]=bounds('marchio-wii');
+  check(x>l && y>t && X<r && Y<b,'Marchio Wii fuori dalla scocca · '+file);
+  if (file.endsWith('_frontale.svg') && b-t>r-l) {
+    check(Math.abs((x+X-l-r)/(r-l))<.035 && y>t+.91*(b-t),'Marchio RVL-001 non centrato alla base · '+file);
+  }
+}
+for (const id of Object.keys(gameSystems).filter(id=>id.startsWith('Nintendo_Wii_'))) {
+  const part='SVG/More/'+id+'_';
+  for (const file of ['SVG/'+id+'.svg',part+'console.svg',part+(id.endsWith('_Mini')?'pannello':'frontale')+'.svg']) {
+    checkWiiLogo(file);
+    if (powered[file]) checkWiiLogo(powered[file].path);
+  }
+}
+
 // Le varianti Xbox mantengono il link al modello originale e i suoi dettagli.
 const xbox = consoles.find(card=>card.id==='Microsoft_Xbox_varianti');
 check(xbox?.cover?.id==='Microsoft_Xbox','Indirizzo storico · Xbox');
@@ -248,6 +278,14 @@ for (const game of computers.filter(g=>g.id.startsWith('Microsoft_Xbox'))) {
     check(v.path==='SVG/More/'+id+'_'+v.key+'.svg','Dettaglio Xbox · '+v.path);
   const [scene,tv]=gameSystems[id];
   check(tv===(scene==='xbox'?'KX14':scene==='rogally'?null:'Wide'),'Display Xbox · '+id);
+  const pad=scene==='rogally'?'comandi':'gamepad';
+  for (const file of ['SVG/'+id+'.svg','SVG/More/'+id+'_'+pad+'.svg']) {
+    const drawing=read(file).toString();
+    for (const key of ['analogico-sinistro','analogico-destro','croce-direzione','tasto-a','tasto-b','tasto-x','tasto-y'])
+      check(drawing.split('id="'+key+'"').length===2,'Comando Xbox assente o duplicato · '+key+' · '+file);
+    if (pad==='comandi' && file.startsWith('SVG/More/'))
+      check(drawing.includes('id="impugnature-ally"'),'Scocca dei comandi Ally · '+file);
+  }
   if (scene!=='rogally') {
     check(read('SVG/'+id+'.svg').toString().includes('data-projection="pinhole"'),'Prospettiva · '+id);
     check(views.some(v=>v.key==='frontale') && views.some(v=>v.key==='gamepad'),'Frontale e gamepad · '+id);
