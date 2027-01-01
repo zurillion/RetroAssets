@@ -3,6 +3,7 @@ import {fixed} from './screen-type.mjs';
 
 const externalDisplays=new Set([
   "IBM_PS2_53", "IBM_PS2_56_SLC", "IBM_PS2_76", "IBM_PS2_77", "IBM_PS2_85", "IBM_PS2_E", "IBM_PS2_57_Ultimedia", "IBM_PS2_56_486", "IBM_PS2_35_SLC",
+  "Tandy_1000_SL", "Tandy_1000_TL", "Tandy_1000_PC_1000", "Tandy_1000_SL_2", "Tandy_1000_SL_E", "Tandy_1000_TL_2", "Tandy_1000_TL_3", "Tandy_1000_RL", "Tandy_1000_RL_HD", "Tandy_2000", "Tandy_3000",
   // monitor esterni
 ]);
 
@@ -82,6 +83,31 @@ export const percorsi = {
   'Olivetti_Quaderno_33': ["command", 640, 480, "MS-DOS 5.00", "#699ed1", "#233657"],
   'Olivetti_Philos_33_Color': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   'Olivetti_Echos_44_Color': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'TRS-80_Model_II': ["tandypro", 640, 240, "TRSDOS-II · 2.0", "#0b1a17", "#e7e9ed"],
+  'TRS-80_Model_16': ["tandypro", 640, 240, "TRSDOS · sistema a dischi", "#0b1a17", "#85edb5"],
+  'TRS-80_Model_12': ["tandypro", 640, 240, "TRSDOS · sistema a dischi", "#0b1a17", "#85edb5"],
+  'TRS-80_Model_16B': ["tandypro", 640, 240, "XENIX · login", "#0b1a17", "#85edb5"],
+  'Tandy_6000HD': ["tandypro", 640, 240, "XENIX · login", "#0b1a17", "#85edb5"],
+  'TRS-80_Model_100_102': ["tandynote", 240, 64, "TEXT · Articolo", "#aab19a", "102"],
+  'TRS-80_Model_100_200': ["tandynote", 240, 128, "Multiplan · Foglio di calcolo", "#aab19a", "200"],
+  'Tandy_600': ["tandynote", 480, 128, "MS-DOS · Menu", "#aab19a", "600"],
+  'Tandy_1000_SL': ["command", 640, 200, "MS-DOS 3.30", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_TL': ["command", 640, 200, "MS-DOS 3.30", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_PC_1000': ["command", 640, 200, "MS-DOS 3.30", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_SL_2': ["command", 640, 200, "MS-DOS 3.30", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_SL_E': ["command", 640, 200, "MS-DOS 3.30", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_TL_2': ["command", 640, 200, "MS-DOS 3.30", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_TL_3': ["command", 640, 200, "MS-DOS 3.30", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_RL': ["command", 640, 200, "MS-DOS 5.00", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_RL_HD': ["command", 640, 200, "MS-DOS 5.00", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_RLX': ["command", 640, 400, "MS-DOS 5.00", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_RLX_HD': ["command", 640, 400, "MS-DOS 5.00", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_RSX': ["command", 640, 400, "MS-DOS 5.00", "#0d0f18", "#dedbd1"],
+  'Tandy_1000_RSX_HD': ["command", 640, 400, "MS-DOS 5.00", "#0d0f18", "#dedbd1"],
+  'Tandy_1400_LT': ["command", 640, 200, "MS-DOS 3.20", "#9ca994", "#223135"],
+  'Tandy_2000': ["command", 640, 400, "MS-DOS 2.0", "#0c1015", "#d8d9d1"],
+  'Tandy_3000': ["command", 640, 400, "MS-DOS 3.10", "#0c1015", "#d8d9d1"],
+  'Tandy_Sensation': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   // profili
 };
 
@@ -439,6 +465,31 @@ export function percorsoScreen(id) {
       }
       break;
     }
+    case 'tandypro': {
+      const unix=label.includes('XENIX'), c=variant;
+      const lines=unix?['XENIX SYSTEM V','','login: ']:['R A D I O   S H A C K   T R S - 8 0','','TRSDOS','', 'DATE (MM/DD/YY) ? '];
+      lines.forEach((s,j)=>txt(s,10,12+15*j,1.4,c));
+      rect(10+lines.at(-1).length*8.4,12+15*(lines.length-1),7,11,c);
+      break;
+    }
+    case 'tandynote': {
+      if(variant==='102'){
+        ['FIELD NOTES','', 'The observatory opens at sunset.', 'First light on the new telescope','is scheduled for Saturday.'].forEach((s,j)=>txt(s,0,j*8,1));
+        rect(156,32,5,7);
+        ['Find','Load','Save',' ','Copy','Cut',' ','Menu'].forEach((s,j)=>{if(s!==' '){rect(j*30,56,28,8);txt(s,j*30+1,56,1,paper);}});
+      }else if(variant==='200'){
+        rect(0,0,240,8);txt('       1       2       3       4',0,0,1,paper);
+        for(let j=1;j<=12;j++){rect(0,j*8,17,8);txt(String(j).padStart(2,' '),0,j*8,1,paper);}
+        ['     JAN     FEB     MAR','      14      17      23','      28      12      19','      42      29      42'].forEach((s,j)=>txt(s,18,8+j*8,1));
+        rect(18,40,47,8);txt('COMMAND: Alpha Blank Copy Delete Edit',0,105);txt('R5C1                         MULTIPLAN',0,120);
+      }else{
+        rect(0,0,w,9);txt(' TANDY 600                          MENU',0,1,1,paper);
+        ['Word','Multiplan','Calendar','File','Telecom','System'].forEach((s,i)=>{if(!i)rect(17,21,76,10);txt(s,21,22+i*12,1,i?ink:paper);});
+        txt('Select an application',6,117);
+      }
+      break;
+    }
+
     // applicazioni
     default: throw Error('Schermata non prevista per '+id);
   }

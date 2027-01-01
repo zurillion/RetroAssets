@@ -1,6 +1,6 @@
 # Radio Shack e Tandy · Le famiglie successive
 
-I [TRS-80 classici e i Color Computer](RADIOSHACK.md) sono in galleria. Le cinque sezioni qui sotto sono proposte. La numerazione riprende il piano di lavoro. Per ogni famiglia conviene partire da una macchina rappresentativa e confrontare poi i modelli vicini con fotografie e cataloghi, prima di decidere quali varianti meritino una scheda.
+I [TRS-80 classici e i Color Computer](RADIOSHACK.md) sono in galleria. Lo stato delle sezioni 3, 4, 6 e 7 è aggiornato nel [censimento di 32 nuove tavole](SERIE3.md#radio-shack-e-tandy). La [famiglia 1000](https://zurillion.github.io/RetroAssets/#Tandy_1000_varianti) include i compatti EX e HX, le versioni da negozio e la serie RL fino alla RSX HD. Le sezioni qui sotto conservano il piano originale, compresi i portatili e i Pocket Computer ancora da valutare. La numerazione riprende il piano di lavoro. Per ogni famiglia conviene partire da una macchina rappresentativa e confrontare poi i modelli vicini con fotografie e cataloghi, prima di decidere quali varianti meritino una scheda.
 
 ## Come leggere le sigle
 

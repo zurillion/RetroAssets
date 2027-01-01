@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Radio Shack e Tandy](SERIE3.md#radio-shack-e-tandy) · Mese da confermare per TRS-80 Model 12, Tandy 6000 HD, Tandy 102, Tandy 200, Tandy 1000A, Tandy 1000 HD, Tandy 1000 EX, Tandy 1000 SX, Tandy 1000 AX, Tandy 1000 HX, Tandy 1000 TX, Tandy 1000 SL, Tandy 1000 TL, Tandy PC-1000, Tandy 1000 SL/2, Tandy 1000 SL/E, Tandy 1000 TL/2, Tandy 1000 TL/3, Tandy 1000 RSX, Tandy 1000 RSX HD, Tandy 1400 LT, Tandy 3000, Tandy Sensation!. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
+
 - [Olivetti](SERIE3.md#olivetti) · Mese da confermare per Olivetti P6066, Olivetti P602, Olivetti P652, Olivetti Programma 203, Olivetti ETV 300, Olivetti M20 BC, Olivetti M24 SP, Olivetti M19, Olivetti M280, Olivetti M250, Olivetti M290, Olivetti M290S, Olivetti M380 C, Olivetti M380 XP, Olivetti M300-02, Olivetti M300-05, Olivetti PCS 286, Olivetti PCS 386SX, Olivetti PCS 86, Olivetti PCS 11, Olivetti M4 464S, Olivetti M111, Olivetti M316, Olivetti Quaderno 33, Olivetti Philos 33 Color, Olivetti Echos 44 Color. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
 
 - [IBM](SERIE3.md#ibm) · Mese da confermare per IBM PS/2 Model 56 486SLC3, IBM PS/2 N33 SX, IBM PS/2 N51 SX, IBM ThinkPad 500, IBM ThinkPad 220, IBM ThinkPad 850, IBM ThinkPad 360. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.

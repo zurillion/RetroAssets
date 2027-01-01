@@ -303,3 +303,137 @@ Pannello a colori e base con tastiera italiana. Stime per tastiera, spessore e i
 ### [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color) · 1994
 
 Pannello a colori e base con tastiera italiana. Stime per tastiera, spessore e indicatori. [Fonte](https://artsandculture.google.com/asset/associazione-archivio-storico-olivetti-computer-portatile-olivetti-echos-design-di-michele-de-lucchi/lgFMn9ltoAcUKg?hl=it) · [Riscontro 1](https://www.domusweb.it/it/speciali/guest-editor/michele-de-lucchi/gallery/2018/11/26/michele-bauman.html)
+
+## Radio Shack e Tandy
+
+Per la [serie 1000](https://zurillion.github.io/RetroAssets/#Tandy_1000_varianti) si distinguono telaio, tipo di lettore, targa e generazione della tastiera. Il lettore laterale delle EX e HX è esaminabile separatamente. Le versioni RL e successive con disco rigido non acquistano una nuova fessura sul frontale. La [documentazione delle distribuzioni alternative](https://nerdlypleasures.blogspot.com/2017/07/the-obscure-tandy-1000-models.html) motiva anche AX, PC-1000 e SL/E. Per le ultime due la collocazione è indicativa, tra 1989 e 1990. Le revisioni di scheda e di BIOS senza denominazione commerciale distinta non sono schede aggiuntive.
+
+Le configurazioni di RAM, tastiere, monitor, supporti e dischi sono esempi. Le scritte su schermo sono ricostruzioni illustrative. La 6000 è rappresentata dalla versione HD. Le date senza mese indicano che è stato possibile attribuire una stagione commerciale o un anno. Per alcuni telai il passo dei tasti, la profondità e le posizioni dei connettori sono ricavati per confronto fotografico.
+
+### [TRS-80 Model II](https://zurillion.github.io/RetroAssets/#TRS-80_Model_II) · Maggio 1979
+
+La mascherina scura ha un solo grande lettore da 8″ a destra. Tastiera staccabile e sessione TRSDOS. [Fonte](https://www.trs-80.org/model-2/) · [Riscontro 1](https://www.trs-80.com/sub-models-model2.htm)
+
+### [TRS-80 Model 16](https://zurillion.github.io/RetroAssets/#TRS-80_Model_16) · Gennaio 1982
+
+Esemplare con due unità sottili da 8″. Tastiera staccabile e sessione TRSDOS. [Fonte](https://www.worldradiohistory.com/Archive-Byte/80s/Byte-1982-03.pdf#page=42) · [Riscontro 1](https://www.selkirkauctions.com/auction-lot/collection-of-vintage-macintosh-monitors-and-ephe_5DF44F48D1/)
+
+### [TRS-80 Model 12](https://zurillion.github.io/RetroAssets/#TRS-80_Model_12) · 1983
+
+Esemplare con due unità sottili da 8″. Tastiera staccabile e sessione TRSDOS. [Fonte](https://www.retrobug.org/system/trs_model12) · [Riscontro 1](https://retrocity.gr/2019/01/18/18-01-1983-tandy-trs-80-model-12/)
+
+### [TRS-80 Model 16B](https://zurillion.github.io/RetroAssets/#TRS-80_Model_16B) · Luglio 1983
+
+Esemplare con due unità sottili da 8″. Tastiera staccabile e sessione XENIX. [Fonte](https://www.homecomputermuseum.nl/en/collectie/tandy/tandy-trs80-model-16b/) · [Riscontro 1](https://www.manualslib.com/manual/1022593/Radio-Shack-Trs-80-Model-16b.html)
+
+### [Tandy 2000](https://zurillion.github.io/RetroAssets/#Tandy_2000) · Novembre 1983
+
+80186 · dischi da 720 KB. [Fonte](https://www.homecomputermuseum.nl/en/collectie/tandy/tandy-2000/) · [Riscontro 1](https://dfarq.homeip.net/tandy-2000-released-nov-28-1983/)
+
+### [Tandy 200](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100_200) · 1984
+
+Il coperchio a cerniera ospita l’LCD da sedici righe. Esempio di foglio Multiplan. [Fonte](https://www.homecomputermuseum.nl/en/collectie/tandy/tandy-200/) · [Riscontro 1](https://www.club100.org/diffs.html)
+
+### [Tandy 6000 HD](https://zurillion.github.io/RetroAssets/#Tandy_6000HD) · 1985
+
+Pannello chiaro con disco rigido e lettore da 8″. Tastiera staccabile e sessione XENIX. [Fonte](https://q7.neurotica.com/Oldtech/Tandy/Model6000HD.html)
+
+### [Tandy 1000A](https://zurillion.github.io/RetroAssets/#Tandy_1000_A) · 1985
+
+Revisione della scheda madre. Non sempre compare la A sulla targhetta. [Fonte](https://dosdays.co.uk/computers/Tandy%201000/tandy1000.php) · [Riscontro 1](https://dfarq.homeip.net/tandy-1000-models/)
+
+### [Tandy 1000 HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_HD) · 1985
+
+8088 · disco rigido. Configurazione indicativa delle unità. [Fonte](https://dosdays.co.uk/computers/Tandy%201000/tandy1000.php) · [Riscontro 1](https://commons.wikimedia.org/wiki/File%3ATandy_1000_computer_original.jpg)
+
+### [Tandy 600](https://zurillion.github.io/RetroAssets/#Tandy_600) · Novembre 1985
+
+Display largo ottanta colonne, tastiera avorio e lettore integrato sul fianco. [Fonte](https://retrotechwiki.com/Tandy_600) · [Riscontro 1](https://br.ebay.com/b/Tandy-Vintage-Computers-and-Mainframes/162075/bn_1866004)
+
+### [Tandy 102](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100_102) · 1986
+
+Display da otto righe e corpo più sottile del Model 100. Il testo visualizzato è un esempio originale. [Fonte](https://emuseum.tempe.gov/objects/91506/tandy-102-portable-computer) · [Riscontro 1](https://paulherron.com/blog/exploring_the_tandy_102)
+
+### [Tandy 1000 EX](https://zurillion.github.io/RetroAssets/#Tandy_1000_EX) · 1986
+
+Il lettore da 5¼″ è sul fianco destro. [Fonte](https://colorcomputerarchive.com/repo/Documents/Magazines/80%20Micro/1986/80%20Micro%20-%208612%20-%20December%201986.pdf#page=69) · [Riscontro 1](https://www.westporttechmuseum.com/products/tandy-1000-ex-personal-computer-1986)
+
+### [Tandy 1000 SX](https://zurillion.github.io/RetroAssets/#Tandy_1000_SX) · 1986
+
+8088 · 2 × 5¼″. Configurazione indicativa delle unità. [Fonte](https://dosdays.co.uk/computers/Tandy%201000/tandy1000.php) · [Riscontro 1](https://dfarq.homeip.net/tandy-1000-models/)
+
+### [Tandy 3000](https://zurillion.github.io/RetroAssets/#Tandy_3000) · 1986
+
+80286 · bus AT. [Fonte](https://vintageapple.org/pcworld/pdf/PC_World_8604_April_1986.pdf#page=97) · [Riscontro 1](https://www.ebay.com/itm/267344992700)
+
+### [Tandy 1000 AX](https://zurillion.github.io/RetroAssets/#Tandy_1000_AX) · 1987
+
+Venduta da Walmart, stessa scocca della SX. [Fonte](https://nerdlypleasures.blogspot.com/2017/07/the-obscure-tandy-1000-models.html) · [Riscontro 1](https://www.manualslib.com/manual/1264383/Radio-Shack-Tandy-1000.html)
+
+### [Tandy 1000 HX](https://zurillion.github.io/RetroAssets/#Tandy_1000_HX) · 1987
+
+MS-DOS in ROM. Il lettore da 3½″ si apre sul lato destro. [Fonte](https://www.computinghistory.org.uk/det/10725/Tandy-1000-HX-Personal-Computer/)
+
+### [Tandy 1000 TX](https://zurillion.github.io/RetroAssets/#Tandy_1000_TX) · 1987
+
+286 · 3½″. Configurazione indicativa delle unità. [Fonte](https://dosdays.co.uk/computers/Tandy%201000/tandy1000.php) · [Riscontro 1](https://www.ebay.com/p/664145555?iid=317845449470)
+
+### [Tandy 1400 LT](https://zurillion.github.io/RetroAssets/#Tandy_1400_LT) · 1987
+
+NEC V20 · LCD. [Fonte](https://www.computinghistory.org.uk/det/46850/Tandy-1400-Professional-Computer-LT/)
+
+### [Tandy 1000 SL](https://zurillion.github.io/RetroAssets/#Tandy_1000_SL) · 1988
+
+8086 · 5¼″. Configurazione indicativa delle unità. [Fonte](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_101_1988_Oct.pdf#page=7) · [Riscontro 1](https://www.ebay.com/b/Tandy-1000/162075/bn_57335011)
+
+### [Tandy 1000 TL](https://zurillion.github.io/RetroAssets/#Tandy_1000_TL) · 1988
+
+286 · 3½″. Configurazione indicativa delle unità. [Fonte](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_101_1988_Oct.pdf#page=7) · [Riscontro 1](https://www.ebay.com/p/671698715?iid=389435489382)
+
+### [Tandy PC-1000](https://zurillion.github.io/RetroAssets/#Tandy_1000_PC_1000) · 1989
+
+Variante della SL per la grande distribuzione. Data indicativa, tra il 1989 e il 1990. [Fonte](https://nerdlypleasures.blogspot.com/2017/07/the-obscure-tandy-1000-models.html) · [Riscontro 1](https://commons.wikimedia.org/wiki/File%3ATandy_1000_computer_original.jpg)
+
+### [Tandy 1000 SL/2](https://zurillion.github.io/RetroAssets/#Tandy_1000_SL_2) · 1989
+
+8086 · 3½″. Configurazione indicativa delle unità. [Fonte](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_101_1988_Oct.pdf#page=7) · [Riscontro 1](https://www.recycledgoods.com/tandy-25-1402-tandy-1000-sl-2-personal-computer/)
+
+### [Tandy 1000 SL/E](https://zurillion.github.io/RetroAssets/#Tandy_1000_SL_E) · 1989
+
+Versione della SL/2 con targhetta diversa. Data approssimativa. [Fonte](https://nerdlypleasures.blogspot.com/2017/07/the-obscure-tandy-1000-models.html) · [Riscontro 1](https://www.ebay.com/b/Tandy-1000/162075/bn_57335011)
+
+### [Tandy 1000 TL/2](https://zurillion.github.io/RetroAssets/#Tandy_1000_TL_2) · 1989
+
+286 · 3½″. Configurazione indicativa delle unità. [Fonte](https://colorcomputerarchive.com/repo/Documents/Magazines/Compute%20%28Clean%29/Compute_Issue_101_1988_Oct.pdf#page=7) · [Riscontro 1](https://jasa1063.blogspot.com/2021/04/tandy-1000-tl2-having-your-cake-eating.html)
+
+### [Tandy 1000 TL/3](https://zurillion.github.io/RetroAssets/#Tandy_1000_TL_3) · 1990
+
+286 · 3½″. Configurazione indicativa delle unità. [Fonte](https://retrotechwiki.com/Tandy_1000_TL/3) · [Riscontro 1](https://www.amibay.com/threads/tandy-1000-tl-3-setup-disk.2456338/)
+
+### [Tandy 1000 RL](https://zurillion.github.io/RetroAssets/#Tandy_1000_RL) · Luglio 1990
+
+8086 · 3½″. La dotazione HD è interna. La vista frontale mantiene la forma della versione base. [Fonte](https://www.upi.com/Archives/1990/07/25/Tandy-introduces-affordable-home-computer/2613648878400/) · [Riscontro 1](https://commons.wikimedia.org/wiki/File%3ATandy_1000_rl_1.jpg)
+
+### [Tandy 1000 RL HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_RL_HD) · Luglio 1990
+
+8086 · disco rigido. La dotazione HD è interna. La vista frontale mantiene la forma della versione base. [Fonte](https://www.upi.com/Archives/1990/07/25/Tandy-introduces-affordable-home-computer/2613648878400/) · [Riscontro 1](https://commons.wikimedia.org/wiki/File%3ATandy_1000_rl_1.jpg)
+
+### [Tandy 1000 RLX](https://zurillion.github.io/RetroAssets/#Tandy_1000_RLX) · Giugno 1991
+
+286 · 3½″ · VGA. La dotazione HD è interna. La vista frontale mantiene la forma della versione base. [Fonte](https://www.latimes.com/archives/la-xpm-1991-06-06-fi-358-story.html) · [Riscontro 1](https://bids.comasmontgomery.com/auctions/40661/lot/6164473-tandy-1000-rlx-computer)
+
+### [Tandy 1000 RLX HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_RLX_HD) · Giugno 1991
+
+286 · disco rigido · VGA. La dotazione HD è interna. La vista frontale mantiene la forma della versione base. [Fonte](https://www.latimes.com/archives/la-xpm-1991-06-06-fi-358-story.html) · [Riscontro 1](https://bids.comasmontgomery.com/auctions/40661/lot/6164473-tandy-1000-rlx-computer)
+
+### [Tandy 1000 RSX](https://zurillion.github.io/RetroAssets/#Tandy_1000_RSX) · 1992
+
+386SX · 3½″ · SVGA. La dotazione HD è interna. La vista frontale mantiene la forma della versione base. [Fonte](https://www.worldradiohistory.com/Archive-Catalogs/Radio-Shack/Radio-Shack-1993.pdf#page=166) · [Riscontro 1](https://dfarq.homeip.net/tandy-1000-models/)
+
+### [Tandy 1000 RSX HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_RSX_HD) · 1992
+
+386SX · disco rigido · SVGA. La dotazione HD è interna. La vista frontale mantiene la forma della versione base. [Fonte](https://www.worldradiohistory.com/Archive-Catalogs/Radio-Shack/Radio-Shack-1993.pdf#page=166) · [Riscontro 1](https://www.ebay.com/itm/317845767347)
+
+### [Tandy Sensation!](https://zurillion.github.io/RetroAssets/#Tandy_Sensation) · 1992
+
+486SX · CD-ROM. [Fonte](https://www.atarimagazines.com/compute/issue152/97_Tandy_Sensation.php) · [Riscontro 1](https://gregorywieber.com/writing/my-computer-history.html)

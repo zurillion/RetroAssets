@@ -1,5 +1,15 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["TRS-80_Model_II", "Radio Shack", "TRS-80 Model II", "#dccaba", "", "", "Radio Shack Tandy TRS-80 Model II Z80 · TRSDOS", "USA"],
+  ["TRS-80_Model_16", "Radio Shack", "TRS-80 Model 16", "#dccaba", "", "", "Radio Shack Tandy TRS-80 Model 16 Motorola 68000 e Z80", "USA"],
+  ["TRS-80_Model_12", "Radio Shack", "TRS-80 Model 12", "#bcc9dc", "", "", "Radio Shack Tandy TRS-80 Model 12 Z80 · TRSDOS", "USA"],
+  ["TRS-80_Model_16B", "Radio Shack", "TRS-80 Model 16B", "#c8c0d1", "", "", "Radio Shack Tandy TRS-80 Model 16B Motorola 68000 e Z80", "USA"],
+  ["Tandy_6000HD", "Tandy", "Tandy 6000 HD", "#c2d6d7", "", "", "Radio Shack Tandy Tandy 6000 HD Motorola 68000 e Z80", "USA"],
+  ["Tandy_600", "Tandy", "Tandy 600", "#c8c0d1", "", "", "Radio Shack Tandy Tandy 600 16 righe · LCD", "USA"],
+  ["Tandy_1400_LT", "Tandy", "Tandy 1400 LT", "#c2d6d7", "", "", "Radio Shack Tandy Tandy 1400 LT NEC V20 · LCD", "USA"],
+  ["Tandy_2000", "Tandy", "Tandy 2000", "#bcc9dc", "", "", "Radio Shack Tandy Tandy 2000 80186 · dischi da 720 KB", "USA"],
+  ["Tandy_3000", "Tandy", "Tandy 3000", "#dccaba", "", "", "Radio Shack Tandy Tandy 3000 80286 · bus AT", "USA"],
+  ["Tandy_Sensation", "Tandy", "Tandy Sensation!", "#c8c0d1", "", "", "Radio Shack Tandy Tandy Sensation! 486SX · CD-ROM", "USA"],
   ["Olivetti_P6066", "Olivetti", "Olivetti P6066", "#c4d2cc", "", "", "Ivrea P6066 Plasma a 32 caratteri · BASIC", "QWERTY · BASIC"],
   ["Olivetti_P602", "Olivetti", "Olivetti P602", "#d4c6b7", "", "", "Ivrea P602 Calcolatore programmabile · scheda magnetica", "Tastiera di calcolo"],
   ["Olivetti_P652", "Olivetti", "Olivetti P652", "#aec4da", "", "", "Ivrea P652 Calcolatore programmabile · scheda magnetica", "Tastiera di calcolo"],
@@ -246,7 +256,7 @@ const models = [
   ["Compaq_Deskpro_386", "Compaq", "Compaq Deskpro 386", "#c8ceb6", "", "", "Intel 80386 Compaq 386/16", "USA · 101 tasti"],
   ["Tandy_1000", "Tandy", "Tandy 1000", "#d5c6af", "", "", "Radio Shack PCjr 8088 original", "USA · 90 tasti"],
   ["Amstrad_PC1512DD", "Amstrad", "Amstrad PC1512", "#c1cfe5", "", "", "PC 1512 PC1512DD doppio floppy GEM", "Regno Unito · 85 tasti"],
-  ["TRS-80_Model_100", "Radio Shack", "TRS-80 Model 100", "#b4d8c6", "", "", "Radio Shack Tandy Kyocera portatile", "Tastiera USA"],
+  ["TRS-80_Model_100", "Radio Shack", "Radio Shack e Tandy · portatili", "#b4d8c6", "", "", "Radio Shack Tandy Kyocera portatile", "Tastiera USA"],
   ["Epson_HX20", "Epson", "Epson HX-20", "#d8c3bc", "", "", "HX20 HC-20 Epson BASIC stampante portatile", "Tastiera USA"],
   ["Toshiba_T1100", "Toshiba", "Toshiba T1100", "#becbd9", "", "", "T-1100 portatile PC XT laptop", "Tastiera USA"],
   ["IBM_ThinkPad_700C", "IBM", "IBM ThinkPad 700", "#afc6db", "", "", "Think Pad laptop TrackPoint 700 C", "QWERTY"],
@@ -684,6 +694,34 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  "TRS-80_Model_100": {sharedParts:false, pageId:"TRS-80_Model_100_varianti", cover:"", comparison:"schermo", modelPrefix:"Tandy", variants:[
+    ["", "Model 100", "#c2d6d7", "TRS-80 · 8 righe", "Tastiera USA"],
+    ["102", "102", "#c2d6d7", "8 righe · LCD", "USA", "Radio Shack Tandy Tandy 102 8 righe · LCD"],
+    ["200", "200", "#bcc9dc", "16 righe · LCD", "USA", "Radio Shack Tandy Tandy 200 16 righe · LCD"],
+  ]},
+  "Tandy_1000": {sharedParts:false, pageId:"Tandy_1000_varianti", cover:"", comparison:"targhetta", modelPrefix:"Tandy", variants:[
+    ["", "1000", "#c2d6d7", "8088 · doppio floppy", "USA · 90 tasti"],
+    ["A", "1000A", "#c2d6d7", "8088 · 2 × 5¼″", "USA · 90 tasti", "Radio Shack Tandy Tandy 1000A 8088 · 2 × 5¼″"],
+    ["HD", "1000 HD", "#bcc9dc", "8088 · disco rigido", "USA · 90 tasti", "Radio Shack Tandy Tandy 1000 HD 8088 · disco rigido"],
+    ["EX", "1000 EX", "#dccaba", "8088 · 5¼″", "USA · 90 tasti", "Radio Shack Tandy Tandy 1000 EX 8088 · 5¼″"],
+    ["SX", "1000 SX", "#c2d6d7", "8088 · 2 × 5¼″", "USA · 90 tasti", "Radio Shack Tandy Tandy 1000 SX 8088 · 2 × 5¼″"],
+    ["AX", "1000 AX", "#c8c0d1", "8088 · 2 × 5¼″", "USA · 90 tasti", "Radio Shack Tandy Tandy 1000 AX 8088 · 2 × 5¼″"],
+    ["HX", "1000 HX", "#c8c0d1", "8088 · 3½″", "USA · 90 tasti", "Radio Shack Tandy Tandy 1000 HX 8088 · 3½″"],
+    ["TX", "1000 TX", "#bcc9dc", "286 · 3½″", "USA · 90 tasti", "Radio Shack Tandy Tandy 1000 TX 286 · 3½″"],
+    ["SL", "1000 SL", "#dccaba", "8086 · 5¼″", "USA", "Radio Shack Tandy Tandy 1000 SL 8086 · 5¼″"],
+    ["TL", "1000 TL", "#c2d6d7", "286 · 3½″", "USA", "Radio Shack Tandy Tandy 1000 TL 286 · 3½″"],
+    ["PC_1000", "PC-1000", "#bcc9dc", "8086 · 5¼″", "USA", "Radio Shack Tandy Tandy PC-1000 8086 · 5¼″"],
+    ["SL_2", "1000 SL/2", "#c8c0d1", "8086 · 3½″", "USA", "Radio Shack Tandy Tandy 1000 SL/2 8086 · 3½″"],
+    ["SL_E", "1000 SL/E", "#c2d6d7", "8086 · 3½″", "USA", "Radio Shack Tandy Tandy 1000 SL/E 8086 · 3½″"],
+    ["TL_2", "1000 TL/2", "#bcc9dc", "286 · 3½″", "USA", "Radio Shack Tandy Tandy 1000 TL/2 286 · 3½″"],
+    ["TL_3", "1000 TL/3", "#dccaba", "286 · 3½″", "USA", "Radio Shack Tandy Tandy 1000 TL/3 286 · 3½″"],
+    ["RL", "1000 RL", "#c8c0d1", "8086 · 3½″", "USA", "Radio Shack Tandy Tandy 1000 RL 8086 · 3½″"],
+    ["RL_HD", "1000 RL HD", "#c2d6d7", "8086 · disco rigido", "USA", "Radio Shack Tandy Tandy 1000 RL HD 8086 · disco rigido"],
+    ["RLX", "1000 RLX", "#bcc9dc", "286 · 3½″ · VGA", "USA", "Radio Shack Tandy Tandy 1000 RLX 286 · 3½″ · VGA"],
+    ["RLX_HD", "1000 RLX HD", "#dccaba", "286 · disco rigido · VGA", "USA", "Radio Shack Tandy Tandy 1000 RLX HD 286 · disco rigido · VGA"],
+    ["RSX", "1000 RSX", "#c8c0d1", "386SX · 3½″ · SVGA", "USA", "Radio Shack Tandy Tandy 1000 RSX 386SX · 3½″ · SVGA"],
+    ["RSX_HD", "1000 RSX HD", "#bcc9dc", "386SX · disco rigido · SVGA", "USA", "Radio Shack Tandy Tandy 1000 RSX HD 386SX · disco rigido · SVGA"],
+  ]},
   "Olivetti_M20": {pageId:"Olivetti_M20_varianti", cover:"", comparison:"targhetta", modelPrefix:"Olivetti", variants:[
     ["", "M20 ST", "#d4c6b7", "Scientific Technical · PCOS", "USA · ASCII + BASIC"],
     ["BC", "M20 BC", "#d4c6b7", "Business Computer · PCOS", "USA · ASCII", "Ivrea M20 BC Business Computer · PCOS"],
@@ -2143,6 +2181,38 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'TRS-80_Model_II': '1979-05',
+  'TRS-80_Model_16': '1982-01',
+  'TRS-80_Model_12': '1983',
+  'TRS-80_Model_16B': '1983-07',
+  'Tandy_6000HD': '1985',
+  'TRS-80_Model_100_102': '1986',
+  'TRS-80_Model_100_200': '1984',
+  'Tandy_600': '1985-11',
+  'Tandy_1000_A': '1985',
+  'Tandy_1000_HD': '1985',
+  'Tandy_1000_EX': '1986',
+  'Tandy_1000_SX': '1986',
+  'Tandy_1000_AX': '1987',
+  'Tandy_1000_HX': '1987',
+  'Tandy_1000_TX': '1987',
+  'Tandy_1000_SL': '1988',
+  'Tandy_1000_TL': '1988',
+  'Tandy_1000_PC_1000': '1989',
+  'Tandy_1000_SL_2': '1989',
+  'Tandy_1000_SL_E': '1989',
+  'Tandy_1000_TL_2': '1989',
+  'Tandy_1000_TL_3': '1990',
+  'Tandy_1000_RL': '1990-07',
+  'Tandy_1000_RL_HD': '1990-07',
+  'Tandy_1000_RLX': '1991-06',
+  'Tandy_1000_RLX_HD': '1991-06',
+  'Tandy_1000_RSX': '1992',
+  'Tandy_1000_RSX_HD': '1992',
+  'Tandy_1400_LT': '1987',
+  'Tandy_2000': '1983-11',
+  'Tandy_3000': '1986',
+  'Tandy_Sensation': '1992',
   'Olivetti_P6066': '1978',
   'Olivetti_P602': '1971',
   'Olivetti_P652': '1973',
@@ -2632,7 +2702,7 @@ const releases = {
   'Fujitsu_FMTowns_1989': '1989-02',
   'Compaq_Portable': '1983',
   'Compaq_Deskpro_386': '1986',
-  'Tandy_1000': '1984',
+  'Tandy_1000': '1984-11',
   'Amstrad_PC1512DD': '1986',
   'TRS-80_Model_100': '1983',
   'Epson_HX20': '1982-07',
@@ -3534,7 +3604,9 @@ function catalogue(paths) {
         const debut = releases[key] || release;
         const views = [{label:'Vista completa', path:'SVG/'+key+'.svg', key:''}];
         for (const part of order) {
-          const file = [key+'_'+part, prefix+part].find(f=>parts.includes(f));
+          const files = [key+'_'+part];
+          if (groups[id].sharedParts !== false) files.push(prefix+part);
+          const file = files.find(f=>parts.includes(f));
           if (file) views.push({label:partLabel(key,part), path:'SVG/More/'+file+'.svg', key:part});
         }
         return {id:key, group:pageId, brand, hue, keyboardLabel, number:j+1,

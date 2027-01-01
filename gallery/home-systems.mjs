@@ -223,3 +223,16 @@ pair("Olivetti240",'Olivetti M240 · CRT verde',{
 pair("SVGA41",'SVGA 17″',{
   percorso: "Olivetti_M290_S Olivetti_M380_C Olivetti_M380_XP Olivetti_M300_02 Olivetti_M300_05 Olivetti_PCS_286 Olivetti_PCS_386SX Olivetti_PCS_86 Olivetti_PCS_11 Olivetti_M4_464S",
 });
+
+pair(null,null,{
+  percorso: "TRS-80_Model_II TRS-80_Model_16 TRS-80_Model_12 TRS-80_Model_16B Tandy_6000HD TRS-80_Model_100_102 TRS-80_Model_100_200 Tandy_600 Tandy_1400_LT",
+});
+
+pair("TandyCM",'Tandy · Color Monitor',{
+  ta1000: "Tandy_1000_A Tandy_1000_HD Tandy_1000_EX Tandy_1000_SX Tandy_1000_AX Tandy_1000_HX Tandy_1000_TX",
+  percorso: "Tandy_1000_SL Tandy_1000_TL Tandy_1000_PC_1000 Tandy_1000_SL_2 Tandy_1000_SL_E Tandy_1000_TL_2 Tandy_1000_TL_3 Tandy_1000_RL Tandy_1000_RL_HD Tandy_2000 Tandy_3000",
+});
+
+pair("SVGA41",'SVGA 17″',{
+  percorso: "Tandy_1000_RLX Tandy_1000_RLX_HD Tandy_1000_RSX Tandy_1000_RSX_HD Tandy_Sensation",
+});

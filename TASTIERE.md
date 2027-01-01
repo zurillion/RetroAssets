@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 458 computer con tastiera separata e 377 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 484 computer con tastiera separata e 383 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -182,6 +182,32 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Olivetti PCS 86](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_86/tastiera) | 468 | 363 | 128,9% |
 | [Olivetti PCS 11](https://zurillion.github.io/RetroAssets/#Olivetti_PCS_11/tastiera) | 468 | 363 | 128,9% |
 | [Olivetti M4 464S](https://zurillion.github.io/RetroAssets/#Olivetti_M4_464S/tastiera) | 468 | 363 | 128,9% |
+| [TRS-80 Model II](https://zurillion.github.io/RetroAssets/#TRS-80_Model_II/tastiera) | 441 | 624 | 70,7% |
+| [TRS-80 Model 16](https://zurillion.github.io/RetroAssets/#TRS-80_Model_16/tastiera) | 441 | 624 | 70,7% |
+| [TRS-80 Model 12](https://zurillion.github.io/RetroAssets/#TRS-80_Model_12/tastiera) | 441 | 624 | 70,7% |
+| [TRS-80 Model 16B](https://zurillion.github.io/RetroAssets/#TRS-80_Model_16B/tastiera) | 441 | 624 | 70,7% |
+| [Tandy 6000 HD](https://zurillion.github.io/RetroAssets/#Tandy_6000HD/tastiera) | 441 | 624 | 70,7% |
+| [Tandy 1000A](https://zurillion.github.io/RetroAssets/#Tandy_1000_A/tastiera) | 408 | 406 | 100,5% |
+| [Tandy 1000 HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_HD/tastiera) | 408 | 406 | 100,5% |
+| [Tandy 1000 SX](https://zurillion.github.io/RetroAssets/#Tandy_1000_SX/tastiera) | 408 | 406 | 100,5% |
+| [Tandy 1000 AX](https://zurillion.github.io/RetroAssets/#Tandy_1000_AX/tastiera) | 408 | 406 | 100,5% |
+| [Tandy 1000 TX](https://zurillion.github.io/RetroAssets/#Tandy_1000_TX/tastiera) | 408 | 406 | 100,5% |
+| [Tandy 1000 SL](https://zurillion.github.io/RetroAssets/#Tandy_1000_SL/tastiera) | 466 | 406 | 114,8% |
+| [Tandy 1000 TL](https://zurillion.github.io/RetroAssets/#Tandy_1000_TL/tastiera) | 466 | 406 | 114,8% |
+| [Tandy PC-1000](https://zurillion.github.io/RetroAssets/#Tandy_1000_PC_1000/tastiera) | 466 | 406 | 114,8% |
+| [Tandy 1000 SL/2](https://zurillion.github.io/RetroAssets/#Tandy_1000_SL_2/tastiera) | 466 | 406 | 114,8% |
+| [Tandy 1000 SL/E](https://zurillion.github.io/RetroAssets/#Tandy_1000_SL_E/tastiera) | 466 | 406 | 114,8% |
+| [Tandy 1000 TL/2](https://zurillion.github.io/RetroAssets/#Tandy_1000_TL_2/tastiera) | 466 | 406 | 114,8% |
+| [Tandy 1000 TL/3](https://zurillion.github.io/RetroAssets/#Tandy_1000_TL_3/tastiera) | 466 | 406 | 114,8% |
+| [Tandy 1000 RL](https://zurillion.github.io/RetroAssets/#Tandy_1000_RL/tastiera) | 466 | 360 | 129,4% |
+| [Tandy 1000 RL HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_RL_HD/tastiera) | 466 | 360 | 129,4% |
+| [Tandy 1000 RLX](https://zurillion.github.io/RetroAssets/#Tandy_1000_RLX/tastiera) | 466 | 360 | 129,4% |
+| [Tandy 1000 RLX HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_RLX_HD/tastiera) | 466 | 360 | 129,4% |
+| [Tandy 1000 RSX](https://zurillion.github.io/RetroAssets/#Tandy_1000_RSX/tastiera) | 466 | 360 | 129,4% |
+| [Tandy 1000 RSX HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_RSX_HD/tastiera) | 466 | 360 | 129,4% |
+| [Tandy 2000](https://zurillion.github.io/RetroAssets/#Tandy_2000/tastiera) | 422 | 431 | 97,9% |
+| [Tandy 3000](https://zurillion.github.io/RetroAssets/#Tandy_3000/tastiera) | 466 | 444 | 105,0% |
+| [Tandy Sensation!](https://zurillion.github.io/RetroAssets/#Tandy_Sensation/tastiera) | 466 | 397 | 117,4% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -796,6 +822,12 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Olivetti Quaderno 33](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno_33/tastiera) | 198 | 210 | 94,3% |
 | [Olivetti Philos 33 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Philos_33_Color/tastiera) | 284 | 303 | 93,7% |
 | [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color/tastiera) | 286 | 305 | 93,8% |
+| [Tandy 102](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100_102/tastiera) | 282 | 304 | 92,8% |
+| [Tandy 200](https://zurillion.github.io/RetroAssets/#TRS-80_Model_100_200/tastiera) | 282 | 304 | 92,8% |
+| [Tandy 600](https://zurillion.github.io/RetroAssets/#Tandy_600/tastiera) | 305 | 343 | 88,9% |
+| [Tandy 1000 EX](https://zurillion.github.io/RetroAssets/#Tandy_1000_EX/tastiera) | 408 | 408 | 100,0% |
+| [Tandy 1000 HX](https://zurillion.github.io/RetroAssets/#Tandy_1000_HX/tastiera) | 408 | 408 | 100,0% |
+| [Tandy 1400 LT](https://zurillion.github.io/RetroAssets/#Tandy_1400_LT/tastiera) | 301 | 313 | 96,2% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

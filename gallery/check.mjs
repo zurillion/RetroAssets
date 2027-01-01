@@ -383,6 +383,7 @@ for (const card of list) {
       'Olivetti_P6060',
       "IBM_PS2_56_486", "IBM_PS2_N33SX", "IBM_PS2_N51SX", "IBM_ThinkPad_500", "IBM_ThinkPad_220", "IBM_ThinkPad_850", "IBM_ThinkPad_360", "IBM_ThinkPad_700C_varianti",
       "Olivetti_P6066", "Olivetti_P602", "Olivetti_P652", "Olivetti_P203", "Olivetti_ETV300", "Olivetti_M20_BC", "Olivetti_M24_SP", "Olivetti_M19", "Olivetti_M280", "Olivetti_M250", "Olivetti_M290_base", "Olivetti_M290_S", "Olivetti_M380_C", "Olivetti_M380_XP", "Olivetti_M300_02", "Olivetti_M300_05", "Olivetti_PCS_286", "Olivetti_PCS_386SX", "Olivetti_PCS_86", "Olivetti_PCS_11", "Olivetti_M4_464S", "Olivetti_M111", "Olivetti_M316", "Olivetti_Quaderno_33", "Olivetti_Philos_33_Color", "Olivetti_Echos_44_Color", "Olivetti_M20_varianti", "Olivetti_M24_varianti", "Olivetti_M290", "Olivetti_M380", "Olivetti_M300", "Olivetti_PCS", "Olivetti_Quaderno_varianti",
+      "TRS-80_Model_12", "Tandy_6000HD", "TRS-80_Model_100_102", "TRS-80_Model_100_200", "Tandy_1000_A", "Tandy_1000_HD", "Tandy_1000_EX", "Tandy_1000_SX", "Tandy_1000_AX", "Tandy_1000_HX", "Tandy_1000_TX", "Tandy_1000_SL", "Tandy_1000_TL", "Tandy_1000_PC_1000", "Tandy_1000_SL_2", "Tandy_1000_SL_E", "Tandy_1000_TL_2", "Tandy_1000_TL_3", "Tandy_1000_RSX", "Tandy_1000_RSX_HD", "Tandy_1400_LT", "Tandy_3000", "Tandy_Sensation", "TRS-80_Model_100_varianti", "Tandy_1000_varianti",
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -586,7 +587,7 @@ for (const [id,,,,,base] of models) {
     for (const part of Object.keys(partLabels)) {
       const common = 'SVG/More/' + (base || id) + '_' + part + '.svg';
       const specific = 'SVG/More/' + name + '_' + part + '.svg';
-      let expected = paths.has(specific) ? specific : paths.has(common) ? common : undefined;
+      let expected = paths.has(specific) ? specific : group?.sharedParts !== false && paths.has(common) ? common : undefined;
       if ((base || id) === 'TRS-80_Model_I' &&
           (base ? part === 'targhetta' : ['tastierino','targhetta_orizzontale'].includes(part))) expected = undefined;
       if ((base || id) === 'TRS-80_Color_Computer_2' &&
@@ -1068,6 +1069,38 @@ for(const id of others){
     'Olivetti_Quaderno_33': 64,
     'Olivetti_Philos_33_Color': 96,
     'Olivetti_Echos_44_Color': 79,
+    'TRS-80_Model_II': 75,
+    'TRS-80_Model_16': 75,
+    'TRS-80_Model_12': 75,
+    'TRS-80_Model_16B': 75,
+    'Tandy_6000HD': 75,
+    'TRS-80_Model_100_102': 72,
+    'TRS-80_Model_100_200': 72,
+    'Tandy_600': 74,
+    'Tandy_1000_A': 90,
+    'Tandy_1000_HD': 90,
+    'Tandy_1000_EX': 90,
+    'Tandy_1000_SX': 90,
+    'Tandy_1000_AX': 90,
+    'Tandy_1000_HX': 90,
+    'Tandy_1000_TX': 90,
+    'Tandy_1000_SL': 101,
+    'Tandy_1000_TL': 101,
+    'Tandy_1000_PC_1000': 101,
+    'Tandy_1000_SL_2': 101,
+    'Tandy_1000_SL_E': 101,
+    'Tandy_1000_TL_2': 101,
+    'Tandy_1000_TL_3': 101,
+    'Tandy_1000_RL': 101,
+    'Tandy_1000_RL_HD': 101,
+    'Tandy_1000_RLX': 101,
+    'Tandy_1000_RLX_HD': 101,
+    'Tandy_1000_RSX': 101,
+    'Tandy_1000_RSX_HD': 101,
+    'Tandy_1400_LT': 78,
+    'Tandy_2000': 90,
+    'Tandy_3000': 101,
+    'Tandy_Sensation': 101,
     // fine percorsi
   };
   if (seriesKeys[id]) {

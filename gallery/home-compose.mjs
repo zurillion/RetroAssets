@@ -26,6 +26,27 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  'Tandy_1000_A':[365],
+  'Tandy_1000_HD':[365],
+  'Tandy_1000_SX':[365],
+  'Tandy_1000_AX':[365],
+  'Tandy_1000_TX':[365],
+  'Tandy_1000_SL':[365],
+  'Tandy_1000_TL':[365],
+  'Tandy_1000_PC_1000':[365],
+  'Tandy_1000_SL_2':[365],
+  'Tandy_1000_SL_E':[365],
+  'Tandy_1000_TL_2':[365],
+  'Tandy_1000_TL_3':[365],
+  'Tandy_1000_RL':[365],
+  'Tandy_1000_RL_HD':[365],
+  'Tandy_1000_RLX':[420],
+  'Tandy_1000_RLX_HD':[420],
+  'Tandy_1000_RSX':[420],
+  'Tandy_1000_RSX_HD':[420],
+  'Tandy_2000':[365],
+  'Tandy_3000':[365],
+  'Tandy_Sensation':[420],
   'Olivetti_M24_SP':[335],
   'Olivetti_M19':[335],
   'Olivetti_M280':[340],
@@ -276,6 +297,8 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+    "Tandy_1000_HX":816,
+    "Tandy_1000_EX":816,
     "Olivetti_M20_BC":860,
     'Philips_VG-8000_Philips':800, 'Philips_VG-8000_Phonola':800,
     'Philips_VG-8010_Philips':800, 'Philips_VG-8010_Phonola':800, 'Philips_VG-8010_FR':800,
