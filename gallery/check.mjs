@@ -186,6 +186,34 @@ for (const {source,view,svg} of poweredAssets()) {
   check(read(view.path).toString() === svg,'Vista accesa da aggiornare · '+source);
 }
 check(JSON.stringify(powerViews) === JSON.stringify(powered),'Viste accese da aggiornare');
+
+// Apple USB. Misuriamo il piede di ogni tasto, più largo della faccia stampata.
+// Il piano e la matrice condividono la vista in pianta, anche nelle composizioni.
+for (const {id,focusPart} of keyboards) {
+  if (!/^(iMac_G[345]_|eMac_|Power_Macintosh_G[345]_|Mac_mini_G4)/.test(id)) continue;
+  const detail=read(focusPart.path).toString();
+  const model=detail.match(/M2452|M7803|A1048/)?.[0];
+  if (!model && !/^iMac_G[45]_/.test(id)) continue;
+  const body=detail.split('</defs>').at(-1).split('</svg>')[0].trim();
+  const plate=body.match(/<rect id="piano-usb" x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/);
+  const matrix=body.match(/<g id="matrice-usb" transform="translate\(([\d.]+) ([\d.]+)\) scale\(([\d.]+)\)">/);
+  check(model && plate && matrix,'Piano tastiera USB · '+id);
+  if (!plate || !matrix) continue;
+  const [x,y,w,h]=plate.slice(1).map(Number);
+  const [dx,dy,k]=matrix.slice(1).map(Number);
+  const keys=body.matchAll(/<g transform="translate\(([\d.]+) ([\d.]+)\) " id="tasto-(\d+)"><rect x="(-?[\d.]+)" y="(-?[\d.]+)" width="([\d.]+)" height="([\d.]+)"/g);
+  const boxes=[];
+  for (const match of keys) {
+    const [tx,ty,index,a,b,width,height]=match.slice(1).map(Number);
+    const l=dx+(tx+a)*k,t=dy+(ty+b)*k,r=l+width*k,bottom=t+height*k;
+    check(l>=x+4 && t>=y+4 && r<=x+w-4 && bottom<=y+h-4,'Tasto oltre il bordo · '+id+' · '+index);
+    check(!boxes.some(box=>box.l<r && box.r>l && box.t<bottom && box.bottom>t),'Tasti sovrapposti · '+id+' · '+index);
+    boxes.push({l,t,r,bottom});
+  }
+  check(boxes.length===(model==='M2452'?98:108),'Matrice incompleta · '+id);
+  for (const file of ['SVG/'+id+'.svg', powered['SVG/'+id+'.svg']?.path])
+    check(file && read(file).toString().includes(body),'Tastiera diversa dal dettaglio · '+file);
+}
 // I quattro collegamenti preesistenti aprono ancora il disegno originale.
 for (const family of ['Nintendo_64','Nintendo_GameCube','Nintendo_Game_Boy','Nintendo_GBA']) {
   const card=consoles.find(c=>c.id===family+'_varianti');

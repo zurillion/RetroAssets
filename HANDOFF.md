@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **[Apple USB](TASTIERE.md)** · Verifica insieme M2452, M7803 e A1048 sui 34 abbinamenti. Mantieni `piano-usb` e `matrice-usb` nella stessa proiezione. Il controllo misura ingombri e sovrapposizioni e confronta i dettagli con l’insieme spento e acceso. Per le torri e il Mac mini rigenera anche le composizioni con monitor.
+
 - **[Controller e collegamenti](CONSOLE.md)** · Verifica insieme tutte le varianti con la stessa scocca, i dettagli e le composizioni con monitor. Sui 37 gamepad Sony le sedi seguono il profilo del guscio. Il controllo automatico verifica anche lo spazio fra i tasti laterali e il touchpad di DualShock 4, DualSense e DualSense Edge. I due 32X e il Satellaview hanno il dettaglio `innesto`. Controlla in particolare i cavi del Color TV-Game 15, le due leve dei Videopac e di Odyssey² e l’incavo della croce sui quattro Game Gear.
 
 - **[Console](CONSOLE.md#sega-e-derivati)** · 136 nuove configurazioni. Ultima fase completata — Console e computer. Conserva gli ID storici e i gruppi con suffisso _varianti. Per le espansioni controlla anche le viste isolate e le combinazioni con la console. I mesi non confermati restano vuoti.

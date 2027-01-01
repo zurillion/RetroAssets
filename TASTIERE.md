@@ -27,6 +27,8 @@ Sull’[Apple II J-Plus](https://macgeek.org/museum/apple2jplus/) i katakana son
 
 Per le tastiere USB le larghezze sono stime arrotondate. La M2452 compatta misura circa 390 mm, la Pro Keyboard M7803 circa 460 mm e la [A1048](https://www.karedalga.com/apple-usb-keyboard-a1048) circa 435 mm. Le tavole usano la disposizione statunitense.
 
+Le tre tastiere USB sono viste in pianta. Sulla [M7803](https://retrounit.com.au/products/apple-pro-keyboard-m7803-usb-with-2-usb-ports) il supporto posteriore rientra ai lati, sulla A1048 il cavo esce dal centro del bordo trasparente. Il perimetro di controllo include lo smusso di ciascun tasto. La M2452 ha le frecce verticali a mezza altezza sotto lo Shift destro.
+
 ## Varianti e legende
 
 - La [tastiera USA dell’Amiga 1000](https://bboah.claunia.com/a1000keyus_big.jpg) ha il tastierino a tre colonne. L’[Amiga 600](https://upload.wikimedia.org/wikipedia/commons/b/bc/Amiga_600_Top_View.jpg) conserva le frecce a destra pur senza tastierino.
