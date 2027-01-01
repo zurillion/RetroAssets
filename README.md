@@ -60,7 +60,7 @@ I [PNG storici](https://github.com/zurillion/RetroAssets/tree/088ab5cb54758d00b9
 
 **Mostra mouse** è attivo inizialmente. Disattivalo per vedere il computer senza mouse, anche nelle [viste con monitor acceso](https://zurillion.github.io/RetroAssets/?mouse=0&monitor=1&power=1#Macintosh_Centris_660AV). La preferenza vale anche per i download. Per i file locali usa un browser recente con supporto alla decompressione gzip.
 
-Per 371 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
+Per 377 configurazioni la vista completa comprende il mouse. Dal menu dei dettagli scegli **Mouse** per ingrandirlo, leggerne il modello o scaricarne il disegno. La [tabella dei mouse](MOUSE.md) riporta gli abbinamenti, le dimensioni e le stime usate per la scala.
 
 ### Tastiere
 
@@ -76,7 +76,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 1249 disegni, varianti comprese. Su 735 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 498 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1274 disegni, varianti comprese. Su 742 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 516 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [129 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -423,6 +423,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1983 | [Color Computer 2 · USA](https://zurillion.github.io/RetroAssets/#TRS-80_CoCo2_US) · Esordio della famiglia, incluse due revisioni successive. [Fonti](RADIOSHACK.md). |
 | Ottobre 1983 | [Casio PV-1000](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Casio_PV1000) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Ottobre 1983 | [Coleco ADAM](https://zurillion.github.io/RetroAssets/#Coleco_ADAM) · [Tavola e fonti](PERCORSI2.md) |
+| Ottobre 1983 | [Compaq Portable Plus](https://zurillion.github.io/RetroAssets/#Compaq_Portable_Plus) · [Tavola e fonti](SERIE3.md#compaq) |
 | Novembre 1983 | [Dragon 64](OTTO-BIT.md) · Distribuzione britannica secondo Dragon User. |
 | Novembre 1983 | [Timex Sinclair 2068](https://www.timexsinclair.com/computers/timex-sinclair-2068/) · [Versione americana](https://loadzx.com/timexcomputerworld/ts2068/). |
 | Novembre 1983 | [Atari 600XL](https://www.atarimuseum.de/600xl.htm) · presentato al Summer CES di giugno. Per il mercato statunitense si segue il mese indicato dal museo, mentre [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta ottobre o novembre |
@@ -463,6 +464,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Febbraio 1984 | [HP-71B](https://zurillion.github.io/RetroAssets/#HP_71B) · [Tavola e fonti](MOBILI.md) |
 | Aprile 1984 | [Apple IIc](https://www.apple2history.org/history/ah08/) · presentato negli Stati Uniti il 24 aprile |
 | Giugno 1984 | [Amstrad CPC 464](https://amstrad.com/product/cpc464/), [Commodore 16](https://www.commodore.ca/gallery/magazines/ahoy/Ahoy-issue-09.pdf#page=7), [Commodore 116](https://retronomicon.wordpress.com/2011/06/24/commodore-c-116/) e [Commodore Plus/4](https://www.commodore.ca/commodore-history/chronological-history-of-commodore-computer/) · per i tre Commodore si usa la data di presentazione al CES di giugno. Il Plus/4 era stato annunciato a gennaio come Commodore 264 |
+| Giugno 1984 | [Compaq Deskpro 8086](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_8086) · [Tavola e fonti](SERIE3.md#compaq) |
 | Luglio 1984 | [Nintendo Game & Watch Boxing](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GWBoxing) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Settembre 1984 | [Acorn Electron + Plus 1](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus1) · Espansione posteriore con due vani cartuccia. [Fonte](https://www.acornelectron.co.uk/info/electron/acorn_computers/Acorn-Electron-Plus-1.html). |
 | Settembre 1984 | [Macintosh 512K](https://zurillion.github.io/RetroAssets/#Macintosh_512K) · [Scheda e fonti](APPLE-GAMMA.md#macintosh-68k) · Fat Mac · 400 KB. |
@@ -498,6 +500,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Gennaio 1985 | [Macintosh XL](https://zurillion.github.io/RetroAssets/#Macintosh_XL) · Scocca Lisa 2/10, MacWorks XL su CRT standard. [Fonte](https://support.apple.com/en-us/112184). |
 | Marzo 1985 | [Atari 130XE](https://www.atarimuseum.de/130xe.htm) · Stati Uniti, dopo la presentazione al Winter CES di gennaio |
 | Aprile 1985 | [Toshiba T1100](https://zurillion.github.io/RetroAssets/#Toshiba_T1100) · [Tavola e fonti](PERCORSI.md) |
+| Aprile 1985 | [Compaq Deskpro 286](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_286) · [Tavola e fonti](SERIE3.md#compaq) |
 | Maggio 1985 | [Amstrad CPC 664](https://www.computinghistory.org.uk/det/22701/Amstrad-CPC-664/) · [manuale britannico](https://www.cpcmania.com/Docs/Manuals/CPC664%20User%20Instructions.pdf#page=16), tastiera con gruppo COPY azzurro e CTM 644. |
 | Luglio 1985 | [Commodore 128](https://www.worldradiohistory.com/UK/Everyday-Electronics/80s/Everyday-Electronics-1985-09-S-OCR.pdf#page=24) · prime spedizioni negli Stati Uniti secondo *Everyday Electronics*, settembre 1985 |
 | Luglio 1985 | [Atari 520ST](https://atari-computermuseum.de/520st.htm) · uscita negli Stati Uniti, preceduta da vendite limitate in Canada ed Europa occidentale |
@@ -531,6 +534,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
 | Febbraio 1986 | [Nintendo Famicom Disk System](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_DiskSystem) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Febbraio 1986 | [Compaq Portable II](https://zurillion.github.io/RetroAssets/#Compaq_Portable_II) · [Tavola e fonti](SERIE3.md#compaq) |
 | Aprile 1986 | [Oric Telestrat](OTTO-BIT.md) · Disponibilità prevista in Francia a fine mese. |
 | 1986 | [Thomson TO9+](https://zurillion.github.io/RetroAssets/#Thomson_TO9plus) · AZERTY separata · 81 tasti. [Fonti](THOMSON.md). |
 | 1986 | [Thomson TO8](https://zurillion.github.io/RetroAssets/#Thomson_TO8) · AZERTY · 81 tasti. [Fonti](THOMSON.md). |
@@ -591,6 +595,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1987 | [Toshiba T1200](https://zurillion.github.io/RetroAssets/#Toshiba_T1200) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1987 | [Toshiba T3200](https://zurillion.github.io/RetroAssets/#Toshiba_T3200) · [Tavola e fonti](SERIE3.md#giappone) |
 | Gennaio 1987 | [Apple IIe Platinum](https://zurillion.github.io/RetroAssets/#Apple_IIe_Platinum) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · 65C02 · Tastierino numerico. |
+| Febbraio 1987 | [Compaq Portable III](https://zurillion.github.io/RetroAssets/#Compaq_Portable_III) · [Tavola e fonti](SERIE3.md#compaq) |
 | Marzo 1987 | [Apple Macintosh SE](https://zurillion.github.io/RetroAssets/#Macintosh_SE) · [Due lettori da 800 KB o un lettore e disco rigido](https://macdat.net/macintosh/compactmac/se.php). Per SE e SE/30 è stata scelta la tastiera ADB statunitense [Apple M0116](https://commons.wikimedia.org/wiki/File:Apple_(Standard)_Keyboard_M0116.jpg). Tinte, proporzioni, caratteri e percorso del cavo sono stimati dalle foto. |
 | Marzo 1987 | [Apple Macintosh II](https://zurillion.github.io/RetroAssets/#Macintosh_II) · [Presentato il 2 marzo](https://support.apple.com/en-euro/112188). Cabinet largo con due lettori da 800 KB. Per la serie II le viste mostrano scocca e tastiera USA collegate, con il frontale riportato in basso alla stessa scala. Dimensioni del cabinet dalle schede Apple, tinte, scanalature, scritte e percorso del cavo ADB stimati dalle fotografie. Tastiera Apple M0116 fino al IIfx incluso. |
 | Marzo 1987 | [Amiga 2000](https://zurillion.github.io/RetroAssets/#Amiga_2000_varianti) · La famiglia comprende [A2500](https://www.esocop.org/model.php?id=156) (1989 secondo ESOCOP, dopo la presentazione del 1988) e [A1500](https://www.esocop.org/model.php?id=305) (1990). Mese incerto per entrambi. Per confrontare i tre frontali si usa la stessa tastiera USA, anche sul modello britannico, come ricostruzione. [Fonte](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-2000/) |
@@ -607,6 +612,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1987 | [Philips NMS 9100 XT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_XT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Settembre 1987 | [Atari XEGS](https://www.atarimuseum.de/xegs.htm) · uscita statunitense della confezione XES4001 con tastiera, dopo la presentazione al Winter CES di gennaio |
 | Settembre 1987 | [Atari MEGA ST2 e ST4](https://www.atarimuseum.de/megast.htm) · uscita USA secondo la cronologia narrativa del museo, dopo il lancio europeo. La scheda tecnica riporta ottobre |
+| Settembre 1987 | [Compaq Portable 386](https://zurillion.github.io/RetroAssets/#Compaq_Portable_386) · [Tavola e fonti](SERIE3.md#compaq) |
 | Ottobre 1987 | [Commodore Amiga 500](https://lowendmac.com/2016/the-amiga-story/) · uscita statunitense, dopo le prime vendite nei Paesi Bassi ad aprile e in altri paesi europei a maggio |
 | 1987 | [ZX Spectrum +2A](https://www.computinghistory.org.uk/det/32520/Sinclair-ZX-Spectrum-2A/) · Mese incerto. [Simboli sopra i pulsanti](https://oldcomputer.info/8bit/zxplus2/index.htm). Vista superiore britannica condivisa con il [+2B](https://www.computinghistory.org.uk/det/48441/Sinclair-ZX-Spectrum-2B/). La sigla sul coperchio resta +2. |
 | Ottobre 1987 | [NEC PC Engine](https://zurillion.github.io/RetroAssets/?catalogo=console#NEC_PC_Engine) · [Configurazione e fonti](CONSOLE.md) |
@@ -623,6 +629,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1988 | [Tandy 1000 SL](https://zurillion.github.io/RetroAssets/#Tandy_1000_SL) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
 | 1988 | [Tandy 1000 TL](https://zurillion.github.io/RetroAssets/#Tandy_1000_TL) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
 | 1988 | [NEC PC-9801RA](https://zurillion.github.io/RetroAssets/#NEC_PC9801_PC9801RA) · [Tavola e fonti](SERIE3.md#giappone) |
+| 1988 | [Compaq Deskpro 386s](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_386s) · [Tavola e fonti](SERIE3.md#compaq) |
+| 1988 | [Compaq Deskpro 386/25](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_386_25) · [Tavola e fonti](SERIE3.md#compaq) |
 | Marzo 1988 | [Sharp X68000 ACE](https://zurillion.github.io/RetroAssets/#Sharp_X68000_ACE) · [Tavola e fonti](SERIE3.md#giappone) |
 | Giugno 1988 | [Philips NMS 9100 AT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Giugno 1988 | [IBM PS/2 Model 70 · annuncio del 2 giugno](SERIE.md#ibm--personal-system2) |
@@ -680,6 +688,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1989 | [Psion MC400](https://zurillion.github.io/RetroAssets/#Psion_MC400) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1989 | [GRiDPad 1900](https://zurillion.github.io/RetroAssets/#GRiD_GRiDPad1900) · [Tavola e fonti](MOBILI.md) |
 | Ottobre 1989 | [Atari 520STE](https://atari-computermuseum.de/1040ste.htm) · Francia |
+| Ottobre 1989 | [Compaq LTE](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Original) · [Tavola e fonti](SERIE3.md#compaq) |
+| Ottobre 1989 | [Compaq LTE 286](https://zurillion.github.io/RetroAssets/#Compaq_LTE_286) · [Tavola e fonti](SERIE3.md#compaq) |
+| Novembre 1989 | [Compaq Deskpro 486/25](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_486_25) · [Tavola e fonti](SERIE3.md#compaq) |
 | Dicembre 1989 | [NEC PC Engine SuperGrafx](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#NEC_SuperGrafx) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | 1990 | [SPARCstation IPC · luglio](SERIE.md) |
 | 1990 | [Amstrad 464 Plus](https://www.computinghistory.org.uk/det/35732/Amstrad-CPC-464-Plus/) e [6128 Plus](https://www.computinghistory.org.uk/det/45031/Amstrad-CPC-6128-Plus/) · anno della gamma, senza attribuire un mese alle singole consegne. [Cartuccia di sistema](https://www.cpctech.cpcwiki.de/docs/cpcpdiff.html). |
@@ -700,6 +711,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1990 | [IBM PS/2 Model 65 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_65SX) · [Tavola e fonti](SERIE3.md#ibm) |
 | Aprile 1990 | [Amiga 3000](https://zurillion.github.io/RetroAssets/#Amiga_3000_varianti) · Presentazione del desktop. Per il [3000UX](https://www.tuhs.org/Usenet/comp.unix.amiga/1991-January/000084.html) si indica una consegna documentata entro gennaio 1991, con UNIX in beta, distinta dal [modello del 1990](https://www.esocop.org/model.php?id=291). [3000T](https://ftp.fau.de/aminet/mags/misc/amigaguidemagazine59.pdf#page=13) da ottobre 1991. Torre di fronte, tastiera dall’alto. Vani e cavi sono ricostruzioni indicative. [Fonte](https://amigaland.com/dataz/press_magazine/Amiga_World/Originals_PDF/Amiga_World_Vol_06_06_1990_Jun.pdf#page=21) |
 | Maggio 1990 | [IBM PS/2 Model 25 286](https://zurillion.github.io/RetroAssets/#IBM_PS2_25_286) · [Tavola e fonti](SERIE3.md#ibm) |
+| Giugno 1990 | [Compaq LTE 386s/20](https://zurillion.github.io/RetroAssets/#Compaq_LTE_386s_20) · [Tavola e fonti](SERIE3.md#compaq) |
 | Luglio 1990 | [Tandy 1000 RL](https://zurillion.github.io/RetroAssets/#Tandy_1000_RL) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
 | Luglio 1990 | [Tandy 1000 RL HD](https://zurillion.github.io/RetroAssets/#Tandy_1000_RL_HD) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
 | Settembre 1990 | [Acorn Archimedes A540](https://zurillion.github.io/RetroAssets/#Acorn_Archimedes_A540) · ARM3 e SCSI, debutto in fiera secondo Acorn. [Fonte](https://chrisacorns.computinghistory.org.uk/docs/Acorn/DN/Acorn_DevNL20.pdf). |
@@ -757,6 +769,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1991 | [PowerBook 100](https://zurillion.github.io/RetroAssets/#PowerBook_100) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook100.html) · LCD 9″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
 | Ottobre 1991 | [PowerBook 140](https://zurillion.github.io/RetroAssets/#PowerBook_140) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook140.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
 | Ottobre 1991 | [PowerBook 170](https://zurillion.github.io/RetroAssets/#PowerBook_170) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook170.html) · LCD 9,8″ monocromatico attivo, 640 × 400, System 7.0.1, trackball. |
+| Ottobre 1991 | [Compaq Portable 486](https://zurillion.github.io/RetroAssets/#Compaq_Portable_486) · [Tavola e fonti](SERIE3.md#compaq) |
 | Novembre 1991 | [Commodore Amiga 500 Plus](https://www.homecomputermuseum.nl/en/collectie/commodore/commodore-a-500-plus/) · mese indicato dal museo per le prime vendite, prima della presentazione ufficiale del 1992 |
 | 1992 | [Olivetti Quaderno PT-XT-20](SERIE.md#olivetti--dieci-configurazioni) |
 | 1992 | [SPARCstation 10 · maggio](SERIE.md) |
@@ -773,6 +786,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1992 | [Tandy Sensation!](https://zurillion.github.io/RetroAssets/#Tandy_Sensation) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
 | 1992 | [NEC PC-9821](https://zurillion.github.io/RetroAssets/#NEC_PC9821) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1992 | [Toshiba T4400C](https://zurillion.github.io/RetroAssets/#Toshiba_T4400C) · [Tavola e fonti](SERIE3.md#giappone) |
+| 1992 | [Compaq LTE Lite 4/25C](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Lite_4_25C) · [Tavola e fonti](SERIE3.md#compaq) |
 | Gennaio 1992 | [NeXTstation Turbo](https://zurillion.github.io/RetroAssets/#NeXTstationTurbo) · Presentazione della versione a 33 MHz, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Gennaio 1992 | [NeXTstation Turbo Color](https://zurillion.github.io/RetroAssets/#NeXTstationTurboColor) · Annuncio della versione a 33 MHz a colori, raffigurata con periferiche ADB successive. [Fonti](NEXT.md). |
 | Febbraio 1992 | [Atari ST Book](https://www.atarimuseum.de/nst.htm) · debutto europeo, senza distribuzione commerciale negli USA |
@@ -785,8 +799,10 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Aprile 1992 | [IBM PS/2 Model 25 SX](https://zurillion.github.io/RetroAssets/#IBM_PS2_25_SX) · [Tavola e fonti](SERIE3.md#ibm) |
 | Aprile 1992 | [IBM PS/2 Model 35 SLC](https://zurillion.github.io/RetroAssets/#IBM_PS2_35_SLC) · [Tavola e fonti](SERIE3.md#ibm) |
 | Maggio 1992 | [Apple Macintosh Quadra 950](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_950) · [Presentato il 18 maggio](https://support.apple.com/en-us/112221). Torre grande con selettore a chiave e lettore CD-ROM sotto il floppy. |
+| Maggio 1992 | [Compaq Portable 486c](https://zurillion.github.io/RetroAssets/#Compaq_Portable_486c) · [Tavola e fonti](SERIE3.md#compaq) |
 | Giugno 1992 | [Acorn A4](https://zurillion.github.io/RetroAssets/#Acorn_A4) · Portatile con LCD 640 × 480 a 16 grigi. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A4.html). |
 | Agosto 1992 | [PowerBook 145](https://zurillion.github.io/RetroAssets/#PowerBook_145) · [Scheda tecnica](https://everymac.com/systems/apple/powerbook/specs/mac_powerbook145.html) · LCD 9,8″ monocromatico passivo, 640 × 400, System 7.0.1, trackball. |
+| Agosto 1992 | [Compaq Contura 3/25](https://zurillion.github.io/RetroAssets/#Compaq_Contura_3_25) · [Tavola e fonti](SERIE3.md#compaq) |
 | Settembre 1992 | [Amiga 4000](https://zurillion.github.io/RetroAssets/#Amiga_4000_varianti) · Debutto del 4000/040. [4000/030](https://www.esocop.org/90/model.php?id=9) da aprile 1993. La [torre Commodore](https://amiga.resource.cx/mod/a4000t.html) del [1994](https://www.homecomputermuseum.nl/en/collectie/commodore/amiga-4000t/) ha la targhetta in alto e la griglia inferiore corta. Mese di vendita incerto. [Fonte](https://amigaland.com/dataz/press_magazine/CU_AMIGA/PDF_TXT/CU_AMIGA_Issue_032_1992_Oct.pdf#page=7) |
 | Settembre 1992 | [Acorn A3010](https://zurillion.github.io/RetroAssets/#Acorn_A3010) · Tasti funzione verdi e monitor della configurazione Learning Curve. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A3010.html). |
 | Settembre 1992 | [Acorn A3020](https://zurillion.github.io/RetroAssets/#Acorn_A3020) · Tasti funzione rossi e disco rigido. [Fonte](https://chrisacorns.computinghistory.org.uk/Computers/A3020.html). |
@@ -827,6 +843,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1993 | [Olivetti Quaderno 33](https://zurillion.github.io/RetroAssets/#Olivetti_Quaderno_33) · [Tavola e fonti](SERIE3.md#olivetti) |
 | 1993 | [Olivetti Philos 33 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Philos_33_Color) · [Tavola e fonti](SERIE3.md#olivetti) |
 | 1993 | [Fujitsu FM TOWNS II MX](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989_FMTOWNSIIMX) · [Tavola e fonti](SERIE3.md#giappone) |
+| 1993 | [Compaq Presario 850](https://zurillion.github.io/RetroAssets/#Compaq_Presario_850) · [Tavola e fonti](SERIE3.md#compaq) |
 | Febbraio 1993 | [Apple Macintosh Color Classic](https://zurillion.github.io/RetroAssets/#Macintosh_Color_Classic) · [Presentato il 10 febbraio](https://support.apple.com/en-by/112200). Per entrambi i Color Classic la scala segue le dimensioni Apple. Il frontale riprende il [modello con adesivo QuickTime](https://www.mac-museum.com/var/media/091cf10/l/1993-macintosh-color-classic_03.jpg). Curvature, tinte, scritte e percorso del cavo ADB sono stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh LC III](https://zurillion.github.io/RetroAssets/#Macintosh_LC_III) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112230). Frontale con scanalatura continua. Per LC, LC II e LC III la scocca segue le misure Apple. Tastiera Apple Keyboard II M0487 USA e frontale in scala. Tinte, feritoie, scritte e percorso del cavo ADB stimati dalle fotografie. |
 | Febbraio 1993 | [Apple Macintosh Quadra 800](https://zurillion.github.io/RetroAssets/#Macintosh_Quadra_800) · [Presentato il 10 febbraio](https://support.apple.com/en-us/112217). Torre compatta con il vano superiore chiuso e due pulsanti in basso a destra. |
@@ -858,6 +875,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1993 | [Amstrad PcW 10](https://zurillion.github.io/RetroAssets/#Amstrad_PCW_10) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Agosto 1993 | [Apple Newton MessagePad Originale](https://zurillion.github.io/RetroAssets/#Apple_Newton_OMP) · [Tavola e fonti](MOBILI.md) |
 | Agosto 1993 | [Sharp ExpertPad PI-7000](https://zurillion.github.io/RetroAssets/#Sharp_ExpertPad_7000) · [Tavola e fonti](MOBILI.md) |
+| Agosto 1993 | [Compaq Presario 425](https://zurillion.github.io/RetroAssets/#Compaq_Presario_425) · [Tavola e fonti](SERIE3.md#compaq) |
+| Agosto 1993 | [Compaq Presario 433](https://zurillion.github.io/RetroAssets/#Compaq_Presario_433) · [Tavola e fonti](SERIE3.md#compaq) |
 | Settembre 1993 | [Amiga CD32](https://zurillion.github.io/RetroAssets/#Amiga_CD32) · Uscita europea dopo l’annuncio di luglio. [Vista superiore](https://upload.wikimedia.org/wikipedia/commons/e/e3/Amiga-CD32-Top-Flat.jpg) con controller, senza tastiera. Il percorso del cavo e le proporzioni del controller sono stimati. [Fonte](https://www.computinghistory.org.uk/det/4583/Commodore-Amiga-CD32/) |
 | Settembre 1993 | [Psion Series 3a](https://zurillion.github.io/RetroAssets/#Psion_Series3_3a) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1993 | [IBM ThinkPad 750C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_750C) · [Tavola e fonti](SERIE3.md#ibm) |
@@ -899,6 +918,9 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1994 | [Macintosh Performa 576](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_576) · [Scheda e fonti](PERFORMA.md#serie-500) · anno stimato dalla serie 570, targhetta ricostruita. |
 | 1994 | [IBM ThinkPad 360](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_360) · [Tavola e fonti](SERIE3.md#ibm) |
 | 1994 | [Olivetti Echos 44 Color](https://zurillion.github.io/RetroAssets/#Olivetti_Echos_44_Color) · [Tavola e fonti](SERIE3.md#olivetti) |
+| 1994 | [Compaq Deskpro XL 566](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_XL_566) · [Tavola e fonti](SERIE3.md#compaq) |
+| 1994 | [Compaq LTE Elite 4/50CX](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Elite_4_50CX) · [Tavola e fonti](SERIE3.md#compaq) |
+| 1994 | [Compaq Contura Aero 4/25](https://zurillion.github.io/RetroAssets/#Compaq_Contura_Aero_4_25) · [Tavola e fonti](SERIE3.md#compaq) |
 | Gennaio 1994 | [Amstrad PC9486](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1994 | [Macintosh Performa 560](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_560) · [Scheda e fonti](PERFORMA.md#serie-500) · Money Edition · Gestione finanziaria. |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |
@@ -938,6 +960,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1994 | [HP 200LX](https://zurillion.github.io/RetroAssets/#HP_Palmtop_200LX) · [Tavola e fonti](MOBILI.md) |
 | Settembre 1994 | [Bandai Playdia](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Bandai_Playdia) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Settembre 1994 | [Sony Magic Link PIC-1000](https://zurillion.github.io/RetroAssets/#Sony_MagicLink_PIC1000) · [Tavola e fonti](MOBILI.md) |
+| Settembre 1994 | [Compaq Presario 460](https://zurillion.github.io/RetroAssets/#Compaq_Presario_460) · [Tavola e fonti](SERIE3.md#compaq) |
+| Settembre 1994 | [Compaq Presario 520CDTV](https://zurillion.github.io/RetroAssets/#Compaq_Presario_520CDTV) · [Tavola e fonti](SERIE3.md#compaq) |
 | Ottobre 1994 | [IBM ThinkPad 755CD](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_755CD) · [Tavola e fonti](SERIE3.md#ibm) |
 | Novembre 1994 | [Sega Saturn](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Saturn) · [Configurazione e fonti](CONSOLE.md) |
 | Novembre 1994 | [Macintosh Performa 6110CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6110CD) · [Scheda e fonti](PERFORMA.md#serie-6100) · PowerPC 601 · 250 MB · Ufficio. |
@@ -1016,6 +1040,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Agosto 1995 | [Macintosh Performa 6214CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6214CD) · [Scheda e fonti](PERFORMA.md#serie-6200) · 75 MHz · Software per studenti. |
 | Agosto 1995 | [Power Macintosh 7200/90](https://zurillion.github.io/RetroAssets/#Power_Macintosh_7200_90) · [Scheda e fonti](APPLE-GAMMA.md#power-macintosh) · PowerPC 601. |
 | Settembre 1995 | [Atari Jaguar CD](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Atari_Jaguar_CD) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| Settembre 1995 | [Compaq LTE 5000](https://zurillion.github.io/RetroAssets/#Compaq_LTE_5000) · [Tavola e fonti](SERIE3.md#compaq) |
 | Ottobre 1995 | [Sega Nomad](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Sega_Nomad) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | Ottobre 1995 | [Casio Loopy](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Casio_Loopy) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Ottobre 1995 | [HP OmniGo 100](https://zurillion.github.io/RetroAssets/#HP_OmniGo_100) · [Tavola e fonti](MOBILI.md) |

@@ -5,6 +5,7 @@ const externalDisplays=new Set([
   "IBM_PS2_53", "IBM_PS2_56_SLC", "IBM_PS2_76", "IBM_PS2_77", "IBM_PS2_85", "IBM_PS2_E", "IBM_PS2_57_Ultimedia", "IBM_PS2_56_486", "IBM_PS2_35_SLC",
   "Tandy_1000_SL", "Tandy_1000_TL", "Tandy_1000_PC_1000", "Tandy_1000_SL_2", "Tandy_1000_SL_E", "Tandy_1000_TL_2", "Tandy_1000_TL_3", "Tandy_1000_RL", "Tandy_1000_RL_HD", "Tandy_2000", "Tandy_3000",
   "NEC_PC6001_Originale", "NEC_PC6001_mkII", "Fujitsu_FM8", "NEC_PC6601SR", "Fujitsu_FM77_FM77", "Fujitsu_FM77_FM77AV", "Fujitsu_FM77_FM77AV40", "Fujitsu_FMR50",
+  "Compaq_Deskpro_386_8086", "Compaq_Deskpro_386_286",
   // monitor esterni
 ]);
 
@@ -132,6 +133,31 @@ export const percorsi = {
   'Toshiba_Libretto_30': ["winretro", 640, 480, "Windows 95", "#067e7e", ""],
   'Toshiba_Libretto_70CT': ["winretro", 640, 480, "Windows 95", "#067e7e", ""],
   'Toshiba_Libretto_110CT': ["winretro", 800, 480, "Windows 95", "#067e7e", ""],
+  'Compaq_Portable_Plus': ["command", 640, 200, "MS-DOS 2.11", "#0a1812", "#6bf297"],
+  'Compaq_Portable_II': ["command", 640, 200, "MS-DOS 3.10", "#0a1812", "#6bf297"],
+  'Compaq_Portable_III': ["command", 640, 400, "MS-DOS 3.31", "#260e07", "#ff7037"],
+  'Compaq_Portable_386': ["command", 640, 400, "MS-DOS 3.31", "#260e07", "#ff7037"],
+  'Compaq_Portable_486': ["command", 640, 480, "MS-DOS 5.0", "#202227", "#e8e8e8"],
+  'Compaq_Portable_486c': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Compaq_Deskpro_386_8086': ["command", 640, 200, "MS-DOS 3.10", "#101416", "#e2ddd0"],
+  'Compaq_Deskpro_386_286': ["command", 640, 200, "MS-DOS 3.10", "#101416", "#e2ddd0"],
+  'Compaq_Deskpro_386_386s': ["command", 640, 400, "MS-DOS 3.30", "#101416", "#e2ddd0"],
+  'Compaq_Deskpro_386_386_25': ["command", 640, 400, "MS-DOS 3.30", "#101416", "#e2ddd0"],
+  'Compaq_Deskpro_386_486_25': ["command", 640, 400, "MS-DOS 4.01", "#101416", "#e2ddd0"],
+  'Compaq_Deskpro_386_XL_566': ["winretro", 640, 480, "Windows 3.11", "#067e7e", ""],
+  'Compaq_LTE_Original': ["command", 640, 200, "MS-DOS 3.31", "#98a195", "#20292b"],
+  'Compaq_LTE_286': ["command", 640, 200, "MS-DOS 3.31", "#98a195", "#20292b"],
+  'Compaq_LTE_386s_20': ["command", 640, 400, "MS-DOS 4.01", "#98a195", "#20292b"],
+  'Compaq_LTE_Lite_4_25C': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Compaq_LTE_Elite_4_50CX': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Compaq_LTE_5000': ["winretro", 640, 480, "Windows 95", "#067e7e", ""],
+  'Compaq_Contura_3_25': ["command", 640, 480, "MS-DOS 5.00", "#354153", "#d7e4f3"],
+  'Compaq_Contura_Aero_4_25': ["command", 640, 480, "MS-DOS 5.00", "#697370", "#20292b"],
+  'Compaq_Presario_425': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Compaq_Presario_433': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Compaq_Presario_460': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Compaq_Presario_520CDTV': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Compaq_Presario_850': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
   // profili
 };
 

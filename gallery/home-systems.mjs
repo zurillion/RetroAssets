@@ -260,3 +260,15 @@ pair(null,null,{
   percorso: "Sharp_MZ80A Sharp_MZ2000 NEC_PC8201A NEC_PC8401A Toshiba_T1000 Toshiba_T1200 Toshiba_T3100 Toshiba_T3200 Toshiba_T5100 Toshiba_T5200 Toshiba_T4400C Toshiba_J3100SS001 Toshiba_Libretto_30 Toshiba_Libretto_70CT Toshiba_Libretto_110CT",
   fmt: "Fujitsu_FMTowns_1989_UX",
 });
+
+pair(null,null,{
+  percorso: "Compaq_Portable_Plus Compaq_Portable_II Compaq_Portable_III Compaq_Portable_386 Compaq_Portable_486 Compaq_Portable_486c Compaq_LTE_Original Compaq_LTE_286 Compaq_LTE_386s_20 Compaq_LTE_Lite_4_25C Compaq_LTE_Elite_4_50CX Compaq_LTE_5000 Compaq_Contura_3_25 Compaq_Contura_Aero_4_25 Compaq_Presario_425 Compaq_Presario_433 Compaq_Presario_460 Compaq_Presario_520CDTV",
+});
+
+pair("IBM5153",'IBM 5153 Color Display',{
+  percorso: "Compaq_Deskpro_386_8086 Compaq_Deskpro_386_286",
+});
+
+pair("SVGA41",'SVGA 17″',{
+  percorso: "Compaq_Deskpro_386_386s Compaq_Deskpro_386_386_25 Compaq_Deskpro_386_486_25 Compaq_Deskpro_386_XL_566 Compaq_Presario_850",
+});

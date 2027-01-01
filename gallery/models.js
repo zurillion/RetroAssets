@@ -1,5 +1,8 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Compaq_LTE", "Compaq", "Compaq LTE", "#c0d0e0", "", "", "COMPAQ LTE 80C86 · prima serie", "USA · QWERTY"],
+  ["Compaq_Contura", "Compaq", "Compaq Contura", "#a6c1cf", "", "", "COMPAQ Contura 3/25 386SL · LCD", "USA · QWERTY"],
+  ["Compaq_Presario", "Compaq", "Compaq Presario", "#c5bddd", "", "", "COMPAQ Presario 425 486SX · 25 MHz", "USA · QWERTY"],
   ["Fujitsu_FM8", "Fujitsu", "Fujitsu FM-8", "#c5b5c3", "", "", "Fujitsu FM8 MBL68B09 · F-BASIC", "Giappone · JIS"],
   ["NEC_PC6601SR", "NEC", "NEC PC-6601SR", "#bfcde0", "", "", "NEC PC6601SR Mr.PC · tastiera a infrarossi", "Giappone · JIS"],
   ["NEC_PC98DO", "NEC", "NEC PC-98DO", "#bfcde0", "", "", "NEC PC98DO PC-88 e PC-98", "Giappone · JIS"],
@@ -273,7 +276,7 @@ const models = [
   ["NEC_PC9801", "NEC", "NEC PC-9801", "#b6c8d8", "", "", "PC98 9800 NEC 8086 N88 BASIC", "Giappone · Kana"],
   ["Fujitsu_FMTowns_1989", "Fujitsu", "Fujitsu FM TOWNS", "#b3aed2", "", "", "TownsOS 386 CD-ROM modello originale", "Giappone · Kana"],
   ["Compaq_Portable", "Compaq", "Compaq Portable", "#bcd1d3", "", "", "IBM compatible 8088 Portable I Dual floppy", "USA · 83 tasti"],
-  ["Compaq_Deskpro_386", "Compaq", "Compaq Deskpro 386", "#c8ceb6", "", "", "Intel 80386 Compaq 386/16", "USA · 101 tasti"],
+  ["Compaq_Deskpro_386", "Compaq", "Compaq Deskpro", "#c8ceb6", "", "", "Intel 80386 Compaq 386/16", "USA · 101 tasti"],
   ["Tandy_1000", "Tandy", "Tandy 1000", "#d5c6af", "", "", "Radio Shack PCjr 8088 original", "USA · 90 tasti"],
   ["Amstrad_PC1512DD", "Amstrad", "Amstrad PC1512", "#c1cfe5", "", "", "PC 1512 PC1512DD doppio floppy GEM", "Regno Unito · 85 tasti"],
   ["TRS-80_Model_100", "Radio Shack", "Radio Shack e Tandy · portatili", "#b4d8c6", "", "", "Radio Shack Tandy Kyocera portatile", "Tastiera USA"],
@@ -714,6 +717,43 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  "Compaq_Portable": {sharedParts:false, pageId:"Compaq_Portable_varianti", cover:"", comparison:"frontale", modelPrefix:"Compaq", variants:[
+    ["", "Portable", "#c0d0e0", "8088 · due floppy", "USA · 83 tasti"],
+    ["Plus", "Portable Plus", "#c0d0e0", "8088 · hard disk da 10 MB", "USA · QWERTY", "COMPAQ Portable Plus 8088 · hard disk da 10 MB"],
+    ["II", "Portable II", "#d9cdb8", "80286 · CRT verde", "USA · QWERTY", "COMPAQ Portable II 80286 · CRT verde"],
+    ["III", "Portable III", "#c5bddd", "80286 · plasma", "USA · QWERTY", "COMPAQ Portable III 80286 · plasma"],
+    ["386", "Portable 386", "#a6c1cf", "80386 · plasma", "USA · QWERTY", "COMPAQ Portable 386 80386 · plasma"],
+    ["486", "Portable 486", "#c0d0e0", "486 · TFT monocromatico", "USA · QWERTY", "COMPAQ Portable 486 486 · TFT monocromatico"],
+    ["486c", "Portable 486c", "#d9cdb8", "486 · TFT a colori", "USA · QWERTY", "COMPAQ Portable 486c 486 · TFT a colori"],
+  ]},
+  "Compaq_Deskpro_386": {sharedParts:false, pageId:"Compaq_Deskpro_386_varianti", cover:"", comparison:"frontale", modelPrefix:"Compaq", variants:[
+    ["", "Deskpro 386", "#c5bddd", "80386 a 16 MHz", "USA · 101 tasti"],
+    ["8086", "Deskpro 8086", "#c5bddd", "8086 · prima serie", "USA · QWERTY", "COMPAQ Deskpro 8086 8086 · prima serie"],
+    ["286", "Deskpro 286", "#a6c1cf", "80286 · bus AT", "USA · QWERTY", "COMPAQ Deskpro 286 80286 · bus AT"],
+    ["386s", "Deskpro 386s", "#c0d0e0", "80386SX", "USA · QWERTY", "COMPAQ Deskpro 386s 80386SX"],
+    ["386_25", "Deskpro 386/25", "#d9cdb8", "80386DX a 25 MHz", "USA · QWERTY", "COMPAQ Deskpro 386/25 80386DX a 25 MHz"],
+    ["486_25", "Deskpro 486/25", "#c5bddd", "80486 a 25 MHz", "USA · QWERTY", "COMPAQ Deskpro 486/25 80486 a 25 MHz"],
+    ["XL_566", "Deskpro XL 566", "#a6c1cf", "Pentium a 66 MHz", "USA · QWERTY", "COMPAQ Deskpro XL 566 Pentium a 66 MHz"],
+  ]},
+  "Compaq_LTE": {sharedParts:false, cover:"Original", comparison:"schermo", modelPrefix:"Compaq", variants:[
+    ["Original", "LTE", "#c0d0e0", "80C86 · prima serie", "USA · QWERTY", "COMPAQ LTE 80C86 · prima serie"],
+    ["286", "LTE 286", "#d9cdb8", "80C286 · LCD", "USA · QWERTY", "COMPAQ LTE 286 80C286 · LCD"],
+    ["386s_20", "LTE 386s/20", "#c5bddd", "80386SX · 20 MHz", "USA · QWERTY", "COMPAQ LTE 386s/20 80386SX · 20 MHz"],
+    ["Lite_4_25C", "LTE Lite 4/25C", "#a6c1cf", "Colore · 486", "USA · QWERTY", "COMPAQ LTE Lite 4/25C Colore · 486"],
+    ["Elite_4_50CX", "LTE Elite 4/50CX", "#c0d0e0", "Colore · trackball", "USA · QWERTY", "COMPAQ LTE Elite 4/50CX Colore · trackball"],
+    ["5000", "LTE 5000", "#d9cdb8", "Pentium · unità modulari", "USA · QWERTY", "COMPAQ LTE 5000 Pentium · unità modulari"],
+  ]},
+  "Compaq_Contura": {sharedParts:false, cover:"3_25", comparison:"schermo", modelPrefix:"Compaq", variants:[
+    ["3_25", "Contura 3/25", "#a6c1cf", "386SL · LCD", "USA · QWERTY", "COMPAQ Contura 3/25 386SL · LCD"],
+    ["Aero_4_25", "Contura Aero 4/25", "#c0d0e0", "Subnotebook · monocromatico", "USA · QWERTY", "COMPAQ Contura Aero 4/25 Subnotebook · monocromatico"],
+  ]},
+  "Compaq_Presario": {sharedParts:false, cover:"425", comparison:"frontale", modelPrefix:"Compaq", variants:[
+    ["425", "Presario 425", "#c5bddd", "486SX · 25 MHz", "USA · QWERTY", "COMPAQ Presario 425 486SX · 25 MHz"],
+    ["433", "Presario 433", "#a6c1cf", "486SX · 33 MHz", "USA · QWERTY", "COMPAQ Presario 433 486SX · 33 MHz"],
+    ["460", "Presario 460", "#c0d0e0", "486SX · 66 MHz", "USA · QWERTY", "COMPAQ Presario 460 486SX · 66 MHz"],
+    ["520CDTV", "Presario 520CDTV", "#d9cdb8", "486SX2 · televisore e CD-ROM", "USA · QWERTY", "COMPAQ Presario 520CDTV 486SX2 · televisore e CD-ROM"],
+    ["850", "Presario 850", "#c5bddd", "486DX2 · minitower", "USA · QWERTY", "COMPAQ Presario 850 486DX2 · minitower"],
+  ]},
   "NEC_PC6001": {sharedParts:false, cover:"Originale", comparison:"targhetta", modelPrefix:"NEC", variants:[
     ["Originale", "PC-6001", "#cacab6", "N60-BASIC", "Giappone · JIS", "NEC PC6001 N60-BASIC"],
     ["mkII", "PC-6001mkII", "#b4c6cf", "N60m-BASIC", "Giappone · JIS", "NEC PC6001mkII N60m-BASIC"],
@@ -2240,6 +2280,31 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  'Compaq_Portable_Plus': '1983-10',
+  'Compaq_Portable_II': '1986-02',
+  'Compaq_Portable_III': '1987-02',
+  'Compaq_Portable_386': '1987-09',
+  'Compaq_Portable_486': '1991-10',
+  'Compaq_Portable_486c': '1992-05',
+  'Compaq_Deskpro_386_8086': '1984-06',
+  'Compaq_Deskpro_386_286': '1985-04',
+  'Compaq_Deskpro_386_386s': '1988',
+  'Compaq_Deskpro_386_386_25': '1988',
+  'Compaq_Deskpro_386_486_25': '1989-11',
+  'Compaq_Deskpro_386_XL_566': '1994',
+  'Compaq_LTE_Original': '1989-10',
+  'Compaq_LTE_286': '1989-10',
+  'Compaq_LTE_386s_20': '1990-06',
+  'Compaq_LTE_Lite_4_25C': '1992',
+  'Compaq_LTE_Elite_4_50CX': '1994',
+  'Compaq_LTE_5000': '1995-09',
+  'Compaq_Contura_3_25': '1992-08',
+  'Compaq_Contura_Aero_4_25': '1994',
+  'Compaq_Presario_425': '1993-08',
+  'Compaq_Presario_433': '1993-08',
+  'Compaq_Presario_460': '1994-09',
+  'Compaq_Presario_520CDTV': '1994-09',
+  'Compaq_Presario_850': '1993',
   'NEC_PC6001_Originale': '1981-11',
   'NEC_PC6001_mkII': '1983-07',
   'Fujitsu_FM8': '1981-05',

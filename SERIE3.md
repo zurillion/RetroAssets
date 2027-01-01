@@ -595,3 +595,109 @@ Configurazione scura con tastiera giapponese e mouse della serie X. Modello CZ-5
 ### [Toshiba Libretto 110CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_110CT) · 1998
 
 7,1″ TFT. [Fonte](https://pc.watch.impress.co.jp/docs/article/981111/toshiba.htm) · [Riscontro 1](https://www.computinghistory.org.uk/det/39871/Toshiba-Libretto-110CT/)
+
+## Compaq
+
+Le sei generazioni Portable si distinguono soprattutto per schermi, cornici, cerniere e disposizione delle unità. Sulla 486c è rappresentato il pannello a colori, disponibile dopo il lancio della versione monocromatica. Nella serie Deskpro il 386 a 16 MHz già in galleria resta la voce storica, con le varianti ordinate secondo la loro data. Nel gruppo Presario i primi tre all-in-one condividono il disegno di famiglia. Per il [520CDTV](https://www.elhvb.com/mobokive/Archive/Compaq/Presario/Presario%205xx/Presario%20520CDTV/520CDTVquickspecs.html) sono rappresentati anche lettore ottico e altoparlanti.
+
+Gli allestimenti ritratti combinano configurazioni documentate e particolari ricavati per confronto fotografico. Layout USA, mouse, tastiere, numero di dischi e dimensioni delle cornici sono indicativi quando le fotografie differiscono tra mercati. Le date rappresentano l’annuncio oppure la prima disponibilità documentata.
+
+### [Compaq Portable Plus](https://zurillion.github.io/RetroAssets/#Compaq_Portable_Plus) · Ottobre 1983
+
+8088 · hard disk da 10 MB. [Fonte](https://www.computinghistory.org.uk/det/5746/Compaq-Plus-Portable/) · [Riscontro 1](https://vintageapple.org/pcworld/pdf/PC_World_8402_February_1984.pdf#page=17) · [Riscontro 2](https://tanrunomad.com/vintage-computer-collection/compaq-portable-plus/)
+
+### [Compaq Deskpro 8086](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_8086) · Giugno 1984
+
+8086 · prima serie. [Fonte](https://archive.computerhistory.org/resources/access/text/2010/06/102621052-05-01-acc.pdf#page=10) · [Riscontro 1](https://www.computinghistory.org.uk/det/7793/Compaq-Deskpro-Model-1)
+
+### [Compaq Deskpro 286](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_286) · Aprile 1985
+
+80286 · bus AT. [Fonte](https://www.pcjs.org/machines/pcx86/compaq/) · [Riscontro 1](https://archive.computerhistory.org/resources/access/text/2010/06/102621052-05-01-acc.pdf#page=10) · [Riscontro 2](https://www.pinterest.com/pin/compaq-deskpro-286--241927811213037155/)
+
+### [Compaq Portable II](https://zurillion.github.io/RetroAssets/#Compaq_Portable_II) · Febbraio 1986
+
+80286 · CRT verde. [Fonte](https://www.homecomputermuseum.nl/en/collectie/compaq/compaq-portable-ii/) · [Riscontro 1](https://www.pcjs.org/machines/pcx86/compaq/) · [Riscontro 2](https://museodelainformatica.com/ordenadores_personales/compaq_portable_ii.html)
+
+### [Compaq Portable III](https://zurillion.github.io/RetroAssets/#Compaq_Portable_III) · Febbraio 1987
+
+80286 · plasma. [Fonte](https://www.homecomputermuseum.nl/en/collectie/compaq/compaq-portable-iii/) · [Riscontro 1](https://www.pcjs.org/machines/pcx86/compaq/) · [Riscontro 2](https://www.tvfilmprops.co.uk/det/4180/Compaq-Portable-III/)
+
+### [Compaq Portable 386](https://zurillion.github.io/RetroAssets/#Compaq_Portable_386) · Settembre 1987
+
+80386 · plasma. [Fonte](https://www.latimes.com/archives/la-xpm-1987-09-30-fi-7339-story.html) · [Riscontro 1](https://www.pcjs.org/machines/pcx86/compaq/) · [Riscontro 2](https://noahburney.computer/)
+
+### [Compaq Deskpro 386s](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_386s) · 1988
+
+80386SX. [Fonte](https://www.homecomputermuseum.nl/en/collectie/compaq/compaq-deskpro-386s/) · [Riscontro 1](https://vintageapple.org/pcworld/pdf/PC_World_8809_September_1988.pdf#page=71) · [Riscontro 2](https://retroviator.com/compaq-deskpro-386s/)
+
+### [Compaq Deskpro 386/25](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_386_25) · 1988
+
+80386DX a 25 MHz. [Fonte](https://vintageapple.org/pcworld/pdf/PC_World_8809_September_1988.pdf#page=71) · [Riscontro 1](https://www.computinghistory.org.uk/det/71366/Compaq-Deskpro-386-Type-25/)
+
+### [Compaq LTE](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Original) · Ottobre 1989
+
+80C86 · prima serie. [Fonte](https://www.homecomputermuseum.nl/en/collectie/compaq/compaq-lte-286/) · [Riscontro 1](https://en.wikipedia.org/wiki/Compaq_LTE_%281st_generation%29) · [Riscontro 2](https://bdlearnabout.blogspot.com/2009/06/sfsfsfsf.html)
+
+### [Compaq LTE 286](https://zurillion.github.io/RetroAssets/#Compaq_LTE_286) · Ottobre 1989
+
+80C286 · LCD. [Fonte](https://www.homecomputermuseum.nl/en/collectie/compaq/compaq-lte-286/) · [Riscontro 1](https://en.wikipedia.org/wiki/Compaq_LTE_%281st_generation%29) · [Riscontro 2](https://www.computinghistory.org.uk/det/2236/Compaq-Portable-LT-286/)
+
+### [Compaq Deskpro 486/25](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_486_25) · Novembre 1989
+
+80486 a 25 MHz. [Fonte](https://www.latimes.com/archives/la-xpm-1989-11-07-fi-1073-story.html) · [Riscontro 1](https://vintageapple.org/pcworld/pdf/PC_World_8809_September_1988.pdf#page=71) · [Riscontro 2](https://www.ebay.com/b/486-Computer/162075/bn_57334390)
+
+### [Compaq LTE 386s/20](https://zurillion.github.io/RetroAssets/#Compaq_LTE_386s_20) · Giugno 1990
+
+80386SX · 20 MHz. [Fonte](https://www.upi.com/Archives/1990/06/18/Compaq-unveils-new-laptop-and-desktop-computers/1866645681600/) · [Riscontro 1](https://en.wikipedia.org/wiki/Compaq_LTE_%281st_generation%29) · [Riscontro 2](https://www.macdat.net/laptops/compaq/lte_386.php)
+
+### [Compaq Portable 486](https://zurillion.github.io/RetroAssets/#Compaq_Portable_486) · Ottobre 1991
+
+486 · TFT monocromatico. [Fonte](https://collection.sciencemuseumgroup.org.uk/objects/co8000291/compaq-486c) · [Riscontro 1](https://bitsavers.trailing-edge.com/pdf/compaq/Compaq_Portable_486/128984-001_Portable_486C_Reference_Guide_199111.pdf#page=16) · [Riscontro 2](https://www.ricardo.ch/de/a/compaq-portable-486c-vintage-computer-1251959154/)
+
+### [Compaq LTE Lite 4/25C](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Lite_4_25C) · 1992
+
+Colore · 486. [Fonte](https://macdat.net/laptops/details.php?brand=Compaq&series=LTE_Lite_Series) · [Riscontro 1](https://en.wikipedia.org/wiki/Compaq_LTE_5000_series) · [Riscontro 2](https://www.macdat.net/laptops/compaq/lte_lite_25c.php)
+
+### [Compaq Portable 486c](https://zurillion.github.io/RetroAssets/#Compaq_Portable_486c) · Maggio 1992
+
+486 · TFT a colori. [Fonte](https://collection.sciencemuseumgroup.org.uk/objects/co8000291/compaq-486c) · [Riscontro 1](https://bitsavers.trailing-edge.com/pdf/compaq/Compaq_Portable_486/128984-001_Portable_486C_Reference_Guide_199111.pdf#page=16) · [Riscontro 2](https://www.therpf.com/forums/threads/hackers-1995-laptops-used-by-various-characters.84387/page-3)
+
+### [Compaq Contura 3/25](https://zurillion.github.io/RetroAssets/#Compaq_Contura_3_25) · Agosto 1992
+
+386SL · LCD. [Fonte](https://www.museodelcalcolatore.it/singolo.php?cod=54&ord=1) · [Riscontro 1](https://remember.the-aero.org/aero/ads/compaq1.htm) · [Riscontro 2](https://retro-pc.ucoz.ru/index/contura_3_25_series_2820a/0-620)
+
+### [Compaq Presario 850](https://zurillion.github.io/RetroAssets/#Compaq_Presario_850) · 1993
+
+486DX2 · minitower. [Fonte](https://www.computinghistory.org.uk/det/6114/Compaq%20introduces%20the%20Presario%20range%20of%20computers) · [Riscontro 1](https://www.elhvb.com/mobokive/Archive/Compaq/Presario/Presario%205xx/Presario%20520CDTV/520CDTVquickspecs.html) · [Riscontro 2](https://www.recycledgoods.com/compaq-presario-850-series-3410-486-tower-computer/?srsltid=AfmBOopUVmHthl8MBKZnLb3iPtSfUP8EVjwMo3vBjAdaSVqLV4py85mg)
+
+### [Compaq Presario 425](https://zurillion.github.io/RetroAssets/#Compaq_Presario_425) · Agosto 1993
+
+486SX · 25 MHz. [Fonte](https://www.computerhistory.org/tdih/august/27/) · [Riscontro 1](https://www.homecomputermuseum.nl/en/collectie/compaq/compaq-presario-460/) · [Riscontro 2](https://marnoweb.de/sammlung/neuzugang/compaq-presario-425-pc.html)
+
+### [Compaq Presario 433](https://zurillion.github.io/RetroAssets/#Compaq_Presario_433) · Agosto 1993
+
+486SX · 33 MHz. [Fonte](https://www.computerhistory.org/tdih/august/27/) · [Riscontro 1](https://www.homecomputermuseum.nl/en/collectie/compaq/compaq-presario-460/) · [Riscontro 2](https://www.cafr.ebay.ca/itm/323366545745)
+
+### [Compaq Deskpro XL 566](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_XL_566) · 1994
+
+Pentium a 66 MHz. [Fonte](https://vintageapple.org/pcworld/pdf/PC_World_9407_July_1994.pdf#page=91) · [Riscontro 1](https://recycledgoods.com/compaq-deskpro-xl590-pentium-90-mhz-desktop-computer/)
+
+### [Compaq LTE Elite 4/50CX](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Elite_4_50CX) · 1994
+
+Colore · trackball. [Fonte](https://www.macdat.net/files/pdf/compaq/service_manuals/lte_elite.pdf#page=1) · [Riscontro 1](https://en.wikipedia.org/wiki/Compaq_LTE_5000_series) · [Riscontro 2](https://www.macdat.net/extras/collection/pc_collection/compaq/lte_elite_475cx.html)
+
+### [Compaq Contura Aero 4/25](https://zurillion.github.io/RetroAssets/#Compaq_Contura_Aero_4_25) · 1994
+
+Subnotebook · monocromatico. [Fonte](https://www.computinghistory.org.uk/det/32328/Compaq-Contura-2820D/) · [Riscontro 1](https://remember.the-aero.org/aero/ads/compaq1.htm) · [Riscontro 2](https://arvutimuuseum.ut.ee/index.php?id=172&m=eksponaadid)
+
+### [Compaq Presario 460](https://zurillion.github.io/RetroAssets/#Compaq_Presario_460) · Settembre 1994
+
+486SX · 66 MHz. [Fonte](https://www.homecomputermuseum.nl/en/collectie/compaq/compaq-presario-460/) · [Riscontro 1](https://coopermiti.com.br/museu/computador-compaq-presario-460/)
+
+### [Compaq Presario 520CDTV](https://zurillion.github.io/RetroAssets/#Compaq_Presario_520CDTV) · Settembre 1994
+
+486SX2 · televisore e CD-ROM. [Fonte](https://www.elhvb.com/mobokive/Archive/Compaq/Presario/Presario%205xx/Presario%20520CDTV/520CDTVquickspecs.html) · [Riscontro 1](https://tr.pinterest.com/pin/689684130418292988/)
+
+### [Compaq LTE 5000](https://zurillion.github.io/RetroAssets/#Compaq_LTE_5000) · Settembre 1995
+
+Pentium · unità modulari. [Fonte](https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/supportinformation/papers/jun5kwp.pdf#page=1) · [Riscontro 1](https://en.wikipedia.org/wiki/Compaq_LTE_5000_series) · [Riscontro 2](https://www.manualslib.com/manual/273406/Compaq-Lte-5000.html)

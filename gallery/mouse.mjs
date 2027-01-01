@@ -144,6 +144,7 @@ const compactPerforma = new Set([
 ]);
 
 function type(id) {
+  if (["Compaq_Deskpro_386_XL_566", "Compaq_Presario_425", "Compaq_Presario_433", "Compaq_Presario_460", "Compaq_Presario_520CDTV", "Compaq_Presario_850"].includes(id)) return "ps2";
   if (["Sharp_X68000_ACE", "Sharp_X68000_EXPERT", "Sharp_X68000_SUPER", "Sharp_X68000_XVI", "Sharp_X68000_X68030"].includes(id)) return "xvi";
   if (['Sun_3_60','Sun_SPARCstation_1','Sun_SPARCstation_IPC'].includes(id)) return 'sun4';
   if (id.startsWith('Sun_')) return 'sun5';

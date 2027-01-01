@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 504 computer con tastiera separata e 401 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 521 computer con tastiera separata e 409 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -228,6 +228,23 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Sharp X68030](https://zurillion.github.io/RetroAssets/#Sharp_X68000_X68030/tastiera) | 435 | 169 | 257,4% |
 | [Sharp X1 twin](https://zurillion.github.io/RetroAssets/#Sharp_X1_twin/tastiera) | 424 | 163 | 260,1% |
 | [Fujitsu FM TOWNS II UX](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989_UX/tastiera) | 425 | 344 | 123,5% |
+| [Compaq Portable Plus](https://zurillion.github.io/RetroAssets/#Compaq_Portable_Plus/tastiera) | 457 | 507 | 90,1% |
+| [Compaq Portable II](https://zurillion.github.io/RetroAssets/#Compaq_Portable_II/tastiera) | 397 | 405 | 98,0% |
+| [Compaq Portable III](https://zurillion.github.io/RetroAssets/#Compaq_Portable_III/tastiera) | 400 | 405 | 98,8% |
+| [Compaq Portable 386](https://zurillion.github.io/RetroAssets/#Compaq_Portable_386/tastiera) | 400 | 405 | 98,8% |
+| [Compaq Portable 486](https://zurillion.github.io/RetroAssets/#Compaq_Portable_486/tastiera) | 400 | 405 | 98,8% |
+| [Compaq Portable 486c](https://zurillion.github.io/RetroAssets/#Compaq_Portable_486c/tastiera) | 400 | 405 | 98,8% |
+| [Compaq Deskpro 8086](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_8086/tastiera) | 457 | 492 | 92,9% |
+| [Compaq Deskpro 286](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_286/tastiera) | 457 | 485 | 94,2% |
+| [Compaq Deskpro 386s](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_386s/tastiera) | 473 | 440 | 107,5% |
+| [Compaq Deskpro 386/25](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_386_25/tastiera) | 473 | 486 | 97,3% |
+| [Compaq Deskpro 486/25](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_486_25/tastiera) | 473 | 440 | 107,5% |
+| [Compaq Deskpro XL 566](https://zurillion.github.io/RetroAssets/#Compaq_Deskpro_386_XL_566/tastiera) | 473 | 440 | 107,5% |
+| [Compaq Presario 425](https://zurillion.github.io/RetroAssets/#Compaq_Presario_425/tastiera) | 466 | 365 | 127,7% |
+| [Compaq Presario 433](https://zurillion.github.io/RetroAssets/#Compaq_Presario_433/tastiera) | 466 | 365 | 127,7% |
+| [Compaq Presario 460](https://zurillion.github.io/RetroAssets/#Compaq_Presario_460/tastiera) | 466 | 365 | 127,7% |
+| [Compaq Presario 520CDTV](https://zurillion.github.io/RetroAssets/#Compaq_Presario_520CDTV/tastiera) | 466 | 412 | 113,1% |
+| [Compaq Presario 850](https://zurillion.github.io/RetroAssets/#Compaq_Presario_850/tastiera) | 466 | 191 | 244,0% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -866,6 +883,14 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Toshiba Libretto 30](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_30/tastiera) | 199 | 210 | 94,8% |
 | [Toshiba Libretto 70CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_70CT/tastiera) | 199 | 210 | 94,8% |
 | [Toshiba Libretto 110CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_110CT/tastiera) | 199 | 210 | 94,8% |
+| [Compaq LTE](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Original/tastiera) | 262 | 279 | 93,9% |
+| [Compaq LTE 286](https://zurillion.github.io/RetroAssets/#Compaq_LTE_286/tastiera) | 262 | 279 | 93,9% |
+| [Compaq LTE 386s/20](https://zurillion.github.io/RetroAssets/#Compaq_LTE_386s_20/tastiera) | 288 | 305 | 94,4% |
+| [Compaq LTE Lite 4/25C](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Lite_4_25C/tastiera) | 288 | 305 | 94,4% |
+| [Compaq LTE Elite 4/50CX](https://zurillion.github.io/RetroAssets/#Compaq_LTE_Elite_4_50CX/tastiera) | 288 | 305 | 94,4% |
+| [Compaq LTE 5000](https://zurillion.github.io/RetroAssets/#Compaq_LTE_5000/tastiera) | 295 | 312 | 94,6% |
+| [Compaq Contura 3/25](https://zurillion.github.io/RetroAssets/#Compaq_Contura_3_25/tastiera) | 289 | 306 | 94,4% |
+| [Compaq Contura Aero 4/25](https://zurillion.github.io/RetroAssets/#Compaq_Contura_Aero_4_25/tastiera) | 243 | 260 | 93,5% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |

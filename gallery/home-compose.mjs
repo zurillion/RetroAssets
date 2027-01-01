@@ -26,6 +26,13 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  'Compaq_Deskpro_386_8086':[386],
+  'Compaq_Deskpro_386_286':[386],
+  'Compaq_Deskpro_386_386s':[420],
+  'Compaq_Deskpro_386_386_25':[420],
+  'Compaq_Deskpro_386_486_25':[420],
+  'Compaq_Deskpro_386_XL_566':[420, false, true],
+  'Compaq_Presario_850':[420, true, true],
   'NEC_PC6601SR':[375],
   'NEC_PC8801_PC8801':[375],
   'NEC_PC8801_PC8801FH':[375],

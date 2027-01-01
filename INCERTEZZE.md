@@ -51,6 +51,8 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Compaq](SERIE3.md#compaq) · Mese da confermare per Compaq Deskpro 386s, Compaq Deskpro 386/25, Compaq Deskpro XL 566, Compaq LTE Lite 4/25C, Compaq LTE Elite 4/50CX, Compaq Contura Aero 4/25, Compaq Presario 850. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
+
 - [Giappone](SERIE3.md#giappone) · Mese da confermare per NEC PC-6601SR, NEC PC-9801RA, NEC PC-9821, Sharp X1 turbo, Fujitsu FM-77, Fujitsu FM77AV, Fujitsu FM TOWNS II MX, Fujitsu FM R-50, Sharp MZ-80A, Fujitsu FM TOWNS II UX, NEC PC-8201A, NEC PC-8401A, Toshiba T1000, Toshiba T1200, Toshiba T3100, Toshiba T3200, Toshiba T5200, Toshiba T4400C, Toshiba J-3100 SS001, Toshiba Libretto 110CT. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
 
 - [Radio Shack e Tandy](SERIE3.md#radio-shack-e-tandy) · Mese da confermare per TRS-80 Model 12, Tandy 6000 HD, Tandy 102, Tandy 200, Tandy 1000A, Tandy 1000 HD, Tandy 1000 EX, Tandy 1000 SX, Tandy 1000 AX, Tandy 1000 HX, Tandy 1000 TX, Tandy 1000 SL, Tandy 1000 TL, Tandy PC-1000, Tandy 1000 SL/2, Tandy 1000 SL/E, Tandy 1000 TL/2, Tandy 1000 TL/3, Tandy 1000 RSX, Tandy 1000 RSX HD, Tandy 1400 LT, Tandy 3000, Tandy Sensation!. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
