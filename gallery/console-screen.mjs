@@ -12,6 +12,16 @@ const modes={
   pecd:[256,224,'PC Engine CD-ROM² · eclisse'],
   pcfx:[320,240,'PC-FX · satellite'],
   pcemini:[1280,720,'PC Engine mini · raccolta'],
+  gs64:[320,200,'C64GS · cartuccia'],
+  g72:[160,200,'G7200 · monocromatico'],
+  ody100:[400,300,'Odyssey 100 · tennis'],
+  ody200:[400,300,'Odyssey 200 · hockey'],
+  combat:[256,192,'Combat · carri'],
+  scv:[256,256,'Super Cassette Vision · spazio'],
+  crea:[256,192,'CreatiVision · tiro'],
+  sv8:[256,192,'Super Vision 8000 · bersagli'],
+  pv2:[256,192,'PV-2000 · pista'],
+  glcd:[240,160,'Game and Watch · ora a segmenti'],
 
   ctg:[320,240,'Color TV-Game 6 · campo'],
   ctg15:[320,240,'Color TV-Game 15 · doppio'],
@@ -177,6 +187,43 @@ export function consoleScreen(key,internal) {
       path('M17 150L50 124L49 136L84 141L51 146L48 157Z','#faf6db');
       box(14,147,19,3,'#ec904a');box(7,151,15,1,'#e32e51');
       break;
+    }
+    case 'gs64':
+      bg='#685dab';box(14,12,292,176,'#393889');
+      text('COMMODORE',55,'#acb8ea',2);text('INSERT CARTRIDGE',102,white,2);
+      for(const [j,c] of ['#bf4545','#e8864a','#eedd60','#6eb55f','#7284ee'].entries())box(69+j*36,76,37,5,c);
+      break;
+    case 'g72':
+      bg='#242525';text('SELECT GAME',96,'#ecece5',1);break;
+    case 'ody100': case 'ody200':
+      bg=key==='ody100'?'#312526':'#293847';
+      box(198,4,4,292);box(48,85,11,45);box(327,167,11,45);box(238,115,10,9);
+      if(key==='ody200'){box(47,7,90,8);box(311,7,46,8);box(4,4,4,94);box(392,4,4,94);box(4,200,4,94);box(392,200,4,94)}
+      break;
+    case 'glcd':
+      bg='#1a2021';
+      for(const [i,num] of [1,2,4,5].entries()){
+        const x=17+i*50+(i>1?18:0),c='#e4c782';
+        for(const n of ['12','01346','1256','02356'][i]){
+          const [a,b]=[[3,0],[36,4],[36,44],[3,80],[0,44],[0,4],[3,40]][n];
+          box(x+a,38+b,a===3?33:5,a===3?5:34,c);
+        }
+      }
+      box(117,57,6,6,'#e4c782');box(117,99,6,6,'#e4c782');break;
+    case 'combat':
+      bg='#456431';
+      for(let x=28;x<w;x+=62)for(let y=22;y<170;y+=68){box(x,y,18,40,'#233c24');box(x,y,34,8,'#233c24')}
+      for(const [x,y,t,c] of [[74,75,1,'#fedb67'],[172,139,-1,'#f18958']]){
+        box(x,y,18,16,c);box(x-3,y-2,24,4);box(x-3,y+14,24,4);box(x+9+9*t,y+6,10,4,c);
+      }
+      break;
+    case 'pv2': case 'crea': case 'sv8': case 'scv': {
+      bg=key==='scv'?'#0c1244':'#191827';
+      const tint={pv2:'#67afce',crea:'#4fa585',sv8:'#cba35d',scv:'#d03a72'}[key];
+      for(let j=0;j<90;j++)box((j*79)%w,(j*j*17)%h,j%2+1,1,'#739ab8');
+      for(let x=0;x<w;x+=8){let y=h-28-Math.floor(Math.sin(x*.06)*13);box(x,y,8,h-y,tint);box(x,y,8,2,white)}
+      for(let j=0;j<7;j++){box(19+32*j,42+(j%3)*16,22,6,tint);box(26+32*j,38+(j%3)*16,8,4)}
+      box(122,h-67,14,15);box(114,h-60,30,9);box(127,h-104,3,14,'#ffe66e');break;
     }
 
     case 'nx': case 'nx2': case 'classic':

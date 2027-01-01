@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 554 computer con tastiera separata e 409 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 554 computer con tastiera separata e 414 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -942,3 +942,8 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [ZX Spectrum Plus](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus/tastiera) | 1499 | 1849 | 81,1% |
 | [ZX Spectrum Plus2](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus2/tastiera) · [ZX Spectrum Plus2 AB](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus2_AB/tastiera) | 1118 | 1896 | 59,0% |
 | [ZX Spectrum Plus3](https://zurillion.github.io/RetroAssets/#ZX_Spectrum_Plus3/tastiera) | 1118 | 1798 | 62,2% |
+| [Magnavox Odyssey²](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey2/tastiera) | ≈ 225 | ≈ 368 | 61,1% |
+| [Philips Videopac G7200](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7200/tastiera) | ≈ 222 | ≈ 325 | 68,3% |
+| [Philips Videopac+ G7400](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7400/tastiera) | ≈ 225 | ≈ 350 | 64,3% |
+| [Casio PV-2000](https://zurillion.github.io/RetroAssets/?catalogo=console#Casio_PV2000/tastiera) | ≈ 276 | ≈ 330 | 83,6% |
+| [VTech CreatiVision](https://zurillion.github.io/RetroAssets/?catalogo=console#VTech_CreatiVision/tastiera) | ≈ 244 | ≈ 330 | 73,9% |

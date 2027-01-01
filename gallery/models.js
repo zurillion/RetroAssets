@@ -15,6 +15,22 @@ const models = [
   ["NEC_PCE_LT","NEC","NEC PC Engine LT","#82a4c4","","","Console LCD a colori ribaltabile, comandi integrati e tasti del sintonizzatore. Vista aperta. "],
   ["NEC_PCFX","NEC","NEC PC-FX","#82a4c4","","","Console Unità verticale a caricamento superiore con FX-PAD a sei pulsanti. "],
   ["NEC_PCEMini","NEC","NEC PC Engine mini","#82a4c4","","","Console NEC PC Engine mini "],
+  ["Commodore_C64GS","Commodore","Commodore 64 Games System","#b28561","","","Console C64GS a cartucce con joystick Cheetah Annihilator. "],
+  ["Atari_2800","Atari","Atari 2800","#b28561","","","Console Giappone, con quattro prese e controller combinato paddle e joystick. "],
+  ["INTV_SystemIII","INTV","INTV System III","#b28561","","","Console Il profilo della prima Intellivision in nero e argento. "],
+  ["Magnavox_Odyssey2","Magnavox","Magnavox Odyssey²","#b28561","","","Console Versione statunitense con tastiera a membrana e joystick neri. "],
+  ["Magnavox_Odyssey100","Magnavox","Magnavox Odyssey 100","#b28561","","","Console Scocca arancio con tre manopole per giocatore e punteggio manuale. "],
+  ["Magnavox_Odyssey200","Magnavox","Magnavox Odyssey 200","#b28561","","","Console Versione chiara, terzo gioco Smash e segnapunti a video. "],
+  ["Philips_G7200","Philips","Philips Videopac G7200","#b28561","","","Console Tubo monocromatico integrato da 9 pollici con due joystick. "],
+  ["Philips_G7400","Philips","Philips Videopac+ G7400","#b28561","","","Console Videopac+ europeo con tastiera e due comandi a leva. "],
+  ["Epoch_SuperCassetteVision","Epoch","Epoch Super Cassette Vision","#b28561","","","Console Versione giapponese con vano comandi aperto e tastierino numerico. "],
+  ["VTech_CreatiVision","VTech","VTech CreatiVision","#b28561","","","Console Due controller affiancati compongono la tastiera. "],
+  ["Coleco_Telstar6040","Coleco","Coleco Telstar","#b28561","","","Console Primo modello con due manopole e finitura in finto legno. "],
+  ["Coleco_TelstarCombat","Coleco","Coleco Telstar Combat!","#b28561","","","Console Modello 6065, due leve per cingolo sinistro e destro per ciascun giocatore. "],
+  ["Bandai_SuperVision8000","Bandai","Bandai Super Vision 8000","#b28561","","","Console Dischi direzionali e tastierini ai lati della cartuccia. "],
+  ["Casio_PV2000","Casio","Casio PV-2000","#b28561","","","Console Computer da gioco giapponese con membrana e comandi di gioco integrati. "],
+  ["Nintendo_GWPanorama","Nintendo","Nintendo Game & Watch Panorama Screen","#9c76af","","","Console Nintendo Game & Watch Panorama Screen "],
+  ["Nintendo_GWTableTop","Nintendo","Nintendo Game & Watch Table Top","#a07554","","","Console Nintendo Game & Watch Table Top "],
   ["Sun_3_50", "Sun Microsystems", "Sun-3/50", "#bbbcd3", "", "", "Sun-3/50 Sun 3/50 Motorola 68020 · 15 MHz", "USA"],
   ["Sun_3_80", "Sun Microsystems", "Sun-3/80", "#bbbcd3", "", "", "Sun-3/80 Sun 3/80 68030 · sun3x", "USA"],
   ["Sun_SPARCstation_2", "Sun Microsystems", "Sun SPARCstation 2", "#bbbcd3", "", "", "Sun SPARCstation 2 Sun SPARCstation 2 sun4c · 40 MHz", "USA"],
@@ -877,6 +893,51 @@ const groups = {
       ["JP","PC Engine mini · Giappone","#c06f62","Riproduzione bianca con comando USB.","",""],
       ["US","TurboGrafx-16 mini · USA","#c97740","Scocca americana rettangolare con controller turbo.","",""],
       ["EU","CoreGrafx mini · Europa","#5794cf","Finitura antracite con marchio blu e selettori turbo.","",""],
+    ]
+  },
+  Atari_2600: {
+    cover: "Heavy", comparison: "pannello", sharedParts: false,
+    variants: [
+      ["Heavy","Heavy Sixer","#a96640","Scocca spessa, sei leve e joystick CX10."],
+      ["Woody","Woody","#a96640","Legno, quattro leve e joystick CX40."],
+      ["Vader","Vader","#a96640","Frontale nero, quattro leve e CX40."],
+      ["Jr","Jr.","#a96640","Junior, fascia argentata e arcobaleno lungo."],
+      ["Light","Light Sixer","#b28561","Sei interruttori, contorno sottile e CX40.","",""],
+    ]
+  },
+  Atari_5200: {
+    pageId: "Atari_5200_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Quattro porte","#dc7a3a","Quattro porte","","Console"],
+      ["Two","Due porte","#b28561","Due connettori centrali sul frontale.","",""],
+    ]
+  },
+  Mattel_Intellivision: {
+    pageId: "Mattel_Intellivision_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Master Component 2609","#997448","Master Component 2609","","Console Master Component 2609 Mattel Electronics"],
+      ["II","Intellivision II","#b28561","Corpo compatto chiaro con comandi estraibili.","",""],
+    ]
+  },
+  Fairchild_Channel_F: {
+    pageId: "Fairchild_Channel_F_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Video Entertainment System","#f6bb4a","Video Entertainment System","","Console Video Entertainment System VES"],
+      ["II","System II","#b28561","Comandi separabili e nuova pulsantiera.","",""],
+    ]
+  },
+  Nintendo_GWPanorama: {
+    cover: "DC95", comparison: null, sharedParts: false,
+    variants: [
+      ["DC95","Mickey Mouse · DC-95","#9c76af","LCD a riflessione aperto, con plancia metallica.","",""],
+      ["PG92","Popeye · PG-92","#62a979","LCD a riflessione aperto, con plancia metallica.","",""],
+    ]
+  },
+  Nintendo_GWTableTop: {
+    cover: "CJ71", comparison: null, sharedParts: false,
+    variants: [
+      ["CJ71","Donkey Kong Jr. · CJ-71","#a07554","Mobile da tavolo, leva a sfera e indicazione oraria.","",""],
+      ["SM73","Snoopy · SM-73","#f18c42","Mobile da tavolo, leva a sfera e indicazione oraria.","",""],
     ]
   },
   "Sun_SPARCstation_1": {sharedParts:false, pageId:"Sun_SPARCstation_1_varianti", cover:"", comparison:"frontale", modelPrefix:"Sun", variants:[
@@ -1874,15 +1935,6 @@ const groups = {
       ["Teal", "Teal", "#03959d", "CGB-001 Teal con guscio opaco."],
     ]
   },
-  Atari_2600: {
-    cover: "Heavy", comparison: "pannello",
-    variants: [
-      ["Heavy", "Heavy Sixer", "#a96640", "Scocca spessa, sei leve e joystick CX10."],
-      ["Woody", "Woody", "#a96640", "Legno, quattro leve e joystick CX40."],
-      ["Vader", "Vader", "#a96640", "Frontale nero, quattro leve e CX40."],
-      ["Jr", "Jr.", "#a96640", "Junior, fascia argentata e arcobaleno lungo."],
-    ]
-  },
   Osborne_1: {
     pageId: 'Osborne_1_varianti', comparison: 'targhetta', cover: 'Beige',
     variants: [
@@ -2537,6 +2589,28 @@ const releases = {
   NEC_PCEMini_JP: "2020-03",
   NEC_PCEMini_US: "2020-05",
   NEC_PCEMini_EU: "2020-06",
+  Commodore_C64GS: "1990-12",
+  Atari_2800: "1983-05",
+  Atari_2600_Light: "1978",
+  Atari_5200_Two: "1983",
+  Mattel_Intellivision_II: "1983",
+  INTV_SystemIII: "1985",
+  Magnavox_Odyssey2: "1978",
+  Magnavox_Odyssey100: "1975",
+  Magnavox_Odyssey200: "1975",
+  Philips_G7200: "1983",
+  Philips_G7400: "1983",
+  Fairchild_Channel_F_II: "1979",
+  Epoch_SuperCassetteVision: "1984-07",
+  VTech_CreatiVision: "1981",
+  Coleco_Telstar6040: "1976",
+  Coleco_TelstarCombat: "1977",
+  Bandai_SuperVision8000: "1979",
+  Casio_PV2000: "1983-10",
+  Nintendo_GWPanorama_DC95: "1984-02",
+  Nintendo_GWTableTop_CJ71: "1983-04",
+  Nintendo_GWPanorama_PG92: "1983-08",
+  Nintendo_GWTableTop_SM73: "1983-07",
   'Sun_3_50': '1986',
   'Sun_3_80': '1989',
   'Sun_SPARCstation_1_Plus': '1990',
@@ -3857,6 +3931,22 @@ const consoleFamilies = new Set([
   'NEC_PCE_LT',
   'NEC_PCFX',
   'NEC_PCEMini',
+  'Commodore_C64GS',
+  'Atari_2800',
+  'INTV_SystemIII',
+  'Magnavox_Odyssey2',
+  'Magnavox_Odyssey100',
+  'Magnavox_Odyssey200',
+  'Philips_G7200',
+  'Philips_G7400',
+  'Epoch_SuperCassetteVision',
+  'VTech_CreatiVision',
+  'Coleco_Telstar6040',
+  'Coleco_TelstarCombat',
+  'Bandai_SuperVision8000',
+  'Casio_PV2000',
+  'Nintendo_GWPanorama',
+  'Nintendo_GWTableTop',
   'Nintendo_Switch',
   'Nintendo_SwitchLite',
   'Nintendo_SwitchOLED',
@@ -3948,9 +4038,9 @@ const consoleFamilies = new Set([
   'Tiger_GameCom',
   'Zanussi_Ping_O_Tronic',
   'Atari_Home_Pong',
-  'Fairchild_Channel_F',
+  'Fairchild_Channel_F_varianti',
   'Coleco_Telstar_Arcade',
-  'Atari_5200',
+  'Atari_5200_varianti',
   'Sega_SG1000_varianti',
   'Atari_7800',
   'Amstrad_GX4000',
@@ -3973,7 +4063,7 @@ const consoleFamilies = new Set([
   'Atari_2600',
   'Magnavox_Odyssey',
   'Philips_G7000',
-  'Mattel_Intellivision',
+  'Mattel_Intellivision_varianti',
   'ColecoVision',
   'Mattel_Aquarius',
   'Nintendo_Famicom',
