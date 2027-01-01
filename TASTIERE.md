@@ -595,7 +595,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [C386SX-LT](https://zurillion.github.io/RetroAssets/#Commodore_C386SX_LT/tastiera) | 748 | 884 | 84,6% |
 | [M22](https://zurillion.github.io/RetroAssets/#Olivetti_M22/tastiera) | 724 | 900 | 80,4% |
 | [Z80 · Mobile con monitor](https://zurillion.github.io/RetroAssets/#NE_Z80_Video/tastiera) | 596 | 1040 | 57,3% |
-| [Modello T](https://zurillion.github.io/RetroAssets/#General_Processor_Modello_T/tastiera) | 690 | 1089 | 63,4% |
+| [Modello T](https://zurillion.github.io/RetroAssets/#General_Processor_Modello_T/tastiera) | 629.46 | 1016 | 62,0% |
 | [P 6040](https://zurillion.github.io/RetroAssets/#Olivetti_P6040/tastiera) | 661 | 790 | 83,7% |
 | [Texas Instruments TI-74 BASICALC](https://zurillion.github.io/RetroAssets/#TI_74/tastiera) | 1040 | 1080 | 96,3% |
 | [Texas Instruments Compact Computer 40](https://zurillion.github.io/RetroAssets/#TI_CC40/tastiera) | 970 | 1000 | 97,0% |

@@ -1387,6 +1387,7 @@ for(const id of others){
     'DEC_AlphaStation_200': 101,
     'DEC_AlphaStation_255': 101,
     'NE_Z80_Kit': 18,
+    'General_Processor_Modello_T': 77, // Posizioni visibili, inclusi i copritasti senza legenda.
     // fine percorsi
   };
   if (id==='NE_Z80_Kit') {

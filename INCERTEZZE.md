@@ -198,7 +198,7 @@ TI-99/4A beige e TI-74 BASICALC sono datati al solo anno. Sui portatili le scrit
 
 ## Computer italiani da tavolo, in kit e portatili
 
-P 6040, Modello T e M22 hanno precisione annuale. Le date Z80 sono quelle dei fascicoli. Alcune legende del Modello T, il dettaglio laterale M22 e le serigrafie dei circuiti sono interpretazioni fotografiche. Z80 esadecimale, lato componenti delle LX.382 e LX.384. Le piste seguono i rilievi della replica di Andrea Genovese. I contorni sono semplificati, i colori, la forma dei componenti e le marcature variano tra gli esemplari. La tavola non documenta il lato saldature, il cablaggio o le eventuali modifiche di montaggio. [Fonti e tavole](COMPUTER.md).
+P 6040, Modello T e M22 hanno precisione annuale. Le date Z80 sono quelle dei fascicoli. Sul Modello T la [scheda di ComputerHistory.it](https://www.computerhistory.it/computer/general-processor/modello-t) indica 76 tasti. Nella fotografia dell’esemplare bordeaux si contano 77 posizioni, comprese quattro senza legenda leggibile. Ho riprodotto i copritasti visibili. Le sigle di controllo, i riflessi del piano e la profondità del mobile sono stimati. Anche il dettaglio laterale M22 e le serigrafie dei circuiti sono interpretazioni fotografiche. Z80 esadecimale, lato componenti delle LX.382 e LX.384. Le piste seguono i rilievi della replica di Andrea Genovese. I contorni sono semplificati, i colori, la forma dei componenti e le marcature variano tra gli esemplari. La tavola non documenta il lato saldature, il cablaggio o le eventuali modifiche di montaggio. [Fonti e tavole](COMPUTER.md).
 
 ## I PC compatibili di Commodore
 

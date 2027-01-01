@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **[General Processor Modello T](COMPUTER.md)** · Esemplare bordeaux con piano metallico, marchio GP a doppia linea, frecce in colonna e BRK accanto a Shift. L’intera tastiera usa la proiezione del piano. Conserva l’avvio a 64 colonne sul vetro nelle due viste accese.
+
 - **Kit Z80** · I due moduli separati hanno la stessa scala di 5 unità SVG per mm. Le piste lato componenti seguono le scansioni e i rilievi di Andrea Genovese. Conserva le posizioni di piazzole, pin e tacche nei particolari e nelle viste accese. [Fonti](COMPUTER.md#computer-italiani-da-tavolo-in-kit-e-portatili).
 
 - **[MSX europei e MSX2 giapponesi](COMPUTER.md)** · Sony con tastiera staccata e presa frontale. National nero con stampante e tastiera 50-on. Conserva la distinzione tra hiragana sul Sony e katakana sul National e le due tastiere europee.

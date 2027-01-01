@@ -12,7 +12,7 @@ const profiles={
   cbpc20:['PC 20-III · MS-DOS',80,25,'#dedede',black,black],
   c386lt:['C386SX-LT · MS-DOS',80,25,'#d9e8ff','#183d95','#183d95',8,16],
   p6040:['P 6040 · LED',16,1,'#ff5538','#2b0d13','#2b0d13',6],
-  gpt:['Modello T · BASIC',64,16,'#a2f6a0','#26362b','#26362b',6,12],
+  gpt:['Modello T · Avvio',64,16,'#abffcd','#26362b','#26362b',6,12],
   nekit:['LX.384 · Monitor',8,1,'#ff4226','#42141f','#42141f'],
   nevideo:['LX.388 · BASIC',32,16,'#85f1b3','#203936','#203936'],
   olm22:['M22 · Dimostrazione',80,25,'#304b40','#748958','#748958'],
@@ -274,8 +274,13 @@ export function raster(id,internal) {
       }).join('');
       return '<svg width="100" height="100" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-label="'+label+'" fill="none">'+digits+'</svg>';
     }
-    case 'gpt':
-      lines(0,0,'10 PRINT "GENERAL PROCESSOR"','20 PRINT "MODELLO T"','RUN','GENERAL PROCESSOR','MODELLO T','','OK');block(0,7);break;
+    case 'gpt': {
+      // Sul Modello T il colore di fondo è già nel vetro del tubo.
+      center(2,'G E N E R A L   P R O C E S S O R');
+      line(1,4,'Your highest ram loc. (hex) is:BF88:');
+      block(1,5);
+      return '<svg x="9" y="12" width="82" height="76" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-label="'+label+'"><defs>'+type.defs()+'</defs>'+art+'</svg>';
+    }
     case 'nevideo':
       lines(0,0,'10 PRINT "NUOVA ELETTRONICA"','20 FOR I=1 TO 5','30 PRINT I;I*I','40 NEXT I','RUN','NUOVA ELETTRONICA',' 1  1',' 2  4',' 3  9',' 4  16',' 5  25','','READY');block(0,13);break;
     case 'olm22':{

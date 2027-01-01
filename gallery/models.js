@@ -9,7 +9,7 @@ const models = [
   ["Commodore_PC_10_II","Commodore","PC 10-II","#d8cbb1","","","PC10-II PC-10 II","QWERTY · USA"],
   ["Commodore_PC_I","Commodore","PC-I","#dfbfa4","","","PC 1 PC-1","QWERTY · USA"],
   ["Olivetti_M22","Olivetti","M22","#e1cad2","","","M 22 portatile","QWERTY · 85 tasti"],
-  ["General_Processor_Modello_T","General Processor","Modello T","#daa574","","","Firenze Z80 Gianni Becattini","QWERTY · 76 tasti"],
+  ["General_Processor_Modello_T","General Processor","Modello T","#c9b9ae","","","Firenze Z80 Gianni Becattini GP","QWERTY · Tastierino numerico"],
   ["Olivetti_P6040","Olivetti","P 6040","#d6ae90","","","P6040","BASIC · tasti chiari"],
   ["NE_Z80","Nuova Elettronica","Z80","#bccda6","","","RetroAssets Kit esadecimale Mobile con monitor"],
   ["TI_74","Texas Instruments","Texas Instruments TI-74 BASICALC","#849bc2","","","Basicalc TI74","USA"],
