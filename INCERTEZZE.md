@@ -168,3 +168,9 @@ La galleria indica solo l’anno o un periodo per queste 109 configurazioni. La 
 | 1993 | [Indigo²](https://zurillion.github.io/RetroAssets/#SGI_Indigo2) |
 | 1994 | [Amiga 4000 · A4000T](https://zurillion.github.io/RetroAssets/#Amiga_4000_T), [Macintosh Performa 576](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_576), [Apple Newton MessagePad 110 Developer Edition](https://zurillion.github.io/RetroAssets/#Apple_Newton_Clear) |
 | 1995 | [Indigo² IMPACT](https://zurillion.github.io/RetroAssets/#SGI_Indigo2Impact), [Macintosh Performa 5300CD DE](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5300CD_DE) |
+
+## Console, seconda ricognizione
+
+I rapporti di scala sono stimati dalle fotografie quando non si dispone delle misure. Gli anni senza mese indicano che il mese di distribuzione della specifica versione resta da confermare. Le schermate di gioco sono illustrazioni originali.
+
+- **Sega e derivati** · 37 configurazioni. Sui Mega Drive il pad resta a grandezza naturale anche nelle edizioni Mini. I cavi sono abbreviati. Il Mega-CD a cassetto è sotto la console, il secondo è a destra. Le configurazioni 32X indicano il mercato PAL. Si vedono soltanto i collegamenti del controller. Il lettering promozionale, il circuito Skeleton e la decorazione del Kid’s Gear sono interpretazioni grafiche. Sul Divers sono esclusi tastiera e fotocamera opzionali nella composizione. Le scene a schermo sono ricostruzioni o illustrazioni originali.

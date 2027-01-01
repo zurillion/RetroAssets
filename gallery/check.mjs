@@ -333,7 +333,9 @@ for (const file of ['inventory.js','models.js','app.js','style.css']) {
 for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
-    const yearOnly = ["Apple_IIPlus_Europlus", "Apple_IIPlus_Bell_Howell", "Apple_IIPlus_varianti", "Macintosh_ED", "Macintosh_Plus_ED", "Macintosh_SE_SuperDrive", "Macintosh_Performa_576", "Macintosh_Performa_5300CD_DE", "Macintosh_Performa_serie_5300", "Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
+    const yearOnly = [
+      "Sega_Master_System_II", "Sega_Mega_Drive_II", "Sega_Mega_Drive_GenesisII", "Sega_Mega_Drive_Genesis3", "Sega_MegaCD_II", "Sega_32X_Base", "Sega_32X_CD", "Victor_Wondermega_XEYE", "Sega_Game_Gear_white", "Sega_Game_Gear_coke", "Sega_Saturn_us2", "Sega_Dreamcast_sports", "Fuji_Divers", "Sega_Master_System_varianti", "Sega_32X",
+      "Apple_IIPlus_Europlus", "Apple_IIPlus_Bell_Howell", "Apple_IIPlus_varianti", "Macintosh_ED", "Macintosh_Plus_ED", "Macintosh_SE_SuperDrive", "Macintosh_Performa_576", "Macintosh_Performa_5300CD_DE", "Macintosh_Performa_serie_5300", "Atari_2600_Woody", "Atari_2600_Vader", "Atari_2600_Jr", "Mattel_Intellivision", "Sega_Master_System", "SNK_Neo_Geo_AES", "GCE_Vectrex"].includes(entry.id) || entry.id.startsWith('Thomson_') || [
       'Sony_PlayStation_Yaroze', 'Sony_PlayStation_DualShock', 'Sony_OneLCD', 'Sony_PlayStation3_Garnet', 'Sony_PlayStation5_Matte', 'Sony_PSP_Street',
       'Bally_Arcade', 'Bally_Arcade_Professional', 'Bally_Arcade_Astrocade', 'Interton_VC4000',
       'MB_Microvision', 'Arcadia', 'Arcadia_Leonardo', 'Arcadia_Emerson',

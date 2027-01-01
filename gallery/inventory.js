@@ -330,6 +330,7 @@ const inventory = [
   "SVG/Epson_HX20.svg",
   "SVG/Epson_PX8.svg",
   "SVG/Fairchild_Channel_F.svg",
+  "SVG/Fuji_Divers.svg",
   "SVG/Fujitsu_FM7.svg",
   "SVG/Fujitsu_FM77_FM77.svg",
   "SVG/Fujitsu_FM77_FM77AV.svg",
@@ -1035,10 +1036,36 @@ const inventory = [
   "SVG/SNK_Neo_Geo_CD_Top.svg",
   "SVG/SNK_Neo_Geo_Pocket_Color.svg",
   "SVG/Science_of_Cambridge_MK14.svg",
+  "SVG/Sega_32X_Base.svg",
+  "SVG/Sega_32X_CD.svg",
   "SVG/Sega_Dreamcast.svg",
+  "SVG/Sega_Dreamcast_pal.svg",
+  "SVG/Sega_Dreamcast_r7.svg",
+  "SVG/Sega_Dreamcast_sports.svg",
   "SVG/Sega_Game_Gear.svg",
+  "SVG/Sega_Game_Gear_coke.svg",
+  "SVG/Sega_Game_Gear_kids.svg",
+  "SVG/Sega_Game_Gear_white.svg",
+  "SVG/Sega_GearMicro_Black.svg",
+  "SVG/Sega_GearMicro_Blue.svg",
+  "SVG/Sega_GearMicro_Red.svg",
+  "SVG/Sega_GearMicro_Yellow.svg",
+  "SVG/Sega_MarkIII.svg",
   "SVG/Sega_Master_System.svg",
+  "SVG/Sega_Master_System_II.svg",
+  "SVG/Sega_Master_System_JP.svg",
+  "SVG/Sega_MegaCD_II.svg",
+  "SVG/Sega_MegaCD_JP.svg",
+  "SVG/Sega_MegaCD_US.svg",
+  "SVG/Sega_MegaDriveMini_II.svg",
+  "SVG/Sega_MegaDriveMini_JP.svg",
+  "SVG/Sega_MegaJet.svg",
   "SVG/Sega_Mega_Drive.svg",
+  "SVG/Sega_Mega_Drive_Genesis.svg",
+  "SVG/Sega_Mega_Drive_Genesis3.svg",
+  "SVG/Sega_Mega_Drive_GenesisII.svg",
+  "SVG/Sega_Mega_Drive_II.svg",
+  "SVG/Sega_Mega_Drive_JP.svg",
   "SVG/Sega_MultiMega_CDX.svg",
   "SVG/Sega_MultiMega_PAL.svg",
   "SVG/Sega_Nomad.svg",
@@ -1049,7 +1076,14 @@ const inventory = [
   "SVG/Sega_SC3000_Nero.svg",
   "SVG/Sega_SC3000_Rosso.svg",
   "SVG/Sega_SG1000.svg",
+  "SVG/Sega_SG1000_II.svg",
   "SVG/Sega_Saturn.svg",
+  "SVG/Sega_Saturn_hi.svg",
+  "SVG/Sega_Saturn_jp.svg",
+  "SVG/Sega_Saturn_sk.svg",
+  "SVG/Sega_Saturn_us1.svg",
+  "SVG/Sega_Saturn_us2.svg",
+  "SVG/Sega_Saturn_v.svg",
   "SVG/Sharp_CompactXVI.svg",
   "SVG/Sharp_ExpertPad_7000.svg",
   "SVG/Sharp_ExpertPad_7100.svg",
@@ -1252,6 +1286,9 @@ const inventory = [
   "SVG/Toshiba_T5100.svg",
   "SVG/Toshiba_T5200.svg",
   "SVG/Twentieth_Anniversary_Macintosh.svg",
+  "SVG/Victor_Wondermega_M1.svg",
+  "SVG/Victor_Wondermega_M2.svg",
+  "SVG/Victor_Wondermega_XEYE.svg",
   "SVG/Watara_Supervision_Original.svg",
   "SVG/Watara_Supervision_QuickShot.svg",
   "SVG/Xerox_Alto.svg",
@@ -2771,6 +2808,9 @@ const inventory = [
   "SVG/More/Fairchild_Channel_F_console.svg",
   "SVG/More/Fairchild_Channel_F_joystick.svg",
   "SVG/More/Fairchild_Channel_F_pannello.svg",
+  "SVG/More/Fuji_Divers_comandi.svg",
+  "SVG/More/Fuji_Divers_gamepad.svg",
+  "SVG/More/Fuji_Divers_schermo.svg",
   "SVG/More/Fujitsu_FM77_FM77AV40_frontale.svg",
   "SVG/More/Fujitsu_FM77_FM77AV40_lettore.svg",
   "SVG/More/Fujitsu_FM77_FM77AV40_targhetta.svg",
@@ -6951,16 +6991,96 @@ const inventory = [
   "SVG/More/Science_of_Cambridge_MK14_pannello.svg",
   "SVG/More/Science_of_Cambridge_MK14_schermo.svg",
   "SVG/More/Science_of_Cambridge_MK14_tastiera.svg",
+  "SVG/More/Sega_32X_Base_cartuccia.svg",
+  "SVG/More/Sega_32X_Base_console.svg",
+  "SVG/More/Sega_32X_Base_espansione.svg",
+  "SVG/More/Sega_32X_Base_gamepad.svg",
+  "SVG/More/Sega_32X_CD_cartuccia.svg",
+  "SVG/More/Sega_32X_CD_cdrom.svg",
+  "SVG/More/Sega_32X_CD_console.svg",
+  "SVG/More/Sega_32X_CD_espansione.svg",
+  "SVG/More/Sega_32X_CD_gamepad.svg",
   "SVG/More/Sega_Dreamcast_console.svg",
   "SVG/More/Sega_Dreamcast_frontale.svg",
   "SVG/More/Sega_Dreamcast_gamepad.svg",
   "SVG/More/Sega_Dreamcast_logo.svg",
+  "SVG/More/Sega_Dreamcast_pal_console.svg",
+  "SVG/More/Sega_Dreamcast_pal_frontale.svg",
+  "SVG/More/Sega_Dreamcast_pal_gamepad.svg",
+  "SVG/More/Sega_Dreamcast_pal_logo.svg",
+  "SVG/More/Sega_Dreamcast_r7_console.svg",
+  "SVG/More/Sega_Dreamcast_r7_frontale.svg",
+  "SVG/More/Sega_Dreamcast_r7_gamepad.svg",
+  "SVG/More/Sega_Dreamcast_r7_logo.svg",
+  "SVG/More/Sega_Dreamcast_sports_console.svg",
+  "SVG/More/Sega_Dreamcast_sports_frontale.svg",
+  "SVG/More/Sega_Dreamcast_sports_gamepad.svg",
+  "SVG/More/Sega_Dreamcast_sports_logo.svg",
+  "SVG/More/Sega_Game_Gear_coke_comandi.svg",
+  "SVG/More/Sega_Game_Gear_coke_cursori.svg",
+  "SVG/More/Sega_Game_Gear_coke_schermo.svg",
   "SVG/More/Sega_Game_Gear_comandi.svg",
   "SVG/More/Sega_Game_Gear_cursori.svg",
+  "SVG/More/Sega_Game_Gear_kids_comandi.svg",
+  "SVG/More/Sega_Game_Gear_kids_cursori.svg",
+  "SVG/More/Sega_Game_Gear_kids_schermo.svg",
   "SVG/More/Sega_Game_Gear_schermo.svg",
+  "SVG/More/Sega_Game_Gear_white_comandi.svg",
+  "SVG/More/Sega_Game_Gear_white_cursori.svg",
+  "SVG/More/Sega_Game_Gear_white_schermo.svg",
+  "SVG/More/Sega_GearMicro_Black_comandi.svg",
+  "SVG/More/Sega_GearMicro_Black_schermo.svg",
+  "SVG/More/Sega_GearMicro_Blue_comandi.svg",
+  "SVG/More/Sega_GearMicro_Blue_schermo.svg",
+  "SVG/More/Sega_GearMicro_Red_comandi.svg",
+  "SVG/More/Sega_GearMicro_Red_schermo.svg",
+  "SVG/More/Sega_GearMicro_Yellow_comandi.svg",
+  "SVG/More/Sega_GearMicro_Yellow_schermo.svg",
+  "SVG/More/Sega_MarkIII_cartuccia.svg",
+  "SVG/More/Sega_MarkIII_console.svg",
+  "SVG/More/Sega_MarkIII_gamepad.svg",
+  "SVG/More/Sega_Master_System_II_cartuccia.svg",
+  "SVG/More/Sega_Master_System_II_console.svg",
+  "SVG/More/Sega_Master_System_II_gamepad.svg",
+  "SVG/More/Sega_Master_System_JP_console.svg",
+  "SVG/More/Sega_Master_System_JP_gamepad.svg",
+  "SVG/More/Sega_Master_System_JP_pannello.svg",
   "SVG/More/Sega_Master_System_console.svg",
   "SVG/More/Sega_Master_System_gamepad.svg",
   "SVG/More/Sega_Master_System_pannello.svg",
+  "SVG/More/Sega_MegaCD_II_cartuccia.svg",
+  "SVG/More/Sega_MegaCD_II_cdrom.svg",
+  "SVG/More/Sega_MegaCD_II_console.svg",
+  "SVG/More/Sega_MegaCD_II_gamepad.svg",
+  "SVG/More/Sega_MegaCD_JP_cartuccia.svg",
+  "SVG/More/Sega_MegaCD_JP_cdrom.svg",
+  "SVG/More/Sega_MegaCD_JP_console.svg",
+  "SVG/More/Sega_MegaCD_JP_gamepad.svg",
+  "SVG/More/Sega_MegaCD_US_cartuccia.svg",
+  "SVG/More/Sega_MegaCD_US_cdrom.svg",
+  "SVG/More/Sega_MegaCD_US_console.svg",
+  "SVG/More/Sega_MegaCD_US_gamepad.svg",
+  "SVG/More/Sega_MegaDriveMini_II_cartuccia.svg",
+  "SVG/More/Sega_MegaDriveMini_II_console.svg",
+  "SVG/More/Sega_MegaDriveMini_II_gamepad.svg",
+  "SVG/More/Sega_MegaDriveMini_JP_cartuccia.svg",
+  "SVG/More/Sega_MegaDriveMini_JP_console.svg",
+  "SVG/More/Sega_MegaDriveMini_JP_gamepad.svg",
+  "SVG/More/Sega_MegaJet_gamepad.svg",
+  "SVG/More/Sega_Mega_Drive_Genesis3_console.svg",
+  "SVG/More/Sega_Mega_Drive_Genesis3_gamepad.svg",
+  "SVG/More/Sega_Mega_Drive_GenesisII_cartuccia.svg",
+  "SVG/More/Sega_Mega_Drive_GenesisII_console.svg",
+  "SVG/More/Sega_Mega_Drive_GenesisII_gamepad.svg",
+  "SVG/More/Sega_Mega_Drive_Genesis_cartuccia.svg",
+  "SVG/More/Sega_Mega_Drive_Genesis_console.svg",
+  "SVG/More/Sega_Mega_Drive_Genesis_gamepad.svg",
+  "SVG/More/Sega_Mega_Drive_II_cartuccia.svg",
+  "SVG/More/Sega_Mega_Drive_II_console.svg",
+  "SVG/More/Sega_Mega_Drive_II_gamepad.svg",
+  "SVG/More/Sega_Mega_Drive_JP_cartuccia.svg",
+  "SVG/More/Sega_Mega_Drive_JP_console.svg",
+  "SVG/More/Sega_Mega_Drive_JP_gamepad.svg",
   "SVG/More/Sega_Mega_Drive_cartuccia.svg",
   "SVG/More/Sega_Mega_Drive_console.svg",
   "SVG/More/Sega_Mega_Drive_frontale.svg",
@@ -7002,13 +7122,34 @@ const inventory = [
   "SVG/More/Sega_SC3000_Rosso_pannello.svg",
   "SVG/More/Sega_SC3000_Rosso_targhetta.svg",
   "SVG/More/Sega_SC3000_Rosso_tastiera.svg",
+  "SVG/More/Sega_SG1000_II_cartuccia.svg",
+  "SVG/More/Sega_SG1000_II_console.svg",
+  "SVG/More/Sega_SG1000_II_gamepad.svg",
   "SVG/More/Sega_SG1000_console.svg",
   "SVG/More/Sega_SG1000_joystick.svg",
   "SVG/More/Sega_SG1000_pannello.svg",
   "SVG/More/Sega_Saturn_console.svg",
   "SVG/More/Sega_Saturn_gamepad.svg",
+  "SVG/More/Sega_Saturn_hi_console.svg",
+  "SVG/More/Sega_Saturn_hi_gamepad.svg",
+  "SVG/More/Sega_Saturn_hi_logo.svg",
+  "SVG/More/Sega_Saturn_jp_console.svg",
+  "SVG/More/Sega_Saturn_jp_gamepad.svg",
+  "SVG/More/Sega_Saturn_jp_logo.svg",
   "SVG/More/Sega_Saturn_logo.svg",
   "SVG/More/Sega_Saturn_pannello.svg",
+  "SVG/More/Sega_Saturn_sk_console.svg",
+  "SVG/More/Sega_Saturn_sk_gamepad.svg",
+  "SVG/More/Sega_Saturn_sk_logo.svg",
+  "SVG/More/Sega_Saturn_us1_console.svg",
+  "SVG/More/Sega_Saturn_us1_gamepad.svg",
+  "SVG/More/Sega_Saturn_us1_logo.svg",
+  "SVG/More/Sega_Saturn_us2_console.svg",
+  "SVG/More/Sega_Saturn_us2_gamepad.svg",
+  "SVG/More/Sega_Saturn_us2_logo.svg",
+  "SVG/More/Sega_Saturn_v_console.svg",
+  "SVG/More/Sega_Saturn_v_gamepad.svg",
+  "SVG/More/Sega_Saturn_v_logo.svg",
   "SVG/More/Sharp_CompactXVI_frontale.svg",
   "SVG/More/Sharp_CompactXVI_mouse.svg",
   "SVG/More/Sharp_CompactXVI_targhetta.svg",
@@ -7803,6 +7944,15 @@ const inventory = [
   "SVG/More/Twentieth_Anniversary_Macintosh_tastiera.svg",
   "SVG/More/Twentieth_Anniversary_Macintosh_trackpad.svg",
   "SVG/More/Twentieth_Anniversary_Macintosh_unita.svg",
+  "SVG/More/Victor_Wondermega_M1_cdrom.svg",
+  "SVG/More/Victor_Wondermega_M1_console.svg",
+  "SVG/More/Victor_Wondermega_M1_gamepad.svg",
+  "SVG/More/Victor_Wondermega_M2_cdrom.svg",
+  "SVG/More/Victor_Wondermega_M2_console.svg",
+  "SVG/More/Victor_Wondermega_M2_gamepad.svg",
+  "SVG/More/Victor_Wondermega_XEYE_cdrom.svg",
+  "SVG/More/Victor_Wondermega_XEYE_console.svg",
+  "SVG/More/Victor_Wondermega_XEYE_gamepad.svg",
   "SVG/More/Watara_Supervision_Original_comandi.svg",
   "SVG/More/Watara_Supervision_Original_logo.svg",
   "SVG/More/Watara_Supervision_Original_schermo.svg",
@@ -8205,7 +8355,7 @@ const inventory = [
   "SVG/More/iMac_G5_iSight_20_tastierino.svg",
   "SVG/More/iMac_G5_iSight_20_unita.svg"
 ];
-const additionOrder = ["DEC_AlphaStation_200","DEC_AlphaStation_255","DEC_DECstation_3100","DEC_DECstation_5000_200","DEC_DECstation_Personal_25","DEC_VAXstation_2000","DEC_VAXstation_3100","DEC_VAXstation_4000_VLC","HP_9000_425t","HP_9000_700_712_60","HP_9000_700_715","HP_9000_700_735","HP_Visualize_B180L","HP_Visualize_C360","NeXTcube_Dimension","SGI_Crimson","SGI_Fuel","SGI_Indigo_R4000","SGI_O2_Plus","SGI_Octane_Due","SGI_Octane_Prima","SGI_Onyx","Sun_3_50","Sun_3_80","Sun_SPARCclassic","Sun_SPARCstation_1_Plus","Sun_SPARCstation_2","Sun_SPARCstation_5","Sun_SPARCstation_IPX","Sun_SPARCstation_LX","Sun_Ultra_10","Sun_Ultra_2","Sun_Ultra_5","Compaq_Contura_3_25","Compaq_Contura_Aero_4_25","Compaq_Deskpro_386_286","Compaq_Deskpro_386_386_25","Compaq_Deskpro_386_386s","Compaq_Deskpro_386_486_25","Compaq_Deskpro_386_8086","Compaq_Deskpro_386_XL_566","Compaq_LTE_286","Compaq_LTE_386s_20","Compaq_LTE_5000","Compaq_LTE_Elite_4_50CX","Compaq_LTE_Lite_4_25C","Compaq_LTE_Original","Compaq_Portable_386","Compaq_Portable_486","Compaq_Portable_486c","Compaq_Portable_II","Compaq_Portable_III","Compaq_Portable_Plus","Compaq_Presario_425","Compaq_Presario_433","Compaq_Presario_460","Compaq_Presario_520CDTV","Compaq_Presario_850","Fujitsu_FM77_FM77","Fujitsu_FM77_FM77AV","Fujitsu_FM77_FM77AV40","Fujitsu_FM8","Fujitsu_FMR50","Fujitsu_FMTowns_1989_FMTOWNSIIMX","Fujitsu_FMTowns_1989_UX","NEC_PC6001_Originale","NEC_PC6001_mkII","NEC_PC6601SR","NEC_PC8201A","NEC_PC8401A","NEC_PC8801_PC8801","NEC_PC8801_PC8801FH","NEC_PC9801_PC9801RA","NEC_PC9801_PC9801VM","NEC_PC9821","NEC_PC98DO","Sharp_MZ2000","Sharp_MZ80A","Sharp_X1_X1turbo","Sharp_X1_twin","Sharp_X68000_ACE","Sharp_X68000_EXPERT","Sharp_X68000_SUPER","Sharp_X68000_X68030","Sharp_X68000_XVI","Toshiba_J3100SS001","Toshiba_Libretto_110CT","Toshiba_Libretto_30","Toshiba_Libretto_70CT","Toshiba_T1000","Toshiba_T1200","Toshiba_T3100","Toshiba_T3200","Toshiba_T4400C","Toshiba_T5100","Toshiba_T5200","TRS-80_Model_100_102","TRS-80_Model_100_200","TRS-80_Model_12","TRS-80_Model_16","TRS-80_Model_16B","TRS-80_Model_II","Tandy_1000_A","Tandy_1000_AX","Tandy_1000_EX","Tandy_1000_HD","Tandy_1000_HX","Tandy_1000_PC_1000","Tandy_1000_RL","Tandy_1000_RLX","Tandy_1000_RLX_HD","Tandy_1000_RL_HD","Tandy_1000_RSX","Tandy_1000_RSX_HD","Tandy_1000_SL","Tandy_1000_SL_2","Tandy_1000_SL_E","Tandy_1000_SX","Tandy_1000_TL","Tandy_1000_TL_2","Tandy_1000_TL_3","Tandy_1000_TX","Tandy_1400_LT","Tandy_2000","Tandy_3000","Tandy_600","Tandy_6000HD","Tandy_Sensation","Olivetti_ETV300","Olivetti_Echos_44_Color","Olivetti_M111","Olivetti_M19","Olivetti_M20_BC","Olivetti_M24_SP","Olivetti_M250","Olivetti_M280","Olivetti_M290_S","Olivetti_M290_base","Olivetti_M300_02","Olivetti_M300_05","Olivetti_M316","Olivetti_M380_C","Olivetti_M380_XP","Olivetti_M4_464S","Olivetti_P203","Olivetti_P602","Olivetti_P6066","Olivetti_P652","Olivetti_PCS_11","Olivetti_PCS_286","Olivetti_PCS_386SX","Olivetti_PCS_86","Olivetti_Philos_33_Color","Olivetti_Quaderno_33","IBM_5110_1","IBM_5110_2","IBM_5120","IBM_5140","IBM_5162","IBM_PS2_25_286","IBM_PS2_25_8086","IBM_PS2_25_SX","IBM_PS2_30_286","IBM_PS2_35_SLC","IBM_PS2_35_SX","IBM_PS2_40SX","IBM_PS2_50_Z","IBM_PS2_53","IBM_PS2_55SX","IBM_PS2_56_486","IBM_PS2_56_SLC","IBM_PS2_57_SX","IBM_PS2_57_Ultimedia","IBM_PS2_65SX","IBM_PS2_70_486","IBM_PS2_76","IBM_PS2_77","IBM_PS2_85","IBM_PS2_90XP","IBM_PS2_95XP","IBM_PS2_CL57SX","IBM_PS2_E","IBM_PS2_L40SX","IBM_PS2_N33SX","IBM_PS2_N51SX","IBM_PS2_Portable_P70","IBM_PS2_Portable_P75","IBM_ThinkPad701C_S","IBM_ThinkPad_220","IBM_ThinkPad_300","IBM_ThinkPad_360","IBM_ThinkPad_365XD","IBM_ThinkPad_500","IBM_ThinkPad_700C_Mono","IBM_ThinkPad_700T","IBM_ThinkPad_720C","IBM_ThinkPad_750C","IBM_ThinkPad_755CD","IBM_ThinkPad_760CD","IBM_ThinkPad_850","Apple_IIGS_Woz","Apple_IIPlus_Bell_Howell","Apple_IIPlus_Europlus","Apple_IIPlus_J_Plus","Apple_IIe_Enhanced","Apple_IIe_Platinum","Apple_Network_Server_500_132","Apple_Network_Server_700at150MHz","Apple_Network_Server_700at200MHz","Apple_Workgroup_Server_60","Apple_Workgroup_Server_60_25","Apple_Workgroup_Server_6150_60","Apple_Workgroup_Server_6150_66","Apple_Workgroup_Server_7250_120","Apple_Workgroup_Server_7350_180","Apple_Workgroup_Server_80","Apple_Workgroup_Server_8150_110","Apple_Workgroup_Server_8150_80","Apple_Workgroup_Server_8550_132","Apple_Workgroup_Server_8550_200","Apple_Workgroup_Server_9150_120","Apple_Workgroup_Server_9150_80","Apple_Workgroup_Server_95","Apple_Workgroup_Server_9650_233","Apple_Workgroup_Server_9650_350","Apple_Xserve_G4","Apple_Xserve_G4_Cluster","Apple_Xserve_G4_Slot_Load","Apple_Xserve_G5","Apple_Xserve_G5_Cluster","Macintosh_512K","Macintosh_512Ke_Beige","Macintosh_ED","Macintosh_LC_630","Macintosh_LC_630_DOS","Macintosh_LC_originale_HD","Macintosh_Plus_ED","Macintosh_Quadra_610_DOS","Macintosh_SE_SuperDrive","Power_Macintosh_4400_200","Power_Macintosh_4400_200_PC","Power_Macintosh_5260_100","Power_Macintosh_5260_120","Power_Macintosh_5400_200","Power_Macintosh_5500_250","Power_Macintosh_6100_66","Power_Macintosh_6100_66_DOS","Power_Macintosh_6200_75","Power_Macintosh_6300_120","Power_Macintosh_6300_160","Power_Macintosh_6400_200","Power_Macintosh_6500_225","Power_Macintosh_6500_250","Power_Macintosh_6500_300","Power_Macintosh_7100_80","Power_Macintosh_7200_120","Power_Macintosh_7200_120_PC","Power_Macintosh_7200_90","Power_Macintosh_7215_90","Power_Macintosh_7220_200","Power_Macintosh_7220_200_PC","Power_Macintosh_7300_166","Power_Macintosh_7300_180","Power_Macintosh_7300_180_PC","Power_Macintosh_7600_132","Power_Macintosh_7600_200","Power_Macintosh_8100_100","Power_Macintosh_8100_110","Power_Macintosh_8115_110","Power_Macintosh_8200_100","Power_Macintosh_8200_120","Power_Macintosh_8500_132","Power_Macintosh_8500_150","Power_Macintosh_8500_180","Power_Macintosh_8515_120","Power_Macintosh_8600_250","Power_Macintosh_8600_300","Power_Macintosh_9500_132","Power_Macintosh_9500_150","Power_Macintosh_9500_180MP","Power_Macintosh_9500_200","Power_Macintosh_9515_132","Power_Macintosh_9600_200MP","Power_Macintosh_9600_233","Power_Macintosh_9600_300","Power_Macintosh_9600_350","Macintosh_Performa_200","Macintosh_Performa_250","Macintosh_Performa_275","Macintosh_Performa_405","Macintosh_Performa_410","Macintosh_Performa_430","Macintosh_Performa_466","Macintosh_Performa_467","Macintosh_Performa_476","Macintosh_Performa_520","Macintosh_Performa_5200CD","Macintosh_Performa_5210CD","Macintosh_Performa_5215CD","Macintosh_Performa_5220CD","Macintosh_Performa_5260CD","Macintosh_Performa_5260_120","Macintosh_Performa_5270CD","Macintosh_Performa_5280_120","Macintosh_Performa_5300CD","Macintosh_Performa_5300CD_DE","Macintosh_Performa_5320CD","Macintosh_Performa_5400CD","Macintosh_Performa_5400_160","Macintosh_Performa_5410CD","Macintosh_Performa_5420CD","Macintosh_Performa_5430CD","Macintosh_Performa_5440CD","Macintosh_Performa_550","Macintosh_Performa_560","Macintosh_Performa_575","Macintosh_Performa_576","Macintosh_Performa_577","Macintosh_Performa_578","Macintosh_Performa_580CD","Macintosh_Performa_588CD","Macintosh_Performa_600_base","Macintosh_Performa_6110CD","Macintosh_Performa_6112CD","Macintosh_Performa_6115CD","Macintosh_Performa_6116CD","Macintosh_Performa_6117CD","Macintosh_Performa_6118CD","Macintosh_Performa_6205CD","Macintosh_Performa_6210CD","Macintosh_Performa_6214CD","Macintosh_Performa_6216CD","Macintosh_Performa_6218CD","Macintosh_Performa_6220CD","Macintosh_Performa_6230CD","Macintosh_Performa_6260CD","Macintosh_Performa_6290CD","Macintosh_Performa_630CD_DOS","Macintosh_Performa_630_base","Macintosh_Performa_6310CD","Macintosh_Performa_631CD","Macintosh_Performa_6320CD","Macintosh_Performa_635CD","Macintosh_Performa_636","Macintosh_Performa_636CD","Macintosh_Performa_637CD","Macintosh_Performa_638CD","Macintosh_Performa_6400_200","Macintosh_Performa_6400_200_VEE","Macintosh_Performa_640CD_DOS","Macintosh_Performa_6410","Macintosh_Performa_6420","Kenbak_1","MOS_KIM1","Olivetti_P6060","Processor_Technology_Sol20","Science_of_Cambridge_MK14","Xerox_Star","Coleco_ADAM","Fujitsu_FM7","Memotech_MTX512","NEC_PC8001","Sega_SC3000_Bianco","Sega_SC3000_HBianco","Sega_SC3000_HNero","Sega_SC3000_Nero","Sega_SC3000_Rosso","Compaq_iPAQ_H3650","Nokia_9000","Sharp_Zaurus_SLC700","Sony_CLIE_UX50","Sony_PCG_C1","Be_BeBox","Canon_Cat","HP_Integral","Olivetti_Envision_P75","SGI_O2","Epson_PX8","GRiD_Compass1101","HP_71B","HP_75C","IBM_ThinkPad701C","Poqet_PC","Sharp_PC1500","Tandy_TRS80_PC1","Toshiba_Libretto_100CT","Toshiba_Libretto_20","Toshiba_Libretto_50CT","EO_Communicator_440","EO_Communicator_880","GRiD_GRiDPad1900","Motorola_Envoy","Motorola_Marco","Sharp_ExpertPad_7000","Sharp_ExpertPad_7100","Sony_MagicLink_PIC1000","Handspring_VisorEdge_Blue","Handspring_VisorEdge_Red","Handspring_VisorEdge_Silver","Handspring_Visor_DeluxeBlue","Handspring_Visor_DeluxeGraphite","Handspring_Visor_DeluxeGreen","Handspring_Visor_DeluxeIce","Handspring_Visor_DeluxeOrange","Handspring_Visor_Original","Palm_III_III","Palm_III_IIIc","Palm_III_IIIx","Palm_PalmPilot_Personal","Palm_PalmPilot_Professional","Palm_Pilot_1000","Palm_Pilot_5000","Palm_V_V","Palm_V_Vx","Palm_m100","Palm_m505","HP_620LX","HP_Jornada_680","HP_Jornada_720","HP_OmniGo_100","HP_OmniGo_120","HP_Palmtop_100LX","HP_Palmtop_200LX","HP_Palmtop_95LX","Acorn_PocketBook_I","Acorn_PocketBook_II","Psion_MC400","Psion_OrganiserI","Psion_OrganiserII_CM","Psion_OrganiserII_LZ","Psion_OrganiserII_XP","Psion_Revo_8MB","Psion_Revo_Plus","Psion_Series3_3","Psion_Series3_3a","Psion_Series3_3c","Psion_Series3_3mx","Psion_Series5_5","Psion_Series5_5Green","Psion_Series5_5mx","Psion_Series7","Psion_Siena","Psion_WorkaboutMX","Psion_netBook","Apple_Newton_100","Apple_Newton_110","Apple_Newton_120","Apple_Newton_130","Apple_Newton_2000","Apple_Newton_2100","Apple_Newton_Clear","Apple_Newton_OMP","Apple_eMate300","Amstrad_PC1000_1286","Amstrad_PC1000_1386","Amstrad_PC2000_2086HD","Amstrad_PC2000_2086S","Amstrad_PC2000_2286","Amstrad_PC2000_2386","Amstrad_PC3000_3086","Amstrad_PC3000_3286","Amstrad_PC3000_3386SX","Amstrad_PC5000_5086","Amstrad_PC5000_5286","Amstrad_PC6486SX","Amstrad_PC7000_7286","Amstrad_PC7000_7386SX","Amstrad_PC7000_7486SLC","Amstrad_PC8486","Amstrad_PC9000_9486","Amstrad_PC9000_9486i","Amstrad_PC9000_9555i","Amstrad_ACL386SX","Amstrad_ALT286","Amstrad_ALT386SX","Amstrad_ANB386SX","Amstrad_NC100","Amstrad_NC150","Amstrad_NC200","Amstrad_PDA600","Amstrad_Integra","Amstrad_MegaPC","Amstrad_PC4386SX","Computer_Devices_DOT","Amstrad_CPC_472_ES","Amstrad_CPC_472_UK","Amstrad_PCW_10","Amstrad_PCW_16","Amstrad_PCW_8512","Amstrad_PCW_9256","Amstrad_PCW_9512Plus","Amstrad_PC1512DD_HD10","Amstrad_PC1512DD_HD20","Amstrad_PC1512DD_SD","Amstrad_PC1640_DD","Amstrad_PC1640_HD20","Amstrad_PC1640_HD30","Amstrad_PC1640_SD","Amstrad_PPC512_D","Amstrad_PPC512_S","Amstrad_PPC640_D","Amstrad_PPC640_S","Amstrad_PC20","Sinclair_APC386SX","Sinclair_PC200","Sinclair_PC500","Elektronika_BK0010","Gradiente_Expert_XP800","Microbee_PC85","TRS-80_Model_100","Epson_HX20","Toshiba_T1100","IBM_ThinkPad_700C","Kaypro_II","Compaq_Portable","Compaq_Deskpro_386","Tandy_1000","Amstrad_PC1512DD","NEC_PC8801mkIISR","NEC_PC9801","Fujitsu_FMTowns_1989","Olivetti_P101","Xerox_Alto","R2E_Micral_N","IBM_5100","HP_85","Philips_VG-8000_Philips","Philips_VG-8000_Phonola","Philips_VG-8010_Philips","Philips_VG-8010_Phonola","Philips_VG-8010_FR","Philips_NMS8220","Philips_VG-8235_Philips","Philips_VG-8235_Phonola","Philips_NMS8245_Philips","Philips_NMS8245_Phonola","Philips_NMS8280_Philips","Philips_NMS8280_Phonola","Philips_NMS8280_Singolo","Philips_NMS8250_8255","Philips_VG-8020_Phonola","Philips_VG5000_Philips","Philips_VG5000_Radiola","Philips_VG5000_Schneider","Philips_P2000T","Philips_P2000M","Philips_P2000C","Philips_YES","Philips_NMS9100_XT_9105","Philips_NMS9100_XT_9110","Philips_NMS9100_XT_9111","Philips_NMS9100_AT_9120","Philips_NMS9100_AT_9126","Nintendo_Satellaview","Nintendo_PokemonMini_Blue","Nintendo_PokemonMini_Purple","Nintendo_PokemonMini_Green","Nintendo_GWBoxing","Nintendo_GWBros","Nintendo_GWZelda","Nintendo_GWMario","Nintendo_GWOctopus","Nintendo_GWBall","Nintendo_ComputerTV","Nintendo_Block","Nintendo_CTG15","Nintendo_CTG6_S","Nintendo_CTG6_V","Nintendo_iQue","Nintendo_SFCMini","Nintendo_SNESMiniUS","Nintendo_SNESMini","Nintendo_SNES101","Nintendo_SFCJr","Nintendo_SNESUS","Nintendo_SFC","Nintendo_NES101","Nintendo_AVFamicom","Nintendo_NESMini","Nintendo_FamicomMini","Nintendo_DiskSystem","Nintendo_WiiU_Basic","Nintendo_WiiU_Premium","Nintendo_Wii_White","Nintendo_Wii_Black","Nintendo_Wii_Red","Nintendo_Wii_Family","Nintendo_Wii_Blue","Nintendo_Wii_Mini","Nintendo_Micro_Silver","Nintendo_Micro_Black","Nintendo_Micro_Pink","Nintendo_Micro_FC","Nintendo_GBASP_Cobalt","Nintendo_GBASP_Silver","Nintendo_GBASP_Classic","Nintendo_GBASP_Pearl","Nintendo_GBASP_Graphite","Nintendo_GameBoyLight_Gold","Nintendo_GameBoyLight_SilverLight","Nintendo_GameBoyPocket_Silver","Nintendo_GameBoyPocket_Red","Nintendo_GameBoyPocket_Black","Nintendo_New2DSXL_Black","Nintendo_New2DSXL_White","Nintendo_New3DSXL_Blue","Nintendo_New3DSXL_Black","Nintendo_New3DS_White","Nintendo_New3DS_Black","Nintendo_2DS_Blue","Nintendo_2DS_Red","Nintendo_3DSXL_Red","Nintendo_3DSXL_Blue","Nintendo_3DS_Aqua","Nintendo_3DS_Black","Nintendo_DSiXL_Wine","Nintendo_DSiXL_Brown","Nintendo_DSi_Black","Nintendo_DSi_White","Nintendo_DSi_Blue","Nintendo_DSLite_White","Nintendo_DSLite_Black","Nintendo_DSLite_Pink","Nintendo_DS_Silver","Nintendo_DS_Blue","Nintendo_Switch2_Launch","Nintendo_Switch2_Pastel","Nintendo_Switch2_Deep","Nintendo_Switch2_Zelda","Nintendo_SwitchOLED_White","Nintendo_SwitchOLED_Neon","Nintendo_SwitchOLED_Kingdom","Nintendo_SwitchOLED_Mario","Nintendo_SwitchLite_Turquoise","Nintendo_SwitchLite_Grey","Nintendo_SwitchLite_Yellow","Nintendo_SwitchLite_Coral","Nintendo_SwitchLite_Blue","Nintendo_SwitchLite_Hyrule","Nintendo_Switch_Neon","Nintendo_Switch_Grey","Nintendo_Switch_Island","Nintendo_GBA_Glacier","Nintendo_GBA_White","Nintendo_GBA_Black","Nintendo_GameCube_Jet","Nintendo_GameCube_Spice","Nintendo_GameCube_Platinum","Nintendo_GameCube_Pearl","Nintendo_GameCube_Player","Nintendo_GameCube_Q","Nintendo_64_Ice","Nintendo_64_Grape","Nintendo_64_Jungle","Nintendo_64_Smoke","Nintendo_64_Fire","Nintendo_64_Watermelon","Nintendo_64_DD","Nintendo_64_PikaBlue","Nintendo_64_PikaOrange","Nintendo_Game_Boy_Red","Nintendo_Game_Boy_Yellow","Nintendo_Game_Boy_Black","Nintendo_Game_Boy_Green","Nintendo_Game_Boy_Blue","Nintendo_Game_Boy_Clear","Microsoft_XboxAlly_White","Microsoft_XboxAlly_X","Microsoft_XboxAlly_X20","Microsoft_XboxSeriesX_Black","Microsoft_XboxSeriesX_Digital","Microsoft_XboxSeriesX_Galaxy","Microsoft_XboxSeriesX_Halo","Microsoft_XboxSeriesX_X25","Microsoft_XboxSeriesS_White","Microsoft_XboxSeriesS_Carbon","Microsoft_XboxOneX_Black","Microsoft_XboxOneX_Scorpio","Microsoft_XboxOneX_White","Microsoft_XboxOneX_Gold","Microsoft_XboxOneS_White","Microsoft_XboxOneS_Blue","Microsoft_XboxOneS_Grey","Microsoft_XboxOneS_Military","Microsoft_XboxOneS_Digital","Microsoft_XboxOne_DayOne","Microsoft_XboxOne_White","Microsoft_XboxOne_AW","Microsoft_XboxOne_Elite","Microsoft_XboxOne_Forza","Microsoft_Xbox360E_Black","Microsoft_Xbox360E_Blue","Microsoft_Xbox360S_Gloss","Microsoft_Xbox360S_Matte","Microsoft_Xbox360S_White","Microsoft_Xbox360S_StarWars","Microsoft_Xbox360_Core","Microsoft_Xbox360_Pro","Microsoft_Xbox360_Arcade","Microsoft_Xbox360_Elite","Microsoft_Xbox360_Halo","Microsoft_Xbox360_Red","Microsoft_Xbox_Skeleton","Microsoft_Xbox_Crystal","Microsoft_Xbox_Halo","Microsoft_Xbox_Kasumi","Sony_XperiaPlay_Black","Sony_XperiaPlay_White","Sony_PocketStation_White","Sony_PocketStation_Crystal","Sony_Portal_White","Sony_Portal_Anniversary","Sony_Portal_Black","Sony_VitaTV_JP","Sony_VitaTV_TV","Sony_Vita_OLED","Sony_Vita_3G","Sony_Vita_Slim","Sony_Vita_Aqua","Sony_PSPgo_Black","Sony_PSPgo_White","Sony_PSP_1000","Sony_PSP_2000","Sony_PSP_3000","Sony_PSP_Red","Sony_PSP_Blue","Sony_PSP_Street","Sony_PSP_Ice","Sony_PlayStation5_Disc","Sony_PlayStation5_Digital","Sony_PlayStation5_Slim","Sony_PlayStation5_SlimDigital","Sony_PlayStation5_Matte","Sony_PlayStation5_Slim30","Sony_PlayStation5_Pro","Sony_PlayStation5_ProDrive","Sony_PlayStation5_Pro30","Sony_PlayStation4_Original","Sony_PlayStation4_Matte","Sony_PlayStation4_Anniversary","Sony_PlayStation4_Slim","Sony_PlayStation4_Glacier","Sony_PlayStation4_Pro","Sony_PlayStation4_Million","Sony_PlayStation3_60GB","Sony_PlayStation3_20GB","Sony_PlayStation3_White","Sony_PlayStation3_Slim","Sony_PlayStation3_SuperSlim","Sony_PlayStation3_Garnet","Sony_Bravia","Sony_PSX","Sony_Classic","Sony_OneLCD","Sony_One","Sony_PlayStation2_JP","Sony_PlayStation2_Silver","Sony_PlayStation2_Slim","Sony_PlayStation2_Slim90000","Sony_PlayStation_Yaroze","Sony_PlayStation_DualShock","Tiger_GameCom_Original","Tiger_GameCom_PocketPro","Casio_Loopy","Sega_MultiMega_PAL","Sega_MultiMega_CDX","Bandai_Playdia","Pioneer_LaserActive_Sega","Pioneer_LaserActive_NEC","Sega_Pico","Fujitsu_FM_Towns_Marty","Watara_Supervision_Original","Watara_Supervision_QuickShot","NEC_Handheld_GT","NEC_Handheld_Express","NEC_SuperGrafx","Sharp_Twin_Famicom_Red","Sharp_Twin_Famicom_Black","Casio_PV1000","Entex_Adventure_Vision","Arcadia_Leonardo","Arcadia_Emerson","Epoch_Cassette_Vision","MB_Microvision","Nintendo_Racing_112","Interton_VC4000","Bally_Arcade_Professional","Bally_Arcade_Astrocade","RCA_Studio_II","Nintendo_GBA","Microsoft_Xbox","Nintendo_GameCube","SNK_Neo_Geo_Pocket_Color","Bandai_WonderSwan","Nintendo_GBC_Atomic","Nintendo_GBC_Berry","Nintendo_GBC_Grape","Nintendo_GBC_Kiwi","Nintendo_GBC_Dandelion","Nintendo_GBC_Teal","Sega_Nomad","Atari_Lynx_I","Atari_Lynx_II","Nintendo_GW_DK52","Nintendo_Virtual_Boy","Bandai_Pippin_Atmark","Bandai_Pippin_World","SNK_Neo_Geo_CD_Front","SNK_Neo_Geo_CD_Top","SNK_Neo_Geo_CD_CDZ","Philips_CDi_450","Panasonic_3DO_FZ1","Panasonic_3DO_FZ10","Atari_Jaguar_Base","Atari_Jaguar_CD","Amstrad_GX4000","Atari_7800","Sega_SG1000","Atari_5200","Coleco_Telstar_Arcade","Fairchild_Channel_F","Atari_Home_Pong","Zanussi_Ping_O_Tronic","Sega_Dreamcast","Sega_Saturn","Nintendo_64","Sony_PlayStation2","Sony_PlayStation","GCE_Vectrex","Sega_Game_Gear","Nintendo_Game_Boy","SNK_Neo_Geo_AES","Nintendo_SNES","Sega_Mega_Drive","NEC_PC_Engine","Sega_Master_System","Nintendo_NES","Nintendo_Famicom","Mattel_Aquarius","ColecoVision","Mattel_Intellivision","Philips_G7000","Magnavox_Odyssey","Atari_2600_Heavy","Atari_2600_Woody","Atari_2600_Vader","Atari_2600_Jr","Cambridge_Z88","Sharp_MZ2500","Sharp_MZ80B","IBM_PS2_70","IBM_PS2_60","Olivetti_Quaderno","Olivetti_M240","Olivetti_M28","Olivetti_M15Plus","Sun_Ultra_1","Sun_SPARCstation_20","Sun_SPARCstation_10","Sun_SPARCstation_IPC","Sun_SPARCstation_1","Sun_3_60","SGI_Indigo2Impact","SGI_Indy","SGI_Indigo2","SGI_Indigo","SGI_Personal_IRIS_4D35","Sharp_CompactXVI","Sharp_X68000","Sharp_X1","Sharp_MZ821","Sharp_MZ721","Sharp_MZ80K","IBM_PS2_80","IBM_PS2_50","IBM_PS2_30","IBM_5170","IBM_5155","IBM_PCjr_4860","IBM_5160","IBM_5150","Panasonic_FSA1GT","Panasonic_FSA1WX","Sony_HBF1XD","Philips_NMS8250","Yamaha_CX5M","Sony_HB75P","Olivetti_Prodest_PC1","Olivetti_M15","Olivetti_M21","Olivetti_M24","Olivetti_M10","Olivetti_M20","Enterprise_128","Enterprise_64","IMSAI_8080","MITS_Altair_8800","Apple_IIGS","Apple_IIIPlus","Apple_III","Apple_IIPlus","Apple_II","Apple_1","Osborne_Vixen","Osborne_Executive","Osborne_1_Beige","Osborne_1_A","Oric_Telestrat","Dragon_64","Jupiter_Ace","Commodore_CBM_256_80","Commodore_CBM_128_80","Commodore_MMF_9000","Commodore_SuperPET","Commodore_CBM_8096SK_Filetti","Commodore_CBM_8096SK_CBM","Commodore_PET_4016","Commodore_CBM_4032B","Commodore_CBM_4032","Commodore_CBM_4016","Commodore_CBM_4008","Commodore_CBM_3032","Commodore_CBM_3016","Commodore_CBM_3008","Commodore_PET_2001B","Commodore_PET_2001N_8N","Commodore_PET_2001N_16N","Commodore_PET_2001N_32N","Commodore_PET_2001_Sanyo","Commodore_PET_2001_Blue","Commodore_PET_2001_Black","Commodore_PET_2001_JP","Commodore_B128","Commodore_CBM_720","Commodore_CBM_710","Commodore_CBM_610","Commodore_CBM_8296D","Commodore_CBM_8296","Commodore_CBM_8032SK","Commodore_CBM_8096","Commodore_CBM_8032","Commodore_PET_4032","Amstrad_PCW_9512","Amstrad_PCW_8256","Amstrad_CPC_6128Plus","Amstrad_CPC_464Plus","Amstrad_CPC_6128","Amstrad_CPC_664","TRS-80_CoCo3","TRS-80_CoCo2_US_Melted","TRS-80_CoCo2_US_Full","TRS-80_CoCo2_US_Tandy","TRS-80_MC10","TRS-80_White","TRS-80_TDP100","TRS-80_4D","TRS-80_4P","TRS-80_M4_Cassette","TRS-80_M4_Disk","TRS-80_M4_Dual","TRS-80_M3_Cassette","TRS-80_M3_Disk","TRS-80_M3_Dual","TRS-80_Expanded","NeXTstationTurboColor","NeXTstationTurbo","NeXTstationColor","NeXTstation","NeXTcubeTurbo","NeXTcube","NeXT_Computer","Thomson_TO9plus","Thomson_TO9","Thomson_TO8D","Thomson_TO8","Thomson_MO6","Thomson_MO5NR","Thomson_MO5E_Export","Thomson_MO5E_Etendu","Thomson_MO5_Gomma","Thomson_MO5_Meccanico","Thomson_MO5_Platini","Thomson_TO770_Gomma","Thomson_TO770_Meccanico","Thomson_TO7","Olivetti_Prodest_PC_128","Acorn_A7000plus","Acorn_RiscPC_StrongARM","Acorn_A7000","Acorn_RiscPC_700","Acorn_RiscPC_Duo600","Acorn_RiscPC_600","Acorn_A4000","Acorn_A3020","Acorn_A3010","Acorn_A4","Acorn_A5000","Acorn_Archimedes_A540","Acorn_A3000","Acorn_Archimedes_A440rev1","Acorn_Archimedes_A420rev1","Acorn_Archimedes_A410rev1","Acorn_Archimedes_A440","Acorn_Archimedes_A310","Acorn_Archimedes_A305","BBC_Export_US","BBC_Export_DE","Acorn_Elk_Plus3","Acorn_Elk_Plus1","BBC_Master_AIV","Olivetti_Prodest_PC_128S","BBC_Master_Compact","BBC_Master_512","BBC_Master_ET","BBC_Master_Turbo","BBC_Master_128","BBC_Bplus_128","BBC_Bplus_64","BBC_Model_A","Acorn_Atom","PowerBook_DuoDockII_280c","PowerBook_DuoDock_230","PowerBook_JLPGA_170","Macintosh_XL","Lisa_1","Lisa_2","Lisa_2_5","Lisa_2_10","Mac_mini_G4","iMac_G5_17","iMac_G5_20","iMac_G5_iSight_17","iMac_G5_iSight_20","eMac_700","eMac_1420","iMac_G4_15","iMac_G4_17","iMac_G4_20","iBook_G4_12","iBook_G4_14","iBook_G3_12","iBook_G3_14","iBook_Clamshell_Blueberry","iBook_Clamshell_Tangerine","iBook_Clamshell_SE_Graphite","iBook_Clamshell_FW_Indigo","iBook_Clamshell_FW_Key_Lime","iBook_Clamshell_FW_SE_Graphite","iBook_Clamshell_FW_SE_Key_Lime","iMac_G3_Bondi_Blue","iMac_G3_Tray_Blueberry","iMac_G3_Tray_Lime","iMac_G3_Tray_Tangerine","iMac_G3_Tray_Strawberry","iMac_G3_Tray_Grape","iMac_G3_Slot_Blueberry","iMac_G3_Slot_Lime","iMac_G3_Slot_Tangerine","iMac_G3_Slot_Strawberry","iMac_G3_Slot_Grape","iMac_G3_Graphite","iMac_G3_Indigo","iMac_G3_Ruby","iMac_G3_Sage","iMac_G3_Snow","iMac_G3_Flower_Power","iMac_G3_Blue_Dalmatian","PowerBook_G4_Aluminium_17","PowerBook_G4_Aluminium_15","PowerBook_G4_Aluminium_12","PowerBook_G4_Titanium","PowerBook_G3_Pismo","PowerBook_G3_Lombard","PowerBook_G3_Wallstreet","PowerBook_G3_Kanga","PowerBook_3400c","PowerBook_2400c","PowerBook_1400c","PowerBook_1400cs","PowerBook_5300ce","PowerBook_5300c","PowerBook_5300cs","PowerBook_5300","PowerBook_190cs","PowerBook_190","PowerBook_Duo_2300c","PowerBook_550c","PowerBook_540c","PowerBook_540","PowerBook_520c","PowerBook_520","PowerBook_Duo_280c","PowerBook_Duo_280","PowerBook_Duo_270c","PowerBook_Duo_250","PowerBook_Duo_230","PowerBook_Duo_210","PowerBook_180c","PowerBook_180","PowerBook_165c","PowerBook_165","PowerBook_160","PowerBook_150","PowerBook_145B","PowerBook_145","PowerBook_170","PowerBook_140","PowerBook_100","Macintosh_Portable_M5126","Macintosh_Portable_M5120","Power_Macintosh_G5","Power_Macintosh_G4_Mirrored_Drive_Doors","Power_Macintosh_G4_Quicksilver","Power_Macintosh_G4_Cube","Power_Macintosh_G4_Graphite","Power_Macintosh_G3_Blue_and_White","Power_Macintosh_G3_Minitower","Power_Macintosh_G3_Desktop","Power_Macintosh_6500","Power_Macintosh_4400","Power_Macintosh_9600","Power_Macintosh_8600","Power_Macintosh_9500","Power_Macintosh_8500","Power_Macintosh_7300","Power_Macintosh_7600","Power_Macintosh_7500","Power_Macintosh_7200","Power_Macintosh_8100","Power_Macintosh_7100","Power_Macintosh_6100","Macintosh_Performa_6400","Macintosh_Performa_6360","Macintosh_Performa_6300","Macintosh_Performa_6200","Macintosh_Performa_630","Macintosh_Performa_600","Macintosh_Performa_475","Macintosh_Performa_460","Macintosh_Performa_450","Macintosh_Performa_400","Macintosh_Quadra_630","Macintosh_Centris_660AV","Macintosh_Centris_650","Macintosh_Centris_610","Macintosh_Quadra_650","Macintosh_Quadra_610","Macintosh_Quadra_605","Macintosh_Quadra_660AV","Macintosh_Quadra_840AV","Macintosh_Quadra_800","Macintosh_Quadra_950","Macintosh_Quadra_900","Macintosh_Quadra_700","Macintosh_LC_475","Macintosh_LC_IIIPlus","Macintosh_LC_III","Macintosh_LC_II","Macintosh_LC_originale","Macintosh_IIvx","Macintosh_IIvi","Macintosh_IIsi","Macintosh_IIfx","Macintosh_IIci","Macintosh_IIcx","Macintosh_IIx","Macintosh_II","Power_Macintosh_G3_AIO","Twentieth_Anniversary_Macintosh","Power_Macintosh_5500_225","Power_Macintosh_5500_275","Macintosh_Performa_5400_180","Power_Macintosh_5400_120","Power_Macintosh_5400_180","Power_Macintosh_5300","Power_Macintosh_5200","Macintosh_LC_580","Macintosh_TV","Macintosh_LC_575","Macintosh_LC_550","Macintosh_LC_520","Macintosh_Color_ClassicII","Macintosh_Color_Classic","Macintosh_ClassicII","Macintosh_Classic","Macintosh_SE30","Macintosh_SE_Dual","Macintosh_SE_HD","Macintosh_SE_FDHD","Macintosh_Plus_Beige","Macintosh_Plus_Platino","Macintosh_128K","Macintosh_512Ke","ZX_Spectrum_Portogallo","Timex_Sinclair_1000","Timex_Sinclair_1500","Timex_Sinclair_2068","Timex_Computer_2048","Timex_Computer_2068_Silver","Timex_Computer_2068_Black","ZX_Spectrum_Plus2","ZX_Spectrum_Plus2_AB","ZX_Spectrum_Plus3","ZX_Spectrum_Issue_1","ZX_Spectrum_Plus","Commodore_Educator_64","Commodore_Educator_64_PET","Commodore_Educator_64_4064","Commodore_SX-64","Commodore_VIC-20_1001","Commodore_VIC-20_PET","Commodore_VIC-20_Eurostile","Commodore_128_D","Commodore_128_DCR","Commodore_CDTV","Amiga_CD32","Amiga_4000","Amiga_4000_030","Amiga_4000_T","Amiga_3000","Amiga_3000_UX","Amiga_3000_T","Amiga_2000","Amiga_2000_2500","Amiga_2000_1500","Amiga_1000","Amiga_1200","Amiga_1200_HD","Amiga_600","Amiga_600_HD","Commodore_64_Silver_Label","Commodore_64_C","Commodore_64_C_seconda_serie","Commodore_64_Aldi","Commodore_64_G","Atari_Portfolio","Atari_ATW800","Atari_STacy_1","Atari_STacy_2","Atari_STacy_4","Atari_ST_Book","Atari_Mega_STE","Atari_TT030","Atari_Mega_ST_ST2","Atari_Mega_ST_ST4","Atari_Mega_ST_1","Atari_Mega_ST_2","Atari_Mega_ST_4","Atari_XEGS","Atari_Falcon030","Atari_ST_260ST","Atari_65XE","Atari_130XE","Atari_1200XL","Atari_800XE","Atari_600XL","Atari_800XL","Atari_400","Amiga_500_Prima_serie","Amiga_500","Amiga_500_A500","Amiga_500_Plus","Apple_IIc","Apple_IIc_Plus","Commodore_116","Commodore_16","Oric_Atmos","BBC_Micro","Atari_ST_520ST","Atari_ST_520STplus","Atari_ST_520STM","Atari_ST_520STF","Atari_ST_1040STF","Atari_ST_520STFM","Atari_ST_1040STFM","Atari_ST_1040STE","Atari_ST_520STE","Commodore_128","ZX_Spectrum_128K_Colori_48K","ZX_Spectrum_128K","Commodore_Plus_4","Commodore_VIC-20_VC_Strisce","Commodore_VIC-20_Strisce","Commodore_VIC-20_VC_Color","Commodore_VIC-20_VIC_Color","Commodore_VIC-20_Computer","Commodore_MAX_Machine","ZX81","Acorn_Electron","Philips_VG-8020","Amstrad_CPC_464","TRS-80_Color_Computer_2","TRS-80_Color_Computer_2_64K","TRS-80_Color_Computer_1","TRS-80_Color_Computer_1_Logo_SX","TRS-80_Model_I","TRS-80_Model_I_Keypad","Sinclair_QL","Apple_IIe","Atari_800","TI-99_4A","ZX80","DK_Tronics","Commodore_64","Oric-1","Dragon_32","ZX_Spectrum_48K"];
+const additionOrder = ["Fuji_Divers","Sega_32X_Base","Sega_32X_CD","Sega_Dreamcast_pal","Sega_Dreamcast_r7","Sega_Dreamcast_sports","Sega_Game_Gear_coke","Sega_Game_Gear_kids","Sega_Game_Gear_white","Sega_GearMicro_Black","Sega_GearMicro_Blue","Sega_GearMicro_Red","Sega_GearMicro_Yellow","Sega_MarkIII","Sega_Master_System_II","Sega_Master_System_JP","Sega_MegaCD_II","Sega_MegaCD_JP","Sega_MegaCD_US","Sega_MegaDriveMini_II","Sega_MegaDriveMini_JP","Sega_MegaJet","Sega_Mega_Drive_Genesis","Sega_Mega_Drive_Genesis3","Sega_Mega_Drive_GenesisII","Sega_Mega_Drive_II","Sega_Mega_Drive_JP","Sega_SG1000_II","Sega_Saturn_hi","Sega_Saturn_jp","Sega_Saturn_sk","Sega_Saturn_us1","Sega_Saturn_us2","Sega_Saturn_v","Victor_Wondermega_M1","Victor_Wondermega_M2","Victor_Wondermega_XEYE","DEC_AlphaStation_200","DEC_AlphaStation_255","DEC_DECstation_3100","DEC_DECstation_5000_200","DEC_DECstation_Personal_25","DEC_VAXstation_2000","DEC_VAXstation_3100","DEC_VAXstation_4000_VLC","HP_9000_425t","HP_9000_700_712_60","HP_9000_700_715","HP_9000_700_735","HP_Visualize_B180L","HP_Visualize_C360","NeXTcube_Dimension","SGI_Crimson","SGI_Fuel","SGI_Indigo_R4000","SGI_O2_Plus","SGI_Octane_Due","SGI_Octane_Prima","SGI_Onyx","Sun_3_50","Sun_3_80","Sun_SPARCclassic","Sun_SPARCstation_1_Plus","Sun_SPARCstation_2","Sun_SPARCstation_5","Sun_SPARCstation_IPX","Sun_SPARCstation_LX","Sun_Ultra_10","Sun_Ultra_2","Sun_Ultra_5","Compaq_Contura_3_25","Compaq_Contura_Aero_4_25","Compaq_Deskpro_386_286","Compaq_Deskpro_386_386_25","Compaq_Deskpro_386_386s","Compaq_Deskpro_386_486_25","Compaq_Deskpro_386_8086","Compaq_Deskpro_386_XL_566","Compaq_LTE_286","Compaq_LTE_386s_20","Compaq_LTE_5000","Compaq_LTE_Elite_4_50CX","Compaq_LTE_Lite_4_25C","Compaq_LTE_Original","Compaq_Portable_386","Compaq_Portable_486","Compaq_Portable_486c","Compaq_Portable_II","Compaq_Portable_III","Compaq_Portable_Plus","Compaq_Presario_425","Compaq_Presario_433","Compaq_Presario_460","Compaq_Presario_520CDTV","Compaq_Presario_850","Fujitsu_FM77_FM77","Fujitsu_FM77_FM77AV","Fujitsu_FM77_FM77AV40","Fujitsu_FM8","Fujitsu_FMR50","Fujitsu_FMTowns_1989_FMTOWNSIIMX","Fujitsu_FMTowns_1989_UX","NEC_PC6001_Originale","NEC_PC6001_mkII","NEC_PC6601SR","NEC_PC8201A","NEC_PC8401A","NEC_PC8801_PC8801","NEC_PC8801_PC8801FH","NEC_PC9801_PC9801RA","NEC_PC9801_PC9801VM","NEC_PC9821","NEC_PC98DO","Sharp_MZ2000","Sharp_MZ80A","Sharp_X1_X1turbo","Sharp_X1_twin","Sharp_X68000_ACE","Sharp_X68000_EXPERT","Sharp_X68000_SUPER","Sharp_X68000_X68030","Sharp_X68000_XVI","Toshiba_J3100SS001","Toshiba_Libretto_110CT","Toshiba_Libretto_30","Toshiba_Libretto_70CT","Toshiba_T1000","Toshiba_T1200","Toshiba_T3100","Toshiba_T3200","Toshiba_T4400C","Toshiba_T5100","Toshiba_T5200","TRS-80_Model_100_102","TRS-80_Model_100_200","TRS-80_Model_12","TRS-80_Model_16","TRS-80_Model_16B","TRS-80_Model_II","Tandy_1000_A","Tandy_1000_AX","Tandy_1000_EX","Tandy_1000_HD","Tandy_1000_HX","Tandy_1000_PC_1000","Tandy_1000_RL","Tandy_1000_RLX","Tandy_1000_RLX_HD","Tandy_1000_RL_HD","Tandy_1000_RSX","Tandy_1000_RSX_HD","Tandy_1000_SL","Tandy_1000_SL_2","Tandy_1000_SL_E","Tandy_1000_SX","Tandy_1000_TL","Tandy_1000_TL_2","Tandy_1000_TL_3","Tandy_1000_TX","Tandy_1400_LT","Tandy_2000","Tandy_3000","Tandy_600","Tandy_6000HD","Tandy_Sensation","Olivetti_ETV300","Olivetti_Echos_44_Color","Olivetti_M111","Olivetti_M19","Olivetti_M20_BC","Olivetti_M24_SP","Olivetti_M250","Olivetti_M280","Olivetti_M290_S","Olivetti_M290_base","Olivetti_M300_02","Olivetti_M300_05","Olivetti_M316","Olivetti_M380_C","Olivetti_M380_XP","Olivetti_M4_464S","Olivetti_P203","Olivetti_P602","Olivetti_P6066","Olivetti_P652","Olivetti_PCS_11","Olivetti_PCS_286","Olivetti_PCS_386SX","Olivetti_PCS_86","Olivetti_Philos_33_Color","Olivetti_Quaderno_33","IBM_5110_1","IBM_5110_2","IBM_5120","IBM_5140","IBM_5162","IBM_PS2_25_286","IBM_PS2_25_8086","IBM_PS2_25_SX","IBM_PS2_30_286","IBM_PS2_35_SLC","IBM_PS2_35_SX","IBM_PS2_40SX","IBM_PS2_50_Z","IBM_PS2_53","IBM_PS2_55SX","IBM_PS2_56_486","IBM_PS2_56_SLC","IBM_PS2_57_SX","IBM_PS2_57_Ultimedia","IBM_PS2_65SX","IBM_PS2_70_486","IBM_PS2_76","IBM_PS2_77","IBM_PS2_85","IBM_PS2_90XP","IBM_PS2_95XP","IBM_PS2_CL57SX","IBM_PS2_E","IBM_PS2_L40SX","IBM_PS2_N33SX","IBM_PS2_N51SX","IBM_PS2_Portable_P70","IBM_PS2_Portable_P75","IBM_ThinkPad701C_S","IBM_ThinkPad_220","IBM_ThinkPad_300","IBM_ThinkPad_360","IBM_ThinkPad_365XD","IBM_ThinkPad_500","IBM_ThinkPad_700C_Mono","IBM_ThinkPad_700T","IBM_ThinkPad_720C","IBM_ThinkPad_750C","IBM_ThinkPad_755CD","IBM_ThinkPad_760CD","IBM_ThinkPad_850","Apple_IIGS_Woz","Apple_IIPlus_Bell_Howell","Apple_IIPlus_Europlus","Apple_IIPlus_J_Plus","Apple_IIe_Enhanced","Apple_IIe_Platinum","Apple_Network_Server_500_132","Apple_Network_Server_700at150MHz","Apple_Network_Server_700at200MHz","Apple_Workgroup_Server_60","Apple_Workgroup_Server_60_25","Apple_Workgroup_Server_6150_60","Apple_Workgroup_Server_6150_66","Apple_Workgroup_Server_7250_120","Apple_Workgroup_Server_7350_180","Apple_Workgroup_Server_80","Apple_Workgroup_Server_8150_110","Apple_Workgroup_Server_8150_80","Apple_Workgroup_Server_8550_132","Apple_Workgroup_Server_8550_200","Apple_Workgroup_Server_9150_120","Apple_Workgroup_Server_9150_80","Apple_Workgroup_Server_95","Apple_Workgroup_Server_9650_233","Apple_Workgroup_Server_9650_350","Apple_Xserve_G4","Apple_Xserve_G4_Cluster","Apple_Xserve_G4_Slot_Load","Apple_Xserve_G5","Apple_Xserve_G5_Cluster","Macintosh_512K","Macintosh_512Ke_Beige","Macintosh_ED","Macintosh_LC_630","Macintosh_LC_630_DOS","Macintosh_LC_originale_HD","Macintosh_Plus_ED","Macintosh_Quadra_610_DOS","Macintosh_SE_SuperDrive","Power_Macintosh_4400_200","Power_Macintosh_4400_200_PC","Power_Macintosh_5260_100","Power_Macintosh_5260_120","Power_Macintosh_5400_200","Power_Macintosh_5500_250","Power_Macintosh_6100_66","Power_Macintosh_6100_66_DOS","Power_Macintosh_6200_75","Power_Macintosh_6300_120","Power_Macintosh_6300_160","Power_Macintosh_6400_200","Power_Macintosh_6500_225","Power_Macintosh_6500_250","Power_Macintosh_6500_300","Power_Macintosh_7100_80","Power_Macintosh_7200_120","Power_Macintosh_7200_120_PC","Power_Macintosh_7200_90","Power_Macintosh_7215_90","Power_Macintosh_7220_200","Power_Macintosh_7220_200_PC","Power_Macintosh_7300_166","Power_Macintosh_7300_180","Power_Macintosh_7300_180_PC","Power_Macintosh_7600_132","Power_Macintosh_7600_200","Power_Macintosh_8100_100","Power_Macintosh_8100_110","Power_Macintosh_8115_110","Power_Macintosh_8200_100","Power_Macintosh_8200_120","Power_Macintosh_8500_132","Power_Macintosh_8500_150","Power_Macintosh_8500_180","Power_Macintosh_8515_120","Power_Macintosh_8600_250","Power_Macintosh_8600_300","Power_Macintosh_9500_132","Power_Macintosh_9500_150","Power_Macintosh_9500_180MP","Power_Macintosh_9500_200","Power_Macintosh_9515_132","Power_Macintosh_9600_200MP","Power_Macintosh_9600_233","Power_Macintosh_9600_300","Power_Macintosh_9600_350","Macintosh_Performa_200","Macintosh_Performa_250","Macintosh_Performa_275","Macintosh_Performa_405","Macintosh_Performa_410","Macintosh_Performa_430","Macintosh_Performa_466","Macintosh_Performa_467","Macintosh_Performa_476","Macintosh_Performa_520","Macintosh_Performa_5200CD","Macintosh_Performa_5210CD","Macintosh_Performa_5215CD","Macintosh_Performa_5220CD","Macintosh_Performa_5260CD","Macintosh_Performa_5260_120","Macintosh_Performa_5270CD","Macintosh_Performa_5280_120","Macintosh_Performa_5300CD","Macintosh_Performa_5300CD_DE","Macintosh_Performa_5320CD","Macintosh_Performa_5400CD","Macintosh_Performa_5400_160","Macintosh_Performa_5410CD","Macintosh_Performa_5420CD","Macintosh_Performa_5430CD","Macintosh_Performa_5440CD","Macintosh_Performa_550","Macintosh_Performa_560","Macintosh_Performa_575","Macintosh_Performa_576","Macintosh_Performa_577","Macintosh_Performa_578","Macintosh_Performa_580CD","Macintosh_Performa_588CD","Macintosh_Performa_600_base","Macintosh_Performa_6110CD","Macintosh_Performa_6112CD","Macintosh_Performa_6115CD","Macintosh_Performa_6116CD","Macintosh_Performa_6117CD","Macintosh_Performa_6118CD","Macintosh_Performa_6205CD","Macintosh_Performa_6210CD","Macintosh_Performa_6214CD","Macintosh_Performa_6216CD","Macintosh_Performa_6218CD","Macintosh_Performa_6220CD","Macintosh_Performa_6230CD","Macintosh_Performa_6260CD","Macintosh_Performa_6290CD","Macintosh_Performa_630CD_DOS","Macintosh_Performa_630_base","Macintosh_Performa_6310CD","Macintosh_Performa_631CD","Macintosh_Performa_6320CD","Macintosh_Performa_635CD","Macintosh_Performa_636","Macintosh_Performa_636CD","Macintosh_Performa_637CD","Macintosh_Performa_638CD","Macintosh_Performa_6400_200","Macintosh_Performa_6400_200_VEE","Macintosh_Performa_640CD_DOS","Macintosh_Performa_6410","Macintosh_Performa_6420","Kenbak_1","MOS_KIM1","Olivetti_P6060","Processor_Technology_Sol20","Science_of_Cambridge_MK14","Xerox_Star","Coleco_ADAM","Fujitsu_FM7","Memotech_MTX512","NEC_PC8001","Sega_SC3000_Bianco","Sega_SC3000_HBianco","Sega_SC3000_HNero","Sega_SC3000_Nero","Sega_SC3000_Rosso","Compaq_iPAQ_H3650","Nokia_9000","Sharp_Zaurus_SLC700","Sony_CLIE_UX50","Sony_PCG_C1","Be_BeBox","Canon_Cat","HP_Integral","Olivetti_Envision_P75","SGI_O2","Epson_PX8","GRiD_Compass1101","HP_71B","HP_75C","IBM_ThinkPad701C","Poqet_PC","Sharp_PC1500","Tandy_TRS80_PC1","Toshiba_Libretto_100CT","Toshiba_Libretto_20","Toshiba_Libretto_50CT","EO_Communicator_440","EO_Communicator_880","GRiD_GRiDPad1900","Motorola_Envoy","Motorola_Marco","Sharp_ExpertPad_7000","Sharp_ExpertPad_7100","Sony_MagicLink_PIC1000","Handspring_VisorEdge_Blue","Handspring_VisorEdge_Red","Handspring_VisorEdge_Silver","Handspring_Visor_DeluxeBlue","Handspring_Visor_DeluxeGraphite","Handspring_Visor_DeluxeGreen","Handspring_Visor_DeluxeIce","Handspring_Visor_DeluxeOrange","Handspring_Visor_Original","Palm_III_III","Palm_III_IIIc","Palm_III_IIIx","Palm_PalmPilot_Personal","Palm_PalmPilot_Professional","Palm_Pilot_1000","Palm_Pilot_5000","Palm_V_V","Palm_V_Vx","Palm_m100","Palm_m505","HP_620LX","HP_Jornada_680","HP_Jornada_720","HP_OmniGo_100","HP_OmniGo_120","HP_Palmtop_100LX","HP_Palmtop_200LX","HP_Palmtop_95LX","Acorn_PocketBook_I","Acorn_PocketBook_II","Psion_MC400","Psion_OrganiserI","Psion_OrganiserII_CM","Psion_OrganiserII_LZ","Psion_OrganiserII_XP","Psion_Revo_8MB","Psion_Revo_Plus","Psion_Series3_3","Psion_Series3_3a","Psion_Series3_3c","Psion_Series3_3mx","Psion_Series5_5","Psion_Series5_5Green","Psion_Series5_5mx","Psion_Series7","Psion_Siena","Psion_WorkaboutMX","Psion_netBook","Apple_Newton_100","Apple_Newton_110","Apple_Newton_120","Apple_Newton_130","Apple_Newton_2000","Apple_Newton_2100","Apple_Newton_Clear","Apple_Newton_OMP","Apple_eMate300","Amstrad_PC1000_1286","Amstrad_PC1000_1386","Amstrad_PC2000_2086HD","Amstrad_PC2000_2086S","Amstrad_PC2000_2286","Amstrad_PC2000_2386","Amstrad_PC3000_3086","Amstrad_PC3000_3286","Amstrad_PC3000_3386SX","Amstrad_PC5000_5086","Amstrad_PC5000_5286","Amstrad_PC6486SX","Amstrad_PC7000_7286","Amstrad_PC7000_7386SX","Amstrad_PC7000_7486SLC","Amstrad_PC8486","Amstrad_PC9000_9486","Amstrad_PC9000_9486i","Amstrad_PC9000_9555i","Amstrad_ACL386SX","Amstrad_ALT286","Amstrad_ALT386SX","Amstrad_ANB386SX","Amstrad_NC100","Amstrad_NC150","Amstrad_NC200","Amstrad_PDA600","Amstrad_Integra","Amstrad_MegaPC","Amstrad_PC4386SX","Computer_Devices_DOT","Amstrad_CPC_472_ES","Amstrad_CPC_472_UK","Amstrad_PCW_10","Amstrad_PCW_16","Amstrad_PCW_8512","Amstrad_PCW_9256","Amstrad_PCW_9512Plus","Amstrad_PC1512DD_HD10","Amstrad_PC1512DD_HD20","Amstrad_PC1512DD_SD","Amstrad_PC1640_DD","Amstrad_PC1640_HD20","Amstrad_PC1640_HD30","Amstrad_PC1640_SD","Amstrad_PPC512_D","Amstrad_PPC512_S","Amstrad_PPC640_D","Amstrad_PPC640_S","Amstrad_PC20","Sinclair_APC386SX","Sinclair_PC200","Sinclair_PC500","Elektronika_BK0010","Gradiente_Expert_XP800","Microbee_PC85","TRS-80_Model_100","Epson_HX20","Toshiba_T1100","IBM_ThinkPad_700C","Kaypro_II","Compaq_Portable","Compaq_Deskpro_386","Tandy_1000","Amstrad_PC1512DD","NEC_PC8801mkIISR","NEC_PC9801","Fujitsu_FMTowns_1989","Olivetti_P101","Xerox_Alto","R2E_Micral_N","IBM_5100","HP_85","Philips_VG-8000_Philips","Philips_VG-8000_Phonola","Philips_VG-8010_Philips","Philips_VG-8010_Phonola","Philips_VG-8010_FR","Philips_NMS8220","Philips_VG-8235_Philips","Philips_VG-8235_Phonola","Philips_NMS8245_Philips","Philips_NMS8245_Phonola","Philips_NMS8280_Philips","Philips_NMS8280_Phonola","Philips_NMS8280_Singolo","Philips_NMS8250_8255","Philips_VG-8020_Phonola","Philips_VG5000_Philips","Philips_VG5000_Radiola","Philips_VG5000_Schneider","Philips_P2000T","Philips_P2000M","Philips_P2000C","Philips_YES","Philips_NMS9100_XT_9105","Philips_NMS9100_XT_9110","Philips_NMS9100_XT_9111","Philips_NMS9100_AT_9120","Philips_NMS9100_AT_9126","Nintendo_Satellaview","Nintendo_PokemonMini_Blue","Nintendo_PokemonMini_Purple","Nintendo_PokemonMini_Green","Nintendo_GWBoxing","Nintendo_GWBros","Nintendo_GWZelda","Nintendo_GWMario","Nintendo_GWOctopus","Nintendo_GWBall","Nintendo_ComputerTV","Nintendo_Block","Nintendo_CTG15","Nintendo_CTG6_S","Nintendo_CTG6_V","Nintendo_iQue","Nintendo_SFCMini","Nintendo_SNESMiniUS","Nintendo_SNESMini","Nintendo_SNES101","Nintendo_SFCJr","Nintendo_SNESUS","Nintendo_SFC","Nintendo_NES101","Nintendo_AVFamicom","Nintendo_NESMini","Nintendo_FamicomMini","Nintendo_DiskSystem","Nintendo_WiiU_Basic","Nintendo_WiiU_Premium","Nintendo_Wii_White","Nintendo_Wii_Black","Nintendo_Wii_Red","Nintendo_Wii_Family","Nintendo_Wii_Blue","Nintendo_Wii_Mini","Nintendo_Micro_Silver","Nintendo_Micro_Black","Nintendo_Micro_Pink","Nintendo_Micro_FC","Nintendo_GBASP_Cobalt","Nintendo_GBASP_Silver","Nintendo_GBASP_Classic","Nintendo_GBASP_Pearl","Nintendo_GBASP_Graphite","Nintendo_GameBoyLight_Gold","Nintendo_GameBoyLight_SilverLight","Nintendo_GameBoyPocket_Silver","Nintendo_GameBoyPocket_Red","Nintendo_GameBoyPocket_Black","Nintendo_New2DSXL_Black","Nintendo_New2DSXL_White","Nintendo_New3DSXL_Blue","Nintendo_New3DSXL_Black","Nintendo_New3DS_White","Nintendo_New3DS_Black","Nintendo_2DS_Blue","Nintendo_2DS_Red","Nintendo_3DSXL_Red","Nintendo_3DSXL_Blue","Nintendo_3DS_Aqua","Nintendo_3DS_Black","Nintendo_DSiXL_Wine","Nintendo_DSiXL_Brown","Nintendo_DSi_Black","Nintendo_DSi_White","Nintendo_DSi_Blue","Nintendo_DSLite_White","Nintendo_DSLite_Black","Nintendo_DSLite_Pink","Nintendo_DS_Silver","Nintendo_DS_Blue","Nintendo_Switch2_Launch","Nintendo_Switch2_Pastel","Nintendo_Switch2_Deep","Nintendo_Switch2_Zelda","Nintendo_SwitchOLED_White","Nintendo_SwitchOLED_Neon","Nintendo_SwitchOLED_Kingdom","Nintendo_SwitchOLED_Mario","Nintendo_SwitchLite_Turquoise","Nintendo_SwitchLite_Grey","Nintendo_SwitchLite_Yellow","Nintendo_SwitchLite_Coral","Nintendo_SwitchLite_Blue","Nintendo_SwitchLite_Hyrule","Nintendo_Switch_Neon","Nintendo_Switch_Grey","Nintendo_Switch_Island","Nintendo_GBA_Glacier","Nintendo_GBA_White","Nintendo_GBA_Black","Nintendo_GameCube_Jet","Nintendo_GameCube_Spice","Nintendo_GameCube_Platinum","Nintendo_GameCube_Pearl","Nintendo_GameCube_Player","Nintendo_GameCube_Q","Nintendo_64_Ice","Nintendo_64_Grape","Nintendo_64_Jungle","Nintendo_64_Smoke","Nintendo_64_Fire","Nintendo_64_Watermelon","Nintendo_64_DD","Nintendo_64_PikaBlue","Nintendo_64_PikaOrange","Nintendo_Game_Boy_Red","Nintendo_Game_Boy_Yellow","Nintendo_Game_Boy_Black","Nintendo_Game_Boy_Green","Nintendo_Game_Boy_Blue","Nintendo_Game_Boy_Clear","Microsoft_XboxAlly_White","Microsoft_XboxAlly_X","Microsoft_XboxAlly_X20","Microsoft_XboxSeriesX_Black","Microsoft_XboxSeriesX_Digital","Microsoft_XboxSeriesX_Galaxy","Microsoft_XboxSeriesX_Halo","Microsoft_XboxSeriesX_X25","Microsoft_XboxSeriesS_White","Microsoft_XboxSeriesS_Carbon","Microsoft_XboxOneX_Black","Microsoft_XboxOneX_Scorpio","Microsoft_XboxOneX_White","Microsoft_XboxOneX_Gold","Microsoft_XboxOneS_White","Microsoft_XboxOneS_Blue","Microsoft_XboxOneS_Grey","Microsoft_XboxOneS_Military","Microsoft_XboxOneS_Digital","Microsoft_XboxOne_DayOne","Microsoft_XboxOne_White","Microsoft_XboxOne_AW","Microsoft_XboxOne_Elite","Microsoft_XboxOne_Forza","Microsoft_Xbox360E_Black","Microsoft_Xbox360E_Blue","Microsoft_Xbox360S_Gloss","Microsoft_Xbox360S_Matte","Microsoft_Xbox360S_White","Microsoft_Xbox360S_StarWars","Microsoft_Xbox360_Core","Microsoft_Xbox360_Pro","Microsoft_Xbox360_Arcade","Microsoft_Xbox360_Elite","Microsoft_Xbox360_Halo","Microsoft_Xbox360_Red","Microsoft_Xbox_Skeleton","Microsoft_Xbox_Crystal","Microsoft_Xbox_Halo","Microsoft_Xbox_Kasumi","Sony_XperiaPlay_Black","Sony_XperiaPlay_White","Sony_PocketStation_White","Sony_PocketStation_Crystal","Sony_Portal_White","Sony_Portal_Anniversary","Sony_Portal_Black","Sony_VitaTV_JP","Sony_VitaTV_TV","Sony_Vita_OLED","Sony_Vita_3G","Sony_Vita_Slim","Sony_Vita_Aqua","Sony_PSPgo_Black","Sony_PSPgo_White","Sony_PSP_1000","Sony_PSP_2000","Sony_PSP_3000","Sony_PSP_Red","Sony_PSP_Blue","Sony_PSP_Street","Sony_PSP_Ice","Sony_PlayStation5_Disc","Sony_PlayStation5_Digital","Sony_PlayStation5_Slim","Sony_PlayStation5_SlimDigital","Sony_PlayStation5_Matte","Sony_PlayStation5_Slim30","Sony_PlayStation5_Pro","Sony_PlayStation5_ProDrive","Sony_PlayStation5_Pro30","Sony_PlayStation4_Original","Sony_PlayStation4_Matte","Sony_PlayStation4_Anniversary","Sony_PlayStation4_Slim","Sony_PlayStation4_Glacier","Sony_PlayStation4_Pro","Sony_PlayStation4_Million","Sony_PlayStation3_60GB","Sony_PlayStation3_20GB","Sony_PlayStation3_White","Sony_PlayStation3_Slim","Sony_PlayStation3_SuperSlim","Sony_PlayStation3_Garnet","Sony_Bravia","Sony_PSX","Sony_Classic","Sony_OneLCD","Sony_One","Sony_PlayStation2_JP","Sony_PlayStation2_Silver","Sony_PlayStation2_Slim","Sony_PlayStation2_Slim90000","Sony_PlayStation_Yaroze","Sony_PlayStation_DualShock","Tiger_GameCom_Original","Tiger_GameCom_PocketPro","Casio_Loopy","Sega_MultiMega_PAL","Sega_MultiMega_CDX","Bandai_Playdia","Pioneer_LaserActive_Sega","Pioneer_LaserActive_NEC","Sega_Pico","Fujitsu_FM_Towns_Marty","Watara_Supervision_Original","Watara_Supervision_QuickShot","NEC_Handheld_GT","NEC_Handheld_Express","NEC_SuperGrafx","Sharp_Twin_Famicom_Red","Sharp_Twin_Famicom_Black","Casio_PV1000","Entex_Adventure_Vision","Arcadia_Leonardo","Arcadia_Emerson","Epoch_Cassette_Vision","MB_Microvision","Nintendo_Racing_112","Interton_VC4000","Bally_Arcade_Professional","Bally_Arcade_Astrocade","RCA_Studio_II","Nintendo_GBA","Microsoft_Xbox","Nintendo_GameCube","SNK_Neo_Geo_Pocket_Color","Bandai_WonderSwan","Nintendo_GBC_Atomic","Nintendo_GBC_Berry","Nintendo_GBC_Grape","Nintendo_GBC_Kiwi","Nintendo_GBC_Dandelion","Nintendo_GBC_Teal","Sega_Nomad","Atari_Lynx_I","Atari_Lynx_II","Nintendo_GW_DK52","Nintendo_Virtual_Boy","Bandai_Pippin_Atmark","Bandai_Pippin_World","SNK_Neo_Geo_CD_Front","SNK_Neo_Geo_CD_Top","SNK_Neo_Geo_CD_CDZ","Philips_CDi_450","Panasonic_3DO_FZ1","Panasonic_3DO_FZ10","Atari_Jaguar_Base","Atari_Jaguar_CD","Amstrad_GX4000","Atari_7800","Sega_SG1000","Atari_5200","Coleco_Telstar_Arcade","Fairchild_Channel_F","Atari_Home_Pong","Zanussi_Ping_O_Tronic","Sega_Dreamcast","Sega_Saturn","Nintendo_64","Sony_PlayStation2","Sony_PlayStation","GCE_Vectrex","Sega_Game_Gear","Nintendo_Game_Boy","SNK_Neo_Geo_AES","Nintendo_SNES","Sega_Mega_Drive","NEC_PC_Engine","Sega_Master_System","Nintendo_NES","Nintendo_Famicom","Mattel_Aquarius","ColecoVision","Mattel_Intellivision","Philips_G7000","Magnavox_Odyssey","Atari_2600_Heavy","Atari_2600_Woody","Atari_2600_Vader","Atari_2600_Jr","Cambridge_Z88","Sharp_MZ2500","Sharp_MZ80B","IBM_PS2_70","IBM_PS2_60","Olivetti_Quaderno","Olivetti_M240","Olivetti_M28","Olivetti_M15Plus","Sun_Ultra_1","Sun_SPARCstation_20","Sun_SPARCstation_10","Sun_SPARCstation_IPC","Sun_SPARCstation_1","Sun_3_60","SGI_Indigo2Impact","SGI_Indy","SGI_Indigo2","SGI_Indigo","SGI_Personal_IRIS_4D35","Sharp_CompactXVI","Sharp_X68000","Sharp_X1","Sharp_MZ821","Sharp_MZ721","Sharp_MZ80K","IBM_PS2_80","IBM_PS2_50","IBM_PS2_30","IBM_5170","IBM_5155","IBM_PCjr_4860","IBM_5160","IBM_5150","Panasonic_FSA1GT","Panasonic_FSA1WX","Sony_HBF1XD","Philips_NMS8250","Yamaha_CX5M","Sony_HB75P","Olivetti_Prodest_PC1","Olivetti_M15","Olivetti_M21","Olivetti_M24","Olivetti_M10","Olivetti_M20","Enterprise_128","Enterprise_64","IMSAI_8080","MITS_Altair_8800","Apple_IIGS","Apple_IIIPlus","Apple_III","Apple_IIPlus","Apple_II","Apple_1","Osborne_Vixen","Osborne_Executive","Osborne_1_Beige","Osborne_1_A","Oric_Telestrat","Dragon_64","Jupiter_Ace","Commodore_CBM_256_80","Commodore_CBM_128_80","Commodore_MMF_9000","Commodore_SuperPET","Commodore_CBM_8096SK_Filetti","Commodore_CBM_8096SK_CBM","Commodore_PET_4016","Commodore_CBM_4032B","Commodore_CBM_4032","Commodore_CBM_4016","Commodore_CBM_4008","Commodore_CBM_3032","Commodore_CBM_3016","Commodore_CBM_3008","Commodore_PET_2001B","Commodore_PET_2001N_8N","Commodore_PET_2001N_16N","Commodore_PET_2001N_32N","Commodore_PET_2001_Sanyo","Commodore_PET_2001_Blue","Commodore_PET_2001_Black","Commodore_PET_2001_JP","Commodore_B128","Commodore_CBM_720","Commodore_CBM_710","Commodore_CBM_610","Commodore_CBM_8296D","Commodore_CBM_8296","Commodore_CBM_8032SK","Commodore_CBM_8096","Commodore_CBM_8032","Commodore_PET_4032","Amstrad_PCW_9512","Amstrad_PCW_8256","Amstrad_CPC_6128Plus","Amstrad_CPC_464Plus","Amstrad_CPC_6128","Amstrad_CPC_664","TRS-80_CoCo3","TRS-80_CoCo2_US_Melted","TRS-80_CoCo2_US_Full","TRS-80_CoCo2_US_Tandy","TRS-80_MC10","TRS-80_White","TRS-80_TDP100","TRS-80_4D","TRS-80_4P","TRS-80_M4_Cassette","TRS-80_M4_Disk","TRS-80_M4_Dual","TRS-80_M3_Cassette","TRS-80_M3_Disk","TRS-80_M3_Dual","TRS-80_Expanded","NeXTstationTurboColor","NeXTstationTurbo","NeXTstationColor","NeXTstation","NeXTcubeTurbo","NeXTcube","NeXT_Computer","Thomson_TO9plus","Thomson_TO9","Thomson_TO8D","Thomson_TO8","Thomson_MO6","Thomson_MO5NR","Thomson_MO5E_Export","Thomson_MO5E_Etendu","Thomson_MO5_Gomma","Thomson_MO5_Meccanico","Thomson_MO5_Platini","Thomson_TO770_Gomma","Thomson_TO770_Meccanico","Thomson_TO7","Olivetti_Prodest_PC_128","Acorn_A7000plus","Acorn_RiscPC_StrongARM","Acorn_A7000","Acorn_RiscPC_700","Acorn_RiscPC_Duo600","Acorn_RiscPC_600","Acorn_A4000","Acorn_A3020","Acorn_A3010","Acorn_A4","Acorn_A5000","Acorn_Archimedes_A540","Acorn_A3000","Acorn_Archimedes_A440rev1","Acorn_Archimedes_A420rev1","Acorn_Archimedes_A410rev1","Acorn_Archimedes_A440","Acorn_Archimedes_A310","Acorn_Archimedes_A305","BBC_Export_US","BBC_Export_DE","Acorn_Elk_Plus3","Acorn_Elk_Plus1","BBC_Master_AIV","Olivetti_Prodest_PC_128S","BBC_Master_Compact","BBC_Master_512","BBC_Master_ET","BBC_Master_Turbo","BBC_Master_128","BBC_Bplus_128","BBC_Bplus_64","BBC_Model_A","Acorn_Atom","PowerBook_DuoDockII_280c","PowerBook_DuoDock_230","PowerBook_JLPGA_170","Macintosh_XL","Lisa_1","Lisa_2","Lisa_2_5","Lisa_2_10","Mac_mini_G4","iMac_G5_17","iMac_G5_20","iMac_G5_iSight_17","iMac_G5_iSight_20","eMac_700","eMac_1420","iMac_G4_15","iMac_G4_17","iMac_G4_20","iBook_G4_12","iBook_G4_14","iBook_G3_12","iBook_G3_14","iBook_Clamshell_Blueberry","iBook_Clamshell_Tangerine","iBook_Clamshell_SE_Graphite","iBook_Clamshell_FW_Indigo","iBook_Clamshell_FW_Key_Lime","iBook_Clamshell_FW_SE_Graphite","iBook_Clamshell_FW_SE_Key_Lime","iMac_G3_Bondi_Blue","iMac_G3_Tray_Blueberry","iMac_G3_Tray_Lime","iMac_G3_Tray_Tangerine","iMac_G3_Tray_Strawberry","iMac_G3_Tray_Grape","iMac_G3_Slot_Blueberry","iMac_G3_Slot_Lime","iMac_G3_Slot_Tangerine","iMac_G3_Slot_Strawberry","iMac_G3_Slot_Grape","iMac_G3_Graphite","iMac_G3_Indigo","iMac_G3_Ruby","iMac_G3_Sage","iMac_G3_Snow","iMac_G3_Flower_Power","iMac_G3_Blue_Dalmatian","PowerBook_G4_Aluminium_17","PowerBook_G4_Aluminium_15","PowerBook_G4_Aluminium_12","PowerBook_G4_Titanium","PowerBook_G3_Pismo","PowerBook_G3_Lombard","PowerBook_G3_Wallstreet","PowerBook_G3_Kanga","PowerBook_3400c","PowerBook_2400c","PowerBook_1400c","PowerBook_1400cs","PowerBook_5300ce","PowerBook_5300c","PowerBook_5300cs","PowerBook_5300","PowerBook_190cs","PowerBook_190","PowerBook_Duo_2300c","PowerBook_550c","PowerBook_540c","PowerBook_540","PowerBook_520c","PowerBook_520","PowerBook_Duo_280c","PowerBook_Duo_280","PowerBook_Duo_270c","PowerBook_Duo_250","PowerBook_Duo_230","PowerBook_Duo_210","PowerBook_180c","PowerBook_180","PowerBook_165c","PowerBook_165","PowerBook_160","PowerBook_150","PowerBook_145B","PowerBook_145","PowerBook_170","PowerBook_140","PowerBook_100","Macintosh_Portable_M5126","Macintosh_Portable_M5120","Power_Macintosh_G5","Power_Macintosh_G4_Mirrored_Drive_Doors","Power_Macintosh_G4_Quicksilver","Power_Macintosh_G4_Cube","Power_Macintosh_G4_Graphite","Power_Macintosh_G3_Blue_and_White","Power_Macintosh_G3_Minitower","Power_Macintosh_G3_Desktop","Power_Macintosh_6500","Power_Macintosh_4400","Power_Macintosh_9600","Power_Macintosh_8600","Power_Macintosh_9500","Power_Macintosh_8500","Power_Macintosh_7300","Power_Macintosh_7600","Power_Macintosh_7500","Power_Macintosh_7200","Power_Macintosh_8100","Power_Macintosh_7100","Power_Macintosh_6100","Macintosh_Performa_6400","Macintosh_Performa_6360","Macintosh_Performa_6300","Macintosh_Performa_6200","Macintosh_Performa_630","Macintosh_Performa_600","Macintosh_Performa_475","Macintosh_Performa_460","Macintosh_Performa_450","Macintosh_Performa_400","Macintosh_Quadra_630","Macintosh_Centris_660AV","Macintosh_Centris_650","Macintosh_Centris_610","Macintosh_Quadra_650","Macintosh_Quadra_610","Macintosh_Quadra_605","Macintosh_Quadra_660AV","Macintosh_Quadra_840AV","Macintosh_Quadra_800","Macintosh_Quadra_950","Macintosh_Quadra_900","Macintosh_Quadra_700","Macintosh_LC_475","Macintosh_LC_IIIPlus","Macintosh_LC_III","Macintosh_LC_II","Macintosh_LC_originale","Macintosh_IIvx","Macintosh_IIvi","Macintosh_IIsi","Macintosh_IIfx","Macintosh_IIci","Macintosh_IIcx","Macintosh_IIx","Macintosh_II","Power_Macintosh_G3_AIO","Twentieth_Anniversary_Macintosh","Power_Macintosh_5500_225","Power_Macintosh_5500_275","Macintosh_Performa_5400_180","Power_Macintosh_5400_120","Power_Macintosh_5400_180","Power_Macintosh_5300","Power_Macintosh_5200","Macintosh_LC_580","Macintosh_TV","Macintosh_LC_575","Macintosh_LC_550","Macintosh_LC_520","Macintosh_Color_ClassicII","Macintosh_Color_Classic","Macintosh_ClassicII","Macintosh_Classic","Macintosh_SE30","Macintosh_SE_Dual","Macintosh_SE_HD","Macintosh_SE_FDHD","Macintosh_Plus_Beige","Macintosh_Plus_Platino","Macintosh_128K","Macintosh_512Ke","ZX_Spectrum_Portogallo","Timex_Sinclair_1000","Timex_Sinclair_1500","Timex_Sinclair_2068","Timex_Computer_2048","Timex_Computer_2068_Silver","Timex_Computer_2068_Black","ZX_Spectrum_Plus2","ZX_Spectrum_Plus2_AB","ZX_Spectrum_Plus3","ZX_Spectrum_Issue_1","ZX_Spectrum_Plus","Commodore_Educator_64","Commodore_Educator_64_PET","Commodore_Educator_64_4064","Commodore_SX-64","Commodore_VIC-20_1001","Commodore_VIC-20_PET","Commodore_VIC-20_Eurostile","Commodore_128_D","Commodore_128_DCR","Commodore_CDTV","Amiga_CD32","Amiga_4000","Amiga_4000_030","Amiga_4000_T","Amiga_3000","Amiga_3000_UX","Amiga_3000_T","Amiga_2000","Amiga_2000_2500","Amiga_2000_1500","Amiga_1000","Amiga_1200","Amiga_1200_HD","Amiga_600","Amiga_600_HD","Commodore_64_Silver_Label","Commodore_64_C","Commodore_64_C_seconda_serie","Commodore_64_Aldi","Commodore_64_G","Atari_Portfolio","Atari_ATW800","Atari_STacy_1","Atari_STacy_2","Atari_STacy_4","Atari_ST_Book","Atari_Mega_STE","Atari_TT030","Atari_Mega_ST_ST2","Atari_Mega_ST_ST4","Atari_Mega_ST_1","Atari_Mega_ST_2","Atari_Mega_ST_4","Atari_XEGS","Atari_Falcon030","Atari_ST_260ST","Atari_65XE","Atari_130XE","Atari_1200XL","Atari_800XE","Atari_600XL","Atari_800XL","Atari_400","Amiga_500_Prima_serie","Amiga_500","Amiga_500_A500","Amiga_500_Plus","Apple_IIc","Apple_IIc_Plus","Commodore_116","Commodore_16","Oric_Atmos","BBC_Micro","Atari_ST_520ST","Atari_ST_520STplus","Atari_ST_520STM","Atari_ST_520STF","Atari_ST_1040STF","Atari_ST_520STFM","Atari_ST_1040STFM","Atari_ST_1040STE","Atari_ST_520STE","Commodore_128","ZX_Spectrum_128K_Colori_48K","ZX_Spectrum_128K","Commodore_Plus_4","Commodore_VIC-20_VC_Strisce","Commodore_VIC-20_Strisce","Commodore_VIC-20_VC_Color","Commodore_VIC-20_VIC_Color","Commodore_VIC-20_Computer","Commodore_MAX_Machine","ZX81","Acorn_Electron","Philips_VG-8020","Amstrad_CPC_464","TRS-80_Color_Computer_2","TRS-80_Color_Computer_2_64K","TRS-80_Color_Computer_1","TRS-80_Color_Computer_1_Logo_SX","TRS-80_Model_I","TRS-80_Model_I_Keypad","Sinclair_QL","Apple_IIe","Atari_800","TI-99_4A","ZX80","DK_Tronics","Commodore_64","Oric-1","Dragon_32","ZX_Spectrum_48K"];
 const previewIds = [
   "Acorn_A3000",
   "Acorn_A3010",
@@ -8537,6 +8687,7 @@ const previewIds = [
   "Epson_HX20",
   "Epson_PX8",
   "Fairchild_Channel_F",
+  "Fuji_Divers",
   "Fujitsu_FM7",
   "Fujitsu_FM77_FM77",
   "Fujitsu_FM77_FM77AV",
@@ -9242,10 +9393,36 @@ const previewIds = [
   "SNK_Neo_Geo_CD_Top",
   "SNK_Neo_Geo_Pocket_Color",
   "Science_of_Cambridge_MK14",
+  "Sega_32X_Base",
+  "Sega_32X_CD",
   "Sega_Dreamcast",
+  "Sega_Dreamcast_pal",
+  "Sega_Dreamcast_r7",
+  "Sega_Dreamcast_sports",
   "Sega_Game_Gear",
+  "Sega_Game_Gear_coke",
+  "Sega_Game_Gear_kids",
+  "Sega_Game_Gear_white",
+  "Sega_GearMicro_Black",
+  "Sega_GearMicro_Blue",
+  "Sega_GearMicro_Red",
+  "Sega_GearMicro_Yellow",
+  "Sega_MarkIII",
   "Sega_Master_System",
+  "Sega_Master_System_II",
+  "Sega_Master_System_JP",
+  "Sega_MegaCD_II",
+  "Sega_MegaCD_JP",
+  "Sega_MegaCD_US",
+  "Sega_MegaDriveMini_II",
+  "Sega_MegaDriveMini_JP",
+  "Sega_MegaJet",
   "Sega_Mega_Drive",
+  "Sega_Mega_Drive_Genesis",
+  "Sega_Mega_Drive_Genesis3",
+  "Sega_Mega_Drive_GenesisII",
+  "Sega_Mega_Drive_II",
+  "Sega_Mega_Drive_JP",
   "Sega_MultiMega_CDX",
   "Sega_MultiMega_PAL",
   "Sega_Nomad",
@@ -9256,7 +9433,14 @@ const previewIds = [
   "Sega_SC3000_Nero",
   "Sega_SC3000_Rosso",
   "Sega_SG1000",
+  "Sega_SG1000_II",
   "Sega_Saturn",
+  "Sega_Saturn_hi",
+  "Sega_Saturn_jp",
+  "Sega_Saturn_sk",
+  "Sega_Saturn_us1",
+  "Sega_Saturn_us2",
+  "Sega_Saturn_v",
   "Sharp_CompactXVI",
   "Sharp_ExpertPad_7000",
   "Sharp_ExpertPad_7100",
@@ -9459,6 +9643,9 @@ const previewIds = [
   "Toshiba_T5100",
   "Toshiba_T5200",
   "Twentieth_Anniversary_Macintosh",
+  "Victor_Wondermega_M1",
+  "Victor_Wondermega_M2",
+  "Victor_Wondermega_XEYE",
   "Watara_Supervision_Original",
   "Watara_Supervision_QuickShot",
   "Xerox_Alto",
@@ -11473,6 +11660,144 @@ const monitorViews = {
     "path": "SVG/Monitor/Panasonic_FSA1GT_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Panasonic_FSA1GT_monitor.webp"
   },
+  "Sega_Mega_Drive_JP": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Mega_Drive_JP_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Mega_Drive_JP_monitor.webp"
+  },
+  "Sega_Mega_Drive_Genesis": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Mega_Drive_Genesis_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Mega_Drive_Genesis_monitor.webp"
+  },
+  "Sega_Mega_Drive_II": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Mega_Drive_II_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Mega_Drive_II_monitor.webp"
+  },
+  "Sega_Mega_Drive_GenesisII": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Mega_Drive_GenesisII_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Mega_Drive_GenesisII_monitor.webp"
+  },
+  "Sega_Mega_Drive_Genesis3": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Mega_Drive_Genesis3_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Mega_Drive_Genesis3_monitor.webp"
+  },
+  "Sega_MegaCD_JP": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_MegaCD_JP_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_MegaCD_JP_monitor.webp"
+  },
+  "Sega_MegaCD_US": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_MegaCD_US_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_MegaCD_US_monitor.webp"
+  },
+  "Sega_MegaCD_II": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_MegaCD_II_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_MegaCD_II_monitor.webp"
+  },
+  "Sega_32X_Base": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_32X_Base_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_32X_Base_monitor.webp"
+  },
+  "Sega_32X_CD": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_32X_CD_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_32X_CD_monitor.webp"
+  },
+  "Sega_MegaJet": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_MegaJet_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_MegaJet_monitor.webp"
+  },
+  "Victor_Wondermega_M1": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Victor_Wondermega_M1_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Victor_Wondermega_M1_monitor.webp"
+  },
+  "Victor_Wondermega_M2": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Victor_Wondermega_M2_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Victor_Wondermega_M2_monitor.webp"
+  },
+  "Victor_Wondermega_XEYE": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Victor_Wondermega_XEYE_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Victor_Wondermega_XEYE_monitor.webp"
+  },
+  "Sega_Saturn_us1": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Saturn_us1_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Saturn_us1_monitor.webp"
+  },
+  "Sega_Saturn_us2": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Saturn_us2_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Saturn_us2_monitor.webp"
+  },
+  "Sega_Saturn_jp": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Saturn_jp_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Saturn_jp_monitor.webp"
+  },
+  "Sega_Saturn_sk": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Saturn_sk_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Saturn_sk_monitor.webp"
+  },
+  "Sega_Saturn_v": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Saturn_v_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Saturn_v_monitor.webp"
+  },
+  "Sega_Saturn_hi": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Saturn_hi_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Saturn_hi_monitor.webp"
+  },
+  "Sega_Dreamcast_pal": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Dreamcast_pal_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Dreamcast_pal_monitor.webp"
+  },
+  "Sega_Dreamcast_sports": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Dreamcast_sports_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Dreamcast_sports_monitor.webp"
+  },
+  "Sega_Dreamcast_r7": {
+    "display": "KX14",
+    "name": "Sony KX-14CP1",
+    "path": "SVG/Monitor/Sega_Dreamcast_r7_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Dreamcast_r7_monitor.webp"
+  },
   "Nintendo_Wii_Mini": {
     "display": "KX14",
     "name": "Sony KX-14CP1",
@@ -13303,6 +13628,12 @@ const monitorViews = {
     "path": "SVG/Monitor/Timex_Computer_2068_Silver_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Timex_Computer_2068_Silver_monitor.webp"
   },
+  "Sega_Master_System_II": {
+    "display": "Ferguson",
+    "name": "Ferguson TX",
+    "path": "SVG/Monitor/Sega_Master_System_II_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Master_System_II_monitor.webp"
+  },
   "Interton_VC4000": {
     "display": "Ferguson",
     "name": "Ferguson TX",
@@ -13524,6 +13855,24 @@ const monitorViews = {
     "name": "Sony Trinitron",
     "path": "SVG/Monitor/Timex_Sinclair_2068_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/Timex_Sinclair_2068_monitor.webp"
+  },
+  "Sega_SG1000_II": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Sega_SG1000_II_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_SG1000_II_monitor.webp"
+  },
+  "Sega_MarkIII": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Sega_MarkIII_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_MarkIII_monitor.webp"
+  },
+  "Sega_Master_System_JP": {
+    "display": "Trinitron",
+    "name": "Sony Trinitron",
+    "path": "SVG/Monitor/Sega_Master_System_JP_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_Master_System_JP_monitor.webp"
   },
   "Nintendo_DiskSystem": {
     "display": "Trinitron",
@@ -14010,6 +14359,18 @@ const monitorViews = {
     "name": "Tandy CM-8",
     "path": "SVG/Monitor/TRS-80_CoCo3_monitor.svg",
     "thumb": "gallery/thumbs/Monitor/TRS-80_CoCo3_monitor.webp"
+  },
+  "Sega_MegaDriveMini_JP": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sega_MegaDriveMini_JP_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_MegaDriveMini_JP_monitor.webp"
+  },
+  "Sega_MegaDriveMini_II": {
+    "display": "Wide",
+    "name": "TV LCD 16:9",
+    "path": "SVG/Monitor/Sega_MegaDriveMini_II_monitor.svg",
+    "thumb": "gallery/thumbs/Monitor/Sega_MegaDriveMini_II_monitor.webp"
   },
   "Nintendo_Switch_Neon": {
     "display": "Wide",
@@ -23840,6 +24201,470 @@ const powerViews = {
     "label": "Extended Color BASIC 2.0 · 256 × 192",
     "thumb": "gallery/thumbs/Accesi/TRS-80_CoCo3_monitor_acceso.webp"
   },
+  "SVG/Sega_SG1000_II.svg": {
+    "path": "SVG/Accesi/Sega_SG1000_II_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_SG1000_II_acceso.webp"
+  },
+  "SVG/Monitor/Sega_SG1000_II_monitor.svg": {
+    "path": "SVG/Accesi/Sega_SG1000_II_monitor_acceso.svg",
+    "label": "SG-1000 · isole vulcaniche · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Sega_SG1000_II_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_SG1000_II_console.svg": {
+    "path": "SVG/Accesi/Sega_SG1000_II_console_acceso.svg"
+  },
+  "SVG/Sega_MarkIII.svg": {
+    "path": "SVG/Accesi/Sega_MarkIII_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_MarkIII_acceso.webp"
+  },
+  "SVG/Monitor/Sega_MarkIII_monitor.svg": {
+    "path": "SVG/Accesi/Sega_MarkIII_monitor_acceso.svg",
+    "label": "Master System · la valle · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Sega_MarkIII_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_MarkIII_console.svg": {
+    "path": "SVG/Accesi/Sega_MarkIII_console_acceso.svg"
+  },
+  "SVG/Sega_Master_System_JP.svg": {
+    "path": "SVG/Accesi/Sega_Master_System_JP_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Master_System_JP_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Master_System_JP_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Master_System_JP_monitor_acceso.svg",
+    "label": "Master System · la valle · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Sega_Master_System_JP_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Master_System_JP_console.svg": {
+    "path": "SVG/Accesi/Sega_Master_System_JP_console_acceso.svg"
+  },
+  "SVG/Sega_Master_System_II.svg": {
+    "path": "SVG/Accesi/Sega_Master_System_II_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Master_System_II_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Master_System_II_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Master_System_II_monitor_acceso.svg",
+    "label": "Master System · la valle · 256 × 192",
+    "thumb": "gallery/thumbs/Accesi/Sega_Master_System_II_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Master_System_II_console.svg": {
+    "path": "SVG/Accesi/Sega_Master_System_II_console_acceso.svg"
+  },
+  "SVG/Sega_Mega_Drive_JP.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_JP_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_JP_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Mega_Drive_JP_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_JP_monitor_acceso.svg",
+    "label": "Mega Drive · gara costiera · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_JP_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Mega_Drive_JP_console.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_JP_console_acceso.svg"
+  },
+  "SVG/Sega_Mega_Drive_Genesis.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_Genesis_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_Genesis_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Mega_Drive_Genesis_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_Genesis_monitor_acceso.svg",
+    "label": "Mega Drive · gara costiera · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_Genesis_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Mega_Drive_Genesis_console.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_Genesis_console_acceso.svg"
+  },
+  "SVG/Sega_Mega_Drive_II.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_II_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_II_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Mega_Drive_II_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_II_monitor_acceso.svg",
+    "label": "Mega Drive · gara costiera · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_II_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Mega_Drive_II_console.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_II_console_acceso.svg"
+  },
+  "SVG/Sega_Mega_Drive_GenesisII.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_GenesisII_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_GenesisII_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Mega_Drive_GenesisII_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_GenesisII_monitor_acceso.svg",
+    "label": "Mega Drive · gara costiera · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_GenesisII_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Mega_Drive_GenesisII_console.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_GenesisII_console_acceso.svg"
+  },
+  "SVG/Sega_Mega_Drive_Genesis3.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_Genesis3_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_Genesis3_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Mega_Drive_Genesis3_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_Genesis3_monitor_acceso.svg",
+    "label": "Mega Drive · gara costiera · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_Mega_Drive_Genesis3_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Mega_Drive_Genesis3_console.svg": {
+    "path": "SVG/Accesi/Sega_Mega_Drive_Genesis3_console_acceso.svg"
+  },
+  "SVG/Sega_MegaCD_JP.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_JP_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaCD_JP_acceso.webp"
+  },
+  "SVG/Monitor/Sega_MegaCD_JP_monitor.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_JP_monitor_acceso.svg",
+    "label": "Mega-CD · notte sulla costa · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaCD_JP_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_MegaCD_JP_cdrom.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_JP_cdrom_acceso.svg"
+  },
+  "SVG/More/Sega_MegaCD_JP_console.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_JP_console_acceso.svg"
+  },
+  "SVG/Sega_MegaCD_US.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_US_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaCD_US_acceso.webp"
+  },
+  "SVG/Monitor/Sega_MegaCD_US_monitor.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_US_monitor_acceso.svg",
+    "label": "Mega-CD · notte sulla costa · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaCD_US_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_MegaCD_US_cdrom.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_US_cdrom_acceso.svg"
+  },
+  "SVG/More/Sega_MegaCD_US_console.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_US_console_acceso.svg"
+  },
+  "SVG/Sega_MegaCD_II.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_II_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaCD_II_acceso.webp"
+  },
+  "SVG/Monitor/Sega_MegaCD_II_monitor.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_II_monitor_acceso.svg",
+    "label": "Mega-CD · notte sulla costa · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaCD_II_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_MegaCD_II_cdrom.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_II_cdrom_acceso.svg"
+  },
+  "SVG/More/Sega_MegaCD_II_console.svg": {
+    "path": "SVG/Accesi/Sega_MegaCD_II_console_acceso.svg"
+  },
+  "SVG/Sega_32X_Base.svg": {
+    "path": "SVG/Accesi/Sega_32X_Base_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_32X_Base_acceso.webp"
+  },
+  "SVG/Monitor/Sega_32X_Base_monitor.svg": {
+    "path": "SVG/Accesi/Sega_32X_Base_monitor_acceso.svg",
+    "label": "32X · corsa al crepuscolo · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_32X_Base_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_32X_Base_console.svg": {
+    "path": "SVG/Accesi/Sega_32X_Base_console_acceso.svg"
+  },
+  "SVG/Sega_32X_CD.svg": {
+    "path": "SVG/Accesi/Sega_32X_CD_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_32X_CD_acceso.webp"
+  },
+  "SVG/Monitor/Sega_32X_CD_monitor.svg": {
+    "path": "SVG/Accesi/Sega_32X_CD_monitor_acceso.svg",
+    "label": "32X · corsa al crepuscolo · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_32X_CD_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_32X_CD_cdrom.svg": {
+    "path": "SVG/Accesi/Sega_32X_CD_cdrom_acceso.svg"
+  },
+  "SVG/More/Sega_32X_CD_console.svg": {
+    "path": "SVG/Accesi/Sega_32X_CD_console_acceso.svg"
+  },
+  "SVG/Sega_MegaJet.svg": {
+    "path": "SVG/Accesi/Sega_MegaJet_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaJet_acceso.webp"
+  },
+  "SVG/Monitor/Sega_MegaJet_monitor.svg": {
+    "path": "SVG/Accesi/Sega_MegaJet_monitor_acceso.svg",
+    "label": "Mega Drive · gara costiera · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaJet_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_MegaJet_gamepad.svg": {
+    "path": "SVG/Accesi/Sega_MegaJet_gamepad_acceso.svg"
+  },
+  "SVG/Victor_Wondermega_M1.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_M1_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Victor_Wondermega_M1_acceso.webp"
+  },
+  "SVG/Monitor/Victor_Wondermega_M1_monitor.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_M1_monitor_acceso.svg",
+    "label": "Mega-CD · notte sulla costa · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Victor_Wondermega_M1_monitor_acceso.webp"
+  },
+  "SVG/More/Victor_Wondermega_M1_console.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_M1_console_acceso.svg"
+  },
+  "SVG/Victor_Wondermega_M2.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_M2_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Victor_Wondermega_M2_acceso.webp"
+  },
+  "SVG/Monitor/Victor_Wondermega_M2_monitor.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_M2_monitor_acceso.svg",
+    "label": "Mega-CD · notte sulla costa · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Victor_Wondermega_M2_monitor_acceso.webp"
+  },
+  "SVG/More/Victor_Wondermega_M2_console.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_M2_console_acceso.svg"
+  },
+  "SVG/Victor_Wondermega_XEYE.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_XEYE_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Victor_Wondermega_XEYE_acceso.webp"
+  },
+  "SVG/Monitor/Victor_Wondermega_XEYE_monitor.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_XEYE_monitor_acceso.svg",
+    "label": "Mega-CD · notte sulla costa · 320 × 224",
+    "thumb": "gallery/thumbs/Accesi/Victor_Wondermega_XEYE_monitor_acceso.webp"
+  },
+  "SVG/More/Victor_Wondermega_XEYE_console.svg": {
+    "path": "SVG/Accesi/Victor_Wondermega_XEYE_console_acceso.svg"
+  },
+  "SVG/Sega_Game_Gear_white.svg": {
+    "path": "SVG/Accesi/Sega_Game_Gear_white_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Sega_Game_Gear_white_acceso.webp"
+  },
+  "SVG/More/Sega_Game_Gear_white_schermo.svg": {
+    "path": "SVG/Accesi/Sega_Game_Gear_white_schermo_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/Sega_Game_Gear_coke.svg": {
+    "path": "SVG/Accesi/Sega_Game_Gear_coke_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Sega_Game_Gear_coke_acceso.webp"
+  },
+  "SVG/More/Sega_Game_Gear_coke_schermo.svg": {
+    "path": "SVG/Accesi/Sega_Game_Gear_coke_schermo_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/Sega_Game_Gear_kids.svg": {
+    "path": "SVG/Accesi/Sega_Game_Gear_kids_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Sega_Game_Gear_kids_acceso.webp"
+  },
+  "SVG/More/Sega_Game_Gear_kids_schermo.svg": {
+    "path": "SVG/Accesi/Sega_Game_Gear_kids_schermo_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/Sega_Saturn_us1.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_us1_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_us1_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Saturn_us1_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_us1_monitor_acceso.svg",
+    "label": "Saturn · orbite · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_us1_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Saturn_us1_console.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_us1_console_acceso.svg"
+  },
+  "SVG/Sega_Saturn_us2.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_us2_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_us2_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Saturn_us2_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_us2_monitor_acceso.svg",
+    "label": "Saturn · orbite · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_us2_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Saturn_us2_console.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_us2_console_acceso.svg"
+  },
+  "SVG/Sega_Saturn_jp.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_jp_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_jp_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Saturn_jp_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_jp_monitor_acceso.svg",
+    "label": "Saturn · avvio giapponese · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_jp_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Saturn_jp_console.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_jp_console_acceso.svg"
+  },
+  "SVG/Sega_Saturn_sk.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_sk_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_sk_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Saturn_sk_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_sk_monitor_acceso.svg",
+    "label": "Saturn · avvio giapponese · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_sk_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Saturn_sk_console.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_sk_console_acceso.svg"
+  },
+  "SVG/Sega_Saturn_v.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_v_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_v_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Saturn_v_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_v_monitor_acceso.svg",
+    "label": "Saturn · avvio giapponese · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_v_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Saturn_v_console.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_v_console_acceso.svg"
+  },
+  "SVG/Sega_Saturn_hi.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_hi_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_hi_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Saturn_hi_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_hi_monitor_acceso.svg",
+    "label": "Saturn · avvio giapponese · 640 × 448",
+    "thumb": "gallery/thumbs/Accesi/Sega_Saturn_hi_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Saturn_hi_console.svg": {
+    "path": "SVG/Accesi/Sega_Saturn_hi_console_acceso.svg"
+  },
+  "SVG/Sega_Dreamcast_pal.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_pal_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Dreamcast_pal_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Dreamcast_pal_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_pal_monitor_acceso.svg",
+    "label": "Dreamcast · avvio PAL · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sega_Dreamcast_pal_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Dreamcast_pal_console.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_pal_console_acceso.svg"
+  },
+  "SVG/More/Sega_Dreamcast_pal_gamepad.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_pal_gamepad_acceso.svg"
+  },
+  "SVG/Sega_Dreamcast_sports.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_sports_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Dreamcast_sports_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Dreamcast_sports_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_sports_monitor_acceso.svg",
+    "label": "Dreamcast · avvio giapponese · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sega_Dreamcast_sports_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Dreamcast_sports_console.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_sports_console_acceso.svg"
+  },
+  "SVG/More/Sega_Dreamcast_sports_gamepad.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_sports_gamepad_acceso.svg"
+  },
+  "SVG/Sega_Dreamcast_r7.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_r7_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_Dreamcast_r7_acceso.webp"
+  },
+  "SVG/Monitor/Sega_Dreamcast_r7_monitor.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_r7_monitor_acceso.svg",
+    "label": "Dreamcast · avvio giapponese · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Sega_Dreamcast_r7_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_Dreamcast_r7_console.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_r7_console_acceso.svg"
+  },
+  "SVG/More/Sega_Dreamcast_r7_gamepad.svg": {
+    "path": "SVG/Accesi/Sega_Dreamcast_r7_gamepad_acceso.svg"
+  },
+  "SVG/Fuji_Divers.svg": {
+    "path": "SVG/Accesi/Fuji_Divers_acceso.svg",
+    "label": "Dreamcast · avvio giapponese · 640 × 480",
+    "thumb": "gallery/thumbs/Accesi/Fuji_Divers_acceso.webp"
+  },
+  "SVG/More/Fuji_Divers_comandi.svg": {
+    "path": "SVG/Accesi/Fuji_Divers_comandi_acceso.svg",
+    "label": "Dreamcast · avvio giapponese · 640 × 480"
+  },
+  "SVG/More/Fuji_Divers_gamepad.svg": {
+    "path": "SVG/Accesi/Fuji_Divers_gamepad_acceso.svg"
+  },
+  "SVG/More/Fuji_Divers_schermo.svg": {
+    "path": "SVG/Accesi/Fuji_Divers_schermo_acceso.svg",
+    "label": "Dreamcast · avvio giapponese · 640 × 480"
+  },
+  "SVG/Sega_MegaDriveMini_JP.svg": {
+    "path": "SVG/Accesi/Sega_MegaDriveMini_JP_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaDriveMini_JP_acceso.webp"
+  },
+  "SVG/Monitor/Sega_MegaDriveMini_JP_monitor.svg": {
+    "path": "SVG/Accesi/Sega_MegaDriveMini_JP_monitor_acceso.svg",
+    "label": "Mega Drive Mini · raccolta · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaDriveMini_JP_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_MegaDriveMini_JP_console.svg": {
+    "path": "SVG/Accesi/Sega_MegaDriveMini_JP_console_acceso.svg"
+  },
+  "SVG/Sega_MegaDriveMini_II.svg": {
+    "path": "SVG/Accesi/Sega_MegaDriveMini_II_acceso.svg",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaDriveMini_II_acceso.webp"
+  },
+  "SVG/Monitor/Sega_MegaDriveMini_II_monitor.svg": {
+    "path": "SVG/Accesi/Sega_MegaDriveMini_II_monitor_acceso.svg",
+    "label": "Mega Drive Mini · raccolta · 1280 × 720",
+    "thumb": "gallery/thumbs/Accesi/Sega_MegaDriveMini_II_monitor_acceso.webp"
+  },
+  "SVG/More/Sega_MegaDriveMini_II_console.svg": {
+    "path": "SVG/Accesi/Sega_MegaDriveMini_II_console_acceso.svg"
+  },
+  "SVG/Sega_GearMicro_Black.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Black_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Sega_GearMicro_Black_acceso.webp"
+  },
+  "SVG/More/Sega_GearMicro_Black_comandi.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Black_comandi_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/More/Sega_GearMicro_Black_schermo.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Black_schermo_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/Sega_GearMicro_Blue.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Blue_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Sega_GearMicro_Blue_acceso.webp"
+  },
+  "SVG/More/Sega_GearMicro_Blue_comandi.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Blue_comandi_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/More/Sega_GearMicro_Blue_schermo.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Blue_schermo_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/Sega_GearMicro_Yellow.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Yellow_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Sega_GearMicro_Yellow_acceso.webp"
+  },
+  "SVG/More/Sega_GearMicro_Yellow_comandi.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Yellow_comandi_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/More/Sega_GearMicro_Yellow_schermo.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Yellow_schermo_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/Sega_GearMicro_Red.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Red_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144",
+    "thumb": "gallery/thumbs/Accesi/Sega_GearMicro_Red_acceso.webp"
+  },
+  "SVG/More/Sega_GearMicro_Red_comandi.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Red_comandi_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
+  "SVG/More/Sega_GearMicro_Red_schermo.svg": {
+    "path": "SVG/Accesi/Sega_GearMicro_Red_schermo_acceso.svg",
+    "label": "Game Gear · slalom · 160 × 144"
+  },
   "SVG/Nintendo_Switch_Neon.svg": {
     "path": "SVG/Accesi/Nintendo_Switch_Neon_acceso.svg",
     "label": "Nintendo Switch · menu HOME · 1280 × 720",
@@ -30601,6 +31426,7 @@ const assetVersions = {
   "SVG/Epson_HX20.svg": "55686af38180",
   "SVG/Epson_PX8.svg": "4b9e84e1e8dc",
   "SVG/Fairchild_Channel_F.svg": "2671a340fc5d",
+  "SVG/Fuji_Divers.svg": "30ad83e9ec0b",
   "SVG/Fujitsu_FM7.svg": "69f472a99515",
   "SVG/Fujitsu_FM77_FM77.svg": "90e4f61629d2",
   "SVG/Fujitsu_FM77_FM77AV.svg": "23f1f728002c",
@@ -31306,10 +32132,36 @@ const assetVersions = {
   "SVG/SNK_Neo_Geo_CD_Top.svg": "11e7aab0031a",
   "SVG/SNK_Neo_Geo_Pocket_Color.svg": "62a245aae803",
   "SVG/Science_of_Cambridge_MK14.svg": "0fbc7554958a",
+  "SVG/Sega_32X_Base.svg": "750f0597e936",
+  "SVG/Sega_32X_CD.svg": "3363b1afa0e6",
   "SVG/Sega_Dreamcast.svg": "19595493b022",
+  "SVG/Sega_Dreamcast_pal.svg": "4005ecd371a4",
+  "SVG/Sega_Dreamcast_r7.svg": "01fac19f7fef",
+  "SVG/Sega_Dreamcast_sports.svg": "f89795de707c",
   "SVG/Sega_Game_Gear.svg": "685252c70920",
+  "SVG/Sega_Game_Gear_coke.svg": "12e7ac87f106",
+  "SVG/Sega_Game_Gear_kids.svg": "389756b4ad91",
+  "SVG/Sega_Game_Gear_white.svg": "4c5ef72794cb",
+  "SVG/Sega_GearMicro_Black.svg": "2b18b2bfdaa9",
+  "SVG/Sega_GearMicro_Blue.svg": "fec7eb192a6f",
+  "SVG/Sega_GearMicro_Red.svg": "b9ec7febdfae",
+  "SVG/Sega_GearMicro_Yellow.svg": "05496c5f59df",
+  "SVG/Sega_MarkIII.svg": "f2935e648e29",
   "SVG/Sega_Master_System.svg": "667fafea4d18",
+  "SVG/Sega_Master_System_II.svg": "164a209781f6",
+  "SVG/Sega_Master_System_JP.svg": "10af6ed8ac6e",
+  "SVG/Sega_MegaCD_II.svg": "95b774ffa4b9",
+  "SVG/Sega_MegaCD_JP.svg": "148dfeb2d7de",
+  "SVG/Sega_MegaCD_US.svg": "5425fa1d1b73",
+  "SVG/Sega_MegaDriveMini_II.svg": "59eed1ed340e",
+  "SVG/Sega_MegaDriveMini_JP.svg": "2659f1b05dc0",
+  "SVG/Sega_MegaJet.svg": "c4aa598e2105",
   "SVG/Sega_Mega_Drive.svg": "a894a7254033",
+  "SVG/Sega_Mega_Drive_Genesis.svg": "85617e4450eb",
+  "SVG/Sega_Mega_Drive_Genesis3.svg": "d90f54f8629c",
+  "SVG/Sega_Mega_Drive_GenesisII.svg": "055f5ba98370",
+  "SVG/Sega_Mega_Drive_II.svg": "f752e1748a18",
+  "SVG/Sega_Mega_Drive_JP.svg": "c628b38066a6",
   "SVG/Sega_MultiMega_CDX.svg": "c40b7c8115e9",
   "SVG/Sega_MultiMega_PAL.svg": "f1fb893e66fc",
   "SVG/Sega_Nomad.svg": "9bb6f579c438",
@@ -31320,7 +32172,14 @@ const assetVersions = {
   "SVG/Sega_SC3000_Nero.svg": "bbfb0ae50378",
   "SVG/Sega_SC3000_Rosso.svg": "55830d73e05d",
   "SVG/Sega_SG1000.svg": "c2d301ffa46d",
+  "SVG/Sega_SG1000_II.svg": "f21a12c90a38",
   "SVG/Sega_Saturn.svg": "31d8f3c04e10",
+  "SVG/Sega_Saturn_hi.svg": "1894050b26c1",
+  "SVG/Sega_Saturn_jp.svg": "ae4ad3717e73",
+  "SVG/Sega_Saturn_sk.svg": "b2835b1e15e9",
+  "SVG/Sega_Saturn_us1.svg": "e938cea5c9e6",
+  "SVG/Sega_Saturn_us2.svg": "5572091ef2a9",
+  "SVG/Sega_Saturn_v.svg": "c28185b3361e",
   "SVG/Sharp_CompactXVI.svg": "b0096c53fc9b",
   "SVG/Sharp_ExpertPad_7000.svg": "ef52feecb500",
   "SVG/Sharp_ExpertPad_7100.svg": "4e7cba7072ec",
@@ -31523,6 +32382,9 @@ const assetVersions = {
   "SVG/Toshiba_T5100.svg": "af28e5f50b17",
   "SVG/Toshiba_T5200.svg": "b2f9d73f1332",
   "SVG/Twentieth_Anniversary_Macintosh.svg": "5aff2f64c6b2",
+  "SVG/Victor_Wondermega_M1.svg": "882b11b37243",
+  "SVG/Victor_Wondermega_M2.svg": "677a3dd2501e",
+  "SVG/Victor_Wondermega_XEYE.svg": "f59317a015c4",
   "SVG/Watara_Supervision_Original.svg": "e60bdd84e6c0",
   "SVG/Watara_Supervision_QuickShot.svg": "2691ebcc4e77",
   "SVG/Xerox_Alto.svg": "4d63b899a5fc",
@@ -33042,6 +33904,9 @@ const assetVersions = {
   "SVG/More/Fairchild_Channel_F_console.svg": "3ae76120322c",
   "SVG/More/Fairchild_Channel_F_joystick.svg": "9eb15455b3d8",
   "SVG/More/Fairchild_Channel_F_pannello.svg": "68c40d124746",
+  "SVG/More/Fuji_Divers_comandi.svg": "df592387a238",
+  "SVG/More/Fuji_Divers_gamepad.svg": "12793a11a03a",
+  "SVG/More/Fuji_Divers_schermo.svg": "8ed9a2363ab3",
   "SVG/More/Fujitsu_FM77_FM77AV40_frontale.svg": "cfd61e08b16f",
   "SVG/More/Fujitsu_FM77_FM77AV40_lettore.svg": "4316994a868e",
   "SVG/More/Fujitsu_FM77_FM77AV40_targhetta.svg": "c62c124f65f6",
@@ -37222,16 +38087,96 @@ const assetVersions = {
   "SVG/More/Science_of_Cambridge_MK14_pannello.svg": "4fbd3f4528d1",
   "SVG/More/Science_of_Cambridge_MK14_schermo.svg": "80a699c4f762",
   "SVG/More/Science_of_Cambridge_MK14_tastiera.svg": "c9a1e8992e5d",
+  "SVG/More/Sega_32X_Base_cartuccia.svg": "9e15464f3548",
+  "SVG/More/Sega_32X_Base_console.svg": "e645d4baa113",
+  "SVG/More/Sega_32X_Base_espansione.svg": "9723b324aff4",
+  "SVG/More/Sega_32X_Base_gamepad.svg": "dd886e1bfab3",
+  "SVG/More/Sega_32X_CD_cartuccia.svg": "a324d80221eb",
+  "SVG/More/Sega_32X_CD_cdrom.svg": "5d34a3a2d507",
+  "SVG/More/Sega_32X_CD_console.svg": "af506b5470b6",
+  "SVG/More/Sega_32X_CD_espansione.svg": "529511c0ef42",
+  "SVG/More/Sega_32X_CD_gamepad.svg": "2c892b94fa66",
   "SVG/More/Sega_Dreamcast_console.svg": "612435ec7a1d",
   "SVG/More/Sega_Dreamcast_frontale.svg": "9f11baf51353",
   "SVG/More/Sega_Dreamcast_gamepad.svg": "8f1af665ca52",
   "SVG/More/Sega_Dreamcast_logo.svg": "681dbe38251b",
+  "SVG/More/Sega_Dreamcast_pal_console.svg": "c667188702b0",
+  "SVG/More/Sega_Dreamcast_pal_frontale.svg": "601cd086cb66",
+  "SVG/More/Sega_Dreamcast_pal_gamepad.svg": "0ae80b8d0998",
+  "SVG/More/Sega_Dreamcast_pal_logo.svg": "e8e8f4697042",
+  "SVG/More/Sega_Dreamcast_r7_console.svg": "6b501f8ae78e",
+  "SVG/More/Sega_Dreamcast_r7_frontale.svg": "b7cc72ca850e",
+  "SVG/More/Sega_Dreamcast_r7_gamepad.svg": "1b38c039e3db",
+  "SVG/More/Sega_Dreamcast_r7_logo.svg": "604808dd2e12",
+  "SVG/More/Sega_Dreamcast_sports_console.svg": "775d9836b881",
+  "SVG/More/Sega_Dreamcast_sports_frontale.svg": "614d836b5a5d",
+  "SVG/More/Sega_Dreamcast_sports_gamepad.svg": "dd558888a248",
+  "SVG/More/Sega_Dreamcast_sports_logo.svg": "7d815085745b",
+  "SVG/More/Sega_Game_Gear_coke_comandi.svg": "a076ed76168c",
+  "SVG/More/Sega_Game_Gear_coke_cursori.svg": "a7a148d386f3",
+  "SVG/More/Sega_Game_Gear_coke_schermo.svg": "558e13a5c472",
   "SVG/More/Sega_Game_Gear_comandi.svg": "7deb8c9e0cc0",
   "SVG/More/Sega_Game_Gear_cursori.svg": "f77b995c2257",
+  "SVG/More/Sega_Game_Gear_kids_comandi.svg": "7feef292de1b",
+  "SVG/More/Sega_Game_Gear_kids_cursori.svg": "c441bb1fbb85",
+  "SVG/More/Sega_Game_Gear_kids_schermo.svg": "b7e4db3ac89a",
   "SVG/More/Sega_Game_Gear_schermo.svg": "62c252e9f5e5",
+  "SVG/More/Sega_Game_Gear_white_comandi.svg": "5fd96584277c",
+  "SVG/More/Sega_Game_Gear_white_cursori.svg": "3b60bb7fbc9b",
+  "SVG/More/Sega_Game_Gear_white_schermo.svg": "9d920ce0fd68",
+  "SVG/More/Sega_GearMicro_Black_comandi.svg": "dae6fdb26164",
+  "SVG/More/Sega_GearMicro_Black_schermo.svg": "a55c0037c650",
+  "SVG/More/Sega_GearMicro_Blue_comandi.svg": "46ca629a04c1",
+  "SVG/More/Sega_GearMicro_Blue_schermo.svg": "5fdec7626bf6",
+  "SVG/More/Sega_GearMicro_Red_comandi.svg": "f6805e7e507a",
+  "SVG/More/Sega_GearMicro_Red_schermo.svg": "afe9164c584b",
+  "SVG/More/Sega_GearMicro_Yellow_comandi.svg": "4d84f81ae10c",
+  "SVG/More/Sega_GearMicro_Yellow_schermo.svg": "c21370c4532a",
+  "SVG/More/Sega_MarkIII_cartuccia.svg": "1a34d4d7aaf5",
+  "SVG/More/Sega_MarkIII_console.svg": "f468ccd07b6c",
+  "SVG/More/Sega_MarkIII_gamepad.svg": "391d45d982ca",
+  "SVG/More/Sega_Master_System_II_cartuccia.svg": "b3f6b2dc2759",
+  "SVG/More/Sega_Master_System_II_console.svg": "59353318781d",
+  "SVG/More/Sega_Master_System_II_gamepad.svg": "9fcdaa5d2961",
+  "SVG/More/Sega_Master_System_JP_console.svg": "b8303e94f5a2",
+  "SVG/More/Sega_Master_System_JP_gamepad.svg": "bc7942c0aab3",
+  "SVG/More/Sega_Master_System_JP_pannello.svg": "5919a7125d39",
   "SVG/More/Sega_Master_System_console.svg": "bdb5487c093d",
   "SVG/More/Sega_Master_System_gamepad.svg": "cfc8611f143c",
   "SVG/More/Sega_Master_System_pannello.svg": "181b9ec760b0",
+  "SVG/More/Sega_MegaCD_II_cartuccia.svg": "bb0e019f6d68",
+  "SVG/More/Sega_MegaCD_II_cdrom.svg": "e90ef3ab681a",
+  "SVG/More/Sega_MegaCD_II_console.svg": "a7ae6b1f8756",
+  "SVG/More/Sega_MegaCD_II_gamepad.svg": "796dabf80067",
+  "SVG/More/Sega_MegaCD_JP_cartuccia.svg": "b807a92fb615",
+  "SVG/More/Sega_MegaCD_JP_cdrom.svg": "eb9f862bf8d8",
+  "SVG/More/Sega_MegaCD_JP_console.svg": "6b5a698d7f4f",
+  "SVG/More/Sega_MegaCD_JP_gamepad.svg": "9dd9c18d845c",
+  "SVG/More/Sega_MegaCD_US_cartuccia.svg": "a1ac677e02ec",
+  "SVG/More/Sega_MegaCD_US_cdrom.svg": "76e472fa3b41",
+  "SVG/More/Sega_MegaCD_US_console.svg": "ee345a3ad2c0",
+  "SVG/More/Sega_MegaCD_US_gamepad.svg": "639ab1490f2b",
+  "SVG/More/Sega_MegaDriveMini_II_cartuccia.svg": "dec518a0473e",
+  "SVG/More/Sega_MegaDriveMini_II_console.svg": "0c0bdf3de477",
+  "SVG/More/Sega_MegaDriveMini_II_gamepad.svg": "6427525bb5a6",
+  "SVG/More/Sega_MegaDriveMini_JP_cartuccia.svg": "0b7f4c9a430f",
+  "SVG/More/Sega_MegaDriveMini_JP_console.svg": "990b33e42999",
+  "SVG/More/Sega_MegaDriveMini_JP_gamepad.svg": "82c3f5eca648",
+  "SVG/More/Sega_MegaJet_gamepad.svg": "af789a32fefe",
+  "SVG/More/Sega_Mega_Drive_Genesis3_console.svg": "ca42cbf8479b",
+  "SVG/More/Sega_Mega_Drive_Genesis3_gamepad.svg": "12197a87721f",
+  "SVG/More/Sega_Mega_Drive_GenesisII_cartuccia.svg": "c1009f0aaa04",
+  "SVG/More/Sega_Mega_Drive_GenesisII_console.svg": "4ff03bdbb48b",
+  "SVG/More/Sega_Mega_Drive_GenesisII_gamepad.svg": "2e2aadc50f0a",
+  "SVG/More/Sega_Mega_Drive_Genesis_cartuccia.svg": "25259babcd76",
+  "SVG/More/Sega_Mega_Drive_Genesis_console.svg": "74d5d95ffa39",
+  "SVG/More/Sega_Mega_Drive_Genesis_gamepad.svg": "c157c0c5526b",
+  "SVG/More/Sega_Mega_Drive_II_cartuccia.svg": "0282478f3380",
+  "SVG/More/Sega_Mega_Drive_II_console.svg": "94ca6f4a91d6",
+  "SVG/More/Sega_Mega_Drive_II_gamepad.svg": "821cc21acfd3",
+  "SVG/More/Sega_Mega_Drive_JP_cartuccia.svg": "10d7e89a24d5",
+  "SVG/More/Sega_Mega_Drive_JP_console.svg": "e2862e64c804",
+  "SVG/More/Sega_Mega_Drive_JP_gamepad.svg": "9b7aab58450d",
   "SVG/More/Sega_Mega_Drive_cartuccia.svg": "d75edd342922",
   "SVG/More/Sega_Mega_Drive_console.svg": "1277278669ff",
   "SVG/More/Sega_Mega_Drive_frontale.svg": "b6cd11c53aa9",
@@ -37273,13 +38218,34 @@ const assetVersions = {
   "SVG/More/Sega_SC3000_Rosso_pannello.svg": "d512bfb6b97d",
   "SVG/More/Sega_SC3000_Rosso_targhetta.svg": "d1937786c5c2",
   "SVG/More/Sega_SC3000_Rosso_tastiera.svg": "86569152f270",
+  "SVG/More/Sega_SG1000_II_cartuccia.svg": "bdf9b4272258",
+  "SVG/More/Sega_SG1000_II_console.svg": "15f6f38eac89",
+  "SVG/More/Sega_SG1000_II_gamepad.svg": "effbb8451597",
   "SVG/More/Sega_SG1000_console.svg": "46199be7efe5",
   "SVG/More/Sega_SG1000_joystick.svg": "3e9083cfc306",
   "SVG/More/Sega_SG1000_pannello.svg": "422d588d6ab6",
   "SVG/More/Sega_Saturn_console.svg": "a7b77ee4c9b7",
   "SVG/More/Sega_Saturn_gamepad.svg": "79b569ae1603",
+  "SVG/More/Sega_Saturn_hi_console.svg": "63972d8843e7",
+  "SVG/More/Sega_Saturn_hi_gamepad.svg": "d66c06619319",
+  "SVG/More/Sega_Saturn_hi_logo.svg": "ff836bb02c7c",
+  "SVG/More/Sega_Saturn_jp_console.svg": "8ae25303fc8e",
+  "SVG/More/Sega_Saturn_jp_gamepad.svg": "a3be493ca0d0",
+  "SVG/More/Sega_Saturn_jp_logo.svg": "04fb03e72b99",
   "SVG/More/Sega_Saturn_logo.svg": "a9b34c55dd7e",
   "SVG/More/Sega_Saturn_pannello.svg": "0a126e018344",
+  "SVG/More/Sega_Saturn_sk_console.svg": "b3f24a83c75c",
+  "SVG/More/Sega_Saturn_sk_gamepad.svg": "520b0d04735a",
+  "SVG/More/Sega_Saturn_sk_logo.svg": "8efa093e4bc7",
+  "SVG/More/Sega_Saturn_us1_console.svg": "2238197c213d",
+  "SVG/More/Sega_Saturn_us1_gamepad.svg": "83dd778ceb24",
+  "SVG/More/Sega_Saturn_us1_logo.svg": "ae2e2e7d52bb",
+  "SVG/More/Sega_Saturn_us2_console.svg": "6dcf690a8baa",
+  "SVG/More/Sega_Saturn_us2_gamepad.svg": "d9916fb7a818",
+  "SVG/More/Sega_Saturn_us2_logo.svg": "9130b9fa4ddb",
+  "SVG/More/Sega_Saturn_v_console.svg": "e23550b07943",
+  "SVG/More/Sega_Saturn_v_gamepad.svg": "44a2f829ffea",
+  "SVG/More/Sega_Saturn_v_logo.svg": "bc58b9e71694",
   "SVG/More/Sharp_CompactXVI_frontale.svg": "c1384126cc4f",
   "SVG/More/Sharp_CompactXVI_mouse.svg": "34f337aad23d",
   "SVG/More/Sharp_CompactXVI_targhetta.svg": "9ec234d20946",
@@ -38074,6 +39040,15 @@ const assetVersions = {
   "SVG/More/Twentieth_Anniversary_Macintosh_tastiera.svg": "7a5b240b34fb",
   "SVG/More/Twentieth_Anniversary_Macintosh_trackpad.svg": "134ab00ee4c9",
   "SVG/More/Twentieth_Anniversary_Macintosh_unita.svg": "113249fb6ad6",
+  "SVG/More/Victor_Wondermega_M1_cdrom.svg": "140afd4579f7",
+  "SVG/More/Victor_Wondermega_M1_console.svg": "f87e15c59c09",
+  "SVG/More/Victor_Wondermega_M1_gamepad.svg": "b579dd60a1a1",
+  "SVG/More/Victor_Wondermega_M2_cdrom.svg": "071e829162e5",
+  "SVG/More/Victor_Wondermega_M2_console.svg": "0080237d3633",
+  "SVG/More/Victor_Wondermega_M2_gamepad.svg": "8e5b2421ac52",
+  "SVG/More/Victor_Wondermega_XEYE_cdrom.svg": "d8156f37f489",
+  "SVG/More/Victor_Wondermega_XEYE_console.svg": "8dd502a526e1",
+  "SVG/More/Victor_Wondermega_XEYE_gamepad.svg": "924a1b257ea6",
   "SVG/More/Watara_Supervision_Original_comandi.svg": "e618cd8f779c",
   "SVG/More/Watara_Supervision_Original_logo.svg": "7a3d973e8a90",
   "SVG/More/Watara_Supervision_Original_schermo.svg": "fea938d38425",
@@ -38989,6 +39964,52 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Panasonic_FSA1WX_monitor.webp": "de35c6f0c49b",
   "SVG/Monitor/Panasonic_FSA1GT_monitor.svg": "33a1b3ade1fd",
   "gallery/thumbs/Monitor/Panasonic_FSA1GT_monitor.webp": "15319cf1be97",
+  "SVG/Monitor/Sega_Mega_Drive_JP_monitor.svg": "bbc515da6d69",
+  "gallery/thumbs/Monitor/Sega_Mega_Drive_JP_monitor.webp": "0b6af97016e7",
+  "SVG/Monitor/Sega_Mega_Drive_Genesis_monitor.svg": "0a0158c8a927",
+  "gallery/thumbs/Monitor/Sega_Mega_Drive_Genesis_monitor.webp": "1e070f8e0915",
+  "SVG/Monitor/Sega_Mega_Drive_II_monitor.svg": "3bcfed9ef38d",
+  "gallery/thumbs/Monitor/Sega_Mega_Drive_II_monitor.webp": "8e7d6075630f",
+  "SVG/Monitor/Sega_Mega_Drive_GenesisII_monitor.svg": "236668c133da",
+  "gallery/thumbs/Monitor/Sega_Mega_Drive_GenesisII_monitor.webp": "4de4e65eb488",
+  "SVG/Monitor/Sega_Mega_Drive_Genesis3_monitor.svg": "49031ed09691",
+  "gallery/thumbs/Monitor/Sega_Mega_Drive_Genesis3_monitor.webp": "61bec3eee68a",
+  "SVG/Monitor/Sega_MegaCD_JP_monitor.svg": "9b83a6d51114",
+  "gallery/thumbs/Monitor/Sega_MegaCD_JP_monitor.webp": "f9df75304af2",
+  "SVG/Monitor/Sega_MegaCD_US_monitor.svg": "ecd4bd565e2e",
+  "gallery/thumbs/Monitor/Sega_MegaCD_US_monitor.webp": "05da9964740c",
+  "SVG/Monitor/Sega_MegaCD_II_monitor.svg": "1f6ce936530c",
+  "gallery/thumbs/Monitor/Sega_MegaCD_II_monitor.webp": "958e374f0058",
+  "SVG/Monitor/Sega_32X_Base_monitor.svg": "8ac2e1491a63",
+  "gallery/thumbs/Monitor/Sega_32X_Base_monitor.webp": "493faf2c3554",
+  "SVG/Monitor/Sega_32X_CD_monitor.svg": "ffa54924395c",
+  "gallery/thumbs/Monitor/Sega_32X_CD_monitor.webp": "7327309e7d89",
+  "SVG/Monitor/Sega_MegaJet_monitor.svg": "83030f981e2f",
+  "gallery/thumbs/Monitor/Sega_MegaJet_monitor.webp": "e4e2dcd4d487",
+  "SVG/Monitor/Victor_Wondermega_M1_monitor.svg": "2de5e1e11893",
+  "gallery/thumbs/Monitor/Victor_Wondermega_M1_monitor.webp": "7ffc6cdb06e2",
+  "SVG/Monitor/Victor_Wondermega_M2_monitor.svg": "ed171b84c4f7",
+  "gallery/thumbs/Monitor/Victor_Wondermega_M2_monitor.webp": "0cc1d6b48ea9",
+  "SVG/Monitor/Victor_Wondermega_XEYE_monitor.svg": "c9979de08c95",
+  "gallery/thumbs/Monitor/Victor_Wondermega_XEYE_monitor.webp": "e748339fce28",
+  "SVG/Monitor/Sega_Saturn_us1_monitor.svg": "f3b49ff368fa",
+  "gallery/thumbs/Monitor/Sega_Saturn_us1_monitor.webp": "fddf3285d15b",
+  "SVG/Monitor/Sega_Saturn_us2_monitor.svg": "fcfcef8a7ba6",
+  "gallery/thumbs/Monitor/Sega_Saturn_us2_monitor.webp": "42f2d43a687f",
+  "SVG/Monitor/Sega_Saturn_jp_monitor.svg": "c6da2e2ce9d7",
+  "gallery/thumbs/Monitor/Sega_Saturn_jp_monitor.webp": "6bb836b89ff2",
+  "SVG/Monitor/Sega_Saturn_sk_monitor.svg": "689b615cd547",
+  "gallery/thumbs/Monitor/Sega_Saturn_sk_monitor.webp": "66008eccb822",
+  "SVG/Monitor/Sega_Saturn_v_monitor.svg": "d615d844ca94",
+  "gallery/thumbs/Monitor/Sega_Saturn_v_monitor.webp": "f31dbdf12aad",
+  "SVG/Monitor/Sega_Saturn_hi_monitor.svg": "6fec3335a823",
+  "gallery/thumbs/Monitor/Sega_Saturn_hi_monitor.webp": "094baf041d18",
+  "SVG/Monitor/Sega_Dreamcast_pal_monitor.svg": "81e6d5c0bcce",
+  "gallery/thumbs/Monitor/Sega_Dreamcast_pal_monitor.webp": "138bbac99189",
+  "SVG/Monitor/Sega_Dreamcast_sports_monitor.svg": "efde5dcbf62f",
+  "gallery/thumbs/Monitor/Sega_Dreamcast_sports_monitor.webp": "4a56479b18bb",
+  "SVG/Monitor/Sega_Dreamcast_r7_monitor.svg": "43adf206f8e1",
+  "gallery/thumbs/Monitor/Sega_Dreamcast_r7_monitor.webp": "42f46b86c9e3",
   "SVG/Monitor/Nintendo_Wii_Mini_monitor.svg": "9a18c114ec1b",
   "gallery/thumbs/Monitor/Nintendo_Wii_Mini_monitor.webp": "ce384511fcd1",
   "SVG/Monitor/Nintendo_SFC_monitor.svg": "5cad7a5ff2eb",
@@ -39599,6 +40620,8 @@ const assetVersions = {
   "gallery/thumbs/Monitor/Timex_Computer_2068_Black_monitor.webp": "f94e989e0a58",
   "SVG/Monitor/Timex_Computer_2068_Silver_monitor.svg": "4e4c7caef9f7",
   "gallery/thumbs/Monitor/Timex_Computer_2068_Silver_monitor.webp": "99eca330080b",
+  "SVG/Monitor/Sega_Master_System_II_monitor.svg": "272cd12a199a",
+  "gallery/thumbs/Monitor/Sega_Master_System_II_monitor.webp": "46b837b5b306",
   "SVG/Monitor/Interton_VC4000_monitor.svg": "1cf804bf2083",
   "gallery/thumbs/Monitor/Interton_VC4000_monitor.webp": "01b34a93541b",
   "SVG/Monitor/Arcadia_Leonardo_monitor.svg": "a4723e0a8ea0",
@@ -39673,6 +40696,12 @@ const assetVersions = {
   "gallery/thumbs/Monitor/TRS-80_MC10_monitor.webp": "dc7960260635",
   "SVG/Monitor/Timex_Sinclair_2068_monitor.svg": "ac0b586dc35b",
   "gallery/thumbs/Monitor/Timex_Sinclair_2068_monitor.webp": "22d2f72a7b09",
+  "SVG/Monitor/Sega_SG1000_II_monitor.svg": "da110fcd59f1",
+  "gallery/thumbs/Monitor/Sega_SG1000_II_monitor.webp": "9926abf4271a",
+  "SVG/Monitor/Sega_MarkIII_monitor.svg": "4037048f0904",
+  "gallery/thumbs/Monitor/Sega_MarkIII_monitor.webp": "e1a71e92e86f",
+  "SVG/Monitor/Sega_Master_System_JP_monitor.svg": "6a364c1dad02",
+  "gallery/thumbs/Monitor/Sega_Master_System_JP_monitor.webp": "dace0bc06a57",
   "SVG/Monitor/Nintendo_DiskSystem_monitor.svg": "907677016425",
   "gallery/thumbs/Monitor/Nintendo_DiskSystem_monitor.webp": "8d47061ab222",
   "SVG/Monitor/Nintendo_AVFamicom_monitor.svg": "a20ca337052f",
@@ -39835,6 +40864,10 @@ const assetVersions = {
   "gallery/thumbs/Monitor/NeXTstationTurboColor_monitor.webp": "c3e335c69095",
   "SVG/Monitor/TRS-80_CoCo3_monitor.svg": "95eac3022e77",
   "gallery/thumbs/Monitor/TRS-80_CoCo3_monitor.webp": "3b6cebb0986a",
+  "SVG/Monitor/Sega_MegaDriveMini_JP_monitor.svg": "4820a120a1c2",
+  "gallery/thumbs/Monitor/Sega_MegaDriveMini_JP_monitor.webp": "eb6cd7863328",
+  "SVG/Monitor/Sega_MegaDriveMini_II_monitor.svg": "efdcd30638f2",
+  "gallery/thumbs/Monitor/Sega_MegaDriveMini_II_monitor.webp": "7f73522d0894",
   "SVG/Monitor/Nintendo_Switch_Neon_monitor.svg": "5a22ebd55895",
   "gallery/thumbs/Monitor/Nintendo_Switch_Neon_monitor.webp": "93ee06adf41d",
   "SVG/Monitor/Nintendo_Switch_Grey_monitor.svg": "31a4f650dba7",
@@ -43526,6 +44559,188 @@ const assetVersions = {
   "SVG/Accesi/TRS-80_4D_monitor_acceso.svg": "c938db7eb6c2",
   "SVG/Accesi/TRS-80_CoCo3_monitor_acceso.svg": "0018d7ec6351",
   "gallery/thumbs/Accesi/TRS-80_CoCo3_monitor_acceso.webp": "fb9139277501",
+  "SVG/Accesi/Sega_SG1000_II_acceso.svg": "cacf9fd3a3ab",
+  "gallery/thumbs/Accesi/Sega_SG1000_II_acceso.webp": "1b605c3fe9f6",
+  "SVG/Accesi/Sega_SG1000_II_monitor_acceso.svg": "e4603c040abe",
+  "gallery/thumbs/Accesi/Sega_SG1000_II_monitor_acceso.webp": "709d733bf131",
+  "SVG/Accesi/Sega_SG1000_II_console_acceso.svg": "80fda9c7542c",
+  "SVG/Accesi/Sega_MarkIII_acceso.svg": "78b1dfa7d33d",
+  "gallery/thumbs/Accesi/Sega_MarkIII_acceso.webp": "b30904c63aaa",
+  "SVG/Accesi/Sega_MarkIII_monitor_acceso.svg": "547f7b3fa6a0",
+  "gallery/thumbs/Accesi/Sega_MarkIII_monitor_acceso.webp": "3d83f36f0a3b",
+  "SVG/Accesi/Sega_MarkIII_console_acceso.svg": "9ee2087c9a11",
+  "SVG/Accesi/Sega_Master_System_JP_acceso.svg": "9128a9486129",
+  "gallery/thumbs/Accesi/Sega_Master_System_JP_acceso.webp": "716c69c459a0",
+  "SVG/Accesi/Sega_Master_System_JP_monitor_acceso.svg": "0a40eb58de7e",
+  "gallery/thumbs/Accesi/Sega_Master_System_JP_monitor_acceso.webp": "1ef34f7b1070",
+  "SVG/Accesi/Sega_Master_System_JP_console_acceso.svg": "af9c1b646139",
+  "SVG/Accesi/Sega_Master_System_II_acceso.svg": "8b7d680beeb0",
+  "gallery/thumbs/Accesi/Sega_Master_System_II_acceso.webp": "af5d3224f593",
+  "SVG/Accesi/Sega_Master_System_II_monitor_acceso.svg": "43e862de7617",
+  "gallery/thumbs/Accesi/Sega_Master_System_II_monitor_acceso.webp": "ce2ebd5f8b4a",
+  "SVG/Accesi/Sega_Master_System_II_console_acceso.svg": "8ecb71c17eeb",
+  "SVG/Accesi/Sega_Mega_Drive_JP_acceso.svg": "8ea8721e372e",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_JP_acceso.webp": "ba06c5a04e14",
+  "SVG/Accesi/Sega_Mega_Drive_JP_monitor_acceso.svg": "0fc4eb281346",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_JP_monitor_acceso.webp": "2386a3139d88",
+  "SVG/Accesi/Sega_Mega_Drive_JP_console_acceso.svg": "a4ec53d8f47e",
+  "SVG/Accesi/Sega_Mega_Drive_Genesis_acceso.svg": "dad249cf38b5",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_Genesis_acceso.webp": "200bfa11991d",
+  "SVG/Accesi/Sega_Mega_Drive_Genesis_monitor_acceso.svg": "58f0d056899b",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_Genesis_monitor_acceso.webp": "94ecc4de45b9",
+  "SVG/Accesi/Sega_Mega_Drive_Genesis_console_acceso.svg": "0d1343e078c1",
+  "SVG/Accesi/Sega_Mega_Drive_II_acceso.svg": "ccea6685bf9a",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_II_acceso.webp": "53ae998f85b7",
+  "SVG/Accesi/Sega_Mega_Drive_II_monitor_acceso.svg": "b8fa0ec7e34b",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_II_monitor_acceso.webp": "7767fd342dd1",
+  "SVG/Accesi/Sega_Mega_Drive_II_console_acceso.svg": "5c998128fe60",
+  "SVG/Accesi/Sega_Mega_Drive_GenesisII_acceso.svg": "9276c34a7581",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_GenesisII_acceso.webp": "b37e1f4d60a9",
+  "SVG/Accesi/Sega_Mega_Drive_GenesisII_monitor_acceso.svg": "65f756f1117e",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_GenesisII_monitor_acceso.webp": "cb4c4cfe34d3",
+  "SVG/Accesi/Sega_Mega_Drive_GenesisII_console_acceso.svg": "ecd6a1f931ac",
+  "SVG/Accesi/Sega_Mega_Drive_Genesis3_acceso.svg": "a0ac2492081c",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_Genesis3_acceso.webp": "8383875234a7",
+  "SVG/Accesi/Sega_Mega_Drive_Genesis3_monitor_acceso.svg": "a08747fb4e9f",
+  "gallery/thumbs/Accesi/Sega_Mega_Drive_Genesis3_monitor_acceso.webp": "ab88bfacd311",
+  "SVG/Accesi/Sega_Mega_Drive_Genesis3_console_acceso.svg": "10382baba4e2",
+  "SVG/Accesi/Sega_MegaCD_JP_acceso.svg": "1e9969da5205",
+  "gallery/thumbs/Accesi/Sega_MegaCD_JP_acceso.webp": "9ec2e0486057",
+  "SVG/Accesi/Sega_MegaCD_JP_monitor_acceso.svg": "64ed39fcb4b7",
+  "gallery/thumbs/Accesi/Sega_MegaCD_JP_monitor_acceso.webp": "ed565f0773a9",
+  "SVG/Accesi/Sega_MegaCD_JP_cdrom_acceso.svg": "cc3a927d61e7",
+  "SVG/Accesi/Sega_MegaCD_JP_console_acceso.svg": "af7fda9b91ae",
+  "SVG/Accesi/Sega_MegaCD_US_acceso.svg": "00ec33655540",
+  "gallery/thumbs/Accesi/Sega_MegaCD_US_acceso.webp": "6f10e094ad4c",
+  "SVG/Accesi/Sega_MegaCD_US_monitor_acceso.svg": "3f4e5c5acc0c",
+  "gallery/thumbs/Accesi/Sega_MegaCD_US_monitor_acceso.webp": "598150e7fe96",
+  "SVG/Accesi/Sega_MegaCD_US_cdrom_acceso.svg": "59a34a6acbb1",
+  "SVG/Accesi/Sega_MegaCD_US_console_acceso.svg": "c5c6e3c38df8",
+  "SVG/Accesi/Sega_MegaCD_II_acceso.svg": "7f714a630aa8",
+  "gallery/thumbs/Accesi/Sega_MegaCD_II_acceso.webp": "adec1a12860f",
+  "SVG/Accesi/Sega_MegaCD_II_monitor_acceso.svg": "49c28b8713ea",
+  "gallery/thumbs/Accesi/Sega_MegaCD_II_monitor_acceso.webp": "e97aa4159aaf",
+  "SVG/Accesi/Sega_MegaCD_II_cdrom_acceso.svg": "d6dfb2f08800",
+  "SVG/Accesi/Sega_MegaCD_II_console_acceso.svg": "4f3169969e0d",
+  "SVG/Accesi/Sega_32X_Base_acceso.svg": "4c7b7932e7da",
+  "gallery/thumbs/Accesi/Sega_32X_Base_acceso.webp": "7c888e26d2d8",
+  "SVG/Accesi/Sega_32X_Base_monitor_acceso.svg": "59e2b25f5cbe",
+  "gallery/thumbs/Accesi/Sega_32X_Base_monitor_acceso.webp": "a6be767c0323",
+  "SVG/Accesi/Sega_32X_Base_console_acceso.svg": "ff28c104e049",
+  "SVG/Accesi/Sega_32X_CD_acceso.svg": "ee016bc099fe",
+  "gallery/thumbs/Accesi/Sega_32X_CD_acceso.webp": "e326f120c9b7",
+  "SVG/Accesi/Sega_32X_CD_monitor_acceso.svg": "81d538c8bde0",
+  "gallery/thumbs/Accesi/Sega_32X_CD_monitor_acceso.webp": "347f49002c36",
+  "SVG/Accesi/Sega_32X_CD_cdrom_acceso.svg": "ab670dfa288c",
+  "SVG/Accesi/Sega_32X_CD_console_acceso.svg": "b77d2f54118c",
+  "SVG/Accesi/Sega_MegaJet_acceso.svg": "d6f38adf9a35",
+  "gallery/thumbs/Accesi/Sega_MegaJet_acceso.webp": "910af5a865e9",
+  "SVG/Accesi/Sega_MegaJet_monitor_acceso.svg": "688ad49fc325",
+  "gallery/thumbs/Accesi/Sega_MegaJet_monitor_acceso.webp": "4a83fcfb0dc0",
+  "SVG/Accesi/Sega_MegaJet_gamepad_acceso.svg": "8c147dd24cc2",
+  "SVG/Accesi/Victor_Wondermega_M1_acceso.svg": "eb299fbf7188",
+  "gallery/thumbs/Accesi/Victor_Wondermega_M1_acceso.webp": "287f0eccb6a0",
+  "SVG/Accesi/Victor_Wondermega_M1_monitor_acceso.svg": "f0987925a300",
+  "gallery/thumbs/Accesi/Victor_Wondermega_M1_monitor_acceso.webp": "c5e647539cfe",
+  "SVG/Accesi/Victor_Wondermega_M1_console_acceso.svg": "800f01e55acf",
+  "SVG/Accesi/Victor_Wondermega_M2_acceso.svg": "ba37cf3a6132",
+  "gallery/thumbs/Accesi/Victor_Wondermega_M2_acceso.webp": "982f5dffde14",
+  "SVG/Accesi/Victor_Wondermega_M2_monitor_acceso.svg": "131e2a0200a0",
+  "gallery/thumbs/Accesi/Victor_Wondermega_M2_monitor_acceso.webp": "41c478b16f06",
+  "SVG/Accesi/Victor_Wondermega_M2_console_acceso.svg": "a8608ea018fc",
+  "SVG/Accesi/Victor_Wondermega_XEYE_acceso.svg": "046ca9a14bf0",
+  "gallery/thumbs/Accesi/Victor_Wondermega_XEYE_acceso.webp": "ac04ae83eb6d",
+  "SVG/Accesi/Victor_Wondermega_XEYE_monitor_acceso.svg": "b45f45980a35",
+  "gallery/thumbs/Accesi/Victor_Wondermega_XEYE_monitor_acceso.webp": "d4675d4aaef0",
+  "SVG/Accesi/Victor_Wondermega_XEYE_console_acceso.svg": "f73120aab651",
+  "SVG/Accesi/Sega_Game_Gear_white_acceso.svg": "a553d2699267",
+  "gallery/thumbs/Accesi/Sega_Game_Gear_white_acceso.webp": "8451a03ee037",
+  "SVG/Accesi/Sega_Game_Gear_white_schermo_acceso.svg": "0fecaddf9108",
+  "SVG/Accesi/Sega_Game_Gear_coke_acceso.svg": "e77c3cdba3ff",
+  "gallery/thumbs/Accesi/Sega_Game_Gear_coke_acceso.webp": "4349d204f4f6",
+  "SVG/Accesi/Sega_Game_Gear_coke_schermo_acceso.svg": "5d3b51965c8c",
+  "SVG/Accesi/Sega_Game_Gear_kids_acceso.svg": "33e5bc2ad094",
+  "gallery/thumbs/Accesi/Sega_Game_Gear_kids_acceso.webp": "97870571a8d6",
+  "SVG/Accesi/Sega_Game_Gear_kids_schermo_acceso.svg": "a065368cfe8e",
+  "SVG/Accesi/Sega_Saturn_us1_acceso.svg": "a7f592223464",
+  "gallery/thumbs/Accesi/Sega_Saturn_us1_acceso.webp": "bd2b4df06e18",
+  "SVG/Accesi/Sega_Saturn_us1_monitor_acceso.svg": "e5706f872480",
+  "gallery/thumbs/Accesi/Sega_Saturn_us1_monitor_acceso.webp": "94f6b5a62f4a",
+  "SVG/Accesi/Sega_Saturn_us1_console_acceso.svg": "030466f317fd",
+  "SVG/Accesi/Sega_Saturn_us2_acceso.svg": "e410297ad808",
+  "gallery/thumbs/Accesi/Sega_Saturn_us2_acceso.webp": "e3303544386c",
+  "SVG/Accesi/Sega_Saturn_us2_monitor_acceso.svg": "06c6d455633c",
+  "gallery/thumbs/Accesi/Sega_Saturn_us2_monitor_acceso.webp": "dc9916bae924",
+  "SVG/Accesi/Sega_Saturn_us2_console_acceso.svg": "b5a8a261f2c4",
+  "SVG/Accesi/Sega_Saturn_jp_acceso.svg": "79d0aab019e3",
+  "gallery/thumbs/Accesi/Sega_Saturn_jp_acceso.webp": "5bd10ec82d23",
+  "SVG/Accesi/Sega_Saturn_jp_monitor_acceso.svg": "961bcd2cd76e",
+  "gallery/thumbs/Accesi/Sega_Saturn_jp_monitor_acceso.webp": "30c7dbb15062",
+  "SVG/Accesi/Sega_Saturn_jp_console_acceso.svg": "e5a1c3ce1027",
+  "SVG/Accesi/Sega_Saturn_sk_acceso.svg": "a8ca0089ff34",
+  "gallery/thumbs/Accesi/Sega_Saturn_sk_acceso.webp": "5c23423b553b",
+  "SVG/Accesi/Sega_Saturn_sk_monitor_acceso.svg": "fd640d11a21b",
+  "gallery/thumbs/Accesi/Sega_Saturn_sk_monitor_acceso.webp": "88482f4d2e7b",
+  "SVG/Accesi/Sega_Saturn_sk_console_acceso.svg": "33bbef568109",
+  "SVG/Accesi/Sega_Saturn_v_acceso.svg": "aafac83ce1d0",
+  "gallery/thumbs/Accesi/Sega_Saturn_v_acceso.webp": "5dd3e5c5be52",
+  "SVG/Accesi/Sega_Saturn_v_monitor_acceso.svg": "d88211bb6a86",
+  "gallery/thumbs/Accesi/Sega_Saturn_v_monitor_acceso.webp": "a90d3d2d4bae",
+  "SVG/Accesi/Sega_Saturn_v_console_acceso.svg": "55dfaa4a0243",
+  "SVG/Accesi/Sega_Saturn_hi_acceso.svg": "ea24d4e1292b",
+  "gallery/thumbs/Accesi/Sega_Saturn_hi_acceso.webp": "4e78b7a4c4c0",
+  "SVG/Accesi/Sega_Saturn_hi_monitor_acceso.svg": "26bda98d850d",
+  "gallery/thumbs/Accesi/Sega_Saturn_hi_monitor_acceso.webp": "91156a8cf88d",
+  "SVG/Accesi/Sega_Saturn_hi_console_acceso.svg": "7086327e403b",
+  "SVG/Accesi/Sega_Dreamcast_pal_acceso.svg": "df0339aeedd5",
+  "gallery/thumbs/Accesi/Sega_Dreamcast_pal_acceso.webp": "bbdc1a9bbd65",
+  "SVG/Accesi/Sega_Dreamcast_pal_monitor_acceso.svg": "1ce43281d7e1",
+  "gallery/thumbs/Accesi/Sega_Dreamcast_pal_monitor_acceso.webp": "92963917d18a",
+  "SVG/Accesi/Sega_Dreamcast_pal_console_acceso.svg": "9718e2fbc812",
+  "SVG/Accesi/Sega_Dreamcast_pal_gamepad_acceso.svg": "27b6f0f55703",
+  "SVG/Accesi/Sega_Dreamcast_sports_acceso.svg": "da93c8a81367",
+  "gallery/thumbs/Accesi/Sega_Dreamcast_sports_acceso.webp": "9c8d7767c01d",
+  "SVG/Accesi/Sega_Dreamcast_sports_monitor_acceso.svg": "49653f2af22c",
+  "gallery/thumbs/Accesi/Sega_Dreamcast_sports_monitor_acceso.webp": "32b6904510ab",
+  "SVG/Accesi/Sega_Dreamcast_sports_console_acceso.svg": "3a6f08f3269e",
+  "SVG/Accesi/Sega_Dreamcast_sports_gamepad_acceso.svg": "dc24050f8d83",
+  "SVG/Accesi/Sega_Dreamcast_r7_acceso.svg": "d97cd4950d98",
+  "gallery/thumbs/Accesi/Sega_Dreamcast_r7_acceso.webp": "495c3ec645f5",
+  "SVG/Accesi/Sega_Dreamcast_r7_monitor_acceso.svg": "69210960a2ec",
+  "gallery/thumbs/Accesi/Sega_Dreamcast_r7_monitor_acceso.webp": "c1cff3d5d21c",
+  "SVG/Accesi/Sega_Dreamcast_r7_console_acceso.svg": "d0751c1163b4",
+  "SVG/Accesi/Sega_Dreamcast_r7_gamepad_acceso.svg": "15182281e023",
+  "SVG/Accesi/Fuji_Divers_acceso.svg": "0a9681d3fd13",
+  "gallery/thumbs/Accesi/Fuji_Divers_acceso.webp": "4c1badbbf123",
+  "SVG/Accesi/Fuji_Divers_comandi_acceso.svg": "647a1e6f4a3d",
+  "SVG/Accesi/Fuji_Divers_gamepad_acceso.svg": "648473e4ffcd",
+  "SVG/Accesi/Fuji_Divers_schermo_acceso.svg": "336969c8cb8b",
+  "SVG/Accesi/Sega_MegaDriveMini_JP_acceso.svg": "84bc5db8c4e4",
+  "gallery/thumbs/Accesi/Sega_MegaDriveMini_JP_acceso.webp": "b3d83183548b",
+  "SVG/Accesi/Sega_MegaDriveMini_JP_monitor_acceso.svg": "1dffeba7e84e",
+  "gallery/thumbs/Accesi/Sega_MegaDriveMini_JP_monitor_acceso.webp": "9551056dcf26",
+  "SVG/Accesi/Sega_MegaDriveMini_JP_console_acceso.svg": "b713aa3aacc3",
+  "SVG/Accesi/Sega_MegaDriveMini_II_acceso.svg": "168f2f8bb7ca",
+  "gallery/thumbs/Accesi/Sega_MegaDriveMini_II_acceso.webp": "c4ba668944ef",
+  "SVG/Accesi/Sega_MegaDriveMini_II_monitor_acceso.svg": "de13bd0be3f4",
+  "gallery/thumbs/Accesi/Sega_MegaDriveMini_II_monitor_acceso.webp": "63fed80cac9f",
+  "SVG/Accesi/Sega_MegaDriveMini_II_console_acceso.svg": "3481c256a239",
+  "SVG/Accesi/Sega_GearMicro_Black_acceso.svg": "57affb17bb4c",
+  "gallery/thumbs/Accesi/Sega_GearMicro_Black_acceso.webp": "bb0be322f38e",
+  "SVG/Accesi/Sega_GearMicro_Black_comandi_acceso.svg": "e976c6d35947",
+  "SVG/Accesi/Sega_GearMicro_Black_schermo_acceso.svg": "0c8264bb0005",
+  "SVG/Accesi/Sega_GearMicro_Blue_acceso.svg": "03ab2446da45",
+  "gallery/thumbs/Accesi/Sega_GearMicro_Blue_acceso.webp": "fad0e1c31706",
+  "SVG/Accesi/Sega_GearMicro_Blue_comandi_acceso.svg": "cf99080f0fe1",
+  "SVG/Accesi/Sega_GearMicro_Blue_schermo_acceso.svg": "03fd10b1b7be",
+  "SVG/Accesi/Sega_GearMicro_Yellow_acceso.svg": "1760a591f418",
+  "gallery/thumbs/Accesi/Sega_GearMicro_Yellow_acceso.webp": "322c9bacffc9",
+  "SVG/Accesi/Sega_GearMicro_Yellow_comandi_acceso.svg": "2e4ed999e51c",
+  "SVG/Accesi/Sega_GearMicro_Yellow_schermo_acceso.svg": "8293bbd64ac2",
+  "SVG/Accesi/Sega_GearMicro_Red_acceso.svg": "59f8b322368d",
+  "gallery/thumbs/Accesi/Sega_GearMicro_Red_acceso.webp": "10b27a422d6b",
+  "SVG/Accesi/Sega_GearMicro_Red_comandi_acceso.svg": "b80cc56eabbe",
+  "SVG/Accesi/Sega_GearMicro_Red_schermo_acceso.svg": "571e63c17a41",
   "SVG/Accesi/Nintendo_Switch_Neon_acceso.svg": "37744076b951",
   "gallery/thumbs/Accesi/Nintendo_Switch_Neon_acceso.webp": "a2a6ac8ce62f",
   "SVG/Accesi/Nintendo_Switch_Neon_monitor_acceso.svg": "1e0fd7272e4b",
@@ -46261,6 +47476,7 @@ const assetVersions = {
   "gallery/thumbs/Epson_HX20.webp": "9d85ec3c13c7",
   "gallery/thumbs/Epson_PX8.webp": "85727eb4824a",
   "gallery/thumbs/Fairchild_Channel_F.webp": "e4833cb9b8bb",
+  "gallery/thumbs/Fuji_Divers.webp": "af413ba279d5",
   "gallery/thumbs/Fujitsu_FM7.webp": "710812bcb354",
   "gallery/thumbs/Fujitsu_FM77_FM77.webp": "a4beea468430",
   "gallery/thumbs/Fujitsu_FM77_FM77AV.webp": "21ec55ecac8c",
@@ -46966,10 +48182,36 @@ const assetVersions = {
   "gallery/thumbs/SNK_Neo_Geo_CD_Top.webp": "ea70f078c523",
   "gallery/thumbs/SNK_Neo_Geo_Pocket_Color.webp": "76140a19334c",
   "gallery/thumbs/Science_of_Cambridge_MK14.webp": "1bf8e81c858a",
+  "gallery/thumbs/Sega_32X_Base.webp": "4133f99fb84e",
+  "gallery/thumbs/Sega_32X_CD.webp": "72c47a0e1676",
   "gallery/thumbs/Sega_Dreamcast.webp": "af3a7fa583f2",
+  "gallery/thumbs/Sega_Dreamcast_pal.webp": "90e1281ec8fe",
+  "gallery/thumbs/Sega_Dreamcast_r7.webp": "00fbaf7d0c81",
+  "gallery/thumbs/Sega_Dreamcast_sports.webp": "f2f090ff5739",
   "gallery/thumbs/Sega_Game_Gear.webp": "7d7f2b56a2f8",
+  "gallery/thumbs/Sega_Game_Gear_coke.webp": "a6e03bdc83d0",
+  "gallery/thumbs/Sega_Game_Gear_kids.webp": "8132fc4dd089",
+  "gallery/thumbs/Sega_Game_Gear_white.webp": "09bdccc1219a",
+  "gallery/thumbs/Sega_GearMicro_Black.webp": "153fbdeddfb7",
+  "gallery/thumbs/Sega_GearMicro_Blue.webp": "ce765e960574",
+  "gallery/thumbs/Sega_GearMicro_Red.webp": "6b1fc53dfef8",
+  "gallery/thumbs/Sega_GearMicro_Yellow.webp": "e9e61dd1a7d2",
+  "gallery/thumbs/Sega_MarkIII.webp": "7eb695e8f8f8",
   "gallery/thumbs/Sega_Master_System.webp": "4f257c60eddc",
+  "gallery/thumbs/Sega_Master_System_II.webp": "1eab2ff5a491",
+  "gallery/thumbs/Sega_Master_System_JP.webp": "0ca0ec851a6c",
+  "gallery/thumbs/Sega_MegaCD_II.webp": "0c40c117c5ee",
+  "gallery/thumbs/Sega_MegaCD_JP.webp": "5568de4441e8",
+  "gallery/thumbs/Sega_MegaCD_US.webp": "37012c174414",
+  "gallery/thumbs/Sega_MegaDriveMini_II.webp": "3131ef3403d6",
+  "gallery/thumbs/Sega_MegaDriveMini_JP.webp": "63ea397c8507",
+  "gallery/thumbs/Sega_MegaJet.webp": "694b992c7c25",
   "gallery/thumbs/Sega_Mega_Drive.webp": "1357e75b8f4b",
+  "gallery/thumbs/Sega_Mega_Drive_Genesis.webp": "9ee7e20a5c0e",
+  "gallery/thumbs/Sega_Mega_Drive_Genesis3.webp": "4ca7bcf5e5e3",
+  "gallery/thumbs/Sega_Mega_Drive_GenesisII.webp": "f0ea38890792",
+  "gallery/thumbs/Sega_Mega_Drive_II.webp": "227af853d1ff",
+  "gallery/thumbs/Sega_Mega_Drive_JP.webp": "4fc77cf84447",
   "gallery/thumbs/Sega_MultiMega_CDX.webp": "2172e3044af9",
   "gallery/thumbs/Sega_MultiMega_PAL.webp": "8559cddaf3fd",
   "gallery/thumbs/Sega_Nomad.webp": "1acc870b0301",
@@ -46980,7 +48222,14 @@ const assetVersions = {
   "gallery/thumbs/Sega_SC3000_Nero.webp": "0bb7e6307507",
   "gallery/thumbs/Sega_SC3000_Rosso.webp": "2c616496782e",
   "gallery/thumbs/Sega_SG1000.webp": "388b10a8659b",
+  "gallery/thumbs/Sega_SG1000_II.webp": "86395a0d44b6",
   "gallery/thumbs/Sega_Saturn.webp": "a045a5c973e9",
+  "gallery/thumbs/Sega_Saturn_hi.webp": "9460bad72828",
+  "gallery/thumbs/Sega_Saturn_jp.webp": "f86e11188e9d",
+  "gallery/thumbs/Sega_Saturn_sk.webp": "6a581ce7c008",
+  "gallery/thumbs/Sega_Saturn_us1.webp": "9eb0eda03608",
+  "gallery/thumbs/Sega_Saturn_us2.webp": "4bc49b191ac4",
+  "gallery/thumbs/Sega_Saturn_v.webp": "dc8062ae614f",
   "gallery/thumbs/Sharp_CompactXVI.webp": "f9c8b9414afa",
   "gallery/thumbs/Sharp_ExpertPad_7000.webp": "cafcc1179c0f",
   "gallery/thumbs/Sharp_ExpertPad_7100.webp": "cafcc1179c0f",
@@ -47183,6 +48432,9 @@ const assetVersions = {
   "gallery/thumbs/Toshiba_T5100.webp": "2b9da201e110",
   "gallery/thumbs/Toshiba_T5200.webp": "a763f2d6aee1",
   "gallery/thumbs/Twentieth_Anniversary_Macintosh.webp": "0ffb5f23e210",
+  "gallery/thumbs/Victor_Wondermega_M1.webp": "11f602bfd327",
+  "gallery/thumbs/Victor_Wondermega_M2.webp": "7eccbe3329d0",
+  "gallery/thumbs/Victor_Wondermega_XEYE.webp": "10466867a21a",
   "gallery/thumbs/Watara_Supervision_Original.webp": "39b7e11673e0",
   "gallery/thumbs/Watara_Supervision_QuickShot.webp": "5ca105f856a6",
   "gallery/thumbs/Xerox_Alto.webp": "f5927caaad39",

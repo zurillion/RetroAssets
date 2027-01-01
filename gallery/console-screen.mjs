@@ -4,6 +4,12 @@ import {fixed} from './screen-type.mjs';
 // Le dimensioni degli schermi analogici, a segmenti e dei giochi a coordinate indicative definiscono coordinate di disegno.
 // Le altre sono le matrici della singola scena prima della correzione sul CRT.
 const modes={
+  mdcd:[320,224,'Mega-CD · notte sulla costa'],
+  mdx:[320,224,'32X · corsa al crepuscolo'],
+  dceu:[640,480,'Dreamcast · avvio PAL'],
+  satwest:[640,448,'Saturn · orbite'],
+  mdmini:[1280,720,'Mega Drive Mini · raccolta'],
+
   ctg:[320,240,'Color TV-Game 6 · campo'],
   ctg15:[320,240,'Color TV-Game 15 · doppio'],
   block:[320,240,'Block Kuzushi · mattoni'],
@@ -137,6 +143,24 @@ export function consoleScreen(key,internal) {
   };
   const text=(s,y,c=white,size=1,x=w/2,center=true)=>{art+=type.text(s,x,y,size,c,center)};
   switch(key) {
+    case 'mdcd': case 'mdx': case 'dceu': case 'mdmini': {
+      const parent = key==='dceu'?'dc':key==='mdmini'?'classic':'md';
+      let scene=consoleScreen(parent,internal).replace(consoleMode(parent).label,label);
+      if (key==='dceu') return scene.replaceAll('#dd3d19','#1554c0');
+      if (key==='mdmini') return scene.replaceAll('#f75143','#83bcff');
+      return scene.replace(/#[0-9a-f]{6}\b/gi,hex=>{
+        const color=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));
+        return 'rgb('+(key==='mdcd' ? [color[0]*.37,color[1]*.43,color[2]*.74+34] :
+          [color[0]*.74+54,color[1]*.65,color[2]*.76+35]).map(Math.round).join(',')+')';
+      });
+    }
+    case 'satwest':
+      bg='#080e27';
+      for(let i=0;i<122;i++)box((i*417)%w,(i*i*73)%h,i%3+1,i%3+1,'#b1ccfc');
+      art+='<defs><radialGradient id="orb" cx=".28" cy=".2" r=".75"><stop stop-color="#aceafa"/><stop offset="1" stop-color="#2532a4"/></radialGradient></defs><circle cx="320" cy="170" r="95" fill="url(#orb)"/><ellipse cx="320" cy="170" rx="157" ry="15" fill="none" stroke="#dacaa0" stroke-width="8" transform="rotate(-32 320 170)"/>';
+      text('SEGA  SATURN',310,white,5);
+      break;
+
     case 'nx': case 'nx2': case 'classic':
     case 'wii': case 'wiiu': case 'wpad':
     case 'nds': case 'ndstouch': case 'dsi': case 'dsitouch': case 'ctr': case 'ctrtouch': {

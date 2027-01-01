@@ -1,5 +1,13 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Sega_MarkIII","Sega","Sega Mark III","#6d92b4","","","Console Ingresso frontale per le My Card e pulsante Pause giallo. "],
+  ["Sega_MegaCD","Sega","Sega Mega-CD","#6d92b4","","","Console Sega Mega-CD "],
+  ["Sega_32X","Sega","Sega Mega Drive 32X","#6d92b4","","","Console Sega Mega Drive 32X "],
+  ["Sega_MegaJet","Sega","Sega Mega Jet","#6d92b4","","","Console Modello per il pubblico giapponese. Comandi integrati e uscita TV. "],
+  ["Victor_Wondermega","Victor / JVC","Wondermega","#6d92b4","","","Console Wondermega "],
+  ["Fuji_Divers","Fuji","Divers 2000 Series CX-1","#6d92b4","","","Console Televisore con Dreamcast integrata e controller coordinato. "],
+  ["Sega_MegaDriveMini","Sega","Sega Mega Drive Mini","#6d92b4","","","Console Sega Mega Drive Mini "],
+  ["Sega_GearMicro","Sega","Sega Game Gear Micro","#6d92b4","","","Console Sega Game Gear Micro "],
   ["Sun_3_50", "Sun Microsystems", "Sun-3/50", "#bbbcd3", "", "", "Sun-3/50 Sun 3/50 Motorola 68020 · 15 MHz", "USA"],
   ["Sun_3_80", "Sun Microsystems", "Sun-3/80", "#bbbcd3", "", "", "Sun-3/80 Sun 3/80 68030 · sun3x", "USA"],
   ["Sun_SPARCstation_2", "Sun Microsystems", "Sun SPARCstation 2", "#bbbcd3", "", "", "Sun SPARCstation 2 Sun SPARCstation 2 sun4c · 40 MHz", "USA"],
@@ -737,6 +745,101 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Sega_SG1000: {
+    pageId: "Sega_SG1000_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Prima serie · Giappone","#1d63c5","Prima serie · Giappone","","Console SG1000 SG-1000 Computer Video Game"],
+      ["II","SG-1000 II","#6d92b4","Seconda serie giapponese con joypad chiaro e levetta centrale.","",""],
+    ]
+  },
+  Sega_Master_System: {
+    pageId: "Sega_Master_System_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Power Base · Europa","#b34139","Power Base · Europa","","Console Power Base SMS 1 PAL Europa"],
+      ["JP","Giappone · FM","#aa5455","Versione giapponese con generatore FM e comandi di pausa e reset.","",""],
+      ["II","Master System II · PAL","#526c85","Scocca compatta europea priva della porta per le card.","",""],
+    ]
+  },
+  Sega_Mega_Drive: {
+    pageId: "Sega_Mega_Drive_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Model 1 · Europa","#4978a0","Model 1 · Europa","","Console Genesis PAL Model 1 16 bit"],
+      ["JP","Model 1 · Giappone","#6d92b4","Scritta dorata di grandi dimensioni, elemento magenta e reset blu.","",""],
+      ["Genesis","Genesis · USA","#6d92b4","Prima versione americana con uscita per cuffie e cursore del volume.","",""],
+      ["II","Mega Drive II · PAL","#cc5963","Tasti rossi sul pannello europeo. Pad a tre pulsanti.","",""],
+      ["GenesisII","Genesis II · USA","#6d92b4","Scocca ridotta, comandi scuri e controller a sei tasti.","",""],
+      ["Genesis3","Genesis 3 · Majesco","#6d92b4","Edizione statunitense compatta prodotta da Majesco.","",""],
+    ]
+  },
+  Sega_MegaCD: {
+    cover: "JP", comparison: null, sharedParts: false,
+    variants: [
+      ["JP","Mega Drive + Mega-CD · Giappone","#536988","Base con lettore a cassetto e indicatori READY e ACCESS.","",""],
+      ["US","Genesis + Sega CD · USA","#7787a9","Modulo americano sotto la prima Genesis.","",""],
+      ["II","Mega Drive II + Mega-CD II · PAL","#c35763","Base orizzontale con lettore a coperchio a destra.","",""],
+    ]
+  },
+  Sega_32X: {
+    cover: "Base", comparison: null, sharedParts: false,
+    variants: [
+      ["Base","Mega Drive II + 32X · PAL","#978cd3","Adattatore a 32 bit innestato nel vano cartucce.","",""],
+      ["CD","Mega Drive II + Mega-CD II + 32X · PAL","#907ac3","Insieme a tre componenti. Espansione in verticale e lettore a destra.","",""],
+    ]
+  },
+  Victor_Wondermega: {
+    cover: "M1", comparison: null, sharedParts: false,
+    variants: [
+      ["M1","Victor RG-M1","#8f78ab","Lettore CD e slot cartucce, ingressi per microfoni sulla facciata.","",""],
+      ["M2","Victor RG-M2","#8f78ab","Seconda serie giapponese con ricevitore e comando senza cavo.","",""],
+      ["XEYE","JVC X’Eye · USA","#8f78ab","Versione statunitense con controller collegato al frontale.","",""],
+    ]
+  },
+  Sega_Game_Gear: {
+    pageId: "Sega_Game_Gear_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Prima serie · Giappone","#555973","Prima serie · Giappone","","Console GG handheld portable Japan"],
+      ["white","Bianca · Giappone","#acc9c8","Scocca chiara, mascherina nera e pulsante Start blu.","",""],
+      ["coke","Coca-Cola · Giappone","#d64142","Finitura rossa, riproduzione indicativa del lettering promozionale.","",""],
+      ["kids","Kid’s Gear · Giappone","#e9bb48","Serie per bambini. Fascia grafica semplificata sotto il display.","",""],
+    ]
+  },
+  Sega_Saturn: {
+    pageId: "Sega_Saturn_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Model 1 · Giappone","#525e99","Model 1 · Giappone","","Console HST-3200 HST-3210 Japan GRAY control pad 6"],
+      ["us1","Model 1 · USA","#6a77a3","Prima versione occidentale nera con pad largo e pulsanti ovali.","",""],
+      ["us2","Model 2 · USA","#6a77a3","Seconda scocca scura con pulsanti rotondi.","",""],
+      ["jp","Model 2 · Giappone","#adc2d7","Mist Gray con comandi rotondi.","",""],
+      ["sk","Skeleton · This is Cool","#6a77a3","Plastica fumé. Componenti sottostanti indicativi.","",""],
+      ["v","Victor V-Saturn","#6a77a3","RG-JX1 con marchio Victor e comandi ovali.","",""],
+      ["hi","Hitachi Hi-Saturn","#6a77a3","Versione da salotto con marchio Hitachi sul coperchio.","",""],
+    ]
+  },
+  Sega_Dreamcast: {
+    pageId: "Sega_Dreamcast_varianti", cover: "", comparison: null, sharedParts: false,
+    variants: [
+      ["","Giappone","#de6335","Giappone","","Console HKT-3000 Japan VMU Visual Memory Unit"],
+      ["pal","PAL · Europa","#3483df","Spirale blu sul coperchio, sul pad e all’avvio.","",""],
+      ["sports","Sega Sports · USA","#8c869d","Edizione sportiva nera con controller coordinato.","",""],
+      ["r7","R7 · Giappone","#8c869d","Versione commerciale giapponese nera con monogramma dorato.","",""],
+    ]
+  },
+  Sega_MegaDriveMini: {
+    cover: "JP", comparison: null, sharedParts: false,
+    variants: [
+      ["JP","Prima serie · Giappone","#9385ce","Console in miniatura e pad a sei tasti in scala originale.","",""],
+      ["II","Mini 2 · Giappone","#ac6475","Seconda versione miniaturizzata con porte USB.","",""],
+    ]
+  },
+  Sega_GearMicro: {
+    cover: "Black", comparison: null, sharedParts: false,
+    variants: [
+      ["Black","Nera","#777799","Formato tascabile con piccolo LCD e tasti integrati.","",""],
+      ["Blue","Blu","#468ce3","Formato tascabile con piccolo LCD e tasti integrati.","",""],
+      ["Yellow","Gialla","#dbb434","Formato tascabile con piccolo LCD e tasti integrati.","",""],
+      ["Red","Rossa","#dd4844","Formato tascabile con piccolo LCD e tasti integrati.","",""],
+    ]
+  },
   "Sun_SPARCstation_1": {sharedParts:false, pageId:"Sun_SPARCstation_1_varianti", cover:"", comparison:"frontale", modelPrefix:"Sun", variants:[
     ["", "SPARCstation 1", "#bbbcd3", "sun4c · 1989", "USA"],
     ["Plus", "SPARCstation 1+", "#bbbcd3", "sun4c · 25 MHz", "USA", "Sun SPARCstation 1+ Sun SPARCstation 1+ sun4c · 25 MHz"],
@@ -2343,6 +2446,43 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Sega_SG1000_II: "1984-07",
+  Sega_MarkIII: "1985-10",
+  Sega_Master_System_JP: "1987-10",
+  Sega_Master_System_II: "1990",
+  Sega_Mega_Drive_JP: "1988-10",
+  Sega_Mega_Drive_Genesis: "1989-08",
+  Sega_Mega_Drive_II: "1993",
+  Sega_Mega_Drive_GenesisII: "1993",
+  Sega_Mega_Drive_Genesis3: "1998",
+  Sega_MegaCD_JP: "1991-12",
+  Sega_MegaCD_US: "1992-10",
+  Sega_MegaCD_II: "1993",
+  Sega_32X_Base: "1995",
+  Sega_32X_CD: "1995",
+  Sega_MegaJet: "1994-03",
+  Victor_Wondermega_M1: "1992-04",
+  Victor_Wondermega_M2: "1993-07",
+  Victor_Wondermega_XEYE: "1994",
+  Sega_Game_Gear_white: "1991",
+  Sega_Game_Gear_coke: "1994",
+  Sega_Game_Gear_kids: "1996-03",
+  Sega_Saturn_us1: "1995-05",
+  Sega_Saturn_us2: "1996",
+  Sega_Saturn_jp: "1996-03",
+  Sega_Saturn_sk: "1998-04",
+  Sega_Saturn_v: "1994-11",
+  Sega_Saturn_hi: "1995-04",
+  Sega_Dreamcast_pal: "1999-10",
+  Sega_Dreamcast_sports: "2000",
+  Sega_Dreamcast_r7: "2001-09",
+  Fuji_Divers: "2000",
+  Sega_MegaDriveMini_JP: "2019-09",
+  Sega_MegaDriveMini_II: "2022-10",
+  Sega_GearMicro_Black: "2020-10",
+  Sega_GearMicro_Blue: "2020-10",
+  Sega_GearMicro_Yellow: "2020-10",
+  Sega_GearMicro_Red: "2020-10",
   'Sun_3_50': '1986',
   'Sun_3_80': '1989',
   'Sun_SPARCstation_1_Plus': '1990',
@@ -3648,6 +3788,14 @@ function compareModels(a,b,mode) {
 // Un tipo è disponibile nel filtro quando esiste il corrispondente dettaglio SVG.
 // CD32 e Aquarius mantengono anche la scheda in Computer.
 const consoleFamilies = new Set([
+  'Sega_MarkIII',
+  'Sega_MegaCD',
+  'Sega_32X',
+  'Sega_MegaJet',
+  'Victor_Wondermega',
+  'Fuji_Divers',
+  'Sega_MegaDriveMini',
+  'Sega_GearMicro',
   'Nintendo_Switch',
   'Nintendo_SwitchLite',
   'Nintendo_SwitchOLED',
@@ -3742,7 +3890,7 @@ const consoleFamilies = new Set([
   'Fairchild_Channel_F',
   'Coleco_Telstar_Arcade',
   'Atari_5200',
-  'Sega_SG1000',
+  'Sega_SG1000_varianti',
   'Atari_7800',
   'Amstrad_GX4000',
   'Atari_Jaguar',
@@ -3769,19 +3917,19 @@ const consoleFamilies = new Set([
   'Mattel_Aquarius',
   'Nintendo_Famicom',
   'Nintendo_NES',
-  'Sega_Master_System',
+  'Sega_Master_System_varianti',
   'NEC_PC_Engine',
-  'Sega_Mega_Drive',
+  'Sega_Mega_Drive_varianti',
   'Nintendo_SNES',
   'SNK_Neo_Geo_AES',
   'Nintendo_Game_Boy_varianti',
-  'Sega_Game_Gear',
+  'Sega_Game_Gear_varianti',
   'GCE_Vectrex',
   'Sony_PlayStation_varianti',
   'Sony_PlayStation2_varianti',
   'Nintendo_64_varianti',
-  'Sega_Saturn',
-  'Sega_Dreamcast',
+  'Sega_Saturn_varianti',
+  'Sega_Dreamcast_varianti',
 ]);
 const controllerLabels = {
   joycon: 'Joy-Con', joycon2: 'Joy-Con 2', pro: 'Controller Pro', nunchuk: 'Nunchuk', wiipad: 'Wii U GamePad',
