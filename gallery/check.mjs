@@ -384,6 +384,7 @@ for (const card of list) {
       "IBM_PS2_56_486", "IBM_PS2_N33SX", "IBM_PS2_N51SX", "IBM_ThinkPad_500", "IBM_ThinkPad_220", "IBM_ThinkPad_850", "IBM_ThinkPad_360", "IBM_ThinkPad_700C_varianti",
       "Olivetti_P6066", "Olivetti_P602", "Olivetti_P652", "Olivetti_P203", "Olivetti_ETV300", "Olivetti_M20_BC", "Olivetti_M24_SP", "Olivetti_M19", "Olivetti_M280", "Olivetti_M250", "Olivetti_M290_base", "Olivetti_M290_S", "Olivetti_M380_C", "Olivetti_M380_XP", "Olivetti_M300_02", "Olivetti_M300_05", "Olivetti_PCS_286", "Olivetti_PCS_386SX", "Olivetti_PCS_86", "Olivetti_PCS_11", "Olivetti_M4_464S", "Olivetti_M111", "Olivetti_M316", "Olivetti_Quaderno_33", "Olivetti_Philos_33_Color", "Olivetti_Echos_44_Color", "Olivetti_M20_varianti", "Olivetti_M24_varianti", "Olivetti_M290", "Olivetti_M380", "Olivetti_M300", "Olivetti_PCS", "Olivetti_Quaderno_varianti",
       "TRS-80_Model_12", "Tandy_6000HD", "TRS-80_Model_100_102", "TRS-80_Model_100_200", "Tandy_1000_A", "Tandy_1000_HD", "Tandy_1000_EX", "Tandy_1000_SX", "Tandy_1000_AX", "Tandy_1000_HX", "Tandy_1000_TX", "Tandy_1000_SL", "Tandy_1000_TL", "Tandy_1000_PC_1000", "Tandy_1000_SL_2", "Tandy_1000_SL_E", "Tandy_1000_TL_2", "Tandy_1000_TL_3", "Tandy_1000_RSX", "Tandy_1000_RSX_HD", "Tandy_1400_LT", "Tandy_3000", "Tandy_Sensation", "TRS-80_Model_100_varianti", "Tandy_1000_varianti",
+      "NEC_PC6601SR", "NEC_PC9801_PC9801RA", "NEC_PC9821", "Sharp_X1_X1turbo", "Fujitsu_FM77_FM77", "Fujitsu_FM77_FM77AV", "Fujitsu_FMTowns_1989_FMTOWNSIIMX", "Fujitsu_FMR50", "Sharp_MZ80A", "Fujitsu_FMTowns_1989_UX", "NEC_PC8201A", "NEC_PC8401A", "Toshiba_T1000", "Toshiba_T1200", "Toshiba_T3100", "Toshiba_T3200", "Toshiba_T5200", "Toshiba_T4400C", "Toshiba_J3100SS001", "Toshiba_Libretto_110CT", "Sharp_X1_varianti", "Fujitsu_FM77", "Fujitsu_FMTowns_1989_varianti",
       'Yamaha_CX5M', 'Philips_NMS8250', 'Sony_HBF1XD', 'Sharp_X1',
       'SGI_Personal_IRIS_4D35', 'SGI_Indigo', 'SGI_Indigo2', 'SGI_Indigo2Impact',
       'Osborne_1_A', 'Commodore_PET_2001_varianti', 'Commodore_PET_2001_Sanyo', 'Commodore_PET_2001_Blue',
@@ -1101,6 +1102,44 @@ for(const id of others){
     'Tandy_2000': 90,
     'Tandy_3000': 101,
     'Tandy_Sensation': 101,
+    'NEC_PC6001_Originale': 71,
+    'NEC_PC6001_mkII': 71,
+    'Fujitsu_FM8': 93,
+    'NEC_PC6601SR': 71,
+    'NEC_PC8801_PC8801': 93,
+    'NEC_PC8801_PC8801FH': 93,
+    'NEC_PC9801_PC9801VM': 93,
+    'NEC_PC9801_PC9801RA': 93,
+    'NEC_PC98DO': 93,
+    'NEC_PC9821': 93,
+    'Sharp_X1_X1turbo': 96,
+    'Fujitsu_FM77_FM77': 93,
+    'Fujitsu_FM77_FM77AV': 93,
+    'Fujitsu_FM77_FM77AV40': 93,
+    'Fujitsu_FMTowns_1989_FMTOWNSIIMX': 91,
+    'Fujitsu_FMR50': 93,
+    'Sharp_X68000_ACE': 96,
+    'Sharp_X68000_EXPERT': 96,
+    'Sharp_X68000_SUPER': 96,
+    'Sharp_X68000_XVI': 96,
+    'Sharp_X68000_X68030': 96,
+    'Sharp_X1_twin': 96,
+    'Sharp_MZ80A': 92,
+    'Sharp_MZ2000': 93,
+    'Fujitsu_FMTowns_1989_UX': 91,
+    'NEC_PC8201A': 78,
+    'NEC_PC8401A': 78,
+    'Toshiba_T1000': 78,
+    'Toshiba_T1200': 78,
+    'Toshiba_T3100': 78,
+    'Toshiba_T3200': 101,
+    'Toshiba_T5100': 78,
+    'Toshiba_T5200': 101,
+    'Toshiba_T4400C': 78,
+    'Toshiba_J3100SS001': 76,
+    'Toshiba_Libretto_30': 88,
+    'Toshiba_Libretto_70CT': 80,
+    'Toshiba_Libretto_110CT': 80,
     // fine percorsi
   };
   if (seriesKeys[id]) {
@@ -1196,7 +1235,8 @@ for(const id of others){
   const portableLCD=portablePPC || (home[id]==='percorso' && !expectedViews[id]) || home[id]==='pocket' || [
     'Amstrad_NC100', 'Amstrad_NC150', 'Amstrad_NC200', 'Amstrad_ALT286', 'Amstrad_ALT386SX', 'Amstrad_ACL386SX', 'Amstrad_ANB386SX', 'Amstrad_PDA600',
     'TRS-80_Model_100','Epson_HX20','Toshiba_T1100','IBM_ThinkPad_700C'].includes(id);
-  const integrated=portableLCD || gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['Amstrad_Integra','Computer_Devices_DOT','Kaypro_II','Compaq_Portable','IBM_5155','Philips_P2000C','Xerox_Alto','IBM_5100','HP_85'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
+  const fmUX=id==='Fujitsu_FMTowns_1989_UX';
+  const integrated=portableLCD || fmUX || gameSystems[id]?.[1]===null || ['Cambridge_Z88','Sharp_MZ80K','Sharp_MZ80B'].includes(id) || ['Amstrad_Integra','Computer_Devices_DOT','Kaypro_II','Compaq_Portable','IBM_5155','Philips_P2000C','Xerox_Alto','IBM_5100','HP_85'].includes(id) || ['Olivetti_Quaderno','Olivetti_M10','Olivetti_M15','Olivetti_M15Plus','Olivetti_M21'].includes(id) || id.startsWith('Osborne_') || solid || swivel || id.startsWith('Amstrad_PCW_') || id==='Acorn_A4' ||
     /^TRS-80_(M[34]_|4[PD]$)/.test(id) || /^Commodore_(Educator_64|SX-64)/.test(id);
   if (/^Commodore_(B128|CBM_(128_80|256_80|610|7[12]0))$/.test(id)) {
     const keys=read('SVG/'+id+'.svg').toString().match(/id="tasto-b[0-9]+"/g);
@@ -1241,7 +1281,7 @@ for(const id of others){
   checkScreen(source, p);
   const {label}=p;
   check(powered[source]?.label===label && !!powered[source]?.thumb,'Schermo mancante · '+id);
-  if(integrated) check(powered['SVG/More/'+id+(portableLCD || gameSystems[id] || ['Acorn_A4','Olivetti_Quaderno','Cambridge_Z88'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
+  if(integrated) check(powered['SVG/More/'+id+(portableLCD || fmUX || gameSystems[id] || ['Acorn_A4','Olivetti_Quaderno','Cambridge_Z88'].includes(id)?'_schermo.svg':'_monitor.svg')]?.label===label,'Dettaglio monitor · '+id);
 }
 compare(Object.keys(expectedViews).sort(), modular.sort(), 'Computer con monitor esterno');
 for (const path of [...svg,...thumbs]) {

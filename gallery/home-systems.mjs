@@ -236,3 +236,27 @@ pair("TandyCM",'Tandy · Color Monitor',{
 pair("SVGA41",'SVGA 17″',{
   percorso: "Tandy_1000_RLX Tandy_1000_RLX_HD Tandy_1000_RSX Tandy_1000_RSX_HD Tandy_Sensation",
 });
+
+pair("NECColor",'NEC · CRT a colori',{
+  percorso: "NEC_PC6001_Originale NEC_PC6001_mkII Fujitsu_FM8 NEC_PC6601SR Fujitsu_FM77_FM77 Fujitsu_FM77_FM77AV Fujitsu_FM77_FM77AV40 Fujitsu_FMR50",
+  pc88: "NEC_PC8801_PC8801 NEC_PC8801_PC8801FH NEC_PC98DO",
+  pc98: "NEC_PC9801_PC9801VM NEC_PC9801_PC9801RA NEC_PC9821",
+});
+
+pair("SharpX1",'Sharp X1 · TV a colori',{
+  sx1: "Sharp_X1_X1turbo Sharp_X1_twin",
+});
+
+pair("FMTColor",'FM TOWNS · CRT a colori',{
+  fmt: "Fujitsu_FMTowns_1989_FMTOWNSIIMX",
+});
+
+pair("Sharp608",'Sharp CZ-608D-H · 14″',{
+  sx68: "Sharp_X68000_ACE Sharp_X68000_EXPERT",
+  sxvi: "Sharp_X68000_SUPER Sharp_X68000_XVI Sharp_X68000_X68030",
+});
+
+pair(null,null,{
+  percorso: "Sharp_MZ80A Sharp_MZ2000 NEC_PC8201A NEC_PC8401A Toshiba_T1000 Toshiba_T1200 Toshiba_T3100 Toshiba_T3200 Toshiba_T5100 Toshiba_T5200 Toshiba_T4400C Toshiba_J3100SS001 Toshiba_Libretto_30 Toshiba_Libretto_70CT Toshiba_Libretto_110CT",
+  fmt: "Fujitsu_FMTowns_1989_UX",
+});

@@ -144,6 +144,7 @@ const compactPerforma = new Set([
 ]);
 
 function type(id) {
+  if (["Sharp_X68000_ACE", "Sharp_X68000_EXPERT", "Sharp_X68000_SUPER", "Sharp_X68000_XVI", "Sharp_X68000_X68030"].includes(id)) return "xvi";
   if (['Sun_3_60','Sun_SPARCstation_1','Sun_SPARCstation_IPC'].includes(id)) return 'sun4';
   if (id.startsWith('Sun_')) return 'sun5';
   if (id==='SGI_Indigo') return 'indigo';

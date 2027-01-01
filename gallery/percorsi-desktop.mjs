@@ -4,6 +4,7 @@ import {fixed} from './screen-type.mjs';
 const externalDisplays=new Set([
   "IBM_PS2_53", "IBM_PS2_56_SLC", "IBM_PS2_76", "IBM_PS2_77", "IBM_PS2_85", "IBM_PS2_E", "IBM_PS2_57_Ultimedia", "IBM_PS2_56_486", "IBM_PS2_35_SLC",
   "Tandy_1000_SL", "Tandy_1000_TL", "Tandy_1000_PC_1000", "Tandy_1000_SL_2", "Tandy_1000_SL_E", "Tandy_1000_TL_2", "Tandy_1000_TL_3", "Tandy_1000_RL", "Tandy_1000_RL_HD", "Tandy_2000", "Tandy_3000",
+  "NEC_PC6001_Originale", "NEC_PC6001_mkII", "Fujitsu_FM8", "NEC_PC6601SR", "Fujitsu_FM77_FM77", "Fujitsu_FM77_FM77AV", "Fujitsu_FM77_FM77AV40", "Fujitsu_FMR50",
   // monitor esterni
 ]);
 
@@ -108,6 +109,29 @@ export const percorsi = {
   'Tandy_2000': ["command", 640, 400, "MS-DOS 2.0", "#0c1015", "#d8d9d1"],
   'Tandy_3000': ["command", 640, 400, "MS-DOS 3.10", "#0c1015", "#d8d9d1"],
   'Tandy_Sensation': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'NEC_PC6001_Originale': ["n60", 320, 200, "N60-BASIC", "#9ad981", "6001"],
+  'NEC_PC6001_mkII': ["n60", 320, 200, "N60m-BASIC", "#9ad981", "6001mkII"],
+  'Fujitsu_FM8': ["fm7", 640, 200, "F-BASIC", "#10141b", "FM-8"],
+  'NEC_PC6601SR': ["n60", 320, 200, "N66SR-BASIC", "#9ad981", "PC-6601SR"],
+  'Fujitsu_FM77_FM77': ["fm7", 640, 200, "F-BASIC", "#10141b", ""],
+  'Fujitsu_FM77_FM77AV': ["fm7", 640, 200, "F-BASIC", "#10141b", ""],
+  'Fujitsu_FM77_FM77AV40': ["fm7", 640, 200, "F-BASIC", "#10141b", ""],
+  'Fujitsu_FMR50': ["command", 640, 400, "MS-DOS 3.10", "#0c1015", "#d8d9d1"],
+  'Sharp_MZ80A': ["mz50", 320, 200, "IPL · MZ-80A", "#071c18", "MZ-80A"],
+  'Sharp_MZ2000': ["mz50", 640, 400, "IPL · MZ-2000", "#071c18", "MZ-2000"],
+  'NEC_PC8201A': ["tandynote", 240, 64, "TEXT", "#9ca78c", "102"],
+  'NEC_PC8401A': ["mz50", 480, 128, "CP/M 2.2", "#a3ac94", "star"],
+  'Toshiba_T1000': ["command", 640, 200, "MS-DOS 2.11", "#a3ac94", "#1c2c32"],
+  'Toshiba_T1200': ["command", 640, 200, "MS-DOS 3.30", "#a3ac94", "#1c2c32"],
+  'Toshiba_T3100': ["command", 640, 400, "MS-DOS 3.20", "#210806", "#ff632b"],
+  'Toshiba_T3200': ["command", 640, 400, "MS-DOS 3.20", "#210806", "#ff632b"],
+  'Toshiba_T5100': ["command", 640, 400, "MS-DOS 4.01", "#210806", "#ff632b"],
+  'Toshiba_T5200': ["command", 640, 480, "MS-DOS 4.01", "#210806", "#ff632b"],
+  'Toshiba_T4400C': ["winretro", 640, 480, "Windows 3.1", "#067e7e", ""],
+  'Toshiba_J3100SS001': ["command", 640, 400, "MS-DOS 3.30", "#808c9c", "#1c2c32"],
+  'Toshiba_Libretto_30': ["winretro", 640, 480, "Windows 95", "#067e7e", ""],
+  'Toshiba_Libretto_70CT': ["winretro", 640, 480, "Windows 95", "#067e7e", ""],
+  'Toshiba_Libretto_110CT': ["winretro", 800, 480, "Windows 95", "#067e7e", ""],
   // profili
 };
 
@@ -487,6 +511,22 @@ export function percorsoScreen(id) {
         ['Word','Multiplan','Calendar','File','Telecom','System'].forEach((s,i)=>{if(!i)rect(17,21,76,10);txt(s,21,22+i*12,1,i?ink:paper);});
         txt('Select an application',6,117);
       }
+      break;
+    }
+
+    case 'n60': {
+      const c='#183f23';
+      const rom=variant==='6001'?'N60':variant==='6001mkII'?'N60m':'N66SR';
+      [rom+'-BASIC','Ok','10 FOR I=1 TO 8','20 PRINT I,I*I','30 NEXT I','RUN'].forEach((s,j)=>txt(s,5,4+j*10,1,c));
+      for(let j=1;j<=8;j++)txt(' '+j+'       '+j*j,5,54+j*10,1,c);
+      txt('Ok',5,144,1,c);
+      rect(5,154,6,8,c);
+      break;
+    }
+    case 'mz50': {
+      const star=variant==='star',z=w===640?2:1, c=star?ink:'#87ebac';
+      const lines=star?['CP/M  Version 2.2','','A>']:variant==='MZ-80A'?['** MONITOR **','*L','LOADING  BASIC']:['IPL is looking for a program','on the CMT.'];
+      lines.forEach((s,j)=>txt(s,6,4+j*z*10,z,c));
       break;
     }
 

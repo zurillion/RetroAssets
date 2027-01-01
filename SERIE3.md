@@ -437,3 +437,161 @@ Versione della SL/2 con targhetta diversa. Data approssimativa. [Fonte](https://
 ### [Tandy Sensation!](https://zurillion.github.io/RetroAssets/#Tandy_Sensation) · 1992
 
 486SX · CD-ROM. [Fonte](https://www.atarimagazines.com/compute/issue152/97_Tandy_Sensation.php) · [Riscontro 1](https://gregorywieber.com/writing/my-computer-history.html)
+
+## Giappone
+
+Gli interruttori, i colori delle plastiche e la posizione delle unità si riferiscono a esemplari specifici. Le tastiere con kana seguono le famiglie giapponesi. Per le legende di servizio e i tastierini di alcune revisioni ho ricostruito la disposizione per analogia, in particolare sulle serie PC-88, FM e MZ. I display a fosfori, a plasma, LCD e TFT sono resi con palette distinte. Sui PC-98DO è rappresentato il modo PC-88. I monitor esterni, le applicazioni e la quantità di memoria mostrata sono esempi.
+
+Le date senza mese sono indicative. Ho tenuto separati i mercati quando la tastiera cambia, come sul [J-3100 SS001](https://museum.ipsj.or.jp/en/computer/personal/0034.html). Per la cronologia della serie X68000 ho consultato il [museo IPSJ](https://museum.ipsj.or.jp/computer/personal/0038.html). La tavola X1 twin privilegia il funzionamento come computer. Le configurazioni dei drive dell’UX e dell’MX sono ricostruzioni della serie, con alcuni dettagli derivati da fotografie di modelli vicini.
+
+### [Fujitsu FM-8](https://zurillion.github.io/RetroAssets/#Fujitsu_FM8) · Maggio 1981
+
+MBL68B09 · F-BASIC. [Fonte](https://global.fujitsu/ja-jp/about/corporate/museum/products/products/computer-personalcomputer-fm8) · [Riscontro 1](https://news.mynavi.jp/feature/fujitsupc40th/)
+
+### [NEC PC-8801](https://zurillion.github.io/RetroAssets/#NEC_PC8801_PC8801) · Settembre 1981
+
+µPD780C · N88-BASIC. [Fonte](https://www.museum.uec.ac.jp/database/sf/sf100/s131.html) · [Riscontro 1](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1654702.html) · [Riscontro 2](https://commons.wikimedia.org/wiki/File%3ANEC_PC-8801_with_keyboard.jpg)
+
+### [NEC PC-6001](https://zurillion.github.io/RetroAssets/#NEC_PC6001_Originale) · Novembre 1981
+
+N60-BASIC. [Fonte](https://www.museum.uec.ac.jp/database/sf/sf750/s751.html) · [Riscontro 1](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1093846.html) · [Riscontro 2](https://www.computinghistory.org.uk/det/63121/NEC-PC-6001/)
+
+### [Sharp MZ-80A](https://zurillion.github.io/RetroAssets/#Sharp_MZ80A) · 1982
+
+Z80 · versione europea. [Fonte](https://www.esocop.org/model.php?id=627) · [Riscontro 1](https://www.esocop.org/90/model.php?id=627) · [Riscontro 2](https://www.8bit-homecomputermuseum.at/computer/sharp_mz80a.html)
+
+### [Sharp MZ-2000](https://zurillion.github.io/RetroAssets/#Sharp_MZ2000) · Luglio 1982
+
+Z80 · registratore a cassette. [Fonte](https://www.tsujim.nagahama.shiga.jp/it/html/1982.html) · [Riscontro 1](https://www.retrobug.org/system/sha_mz2000)
+
+### [NEC PC-8201A](https://zurillion.github.io/RetroAssets/#NEC_PC8201A) · 1983
+
+Kyocera · LCD. [Fonte](https://collection.sciencemuseumgroup.org.uk/objects/co537888/personal-portable-computer-by-nec-model-nec-pc-8201a-and-mini-thermal-printer-1984) · [Riscontro 1](https://www.atarimagazines.com/creative/v11n3/70_NEC_8401A_Portable_Comput.php)
+
+### [NEC PC-6001mkII](https://zurillion.github.io/RetroAssets/#NEC_PC6001_mkII) · Luglio 1983
+
+N60m-BASIC. [Fonte](https://retrocomputercollector.com/computers/nec-pc-6001-mk-2/) · [Riscontro 1](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1093846.html) · [Riscontro 2](https://auctions.yahoo.co.jp/jp/auction/e1212865592)
+
+### [NEC PC-6601SR](https://zurillion.github.io/RetroAssets/#NEC_PC6601SR) · 1984
+
+Mr.PC · tastiera a infrarossi. [Fonte](https://www.hachibitto.com/jvcc/makers/view_model.php?id=82&makerid=5) · [Riscontro 1](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1093846.html) · [Riscontro 2](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1143053.html)
+
+### [Sharp X1 turbo](https://zurillion.github.io/RetroAssets/#Sharp_X1_X1turbo) · 1984
+
+CZ-850C · Hu-BASIC. [Fonte](https://tsujim.nagahama.shiga.jp/it/html/1984.html) · [Riscontro 1](https://akiba-pc.watch.impress.co.jp/docs/wakiba/retro/674447.html)
+
+### [Fujitsu FM-77](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77) · 1984
+
+6809 · floppy da 3½″. [Fonte](https://museum.ipsj.or.jp/en/computer/personal/0017.html) · [Riscontro 1](https://news.mynavi.jp/article/20210607-fujitsupc40th03/)
+
+### [Fujitsu FM77AV](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77AV) · 1985
+
+4096 colori. [Fonte](https://museum.ipsj.or.jp/computer/personal/0017.html) · [Riscontro 1](https://fm-7.com/museum/products/2akyeat4/)
+
+### [NEC PC-8401A](https://zurillion.github.io/RetroAssets/#NEC_PC8401A) · 1985
+
+Starlet · CP/M. [Fonte](https://www.si.edu/object/portable-computer-starlet-nec-portable-computer-pc-8401a%3Anmah_1694518) · [Riscontro 1](https://www.atarimagazines.com/creative/v11n3/70_NEC_8401A_Portable_Comput.php)
+
+### [NEC PC-9801VM](https://zurillion.github.io/RetroAssets/#NEC_PC9801_PC9801VM) · Luglio 1985
+
+V30 · VM2. [Fonte](https://museum.ipsj.or.jp/computer/personal/history.html) · [Riscontro 1](https://support.nec-lavie.jp/navigate/application/history/20120911/index.html) · [Riscontro 2](https://www.computinghistory.org.uk/det/40715/NEC-PC-9801-VM/)
+
+### [Toshiba T3100](https://zurillion.github.io/RetroAssets/#Toshiba_T3100) · 1986
+
+286 · plasma. Luce arancione su fondo bruno, cerniere larghe e tasti chiari. [Fonte](https://museum.ipsj.or.jp/en/computer/personal/0018.html) · [Riscontro 1](https://medium.com/geekculture/the-luggable-laptop-how-does-it-look-today-part-i-toshiba-t3100-a1d133c32108)
+
+### [Fujitsu FM77AV40](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77AV40) · Ottobre 1986
+
+Tavolozza da 262144 colori. [Fonte](https://museum.ipsj.or.jp/computer/personal/0017.html?newwindow=true) · [Riscontro 1](https://site.fm-7.com/museum/products/7d6vcgvz/) · [Riscontro 2](https://fm-7.com/museum/products/7d6vcgvz/)
+
+### [NEC PC-8801FH](https://zurillion.github.io/RetroAssets/#NEC_PC8801_PC8801FH) · Novembre 1986
+
+Z80 · doppio 5¼″. [Fonte](https://sts.kahaku.go.jp/albums/abm.php?d=3277&f=abm00011052.pdf&n=086.pdf#page=98) · [Riscontro 1](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1654702.html) · [Riscontro 2](https://www.suruga-ya.jp/product/detail/126990049)
+
+### [Fujitsu FM R-50](https://zurillion.github.io/RetroAssets/#Fujitsu_FMR50) · 1987
+
+80286 · MS-DOS 3.1. [Fonte](https://jaa2100.org/entry/detail/060476.html) · [Riscontro 1](https://global.fujitsu/ja-JP/about/corporate/museum/products/products/computer-personalcomputer-fm-r) · [Riscontro 2](https://note.com/kazushinakamura/n/n7105aed3ea9d)
+
+### [Toshiba T1000](https://zurillion.github.io/RetroAssets/#Toshiba_T1000) · 1987
+
+80C88 · DOS in ROM. Configurazione da esportazione. [Fonte](https://www.homecomputermuseum.nl/en/collectie/toshiba/toshiba-t1000/) · [Riscontro 1](https://www.mi.sanu.ac.rs/novi_sajt/muzej/Toshiba_T1000.php)
+
+### [Toshiba T1200](https://zurillion.github.io/RetroAssets/#Toshiba_T1200) · 1987
+
+80C86 · LCD. Configurazione da esportazione. [Fonte](https://collection.sciencemuseumgroup.org.uk/objects/co474303/toshiba-t1200-laptop-computer) · [Riscontro 1](https://www.worldradiohistory.com/UK/Personal-Computer-World/80s/PCW-1988-05-S-OCR.pdf#page=60) · [Riscontro 2](https://zelandeth.org/oldtech/toshiba-t1200/index.htm)
+
+### [Toshiba T3200](https://zurillion.github.io/RetroAssets/#Toshiba_T3200) · 1987
+
+286 · plasma. Luce arancione su fondo bruno, cerniere larghe e tasti chiari. [Fonte](https://collection.sciencemuseumgroup.org.uk/objects/co64132/toshiba-t3200-portable-computer-model-pa7039uk-s-n-01851257) · [Riscontro 1](https://www.dosdays.co.uk/topics/1988.php)
+
+### [Sharp X1 twin](https://zurillion.github.io/RetroAssets/#Sharp_X1_twin) · Dicembre 1987
+
+La tavola mostra il lato computer con tastiera, in modalità Hu-BASIC. [Fonte](https://www.computinghistory.org.uk/det/65330/Sharp-X1-Twin-CZ-830C/) · [Riscontro 1](https://www.vgdb.com.br/consoles/sharp-x1-twin-cz-830c/)
+
+### [Toshiba T5100](https://zurillion.github.io/RetroAssets/#Toshiba_T5100) · Dicembre 1987
+
+386DX · plasma. Luce arancione su fondo bruno, cerniere larghe e tasti chiari. [Fonte](https://museum.ipsj.or.jp/computer/personal/0024.html) · [Riscontro 1](https://www.dosdays.co.uk/topics/1988.php)
+
+### [NEC PC-9801RA](https://zurillion.github.io/RetroAssets/#NEC_PC9801_PC9801RA) · 1988
+
+80386DX · RA2. [Fonte](https://museum.ipsj.or.jp/en/heritage/pc9801.html) · [Riscontro 1](https://support.nec-lavie.jp/navigate/application/history/20120911/index.html) · [Riscontro 2](https://classic.pasocomclub.co.jp/htmls/1100000069690.html)
+
+### [Sharp X68000 ACE](https://zurillion.github.io/RetroAssets/#Sharp_X68000_ACE) · Marzo 1988
+
+Configurazione scura con tastiera giapponese e mouse della serie X. Modello CZ-601C. [Fonte](https://museum.ipsj.or.jp/computer/personal/0038.html) · [Riscontro 1](https://ckaunui.github.io/www/x68000.html)
+
+### [Toshiba T5200](https://zurillion.github.io/RetroAssets/#Toshiba_T5200) · 1989
+
+386DX · plasma. Luce arancione su fondo bruno, cerniere larghe e tasti chiari. [Fonte](https://www.homecomputermuseum.nl/en/collectie/toshiba/toshiba-t5200/) · [Riscontro 1](https://zelandeth.org/oldtech/comp-toshiba_t5200/index.htm)
+
+### [Toshiba J-3100 SS001](https://zurillion.github.io/RetroAssets/#Toshiba_J3100SS001) · 1989
+
+DynaBook · JIS. Formato A4 e tastiera giapponese. [Fonte](https://museum.ipsj.or.jp/computer/personal/0034.html) · [Riscontro 1](https://museum.ipsj.or.jp/en/computer/personal/0034.html) · [Riscontro 2](https://pc.watch.impress.co.jp/docs/news/1261665.html)
+
+### [Sharp X68000 EXPERT](https://zurillion.github.io/RetroAssets/#Sharp_X68000_EXPERT) · Marzo 1989
+
+Configurazione scura con tastiera giapponese e mouse della serie X. Modello CZ-602C. [Fonte](https://museum.ipsj.or.jp/computer/personal/0038.html) · [Riscontro 1](https://akiba-pc.watch.impress.co.jp/docs/rank/access/1633697.html)
+
+### [NEC PC-98DO](https://zurillion.github.io/RetroAssets/#NEC_PC98DO) · Giugno 1989
+
+PC-88 e PC-98. [Fonte](https://www.arcade-history.com/game/518093/pc-98do) · [Riscontro 1](https://www.retrobug.org/system/view/nec98do)
+
+### [Fujitsu FM TOWNS II UX](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989_UX) · 1991
+
+386SX · schermo integrato. [Fonte](https://museum.ipsj.or.jp/en/computer/personal/0059.html) · [Riscontro 1](https://blog.livedoor.jp/ks_dee_pasocom/archives/cat_50032635.html) · [Riscontro 2](https://auctions.yahoo.co.jp/jp/auction/j1143472561)
+
+### [Sharp X68000 SUPER](https://zurillion.github.io/RetroAssets/#Sharp_X68000_SUPER) · Gennaio 1991
+
+Configurazione scura con tastiera giapponese e mouse della serie X. Modello CZ-604C. [Fonte](https://museum.ipsj.or.jp/computer/personal/0038.html) · [Riscontro 1](https://auctions.yahoo.co.jp/jp/auction/s1118090363)
+
+### [Sharp X68000 XVI](https://zurillion.github.io/RetroAssets/#Sharp_X68000_XVI) · Maggio 1991
+
+Configurazione scura con tastiera giapponese e mouse della serie X. Modello CZ-634C. [Fonte](https://museum.ipsj.or.jp/computer/personal/0038.html) · [Riscontro 1](https://auctions.yahoo.co.jp/jp/auction/s1118090363)
+
+### [NEC PC-9821](https://zurillion.github.io/RetroAssets/#NEC_PC9821) · 1992
+
+386SX · modello con CD-ROM. [Fonte](https://www.inversenet.co.jp/pclist/product/NEC-desk/PC%252D9821%252DS1.html) · [Riscontro 1](https://support.nec-lavie.jp/navigate/application/history/20120911/index.html) · [Riscontro 2](https://kyouichisato.blogspot.com/2014/05/pc-9821-model-s1.html)
+
+### [Toshiba T4400C](https://zurillion.github.io/RetroAssets/#Toshiba_T4400C) · 1992
+
+486SX · TFT. Configurazione da esportazione. [Fonte](https://iser.wisski.data.fau.de/wisski/navigate/4291/view) · [Riscontro 1](https://www.ebay.de/itm/126667605665?srsltid=AfmBOoo6DZ3C04d6SJnqCWPDv4FhNEev6P-NtmwWIg_37CyeFUap8a4l)
+
+### [Fujitsu FM TOWNS II MX](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989_FMTOWNSIIMX) · 1993
+
+486DX2 · CD-ROM. [Fonte](https://museum.ipsj.or.jp/en/computer/personal/0029.html) · [Riscontro 1](https://blog.livedoor.jp/ks_dee_pasocom/archives/cat_50032635.html) · [Riscontro 2](https://auctions.yahoo.co.jp/jp/auction/m1179285153)
+
+### [Sharp X68030](https://zurillion.github.io/RetroAssets/#Sharp_X68000_X68030) · Marzo 1993
+
+Configurazione scura con tastiera giapponese e mouse della serie X. Modello CZ-500C. [Fonte](https://retrobug.org/system/sha_x68030) · [Riscontro 1](https://museum.ipsj.or.jp/computer/personal/0038.html) · [Riscontro 2](https://akiba-pc.watch.impress.co.jp/docs/wakiba/find/1462686.html)
+
+### [Toshiba Libretto 30](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_30) · Novembre 1996
+
+6,1″ TFT. [Fonte](https://yumekage.la.coocan.jp/museum/mini.html) · [Riscontro 1](https://dynabook.com/pc/catalog/support/cata1996.htm) · [Riscontro 2](https://www.gcores.com/articles/119211)
+
+### [Toshiba Libretto 70CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_70CT) · Novembre 1997
+
+6,1″ TFT. [Fonte](https://www.global.toshiba/jp/news/corporate/1997/10/pr2901.html) · [Riscontro 1](https://retro.swarm.cz/toshiba-libretto-70ct-1997/)
+
+### [Toshiba Libretto 110CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_110CT) · 1998
+
+7,1″ TFT. [Fonte](https://pc.watch.impress.co.jp/docs/article/981111/toshiba.htm) · [Riscontro 1](https://www.computinghistory.org.uk/det/39871/Toshiba-Libretto-110CT/)

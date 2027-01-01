@@ -26,6 +26,25 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  'NEC_PC6601SR':[375],
+  'NEC_PC8801_PC8801':[375],
+  'NEC_PC8801_PC8801FH':[375],
+  'NEC_PC9801_PC9801VM':[375],
+  'NEC_PC9801_PC9801RA':[375],
+  'NEC_PC98DO':[375],
+  'NEC_PC9821':[375],
+  'Sharp_X1_X1turbo':[390],
+  'Fujitsu_FM77_FM77':[375],
+  'Fujitsu_FM77_FM77AV':[375],
+  'Fujitsu_FM77_FM77AV40':[375],
+  'Fujitsu_FMTowns_1989_FMTOWNSIIMX':[367],
+  'Fujitsu_FMR50':[375],
+  'Sharp_X68000_ACE':[358, true, true],
+  'Sharp_X68000_EXPERT':[358, true, true],
+  'Sharp_X68000_SUPER':[358, true, true],
+  'Sharp_X68000_XVI':[358, true, true],
+  'Sharp_X68000_X68030':[358, true, true],
+  'Sharp_X1_twin':[390, true],
   'Tandy_1000_A':[365],
   'Tandy_1000_HD':[365],
   'Tandy_1000_SX':[365],
@@ -166,7 +185,7 @@ function keyboardCable(id,h,kw,cw,offset) {
   }
   if (id.startsWith('Sharp_')) {
     const light=id==='Sharp_X68000';
-    const x=id==='Sharp_X1'?-171.5:offset+(light?18.5:-1);
+    const x=id==='Sharp_X1'?-171.5:offset+(light?18.5:id.startsWith('Sharp_X68000_')?19.5:-1);
     const y=h-(id==='Sharp_X1'?12:light?21:20);
     const d='M'+x+' '+y+' C'+x+' '+(h+24)+' -99 '+(h-10)+' -99 '+(h+20);
     return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="'+(light?'#908f86':'#242429')+'" stroke-width="3.3"/>'+
@@ -199,15 +218,16 @@ function desktopStation(id,view) {
   const bottom=h+kb.h+20;
   const half=Math.ceil(Math.max(span,kb.width)/2)+6;
   const offset=side?(pc.width+18)/2:0;
-  const wire=keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
-  const frontPort=['Sharp_X68000','Sharp_X1','Sharp_CompactXVI','Sharp_MZ2500'].includes(id) || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
+  const wire=id==='NEC_PC6601SR'?'':keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
+  const twinTower=id.startsWith('Sharp_X68000_');
+  const frontPort=twinTower || ['Sharp_X68000','Sharp_X1','Sharp_CompactXVI','Sharp_MZ2500'].includes(id) || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
   let body=frontPort?'':wire;
   body+='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
   body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+(frontPort?wire:'')+kb.at(h+15);
   if (frontPort && mouse) {
     const compact=id==='Sharp_CompactXVI';
-    const port=(width+18)/2+(compact?28:51.5);
-    body+='<g data-mouse-port="'+port+' '+(h-(compact?24.6:21.6))+'"/>';
+    const port=(width+18)/2+(twinTower?56.5:compact?28:51.5);
+    body+='<g data-mouse-port="'+port+' '+(h-(twinTower?19:compact?24.6:21.6))+'"/>';
   }
   const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+4*half+'" height="'+2*bottom+'" viewBox="'+(-half)+' 0 '+2*half+' '+bottom+'" role="img"><title>'+pc.title+' con '+tv.title+'</title>'+body+'</svg>\n';
   return mouse?withMouse(svg,id,kb.width/2,bottom-5,true):svg;
@@ -297,6 +317,9 @@ ${base.at(crt.h-146)}<g transform="translate(175 0)">${crt.at(0)}</g><g transfor
   if (/^(BBC_Master_|Olivetti_Prodest_PC_128S$)/.test(id)) return acornStation(id,view);
   const separate=id.startsWith('Commodore_128_D');
   const widths={
+    "Fujitsu_FM8":980,
+    "NEC_PC6001_mkII":730,
+    "NEC_PC6001_Originale":686,
     "Tandy_1000_HX":816,
     "Tandy_1000_EX":816,
     "Olivetti_M20_BC":860,

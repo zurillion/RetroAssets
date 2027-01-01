@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 484 computer con tastiera separata e 383 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 504 computer con tastiera separata e 401 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -208,6 +208,26 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Tandy 2000](https://zurillion.github.io/RetroAssets/#Tandy_2000/tastiera) | 422 | 431 | 97,9% |
 | [Tandy 3000](https://zurillion.github.io/RetroAssets/#Tandy_3000/tastiera) | 466 | 444 | 105,0% |
 | [Tandy Sensation!](https://zurillion.github.io/RetroAssets/#Tandy_Sensation/tastiera) | 466 | 397 | 117,4% |
+| [NEC PC-6601SR](https://zurillion.github.io/RetroAssets/#NEC_PC6601SR/tastiera) | 345 | 362 | 95,3% |
+| [NEC PC-8801](https://zurillion.github.io/RetroAssets/#NEC_PC8801_PC8801/tastiera) | 434 | 415 | 104,6% |
+| [NEC PC-8801FH](https://zurillion.github.io/RetroAssets/#NEC_PC8801_PC8801FH/tastiera) | 434 | 380 | 114,2% |
+| [NEC PC-9801VM](https://zurillion.github.io/RetroAssets/#NEC_PC9801_PC9801VM/tastiera) | 434 | 380 | 114,2% |
+| [NEC PC-9801RA](https://zurillion.github.io/RetroAssets/#NEC_PC9801_PC9801RA/tastiera) | 434 | 380 | 114,2% |
+| [NEC PC-98DO](https://zurillion.github.io/RetroAssets/#NEC_PC98DO/tastiera) | 434 | 380 | 114,2% |
+| [NEC PC-9821](https://zurillion.github.io/RetroAssets/#NEC_PC9821/tastiera) | 434 | 380 | 114,2% |
+| [Sharp X1 turbo](https://zurillion.github.io/RetroAssets/#Sharp_X1_X1turbo/tastiera) | 423 | 373 | 113,4% |
+| [Fujitsu FM-77](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77/tastiera) | 434 | 380 | 114,2% |
+| [Fujitsu FM77AV](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77AV/tastiera) | 434 | 380 | 114,2% |
+| [Fujitsu FM77AV40](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77AV40/tastiera) | 434 | 380 | 114,2% |
+| [Fujitsu FM TOWNS II MX](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989_FMTOWNSIIMX/tastiera) | 440 | 380 | 115,8% |
+| [Fujitsu FM R-50](https://zurillion.github.io/RetroAssets/#Fujitsu_FMR50/tastiera) | 434 | 380 | 114,2% |
+| [Sharp X68000 ACE](https://zurillion.github.io/RetroAssets/#Sharp_X68000_ACE/tastiera) | 435 | 169 | 257,4% |
+| [Sharp X68000 EXPERT](https://zurillion.github.io/RetroAssets/#Sharp_X68000_EXPERT/tastiera) | 435 | 169 | 257,4% |
+| [Sharp X68000 SUPER](https://zurillion.github.io/RetroAssets/#Sharp_X68000_SUPER/tastiera) | 435 | 169 | 257,4% |
+| [Sharp X68000 XVI](https://zurillion.github.io/RetroAssets/#Sharp_X68000_XVI/tastiera) | 435 | 169 | 257,4% |
+| [Sharp X68030](https://zurillion.github.io/RetroAssets/#Sharp_X68000_X68030/tastiera) | 435 | 169 | 257,4% |
+| [Sharp X1 twin](https://zurillion.github.io/RetroAssets/#Sharp_X1_twin/tastiera) | 424 | 163 | 260,1% |
+| [Fujitsu FM TOWNS II UX](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989_UX/tastiera) | 425 | 344 | 123,5% |
 | [Philips NMS 8250](https://zurillion.github.io/RetroAssets/#Philips_NMS8250/tastiera) | 443 | 410 | 108,0% |
 | [Olivetti M15](https://zurillion.github.io/RetroAssets/#Olivetti_M15/tastiera) | 338 | 350 | 96,6% |
 | [Olivetti M15 Plus](https://zurillion.github.io/RetroAssets/#Olivetti_M15Plus/tastiera) | 338 | 350 | 96,6% |
@@ -828,6 +848,24 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Tandy 1000 EX](https://zurillion.github.io/RetroAssets/#Tandy_1000_EX/tastiera) | 408 | 408 | 100,0% |
 | [Tandy 1000 HX](https://zurillion.github.io/RetroAssets/#Tandy_1000_HX/tastiera) | 408 | 408 | 100,0% |
 | [Tandy 1400 LT](https://zurillion.github.io/RetroAssets/#Tandy_1400_LT/tastiera) | 301 | 313 | 96,2% |
+| [NEC PC-6001](https://zurillion.github.io/RetroAssets/#NEC_PC6001_Originale/tastiera) | 318 | 343 | 92,7% |
+| [NEC PC-6001mkII](https://zurillion.github.io/RetroAssets/#NEC_PC6001_mkII/tastiera) | 340 | 365 | 93,2% |
+| [Fujitsu FM-8](https://zurillion.github.io/RetroAssets/#Fujitsu_FM8/tastiera) | 448 | 490 | 91,4% |
+| [Sharp MZ-80A](https://zurillion.github.io/RetroAssets/#Sharp_MZ80A/tastiera) | 433 | 489 | 88,5% |
+| [Sharp MZ-2000](https://zurillion.github.io/RetroAssets/#Sharp_MZ2000/tastiera) | 458 | 489 | 93,7% |
+| [NEC PC-8201A](https://zurillion.github.io/RetroAssets/#NEC_PC8201A/tastiera) | 276 | 300 | 92,0% |
+| [NEC PC-8401A](https://zurillion.github.io/RetroAssets/#NEC_PC8401A/tastiera) | 288 | 312 | 92,3% |
+| [Toshiba T1000](https://zurillion.github.io/RetroAssets/#Toshiba_T1000/tastiera) | 299 | 311 | 96,1% |
+| [Toshiba T1200](https://zurillion.github.io/RetroAssets/#Toshiba_T1200/tastiera) | 304 | 316 | 96,2% |
+| [Toshiba T3100](https://zurillion.github.io/RetroAssets/#Toshiba_T3100/tastiera) | 335 | 347 | 96,5% |
+| [Toshiba T3200](https://zurillion.github.io/RetroAssets/#Toshiba_T3200/tastiera) | 368 | 390 | 94,4% |
+| [Toshiba T5100](https://zurillion.github.io/RetroAssets/#Toshiba_T5100/tastiera) | 335 | 347 | 96,5% |
+| [Toshiba T5200](https://zurillion.github.io/RetroAssets/#Toshiba_T5200/tastiera) | 368 | 390 | 94,4% |
+| [Toshiba T4400C](https://zurillion.github.io/RetroAssets/#Toshiba_T4400C/tastiera) | 304 | 316 | 96,2% |
+| [Toshiba J-3100 SS001](https://zurillion.github.io/RetroAssets/#Toshiba_J3100SS001/tastiera) | 291 | 310 | 93,9% |
+| [Toshiba Libretto 30](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_30/tastiera) | 199 | 210 | 94,8% |
+| [Toshiba Libretto 70CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_70CT/tastiera) | 199 | 210 | 94,8% |
+| [Toshiba Libretto 110CT](https://zurillion.github.io/RetroAssets/#Toshiba_Libretto_110CT/tastiera) | 199 | 210 | 94,8% |
 | [Philips VG-8020](https://zurillion.github.io/RetroAssets/#Philips_VG-8020/tastiera) | 744 | 830 | 89,6% |
 | [Sinclair QL](https://zurillion.github.io/RetroAssets/#Sinclair_QL/tastiera) | 1305 | 1946 | 67,1% |
 | [TI-99/4A](https://zurillion.github.io/RetroAssets/#TI-99_4A/tastiera) | 1350 | 2286 | 59,1% |
