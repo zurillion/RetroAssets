@@ -67,7 +67,7 @@ Per 410 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 985 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 989 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -79,7 +79,7 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 1509 disegni, varianti comprese. Su 869 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 624 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1513 disegni, varianti comprese. Su 872 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 625 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
 [Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Il catalogo riunisce [217 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [486 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le sette [schede condivise](CONSOLE.md#console-e-computer) mantengono le stesse viste in Computer e in Console. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [185 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. I [Game & Watch](CONSOLE.md#game--watch) sono disponibili come [14 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=0) oppure come [63 modelli](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=1) in ordine cronologico. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
@@ -609,6 +609,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1986 | [Sun-3/50](https://zurillion.github.io/RetroAssets/#Sun_3_50) · [Tavola e fonti](SERIE3.md#workstation) |
 | 1986 | [Texas Instruments TI-74 BASICALC](https://zurillion.github.io/RetroAssets/?split=1&power=1#TI_74) · [Tavola e fonti](COMPUTER.md) |
 | 1986 | [M22](https://zurillion.github.io/RetroAssets/?split=1&power=1#Olivetti_M22) · [Tavola e fonti](COMPUTER.md) |
+| 1986 | [PC 10-II](https://zurillion.github.io/RetroAssets/?split=1&power=1#Commodore_PC_10_II) · [Tavola e fonti](COMPUTER.md) |
 | Febbraio 1986 | [Olivetti M28 · annuncio europeo](SERIE.md#olivetti--dieci-configurazioni) |
 | 1986 | [Philips e Phonola VG-8235](PHILIPS.md#msx-e-msx2) |
 | 1986 | [Philips NMS 8250](SERIE.md) |
@@ -678,6 +679,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1987 | [Toshiba T1200](https://zurillion.github.io/RetroAssets/#Toshiba_T1200) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1987 | [Toshiba T3200](https://zurillion.github.io/RetroAssets/#Toshiba_T3200) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1987 | [DEC VAXstation 2000](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_2000) · [Tavola e fonti](SERIE3.md#workstation) |
+| 1987 | [PC-I](https://zurillion.github.io/RetroAssets/?split=1&power=1#Commodore_PC_I) · [Tavola e fonti](COMPUTER.md) |
 | Gennaio 1987 | [Apple IIe Platinum](https://zurillion.github.io/RetroAssets/#Apple_IIe_Platinum) · [Scheda e fonti](APPLE-GAMMA.md#apple-ii) · 65C02 · Tastierino numerico. |
 | Febbraio 1987 | [Compaq Portable III](https://zurillion.github.io/RetroAssets/#Compaq_Portable_III) · [Tavola e fonti](SERIE3.md#compaq) |
 | Marzo 1987 | [Apple Macintosh SE](https://zurillion.github.io/RetroAssets/#Macintosh_SE) · [Due lettori da 800 KB o un lettore e disco rigido](https://macdat.net/macintosh/compactmac/se.php). Per SE e SE/30 è stata scelta la tastiera ADB statunitense [Apple M0116](https://commons.wikimedia.org/wiki/File:Apple_(Standard)_Keyboard_M0116.jpg). Tinte, proporzioni, caratteri e percorso del cavo sono stimati dalle foto. |
@@ -723,6 +725,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1988 | [Nintendo Game & Watch · Super Mario Bros. · YM-105](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_YM105) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Marzo 1988 | [Nintendo Game & Watch · Climber · DR-106](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_DR106) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Marzo 1988 | [Nintendo Game & Watch · Balloon Fight · BF-107](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWNewWide_BF107) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Aprile 1988 | [PC 20-III](https://zurillion.github.io/RetroAssets/?split=1&power=1#Commodore_PC_20_III) · [Tavola e fonti](COMPUTER.md) |
 | Giugno 1988 | [Philips NMS 9100 AT](https://zurillion.github.io/RetroAssets/#Philips_NMS9100_AT) · [Configurazioni e fonti](SERIE.md#philips-nms-9100) |
 | Giugno 1988 | [IBM PS/2 Model 70 · annuncio del 2 giugno](SERIE.md#ibm--personal-system2) |
 | 1988 | [Panasonic FS-A1WX · ottobre](SERIE.md) |
@@ -842,6 +845,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 1990 | [IBM PS/2 P75](https://zurillion.github.io/RetroAssets/#IBM_PS2_Portable_P75) · [Tavola e fonti](SERIE3.md#ibm) |
 | Dicembre 1990 | [NEC PC Engine GT](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#NEC_Handheld_GT) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Dicembre 1990 | [Commodore 64 Games System](https://zurillion.github.io/RetroAssets/?catalogo=console#Commodore_C64GS) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
+| Dicembre 1990 | [C386SX-LT](https://zurillion.github.io/RetroAssets/?split=1&power=1#Commodore_C386SX_LT) · [Tavola e fonti](COMPUTER.md) |
 | 1991 | [Personal IRIS 4D/35 e IRIS Indigo](SERIE.md) |
 | 1991 | [Panasonic FS-A1GT · dicembre](SERIE.md) |
 | 1991 | [Neo Geo AES](https://zurillion.github.io/RetroAssets/?catalogo=console#SNK_Neo_Geo_AES) · [Configurazione e fonti](CONSOLE.md) |

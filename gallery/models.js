@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Commodore_C386SX_LT","Commodore","C386SX-LT","#afc6e0","","","C386SX LT C386SX-LT 386 SX","QWERTY · USA"],
+  ["Commodore_PC_20_III","Commodore","PC 20-III","#ceccc3","","","PC20-III PC-20 III","QWERTY · USA"],
+  ["Commodore_PC_10_II","Commodore","PC 10-II","#d8cbb1","","","PC10-II PC-10 II","QWERTY · USA"],
+  ["Commodore_PC_I","Commodore","PC-I","#dfbfa4","","","PC 1 PC-1","QWERTY · USA"],
   ["Olivetti_M22","Olivetti","M22","#e1cad2","","","M 22 portatile","QWERTY · 85 tasti"],
   ["General_Processor_Modello_T","General Processor","Modello T","#daa574","","","Firenze Z80 Gianni Becattini","QWERTY · 76 tasti"],
   ["Olivetti_P6040","Olivetti","P 6040","#d6ae90","","","P6040","BASIC · tasti chiari"],
@@ -2808,6 +2812,10 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  "Commodore_C386SX_LT": "1990-12",
+  "Commodore_PC_20_III": "1988-04",
+  "Commodore_PC_10_II": "1986",
+  "Commodore_PC_I": "1987",
   "Olivetti_M22": "1986",
   "NE_Z80_Video": "1980-09",
   "NE_Z80_Kit": "1979-10",

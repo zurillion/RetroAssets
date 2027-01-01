@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **[I PC compatibili di Commodore](COMPUTER.md)** · Tre PC con tastiera, vista in pianta, frontale separato in scala e postazione con 1901. Il portatile include il coperchio esterno e il pannello delle spie.
+
 - **[Computer italiani da tavolo, in kit e portatili](COMPUTER.md)** · Scheda famiglia NE_Z80, con tastiera, schermo e ingrandimenti propri di ciascun allestimento. La sigla LX.384 indica il modulo con le otto cifre a sette segmenti. La M22 ha un dettaglio del drive laterale.
 
 - **[Texas Instruments](COMPUTER.md)** · Il TI-99/4 resta autonomo. La famiglia TI-99/4A_varianti conserva il collegamento TI-99_4A e i dettagli della versione in metallo. La beige ha il suo interruttore. I due LCD mostrano un esempio di sessione BASIC.

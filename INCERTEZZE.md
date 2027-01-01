@@ -199,3 +199,7 @@ TI-99/4A beige e TI-74 BASICALC sono datati al solo anno. Sui portatili le scrit
 ## Computer italiani da tavolo, in kit e portatili
 
 P 6040, Modello T e M22 hanno precisione annuale. Le date Z80 sono quelle dei fascicoli. Alcune legende del Modello T, il dettaglio laterale M22 e le serigrafie dei circuiti sono interpretazioni fotografiche. Le piste stampate dello Z80 sono illustrative e non costituiscono uno schema elettrico. [Fonti e tavole](COMPUTER.md).
+
+## I PC compatibili di Commodore
+
+PC-I e PC 10-II sono datati al solo anno. Le combinazioni di tastiera e monitor variavano per mercato. Proporzioni desunte dal passo dei tasti e dai drive. Il C386SX-LT è documentato con più scocche. Le schermate DOS sono esempi. [Fonti e tavole](COMPUTER.md).

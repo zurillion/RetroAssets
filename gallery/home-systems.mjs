@@ -339,3 +339,13 @@ pair(null,null,{
   nevideo: "NE_Z80_Video",
   olm22: "Olivetti_M22"
 });
+
+pair("CBM1901","Commodore 1901",{
+  cbpc1: "Commodore_PC_I",
+  cbpc10: "Commodore_PC_10_II",
+  cbpc20: "Commodore_PC_20_III"
+});
+
+pair(null,null,{
+  c386lt: "Commodore_C386SX_LT"
+});

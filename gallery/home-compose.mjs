@@ -26,6 +26,9 @@ function device(file,prefix,w,unitScale,part) {
 // Misure in millimetri. Postazione con tastiera staccata e monitor sopra
 // il computer o a lato. I due disegni di dettaglio mantengono la stessa scala.
 const desks={
+  "Commodore_PC_20_III":[360],
+  "Commodore_PC_10_II":[360],
+  "Commodore_PC_I":[327],
   'Sun_3_50':[478, false, true],
   'Sun_3_80':[410, false, true],
   'Sun_SPARCstation_1_Plus':[410, false, true],

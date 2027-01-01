@@ -7,6 +7,10 @@ import {home} from './home-systems.mjs';
 
 const black='#000000',white='#ffffff',phosphor='#81fa84',paper='#cdcdcd';
 const profiles={
+  cbpc1:['PC-I · MS-DOS',80,25,'#d7d9de',black,black],
+  cbpc10:['PC 10-II · MS-DOS',80,25,'#dedede',black,black],
+  cbpc20:['PC 20-III · MS-DOS',80,25,'#dedede',black,black],
+  c386lt:['C386SX-LT · MS-DOS',80,25,'#d9e8ff','#183d95','#183d95',8,16],
   p6040:['P 6040 · LED',16,1,'#ff5538','#2b0d13','#2b0d13',6],
   gpt:['Modello T · BASIC',64,16,'#a2f6a0','#26362b','#26362b',6,12],
   nekit:['LX.384 · Monitor',8,1,'#ff4226','#42141f','#42141f'],
@@ -251,6 +255,12 @@ export function raster(id,internal) {
   const block=(x,y,c=fg)=>rect(x*cw,y*ch,cw,ch,c);
   const lines=(x,y,...list)=>list.forEach((s,i)=>line(x,y+i,s));
   switch(key){
+    case 'cbpc1':case 'cbpc10':case 'cbpc20':case 'c386lt':{
+      const drive=is('cbpc1','cbpc10')?'A':'C';
+      const prompt=drive+':\\>';
+      lines(0,0,prompt+'VER','','MS-DOS Version '+(key==='c386lt'?'4.01':key==='cbpc10'?'3.20':'3.30'),'',prompt);
+      block(4,4);break;
+    }
     case 'p6040':line(6,0,'3.14159265');break;
     case 'nekit':{
       // Otto moduli fisici a sette segmenti, separati da cornici.
@@ -1001,7 +1011,7 @@ export function raster(id,internal) {
       rect(72,236,368,16,white);rect(75,238,362,12,'#ff0000');center(30,'© 1983 Sinclair Research Ltd');break;
     default:throw Error(id);
   }
-  const lcdPanel=is("p6040","nekit","olm22","cc40","ti74",'nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
+  const lcdPanel=is("c386lt","p6040","nekit","olm22","cc40","ti74",'nc100','nc150','nc200','alt','acl','anb','pda600','ppc','om10','om15','om15plus','quaderno','model100','hx20','t1100','tp700');
   const [x,y,a,b]=internal?(key==='mz80b'?[0,0,100,100]:key.startsWith('trs')?[10,8,80,84]:lcdPanel?[0,0,100,100]:[6,7,88,86]):[-261,-193,522,386];
   const pad=key==='om28'?0.846:key==='mz80b'?0.835:is('sx1','sx68','sxvi')?0.875:key==='om10'?0.962:lcdPanel?0.925:key.startsWith('occ')?0.98:key==='pc128'?0.81:border===bg?0.93:0.83;
 

@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 557 computer con tastiera separata e 428 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 560 computer con tastiera separata e 429 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -52,6 +52,9 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 
 | Modello e varianti | Tastiera | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [PC 20-III](https://zurillion.github.io/RetroAssets/#Commodore_PC_20_III/tastiera) | 479 | 369 | 129,8% |
+| [PC 10-II](https://zurillion.github.io/RetroAssets/#Commodore_PC_10_II/tastiera) | 475 | 495 | 96,0% |
+| [PC-I](https://zurillion.github.io/RetroAssets/#Commodore_PC_I/tastiera) | 479 | 315 | 152,1% |
 | [Sharp MZ-2500 · MZ-2521](https://zurillion.github.io/RetroAssets/#Sharp_MZ2500/tastiera) | 410 | 350 | 117,1% |
 | [IBM PS/2 Model 70](https://zurillion.github.io/RetroAssets/#IBM_PS2_70/tastiera) | 492 | 360 | 136,7% |
 | [IBM PS/2 Model 60](https://zurillion.github.io/RetroAssets/#IBM_PS2_60/tastiera) | 492 | 165 | 298,2% |
@@ -582,6 +585,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 
 | Modello e varianti | Blocco tasti | Chassis | Rapporto SVG |
 |---|---:|---:|---:|
+| [C386SX-LT](https://zurillion.github.io/RetroAssets/#Commodore_C386SX_LT/tastiera) | 748 | 884 | 84,6% |
 | [M22](https://zurillion.github.io/RetroAssets/#Olivetti_M22/tastiera) | 724 | 900 | 80,4% |
 | [Z80 · Mobile con monitor](https://zurillion.github.io/RetroAssets/#NE_Z80_Video/tastiera) | 596 | 1040 | 57,3% |
 | [Z80 · Kit esadecimale](https://zurillion.github.io/RetroAssets/#NE_Z80_Kit/tastiera) | 460 | 1170 | 39,3% |
