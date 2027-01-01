@@ -51,6 +51,7 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 ## Cronologia e configurazioni
 
+- [Fianchi Apple](SERIE3.md#apple) · Inclinazione dei CRT, appoggi e suddivisione delle prese d’aria stimate su fotografie. Il G3 Minitower ha quote proprie rispetto al 9600.
 - [Workstation](SERIE3.md#workstation) · Mese da confermare per Sun-3/50, Sun-3/80, Sun SPARCstation 1+, Sun SPARCstation 2, Sun SPARCstation IPX, Sun Ultra 2, Silicon Graphics Indigo R4000, Silicon Graphics Crimson, Silicon Graphics OCTANE2, Silicon Graphics O2+, Silicon Graphics Fuel, Silicon Graphics ONYX, HP 9000 712/60, HP 9000 735, HP 9000 715, HP 9000 425t, HP Visualize B180L, HP Visualize C360, DEC VAXstation 2000, DEC DECstation 5000/200, DEC Personal DECstation 5000/25, DEC AlphaStation 255, NeXTcube con NeXTdimension. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.
 
 - [Compaq](SERIE3.md#compaq) · Mese da confermare per Compaq Deskpro 386s, Compaq Deskpro 386/25, Compaq Deskpro XL 566, Compaq LTE Lite 4/25C, Compaq LTE Elite 4/50CX, Compaq Contura Aero 4/25, Compaq Presario 850. Le proporzioni ricavate da fotografie e gli abbinamenti con i monitor sono indicativi.

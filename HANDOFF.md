@@ -10,6 +10,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 ### Stato alla chiusura della chat
 
+- **[Apple](SERIE3.md#apple)** · Aggiunti 196 profili a configurazioni esistenti. I desktop visti dall’alto usano la quota del frontale. Verificare sempre le proporzioni con Mostra monitor attivo e disattivo.
+
 - **[Workstation](SERIE3.md#workstation)** · 33 configurazioni. Vedi riferimenti, dettagli e limiti delle ricostruzioni.
 
 - **[Compaq](SERIE3.md#compaq)** · 25 configurazioni. Vedi riferimenti, dettagli e limiti delle ricostruzioni.
@@ -110,7 +112,7 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 
 - **Radio Shack e Tandy** · [Fonti](RADIOSHACK.md). Model I espanso, gruppi Model III e 4, 4P e 4D. Famiglia Color Computer fino al 3 con CM-8, TDP-100 e MC-10. Tenere separati i Colour Computer 2 con scocca lunga e i Color Computer 2 USA compatti. [Famiglie da valutare](RADIOSHACK-ROADMAP.md). Il marcatore trs-raster serve i CRT integrati anche nei dettagli. La vista del Model I espanso monta il Video Display sopra l’interfaccia.
 
-- **NeXT** · [Fonti e configurazioni](NEXT.md). Tre cubi e quattro NeXTstation, tutti con fianco. Sound Box nelle due configurazioni Color. Composizioni in home-compose.mjs, scene in next-desktop.mjs, marchio in next-logo.mjs. Il cablaggio del mouse si innesta sulla tastiera.
+- **NeXT** · [Fonti e configurazioni](NEXT.md). Quattro configurazioni del cubo, compresa NeXTdimension con due monitor, e quattro NeXTstation, tutti con fianco. Sound Box nelle due configurazioni Color. Composizioni in home-compose.mjs, scene in next-desktop.mjs, marchio in next-logo.mjs. Il cablaggio del mouse si innesta sulla tastiera.
 
 - **Thomson** · [Fonti e scelte grafiche](THOMSON.md). 14 disegni, 10 schede. Le penne ottiche sono dettagli lightpen e sono indicizzate in Controller, anche quando il computer ha un mouse. Le misure dei due mouse TO9 sono stimate. Tenere separati gli ID TO7 e TO770. I menu sono in home-desktop.mjs.
 - **Mostra fianco** · Il dettaglio `_fianco.svg` abilita la composizione a destra. Verifica `?side=1&power=1&mouse=0#iMac_G3_Flower_Power`, i quattro stati per ogni fianco e i download. Il generatore `gallery/side.mjs` isola gli identificatori. I pacchetti compressi sono prodotti da `gallery/update.mjs`.
@@ -137,8 +139,8 @@ Aggiorna [il registro delle incertezze](INCERTEZZE.md) quando emerge un dubbio o
 - **Esportazione** · Dopo il commit 088ab5c i PNG sono generati nel visualizzatore da `gallery/app.js`. Mantieni SVG e WebP e non reintrodurre la cartella PNG. Le quattro dimensioni sono 1024, 2048, 4096 e 8192 px sul lato lungo. Per l’esportazione da file locali seleziona la cartella SVG quando richiesto. Verifica che il PNG rispetti trasparenza, monitor, accensione e mouse.
 - **Olivetti Prodest PC 128** · Thomson MO6 italiano. Conservare la scheda separata dal PC 128 S derivato dal BBC Master Compact. Scocca da 362 × 315 mm, 69 tasti inclusi i cinque doppi, sei comandi del nastro. Nella [foto di riferimento](https://www.vecchicomputer.com/2022/03/olivetti-prodest-pc-128-1986/) il menu SIMIV appare su un TV Soundcolor. Abbinamento illustrativo. La parte inferiore del TV, coperta dalla macchina, è stimata. Colori e glifi del menu ricostruiti a 320 × 200. Al menu iniziale la spia di alimentazione è verde, con registratore fermo e Shift Lock disinserito.
 - **Acorn** · Sei tappe pubblicate fino all’A7000+. Confrontare ogni frontale a grandezza leggibile con la foto della stessa variante e contare separatamente unità, sportelli, incavi, comandi e connettori. I test automatici non verificano la fedeltà visiva. Le scene ARM sono in gallery/acorn-desktop.mjs. Per configurazioni e fonti vedi [ACORN.md](ACORN.md). Conservare il collegamento BBC_Micro del Model B.
-- **Apple** · Lisa, Lisa 2, 2/5, 2/10, Macintosh XL, 170 JLPGA, Duo Dock e Duo Dock II. I 60 fianchi e i 55 pannelli superiori Apple sono descritti in [APPLE-ROADMAP.md](APPLE-ROADMAP.md). Profili in systems.mjs, scene in lisa.mjs. Conservare il rapporto fisico dei pixel e la distinzione tra ProFile esterno e Widget interno.
-- **Controllo eseguito** · 733 schede raggruppate, 1307 disegni completi, 6701 dettagli, 4085 anteprime WebP incluse le viste alternative. Ricalcola i totali con `node gallery/check.mjs`.
+- **Apple** · Lisa, Lisa 2, 2/5, 2/10, Macintosh XL, 170 JLPGA, Duo Dock e Duo Dock II. I 256 fianchi e i 55 pannelli superiori Apple sono descritti in [APPLE-ROADMAP.md](APPLE-ROADMAP.md). Profili in systems.mjs, scene in lisa.mjs. Conservare il rapporto fisico dei pixel e la distinzione tra ProFile esterno e Widget interno.
+- **Controllo eseguito** · 733 schede raggruppate, 1307 disegni completi, 6897 dettagli, 4085 anteprime WebP incluse le viste alternative. Ricalcola i totali con `node gallery/check.mjs`.
 - **Prossima attività** · Attendere indicazioni dopo Amstrad e Commodore PET/CBM. Le attività Apple rimaste sono in [APPLE-ROADMAP.md](APPLE-ROADMAP.md). Il limite provvisorio per i Mac è PowerPC incluso. Escludere per ora i Mac Intel.
 - **Serie LC** · La targhetta del modello a 33 MHz riporta LC III senza il segno più. In galleria cerca LC III+ o LC III Plus. Conserva gli ID `Macintosh_LC_IIIPlus` e `Macintosh_LC_originale` per evitare sovrapposizioni fra i dettagli degli LC. I frontali dei Macintosh modulari sono già inclusi nella vista completa, quindi non aggiungerli in `separateFronts`.
 - **iMac G3** · La galleria distingue cassetto e fessura. Le viste laterali mostrano le finiture. Usa la proprietà width del profilo anche per i CRT integrati di questa serie.

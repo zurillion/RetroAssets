@@ -618,6 +618,23 @@ function checkScreen(source, p) {
 const macs = [...drawings].filter(id => id.includes('Macintosh') || id.startsWith('Apple_Workgroup_Server_') || /^(Lisa_|PowerBook_|iMac_|iBook_|eMac|Mac_mini)/.test(id));
 compare(Object.keys(systems).sort(),macs.sort(),'Profilo Macintosh');
 for (const id of macs) {
+  const part = 'SVG/More/'+id+'_';
+  const laptop = /^(PowerBook_(?!DuoDock)|iBook_|Macintosh_Portable_)/.test(id);
+  const extraView = part+(laptop ? 'pannello' : 'fianco')+'.svg';
+  check(paths.has(extraView),'Vista complementare Apple mancante · '+extraView);
+  if (!laptop && paths.has(extraView)) {
+    const side = read(extraView).toString();
+    const box = svg => svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
+    const desktop = paths.has(part+'frontale.svg');
+    const [,y,,h] = box(read(part+(desktop?'frontale':'unita')+'.svg').toString());
+    if (desktop) {
+      check(Number(side.match(/data-height="([\d.]+)"/)?.[1])===h+2*y,'Altezza del frontale e del fianco · '+id);
+    }
+    // Per le tre scocche Classic e gli iMac G3 il profilo storico ha una scala propria.
+    if (!/^(iMac_G3_|Macintosh_(Classic(II)?|Performa_200)$)/.test(id)) {
+      check(box(side)[3]===h+2*y,'Scala del profilo Apple · '+id);
+    }
+  }
   const source = expectedViews[id]?.path || 'SVG/'+id+'.svg';
   const p = profile(id);
   checkScreen(source, p);

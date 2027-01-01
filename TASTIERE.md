@@ -477,7 +477,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Power Macintosh 4400/160](https://zurillion.github.io/RetroAssets/#Power_Macintosh_4400/tastiera) | 950 | 880 | 108,0% |
 | [Power Macintosh 6500/275](https://zurillion.github.io/RetroAssets/#Power_Macintosh_6500/tastiera) | 950 | 400 | 237,5% |
 | [Power Macintosh G3 Desktop](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Desktop/tastiera) | 950 | 732 | 129,8% |
-| [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower/tastiera) | 950 | 492 | 193,1% |
+| [Power Macintosh G3 Minitower](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Minitower/tastiera) | 950 | 487 | 195,1% |
 | [Power Macintosh G3 Blue & White](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G3_Blue_and_White/tastiera) | 780 | 452 | 172,6% |
 | [Power Mac G4 Graphite](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Graphite/tastiera) | 780 | 452 | 172,6% |
 | [Power Mac G4 Cube](https://zurillion.github.io/RetroAssets/#Power_Macintosh_G4_Cube/tastiera) | 920 | 390 | 235,9% |

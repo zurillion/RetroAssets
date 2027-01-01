@@ -9,7 +9,7 @@ export function beside(svg, side, unit) {
   // Il dettaglio dell’unità ha un margine simmetrico, esterno alla scocca.
   const unitBox = unit && box(unit);
   const height = unitBox ? unitBox[3]+2*unitBox[1] : sh;
-  // Il mini è visto dall’alto nella tavola singola. Nel montaggio compare il frontale.
+  // Sui desktop visti dall’alto la quota del fianco deriva dal frontale.
   const profile = Number(side.match(/data-height="([\d.]+)"/)?.[1]) || height;
   const ratio = profile/sh;
   const station = svg.match(/<g id="computer" transform="translate\([^ ]+ ([^)]+)\)"/);
