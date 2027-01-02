@@ -6,6 +6,7 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 | Oggetto | Che cosa abbiamo rappresentato | Prova da cercare |
 |---|---|---|
+| [Mini-arcade contemporanei](CONSOLE.md#mini-arcade-contemporanei) | Le due plance Sanwa sono integrate nello stesso guscio. Il monitor esterno abbinato al Capcom è illustrativo. Schermi, miniature delle locandine SNK e scritte più piccole sono ricostruzioni grafiche. | Fotografie ortogonali delle serigrafie e dei pannelli originali. |
 | [Console speciali](CONSOLE.md#console-speciali) | Per Super Compact, Play-O-Tronic, MP-1000, Imagination Machine, 1292 e Super Micro è indicato solo l’anno. Per il 1292 le fonti riportano sia il 1978 sia il 1979. Il monitor Hitachi è opzionale. Serigrafie minute, proporzioni, cavi, legenda delle funzioni X1 twin e dimensioni delle due tastiere sono in parte ricavati da foto. Libro e scene sono illustrativi. | Cercare listini datati per mercato, disegni quotati e primi piani dei comandi e delle strisce funzione. |
 | [MSX e MSX2 Philips e Phonola](PHILIPS.md) | Date italiane limitate all’anno. Profondità, colorimetria, finitura delle plastiche e simboli minuti dei VG-8000 e VG-8010 ricavati da foto. | Listini mensili e viste in pianta quotate. Per il kit Home Banking manca una vista completa del retro assemblato. |
 | [VG 5000 µ](PHILIPS.md) | Date delle tre livree riferite al lancio francese della famiglia. Bianchi ricavati dal confronto fra foto. | Listini distinti per Radiola e Schneider, campioni colore originali. |

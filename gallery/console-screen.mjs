@@ -4,6 +4,12 @@ import {fixed} from './screen-type.mjs';
 // Le dimensioni degli schermi analogici, a segmenti e dei giochi a coordinate indicative definiscono coordinate di disegno.
 // Le altre sono le matrici della singola scena prima della correzione sul CRT.
 const modes={
+  ngMini:[320,240,'NEOGEO mini · selezione'],
+  astroH:[320,240,'Astro City Mini · strada costiera'],
+  astroV:[240,320,'Astro City Mini V · attacco in quota'],
+  egMini:[320,240,'EGRET II mini · barriera corallina'],
+  egVert:[240,320,'EGRET II mini · orbita'],
+  cha:[480,270,'Capcom Home Arcade · sfida a due'],
   beena:[640,480,'Advanced PICO Beena · il libro illustrato'],
   zplay:[400,300,'Play-O-Tronic · tennis'],
   epTennis:[400,300,'TV Tennis · punteggio manuale'],
@@ -185,7 +191,7 @@ const modes={
 export function consoleMode(key) {
   if (!Object.hasOwn(modes,key)) return null;
   const [w,h,title]=modes[key];
-  return {key,w,h,label:['ctg','ctg15','block','board','gwupper','gwlower','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','racing','ivc','epoch','arc','ody100','ody200','glcd','combat','rzn','divers','beena','zplay','epTennis','rad1292','apf','ngx'].includes(key)?title:title+' · '+w+' × '+h};
+  return {key,w,h,label:['ctg','ctg15','block','board','gwupper','gwlower','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','racing','ivc','epoch','arc','ody100','ody200','glcd','combat','rzn','divers','ngMini','astroH','astroV','egMini','egVert','cha','beena','zplay','epTennis','rad1292','apf','ngx'].includes(key)?title:title+' · '+w+' × '+h};
 }
 
 export function consoleScreen(key,internal) {
@@ -201,6 +207,112 @@ export function consoleScreen(key,internal) {
   };
   const text=(s,y,c=white,size=1,x=w/2,center=true)=>{art+=type.text(s,x,y,size,c,center)};
   switch(key) {
+    // Scene originali per i cabinati da tavolo. Le due posizioni dell’EGRET usano l’intero LCD.
+    case 'ngMini': {
+      bg='#08112f';
+      for(let y=0;y<240;y+=8)box(0,y,320,1,'#112444');
+      for(const x of [0,1,2])path('M'+(x*13)+' 0h8l-24 240h-8Z','#2556a4');
+      text('NEOGEO',29,'#ffe355',3.3);
+      text('40TH ANNIVERSARY',61,'#82eaff',1.25);
+      for(let i=0;i<5;i++){
+        const x=17+i*58, y=i===2?85:98;
+        const c=['#1ca2c8','#704095','#e34436','#268574','#c97333'][i];
+        box(x-2,y-2,56,181-y,i===2?'#ffcd24':'#48729e');
+        box(x,y,52,177-y,c);
+        for(let j=0;j<12;j++)box(x+j*4,137+(j*13+i*29)%27,5,39-(j*13+i*29)%27,'#131d33');
+        path('M'+(x+26)+' '+(y+12)+'l19 32 -19 -7 -19 7Z','#f3d37e');
+        text('0'+(i+1),159,white,1.3,x+26);
+      }
+      box(0,193,320,2,'#4966a3');
+      text('A   START     B   BACK',206,white,1.4);
+      break;
+    }
+    case 'astroH': {
+      bg='#219deb';
+      for(let y=0;y<116;y+=4) box(0,y,w,4,'rgb('+(28+y)+','+(123+y)+',248)');
+      for(const x of [17,143,225])path('M'+x+' 61h16l10 -8h25l9 6h21v6h-81Z',white);
+      path('M0 114L47 76L74 96L102 79L164 117L254 88L295 101L320 76V147H0Z','#286ea7');
+      box(0,116,w,110,'#02b7bc');
+      for(let j=0;j<120;j++)box((j*97)%320,117+(37*j)%89,2+j%11,1,'#79e5dd');
+      path('M0 135L142 119L177 122L320 175V240H0Z','#eeca80');
+      path('M0 190L154 120H170L320 180V240H0Z','#40405b');
+      for(let i=0;i<10;i++){
+        const y=120+i*i*1.6,t=(y-120)*1.48;
+        box(160,y,2+i/2,1+i*.7,white);
+        box(150-t,y,3+i,2+i*2,i%2?white:'#ef4943');
+        box(170+t,y,3+i,2+i*2,i%2?white:'#ef4943');
+      }
+      for(const [x,y,r] of [[37,155,54],[90,137,28],[262,148,45],[214,132,22]]){
+        box(x,y-r,4,r,'#693549');
+        for(const t of [-1,1])path('M'+x+' '+(y-r)+'l'+(-t*12)+' -7h'+(-t*13)+'l'+(t*9)+' 9h'+(t*9)+'l'+(-t*8)+' 13Z','#048f60');
+      }
+      box(110,209,94,8,'#172336');
+      path('M112 206V186L123 182L131 166H183L191 182L202 186V206Z','#fc282a');
+      path('M128 182L135 169H179L186 182Z','#0a2854');
+      box(140,173,27,3,'#478ac9');box(114,188,86,8,'#730d21');
+      box(119,190,17,4,'#ffb945');box(178,190,17,4,'#ffb945');box(147,196,20,7,white);
+      text('TIME 62',9,'#feee35',1.5,50);text('187 KM/H',9,white,1.5,267);
+      break;
+    }
+    case 'astroV':
+    case 'egVert': {
+      const orbit=key==='egVert';
+      bg=orbit?'#070821':'#194269';
+      if(orbit) {
+        art+='<circle cx="207" cy="145" r="95" fill="#243376"/><circle cx="226" cy="158" r="85" fill="#101535"/>';
+        path('M0 211L240 100V111L0 216Z','#445498');
+      }else for(let j=0;j<14;j++){
+        const x=j*149%245-27,y=j*89%340;
+        path('M'+x+' '+y+'l19 -17 29 9 28 -12 11 19 -32 17 -31 2Z','#467da5');
+        box(x+19,y-5,33,7,'#add5db');
+      }
+      for(let j=0;j<140;j++)box(j*107%240,j*j*3%317,1+j%2,1,orbit?'#a1a1f2':'#70accc');
+      for(let i=0;i<13;i++){
+        const x=30+i%5*44,y=53+Math.floor(i/5)*37+(i%3)*7;
+        path('M'+x+' '+y+'l-10 -6 -3 13 10 -3 3 8 3 -8 10 3 -3 -13Z',i%2?'#ed5a44':'#e9b757');
+        box(x-3,y-2,6,6,'#501c41');
+        if(i%3===0)box(x,y+21,3,7,'#ff7933');
+      }
+      for(let y=141;y<265;y+=18)for(const x of [111,127])box(x,y,3,11,'#57f7fb');
+      path('M120 239L129 258L146 274L125 270L120 278L115 270L94 274L111 258Z',white);
+      path('M120 249L126 264H114Z','#2362c8');box(117,273,6,16,'#fc9142');
+      text('1P 025400',9,'#ffe240',1.45,62);text('HI 082000',9,white,1.45,179);
+      text('STAGE 02',300,'#b7dff8',1.3);
+      break;
+    }
+    case 'egMini': {
+      for(let i=0;i<60;i++)box(0,i*4,w,4,'rgb(6,'+(175-2*i)+','+(215-2*i)+')');
+      for(let i=0;i<55;i++){
+        const x=(i*67)%320, y=(i*53)%213;
+        art+='<circle cx="'+x+'" cy="'+y+'" r="'+(1+i%4)+'" fill="none" stroke="#73b9e8"/>';
+        const a=20+i*11%41;
+        box(x,h-a,8,a,'#145082');box(x,h-a,5,4,'#28bca2');
+      }
+      for(let j=0;j<9;j++){
+        const x=153+63*(j%3),y=50+38*Math.floor(j/3)+13*(j%2);
+        path('M'+x+' '+y+'l14 -9 12 4 9 -6v20l-9 -5 -12 5Z',j%3?'#ed6e7c':'#f6b942');
+        box(x+7,y-2,3,3,'#19244c');
+      }
+      path('M29 112L39 119H77L91 131L77 142H39L29 149Z','#f5bd38');
+      box(48,110,12,10,'#d66128');box(63,125,13,10,'#335b72');
+      for(const x of [108,122,136])box(x,130,7,2,'#fff380');
+      text('SCORE 015920',8,white,1.5,81);text('DEPTH 35',8,'#fbed77',1.5,258);
+      break;
+    }
+    case 'cha': {
+      bg='#12265e';
+      for(let i=0;i<18;i++)path('M'+(i*38)+' 0h15l-200 270h-15Z','#193571');
+      for(let i=0;i<2;i++){
+        const x=33+i*254,col=i?'#ef5d37':'#1f9aea';
+        box(x,60,158,151,'#0b1936');box(x+4,64,150,143,col);
+        path('M'+(x+7)+' 167l54 -36 38 14 53 -61v116H7'.replace('H7','H'+(x+7))+'Z',i?'#943438':'#195490');
+        text(i?'2P':'1P',95,white,6,x+79);
+        text('READY',170,'#fedb48',2,x+79);
+      }
+      text('HOME ARCADE',18,'#ffdb25',2.4);
+      text('VS',116,'#ffdb25',3.6);text('PRESS START',230,white,1.9);
+      break;
+    }
     case 'beena': {
       // Lo stesso soggetto appare sulla pagina aperta e nella scena televisiva.
       bg='#90dff2';

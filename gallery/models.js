@@ -1,5 +1,9 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["SNK_NeoGeoMini","SNK","NEOGEO mini","#d63a32","","","Console Giappone · 40º anniversario di SNK · marquee a quattro locandine e plancia a colori"],
+  ["SegaToys_AstroCityMini","Sega Toys","Astro City Mini","#79ac67","","","Console Astro City Mini Sega Astro City Mini V"],
+  ["Taito_EgretIIMini","Taito","EGRET II mini","#ba4490","","","Console LCD girevole da 5″ · 40 giochi · plancia rosa giapponese"],
+  ["KochMedia_CapcomHomeArcade","Koch Media","Capcom Home Arcade","#2858ad","","","Console Koch Media su licenza Capcom · due postazioni Sanwa e uscita HDMI Capcom Home Arcade Sanwa"],
   ["Aiwa_CSDGM1","Aiwa","Aiwa CSD-GM1","#4b5eab","","","Console Radio stereo con CD, registratore a cassette e modulo Mega Drive e Mega-CD. Pad Aiwa a tre tasti. Sega Mega CD Genesis"],
   ["Hitachi_HiSaturnNavi","Hitachi","Hitachi Hi-Saturn Navi MMP-1000NV","#77788c","","","Console Game & Car Navi con monitor LCD opzionale aperto, lettore CD e pad Hi-Saturn. Sega Saturn Hi Saturn GPS"],
   ["TecToy_Super_Compact","Tec Toy","Master System Super Compact","#386eb1","","","Console Brasile. Console e controller in un solo guscio, antenna telescopica per la trasmissione al televisore. TecToy Sega"],
@@ -853,6 +857,13 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  SegaToys_AstroCityMini: {
+    cover: "Standard", comparison: null, sharedParts: false,
+    variants: [
+      ["Standard","Astro City Mini","#85b455","LCD orizzontale da 3,9″ · 36 giochi e un bonus","","Astro City Mini"],
+      ["V","Astro City Mini V","#449778","LCD verticale da 4,6″ · 22 giochi","","Astro City Mini V"],
+    ]
+  },
   Sharp_SF1: {
     cover: "14G", comparison: null, sharedParts: false,
     variants: [
@@ -2847,6 +2858,11 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  SNK_NeoGeoMini: "2018-07",
+  SegaToys_AstroCityMini_Standard: "2020-12",
+  SegaToys_AstroCityMini_V: "2022-07",
+  Taito_EgretIIMini: "2022-03",
+  KochMedia_CapcomHomeArcade: "2019-11",
   Aiwa_CSDGM1: "1994-09",
   Hitachi_HiSaturnNavi: "1995-12",
   TecToy_Super_Compact: "1994",
@@ -4384,6 +4400,10 @@ function compareModels(a,b,mode) {
 // I sistemi ibridi condividono disegni e indirizzi tra i due cataloghi.
 const sharedFamilies = new Set(['Amiga_CD32', 'Mattel_Aquarius', 'Atari_XEGS', 'Commodore_CDTV', 'Amstrad_MegaPC', 'Amiga_CD32SX1', 'Sega_TeraDrive']);
 const consoleFamilies = new Set([
+  'SNK_NeoGeoMini',
+  'SegaToys_AstroCityMini',
+  'Taito_EgretIIMini',
+  'KochMedia_CapcomHomeArcade',
   'Aiwa_CSDGM1',
   'Hitachi_HiSaturnNavi',
   'TecToy_Super_Compact',
@@ -4620,6 +4640,7 @@ const consoleFamilies = new Set([
   'Sega_Dreamcast_varianti',
 ]);
 const controllerLabels = {
+  postazione1: 'Plancia Sanwa · Giocatore 1', postazione2: 'Plancia Sanwa · Giocatore 2',
   joycon: 'Joy-Con', joycon2: 'Joy-Con 2', pro: 'Controller Pro', nunchuk: 'Nunchuk', wiipad: 'Wii U GamePad',
   kinect: 'Kinect', adaptive: 'Xbox Adaptive Controller', elite: 'Xbox Elite Series 2',
   telecomando: 'Telecomando', edge: 'DualSense Edge',

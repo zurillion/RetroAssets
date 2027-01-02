@@ -145,6 +145,25 @@ const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=
   (!gameSystems[id] || ["Philips_G7000","Mattel_Aquarius","Magnavox_Odyssey2","Philips_G7200","Philips_G7400","Casio_PV2000","VTech_CreatiVision","Sega_TeraDrive_1","Sega_TeraDrive_2","Sega_TeraDrive_3","APF_MP1000_IM"].includes(id));
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
+// Una sola plancia per i mini cabinati e due postazioni complete per Capcom.
+for (const [id,scene,sticks,buttons] of [
+  ['SNK_NeoGeoMini','ngMini',1,4],
+  ['SegaToys_AstroCityMini_Standard','astroH',1,8],
+  ['SegaToys_AstroCityMini_V','astroV',1,8],
+  ['Taito_EgretIIMini','egMini',1,9],
+  ['KochMedia_CapcomHomeArcade','cha',2,16]
+]) {
+  const full = read('SVG/'+id+'.svg').toString();
+  check(full.split('data-arcade="stick"').length===sticks+1 &&
+    full.split('data-arcade="key"').length===buttons+1,'Comandi arcade · '+id);
+  check(gameSystems[id][0]===scene && !!monitorViews[id]===(scene==='cha'),'Video arcade · '+id);
+  if (scene==='cha') continue;
+  for (const source of ['SVG/'+id+'.svg','SVG/More/'+id+'_schermo.svg'])
+    check(read(source).toString().split('data-lcd="'+scene+'"').length===2 && powerViews[source]?.path,
+      'Display del cabinato · '+source);
+}
+check(read('SVG/More/Taito_EgretIIMini_verticale.svg').toString().includes('data-lcd="egVert"') &&
+  powerViews['SVG/More/Taito_EgretIIMini_verticale.svg']?.path, 'Rotazione dello schermo EGRET II');
 for (const [family, members] of [
   ['Sharp_SF1',['Sharp_SF1_14G','Sharp_SF1_21G']],
   ['APF_MP1000',['APF_MP1000_MP','APF_MP1000_IM']]

@@ -1,6 +1,11 @@
 // Scena, televisore e larghezza indicativa della tavola completa in mm.
 // La larghezza include i controller se si trovano a lato della scocca.
 export const gameSystems = {
+  SNK_NeoGeoMini: ["ngMini",null,108],
+  SegaToys_AstroCityMini_Standard: ["astroH",null,130],
+  SegaToys_AstroCityMini_V: ["astroV",null,130],
+  Taito_EgretIIMini: ["egMini",null,150],
+  KochMedia_CapcomHomeArcade: ["cha","Wide",740],
   Aiwa_CSDGM1: ["mdcd","KX14",355],
   Hitachi_HiSaturnNavi: ["sat",null,252],
   TecToy_Super_Compact: ["sms","Trinitron",228],
