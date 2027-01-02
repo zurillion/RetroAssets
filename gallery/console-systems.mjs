@@ -1,6 +1,13 @@
 // Scena, televisore e larghezza indicativa della tavola completa in mm.
 // La larghezza include i controller se si trovano a lato della scocca.
 export const gameSystems = {
+  Coleco_MiniArcade_Galaxian: ["colGal",null,148],
+  Coleco_MiniArcade_PacMan: ["colPac",null,148],
+  Coleco_MiniArcade_DonkeyKong: ["colDk",null,148],
+  Coleco_MiniArcade_Frogger: ["colFrog",null,148],
+  Coleco_MiniArcade_MsPacMan: ["colMs",null,148],
+  Coleco_MiniArcade_Zaxxon: ["colZax",null,150],
+  Coleco_MiniArcade_DonkeyKongJr: ["colJunior",null,120],
   SNK_NeoGeoMini: ["ngMini",null,108],
   SegaToys_AstroCityMini_Standard: ["astroH",null,130],
   SegaToys_AstroCityMini_V: ["astroV",null,130],

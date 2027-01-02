@@ -145,6 +145,24 @@ const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=
   (!gameSystems[id] || ["Philips_G7000","Mattel_Aquarius","Magnavox_Odyssey2","Philips_G7200","Philips_G7400","Casio_PV2000","VTech_CreatiVision","Sega_TeraDrive_1","Sega_TeraDrive_2","Sega_TeraDrive_3","APF_MP1000_IM"].includes(id));
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
+// I sei VFD e l'edizione Nintendo a cristalli liquidi hanno comandi diversi.
+for (const [game,mode,sticks,buttons] of [
+  ['Galaxian','colGal',2,2], ['PacMan','colPac',2,0], ['DonkeyKong','colDk',1,1],
+  ['Frogger','colFrog',1,1], ['MsPacMan','colMs',2,0], ['Zaxxon','colZax',1,2],
+  ['DonkeyKongJr','colJunior',1,1]
+]) {
+  const id='Coleco_MiniArcade_'+game;
+  for (const source of ['SVG/'+id+'.svg','SVG/More/'+id+'_schermo.svg']) {
+    const svg=read(source).toString();
+    check(svg.split('data-lcd="'+mode+'"').length===2 && powerViews[source]?.path &&
+      svg.includes('data-panel="vfd"')===(mode!=='colJunior'),'Display Coleco · '+source);
+  }
+  for(const source of ['SVG/'+id+'.svg','SVG/More/'+id+'_comandi.svg']){
+    const svg=read(source).toString();
+    check(svg.split('data-arcade="stick"').length===sticks+1 && svg.split('data-arcade="key"').length===buttons+1,
+      'Plancia Coleco · '+source);
+  }
+}
 // Una sola plancia per i mini cabinati e due postazioni complete per Capcom.
 for (const [id,scene,sticks,buttons] of [
   ['SNK_NeoGeoMini','ngMini',1,4],
@@ -551,6 +569,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      "Coleco_MiniArcade_Galaxian", "Coleco_MiniArcade_PacMan", "Coleco_MiniArcade_DonkeyKong", "Coleco_MiniArcade_Frogger", "Coleco_MiniArcade_MsPacMan", "Coleco_MiniArcade_Zaxxon", "Coleco_MiniArcade_DonkeyKongJr",
       "TecToy_Super_Compact", "Zanussi_PlayOTronic", "APF_MP1000_MP", "APF_MP1000_IM", "Radofin_1292", "Palmtex_SuperMicro", "APF_MP1000",
       "Canon_V20",
       "Commodore_PC_I", "Commodore_PC_10_II",

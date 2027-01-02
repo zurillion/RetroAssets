@@ -4,6 +4,13 @@ import {fixed} from './screen-type.mjs';
 // Le dimensioni degli schermi analogici, a segmenti e dei giochi a coordinate indicative definiscono coordinate di disegno.
 // Le altre sono le matrici della singola scena prima della correzione sul CRT.
 const modes={
+  colGal:[120,180,'Galaxian · VFD'],
+  colPac:[120,180,'Pac-Man · VFD'],
+  colDk:[120,180,'Donkey Kong · VFD'],
+  colFrog:[120,180,'Frogger · VFD'],
+  colMs:[120,180,'Ms. Pac-Man · VFD'],
+  colZax:[300,122,'Zaxxon · due VFD'],
+  colJunior:[240,132,'Donkey Kong Junior · orologio LCD'],
   ngMini:[320,240,'NEOGEO mini · selezione'],
   astroH:[320,240,'Astro City Mini · strada costiera'],
   astroV:[240,320,'Astro City Mini V · attacco in quota'],
@@ -191,7 +198,7 @@ const modes={
 export function consoleMode(key) {
   if (!Object.hasOwn(modes,key)) return null;
   const [w,h,title]=modes[key];
-  return {key,w,h,label:['ctg','ctg15','block','board','gwupper','gwlower','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','racing','ivc','epoch','arc','ody100','ody200','glcd','combat','rzn','divers','ngMini','astroH','astroV','egMini','egVert','cha','beena','zplay','epTennis','rad1292','apf','ngx'].includes(key)?title:title+' · '+w+' × '+h};
+  return {key,w,h,label:['ctg','ctg15','block','board','gwupper','gwlower','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','racing','ivc','epoch','arc','ody100','ody200','glcd','combat','rzn','divers','colGal','colPac','colDk','colFrog','colMs','colZax','colJunior','ngMini','astroH','astroV','egMini','egVert','cha','beena','zplay','epTennis','rad1292','apf','ngx'].includes(key)?title:title+' · '+w+' × '+h};
 }
 
 export function consoleScreen(key,internal) {
@@ -207,6 +214,121 @@ export function consoleScreen(key,internal) {
   };
   const text=(s,y,c=white,size=1,x=w/2,center=true)=>{art+=type.text(s,x,y,size,c,center)};
   switch(key) {
+    // Nei tabletop Coleco le coordinate rappresentano i segmenti, non la risoluzione di un monitor.
+    case 'colGal':
+    case 'colPac':
+    case 'colMs':
+    case 'colDk':
+    case 'colFrog':
+    case 'colZax':
+    case 'colJunior': {
+      const jr=key==='colJunior', zax=key==='colZax', ms=key==='colMs';
+      const aqua='#7dffef', flame='#ff5039', lemon='#ffdb63', pink='#ff6a90', mint='#b1ff61';
+      bg=jr?'#0c1116':zax?'#0c0914':'#110c11';
+      const line=(d,c,t=1.6)=>path(d,'none',c,t);
+      const dot=(x,y,r,c)=>{ art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'; };
+      const digits=(s,x,y,scale,c)=>{
+        // Tre tratti orizzontali e quattro verticali per ciascuna cifra.
+        const bars=[[2,0,6,1.8],[8,2,1.8,5],[8,8,1.8,5],[2,13,6,1.8],[0,8,1.8,5],[0,2,1.8,5],[2,6.6,6,1.8]];
+        art+='<g transform="translate('+x+' '+y+') scale('+scale+') skewX(-5)">';
+        for (const [j,d] of [...s].entries()) {
+          const lit=['012345','12','01643','01623','5612','05623','054632','012','0123456','015623'][Number(d)];
+          if (d===':') {dot(13*j+4,4,1.3,c);dot(13*j+4,11,1.3,c);continue;}
+          bars.forEach(([u,v,a,b],i)=>box(13*j+u,v,a,b,lit.includes(i+'')?c:'#2a2123'));
+        }
+        art+='</g>';
+      };
+      if (jr) {
+        // Le finestre del gioco Nintendo illuminano le sagome colorate con la luce ambiente.
+        box(0,0,w,8,'#45845b');box(0,126,w,6,'#233c59');
+        for (let j=0;j<10;j++){
+          const x=j*25+5;
+          path('M'+x+' 1l-9 12 10 -4 5 10 5 -10 8 4 -8 -12Z',j%3?'#469562':'#b0c14b');
+          if (j%3===0) line('M'+(x+2)+' 10q8 20 0 42t2 43','#648c54',2);
+        }
+        for(const [x,y,a] of [[6,35,65],[174,34,59],[36,100,88],[165,91,67],[103,116,79]]){
+          box(x,y,a,4,'#af643e');
+          for(let t=0;t<a-6;t+=8)box(x+t,y,6,2,'#fec780');
+        }
+        text('TIME',30,'#f1c357',1.2);
+        digits('10:28',69,51,1.65,'#efd693');
+        for(const x of [31,193])path('M'+x+' 112l-6 -14 10 5 2 -12 7 11 8 -5 -6 15Z','#82b441');
+        break;
+      }
+      if(zax){
+        digits('0230',221,4,.72,mint);
+        // Il piano del percorso resta distinto da quello degli oggetti in volo.
+        art+='<g id="zax-terreno">';
+        for(let i=0;i<7;i++){
+          const x=22+36*i,y=56+i%2*20;
+          line('M'+x+' '+y+'l23 13 14 -8m-14 8v17l-23 -13Z','#1fa9e0');
+          line('M'+(x+3)+' '+(y+6)+'l16 9m-16 -5l16 9','#196fb6',2);
+        }
+        for(let j=0;j<9;j++)box(9,98-j*8,5,5,j<5?aqua:'#2a3346');
+        art+='</g><g id="zax-volo">';
+        for(const [x,y,t] of [[72,74,1],[158,21,-1],[214,37,-1]]){
+          path('M'+x+' '+y+'l'+(25*t)+' '+(-13*t)+' -9 14 5 8 -16 -3Z',t>0?lemon:flame);
+          box(x+6*t,y-3*t,5,2,white);
+        }
+        for(let j=0;j<6;j++)box(103+j*7,57-j*4,4,1.8,aqua);
+        art+='</g>';
+      }else if(key==='colGal'){
+        digits('0450',40,8,.92,aqua);
+        for(let i=0;i<31;i++){
+          const col=i%7,row=Math.floor(i/7),x=11+col*16,y=37+row*14;
+          if(i===9||i===15||i===20)continue;
+          path('M'+x+' '+y+'l-5 -3 1 5 -2 3 5 -2 1 4 1 -4 5 2 -2 -3 1 -5Z',row<2?pink:aqua);
+        }
+        for(const [x,y] of [[31,110],[85,122]])path('M'+x+' '+y+'l-6 -4 1 9 10 2 3 -8 -6 3Z',flame);
+        for(const x of [16,41,98])box(x,130-x%9,1.8,6,flame);
+        for(const y of [146,137,115])box(67,y,1.6,5,aqua);
+        path('M58 163h18l-7 -4 -2 -9 -2 9Z',mint);
+      }else if(key==='colFrog'){
+        digits('0280',38,12,.98,aqua);
+        for(let j=0;j<6;j++)line('M'+(7+j*18)+' 30v9h17v-9',aqua);
+        for(let j=0;j<4;j++)for(let k=0;k<2;k++){
+          const x=8+(19*j)%34+k*44,y=49+j*12;
+          box(x,y,24,3,j%2?flame:aqua);
+          box(x+4,y-2,14,2,j%2?flame:aqua);
+        }
+        for(const [x,y,c] of [[9,101,flame],[67,101,flame],[81,101,flame],[30,117,aqua],[44,117,aqua],[64,134,flame],[97,134,flame]]){
+          line('M'+x+' '+y+'h10v9h-10Z',c);
+          box(x+2,y+2,6,2,c);box(x+1,y+9,2,2,c);box(x+7,y+9,2,2,c);
+        }
+        path('M48 154l-5 -4 2 7 -3 4 9 -3 8 3 -3 -5 1 -6 -5 4Z',lemon);
+        box(7,166,107,1.5,aqua);
+      }else if(key==='colDk'){
+        digits('0170',49,6,.83,aqua);
+        for(let j=0;j<4;j++){
+          const y=49+j*33,dir=j%2?1:-1;
+          for(let i=0;i<10;i++)box(6+i*11,y+(i-5)*dir,10,2.4,flame);
+          if(j===3)continue;
+          const x=j%2?22:92;
+          line('M'+x+' '+(y+3)+'v25m8 0v-25',aqua);
+          for(let k=0;k<5;k++)box(x,y+5+k*5,9,1.2,aqua);
+        }
+        for(const [x,y] of [[45,44],[64,75],[25,111],[74,144]]) {
+          dot(x,y,4.2,lemon);dot(x,y,2.5,bg);line('M'+(x-2)+' '+(y-2)+'l4 4',lemon,1);
+        }
+        box(11,26,21,3,mint);line('M9 49l5 -15 5 7 8 -9 5 15',pink,3);
+        dot(44,131,3,aqua);line('M40 143l4 -8 6 -4m-6 4l5 8',aqua,2.4);
+      }else{
+        const wire=ms?'#ffcd53':'#f9643f',light=ms?'#fff39a':'#ffb979';
+        digits(ms?'0270':'0450',39,9,.85,ms?mint:aqua);
+        for (const d of ['M10 73V36H110V73M10 105V156H110V105','M19 48H43V61H19ZM77 48H101V61H77Z',
+          'M19 121H43V142H19ZM77 121H101V142H77Z','M52 32V65M68 32V65M47 135H73M60 135V156',
+          'M2 81H30V71H45M118 81H90V71H75M2 97H30V110H45M118 97H90V110H75',
+          'M40 87V102H80V87H67M40 87H53'])line(d,wire,1.45);
+        for(const y of [42,67,115,148])for(let x=14;x<111;x+=9)if(x<50||x>71)dot(x,y,1.35,light);
+        for(const x of [14,106])for(let j=0;j<9;j++)dot(x,52+j*11,j%4?1.2:2.4,light);
+        for(const x of [48,61,73])path('M'+x+' 92l-4 3v4l4 -2 4 2v-4Z',x===61?flame:lemon);
+        path('M62 78a5 5 0 1 1 0 -6l-4 3Z',lemon);
+      }
+      // Leggera diffusione del fosforo attorno ai segmenti accesi.
+      art='<defs><filter id="alone-vfd"><feGaussianBlur stdDeviation="1.8"/></filter></defs>'+
+        '<g filter="url(#alone-vfd)" opacity=".67">'+art.replace(/ id="zax-[^"]+"/g,'')+'</g>'+art;
+      break;
+    }
     // Scene originali per i cabinati da tavolo. Le due posizioni dell’EGRET usano l’intero LCD.
     case 'ngMini': {
       bg='#08112f';

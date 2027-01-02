@@ -1,5 +1,12 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Coleco_MiniArcade_Galaxian","Coleco","Mini-Arcade · Galaxian","#305576","","","Console VFD · 2380 · due leve e due pulsanti FIRE · Midway"],
+  ["Coleco_MiniArcade_PacMan","Coleco","Mini-Arcade · Pac-Man","#252731","","","Console VFD · 2390 · due giocatori e modalità dimostrativa · Midway"],
+  ["Coleco_MiniArcade_DonkeyKong","Coleco","Mini-Arcade · Donkey Kong","#60b6df","","","Console VFD · 2391 · joystick a sinistra e pulsante JUMP · Nintendo"],
+  ["Coleco_MiniArcade_Frogger","Coleco","Mini-Arcade · Frogger","#8bc443","","","Console VFD · 2393 · joystick a destra e RESET a sinistra · Sega"],
+  ["Coleco_MiniArcade_MsPacMan","Coleco","Mini-Arcade · Ms. Pac-Man","#427bce","","","Console VFD · 2395 · primo giocatore a destra · Bally Midway"],
+  ["Coleco_MiniArcade_Zaxxon","Coleco","Mini-Arcade · Zaxxon","#37aab6","","","Console 2396 · due VFD sovrapposti otticamente · leva centrale e due tasti FIRE · Sega"],
+  ["Coleco_MiniArcade_DonkeyKongJr","Coleco","Mini-Arcade · Donkey Kong Junior","#ec6d33","","","Console 2398 · LCD a luce ambiente · produzione Nintendo per Coleco · Game & Watch CJ-71"],
   ["SNK_NeoGeoMini","SNK","NEOGEO mini","#d63a32","","","Console Giappone · 40º anniversario di SNK · marquee a quattro locandine e plancia a colori"],
   ["SegaToys_AstroCityMini","Sega Toys","Astro City Mini","#79ac67","","","Console Astro City Mini Sega Astro City Mini V"],
   ["Taito_EgretIIMini","Taito","EGRET II mini","#ba4490","","","Console LCD girevole da 5″ · 40 giochi · plancia rosa giapponese"],
@@ -2858,6 +2865,13 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Coleco_MiniArcade_Galaxian: "1982",
+  Coleco_MiniArcade_PacMan: "1982",
+  Coleco_MiniArcade_DonkeyKong: "1982",
+  Coleco_MiniArcade_Frogger: "1982",
+  Coleco_MiniArcade_MsPacMan: "1983",
+  Coleco_MiniArcade_Zaxxon: "1983",
+  Coleco_MiniArcade_DonkeyKongJr: "1983",
   SNK_NeoGeoMini: "2018-07",
   SegaToys_AstroCityMini_Standard: "2020-12",
   SegaToys_AstroCityMini_V: "2022-07",
@@ -4400,6 +4414,13 @@ function compareModels(a,b,mode) {
 // I sistemi ibridi condividono disegni e indirizzi tra i due cataloghi.
 const sharedFamilies = new Set(['Amiga_CD32', 'Mattel_Aquarius', 'Atari_XEGS', 'Commodore_CDTV', 'Amstrad_MegaPC', 'Amiga_CD32SX1', 'Sega_TeraDrive']);
 const consoleFamilies = new Set([
+  'Coleco_MiniArcade_Galaxian',
+  'Coleco_MiniArcade_PacMan',
+  'Coleco_MiniArcade_DonkeyKong',
+  'Coleco_MiniArcade_Frogger',
+  'Coleco_MiniArcade_MsPacMan',
+  'Coleco_MiniArcade_Zaxxon',
+  'Coleco_MiniArcade_DonkeyKongJr',
   'SNK_NeoGeoMini',
   'SegaToys_AstroCityMini',
   'Taito_EgretIIMini',
