@@ -378,6 +378,34 @@ function checkTouchpad(file) {
   check(svg.includes('id="pulsante-ps"'),'Pulsante PS · '+file);
 }
 
+// I controller Sega hanno due proiezioni. Versione, comandi e legende restano gli stessi.
+for (const {id,views} of computers) {
+  if (!/^(Sega_|Victor_Wondermega_|Amstrad_MegaPC$|Fuji_Divers$|Pioneer_LaserActive_Sega$|Analogue_MegaSg$)/.test(id)) continue;
+  const detail=views.find(v=>v.key==='gamepad' || v.key==='joystick');
+  if (!detail) continue;
+  const scene=id==='Amstrad_MegaPC' ? views.find(v=>v.key==='megadrive') : views[0];
+  const dreamcast=id.startsWith('Sega_Dreamcast') || id==='Fuji_Divers';
+  const joystick=detail.key==='joystick';
+  const buttons=joystick ? 0 : dreamcast ? 4 : id.startsWith('Sega_Saturn') ? 6 :
+    /^Sega_(SG1000_II|MarkIII|Master_System)/.test(id) ? 2 : id==='Victor_Wondermega_M2' ? 7 : null;
+  let previous;
+  for (const {path} of [scene,detail]) {
+    const svg=read(path).toString();
+    const version=svg.match(/id="sg-comando" data-versione="([^"]+)"/)?.[1];
+    const count=(svg.match(/class="sg-tasto"/g)||[]).length;
+    const legends=(svg.match(/class="sg-segno"/g)||[]).length;
+    check(version && svg.includes('id="sg-guscio"') && svg.includes('class="sg-bordo"') &&
+      svg.includes(joystick?'id="sg-leva"':'id="sg-croce"'),'Scocca e direzionale Sega · '+path);
+    check((buttons===null ? count===3 || count===6 : count===buttons) &&
+      (svg.match(/class="sg-calotta"/g)||[]).length===count &&
+      legends===(count<=2 ? 0 : Math.min(count,6)),'Pulsanti e lettere del controller · '+path);
+    if (previous) check(version===previous.version && count===previous.count,'Variante del controller · '+id);
+    previous={version,count};
+    if (dreamcast) check(svg.includes('id="sg-analogico"') && svg.includes('id="sg-modulo"') &&
+      powered[path]?.path,'Analogico e Visual Memory · '+path);
+  }
+}
+
 // Conserva i link ai primi due disegni anche nelle schede con varianti.
 for (const id of ['Sony_PlayStation','Sony_PlayStation2']) {
   const family=consoles.find(card=>card.id===id+'_varianti');
