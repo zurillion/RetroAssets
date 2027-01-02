@@ -2,7 +2,7 @@
 
 [Apri Console](https://zurillion.github.io/RetroAssets/?catalogo=console) · [Esplora i controller](https://zurillion.github.io/RetroAssets/?catalogo=controller)
 
-Il catalogo comprende [217 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [486 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le aggiunte più recenti sono raccolte in [Game & Watch](#game--watch), [Sega](#sega-e-derivati), [NEC](#nec-e-pc-engine), [console storiche](#console-storiche), [portatili](#console-portatili), [multimedia](#multimedia-e-sistemi-ibridi), [sistemi contemporanei](#sistemi-contemporanei) e [console e computer](#console-e-computer).
+Il catalogo comprende [234 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [505 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le aggiunte più recenti sono raccolte in [Console speciali](#console-speciali), [Game & Watch](#game--watch), [Sega](#sega-e-derivati), [NEC](#nec-e-pc-engine), [console storiche](#console-storiche), [portatili](#console-portatili), [multimedia](#multimedia-e-sistemi-ibridi), [sistemi contemporanei](#sistemi-contemporanei) e [console e computer](#console-e-computer).
 
 Le prime 20 console comprendono Famicom e NES come due disegni distinti. Le cinque versioni della [Atari 2600](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600) occupano una sola scheda. La PlayStation 2 del 2000 chiude la selezione. Il computer Mattel Aquarius si aggiunge alle 20 console e, come il [CD32](https://zurillion.github.io/RetroAssets/?catalogo=console#Amiga_CD32), compare anche in Computer.
 
@@ -759,3 +759,60 @@ Le viste delle portatili rispettano il formato dei rispettivi display. Per i mod
 [Atari XEGS](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_XEGS) · [Commodore CDTV](https://zurillion.github.io/RetroAssets/?catalogo=console#Commodore_CDTV) · [Amstrad Mega PC](https://zurillion.github.io/RetroAssets/?catalogo=console#Amstrad_MegaPC) · [Mattel Aquarius](https://zurillion.github.io/RetroAssets/?catalogo=console#Mattel_Aquarius) · [Amiga CD32](https://zurillion.github.io/RetroAssets/?catalogo=console#Amiga_CD32) · [Amiga CD32 con SX-1](https://zurillion.github.io/RetroAssets/?catalogo=console#Amiga_CD32SX1) · [Sega TeraDrive](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_TeraDrive)
 
 Le sette schede sono presenti anche in Computer. Con **Separa varianti** si vedono nove configurazioni, comprese le tre del TeraDrive. Ciascun disegno mantiene lo stesso indirizzo breve, la posizione nella cronologia e i dettagli in entrambi i cataloghi.
+
+## Console speciali
+
+Le 19 configurazioni occupano 17 schede. Le due misure dello Sharp SF1 formano una famiglia. La seconda famiglia permette di confrontare lo stesso modulo APF MP-1000 da solo e nella base della Imagination Machine. In [ordine di aggiunta](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1) si possono vedere le singole configurazioni.
+
+I collegamenti aprono la macchina accesa. Le scene di gioco, la pagina del libro Beena e le schermate di disegno sono illustrazioni originali. Le proporzioni di ogni tavola si riferiscono agli elementi che la compongono. La galleria adatta ogni tavola allo spazio disponibile.
+
+### Sega e i suoi partner
+
+Per la Hi-Saturn Navi è rappresentato lo schermo opzionale montato e aperto. La Super Compact trasmette al televisore via radio. La penna della Beena è vincolata al corpo.
+
+| Modello | Uscita | Configurazione illustrata | Riferimenti |
+|---|---|---|---|
+| [Aiwa CSD-GM1](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Aiwa_CSDGM1) | Settembre 1994 | Radio stereo con CD, registratore a cassette e modulo Mega Drive e Mega-CD. Pad Aiwa a tre tasti. | [BEEP](https://www.beep-shop.com/item_entry/78458/) |
+| [Hitachi Hi-Saturn Navi MMP-1000NV](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Hitachi_HiSaturnNavi) | Dicembre 1995 | Game & Car Navi con monitor LCD opzionale aperto, lettore CD e pad Hi-Saturn. | [Suruga-ya](https://www.suruga-ya.jp/product/detail/141010408) · [Retro School](https://retro.school/en/catalog/sega/saturn/model/ss-game-car-navi-hi-saturn/) · [Frontale](https://www.sega-saturn.net/hardware/Hi_Saturn_MMP-1000NV_big.jpg) |
+| [TecToy Master System Super Compact](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#TecToy_Super_Compact) | 1994 | Brasile. Console e controller in un solo guscio, antenna telescopica per la trasmissione al televisore. | [Bojogá](https://bojoga.com.br/acervo/consoles-de-mesa/geracao-3/master-system-super-compact/) |
+| [Sega Toys Advanced PICO Beena](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#SegaToys_Beena) | Agosto 2005 | Edizione giapponese con impugnatura ad arco, libro aperto sul lato destro, area di disegno e penna collegata. | [Sega Toys, presentazione](https://www.segatoys.co.jp/company/press_release/pdf/20050405.pdf#page=1) |
+
+### Televisori, monitor e sistemi ibridi
+
+I due SF1 hanno ingombri differenti rispetto ai pad. Sullo Sharp X1 twin il controller va nella presa PAD. La [scheda Computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Sharp_X1_twin) mostra il medesimo esemplare con secondo floppy, tastiera giapponese a 88 tasti collegata a KEYBOARD e Hu-BASIC.
+
+| Modello | Uscita | Configurazione illustrata | Riferimenti |
+|---|---|---|---|
+| [Sharp My Computer TV C1](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Sharp_C1) | Ottobre 1983 | 14C-C1 rosso con vetro fumé, caricamento frontale della cartuccia Famicom e due pad dedicati. | [CRT Database](https://crtdatabase.com/crts/sharp/sharp-14c-c1-famicom-tv) · [Foto](https://home.gamer.com.tw/artwork.php?sn=5728098) |
+| [NEC PC-KD863G](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#NEC_PCKD863G) | Settembre 1988 | Monitor MultiSync da 14 pollici con PC Engine, vano HuCard, base orientabile e coppia di diffusori. | [BEEP](https://www.beep-shop.com/item_entry/82476/) |
+| [Sharp Super Famicom TV SF1 · 14G-SF1 · 14″](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Sharp_SF1_14G) | Dicembre 1990 | Super Famicom integrato nel televisore da 14 pollici. Vano superiore con sportello chiuso, due controller Sharp. | [Retro School](https://retro.school/en/catalog/nintendo/snes/model/sharp-sf1-super-famicom-tv/) |
+| [Sharp Super Famicom TV SF1 · 21G-SF1 · 21″](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Sharp_SF1_21G) | Dicembre 1990 | Super Famicom integrato nel televisore da 21 pollici. Vano superiore con sportello chiuso, due controller Sharp. | [Retro School](https://retro.school/en/catalog/nintendo/snes/model/sharp-sf1-super-famicom-tv/) |
+| [Sharp Famicom Titler AN-510](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Sharp_Famicom_Titler) | Febbraio 1989 | Editing video, tavoletta per i caratteri, stilo e due controller cablati con mascherine numerate. | [BEEP](https://www.beep-shop.com/item_entry/56284/) |
+| [Sharp X1 twin · PC Engine](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Sharp_X1Twin_PCE) | Dicembre 1987 | CZ-830C in modalità HE System con pad ovale Sharp. La tastiera e Hu-BASIC sono nella scheda Computer. | [AKIBA PC Hotline!](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1195580.html) · [VGDB](https://www.vgdb.com.br/consoles/sharp-x1-twin-cz-830c/) · [Tastiera](https://akiba-pc.watch.impress.co.jp/img/ah/docs/1195/580/html/tx1twn6.jpg.html) |
+
+### Le prime console domestiche
+
+Le due configurazioni APF condividono la console e i due joystick. La tastiera da 53 tasti e il registratore appartengono alla base. Per il 1292 uso il 1978 del Museo del Videojuego. Ian’s Retro Museum lo colloca nel 1979.
+
+| Modello | Uscita | Configurazione illustrata | Riferimenti |
+|---|---|---|---|
+| [Zanussi Play-O-Tronic](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Zanussi_PlayOTronic) | 1977 | Versione italiana, cinque tasti avorio e sei arancio, due comandi a manopola con alloggiamento sul frontale. | [Museo del Calcolatore](https://www.museodelcalcolatore.it/singolo.php?cod=161&ord=2) |
+| [Epoch TV Tennis Electrotennis](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Epoch_TVTennis) | Settembre 1975 | Console giapponese a radiofrequenza. Due manopole per giocatore, segnapunti meccanico e antenna ricevente. | [GAME Watch](https://game.watch.impress.co.jp/docs/kikaku/1620747.html) · [Epoch](https://epoch.jp/company/toy-history.php) |
+| [APF MP-1000 · Microcomputer System](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#APF_MP1000_MP) | 1978 | Cartucce intercambiabili, due joystick rimovibili con dodici tasti e fascia effetto legno. | [Consollection](https://consollection.de/model/mp-1000) |
+| [APF MP-1000 · Imagination Machine](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#APF_MP1000_IM) | 1979 | Modulo MP-1000 alloggiato nella base con tastiera, registratore e altoparlante. | [Retro Computer Collector](https://retrocomputercollector.com/computers/apf-imagination-machine/) · [Popular Electronics, 1980](https://achillies.com/Project_files/img/Poptronics-1980-05.pdf#page=116) · [Matrice dei tasti in MAME](https://github.com/mamedev/mame/blob/master/src/mame/apf/apf.cpp#L421-L482) · [Retrofollie](https://retrofollie.com/blogs/computer-e-console-museum/apf-imagination-machine) |
+| [Radofin 1292 Advanced Programmable Video System](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Radofin_1292) | 1978 | Scocca a due livelli, pannello nero, selettori rossi e coppia di joystick con mascherine Special Purpose Overlay e cavi spiralati. | [Museo del Videojuego](https://www.museodelvideojuego.com/consolas/radofin-1292-advanced-programmable-system) · [Ian’s Retro Museum](https://iansretromuseum.co.uk/consoles/radofinpvs/) |
+
+### Portatili e sistemi da disegno
+
+La grafica del Palmtex segue la griglia del pannello da 32 × 16 punti, con fasce di colore sovrapposte. Il Bandai mostra una superficie utile di 160 × 150 punti. Per il NEOGEO X la vista esterna usa la station. Il portatile è visibile anche separatamente per il confronto.
+
+| Modello | Uscita | Configurazione illustrata | Riferimenti |
+|---|---|---|---|
+| [Epoch Game Pocket Computer](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Epoch_GamePocket) | Settembre 1984 | Game Pocket Computer giapponese con LCD da 75 × 64 punti, disco direzionale e quattro tasti quadrati. | [Classic Game World Museum](https://classicgameworldmuseum.com/hontai/%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%9D%E3%82%B1%E3%82%B3%E3%83%B3/) · [GameTechWiki](https://www.gametechwiki.com/w/index.php/Epoch_Game_Pocket_Computer) |
+| [Palmtex Super Micro](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Palmtex_SuperMicro) | 1984 | Portable Videogame System di Palmtex, edizione Home Computer Software. Mirino ribassato, cartuccia e indicazioni a colori. | [Consollection](https://consollection.de/model/super-micro-pvs) · [IT History Society](https://ithistory.org/hardware/palmtex-portable-videogame-system) · [Video Game Kraken](https://videogamekraken.com/super-micro) |
+| [Bandai Design Master Denshi Mangajuku](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Bandai_DesignMaster) | Marzo 1995 | 電子漫画塾. Schermo tattile dietro lo sportello fumé, selettori A–E e stilo rosso nel suo alloggiamento. | [Gaming Alexandria](https://www.gamingalexandria.com/wp/2020/08/bandai-design-master-denshi-mangajuku-complete-game-library-dumps-scans/) · [MAME, schermo](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=bdesignm) |
+| [Tommo NEOGEO X Gold](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1&power=1&monitor=1#Tommo_NeoGeoX) | Dicembre 2012 | Edizione Gold con portatile, station e arcade stick USB. La portatile è mostrata separatamente per vederne il display. | [GAME Watch](https://game.watch.impress.co.jp/docs/news/579435.html) · [Comunicato di lancio](https://t-ono.net/press-releases/neogeo-x-gold-entertainment-system-announced-for-worldwide-distribution.html) |
+
+### Riedizioni arcade escluse
+
+Le cinque proposte di questa sezione sono uscite tra il 2018 e il 2022. Restano fuori dalla selezione di hardware d’epoca. [NEOGEO mini (2018)](https://www.snk-corp.co.jp/us/press/2018/061101/) · [Capcom Home Arcade (2019)](https://press.plaion.com/en-US/Capcom-Home-Arcade) · [Astro City Mini (2020)](https://www.sega.jp/topics/detail/201217_5/) · [Astro City Mini V (2022)](https://www.sega.jp/astrocitymini/v/product.html) · [EGRET II mini (2022)](https://www.taito.co.jp/en/mob/topics/25215).

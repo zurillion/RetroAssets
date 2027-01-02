@@ -142,9 +142,29 @@ const penComputers = new Set([
   // palmari senza tastiera
 ]);
 const hasKeyboard = id => !penComputers.has(id) && id!=='Amstrad_PDA600' && id!=='R2E_Micral_N' && id!=='Amiga_CD32' && !panelOnly.has(id) && !isServerPanel(id) &&
-  (!gameSystems[id] || ["Philips_G7000","Mattel_Aquarius","Magnavox_Odyssey2","Philips_G7200","Philips_G7400","Casio_PV2000","VTech_CreatiVision","Sega_TeraDrive_1","Sega_TeraDrive_2","Sega_TeraDrive_3"].includes(id));
+  (!gameSystems[id] || ["Philips_G7000","Mattel_Aquarius","Magnavox_Odyssey2","Philips_G7200","Philips_G7400","Casio_PV2000","VTech_CreatiVision","Sega_TeraDrive_1","Sega_TeraDrive_2","Sega_TeraDrive_3","APF_MP1000_IM"].includes(id));
 const keyboards = peripheralItems(computers,'tastiere');
 const controllers = peripheralItems(computers,'controller');
+for (const [family, members] of [
+  ['Sharp_SF1',['Sharp_SF1_14G','Sharp_SF1_21G']],
+  ['APF_MP1000',['APF_MP1000_MP','APF_MP1000_IM']]
+]) {
+  const variants=consoles.find(card=>card.id===family)?.variants || [];
+  compare(variants.map(v=>v.id),members,'Configurazioni · '+family);
+  for (const {id,views} of variants)
+    check(views.slice(1).every(v=>v.path==='SVG/More/'+id+'_'+v.key+'.svg'),'Dettagli della variante · '+id);
+}
+check(!keyboards.some(c=>c.id==='APF_MP1000_MP') &&
+  read('SVG/More/APF_MP1000_IM_tastiera.svg').toString().match(/id="tasto-\d+"/g)?.length===53,
+  'APF · tastiera a 53 tasti solo sulla Imagination Machine');
+for (const [id,mode] of Object.entries({
+  Hitachi_HiSaturnNavi:'sat', Sharp_C1:'fc', NEC_PCKD863G:'pce', Sharp_SF1_14G:'snes', Sharp_SF1_21G:'snes',
+  Epoch_GamePocket:'epPocket', Palmtex_SuperMicro:'plm', Bandai_DesignMaster:'manga', Tommo_NeoGeoX:'ngx'
+})) {
+  for (const source of ['SVG/'+id+'.svg','SVG/More/'+id+'_schermo.svg'])
+    check(read(source).toString().split('data-lcd="'+mode+'"').length===2 && powerViews[source]?.path,
+      'Schermo integrato e relativa accensione · '+source);
+}
 compare(keyboards.map(item=>item.id).sort(),computers.filter(c=>hasKeyboard(c.id)).map(c=>c.id).sort(),
   'Catalogo Tastiere');
 compare(controllers.filter(c=>c.focusPart.key==='mouse').map(c=>c.id).sort(),mice.slice().sort(),
@@ -512,6 +532,7 @@ for (const card of list) {
   for (const entry of [card, ...(card.variants || [])]) {
     // Queste revisioni sono documentate solo per anno o periodo.
     const yearOnly = [
+      "TecToy_Super_Compact", "Zanussi_PlayOTronic", "APF_MP1000_MP", "APF_MP1000_IM", "Radofin_1292", "Palmtex_SuperMicro", "APF_MP1000",
       "Canon_V20",
       "Commodore_PC_I", "Commodore_PC_10_II",
       "Olivetti_P6040", "General_Processor_Modello_T", "Olivetti_M22",
@@ -750,6 +771,12 @@ for (const [id,,,,,base] of models) {
       const expectedLabel = view.key==='monitor' && /^Olivetti_M1[05]$/.test(name) ? 'Schermo LCD'
         : view.key==='guida' && name==='Amstrad_PDA600' ? 'Guida dei comandi'
         : view.key==='diffusori' && name==='Amstrad_PC9000_9486i' ? 'Diffusori multimediali'
+        : view.key==='diffusori' && ['Aiwa_CSDGM1','NEC_PCKD863G'].includes(name) ? 'Diffusori stereo'
+        : name==='Sharp_Famicom_Titler' && view.key==='touch' ? 'Tavoletta grafica'
+        : name==='Sharp_Famicom_Titler' && view.key==='lightpen' ? 'Stilo'
+        : name==='SegaToys_Beena' && view.key==='lightpen' ? 'Penna Beena'
+        : name==='Epoch_TVTennis' && view.key==='indicatori' ? 'Segnapunti'
+        : name==='NEC_PCKD863G' && view.key==='cartuccia' ? 'Vano HuCard'
         : view.key==='schermo' && doubleScreens[gameSystems[name]?.[0]] ? 'Entrambi gli schermi'
         : partLabels[view.key];
       check(view.label === expectedLabel, 'Etichetta errata · ' + view.path);
@@ -1340,7 +1367,7 @@ for(const id of others){
     'Sharp_X68000_SUPER': 96,
     'Sharp_X68000_XVI': 96,
     'Sharp_X68000_X68030': 96,
-    'Sharp_X1_twin': 96,
+    'Sharp_X1_twin': 88,
     'Sharp_MZ80A': 92,
     'Sharp_MZ2000': 93,
     'Fujitsu_FMTowns_1989_UX': 91,
@@ -1477,6 +1504,22 @@ for(const id of others){
       if (boxes.length===2) {
         const [a,b]=boxes;
         check(a.r+1<=b.l || a.b+1<=b.t,'TI-74 · legende sovrapposte su '+name);
+      }
+    }
+  }
+  if (id==='Sharp_X1_twin') {
+    const panel=machine=>read('SVG/More/'+machine+'_frontale.svg').toString().split('</defs>').at(-1).trim();
+    check(panel(id)===panel('Sharp_X1Twin_PCE'),'Frontale CZ-830C diverso tra Computer e Console');
+    for (const source of ['SVG/'+id+'.svg',expectedViews[id].path]) {
+      const drawing=read(source).toString();
+      const keys=[...drawing.matchAll(/<g transform="matrix\(([^)]+)\)"><g id="(?:kb-)?tasto-(\d+)">/g)];
+      check(keys.length===seriesKeys[id],'Tasti X1 twin in prospettiva · '+source);
+      // Le ascisse dei tasti sono assolute sul piano di 390 mm. La fuga
+      // orizzontale è centrata e le righe conservano la stessa inclinazione.
+      for (const [,matrix,key] of keys) {
+        const [sx,b,dx,sy,tx,ty]=matrix.split(' ').map(Number);
+        check(sx>0 && sy>0 && b===0 && Math.abs(tx-195*(1-sx)-dx*ty/(sy-.706*sx))<.001,
+          'Proiezione X1 twin · '+source+' / '+key);
       }
     }
   }

@@ -1,5 +1,22 @@
 // File di base, marchio, nome, colore, variante, modello di origine, altre chiavi di ricerca.
 const models = [
+  ["Aiwa_CSDGM1","Aiwa","Aiwa CSD-GM1","#4b5eab","","","Console Radio stereo con CD, registratore a cassette e modulo Mega Drive e Mega-CD. Pad Aiwa a tre tasti. Sega Mega CD Genesis"],
+  ["Hitachi_HiSaturnNavi","Hitachi","Hitachi Hi-Saturn Navi MMP-1000NV","#77788c","","","Console Game & Car Navi con monitor LCD opzionale aperto, lettore CD e pad Hi-Saturn. Sega Saturn Hi Saturn GPS"],
+  ["TecToy_Super_Compact","Tec Toy","Master System Super Compact","#386eb1","","","Console Brasile. Console e controller in un solo guscio, antenna telescopica per la trasmissione al televisore. TecToy Sega"],
+  ["SegaToys_Beena","Sega Toys","Advanced PICO Beena","#3aa4aa","","","Console Edizione giapponese con impugnatura ad arco, libro aperto sul lato destro, area di disegno e penna collegata. セガトイズ"],
+  ["Sharp_C1","Sharp","Sharp My Computer TV C1","#ab363b","","","Console 14C-C1 rosso con vetro fumé, caricamento frontale della cartuccia Famicom e due pad dedicati. Famicom 14C-C1 Nintendo"],
+  ["NEC_PCKD863G","NEC","NEC PC-KD863G","#a49a7e","","","Console Monitor MultiSync da 14 pollici con PC Engine, vano HuCard, base orientabile e coppia di diffusori."],
+  ["Sharp_SF1","Sharp","Sharp Super Famicom TV SF1","#595a67","","","Console Sharp Super Famicom TV SF1 Nintendo SNES Super Famicom TV"],
+  ["Sharp_Famicom_Titler","Sharp","Sharp Famicom Titler AN-510","#746962","","","Console Editing video, tavoletta per i caratteri, stilo e due controller cablati con mascherine numerate."],
+  ["Sharp_X1Twin_PCE","Sharp","Sharp X1 twin · PC Engine","#514c59","","","Console CZ-830C in modalità HE System con pad ovale Sharp. La tastiera e Hu-BASIC sono nella scheda Computer. Hudson NEC X1 Twin CZ-830C"],
+  ["Zanussi_PlayOTronic","Zanussi","Zanussi Play-O-Tronic","#a27754","","","Console Versione italiana, cinque tasti avorio e sei arancio, due comandi a manopola con alloggiamento sul frontale."],
+  ["Epoch_TVTennis","Epoch","Epoch TV Tennis Electrotennis","#cb694e","","","Console Console giapponese a radiofrequenza. Due manopole per giocatore, segnapunti meccanico e antenna ricevente."],
+  ["APF_MP1000","APF","APF MP-1000","#826457","","","Console APF MP-1000 Imagination Machine M1000 MP1000"],
+  ["Radofin_1292","Radofin","Radofin 1292 Advanced Programmable Video System","#c75344","","","Console Scocca a due livelli, pannello nero, selettori rossi e coppia di joystick con mascherine Special Purpose Overlay e cavi spiralati."],
+  ["Epoch_GamePocket","Epoch","Epoch Game Pocket Computer","#ad5d40","","","Console Game Pocket Computer giapponese con LCD da 75 × 64 punti, disco direzionale e quattro tasti quadrati."],
+  ["Palmtex_SuperMicro","Palmtex","Palmtex Super Micro","#857d72","","","Console Portable Videogame System di Palmtex, edizione Home Computer Software. Mirino ribassato, cartuccia e indicazioni a colori."],
+  ["Bandai_DesignMaster","Bandai","Bandai Design Master Denshi Mangajuku","#477980","","","Console 電子漫画塾. Schermo tattile dietro lo sportello fumé, selettori A–E e stilo rosso nel suo alloggiamento."],
+  ["Tommo_NeoGeoX","Tommo","NEOGEO X Gold","#a98b59","","","Console Edizione Gold con portatile, station e arcade stick USB. La portatile è mostrata separatamente per vederne il display. SNK Neo Geo X Gold"],
   ["National_FS4500","National","FS-4500","#9ac6be","","","National FS4500 MSX2 ワープロ パソコン","QWERTY · 日本語 50音"],
   ["Sony_HBF900","Sony","Hit Bit HB-F900","#9fb0c5","","","HB-F900(B) HIT BIT PRO AV MSX2","QWERTY · 日本語 50音"],
   ["Toshiba_HX10","Toshiba","HX-10","#a8c6df","","","HX10 MSX HX-10 64K","QWERTY · 64K"],
@@ -836,6 +853,20 @@ const models = [
 
 // Ordine delle anteprime e variante da mostrare nella galleria principale.
 const groups = {
+  Sharp_SF1: {
+    cover: "14G", comparison: null, sharedParts: false,
+    variants: [
+      ["14G","14G-SF1 · 14″","#595a67","Super Famicom integrato nel televisore da 14 pollici. Vano superiore con sportello chiuso, due controller Sharp.","","Sharp Super Famicom TV SF1 · 14G-SF1 · 14″"],
+      ["21G","21G-SF1 · 21″","#595a67","Super Famicom integrato nel televisore da 21 pollici. Vano superiore con sportello chiuso, due controller Sharp.","","Sharp Super Famicom TV SF1 · 21G-SF1 · 21″"],
+    ]
+  },
+  APF_MP1000: {
+    cover: "MP", comparison: null, sharedParts: false,
+    variants: [
+      ["MP","Microcomputer System","#826457","Cartucce intercambiabili, due joystick rimovibili con dodici tasti e fascia effetto legno.","","APF MP-1000 · Microcomputer System"],
+      ["IM","Imagination Machine","#826457","Modulo MP-1000 alloggiato nella base con tastiera, registratore e altoparlante.","USA","APF MP-1000 · Imagination Machine"],
+    ]
+  },
   "NE_Z80": {"cover":"Video","comparison":"tastiera","sharedParts":false,"variants":[["Kit","Kit esadecimale","#bccda6","Moduli LX.382 e LX.384","Esadecimale"],["Video","Mobile con monitor","#abcfd9","CRT, floppy e tastiera LX.387","QWERTY"]]},
   "TI-99_4A": {"pageId":"TI-99_4A_varianti","cover":"","comparison":"tastiera","sharedParts":false,"variants":[["","Alluminio satinato","#f3d9a1","Tasti neri","USA"],["Beige","Beige","#c1b992","Interruttore sul piano delle cartucce","USA","TI-99/4A Beige QI"]]},
   "Sord_M5": {"cover":"JP","comparison":"logo","variants":[["JP","Sord M5","#d8b454","Sord Computer Systems","Giappone","M-5"],["CGL","CGL M5","#559994","CGL Home Computer","Regno Unito","CGL M5"]]},
@@ -1322,7 +1353,7 @@ const groups = {
   "Sharp_X1": {sharedParts:false, pageId:"Sharp_X1_varianti", cover:"", comparison:"frontale", modelPrefix:"Sharp", variants:[
     ["", "X1 CZ-800C", "#cec1b4", "Cassetta integrata", "Giappone · JIS"],
     ["X1turbo", "X1 turbo", "#cec1b4", "CZ-850C · Hu-BASIC", "Giappone · JIS", "Sharp X1 turbo CZ-850C · Hu-BASIC"],
-    ["twin", "X1 twin", "#c5b5c3", "CZ-830C · PC Engine integrato", "Giappone · JIS", "Sharp X1 twin CZ-830C · PC Engine integrato"],
+    ["twin", "X1 twin", "#514c59", "CZ-830C · Due unità floppy · PC Engine integrato", "Giappone · JIS", "Sharp X1 twin CZ-830C · PC Engine integrato"],
   ]},
   "Fujitsu_FM77": {sharedParts:false, cover:"FM77", comparison:"frontale", modelPrefix:"Fujitsu", variants:[
     ["FM77", "FM-77", "#cacab6", "6809 · floppy da 3½″", "Giappone · JIS", "Fujitsu FM77 6809 · floppy da 3½″"],
@@ -2816,6 +2847,25 @@ const groups = {
 // Debutto del modello nel mercato di origine (AAAA-MM). Le varianti
 // ereditano la data di base, salvo una data propria documentata.
 const releases = {
+  Aiwa_CSDGM1: "1994-09",
+  Hitachi_HiSaturnNavi: "1995-12",
+  TecToy_Super_Compact: "1994",
+  SegaToys_Beena: "2005-08",
+  Sharp_C1: "1983-10",
+  NEC_PCKD863G: "1988-09",
+  Sharp_SF1_14G: "1990-12",
+  Sharp_SF1_21G: "1990-12",
+  Sharp_Famicom_Titler: "1989-02",
+  Sharp_X1Twin_PCE: "1987-12",
+  Zanussi_PlayOTronic: "1977",
+  Epoch_TVTennis: "1975-09",
+  APF_MP1000_MP: "1978",
+  APF_MP1000_IM: "1979",
+  Radofin_1292: "1978",
+  Epoch_GamePocket: "1984-09",
+  Palmtex_SuperMicro: "1984",
+  Bandai_DesignMaster: "1995-03",
+  Tommo_NeoGeoX: "2012-12",
   "National_FS4500": "1986-03",
   "Sony_HBF900": "1986-10",
   "Toshiba_HX10": "1984-05",
@@ -4334,6 +4384,23 @@ function compareModels(a,b,mode) {
 // I sistemi ibridi condividono disegni e indirizzi tra i due cataloghi.
 const sharedFamilies = new Set(['Amiga_CD32', 'Mattel_Aquarius', 'Atari_XEGS', 'Commodore_CDTV', 'Amstrad_MegaPC', 'Amiga_CD32SX1', 'Sega_TeraDrive']);
 const consoleFamilies = new Set([
+  'Aiwa_CSDGM1',
+  'Hitachi_HiSaturnNavi',
+  'TecToy_Super_Compact',
+  'SegaToys_Beena',
+  'Sharp_C1',
+  'NEC_PCKD863G',
+  'Sharp_SF1',
+  'Sharp_Famicom_Titler',
+  'Sharp_X1Twin_PCE',
+  'Zanussi_PlayOTronic',
+  'Epoch_TVTennis',
+  'APF_MP1000',
+  'Radofin_1292',
+  'Epoch_GamePocket',
+  'Palmtex_SuperMicro',
+  'Bandai_DesignMaster',
+  'Tommo_NeoGeoX',
   'Sega_MarkIII',
   'Sega_MegaCD',
   'Sega_32X',
@@ -4563,6 +4630,7 @@ const controllerLabels = {
   vector_pad: 'Vector Pad', joystick: 'Joystick', lightpen: 'Light Pen', lightgun: 'Light Gun'
 };
 const partLabels = {
+  antenna: 'Antenna ricevente', station: 'NEOGEO X Station', portatile: 'Console portatile',
   cartuchos: 'Vani per cartucce',
   megadrive: 'Mega Drive con monitor e gamepad',
   circuito: 'Scheda e componenti', matrice: 'Matrice dei tasti', cerniera: 'Cerniera',
@@ -4594,6 +4662,12 @@ const partLabels = {
 };
 
 function partLabel(id, key) {
+  if (key==='diffusori' && ['Aiwa_CSDGM1','NEC_PCKD863G'].includes(id)) return 'Diffusori stereo';
+  if (id==='Sharp_Famicom_Titler' && key==='touch') return 'Tavoletta grafica';
+  if (id==='Sharp_Famicom_Titler' && key==='lightpen') return 'Stilo';
+  if (id==='SegaToys_Beena' && key==='lightpen') return 'Penna Beena';
+  if (id==='Epoch_TVTennis' && key==='indicatori') return 'Segnapunti';
+  if (id==='NEC_PCKD863G' && key==='cartuccia') return 'Vano HuCard';
   if (key==='schermo' && /^Nintendo_GW(?:_|Bros$|Book_)/.test(id)) return 'Entrambi gli schermi';
   if (key==='monitor' && /^Olivetti_M1[05]$/.test(id)) return 'Schermo LCD';
   if (id==='Amstrad_PDA600' && key==='guida') return 'Guida dei comandi';
@@ -4682,6 +4756,7 @@ function deviceKey(item,view) {
 }
 
 function viewLabel(item,view) {
+  if (view.key==='lightpen' && ['SegaToys_Beena','Sharp_Famicom_Titler'].includes(item.id)) return view.label;
   if (/^Nintendo_Switch(?:OLED|2)?_/.test(item.id)) {
     if (view.key==='base') return 'Base TV vuota';
     if (view.key==='dock') return 'Console nella base TV';

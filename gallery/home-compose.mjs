@@ -226,6 +226,18 @@ function keyboardCable(id,h,kw,cw,offset) {
     return '<g fill="none" id="cavo-tastiera"><path d="'+d+'" stroke="#80786e" stroke-width="4"/>'+
       '<path d="'+d+'" stroke="#dcd5c7" stroke-width="2.52"/></g>';
   }
+  if (id==='Sharp_X1_twin') {
+    // Connettore KEYBOARD del CZ-830C, sotto le due prese joystick.
+    const x=offset+50.5,y=h-42.5;
+    const d='M'+x+' '+y+'v15q0 34 -35 34H-82q-18 0 -18 13';
+    const spiral=Array.from({length:65},(_,i)=>
+      '<ellipse cx="'+(172-i*3.86)+'" cy="'+(h+6.5)+'" rx="2.64" ry="5.05" fill="#26262d" stroke="#101016" stroke-width=".34"/>'+
+      '<path d="M'+(170.5-i*3.86)+' '+(h+7)+'q.15 -4 1.8 -4" fill="none" stroke="#59595f" stroke-width=".84"/>').join('');
+    return '<g id="cavo-tastiera"><path d="'+d+'" fill="none" stroke="#15151a" stroke-width="4"/>'+
+      '<path d="'+d+'" fill="none" stroke="#48484e" stroke-width="1.6"/>'+spiral+
+      '<rect x="'+(x-4.6)+'" y="'+(y-3.8)+'" width="9.2" height="11.4" rx="2.4" fill="#28282e" stroke="#111116"/>'+
+      '<rect x="-102.6" y="'+(h+12.3)+'" width="5.2" height="5" rx=".8" fill="#28282e"/></g>';
+  }
   if (id.startsWith('Sharp_')) {
     const light=id==='Sharp_X68000';
     const x=id==='Sharp_X1'?-171.5:offset+(light?18.5:id.startsWith('Sharp_X68000_')?19.5:-1);
@@ -251,7 +263,7 @@ function keyboardCable(id,h,kw,cw,offset) {
 function desktopStation(id,view) {
   const [width,side=false,mouse=false]=desks[id];
   const pc=device('SVG/More/'+id+'_frontale','pc',null,1);
-  const kb=['Sharp_X68000','Sharp_X1','Sharp_CompactXVI','Sharp_MZ2500'].includes(id)
+  const kb=['Sharp_X68000','Sharp_X1','Sharp_X1_twin','Sharp_CompactXVI','Sharp_MZ2500'].includes(id)
     ? device('SVG/'+id,'kb',null,1,'tastiera-inclinata')
     : device('SVG/More/'+id+'_tastiera','kb',null,1);
   const tv=device('gallery/monitors/'+view.display,'crt',width);
@@ -270,7 +282,7 @@ function desktopStation(id,view) {
   const offset=side?(pc.width+18)/2:0;
   const wire=id==='NEC_PC6601SR'?'':keyboardCable(id,h,kb.width-4,pc.width-4,side?(width+18)/2:0);
   const twinTower=id.startsWith('Sharp_X68000_');
-  const frontPort=id==='Sony_HBF900' || twinTower || ['Sharp_X68000','Sharp_X1','Sharp_CompactXVI','Sharp_MZ2500'].includes(id) || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
+  const frontPort=id==='Sony_HBF900' || twinTower || ['Sharp_X68000','Sharp_X1','Sharp_X1_twin','Sharp_CompactXVI','Sharp_MZ2500'].includes(id) || ['NEC_PC9801','NEC_PC8801mkIISR','Fujitsu_FMTowns_1989'].includes(id);
   let body=frontPort?'':wire;
   body+='<g transform="translate('+(-offset)+' 0)">'+tv.at(side?h-tv.h:0)+'</g>';
   body+='<g transform="translate('+(side?(width+18)/2:0)+' 0)">'+pc.at(h-pc.h)+'</g>'+(frontPort?wire:'')+kb.at(h+15);

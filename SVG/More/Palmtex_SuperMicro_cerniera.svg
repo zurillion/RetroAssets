@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="290" viewBox="16.112 99.112 121.776 11.776" role="img" aria-labelledby="titolo"><title id="titolo">Palmtex Super Micro · cerniera</title><desc>Portable Videogame System di Palmtex, edizione Home Computer Software. Mirino ribassato, cartuccia e indicazioni a colori.</desc>
+<defs><linearGradient id="f1" x2="0" y2="1"><stop offset="0" stop-color="#f1ebe1"/><stop offset="0.12" stop-color="#eae2d4"/><stop offset="0.58" stop-color="#e6ddcc"/><stop offset="0.87" stop-color="#d4cbbc"/><stop offset="1" stop-color="#9c968b"/></linearGradient><linearGradient id="f10" x2="0" y2="1"><stop offset="0" stop-color="#767679"/><stop offset="0.12" stop-color="#38383d"/><stop offset="0.58" stop-color="#121218"/><stop offset="0.87" stop-color="#111116"/><stop offset="1" stop-color="#0c0c10"/></linearGradient></defs>
+<path d="M21 101L133 101Q135 101 135 103L135 107Q135 109 133 109L21 109Q19 109 19 107L19 103Q19 101 21 101Z" fill="url(#f10)"/>
+<path d="M18.86 102L53.14 102Q54 102 54 102.86L54 107.14Q54 108 53.14 108L18.86 108Q18 108 18 107.14L18 102.86Q18 102 18.86 102Z" fill="url(#f1)"/>
+<path d="M100.86 102L135.14 102Q136 102 136 102.86L136 107.14Q136 108 135.14 108L100.86 108Q100 108 100 107.14L100 102.86Q100 102 100.86 102Z" fill="url(#f1)"/>
+</svg>

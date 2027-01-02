@@ -1,6 +1,6 @@
 # Tastiere e proporzioni
 
-La [galleria](https://zurillion.github.io/RetroAssets/) comprende 562 computer con tastiera separata e 431 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
+La [galleria](https://zurillion.github.io/RetroAssets/) comprende 562 computer con tastiera separata e 432 con tastiera integrata, contando anche le varianti. Il CD32 è rappresentato con il gamepad. I link nelle tabelle aprono il dettaglio della tastiera. Alcune varianti condividono lo stesso SVG.
 
 ## Misure di riferimento
 
@@ -235,7 +235,7 @@ Si confrontano le larghezze esterne della periferica e del corpo macchina fronta
 | [Sharp X68000 SUPER](https://zurillion.github.io/RetroAssets/#Sharp_X68000_SUPER/tastiera) | 435 | 169 | 257,4% |
 | [Sharp X68000 XVI](https://zurillion.github.io/RetroAssets/#Sharp_X68000_XVI/tastiera) | 435 | 169 | 257,4% |
 | [Sharp X68030](https://zurillion.github.io/RetroAssets/#Sharp_X68000_X68030/tastiera) | 435 | 169 | 257,4% |
-| [Sharp X1 twin](https://zurillion.github.io/RetroAssets/#Sharp_X1_twin/tastiera) | 424 | 163 | 260,1% |
+| [Sharp X1 twin](https://zurillion.github.io/RetroAssets/#Sharp_X1_twin/tastiera) | ≈ 390 | ≈ 143 | 272,7% |
 | [Fujitsu FM TOWNS II UX](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989_UX/tastiera) | 425 | 344 | 123,5% |
 | [Compaq Portable Plus](https://zurillion.github.io/RetroAssets/#Compaq_Portable_Plus/tastiera) | 457 | 507 | 90,1% |
 | [Compaq Portable II](https://zurillion.github.io/RetroAssets/#Compaq_Portable_II/tastiera) | 397 | 405 | 98,0% |
@@ -973,6 +973,7 @@ Si confrontano il gruppo dei tasti e la scocca nella vista dall’alto. Sono com
 | [Philips Videopac+ G7400](https://zurillion.github.io/RetroAssets/?catalogo=console#Philips_G7400/tastiera) | ≈ 225 | ≈ 350 | 64,3% |
 | [Casio PV-2000](https://zurillion.github.io/RetroAssets/?catalogo=console#Casio_PV2000/tastiera) | ≈ 276 | ≈ 330 | 83,6% |
 | [VTech CreatiVision](https://zurillion.github.io/RetroAssets/?catalogo=console#VTech_CreatiVision/tastiera) | ≈ 244 | ≈ 330 | 73,9% |
+| [APF Imagination Machine](https://zurillion.github.io/RetroAssets/?catalogo=console#APF_MP1000_IM/tastiera) | ≈ 300 | ≈ 530 | 56,6% |
 
 ### Tastiere separate · sistemi ibridi
 

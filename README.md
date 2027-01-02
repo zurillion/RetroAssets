@@ -67,7 +67,7 @@ Per 410 configurazioni la vista completa comprende il mouse. Dal menu dei dettag
 
 ### Tastiere
 
-La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 993 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
+La [tabella delle proporzioni](TASTIERE.md) collega i dettagli delle 994 tastiere abbinate alle rispettive varianti. Distingue le misure documentate dalle proporzioni ricavate dai disegni. Per le tastiere separate considera l’intera periferica, per quelle integrate il blocco dei tasti.
 
 ### Schermate a computer acceso
 
@@ -79,9 +79,9 @@ Tra i riferimenti per i confronti figurano [Mapping the Commodore 128](https://w
 
 ### [Monitor e accensione degli home computer](https://zurillion.github.io/RetroAssets/?monitor=1&power=1#Commodore_64)
 
-**Accendi** copre tutti i 1517 disegni, varianti comprese. Su 876 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 625 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
+**Accendi** copre tutti i 1536 disegni, varianti comprese. Su 887 macchine **Mostra monitor** aggiunge uno schermo esterno. Altre 633 hanno il display integrato. Su Programma 101, P203, P602, P652, Micral N, Altair, IMSAI e Kenbak-1 si accendono le spie. Sugli otto Network Server e Xserve si attivano gli indicatori di servizio. Dove manca una spia visibile, l’accensione si vede solo sullo schermo.
 
-[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Il catalogo riunisce [217 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [486 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le sette [schede condivise](CONSOLE.md#console-e-computer) mantengono le stesse viste in Computer e in Console. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [185 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. I [Game & Watch](CONSOLE.md#game--watch) sono disponibili come [14 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=0) oppure come [63 modelli](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=1) in ordine cronologico. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
+[Console e sistemi da gioco](CONSOLE.md) contiene le configurazioni e le fonti della raccolta. Il catalogo riunisce [234 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&split=0) e [505 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1). Le [19 configurazioni di console speciali](CONSOLE.md#console-speciali) comprendono le due misure dello Sharp SF1 e la base con tastiera della APF Imagination Machine. Le sette [schede condivise](CONSOLE.md#console-e-computer) mantengono le stesse viste in Computer e in Console. La [terza selezione](CONSOLE.md#terza-selezione) aggiunge 20 schede e 28 configurazioni. La serie [PlayStation](CONSOLE.md#playstation) raccoglie [57 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&split=1&monitor=0), comprese le due console della prima selezione. La serie [Xbox](CONSOLE.md#xbox) comprende [41 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&split=1&monitor=0), dalla prima Xbox ai portatili ASUS. La serie [Nintendo](CONSOLE.md#nintendo) raccoglie [185 configurazioni](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&split=1&monitor=0) dal Color TV-Game 6 alla Switch 2. I [Game & Watch](CONSOLE.md#game--watch) sono disponibili come [14 schede](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=0) oppure come [63 modelli](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0&marca=Nintendo&q=Game%20%26%20Watch&split=1) in ordine cronologico. Le schermate delle console sono illustrazioni vettoriali. Caratteri, tinte del tubo e geometria sono approssimati. Gli abbinamenti illustrano configurazioni possibili, comprese TV domestiche e periferiche opzionali.
 
 | Famiglia | Schermo e configurazione |
 | --- | --- |
@@ -290,6 +290,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1975 | [Magnavox Odyssey 100](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey100) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1975 | [Magnavox Odyssey 200](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey200) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | Gennaio 1975 | [MITS Altair 8800](SERIE.md) · Numero di Popular Electronics. |
+| Settembre 1975 | [Epoch TV Tennis Electrotennis](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Epoch_TVTennis) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Dicembre 1975 | [IMSAI 8080](SERIE.md) · Spedizioni dei primi kit. |
 | 1976 | [Fairchild Channel F](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Fairchild_Channel_F) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
 | 1976 | [Olivetti P6060](https://zurillion.github.io/RetroAssets/#Olivetti_P6060) · [Tavola e fonti](PERCORSI2.md) |
@@ -301,6 +302,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1977 | [Nintendo Color TV-Game 6 · CTG-6V · arancio](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_CTG6_V) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | 1977 | [Coleco Telstar Combat!](https://zurillion.github.io/RetroAssets/?catalogo=console#Coleco_TelstarCombat) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1977 | [P 6040](https://zurillion.github.io/RetroAssets/?split=1&power=1#Olivetti_P6040) · [Tavola e fonti](COMPUTER.md) |
+| 1977 | [Zanussi Play-O-Tronic](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Zanussi_PlayOTronic) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Gennaio 1977 | [RCA Studio II](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#RCA_Studio_II) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Giugno 1977 | [Apple II](APPLE-CLASSICI.md) · Prime macchine complete. |
 | 1977–1978 | [Commodore PET 2001-8](PET.md) · Sanyo, Blue Label, Black Label e versione giapponese con katakana. |
@@ -315,6 +317,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1978 | [Atari 2600 · Light Sixer](https://zurillion.github.io/RetroAssets/?catalogo=console#Atari_2600_Light) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1978 | [Magnavox Odyssey²](https://zurillion.github.io/RetroAssets/?catalogo=console#Magnavox_Odyssey2) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1978 | [Exidy Sorcerer](https://zurillion.github.io/RetroAssets/?split=1&power=1#Exidy_Sorcerer) · [Tavola e fonti](COMPUTER.md) |
+| 1978 | [APF MP-1000 · Microcomputer System](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#APF_MP1000_MP) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
+| 1978 | [Radofin 1292 Advanced Programmable Video System](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Radofin_1292) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Gennaio 1978 | [IBM 5110 Model 1](https://zurillion.github.io/RetroAssets/#IBM_5110_1) · [Tavola e fonti](SERIE3.md#ibm) |
 | Gennaio 1978 | [IBM 5110 Model 2](https://zurillion.github.io/RetroAssets/#IBM_5110_2) · [Tavola e fonti](SERIE3.md#ibm) |
 | Febbraio 1978 | [Science of Cambridge MK14](https://zurillion.github.io/RetroAssets/#Science_of_Cambridge_MK14) · [Tavola e fonti](PERCORSI2.md) |
@@ -329,6 +333,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1979 | [Fairchild Channel F · System II](https://zurillion.github.io/RetroAssets/?catalogo=console#Fairchild_Channel_F_II) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1979 | [Bandai Super Vision 8000](https://zurillion.github.io/RetroAssets/?catalogo=console#Bandai_SuperVision8000) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | 1979 | [Modello T](https://zurillion.github.io/RetroAssets/?split=1&power=1#General_Processor_Modello_T) · [Tavola e fonti](COMPUTER.md) |
+| 1979 | [APF MP-1000 · Imagination Machine](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#APF_MP1000_IM) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Aprile 1979 | [Nintendo Color TV-Game Block Kuzushi](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Block) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Maggio 1979 | [TRS-80 Model II](https://zurillion.github.io/RetroAssets/#TRS-80_Model_II) · [Tavola e fonti](SERIE3.md#radio-shack-e-tandy) |
 | Giugno 1979 | [Apple II Plus](APPLE-CLASSICI.md) · Applesoft in ROM. |
@@ -485,6 +490,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1983 | [Casio PV-2000](https://zurillion.github.io/RetroAssets/?catalogo=console#Casio_PV2000) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | Ottobre 1983 | [Nintendo Game & Watch · Lifeboat · TC-58](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWBook_TC58) · [Configurazione e fonti](CONSOLE.md#game--watch) |
 | Ottobre 1983 | [Nintendo Game & Watch · Donkey Kong Jr. · CJ-93](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWPanorama_CJ93) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Ottobre 1983 | [Sharp My Computer TV C1](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Sharp_C1) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Novembre 1983 | [Dragon 64](OTTO-BIT.md) · Distribuzione britannica secondo Dragon User. |
 | Novembre 1983 | [Timex Sinclair 2068](https://www.timexsinclair.com/computers/timex-sinclair-2068/) · [Versione americana](https://loadzx.com/timexcomputerworld/ts2068/). |
 | Novembre 1983 | [Atari 600XL](https://www.atarimuseum.de/600xl.htm) · presentato al Summer CES di giugno. Per il mercato statunitense si segue il mese indicato dal museo, mentre [Atari History](https://www.atari-history.com/computers/atari-8bit/) riporta ottobre o novembre |
@@ -518,6 +524,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1984 | [Sharp X1 turbo](https://zurillion.github.io/RetroAssets/#Sharp_X1_X1turbo) · [Tavola e fonti](SERIE3.md#giappone) |
 | 1984 | [Fujitsu FM-77](https://zurillion.github.io/RetroAssets/#Fujitsu_FM77_FM77) · [Tavola e fonti](SERIE3.md#giappone) |
 | Estate 1984 | [Tatung Einstein TC-01](https://zurillion.github.io/RetroAssets/?split=1&power=1#Tatung_Einstein_TC01) · [Tavola e fonti](COMPUTER.md) |
+| 1984 | [Palmtex Super Micro](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Palmtex_SuperMicro) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Gennaio 1984 | [Apple Macintosh](https://zurillion.github.io/RetroAssets/#Macintosh_128K) · Il 128K, il 512K e il 512Ke beige condividono il frontale USA con mela incassata e tastiera M0110. Ora hanno date e schede distinte. [Cronologia e varianti hardware](https://earlymacintosh.org/). |
 | Gennaio 1984 | [Commodore SX-64](https://zurillion.github.io/RetroAssets/#Commodore_SX-64) · [CES con il nome SX-64](https://www.commodore.ca/gallery/magazines/gazette/Compute-Gazette-Issue-79.pdf#page=20). [Unità frontale sul sostegno](https://www.zimmers.net/cbmpics/csx64s.html) con CRT a colori da 5″ spento, vano superiore e floppy da 5¼″. [Tastiera USA](https://commons.wikimedia.org/wiki/File:Commodore_SX-64.jpg) vista dall’alto. Scala e cavo stimati. |
 | Gennaio 1984 | [Sinclair QL](https://www.sinclairql.net/djw/gen/aboutql/aboutql.html) |
@@ -540,6 +547,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1984 | [Acorn Electron + Plus 1](https://zurillion.github.io/RetroAssets/#Acorn_Elk_Plus1) · Espansione posteriore con due vani cartuccia. [Fonte](https://www.acornelectron.co.uk/info/electron/acorn_computers/Acorn-Electron-Plus-1.html). |
 | Settembre 1984 | [Macintosh 512K](https://zurillion.github.io/RetroAssets/#Macintosh_512K) · [Scheda e fonti](APPLE-GAMMA.md#macintosh-68k) · Fat Mac · 400 KB. |
 | Settembre 1984 | [Nintendo Game & Watch · Donkey Kong Circus · MK-96](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GWPanorama_MK96) · [Configurazione e fonti](CONSOLE.md#game--watch) |
+| Settembre 1984 | [Epoch Game Pocket Computer](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Epoch_GamePocket) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Ottobre 1984 | [Philips, Radiola e Schneider VG 5000 µ](https://zurillion.github.io/RetroAssets/#Philips_VG5000) · [Foto e datazione](PHILIPS.md) |
 | 1984 | [Philips e Phonola VG-8000](https://zurillion.github.io/RetroAssets/#Philips_VG-8000) · [MSX e MSX2](PHILIPS.md#msx-e-msx2) |
 | Ottobre 1984 | [Philips VG-8020](https://www.homecomputermuseum.nl/en/collectie/philips/philips-vg-8020/) |
@@ -711,6 +719,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1987 | [Sega Master System · Giappone · FM](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Master_System_JP) · [Configurazione e fonti](CONSOLE.md#sega-e-derivati) |
 | Dicembre 1987 | [Sharp X1 twin](https://zurillion.github.io/RetroAssets/#Sharp_X1_twin) · [Tavola e fonti](SERIE3.md#giappone) |
 | Dicembre 1987 | [Toshiba T5100](https://zurillion.github.io/RetroAssets/#Toshiba_T5100) · [Tavola e fonti](SERIE3.md#giappone) |
+| Dicembre 1987 | [Sharp X1 twin · PC Engine](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Sharp_X1Twin_PCE) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | 1988 | [Sinclair PC200](https://zurillion.github.io/RetroAssets/#Sinclair_PC200) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1988 | [Sinclair PC500](https://zurillion.github.io/RetroAssets/#Sinclair_PC500) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1988 | [Amstrad PC20](https://zurillion.github.io/RetroAssets/#Amstrad_PC20) · [Tavola e fonti](AMSTRAD-PC.md) |
@@ -742,6 +751,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1988 | [Amstrad PC2086 S](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2086S) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1988 | [Amstrad PC2086/30](https://zurillion.github.io/RetroAssets/#Amstrad_PC2000_2086HD) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Settembre 1988 | [IBM PS/2 Model 30 286](https://zurillion.github.io/RetroAssets/#IBM_PS2_30_286) · [Tavola e fonti](SERIE3.md#ibm) |
+| Settembre 1988 | [NEC PC-KD863G](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#NEC_PCKD863G) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Ottobre 1988 | [NeXT Computer](https://zurillion.github.io/RetroAssets/#NeXT_Computer) · Presentazione del cubo con 68030 a 25 MHz e unità magneto-ottica, sistema 1.0 del 1989. [Fonti](NEXT.md). |
 | Ottobre 1988 | [Sega Mega Drive · Model 1 · Giappone](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Mega_Drive_JP) · [Configurazione e fonti](CONSOLE.md#sega-e-derivati) |
 | Ottobre 1988 | [Nintendo Game & Watch · Gold Cliff · MV-64](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#Nintendo_GW_MV64) · [Configurazione e fonti](CONSOLE.md#game--watch) |
@@ -768,6 +778,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Gennaio 1989 | [Apple Macintosh SE/30](https://zurillion.github.io/RetroAssets/#Macintosh_SE30) · [Presentato il 19 gennaio](https://everymac.com/systems/apple/mac_classic/specs/mac_se30.html). Cinque feritoie sopra il lettore e sigla accanto alla mela. |
 | Gennaio 1989 | [DEC VAXstation 3100](https://zurillion.github.io/RetroAssets/#DEC_VAXstation_3100) · [Tavola e fonti](SERIE3.md#workstation) |
 | Febbraio 1989 | [Fujitsu FM TOWNS](https://zurillion.github.io/RetroAssets/#Fujitsu_FMTowns_1989) · [Tavola e fonti](PERCORSI.md) |
+| Febbraio 1989 | [Sharp Famicom Titler AN-510](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Sharp_Famicom_Titler) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Marzo 1989 | [Apple Macintosh IIcx](https://zurillion.github.io/RetroAssets/#Macintosh_IIcx) · [Presentato il 7 marzo](https://support.apple.com/en-us/112192). Cabinet a tre slot in posizione orizzontale, cinque scanalature sul frontale. |
 | Marzo 1989 | [Sharp X68000 EXPERT](https://zurillion.github.io/RetroAssets/#Sharp_X68000_EXPERT) · [Tavola e fonti](SERIE3.md#giappone) |
 | Aprile 1989 | [Atari MEGA 1, 2 e 4](https://www.atarimuseum.de/stmodel.htm) · arrivo del modello da 1 MB e rinnovo della gamma |
@@ -850,6 +861,8 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Dicembre 1990 | [NEC PC Engine GT](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#NEC_Handheld_GT) · [Configurazione e fonti](CONSOLE.md#terza-selezione) |
 | Dicembre 1990 | [Commodore 64 Games System](https://zurillion.github.io/RetroAssets/?catalogo=console#Commodore_C64GS) · [Configurazione e fonti](CONSOLE.md#console-storiche) |
 | Dicembre 1990 | [C386SX-LT](https://zurillion.github.io/RetroAssets/?split=1&power=1#Commodore_C386SX_LT) · [Tavola e fonti](COMPUTER.md) |
+| Dicembre 1990 | [Sharp Super Famicom TV SF1 · 14G-SF1 · 14″](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Sharp_SF1_14G) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
+| Dicembre 1990 | [Sharp Super Famicom TV SF1 · 21G-SF1 · 21″](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Sharp_SF1_21G) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | 1991 | [Personal IRIS 4D/35 e IRIS Indigo](SERIE.md) |
 | 1991 | [Panasonic FS-A1GT · dicembre](SERIE.md) |
 | 1991 | [Neo Geo AES](https://zurillion.github.io/RetroAssets/?catalogo=console#SNK_Neo_Geo_AES) · [Configurazione e fonti](CONSOLE.md) |
@@ -1079,6 +1092,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | 1994 | [GoldStar 3DO · GDO-101M](https://zurillion.github.io/RetroAssets/?catalogo=console#GoldStar_3DO) · [Configurazione e fonti](CONSOLE.md#multimedia-e-sistemi-ibridi) |
 | 1994 | [Fujitsu FM Towns Marty · Marty 2](https://zurillion.github.io/RetroAssets/?catalogo=console#Fujitsu_FM_Towns_Marty_II) · [Configurazione e fonti](CONSOLE.md#multimedia-e-sistemi-ibridi) |
 | 1994 | [Amiga CD32 con SX-1 · Paravision](https://zurillion.github.io/RetroAssets/?catalogo=console#Amiga_CD32SX1) · [Configurazione e fonti](CONSOLE.md#multimedia-e-sistemi-ibridi) |
+| 1994 | [TecToy Master System Super Compact](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#TecToy_Super_Compact) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Gennaio 1994 | [Amstrad PC9486](https://zurillion.github.io/RetroAssets/#Amstrad_PC9000_9486) · [Tavola e fonti](AMSTRAD-PC.md) |
 | Gennaio 1994 | [Macintosh Performa 560](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_560) · [Scheda e fonti](PERFORMA.md#serie-500) · Money Edition · Gestione finanziaria. |
 | Febbraio 1994 | [Apple Macintosh LC 550](https://zurillion.github.io/RetroAssets/#Macintosh_LC_550) · [Presentato il 2 febbraio](https://support.apple.com/en-euro/112206). Il disegno mostra la configurazione senza lettore CD-ROM. |
@@ -1125,6 +1139,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Settembre 1994 | [Compaq Presario 460](https://zurillion.github.io/RetroAssets/#Compaq_Presario_460) · [Tavola e fonti](SERIE3.md#compaq) |
 | Settembre 1994 | [Compaq Presario 520CDTV](https://zurillion.github.io/RetroAssets/#Compaq_Presario_520CDTV) · [Tavola e fonti](SERIE3.md#compaq) |
 | Settembre 1994 | [Wondermega · JVC X’Eye · USA](https://zurillion.github.io/RetroAssets/?catalogo=console#Victor_Wondermega_XEYE) · [Configurazione e fonti](CONSOLE.md#sega-e-derivati) |
+| Settembre 1994 | [Aiwa CSD-GM1](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Aiwa_CSDGM1) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Ottobre 1994 | [IBM ThinkPad 755CD](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_755CD) · [Tavola e fonti](SERIE3.md#ibm) |
 | Novembre 1994 | [Sega Saturn](https://zurillion.github.io/RetroAssets/?catalogo=console#Sega_Saturn) · [Configurazione e fonti](CONSOLE.md) |
 | Novembre 1994 | [Macintosh Performa 6110CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_6110CD) · [Scheda e fonti](PERFORMA.md#serie-6100) · PowerPC 601 · 250 MB · Ufficio. |
@@ -1166,6 +1181,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 1995 | [IBM ThinkPad 701C](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C) · [Tavola e fonti](MOBILI.md) |
 | Marzo 1995 | [IBM ThinkPad 701CS](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad701C_S) · [Tavola e fonti](SERIE3.md#ibm) |
 | Marzo 1995 | [Sanyo TRY 3DO · IMP-21J](https://zurillion.github.io/RetroAssets/?catalogo=console#Sanyo_TRY) · [Configurazione e fonti](CONSOLE.md#multimedia-e-sistemi-ibridi) |
+| Marzo 1995 | [Bandai Design Master Denshi Mangajuku](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Bandai_DesignMaster) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Aprile 1995 | [Apple Macintosh LC 580](https://zurillion.github.io/RetroAssets/#Macintosh_LC_580) · [Presentato il 3 aprile](https://support.apple.com/en-us/112226). Configurazione con lettore CD-ROM a cassetto e Apple Keyboard II M0487 USA, scelta per il confronto con gli altri LC. Il [monitor differisce da quello del 575](https://everymac.com/systems/apple/mac_lc/specs/mac_lc_580.html). Per LC 580 e Macintosh TV la scala segue le dimensioni Apple. Curvature, tinte, scritte e percorso del cavo sono stimati dalle foto. |
 | Aprile 1995 | [Power Macintosh 5200/75 LC](https://zurillion.github.io/RetroAssets/#Power_Macintosh_5200) · [Scheda Apple](https://support.apple.com/en-us/112109). Per gli all-in-one della serie 5000 la scala del computer segue le misure Apple. Ho usato la [AppleDesign Keyboard](https://i0.wp.com/applerescueofdenver.com/wp-content/uploads/apple-design-kybd-A-1.jpg) USA come riferimento comune, anche per le finiture nere. Curvature, fori delle griglie, caratteri, tinte e percorso del cavo sono stimati dalle fotografie. |
 | Aprile 1995 | [Nintendo Super Famicom con Satellaview](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Satellaview) · [Configurazione e fonti](CONSOLE.md#nintendo) |
@@ -1224,6 +1240,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Ottobre 1995 | [IBM ThinkPad 760CD](https://zurillion.github.io/RetroAssets/#IBM_ThinkPad_760CD) · [Tavola e fonti](SERIE3.md#ibm) |
 | Novembre 1995 | [Macintosh Performa 5320CD](https://zurillion.github.io/RetroAssets/#Macintosh_Performa_5320CD) · [Scheda e fonti](PERFORMA.md#serie-5300) · 120 MHz · TV e video. |
 | Dicembre 1995 | [Neo Geo CD · CDZ](https://zurillion.github.io/RetroAssets/?catalogo=console&monitor=0#SNK_Neo_Geo_CD_CDZ) · [Configurazione e fonti](CONSOLE.md#seconda-selezione) |
+| Dicembre 1995 | [Hitachi Hi-Saturn Navi MMP-1000NV](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Hitachi_HiSaturnNavi) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | 1996 | [Sony PlayStation · Net Yaroze · DTL-H3000](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&monitor=0#Sony_PlayStation_Yaroze) · [Configurazione e fonti](CONSOLE.md#playstation) |
 | 1996 | [Amstrad Integra PC/TV](https://zurillion.github.io/RetroAssets/#Amstrad_Integra) · [Tavola e fonti](AMSTRAD-PC.md) |
 | 1996 | [Sun Ultra 2](https://zurillion.github.io/RetroAssets/#Sun_Ultra_2) · [Tavola e fonti](SERIE3.md#workstation) |
@@ -1522,6 +1539,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Marzo 2005 | [Gizmondo](https://zurillion.github.io/RetroAssets/?catalogo=console#Tiger_Gizmondo) · [Configurazione e fonti](CONSOLE.md#console-portatili) |
 | Maggio 2005 | [eMac 1,42 GHz](https://zurillion.github.io/RetroAssets/#eMac_1420) · [Scheda tecnica](https://everymac.com/systems/apple/emac/specs/emac_1.42.html) · CRT 17″ colore, 1280 × 960, Mac OS X 10.4, mouse. |
 | Giugno 2005 | [Nintendo DS · Electric Blue](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_DS_Blue) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Agosto 2005 | [Sega Toys Advanced PICO Beena](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#SegaToys_Beena) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | Settembre 2005 | [Nintendo Game Boy Advance SP · Pearl Blue · AGS-101](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GBASP_Pearl) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Settembre 2005 | [Nintendo Game Boy Advance SP · Graphite · AGS-101](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_GBASP_Graphite) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Settembre 2005 | [Nintendo Game Boy micro · Argento](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Micro_Silver) · [Configurazione e fonti](CONSOLE.md#nintendo) |
@@ -1585,6 +1603,7 @@ Le date si riferiscono al debutto commerciale nel mercato d’origine. Per le va
 | Novembre 2012 | [Nintendo Wii U · Basic · 8 GB](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_WiiU_Basic) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Novembre 2012 | [Nintendo Wii U · Premium · 32 GB](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_WiiU_Premium) · [Configurazione e fonti](CONSOLE.md#nintendo) |
 | Dicembre 2012 | [Nintendo Wii · Wii mini](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Nintendo&monitor=0#Nintendo_Wii_Mini) · [Configurazione e fonti](CONSOLE.md#nintendo) |
+| Dicembre 2012 | [Tommo NEOGEO X Gold](https://zurillion.github.io/RetroAssets/?catalogo=console&split=1#Tommo_NeoGeoX) · [Configurazione e fonti](CONSOLE.md#console-speciali) |
 | 2013 | [Sony PlayStation 3 · Super Slim · Garnet Red](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Sony&monitor=0#Sony_PlayStation3_Garnet) · [Configurazione e fonti](CONSOLE.md#playstation) |
 | Giugno 2013 | [Microsoft Xbox 360 E · Nera](https://zurillion.github.io/RetroAssets/?catalogo=console&marca=Microsoft&monitor=0#Microsoft_Xbox360E_Black) · [Configurazione e fonti](CONSOLE.md#xbox) |
 | Giugno 2013 | [OUYA · Silver](https://zurillion.github.io/RetroAssets/?catalogo=console#OUYA) · [Configurazione e fonti](CONSOLE.md#sistemi-contemporanei) |

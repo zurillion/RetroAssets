@@ -6,6 +6,7 @@ Qui raccogliamo ciò che potrebbe cambiare un disegno, una scheda o la sua dataz
 
 | Oggetto | Che cosa abbiamo rappresentato | Prova da cercare |
 |---|---|---|
+| [Console speciali](CONSOLE.md#console-speciali) | Per Super Compact, Play-O-Tronic, MP-1000, Imagination Machine, 1292 e Super Micro è indicato solo l’anno. Per il 1292 le fonti riportano sia il 1978 sia il 1979. Il monitor Hitachi è opzionale. Serigrafie minute, proporzioni, cavi, legenda delle funzioni X1 twin e dimensioni delle due tastiere sono in parte ricavati da foto. Libro e scene sono illustrativi. | Cercare listini datati per mercato, disegni quotati e primi piani dei comandi e delle strisce funzione. |
 | [MSX e MSX2 Philips e Phonola](PHILIPS.md) | Date italiane limitate all’anno. Profondità, colorimetria, finitura delle plastiche e simboli minuti dei VG-8000 e VG-8010 ricavati da foto. | Listini mensili e viste in pianta quotate. Per il kit Home Banking manca una vista completa del retro assemblato. |
 | [VG 5000 µ](PHILIPS.md) | Date delle tre livree riferite al lancio francese della famiglia. Bianchi ricavati dal confronto fra foto. | Listini distinti per Radiola e Schneider, campioni colore originali. |
 | [Philips P2000 e :YES](PHILIPS.md) | Scelta la data domestica 1981 per il T. Sul C il retro della tastiera agganciata è indicativo. Sul :YES le legende meno visibili, le feritoie superiori e la profondità sono stimate. | Foto ortogonali del :YES e del P2000C chiuso, primo listino olandese del T. |

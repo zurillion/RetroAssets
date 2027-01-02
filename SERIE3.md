@@ -526,7 +526,7 @@ Z80 · doppio 5¼″. [Fonte](https://sts.kahaku.go.jp/albums/abm.php?d=3277&f=a
 
 ### [Sharp X1 twin](https://zurillion.github.io/RetroAssets/#Sharp_X1_twin) · Dicembre 1987
 
-La tavola mostra il lato computer con tastiera, in modalità Hu-BASIC. [Fonte](https://www.computinghistory.org.uk/det/65330/Sharp-X1-Twin-CZ-830C/) · [Riscontro 1](https://www.vgdb.com.br/consoles/sharp-x1-twin-cz-830c/)
+La tavola mostra il CZ-830C in modalità computer con Hu-BASIC. La configurazione riprende l’esemplare [con due unità floppy](https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1195580.html) e [tastiera giapponese a 88 tasti](https://akiba-pc.watch.impress.co.jp/img/ah/docs/1195/580/html/tx1twn6.jpg.html). Ho stimato le misure dal passo dei tasti e dalle proporzioni del frontale. In [modalità PC Engine](https://zurillion.github.io/RetroAssets/?catalogo=console&power=1&monitor=1#Sharp_X1Twin_PCE) il controller entra nella presa PAD. [Fonte](https://www.computinghistory.org.uk/det/65330/Sharp-X1-Twin-CZ-830C/) · [Riscontro 1](https://www.vgdb.com.br/consoles/sharp-x1-twin-cz-830c/)
 
 ### [Toshiba T5100](https://zurillion.github.io/RetroAssets/#Toshiba_T5100) · Dicembre 1987
 

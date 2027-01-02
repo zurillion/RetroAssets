@@ -4,6 +4,15 @@ import {fixed} from './screen-type.mjs';
 // Le dimensioni degli schermi analogici, a segmenti e dei giochi a coordinate indicative definiscono coordinate di disegno.
 // Le altre sono le matrici della singola scena prima della correzione sul CRT.
 const modes={
+  beena:[640,480,'Advanced PICO Beena · il libro illustrato'],
+  zplay:[400,300,'Play-O-Tronic · tennis'],
+  epTennis:[400,300,'TV Tennis · punteggio manuale'],
+  apf:[128,96,'APF MP-1000 · decollo'],
+  rad1292:[128,104,'Radofin 1292 · slalom'],
+  epPocket:[75,64,'Game Pocket Computer · mosaico'],
+  plm:[32,16,'Super Micro · mascherina a colori'],
+  manga:[160,150,'Design Master · foglio da disegno'],
+  ngx:[480,272,'NEOGEO X · selezione'],
   mdcd:[320,224,'Mega-CD · notte sulla costa'],
   mdx:[320,224,'32X · corsa al crepuscolo'],
   dceu:[640,480,'Dreamcast · avvio PAL'],
@@ -176,7 +185,7 @@ const modes={
 export function consoleMode(key) {
   if (!Object.hasOwn(modes,key)) return null;
   const [w,h,title]=modes[key];
-  return {key,w,h,label:['ctg','ctg15','block','board','gwupper','gwlower','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','racing','ivc','epoch','arc','ody100','ody200','glcd','combat','rzn','divers'].includes(key)?title:title+' · '+w+' × '+h};
+  return {key,w,h,label:['ctg','ctg15','block','board','gwupper','gwlower','gwleft','gwright','boxing','odyssey','vector','zpt','hpong','telarc','racing','ivc','epoch','arc','ody100','ody200','glcd','combat','rzn','divers','beena','zplay','epTennis','rad1292','apf','ngx'].includes(key)?title:title+' · '+w+' × '+h};
 }
 
 export function consoleScreen(key,internal) {
@@ -192,6 +201,135 @@ export function consoleScreen(key,internal) {
   };
   const text=(s,y,c=white,size=1,x=w/2,center=true)=>{art+=type.text(s,x,y,size,c,center)};
   switch(key) {
+    case 'beena': {
+      // Lo stesso soggetto appare sulla pagina aperta e nella scena televisiva.
+      bg='#90dff2';
+      for(let j=0;j<20;j++)box(0,20*j,640,20,'rgb('+(80+j*8)+','+(177+j*4)+',235)');
+      art+='<circle cx="501" cy="96" r="52" fill="#ffda59"/>';
+      for(const [x,y] of [[48,76],[238,45],[520,139]])
+        art+='<path transform="translate('+x+' '+y+')" d="M0 0Q-5-17 20-16C24-48 69-49 77-21Q117-24 110 0Z" fill="#fcfffa"/>';
+      path('M0 242L98 137L243 294H0ZM379 260L550 142L640 243V380H450Z','#e3543a');
+      path('M0 208Q132 132 333 304Q522 143 640 205V480H0Z','#72ba45');
+      path('M0 275Q120 235 270 272L20 480H0ZM374 278Q530 227 640 286V480H610Z','#479f49');
+      path('M263 268H378L577 480H65Z','#f4ac52');
+      for(const [x,y] of [[88,292],[552,328],[41,404],[599,391]]){
+        box(x-6,y-54,12,65,'#94461b');
+        art+='<circle cx="'+x+'" cy="'+(y-64)+'" r="37" fill="#4a8d27"/><circle cx="'+(x-8)+'" cy="'+(y-76)+'" r="31" fill="#92ce3d"/>';
+      }
+      art+='<ellipse cx="320" cy="390" rx="98" ry="13" fill="#d98437"/>'+
+        '<rect x="251" y="249" width="138" height="128" rx="45" fill="#e47120"/>'+
+        '<circle cx="320" cy="317" r="23" fill="#ffec86"/>'+
+        '<rect x="234" y="139" width="172" height="138" rx="42" fill="#ffb632" stroke="#f59127" stroke-width="6"/>'+
+        '<rect x="253" y="167" width="134" height="69" rx="29" fill="#24496a"/>';
+      for(let x of [287,353])
+        art+='<circle cx="'+x+'" cy="195" r="10" fill="white"/><ellipse cx="'+(x+(x<320?-10:10))+'" cy="375" rx="34" ry="17" fill="#454f83"/>';
+      break;
+    }
+    case 'epTennis': case 'zplay': {
+      const manual=key==='epTennis';
+      bg=manual?'#192742':'#0d0f0f';
+      if(manual)box(198,4,4,292);
+      else {
+        for(let y=6;y<295;y+=16)box(199,y,3,9);
+        for(let y of [6,289])box(4,y,392,4);
+        text('3',27,white,4,154);
+        text('2',27,white,4,246);
+      }
+      box(36,94,6,43);
+      box(358,176,6,43);
+      box(259,121,7,7);
+      break;
+    }
+    case 'apf': {
+      bg='#153099';
+      for(let i=0;i<42;i++)box((13+37*i)%128,(i*i*11)%79,1,1,'#fbf8bc');
+      for(let i=0;i<16;i++){
+        const top=81+Math.round(Math.sin(i*1.6)*6);
+        box(i*8,top,8,h-top,'#47ba70');
+        box(i*8,top,8,2,'#efe195');
+      }
+      for(let i=0;i<6;i++)box(62-i,27+i*3,2+i*2,22-i*3,'#f8eee3');
+      box(58,46,12,9);
+      box(62,38,4,5,'#183384');
+      for(let x of [55,70])box(x,49,3,8,'#da413e');
+      box(61,56,6,8,'#fc5340');
+      box(63,57,2,12,'#ffc549');
+      text('APF',8,'#ffec70');
+      break;
+    }
+    case 'rad1292': {
+      bg='#c3f5ff';
+      for(let i=0;i<13;i++)box(i*10,8+(i*19%14),10,20,'#3656ac');
+      box(0,28,128,76,white);
+      for(let [x,y] of [[3,34],[100,39],[62,29],[16,77],[83,86]]){
+        box(x,y,1,10,'#161334');box(x,y,6,3,'#c92a35');
+        box(x+21,y,1,10,'#161334');box(x+16,y,6,3,'#c92a35');
+      }
+      for(let [x,y] of [[15,51],[105,76],[92,57],[63,88],[36,36]]){
+        box(x,y+3,2,8,'#12123e');box(x-2,y+2,6,4,'#16824d');box(x,y,2,3,'#16824d');
+      }
+      box(50,53,5,4,'#151651');box(50,57,9,7,'#c42734');
+      box(45,58,18,2,'#c42734');box(49,64,3,6,'#161334');box(57,64,3,6,'#161334');
+      for(let y of [69,72])box(44,y,18,1,'#3656ac');
+      break;
+    }
+    case 'epPocket': {
+      bg='#99a187';
+      const ink='#293337';
+      for(let y=0;y<8;y++)for(let x=0;x<8;x++){
+        const value=[0x3c,0x42,0xa5,0x81,0xa5,0x99,0x42,0x3c][y] & (128>>x);
+        const a=3+7*x,b=4+7*y;
+        if(value){box(a,b,6,6,ink);box(a+1,b+1,2,1,bg)}
+        else box(a+3,b+3,1,1,ink);
+      }
+      box(59,4,1,56,ink);
+      text('01',6,ink,1,68);text('24',50,ink,1,68);
+      for(let j=0;j<3;j++)box(66,22+j*6,4,4,ink);
+      break;
+    }
+    case 'plm': {
+      bg='#ddd08d';
+      // Il colore è nella mascherina, i punti del display sono monocromatici.
+      box(0,0,32,5,'#ee9050');box(0,11,32,5,'#83ba9c');
+      const ink='#2b2e2b';
+      for(let x of [3,11,20,27]){
+        box(x-2,2,5,1,ink);box(x-1,1,3,1,ink);box(x,3,1,1,ink);
+      }
+      box(16,12,3,2,ink);box(15,13,5,2,ink);box(17,11,1,2,ink);
+      box(17,8,1,1,ink);box(11,6,1,1,ink);box(27,9,1,1,ink);
+      break;
+    }
+    case 'manga': {
+      bg='#84a47f';
+      const ink='#1c452e';
+      for(let x=12;x<155;x+=8)for(let y=23;y<141;y+=8)box(x,y,1,1,'#567855');
+      box(0,0,160,17,ink);
+      for(let j=0;j<5;j++)box(9+j*31,7,18,1+j,bg);
+      path('M31 68L29 32L59 49Q77 42 98 49L130 32L127 70Q143 126 80 128Q15 126 31 68Z',bg,ink,3);
+      path('M37 59L36 42L50 51ZM108 51L122 42L121 60ZM73 89H87L80 96Z',ink);
+      for(let x of [57,103]){
+        box(x-5,70,10,16,ink);box(x-3,72,4,5,bg);
+      }
+      path('M80 96Q79 110 66 103M80 96Q81 110 94 103M48 94L10 88M48 99L12 105M112 94L150 88M112 99L148 105','none',ink,3);
+      break;
+    }
+    case 'ngx': {
+      bg='#101420';
+      text('NEOGEO X',27,'#edc66e',3);
+      for(let i=0;i<3;i++){
+        const x=41+138*i;
+        box(x-4,75,130,122,i===1?'#eabb4e':'#586273');
+        box(x,79,122,114,['#9d362c','#294590','#257968'][i]);
+        for(let j=0;j<11;j++){
+          box(x+j*11,160-(j*5+i*11)%27,11,33+(j*5+i*11)%27,'#192135');
+          box(x+j*11+4,167-(j*5+i*11)%27,3,4,'#f29a3d');
+        }
+        art+='<circle cx="'+(x+61)+'" cy="109" r="18" fill="#ffe194"/>';
+        text('0'+(i+1),173,white,2,x+61);
+      }
+      text('SELECT',225,'#dcdeda',2);
+      break;
+    }
     case 'mdcd': case 'mdx': case 'dceu': case 'mdmini': {
       const parent = key==='dceu'?'dc':key==='mdmini'?'classic':'md';
       let scene=consoleScreen(parent,internal).replace(consoleMode(parent).label,label);
